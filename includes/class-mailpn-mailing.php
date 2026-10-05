@@ -308,7 +308,8 @@ class MAILPN_Mailing {
       $headers[] = 'List-Unsubscribe: <' . esc_url($unsubscribe_page) . '>, <mailto:' . esc_attr($from_email) . '?subject=Unsubscribe>';
     }
 
-    $mailpn_message = self::mailpn_template($mailpn_subject, $mailpn_content, $mailpn_socials, $mailpn_legal_name, $mailpn_legal_address, $mailpn_user_to, $mailpn_id, $mailpn_subtitle);
+    $mailpn_view_token = wp_generate_password(32, false);
+    $mailpn_message = self::mailpn_template($mailpn_subject, $mailpn_content, $mailpn_socials, $mailpn_legal_name, $mailpn_legal_address, $mailpn_user_to, $mailpn_id, $mailpn_subtitle, $mailpn_view_token);
 
     if (filter_var($mailpn_user_to, FILTER_VALIDATE_EMAIL)) {
       $mailpn_result = wp_mail($mailpn_user_to, $mailpn_subject, $mailpn_message, $headers, $mailpn_attachments);
@@ -378,6 +379,7 @@ class MAILPN_Mailing {
         'mailpn_rec_subject' => $mailpn_subject,
         'mailpn_rec_content_html' => $mailpn_message,
         'mailpn_rec_content_text' => wp_strip_all_tags($mailpn_message),
+        'mailpn_rec_view_token' => $mailpn_view_token,
       ], false);
 
       return true;
@@ -455,6 +457,7 @@ class MAILPN_Mailing {
         'mailpn_rec_subject' => $mailpn_subject,
         'mailpn_rec_content_html' => $mailpn_message,
         'mailpn_rec_content_text' => wp_strip_all_tags($mailpn_message),
+        'mailpn_rec_view_token' => $mailpn_view_token,
       ], false);
 
       if (get_option('mailpn_errors_to_admin') == 'on') {
@@ -741,7 +744,7 @@ class MAILPN_Mailing {
     return $content;
   }
 
-  public function mailpn_template($mailpn_subject, $mailpn_content, $mailpn_socials, $mailpn_legal_name, $mailpn_legal_address, $mailpn_user_to, $mailpn_id = 0, $mailpn_subtitle = '') {
+  public function mailpn_template($mailpn_subject, $mailpn_content, $mailpn_socials, $mailpn_legal_name, $mailpn_legal_address, $mailpn_user_to, $mailpn_id = 0, $mailpn_subtitle = '', $mailpn_view_token = '') {
     $mailpn_template_css = file_get_contents(MAILPN_DIR . 'assets/css/mail-template.css');
 
     // Get design settings
@@ -882,6 +885,15 @@ class MAILPN_Mailing {
                         </table>
                       <?php endif ?>
 
+                      <?php if (!empty($mailpn_view_token)): ?>
+                        <p>
+                          <a href="<?php echo esc_url(home_url('wp-json/mailpn/v1/view/' . $mailpn_view_token)); ?>"
+                             style="color:<?php echo esc_attr($main_color); ?>;">
+                            <?php esc_html_e('View in browser', 'mailpn'); ?>
+                          </a>
+                        </p>
+                      <?php endif ?>
+
                       <p><?php echo esc_html($mailpn_legal_address); ?></p>
                     </small>
                   </div>
@@ -910,6 +922,12 @@ class MAILPN_Mailing {
       'methods' => 'GET',
       'callback' => [$this, 'handle_tracking_pixel'],
       'permission_callback' => '__return_true'
+    ]);
+
+    register_rest_route('mailpn/v1', '/view/(?P<token>[a-zA-Z0-9]{32})', [
+      'methods' => 'GET',
+      'callback' => [$this, 'handle_view_in_browser'],
+      'permission_callback' => '__return_true',
     ]);
   }
 
@@ -963,6 +981,51 @@ class MAILPN_Mailing {
     
     // Use a predefined constant for the 1x1 transparent GIF
     echo "\x47\x49\x46\x38\x39\x61\x01\x00\x01\x00\x80\x00\x00\xff\xff\xff\x00\x00\x00\x21\xf9\x04\x01\x00\x00\x00\x00\x2c\x00\x00\x00\x00\x01\x00\x01\x00\x00\x02\x02\x44\x01\x00\x3b";
+    exit;
+  }
+
+  public function handle_view_in_browser($request) {
+    $token = $request->get_param('token');
+
+    if (empty($token) || !preg_match('/^[a-zA-Z0-9]{32}$/', $token)) {
+      return new WP_Error('invalid_token', __('Invalid token.', 'mailpn'), ['status' => 400]);
+    }
+
+    $args = [
+      'post_type' => 'mailpn_rec',
+      'posts_per_page' => 1,
+      'post_status' => 'publish',
+      'meta_query' => [
+        [
+          'key' => 'mailpn_rec_view_token',
+          'value' => $token,
+        ],
+      ],
+    ];
+
+    $query = new WP_Query($args);
+
+    if (!$query->have_posts()) {
+      return new WP_Error('not_found', __('Email not found.', 'mailpn'), ['status' => 404]);
+    }
+
+    $post = $query->posts[0];
+
+    // Mark as opened
+    update_post_meta($post->ID, 'mailpn_rec_opened', true);
+    if (empty(get_post_meta($post->ID, 'mailpn_rec_opened_at', true))) {
+      update_post_meta($post->ID, 'mailpn_rec_opened_at', current_time('mysql'));
+    }
+
+    $html = get_post_meta($post->ID, 'mailpn_rec_content_html', true);
+
+    if (empty($html)) {
+      return new WP_Error('no_content', __('Email content not available.', 'mailpn'), ['status' => 404]);
+    }
+
+    header('Content-Type: text/html; charset=UTF-8');
+    header('Cache-Control: no-cache, no-store, must-revalidate');
+    echo $html;
     exit;
   }
 
@@ -2478,7 +2541,8 @@ class MAILPN_Mailing {
 
     $wp_new_user_notification_email['subject'] = $blogname . ' ' . esc_html(__('New user', 'mailpn'));
     $wp_new_user_notification_email['headers'] = ['Content-Type: text/html; charset=UTF-8'];
-    $wp_new_user_notification_email['message'] = $this->mailpn_template($blogname . ' ' . esc_html(__('New user', 'mailpn')), $mail_content, $mailpn_socials, $mailpn_legal_name, $mailpn_legal_address, $mailpn_user_to, 0);
+    $mailpn_view_token = wp_generate_password(32, false);
+    $wp_new_user_notification_email['message'] = $this->mailpn_template($blogname . ' ' . esc_html(__('New user', 'mailpn')), $mail_content, $mailpn_socials, $mailpn_legal_name, $mailpn_legal_address, $mailpn_user_to, 0, '', $mailpn_view_token);
 
     return $wp_new_user_notification_email;
   }
@@ -2564,7 +2628,8 @@ class MAILPN_Mailing {
     // Wrap with MailPN template
     $mailpn_legal_name = get_option('mailpn_legal_name');
     $mailpn_legal_address = get_option('mailpn_legal_address');
-    $wrapped_message = $this->mailpn_template($clean_subject, $html, [], $mailpn_legal_name, $mailpn_legal_address, 0, 0);
+    $mailpn_view_token = wp_generate_password(32, false);
+    $wrapped_message = $this->mailpn_template($clean_subject, $html, [], $mailpn_legal_name, $mailpn_legal_address, 0, 0, '', $mailpn_view_token);
 
     // Set HTML content type header
     $new_headers = is_array($headers) ? $headers : (is_string($headers) && !empty($headers) ? explode("\n", $headers) : []);
@@ -2580,6 +2645,7 @@ class MAILPN_Mailing {
       'subject' => $clean_subject,
       'message_html' => $wrapped_message,
       'message_text' => $message,
+      'view_token' => $mailpn_view_token,
     ];
 
     $args['subject'] = $clean_subject;
@@ -2707,6 +2773,7 @@ class MAILPN_Mailing {
       'mailpn_rec_subject' => $data['subject'],
       'mailpn_rec_content_html' => $data['message_html'],
       'mailpn_rec_content_text' => $data['message_text'],
+      'mailpn_rec_view_token' => $data['view_token'] ?? '',
     ], false);
   }
 
@@ -2756,7 +2823,8 @@ class MAILPN_Mailing {
     $subject = isset($args['subject']) ? $args['subject'] : '';
 
     // Use mailpn_template to apply design settings
-    $wrapped_message = $this->mailpn_template($subject, $args['message'], [], $legal_name, $legal_address, 0, 0);
+    $mailpn_view_token = wp_generate_password(32, false);
+    $wrapped_message = $this->mailpn_template($subject, $args['message'], [], $legal_name, $legal_address, 0, 0, '', $mailpn_view_token);
 
     $args['message'] = $wrapped_message;
 

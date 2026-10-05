@@ -92,7 +92,7 @@ class MAILPN_Forms {
         case 'option':
           $option = get_option($mailpn_input['id']);
 
-          if ($option != '') {
+          if ($option !== false) {
             $mailpn_value = $option;
           }else{
             if (array_key_exists('value', $mailpn_input)) {
@@ -476,8 +476,8 @@ class MAILPN_Forms {
           </div>
           <div class="mailpn-role-actions mailpn-mb-20">
             <input type="hidden" class="mailpn-role-nonce" value="<?php echo esc_attr(wp_create_nonce('mailpn-role-assignment')); ?>">
-            <div class="mailpn-display-inline-block mailpn-mr-10"><button type="button" class="mailpn-btn mailpn-btn-mini mailpn-assign-role-btn" data-input-id="<?php echo esc_attr($mailpn_input['id']); ?>"><i class="material-icons-outlined mailpn-vertical-align-middle">person_add</i> <?php echo esc_html(sprintf(__('Assign %s Role', 'mailpn'), $role_label)); ?></button></div>
-            <div class="mailpn-display-inline-block"><button type="button" class="mailpn-btn mailpn-btn-mini mailpn-remove-role-btn" data-input-id="<?php echo esc_attr($mailpn_input['id']); ?>"><i class="material-icons-outlined mailpn-vertical-align-middle">person_remove</i> <?php echo esc_html(sprintf(__('Remove %s Role', 'mailpn'), $role_label)); ?></button></div>
+            <div class="mailpn-display-inline-block mailpn-mr-10"><button type="button" class="mailpn-btn-transparent mailpn-assign-role-btn" data-input-id="<?php echo esc_attr($mailpn_input['id']); ?>"><i class="material-icons-outlined mailpn-vertical-align-middle">person_add</i> <?php echo esc_html(sprintf(__('Assign %s Role', 'mailpn'), $role_label)); ?></button></div>
+            <div class="mailpn-display-inline-block"><button type="button" class="mailpn-btn-transparent mailpn-remove-role-btn" data-input-id="<?php echo esc_attr($mailpn_input['id']); ?>"><i class="material-icons-outlined mailpn-vertical-align-middle">person_remove</i> <?php echo esc_html(sprintf(__('Remove %s Role', 'mailpn'), $role_label)); ?></button></div>
           </div>
           <div class="mailpn-role-message mailpn-mt-20 mailpn-display-none-soft"></div>
         </div>
@@ -601,6 +601,106 @@ class MAILPN_Forms {
           </div>
 
           <div class="mailpn-test-email-result mailpn-display-none-soft mailpn-mt-20" id="mailpn-test-email-result"></div>
+        </div>
+        <?php
+        break;
+
+      case 'email_scanner':
+        if (!current_user_can('manage_options')) {
+          ?>
+          <div class="mailpn-field"><p class="mailpn-color-error"><?php esc_html_e('You do not have permission.', 'mailpn'); ?></p></div>
+          <?php
+          break;
+        }
+        $scanner_results = get_option('mailpn_scanner_results', []);
+        $scanner_last_scan = get_option('mailpn_scanner_last_scan', '');
+        ?>
+        <div class="mailpn-email-scanner-wrapper">
+          <div class="mailpn-mb-20">
+            <a id="mailpn-email-scanner-btn" class="mailpn-btn mailpn-btn-mini">
+              <i class="material-icons-outlined mailpn-vertical-align-middle">search</i>
+              <?php echo empty($scanner_results) ? esc_html__('Scan Plugins for Emails', 'mailpn') : esc_html__('Re-scan', 'mailpn'); ?>
+            </a>
+            <?php echo MAILPN_Data::mailpn_loader(); ?>
+          </div>
+
+          <div id="mailpn-scanner-results-container" style="overflow-x:auto;">
+            <?php if (!empty($scanner_last_scan)): ?>
+              <p class="mailpn-color-gray"><small><?php echo esc_html(sprintf(__('Last scan: %s', 'mailpn'), $scanner_last_scan)); ?></small></p>
+            <?php endif; ?>
+
+            <?php if (empty($scanner_results)): ?>
+              <p class="mailpn-color-gray"><?php esc_html_e('No scan results yet. Click the button above to scan.', 'mailpn'); ?></p>
+            <?php else: ?>
+              <p class="mailpn-mb-10"><strong><?php echo esc_html(sprintf(__('Found %d email send(s) through mailpn', 'mailpn'), count($scanner_results))); ?></strong></p>
+              <table class="mailpn-scanner-table" style="width:100%;border-collapse:collapse;font-size:13px;">
+                <thead>
+                  <tr style="background:#f0f0f0;">
+                    <th style="padding:8px 12px;border:1px solid #ddd;text-align:left;"><?php esc_html_e('Plugin', 'mailpn'); ?></th>
+                    <th style="padding:8px 12px;border:1px solid #ddd;text-align:left;"><?php esc_html_e('Subject', 'mailpn'); ?></th>
+                    <th style="padding:8px 12px;border:1px solid #ddd;text-align:left;"><?php esc_html_e('Content', 'mailpn'); ?></th>
+                    <th style="padding:8px 12px;border:1px solid #ddd;text-align:left;"><?php esc_html_e('File', 'mailpn'); ?></th>
+                    <th style="padding:8px 12px;border:1px solid #ddd;text-align:center;"><?php esc_html_e('Line', 'mailpn'); ?></th>
+                    <th style="padding:8px 12px;border:1px solid #ddd;text-align:center;"><?php esc_html_e('Type', 'mailpn'); ?></th>
+                    <th style="padding:8px 12px;border:1px solid #ddd;text-align:center;"><?php esc_html_e('Action', 'mailpn'); ?></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <?php foreach ($scanner_results as $i => $result): ?>
+                    <tr style="<?php echo $i % 2 ? 'background:#fafafa;' : ''; ?>">
+                      <td style="padding:8px 12px;border:1px solid #ddd;">
+                        <?php if (!empty($result['icon'])): ?>
+                          <img src="<?php echo esc_url($result['icon']); ?>" alt="" style="width:20px;height:20px;vertical-align:middle;margin-right:6px;border-radius:4px;">
+                        <?php else: ?>
+                          <span class="dashicons dashicons-admin-plugins" style="font-size:20px;width:20px;height:20px;vertical-align:middle;margin-right:6px;color:#999;"></span>
+                        <?php endif; ?>
+                        <?php echo esc_html($result['plugin'] ?? ''); ?>
+                      </td>
+                      <td style="padding:8px 12px;border:1px solid #ddd;">
+                        <strong><?php echo esc_html($result['subject'] ?? ''); ?></strong>
+                      </td>
+                      <td style="padding:8px 12px;border:1px solid #ddd;">
+                        <small><?php echo esc_html($result['content'] ?? ''); ?></small>
+                      </td>
+                      <td style="padding:8px 12px;border:1px solid #ddd;word-break:break-all;">
+                        <code style="font-size:11px;"><?php echo esc_html(basename($result['file'] ?? '')); ?></code>
+                      </td>
+                      <td style="padding:8px 12px;border:1px solid #ddd;text-align:center;"><?php echo esc_html($result['line'] ?? ''); ?></td>
+                      <td style="padding:8px 12px;border:1px solid #ddd;text-align:center;">
+                        <?php $rtype = $result['type'] ?? 'mailpn_sender'; ?>
+                        <span style="background:<?php echo $rtype === 'queue_add' ? '#fff3cd' : '#d4edda'; ?>;padding:2px 8px;border-radius:3px;font-size:11px;">
+                          <?php echo esc_html($rtype === 'queue_add' ? 'queue_add()' : '[mailpn-sender]'); ?>
+                        </span>
+                      </td>
+                      <td style="padding:8px 12px;border:1px solid #ddd;text-align:center;">
+                        <?php if (!empty($result['template_id'])): ?>
+                          <a class="mailpn-btn mailpn-btn-mini mailpn-btn-transparent" href="<?php echo esc_url(admin_url('edit.php?post_type=mailpn_mail')); ?>">
+                            <?php esc_html_e('Go to templates', 'mailpn'); ?>
+                          </a>
+                        <?php else: ?>
+                          <a class="mailpn-btn mailpn-btn-mini mailpn-btn-transparent mailpn-scanner-send-test-btn"
+                             data-plugin="<?php echo esc_attr($result['plugin'] ?? ''); ?>"
+                             data-file="<?php echo esc_attr($result['file'] ?? ''); ?>"
+                             data-line="<?php echo esc_attr($result['line'] ?? ''); ?>">
+                            <?php esc_html_e('Send Test', 'mailpn'); ?>
+                          </a>
+                          <span class="mailpn-scanner-test-result"></span>
+                        <?php endif; ?>
+                      </td>
+                    </tr>
+                    <tr style="<?php echo $i % 2 ? 'background:#fafafa;' : ''; ?>">
+                      <td colspan="7" style="padding:4px 12px 8px;border:1px solid #ddd;border-top:none;">
+                        <details>
+                          <summary style="cursor:pointer;font-size:12px;color:#666;"><?php esc_html_e('Show code context', 'mailpn'); ?></summary>
+                          <pre style="background:#f5f5f5;padding:8px;font-size:11px;overflow-x:auto;margin:4px 0 0;"><?php echo esc_html($result['context'] ?? ''); ?></pre>
+                        </details>
+                      </td>
+                    </tr>
+                  <?php endforeach; ?>
+                </tbody>
+              </table>
+            <?php endif; ?>
+          </div>
         </div>
         <?php
         break;

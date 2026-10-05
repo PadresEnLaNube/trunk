@@ -1877,6 +1877,284 @@ class MAILPN_Ajax {
           echo wp_json_encode(['success' => true]);
           exit;
           break;
+
+        case 'mailpn_hide_banner':
+          if (!current_user_can('manage_options')) {
+            echo wp_json_encode(['error_key' => 'permission_denied']);
+            exit;
+          }
+          update_option('mailpn_show_banner', '');
+          echo wp_json_encode(['error_key' => '']);
+          exit;
+          break;
+
+        case 'mailpn_scan_plugin_emails':
+          if (!current_user_can('manage_options')) {
+            echo wp_json_encode(['error_key' => 'permission_denied', 'error_content' => esc_html__('Unauthorized access', 'mailpn')]);
+            exit;
+          }
+
+          $active_plugins = get_option('active_plugins', []);
+          $results = [];
+
+          // Patterns: mailpn sending functions that plugins use
+          $patterns = [
+            'mailpn_sender' => '/do_shortcode\s*\(\s*[\'"].*?mailpn-sender/m',
+            'queue_add'     => '/mailpn_queue_add\s*\(/m',
+          ];
+
+          foreach ($active_plugins as $plugin_file) {
+            $plugin_slug = dirname($plugin_file);
+            $plugin_dir = WP_PLUGIN_DIR . '/' . $plugin_slug;
+            if (!is_dir($plugin_dir)) {
+              continue;
+            }
+
+            $plugin_data = get_plugin_data(WP_PLUGIN_DIR . '/' . $plugin_file);
+            $plugin_name = !empty($plugin_data['Name']) ? $plugin_data['Name'] : $plugin_slug;
+
+            // Find the plugin's menu icon SVG in its assets directory
+            $plugin_icon = '';
+            $svg_candidates = [
+              'assets/media/' . $plugin_slug . '-menu-icon.svg',
+              'assets/' . $plugin_slug . '-menu-icon.svg',
+            ];
+            // Also check for partial name matches (e.g., hostpn-part-menu-icon.svg)
+            foreach (['assets/media/', 'assets/'] as $svg_rel_dir) {
+              $svg_abs_dir = $plugin_dir . '/' . $svg_rel_dir;
+              if (is_dir($svg_abs_dir)) {
+                $svg_files = glob($svg_abs_dir . '*menu-icon.svg');
+                if (!empty($svg_files)) {
+                  $svg_candidates[] = $svg_rel_dir . basename($svg_files[0]);
+                }
+              }
+            }
+            foreach ($svg_candidates as $svg_relative) {
+              if (file_exists($plugin_dir . '/' . $svg_relative)) {
+                $plugin_icon = plugins_url($svg_relative, WP_PLUGIN_DIR . '/' . $plugin_file);
+                break;
+              }
+            }
+
+            $php_files = self::mailpn_find_php_files($plugin_dir);
+
+            foreach ($php_files as $file_path) {
+              $contents = file_get_contents($file_path);
+              if ($contents === false) continue;
+
+              $lines = explode("\n", $contents);
+              $relative_path = str_replace(WP_PLUGIN_DIR . '/', '', $file_path);
+
+              foreach ($patterns as $type => $pattern) {
+                if (preg_match_all($pattern, $contents, $matches, PREG_OFFSET_CAPTURE)) {
+                  foreach ($matches[0] as $match) {
+                    $offset = $match[1];
+                    $line_number = substr_count(substr($contents, 0, $offset), "\n") + 1;
+
+                    // Extract generous context: 20 lines before, 10 after
+                    $start = max(0, $line_number - 21);
+                    $end = min(count($lines) - 1, $line_number + 9);
+                    $context_lines = array_slice($lines, $start, $end - $start + 1);
+                    $context = implode("\n", $context_lines);
+
+                    // Extract subject and content from context
+                    $subject = self::mailpn_extract_subject($context, $type);
+                    $content_desc = self::mailpn_extract_content_description($context, $type);
+
+                    // Check if this is a template-based send (has mailpn_id)
+                    $template_id = 0;
+                    if ($type === 'queue_add') {
+                      $template_id = -1; // Flag: template ID is dynamic
+                    } elseif (preg_match('/mailpn_id\s*=\s*["\']?\s*(?:\.\s*)?[\$]?(\w+)/', $context, $tid)) {
+                      $template_id = -1; // Dynamic template reference
+                    }
+
+                    $results[] = [
+                      'plugin' => $plugin_name,
+                      'plugin_slug' => $plugin_slug,
+                      'icon' => $plugin_icon,
+                      'file' => $relative_path,
+                      'line' => $line_number,
+                      'type' => $type,
+                      'subject' => $subject,
+                      'content' => $content_desc,
+                      'context' => $context,
+                      'template_id' => $template_id,
+                    ];
+                  }
+                }
+              }
+            }
+          }
+
+          $last_scan = current_time('mysql');
+          update_option('mailpn_scanner_results', $results);
+          update_option('mailpn_scanner_last_scan', $last_scan);
+
+          $html = self::mailpn_build_scanner_results_html($results, $last_scan);
+
+          echo wp_json_encode(['error_key' => '', 'html' => $html]);
+          exit;
+          break;
+
+        case 'mailpn_scanner_get_results':
+          if (!current_user_can('manage_options')) {
+            echo wp_json_encode(['error_key' => 'permission_denied', 'error_content' => esc_html__('Unauthorized access', 'mailpn')]);
+            exit;
+          }
+
+          $results = get_option('mailpn_scanner_results', []);
+          $last_scan = get_option('mailpn_scanner_last_scan', '');
+
+          $html = self::mailpn_build_scanner_results_html($results, $last_scan);
+
+          echo wp_json_encode(['error_key' => '', 'html' => $html]);
+          exit;
+          break;
+
+        case 'mailpn_scan_send_test':
+          if (!current_user_can('manage_options')) {
+            echo wp_json_encode(['error_key' => 'permission_denied', 'error_content' => esc_html__('Unauthorized access', 'mailpn')]);
+            exit;
+          }
+
+          $scanner_file = !empty($_POST['scanner_file']) ? sanitize_text_field(wp_unslash($_POST['scanner_file'])) : '';
+          $scanner_line = !empty($_POST['scanner_line']) ? intval($_POST['scanner_line']) : 0;
+
+          if (empty($scanner_file) || empty($scanner_line)) {
+            echo wp_json_encode(['error_key' => 'missing_params', 'error_content' => esc_html__('Missing required parameters.', 'mailpn')]);
+            exit;
+          }
+
+          $admin_user_id = get_current_user_id();
+          update_user_meta($admin_user_id, 'userspn_notifications', 'on');
+
+          // Read the source file and extract the do_shortcode call to recreate the email
+          $full_path = WP_PLUGIN_DIR . '/' . $scanner_file;
+          if (!file_exists($full_path)) {
+            echo wp_json_encode(['error_key' => 'file_not_found', 'error_content' => esc_html__('Source file not found.', 'mailpn')]);
+            exit;
+          }
+
+          $file_contents = file_get_contents($full_path);
+          $file_lines = explode("\n", $file_contents);
+
+          // Extract generous context around the line
+          $start = max(0, $scanner_line - 21);
+          $end = min(count($file_lines) - 1, $scanner_line + 14);
+          $context = implode("\n", array_slice($file_lines, $start, $end - $start + 1));
+
+          // 1. Extract mailpn_id (template reference) from the shortcode
+          $mailpn_id = 0;
+          if (preg_match('/mailpn_id\s*=\s*["\']?\s*[\'"]?\s*\.\s*(?:intval\s*\(\s*)?\$(\w+)/', $context, $mid)) {
+            // Dynamic variable — can't resolve
+          } elseif (preg_match('/mailpn_id\s*=\s*["\'](\d+)["\']/', $context, $mid)) {
+            $mailpn_id = intval($mid[1]);
+          }
+
+          // 2. Extract mailpn_type
+          $mailpn_type = 'email_coded';
+          if (preg_match('/mailpn_type\s*=\s*["\']([^"\'\.]+)["\']/', $context, $m)) {
+            $mailpn_type = $m[1];
+          }
+
+          // 3. Extract subject
+          $subject = self::mailpn_extract_subject($context, 'mailpn_sender');
+          if (strpos($subject, '$') === 0 || strpos($subject, '(') === 0) {
+            $subject = sprintf(esc_html__('Scanner Test: %s (line %d)', 'mailpn'), basename($scanner_file), $scanner_line);
+          }
+          // Try to resolve get_the_title() or get_option() in subject
+          if (preg_match('/mailpn_subject\s*=\s*["\']?\s*\.\s*get_the_title\s*\(\s*\$(\w+)/', $context, $ms)) {
+            // Can't resolve dynamic variable, keep fallback
+          } elseif (preg_match('/mailpn_subject\s*=\s*["\']?\s*\.\s*get_option\s*\(\s*[\'"]([^\'"]+)[\'"]\s*\)/', $context, $ms)) {
+            $resolved_subject = get_option($ms[1], '');
+            if (!empty($resolved_subject)) {
+              $subject = $resolved_subject;
+            }
+          } elseif (preg_match('/mailpn_subject\s*=\s*["\']?\s*\.\s*get_post_meta\s*\([^,]+,\s*[\'"]([^\'"]+)[\'"]\s*,\s*true\s*\)/', $context, $ms)) {
+            // Can't resolve without post ID context, keep fallback
+          }
+
+          // 4. Build the shortcode to send
+          $shortcode = '[mailpn-sender mailpn_type="' . esc_attr($mailpn_type) . '" mailpn_user_to="' . $admin_user_id . '" mailpn_subject="' . esc_attr($subject) . '"';
+
+          // If we have a template ID, use it directly (the template has the full content)
+          if (!empty($mailpn_id) && get_post($mailpn_id)) {
+            $shortcode .= ' mailpn_id="' . $mailpn_id . '"]';
+          } else {
+            $shortcode .= ']';
+
+            // 5. Try to extract/resolve content between shortcode tags
+            $inline_content = '';
+
+            // Pattern: get_option('option_key') as content
+            if (preg_match('/\]\s*[\'"]?\s*\.\s*get_option\s*\(\s*[\'"]([^\'"]+)[\'"]\s*\)\s*\.\s*[\'"]?\s*\[\/mailpn-sender\]/', $context, $cm)) {
+              $inline_content = get_option($cm[1], '');
+            }
+            // Pattern: get_post_meta($var, 'meta_key', true) as content
+            elseif (preg_match('/\]\s*[\'"]?\s*\.\s*get_post_meta\s*\([^,]+,\s*[\'"]([^\'"]+)[\'"]\s*,\s*true\s*\)\s*\.\s*[\'"]?\s*\[\/mailpn-sender\]/', $context, $cm)) {
+              // Can't resolve without the post ID, provide descriptive content
+              $inline_content = '<p>' . sprintf(esc_html__('This email content is loaded dynamically from post meta: %s', 'mailpn'), '<code>' . esc_html($cm[1]) . '</code>') . '</p>';
+            }
+            // Pattern: literal HTML concatenated between tags (e.g., '] . __('text') . '<br>' . ... . '[/mailpn-sender]')
+            elseif (preg_match('/\[\/mailpn-sender\]/', $context)) {
+              // Extract everything between the opening tag end and closing tag in the PHP string
+              // Match from ]' . (content pieces) . '[/mailpn-sender]
+              if (preg_match('/\]\s*[\'"]?\s*\.\s*(.+?)\.\s*[\'"]?\s*\[\/mailpn-sender\]/s', $context, $cm)) {
+                $content_expr = trim($cm[1]);
+                // Try to evaluate simple concatenations of __() calls, strings, and HTML
+                $parts = preg_split('/\s*\.\s*/', $content_expr);
+                $resolved_parts = [];
+                foreach ($parts as $part) {
+                  $part = trim($part);
+                  // Literal string: 'text' or "text"
+                  if (preg_match('/^[\'"](.*)[\'"]\s*$/', $part, $sp)) {
+                    $resolved_parts[] = $sp[1];
+                  }
+                  // __('text', 'domain') or esc_html__('text', 'domain')
+                  elseif (preg_match('/(?:esc_html)?__\s*\(\s*[\'"](.+?)[\'"]\s*(?:,\s*[\'"][^\'"]+[\'"]\s*)?\)/', $part, $sp)) {
+                    $resolved_parts[] = $sp[1];
+                  }
+                  // Function call we can't resolve — skip
+                  elseif (preg_match('/^\$\w+$/', $part) || preg_match('/\(/', $part)) {
+                    $resolved_parts[] = '[...]';
+                  }
+                }
+                if (!empty($resolved_parts)) {
+                  $inline_content = implode('', $resolved_parts);
+                }
+              }
+            }
+
+            // Fallback: descriptive test content
+            if (empty($inline_content)) {
+              ob_start();
+              ?>
+                <h2><?php esc_html_e('Email Scanner - Test Email', 'mailpn'); ?></h2>
+                <p><?php echo esc_html(sprintf(__('This is a test of the email found in %s at line %d.', 'mailpn'), basename($scanner_file), $scanner_line)); ?></p>
+                <p><?php esc_html_e('The original email content is generated dynamically and could not be fully reconstructed for this test.', 'mailpn'); ?></p>
+              <?php
+              $inline_content = ob_get_clean();
+            }
+
+            $shortcode .= $inline_content . '[/mailpn-sender]';
+          }
+
+          $GLOBALS['mailpn_last_error'] = null;
+
+          $result = do_shortcode($shortcode);
+
+          if ($result) {
+            echo wp_json_encode(['error_key' => '', 'error_content' => esc_html__('Test email sent successfully', 'mailpn')]);
+          } else {
+            $error_message = esc_html__('Failed to send test email', 'mailpn');
+            if (isset($GLOBALS['mailpn_last_error']) && is_array($GLOBALS['mailpn_last_error']) && !empty($GLOBALS['mailpn_last_error']['message'])) {
+              $error_message = esc_html__('Email sending failed', 'mailpn') . ': ' . $GLOBALS['mailpn_last_error']['message'];
+            }
+            echo wp_json_encode(['error_key' => 'mailpn_scan_send_test_error', 'error_content' => $error_message]);
+          }
+          exit;
+          break;
       }
 
       echo wp_json_encode([
@@ -2126,5 +2404,210 @@ class MAILPN_Ajax {
 
       wp_mail($admin_email, $subject, $body, ['Content-Type: text/plain; charset=UTF-8']);
     }
+  }
+
+  private static function mailpn_find_php_files($dir) {
+    $files = [];
+    try {
+      $iterator = new RecursiveIteratorIterator(
+        new RecursiveDirectoryIterator($dir, RecursiveDirectoryIterator::SKIP_DOTS),
+        RecursiveIteratorIterator::LEAVES_ONLY
+      );
+
+      foreach ($iterator as $file) {
+        $path = $file->getPathname();
+
+        // Skip vendor and node_modules
+        if (preg_match('#[/\\\\](vendor|node_modules)[/\\\\]#', $path)) {
+          continue;
+        }
+
+        if ($file->getExtension() === 'php') {
+          $files[] = $path;
+        }
+      }
+    } catch (Exception $e) {
+      // Skip inaccessible directories
+    }
+
+    return $files;
+  }
+
+  private static function mailpn_extract_subject($context, $type) {
+    // For queue_add, subject comes from the mail template
+    if ($type === 'queue_add') {
+      if (preg_match('/\$mail_id\s*/', $context) || preg_match('/mailpn_queue_add\s*\(\s*\$/', $context)) {
+        return __('(from mail template)', 'mailpn');
+      }
+    }
+
+    // Try to extract subject from mailpn_subject="..." in shortcode
+    if (preg_match('/mailpn_subject\s*=\s*["\']([^"\']*(?:\.\s*[^"\']*)*)["\']/', $context, $m)) {
+      $subject = preg_replace('/["\']?\s*\.\s*["\']?/', '', $m[1]);
+      return trim($subject);
+    }
+
+    // Try mailpn_subject=" . esc_attr(...) pattern (dynamic subject in PHP concatenation)
+    if (preg_match('/mailpn_subject=.\s*\.\s*esc_attr\(\s*(.+?)\s*\)\s*\./s', $context, $m)) {
+      $expr = trim($m[1]);
+      // Try to resolve the expression: look for variable or i18n call
+      if (preg_match('/^(?:__|esc_html__)\s*\(\s*[\'"]([^\'"]+)[\'"]/', $expr, $m2)) {
+        return trim($m2[1]);
+      }
+      if (preg_match('/^\$(\w+)/', $expr, $m2)) {
+        $var = $m2[1];
+        if (preg_match('/\$' . preg_quote($var, '/') . '\s*=\s*["\']([^"\']+)["\']/', $context, $m3)) {
+          return trim($m3[1]);
+        }
+        if (preg_match('/\$' . preg_quote($var, '/') . '\s*=\s*sprintf\s*\(\s*(?:__|esc_html__)\s*\(\s*[\'"]([^\'"]+)[\'"]/', $context, $m3)) {
+          return trim($m3[1]);
+        }
+        return '$' . $var;
+      }
+      return $expr;
+    }
+
+    // Try $subject = 'string' or $subject = "string"
+    if (preg_match('/\$subject\s*=\s*["\']([^"\']+)["\']/', $context, $m)) {
+      return trim($m[1]);
+    }
+
+    // Try $subject = sprintf(__(...)...)
+    if (preg_match('/\$subject\s*=\s*sprintf\s*\(\s*(?:__|esc_html__)\s*\(\s*[\'"]([^\'"]+)[\'"]/', $context, $m)) {
+      return trim($m[1]);
+    }
+
+    // Try $mailpn_subject = ... (variable used inside shortcode)
+    if (preg_match('/\$mailpn_subject\s*=\s*["\']([^"\']+)["\']/', $context, $m)) {
+      return trim($m[1]);
+    }
+
+    // If shortcode with mailpn_id, the subject comes from the template
+    if (preg_match('/mailpn_id\s*=/', $context)) {
+      return __('(from mail template)', 'mailpn');
+    }
+
+    return __('(dynamic)', 'mailpn');
+  }
+
+  private static function mailpn_extract_content_description($context, $type) {
+    // queue_add → content always from template
+    if ($type === 'queue_add') {
+      return __('Content from mail template (queued)', 'mailpn');
+    }
+
+    // Shortcode with mailpn_id → content from template
+    if (preg_match('/mailpn_id\s*=/', $context)) {
+      return __('Content from mail template', 'mailpn');
+    }
+
+    // Shortcode with mailpn_type
+    if (preg_match('/mailpn_type\s*=\s*["\']([^"\']+)["\']/', $context, $m)) {
+      $types = [
+        'email_coded' => __('Programmatic email (inline content)', 'mailpn'),
+        'email_password_reset' => __('Password reset email', 'mailpn'),
+        'email_verify_code' => __('Email verification code', 'mailpn'),
+        'email_welcome' => __('Welcome email', 'mailpn'),
+        'email_one_time' => __('One-time email', 'mailpn'),
+        'email_periodic' => __('Periodic email', 'mailpn'),
+        'email_published_content' => __('Published content email', 'mailpn'),
+        'email_woocommerce_purchase' => __('WooCommerce purchase email', 'mailpn'),
+        'email_woocommerce_abandoned_cart' => __('WooCommerce abandoned cart email', 'mailpn'),
+        'newsletter_welcome' => __('Newsletter welcome email', 'mailpn'),
+      ];
+      return isset($types[$m[1]]) ? $types[$m[1]] : $m[1];
+    }
+
+    // Try to extract content from shortcode inner content
+    if (preg_match('/\[\/mailpn-sender\]/', $context)) {
+      // Has closing tag, so there's inner content
+      if (preg_match('/mailpn-sender[^\]]*\]\s*[\'"]?\s*\.\s*\$(\w+)\s*\.\s*[\'"]?\s*\[\/mailpn-sender\]/', $context, $m)) {
+        return sprintf(__('Dynamic content ($%s)', 'mailpn'), $m[1]);
+      }
+      return __('Inline HTML content', 'mailpn');
+    }
+
+    return __('Email content', 'mailpn');
+  }
+
+  private static function mailpn_build_scanner_results_html($results, $last_scan = '') {
+    ob_start();
+    ?>
+    <?php if (!empty($last_scan)): ?>
+      <p class="mailpn-color-gray"><small><?php echo esc_html(sprintf(__('Last scan: %s', 'mailpn'), $last_scan)); ?></small></p>
+    <?php endif; ?>
+
+    <?php if (empty($results)): ?>
+      <p class="mailpn-color-gray"><?php esc_html_e('No email sends found through the mailpn system.', 'mailpn'); ?></p>
+    <?php else: ?>
+      <p class="mailpn-mb-10"><strong><?php echo esc_html(sprintf(__('Found %d email send(s) through mailpn', 'mailpn'), count($results))); ?></strong></p>
+      <table class="mailpn-scanner-table" style="width:100%;border-collapse:collapse;font-size:13px;">
+        <thead>
+          <tr style="background:#f0f0f0;">
+            <th style="padding:8px 12px;border:1px solid #ddd;text-align:left;"><?php esc_html_e('Plugin', 'mailpn'); ?></th>
+            <th style="padding:8px 12px;border:1px solid #ddd;text-align:left;"><?php esc_html_e('Subject', 'mailpn'); ?></th>
+            <th style="padding:8px 12px;border:1px solid #ddd;text-align:left;"><?php esc_html_e('Content', 'mailpn'); ?></th>
+            <th style="padding:8px 12px;border:1px solid #ddd;text-align:left;"><?php esc_html_e('File', 'mailpn'); ?></th>
+            <th style="padding:8px 12px;border:1px solid #ddd;text-align:center;"><?php esc_html_e('Line', 'mailpn'); ?></th>
+            <th style="padding:8px 12px;border:1px solid #ddd;text-align:center;"><?php esc_html_e('Type', 'mailpn'); ?></th>
+            <th style="padding:8px 12px;border:1px solid #ddd;text-align:center;"><?php esc_html_e('Action', 'mailpn'); ?></th>
+          </tr>
+        </thead>
+        <tbody>
+          <?php foreach ($results as $i => $result): ?>
+            <tr style="<?php echo $i % 2 ? 'background:#fafafa;' : ''; ?>">
+              <td style="padding:8px 12px;border:1px solid #ddd;">
+                <?php if (!empty($result['icon'])): ?>
+                  <img src="<?php echo esc_url($result['icon']); ?>" alt="" style="width:20px;height:20px;vertical-align:middle;margin-right:6px;border-radius:4px;">
+                <?php else: ?>
+                  <span class="dashicons dashicons-admin-plugins" style="font-size:20px;width:20px;height:20px;vertical-align:middle;margin-right:6px;color:#999;"></span>
+                <?php endif; ?>
+                <?php echo esc_html($result['plugin']); ?>
+              </td>
+              <td style="padding:8px 12px;border:1px solid #ddd;">
+                <strong><?php echo esc_html($result['subject']); ?></strong>
+              </td>
+              <td style="padding:8px 12px;border:1px solid #ddd;">
+                <small><?php echo esc_html($result['content']); ?></small>
+              </td>
+              <td style="padding:8px 12px;border:1px solid #ddd;word-break:break-all;">
+                <code style="font-size:11px;"><?php echo esc_html(basename($result['file'])); ?></code>
+              </td>
+              <td style="padding:8px 12px;border:1px solid #ddd;text-align:center;"><?php echo esc_html($result['line']); ?></td>
+              <td style="padding:8px 12px;border:1px solid #ddd;text-align:center;">
+                <span style="background:<?php echo $result['type'] === 'queue_add' ? '#fff3cd' : '#d4edda'; ?>;padding:2px 8px;border-radius:3px;font-size:11px;">
+                  <?php echo esc_html($result['type'] === 'queue_add' ? 'queue_add()' : '[mailpn-sender]'); ?>
+                </span>
+              </td>
+              <td style="padding:8px 12px;border:1px solid #ddd;text-align:center;">
+                <?php if (!empty($result['template_id'])): ?>
+                  <a class="mailpn-btn mailpn-btn-mini mailpn-btn-transparent" href="<?php echo esc_url(admin_url('edit.php?post_type=mailpn_mail')); ?>">
+                    <?php esc_html_e('Go to templates', 'mailpn'); ?>
+                  </a>
+                <?php else: ?>
+                  <a class="mailpn-btn mailpn-btn-mini mailpn-btn-transparent mailpn-scanner-send-test-btn"
+                     data-plugin="<?php echo esc_attr($result['plugin']); ?>"
+                     data-file="<?php echo esc_attr($result['file']); ?>"
+                     data-line="<?php echo esc_attr($result['line']); ?>">
+                    <?php esc_html_e('Send Test', 'mailpn'); ?>
+                  </a>
+                  <span class="mailpn-scanner-test-result"></span>
+                <?php endif; ?>
+              </td>
+            </tr>
+            <tr style="<?php echo $i % 2 ? 'background:#fafafa;' : ''; ?>">
+              <td colspan="7" style="padding:4px 12px 8px;border:1px solid #ddd;border-top:none;">
+                <details>
+                  <summary style="cursor:pointer;font-size:12px;color:#666;"><?php esc_html_e('Show code context', 'mailpn'); ?></summary>
+                  <pre style="background:#f5f5f5;padding:8px;font-size:11px;overflow-x:auto;margin:4px 0 0;"><?php echo esc_html($result['context']); ?></pre>
+                </details>
+              </td>
+            </tr>
+          <?php endforeach; ?>
+        </tbody>
+      </table>
+    <?php endif; ?>
+    <?php
+    return ob_get_clean();
   }
 }

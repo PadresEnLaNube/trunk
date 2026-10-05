@@ -4,14 +4,14 @@ Donate link: https://padresenlanube.com/
 Tags: email, mailing, notifications, sender, mail address
 Requires at least: 3.0
 Tested up to: 7.0
-Stable tag: 1.0.90
+Stable tag: 1.0.100
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Effortlessly manage your email campaigns. Schedule, send, and track emails directly from your dashboard to engage your audience like never before.
 
 == Description ==
 
-Transform your WordPress site into a powerful email management hub with our intuitive plugin. Whether you're running newsletters, promotional campaigns, or customer outreach, this tool empowers you to Schedule Emails (plan campaigns in advance with an easy-to-use scheduler), Personalize Content (Create tailored messages with dynamic content fields), Track Performance (Monitor open rates, click-through rates, and engagement metrics in real time), Seamless Integration (Connect with popular email services or use your SMTP server), Automation Features (Set up automated responses and drip campaigns to save time and boost engagement), Email Design System (Customize typography, colors, buttons, and headers/footers with a live preview panel), Deliverability Analysis (SPF, DKIM, DMARC, and MX record verification with a 0-100 score), Queue Monitoring (Floating status button, global queue popup with estimated completion times, and consecutive errors auto-pause), WooCommerce Email Wrapping (Apply your branded template to all WooCommerce transactional emails), and Error Diagnostics (Detailed error logging, per-email retry, and admin notifications). Perfect for bloggers, small businesses, and marketers, this plugin combines simplicity with robust functionality to ensure your emails get delivered and make an impact. Start growing your audience today!
+Transform your WordPress site into a powerful email management hub with our intuitive plugin. Whether you're running newsletters, promotional campaigns, or customer outreach, this tool empowers you to Schedule Emails (plan campaigns in advance with an easy-to-use scheduler), Personalize Content (Create tailored messages with dynamic content fields), Track Performance (Monitor open rates, click-through rates, and engagement metrics in real time), Seamless Integration (Connect with popular email services or use your SMTP server), Automation Features (Set up automated responses and drip campaigns to save time and boost engagement), Email Design System (Customize typography, colors, buttons, and headers/footers with a live preview panel), Deliverability Analysis (SPF, DKIM, DMARC, and MX record verification with a 0-100 score), Queue Monitoring (Floating status button, global queue popup with estimated completion times, and consecutive errors auto-pause), WooCommerce Email Wrapping (Apply your branded template to all WooCommerce transactional emails), Error Diagnostics (Detailed error logging, per-email retry, and admin notifications), Plugin Email Scanner (Discover every email sent through the system across all active plugins with test send capability), View in Browser (Token-based REST endpoint for recipients to view emails in their browser), and Admin UI Customization (Color pickers and custom CSS for the plugin interface). Perfect for bloggers, small businesses, and marketers, this plugin combines simplicity with robust functionality to ensure your emails get delivered and make an impact. Start growing your audience today!
 
 = Core Features =
 
@@ -217,6 +217,12 @@ Transform your WordPress site into a powerful email management hub with our intu
   - Open tracking endpoints
   - Public shortcodes for notifications
 
+* **Plugin Email Scanner**: Scan all active plugins to discover every email sent through the mailpn system ([mailpn-sender] shortcodes and mailpn_queue_add() calls). Results show plugin name with icon, subject, content type, source file, line number, send method, and expandable code context. Includes a Send Test button to trigger a test email from each detected send point.
+
+* **View in Browser**: Every sent email includes a "View in browser" link in the footer. Each email gets a unique 32-character token stored in its record, and the link opens a public REST API endpoint (/mailpn/v1/view/{token}) that serves the stored HTML content and marks the email as opened.
+
+* **Admin UI Design Customization**: Customize the plugin's admin interface colors (main, background, border, alternative, blue, green variants) via color pickers in the System > Design section. Colors are injected as CSS custom properties into :root. Add custom CSS rules for front-end plugin elements via a dedicated textarea.
+
 * **Developer-Friendly**:
   - Well-structured codebase following WordPress coding standards
   - Extensible with filters and hooks
@@ -311,7 +317,7 @@ This section provides comprehensive documentation for developers who want to int
 === Plugin Structure ===
 
 * **Main File**: `mailpn.php`
-* **Version**: 1.0.90
+* **Version**: 1.0.100
 * **Constants**: `MAILPN_VERSION`, `MAILPN_DIR`, `MAILPN_URL`, `MAILPN_CPTS`
 * **Custom Post Types**: `mailpn_mail` (emails), `mailpn_rec` (records)
 
@@ -585,6 +591,23 @@ For developer support, visit the plugin's support forum or contact: info@padrese
 
 
 == Changelog ==
+
+= 1.0.100 =
+
+- Add "View in browser" link in email footer with a unique 32-character token per email, served via REST API endpoint (/mailpn/v1/view/{token}) that renders the stored HTML content and marks the email as opened
+- Store view token (mailpn_rec_view_token) in email records for all email types including new user notifications and WooCommerce wrapped emails
+- Add Plugin Email Scanner under Mechanics: scans all active plugins for [mailpn-sender] shortcode and mailpn_queue_add() calls, showing plugin name with icon, subject, content type, source file, line number, send type, and expandable code context
+- Add Send Test button in scanner results to trigger a test email from each detected send point, resolving subjects and content from source code context when possible
+- Add System section grouping show_banner, options_remove, CPT Slugs, Design, and User Roles subsections
+- Add Design subsection under System with 8 color pickers (main, background, border, alternative variants, blue, green) and a custom CSS textarea
+- Inject design color variables from plugin options into :root CSS custom properties via wp_add_inline_style
+- Inject custom CSS from settings via wp_add_inline_style
+- Add show_banner setting with close button on the settings page banner image, persisted via AJAX with confirmation dialog, loader overlay, and fade-out animation
+- Fix form builder option value retrieval: change loose comparison ($option != '') to strict ($option !== false) so empty-string values from unchecked checkboxes are preserved instead of reverting to the default
+- Fix popup background from transparent to white (#ffffff) for proper content visibility
+- Remove max-height: 100% from mobile popup content to prevent layout clipping
+- Rename MILLA_Popups references to MAILPN_Popups in front-end AJAX handler
+- Change user role management buttons from solid style to transparent style (mailpn-btn-transparent)
 
 = 1.0.90 =
 

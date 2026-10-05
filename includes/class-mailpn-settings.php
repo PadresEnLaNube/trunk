@@ -646,6 +646,21 @@ class MAILPN_Settings {
       'description' => __('Mail records older than this number of days will be permanently deleted. Minimum: 30 days.', 'mailpn'),
       'default' => '365',
     ];
+    $mailpn_options['mailpn_subsection_scanner_start'] = [
+      'section' => 'start',
+      'label' => __('Plugin Email Scanner', 'mailpn'),
+      'description' => __('Scan all active plugins for wp_mail() calls to identify which plugins send emails.', 'mailpn'),
+    ];
+
+      $mailpn_options['mailpn_email_scanner'] = [
+        'id' => 'mailpn_email_scanner',
+        'input' => 'email_scanner',
+      ];
+
+    $mailpn_options['mailpn_subsection_scanner_end'] = [
+      'section' => 'end',
+    ];
+
   $mailpn_options['mailpn_section_mechanics_end'] = [
       'section' => 'end',
     ];
@@ -856,19 +871,184 @@ class MAILPN_Settings {
       'section' => 'end',
     ];
 
-    $mailpn_options['mailpn_section_roles_start'] = [
+    // ── SYSTEM SECTION ────────────────────────────────────────
+    $mailpn_options['mailpn_section_system_start'] = [
       'section' => 'start',
-      'label' => __('User Role Management', 'mailpn'),
-      'description' => __('Manage which users have the Mailing Manager role. Users with this role can manage email campaigns and settings.', 'mailpn'),
+      'label' => __('System', 'mailpn'),
+      'description' => __('General plugin settings, slugs, and user roles.', 'mailpn'),
     ];
-      $mailpn_options['mailpn_role_manager_selector'] = [
-        'id' => 'mailpn_role_manager_selector',
-        'input' => 'user_role_selector',
-        'label' => __('Mailing Manager - PN Role', 'mailpn'),
-        'role' => 'mailpn_role_manager',
-        'role_label' => __('Mailing Manager - PN', 'mailpn'),
+
+      $mailpn_options['mailpn_show_banner'] = [
+        'id' => 'mailpn_show_banner',
+        'class' => 'mailpn-input mailpn-width-100-percent',
+        'input' => 'input',
+        'type' => 'checkbox',
+        'label' => __('Show settings banner image', 'mailpn'),
+        'description' => __('Show the banner image at the top of the settings page.', 'mailpn'),
+        'default' => 'on',
       ];
-    $mailpn_options['mailpn_section_roles_end'] = [
+
+      $mailpn_options['mailpn_options_remove'] = [
+        'id' => 'mailpn_options_remove',
+        'class' => 'mailpn-input mailpn-width-100-percent',
+        'input' => 'input',
+        'type' => 'checkbox',
+        'label' => __('Remove plugin options on deactivation', 'mailpn'),
+        'description' => __('If you activate this option the plugin will remove all options on deactivation. Please, be careful. This process cannot be undone.', 'mailpn'),
+      ];
+
+      // ── CPT Slugs subsection ──
+      $mailpn_options['mailpn_subsection_slugs_start'] = [
+        'section' => 'start',
+        'label' => __('CPT Slugs', 'mailpn'),
+        'description' => __('Configure the URL slugs for the custom post types registered by this plugin.', 'mailpn'),
+      ];
+
+      foreach (MAILPN_CPTS as $mailpn_cpt_key => $mailpn_cpt_value) {
+        $mailpn_options['mailpn_' . $mailpn_cpt_key . '_slug'] = [
+          'id' => 'mailpn_' . $mailpn_cpt_key . '_slug',
+          'class' => 'mailpn-input mailpn-width-100-percent',
+          'input' => 'input',
+          'type' => 'text',
+          'label' => sprintf(
+            /* translators: %s: Post type name */
+            __('%s slug', 'mailpn'),
+            $mailpn_cpt_value
+          ),
+          'placeholder' => $mailpn_cpt_key,
+          'description' => sprintf(
+            /* translators: %1$s: Post type name */
+            __('This option sets the slug of the %1$s pages.', 'mailpn'),
+            $mailpn_cpt_value
+          ) . '<br><code>' . esc_url(home_url('/' . $mailpn_cpt_key)) . '</code>',
+        ];
+      }
+
+      $mailpn_options['mailpn_subsection_slugs_end'] = [
+        'section' => 'end',
+      ];
+
+      // ── Design subsection ──
+      $mailpn_options['mailpn_subsection_system_design_start'] = [
+        'section' => 'start',
+        'label' => __('Design', 'mailpn'),
+        'description' => __('Configure the design of the plugin.', 'mailpn'),
+      ];
+
+        $mailpn_options['mailpn_color_main'] = [
+          'id' => 'mailpn_color_main',
+          'class' => 'mailpn-input mailpn-width-100-percent',
+          'input' => 'input',
+          'type' => 'color',
+          'label' => __('Main color', 'mailpn'),
+          'value' => '#86b3ac',
+          'description' => __('Maps to --mailpn-color-main', 'mailpn'),
+        ];
+
+        $mailpn_options['mailpn_bg_color_main'] = [
+          'id' => 'mailpn_bg_color_main',
+          'class' => 'mailpn-input mailpn-width-100-percent',
+          'input' => 'input',
+          'type' => 'color',
+          'label' => __('Main background color', 'mailpn'),
+          'value' => '#86b3ac',
+          'description' => __('Maps to --mailpn-bg-color-main', 'mailpn'),
+        ];
+
+        $mailpn_options['mailpn_border_color_main'] = [
+          'id' => 'mailpn_border_color_main',
+          'class' => 'mailpn-input mailpn-width-100-percent',
+          'input' => 'input',
+          'type' => 'color',
+          'label' => __('Main border color', 'mailpn'),
+          'value' => '#86b3ac',
+          'description' => __('Maps to --mailpn-border-color-main', 'mailpn'),
+        ];
+
+        $mailpn_options['mailpn_color_main_alt'] = [
+          'id' => 'mailpn_color_main_alt',
+          'class' => 'mailpn-input mailpn-width-100-percent',
+          'input' => 'input',
+          'type' => 'color',
+          'label' => __('Alternative color', 'mailpn'),
+          'value' => '#6a9a94',
+          'description' => __('Maps to --mailpn-color-main-alt', 'mailpn'),
+        ];
+
+        $mailpn_options['mailpn_bg_color_main_alt'] = [
+          'id' => 'mailpn_bg_color_main_alt',
+          'class' => 'mailpn-input mailpn-width-100-percent',
+          'input' => 'input',
+          'type' => 'color',
+          'label' => __('Alternative background color', 'mailpn'),
+          'value' => '#6a9a94',
+          'description' => __('Maps to --mailpn-bg-color-main-alt', 'mailpn'),
+        ];
+
+        $mailpn_options['mailpn_border_color_main_alt'] = [
+          'id' => 'mailpn_border_color_main_alt',
+          'class' => 'mailpn-input mailpn-width-100-percent',
+          'input' => 'input',
+          'type' => 'color',
+          'label' => __('Alternative border color', 'mailpn'),
+          'value' => '#6a9a94',
+          'description' => __('Maps to --mailpn-border-color-main-alt', 'mailpn'),
+        ];
+
+        $mailpn_options['mailpn_color_main_blue'] = [
+          'id' => 'mailpn_color_main_blue',
+          'class' => 'mailpn-input mailpn-width-100-percent',
+          'input' => 'input',
+          'type' => 'color',
+          'label' => __('Main blue color', 'mailpn'),
+          'value' => '#86b3ac',
+          'description' => __('Maps to --mailpn-color-main-blue', 'mailpn'),
+        ];
+
+        $mailpn_options['mailpn_color_main_green'] = [
+          'id' => 'mailpn_color_main_green',
+          'class' => 'mailpn-input mailpn-width-100-percent',
+          'input' => 'input',
+          'type' => 'color',
+          'label' => __('Main green color', 'mailpn'),
+          'value' => '#86b3ac',
+          'description' => __('Maps to --mailpn-color-main-green', 'mailpn'),
+        ];
+
+        $mailpn_options['mailpn_custom_css'] = [
+          'id' => 'mailpn_custom_css',
+          'class' => 'mailpn-input mailpn-width-100-percent',
+          'input' => 'input',
+          'type' => 'textarea',
+          'label' => __('Custom CSS', 'mailpn'),
+          'description' => __('Add custom CSS rules for the plugin front-end elements.', 'mailpn'),
+          'placeholder' => '.mailpn-element { color: #333; }',
+        ];
+
+      $mailpn_options['mailpn_subsection_system_design_end'] = [
+        'section' => 'end',
+      ];
+
+      // ── User Roles subsection ──
+      $mailpn_options['mailpn_subsection_roles_start'] = [
+        'section' => 'start',
+        'label' => __('User Roles', 'mailpn'),
+        'description' => __('Manage which users have the Mailing Manager role. Users with this role can manage email campaigns and settings.', 'mailpn'),
+      ];
+
+        $mailpn_options['mailpn_role_manager_selector'] = [
+          'id' => 'mailpn_role_manager_selector',
+          'input' => 'user_role_selector',
+          'label' => __('Mailing Manager - PN Role', 'mailpn'),
+          'role' => 'mailpn_role_manager',
+          'role_label' => __('Mailing Manager - PN', 'mailpn'),
+        ];
+
+      $mailpn_options['mailpn_subsection_roles_end'] = [
+        'section' => 'end',
+      ];
+
+    $mailpn_options['mailpn_section_system_end'] = [
       'section' => 'end',
     ];
 
@@ -928,7 +1108,14 @@ class MAILPN_Settings {
 	public function mailpn_options() {
 	  ?>
 	    <div class="mailpn-options mailpn-max-width-1000 mailpn-margin-auto mailpn-mt-50 mailpn-mb-50">
-        <img src="<?php echo esc_url(MAILPN_URL . 'assets/media/banner-1544x500.png'); ?>" alt="<?php esc_html_e('Plugin main Banner', 'mailpn'); ?>" title="<?php esc_html_e('Plugin main Banner', 'mailpn'); ?>" class="mailpn-width-100-percent mailpn-border-radius-20 mailpn-mb-30">
+        <?php if (get_option('mailpn_show_banner', 'on') === 'on'): ?>
+        <div class="mailpn-banner-wrapper">
+          <img src="<?php echo esc_url(MAILPN_URL . 'assets/media/banner-1544x500.png'); ?>" alt="<?php esc_html_e('Plugin main Banner', 'mailpn'); ?>" title="<?php esc_html_e('Plugin main Banner', 'mailpn'); ?>" class="mailpn-width-100-percent mailpn-border-radius-20 mailpn-mb-30">
+          <button type="button" id="mailpn-banner-hide-btn" class="mailpn-banner-hide-btn mailpn-tooltip" title="<?php esc_attr_e('Hide image', 'mailpn'); ?>">
+            <i class="material-icons-outlined">close</i>
+          </button>
+        </div>
+        <?php endif; ?>
 
         <div class="mailpn-display-table mailpn-width-100-percent">
           <div class="mailpn-display-inline-table mailpn-width-70-percent mailpn-tablet-display-block mailpn-tablet-width-100-percent">
@@ -961,7 +1148,10 @@ class MAILPN_Settings {
                   'mailpn_deliverability_checker',
                   'mailpn_header_analyzer',
                   'mailpn_external_tester',
-                  'mailpn_user_notifications_manager'
+                  'mailpn_user_notifications_manager',
+                  'mailpn_email_scanner',
+                  'mailpn_role_manager_selector',
+                  'mailpn_custom_css'
                 ]))) {
                   $format = 'full';
                 }
@@ -1115,6 +1305,7 @@ class MAILPN_Settings {
           'activateError'  => __('Error activating plugin.', 'mailpn'),
           'active'         => __('Active', 'mailpn'),
           'activate'       => __('Activate', 'mailpn'),
+          'confirmHideBanner' => __('Are you sure you want to hide the banner image? You can re-enable it in System settings.', 'mailpn'),
         ],
       ]);
 	  ?>

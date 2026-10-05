@@ -77,6 +77,36 @@ class MAILPN_Common
 		}
 
 		wp_enqueue_style($this->plugin_name, MAILPN_URL . 'assets/css/mailpn.css', [], $this->version, 'all');
+
+		// Inject dynamic color variables from options into :root
+		$colors_map = [
+			'--mailpn-color-main' => get_option('mailpn_color_main'),
+			'--mailpn-bg-color-main' => get_option('mailpn_bg_color_main'),
+			'--mailpn-border-color-main' => get_option('mailpn_border_color_main'),
+			'--mailpn-color-main-alt' => get_option('mailpn_color_main_alt'),
+			'--mailpn-bg-color-main-alt' => get_option('mailpn_bg_color_main_alt'),
+			'--mailpn-border-color-main-alt' => get_option('mailpn_border_color_main_alt'),
+			'--mailpn-color-main-blue' => get_option('mailpn_color_main_blue'),
+			'--mailpn-color-main-green' => get_option('mailpn_color_main_green'),
+		];
+
+		$vars = [];
+		foreach ($colors_map as $var => $val) {
+			if (!empty($val) && is_string($val)) {
+				$clean = preg_replace('/[^a-zA-Z0-9#%(),.\- ]/', '', $val);
+				$vars[] = esc_attr($var) . ':' . esc_attr($clean);
+			}
+		}
+		if (!empty($vars)) {
+			$inline_css = ':root{' . implode(';', $vars) . ';}';
+			wp_add_inline_style($this->plugin_name, $inline_css);
+		}
+
+		// Inject custom CSS from settings
+		$custom_css = get_option('mailpn_custom_css');
+		if (!empty($custom_css)) {
+			wp_add_inline_style($this->plugin_name, wp_strip_all_tags($custom_css));
+		}
 	}
 
 	/**

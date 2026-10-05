@@ -9,7 +9,7 @@
   display: none;
   max-height: 90vh;
   border-radius: 10px;
-  background: transparent;
+  background-color: #ffffff;
   overflow-y: auto;
 }
 
@@ -152,7 +152,6 @@
   }
 
   .mailpn-popup-content {
-    max-height: 100%;
     border-radius: 0;
     box-shadow: none;
     min-height: 100%;

@@ -68,7 +68,7 @@
             $('.userspn-profile-wrapper').prepend('<div class="userspn-alert userspn-alert-warning user-unlogged">' + mailpn_i18n.user_unlogged + '</div>');
           }
 
-          MILLA_Popups.open($('#userspn-profile-popup'));
+          MAILPN_Popups.open($('#userspn-profile-popup'));
           $('#userspn-login input#user_login').focus();
         }else if (response_json['error_key'] != '') {
           mailpn_get_main_message(mailpn_i18n.an_error_has_occurred);
@@ -81,16 +81,16 @@
         }
 
         if (response_json['popup_close']) {
-          MILLA_Popups.close();
+          MAILPN_Popups.close();
           $('.mailpn-menu-more-overlay').fadeOut('fast');
         }
 
         if (response_json['check'] == 'post_check') {
-          MILLA_Popups.close();
+          MAILPN_Popups.close();
           $('.mailpn-menu-more-overlay').fadeOut('fast');
           $('.mailpn-' + data.mailpn_form_post_type + '[data-mailpn-' + data.mailpn_form_post_type + '-id="' + data.mailpn_form_post_id + '"] .mailpn-check-wrapper i').text('mail_alt');
         }else if (response_json['check'] == 'post_uncheck') {
-          MILLA_Popups.close();
+          MAILPN_Popups.close();
           $('.mailpn-menu-more-overlay').fadeOut('fast');
           $('.mailpn-' + data.mailpn_form_post_type + '[data-mailpn-' + data.mailpn_form_post_type + '-id="' + data.mailpn_form_post_id + '"] .mailpn-check-wrapper i').text('radio_button_unchecked');
         }
@@ -100,6 +100,63 @@
 
       delete window['mailpn_window_vars'];
       return false;
+    });
+
+    $(document).on('click', '#mailpn-email-scanner-btn', function(e) {
+      e.preventDefault();
+
+      var btn = $(this);
+      var loader = btn.siblings('.mailpn-waiting');
+
+      btn.addClass('mailpn-link-disabled');
+      loader.removeClass('mailpn-display-none');
+
+      $.post(mailpn_ajax.ajax_url, {
+        action: 'mailpn_ajax',
+        mailpn_ajax_type: 'mailpn_scan_plugin_emails',
+        mailpn_ajax_nonce: mailpn_ajax.mailpn_ajax_nonce,
+      }, function(response) {
+        response = JSON.parse(response);
+
+        btn.removeClass('mailpn-link-disabled');
+        loader.addClass('mailpn-display-none');
+
+        if (response.error_key === '') {
+          $('#mailpn-scanner-results-container').html(response.html);
+          btn.html('<i class="material-icons-outlined mailpn-vertical-align-middle">search</i> ' + (mailpn_i18n.rescan || 'Re-scan'));
+        } else {
+          mailpn_get_main_message(response.error_content || mailpn_i18n.an_error_has_occurred);
+        }
+      });
+    });
+
+    $(document).on('click', '.mailpn-scanner-send-test-btn', function(e) {
+      e.preventDefault();
+
+      var btn = $(this);
+      var resultSpan = btn.siblings('.mailpn-scanner-test-result');
+
+      btn.addClass('mailpn-link-disabled');
+      resultSpan.html('<span class="mailpn-waiting"></span>');
+
+      $.post(mailpn_ajax.ajax_url, {
+        action: 'mailpn_ajax',
+        mailpn_ajax_type: 'mailpn_scan_send_test',
+        mailpn_ajax_nonce: mailpn_ajax.mailpn_ajax_nonce,
+        scanner_plugin: btn.data('plugin'),
+        scanner_file: btn.data('file'),
+        scanner_line: btn.data('line'),
+      }, function(response) {
+        response = JSON.parse(response);
+
+        btn.removeClass('mailpn-link-disabled');
+
+        if (response.error_key === '') {
+          resultSpan.html('<small class="mailpn-color-success">✓</small>');
+        } else {
+          resultSpan.html('<small class="mailpn-color-error" title="' + (response.error_content || '') + '">✗</small>');
+        }
+      });
     });
 
     $(document).on('click', '.mailpn-test-email-btn', function(e) {

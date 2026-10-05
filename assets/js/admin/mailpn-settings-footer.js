@@ -21,6 +21,53 @@
     if (form) form.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }));
   });
 
+  // Hide banner image
+  var bannerHideBtn = document.getElementById('mailpn-banner-hide-btn');
+  if (bannerHideBtn) {
+    bannerHideBtn.addEventListener('click', function () {
+      if (!confirm(mailpnSettingsFooter.i18n.confirmHideBanner)) return;
+
+      var wrapper = bannerHideBtn.closest('.mailpn-banner-wrapper');
+      if (!wrapper) return;
+
+      // Show loader overlay on top of the banner
+      var overlay = document.createElement('div');
+      overlay.className = 'mailpn-banner-loader-overlay';
+      overlay.innerHTML = '<div class="mailpn-waiting mailpn-display-block"><div class="mailpn-loader-circle-waiting"><div></div><div></div><div></div><div></div></div></div>';
+      wrapper.appendChild(overlay);
+      bannerHideBtn.style.display = 'none';
+
+      var fd = new FormData();
+      fd.append('action', 'mailpn_ajax');
+      fd.append('mailpn_ajax_type', 'mailpn_hide_banner');
+      fd.append('mailpn_ajax_nonce', mailpnSettingsFooter.nonce);
+
+      fetch(mailpnSettingsFooter.ajaxUrl, { method: 'POST', body: fd })
+        .then(function (r) { return r.json(); })
+        .then(function (res) {
+          if (!res.error_key) {
+            wrapper.style.transition = 'opacity 0.3s';
+            wrapper.style.opacity = '0';
+            setTimeout(function () { wrapper.remove(); }, 300);
+
+            // Uncheck the checkbox in System settings in real-time
+            var bannerCheckbox = document.getElementById('mailpn_show_banner');
+            if (bannerCheckbox) {
+              bannerCheckbox.checked = false;
+              bannerCheckbox.dispatchEvent(new Event('change', { bubbles: true }));
+            }
+          } else {
+            overlay.remove();
+            bannerHideBtn.style.display = '';
+          }
+        })
+        .catch(function () {
+          overlay.remove();
+          bannerHideBtn.style.display = '';
+        });
+    });
+  }
+
   exportBtn.addEventListener('click', function () {
     var fd = new FormData();
     fd.append('action', 'mailpn_ajax');
