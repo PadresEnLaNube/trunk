@@ -684,9 +684,11 @@ class MAILPN_Ajax {
 
           $role_label_text = isset($role_labels[$role]) ? $role_labels[$role] : $role;
           if ($role_action === 'assign') {
-            $message = sprintf(__('%d user(s) have been assigned the %s role.', 'mailpn'), $updated_count, $role_label_text);
+            /* translators: %1$d: number of users updated, %2$s: role name */
+            $message = sprintf(__('%1$d user(s) have been assigned the %2$s role.', 'mailpn'), $updated_count, $role_label_text);
           } else {
-            $message = sprintf(__('%d user(s) have been removed from the %s role.', 'mailpn'), $updated_count, $role_label_text);
+            /* translators: %1$d: number of users updated, %2$s: role name */
+            $message = sprintf(__('%1$d user(s) have been removed from the %2$s role.', 'mailpn'), $updated_count, $role_label_text);
           }
 
           echo wp_json_encode(['error_key' => '', 'error_content' => $message]);
@@ -1328,7 +1330,8 @@ class MAILPN_Ajax {
               'name' => 'DMARC Record',
               'status' => $has_dmarc ? 'passed' : 'warning',
               'message' => $has_dmarc ? __('DMARC policy configured', 'mailpn') : __('DMARC not configured. Recommended for better deliverability.', 'mailpn'),
-              'suggestion' => !$has_dmarc ? __('Add a TXT record at "_dmarc.' . $domain . '" with value: "v=DMARC1; p=none; rua=mailto:' . $from_email . '"', 'mailpn') : '',
+              /* translators: %1$s: email domain, %2$s: sender email address */
+              'suggestion' => !$has_dmarc ? sprintf(__('Add a TXT record at "_dmarc.%1$s" with value: "v=DMARC1; p=none; rua=mailto:%2$s"', 'mailpn'), $domain, $from_email) : '',
             ];
             if (!$has_dmarc) $score -= 10;
           }
@@ -1356,7 +1359,8 @@ class MAILPN_Ajax {
             $checks['smtp'] = [
               'name' => 'SMTP Configuration',
               'status' => 'passed',
-              'message' => sprintf(__('SMTP enabled (%s:%s with %s)', 'mailpn'), $smtp_host, $smtp_port, $smtp_secure),
+              /* translators: %1$s: SMTP host, %2$s: SMTP port, %3$s: encryption type */
+              'message' => sprintf(__('SMTP enabled (%1$s:%2$s with %3$s)', 'mailpn'), $smtp_host, $smtp_port, $smtp_secure),
               'suggestion' => '',
             ];
           } else {
@@ -1374,6 +1378,7 @@ class MAILPN_Ajax {
             $checks['from_email'] = [
               'name' => 'From Email',
               'status' => 'passed',
+              /* translators: %s: sender email address */
               'message' => sprintf(__('Configured: %s', 'mailpn'), $from_email),
               'suggestion' => '',
             ];
@@ -1461,6 +1466,7 @@ class MAILPN_Ajax {
             $analysis['spf'] = [
               'name' => 'SPF Validation',
               'status' => $spf_passed ? 'passed' : 'failed',
+              /* translators: %s: SPF validation result */
               'message' => sprintf(__('SPF Result: %s', 'mailpn'), $spf_result),
               'suggestion' => !$spf_passed ? __('SPF validation failed. Check your SPF records and ensure your sending server is authorized.', 'mailpn') : '',
             ];
@@ -1482,6 +1488,7 @@ class MAILPN_Ajax {
             $analysis['dkim'] = [
               'name' => 'DKIM Signature',
               'status' => $dkim_passed ? 'passed' : 'failed',
+              /* translators: %s: DKIM validation result */
               'message' => sprintf(__('DKIM Result: %s', 'mailpn'), $dkim_result),
               'suggestion' => !$dkim_passed ? __('DKIM signature verification failed. Ensure DKIM is properly configured on your email server.', 'mailpn') : '',
             ];
@@ -1503,6 +1510,7 @@ class MAILPN_Ajax {
             $analysis['dmarc'] = [
               'name' => 'DMARC Policy',
               'status' => $dmarc_passed ? 'passed' : 'failed',
+              /* translators: %s: DMARC validation result */
               'message' => sprintf(__('DMARC Result: %s', 'mailpn'), $dmarc_result),
               'suggestion' => !$dmarc_passed ? __('DMARC validation failed. Review your DMARC policy and alignment.', 'mailpn') : '',
             ];
@@ -1520,7 +1528,7 @@ class MAILPN_Ajax {
               $analysis['spam_flag'] = [
                 'name' => 'Spam Detection',
                 'status' => 'failed',
-                'message' => __($message, 'mailpn'),
+                'message' => $message,
                 'suggestion' => __('Your email triggered spam filters. Review content for spam keywords, ensure proper authentication, and check blacklists.', 'mailpn'),
               ];
               $score -= 30;
@@ -1534,6 +1542,7 @@ class MAILPN_Ajax {
             $analysis['return_path'] = [
               'name' => 'Return-Path',
               'status' => 'passed',
+              /* translators: %s: return-path email address */
               'message' => sprintf(__('Return-Path configured: %s', 'mailpn'), $return_path),
               'suggestion' => '',
             ];
@@ -1622,10 +1631,12 @@ class MAILPN_Ajax {
             $from_name = get_bloginfo('name');
           }
 
+          /* translators: %s: site name */
           $subject = sprintf(__('Deliverability Test from %s', 'mailpn'), get_bloginfo('name'));
 
           $message = '<html><head><meta charset="UTF-8"></head><body>';
           $message .= '<h2>' . __('Email Deliverability Test', 'mailpn') . '</h2>';
+          /* translators: %s: site name wrapped in bold tags */
           $message .= '<p>' . sprintf(__('This is a test email sent from %s to verify email deliverability.', 'mailpn'), '<strong>' . get_bloginfo('name') . '</strong>') . '</p>';
           $message .= '<hr>';
           $message .= '<h3>' . __('Email Configuration:', 'mailpn') . '</h3>';
@@ -1659,6 +1670,7 @@ class MAILPN_Ajax {
           if ($sent) {
             echo wp_json_encode([
               'error_key' => '',
+              /* translators: %s: recipient email address */
               'message' => sprintf(__('Test email sent successfully to %s. Check Mail-Tester for results.', 'mailpn'), $to_email),
             ]);
           } else {
@@ -2061,7 +2073,8 @@ class MAILPN_Ajax {
           // 3. Extract subject
           $subject = self::mailpn_extract_subject($context, 'mailpn_sender');
           if (strpos($subject, '$') === 0 || strpos($subject, '(') === 0) {
-            $subject = sprintf(esc_html__('Scanner Test: %s (line %d)', 'mailpn'), basename($scanner_file), $scanner_line);
+            /* translators: %1$s: source file name, %2$d: line number */
+            $subject = sprintf(esc_html__('Scanner Test: %1$s (line %2$d)', 'mailpn'), basename($scanner_file), $scanner_line);
           }
           // Try to resolve get_the_title() or get_option() in subject
           if (preg_match('/mailpn_subject\s*=\s*["\']?\s*\.\s*get_the_title\s*\(\s*\$(\w+)/', $context, $ms)) {
@@ -2094,6 +2107,7 @@ class MAILPN_Ajax {
             // Pattern: get_post_meta($var, 'meta_key', true) as content
             elseif (preg_match('/\]\s*[\'"]?\s*\.\s*get_post_meta\s*\([^,]+,\s*[\'"]([^\'"]+)[\'"]\s*,\s*true\s*\)\s*\.\s*[\'"]?\s*\[\/mailpn-sender\]/', $context, $cm)) {
               // Can't resolve without the post ID, provide descriptive content
+              /* translators: %s: post meta key name */
               $inline_content = '<p>' . sprintf(esc_html__('This email content is loaded dynamically from post meta: %s', 'mailpn'), '<code>' . esc_html($cm[1]) . '</code>') . '</p>';
             }
             // Pattern: literal HTML concatenated between tags (e.g., '] . __('text') . '<br>' . ... . '[/mailpn-sender]')
@@ -2131,7 +2145,8 @@ class MAILPN_Ajax {
               ob_start();
               ?>
                 <h2><?php esc_html_e('Email Scanner - Test Email', 'mailpn'); ?></h2>
-                <p><?php echo esc_html(sprintf(__('This is a test of the email found in %s at line %d.', 'mailpn'), basename($scanner_file), $scanner_line)); ?></p>
+                <?php /* translators: %1$s: source file name, %2$d: line number */ ?>
+                <p><?php echo esc_html(sprintf(__('This is a test of the email found in %1$s at line %2$d.', 'mailpn'), basename($scanner_file), $scanner_line)); ?></p>
                 <p><?php esc_html_e('The original email content is generated dynamically and could not be fully reconstructed for this test.', 'mailpn'); ?></p>
               <?php
               $inline_content = ob_get_clean();
@@ -2363,7 +2378,8 @@ class MAILPN_Ajax {
     error_log('[MAILPN Email Error] ' . $context . ': ' . $error_message);
 
     // Log to custom mailpn log file
-    $log_file = WP_CONTENT_DIR . '/mailpn-email-errors.log';
+    $upload_dir = wp_upload_dir();
+    $log_file = $upload_dir['basedir'] . '/mailpn-email-errors.log';
     $log_message = sprintf(
       "[%s] %s: %s\nDetails: %s\n\n",
       $log_entry['timestamp'],
@@ -2522,6 +2538,7 @@ class MAILPN_Ajax {
     if (preg_match('/\[\/mailpn-sender\]/', $context)) {
       // Has closing tag, so there's inner content
       if (preg_match('/mailpn-sender[^\]]*\]\s*[\'"]?\s*\.\s*\$(\w+)\s*\.\s*[\'"]?\s*\[\/mailpn-sender\]/', $context, $m)) {
+        /* translators: %s: PHP variable name */
         return sprintf(__('Dynamic content ($%s)', 'mailpn'), $m[1]);
       }
       return __('Inline HTML content', 'mailpn');
@@ -2534,12 +2551,14 @@ class MAILPN_Ajax {
     ob_start();
     ?>
     <?php if (!empty($last_scan)): ?>
+      <?php /* translators: %s: date and time of the last scan */ ?>
       <p class="mailpn-color-gray"><small><?php echo esc_html(sprintf(__('Last scan: %s', 'mailpn'), $last_scan)); ?></small></p>
     <?php endif; ?>
 
     <?php if (empty($results)): ?>
       <p class="mailpn-color-gray"><?php esc_html_e('No email sends found through the mailpn system.', 'mailpn'); ?></p>
     <?php else: ?>
+      <?php /* translators: %d: number of email sends found */ ?>
       <p class="mailpn-mb-10"><strong><?php echo esc_html(sprintf(__('Found %d email send(s) through mailpn', 'mailpn'), count($results))); ?></strong></p>
       <table class="mailpn-scanner-table" style="width:100%;border-collapse:collapse;font-size:13px;">
         <thead>

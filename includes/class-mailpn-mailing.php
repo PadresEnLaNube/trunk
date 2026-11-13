@@ -430,7 +430,8 @@ class MAILPN_Mailing {
       ];
 
       // Log to custom error file for debugging
-      $log_file = WP_CONTENT_DIR . '/mailpn-email-errors.log';
+      $upload_dir = wp_upload_dir();
+      $log_file = $upload_dir['basedir'] . '/mailpn-email-errors.log';
       $log_message = sprintf(
         "[%s] Email Send Failed\nRecipient: %s\nType: %s\nSubject: %s\nError: %s\n\n",
         current_time('mysql'),
@@ -657,12 +658,11 @@ class MAILPN_Mailing {
 
     // WordPress button styles - compatible with most email clients
     $button_styles = 'display:inline-block;padding:12px 24px;margin:10px 5px;background-color:' . esc_attr($button_bg) . ';color:' . esc_attr($button_text) . ' !important;text-decoration:none;border-radius:' . esc_attr($button_radius) . 'px;font-weight:600;font-size:16px;line-height:1.5;text-align:center;border:none;';
-    $button_wrapper_styles = 'text-align:center;margin:20px 0;';
 
     // Process wp-block-button (Gutenberg button block)
     $content = preg_replace_callback(
       '/<div[^>]*class="[^"]*wp-block-button[^"]*"[^>]*>(.*?)<\/div>/is',
-      function($matches) use ($button_styles, $button_wrapper_styles) {
+      function($matches) use ($button_styles) {
         $inner = $matches[1];
         // Extract the link
         if (preg_match('/<a([^>]*)>(.*?)<\/a>/is', $inner, $link_matches)) {
@@ -702,7 +702,7 @@ class MAILPN_Mailing {
             $final_styles = preg_replace('/(?<![a-z-])color:[^;]+;/', $custom_color, $final_styles);
           }
 
-          return '<div style="' . $button_wrapper_styles . '"><a href="' . esc_url($href) . '" style="' . $final_styles . '">' . $link_text . '</a></div>';
+          return '<table width="100%" border="0" cellspacing="0" cellpadding="0" style="margin:20px 0;"><tr><td align="center" style="text-align:center;"><a href="' . esc_url($href) . '" style="' . $final_styles . '">' . $link_text . '</a></td></tr></table>';
         }
         return $matches[0];
       },
@@ -791,7 +791,7 @@ class MAILPN_Mailing {
           <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
           <title><?php echo esc_html($mailpn_subject); ?></title>
           <style type="text/css">
-            <?php echo $mailpn_template_css; ?>
+            <?php echo wp_strip_all_tags($mailpn_template_css); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- CSS output inside style tag ?>
           </style>
         </head>
 
@@ -1025,7 +1025,7 @@ class MAILPN_Mailing {
 
     header('Content-Type: text/html; charset=UTF-8');
     header('Cache-Control: no-cache, no-store, must-revalidate');
-    echo $html;
+    echo $html; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Full HTML email template
     exit;
   }
 
@@ -1321,8 +1321,9 @@ class MAILPN_Mailing {
                     <i class="material-icons-outlined">warning</i>
                     <?php
                       printf(
+                        /* translators: %d: number of errors that occurred */
                         esc_html(_n('%d error occurred during sending.', '%d errors occurred during sending.', $total_errors, 'mailpn')),
-                        $total_errors
+                        intval($total_errors)
                       );
                     ?>
                   </p>
@@ -1408,15 +1409,18 @@ class MAILPN_Mailing {
                     $hours = floor($minutes_needed / 60);
                     $mins = $minutes_needed % 60;
                     if ($hours > 0) {
+                      /* translators: %s: number of hours */
                       $time_remaining = sprintf(_n('%s hour', '%s hours', $hours, 'mailpn'), $hours);
                       if ($mins > 0) {
+                        /* translators: %s: number of minutes */
                         $time_remaining .= ' ' . sprintf(_n('%s minute', '%s minutes', $mins, 'mailpn'), $mins);
                       }
                     } else {
+                      /* translators: %s: number of minutes */
                       $time_remaining = sprintf(_n('%s minute', '%s minutes', $mins, 'mailpn'), $mins);
                     }
                   ?>
-                  <span class="mailpn-status-stat mailpn-status-eta"><i class="material-icons-outlined">schedule</i> <?php printf(esc_html__('Estimated completion: %s (%s)', 'mailpn'), '<strong>' . esc_html($completion_date) . '</strong>', esc_html($time_remaining)); ?></span>
+                  <span class="mailpn-status-stat mailpn-status-eta"><i class="material-icons-outlined">schedule</i> <?php /* translators: %1$s: estimated completion date, %2$s: time remaining */ printf(esc_html__('Estimated completion: %1$s (%2$s)', 'mailpn'), '<strong>' . esc_html($completion_date) . '</strong>', esc_html($time_remaining)); ?></span>
                 <?php endif; ?>
                 <?php if ($mailpn_type === 'email_periodic'): ?>
                   <?php
@@ -1451,10 +1455,12 @@ class MAILPN_Mailing {
                 </div>
                 <div class="mailpn-status-paused-body">
                   <?php if ($paused_by_errors): ?>
-                    <p><?php printf(
-                      esc_html__('Sending stopped automatically due to %d consecutive errors (limit: %d).', 'mailpn'),
-                      $consecutive_errors,
-                      $consecutive_limit
+                    <p><?php
+                      printf(
+                      /* translators: %1$d: number of consecutive errors, %2$d: maximum error limit */
+                      esc_html__('Sending stopped automatically due to %1$d consecutive errors (limit: %2$d).', 'mailpn'),
+                      intval($consecutive_errors),
+                      intval($consecutive_limit)
                     ); ?></p>
                     <p><?php esc_html_e('This usually indicates a server capacity issue or SMTP configuration problem.', 'mailpn'); ?></p>
                   <?php else: ?>
@@ -1652,7 +1658,7 @@ class MAILPN_Mailing {
               <div class="mailpn-status-body mailpn-section-body">
                 <h4 class="mailpn-section-header-mini">
                   <i class="material-icons-outlined mailpn-icon-size-18">schedule_send</i>
-                  <?php echo esc_html(sprintf(__('Scheduled sends (%d)', 'mailpn'), count($pending_for_tpl))); ?>
+                  <?php /* translators: %d: number of scheduled sends */ echo esc_html(sprintf(__('Scheduled sends (%d)', 'mailpn'), count($pending_for_tpl))); ?>
                 </h4>
                 <table class="mailpn-emails-table mailpn-emails-table-compact">
                   <thead>
@@ -1670,10 +1676,13 @@ class MAILPN_Mailing {
                       if ($sched_diff <= 0) {
                         $sched_remaining = __('Imminent', 'mailpn');
                       } elseif ($sched_diff < HOUR_IN_SECONDS) {
+                        /* translators: %d: number of minutes remaining */
                         $sched_remaining = sprintf(__('%d min', 'mailpn'), max(1, intval($sched_diff / 60)));
                       } elseif ($sched_diff < DAY_IN_SECONDS) {
+                        /* translators: %d: number of hours remaining */
                         $sched_remaining = sprintf(__('%d hours', 'mailpn'), intval($sched_diff / HOUR_IN_SECONDS));
                       } else {
+                        /* translators: %d: number of days remaining */
                         $sched_remaining = sprintf(__('%d days', 'mailpn'), intval($sched_diff / DAY_IN_SECONDS));
                       }
                     ?>
@@ -1684,6 +1693,7 @@ class MAILPN_Mailing {
                           <?php echo esc_html($sched_user->display_name); ?>
                           <span class="mailpn-user-email-small">(<?php echo esc_html($sched_user->user_email); ?>)</span>
                         <?php else: ?>
+                          <?php /* translators: %d: user ID of the deleted user */ ?>
                           <span class="mailpn-user-email-small"><?php echo esc_html(sprintf(__('User #%d (deleted)', 'mailpn'), $sched_entry['user_id'])); ?></span>
                         <?php endif; ?>
                       </td>
@@ -1698,7 +1708,7 @@ class MAILPN_Mailing {
                     <?php if (count($pending_for_tpl) > 10): ?>
                     <tr>
                       <td colspan="3" class="mailpn-table-cell-empty">
-                        <?php echo esc_html(sprintf(__('... and %d more', 'mailpn'), count($pending_for_tpl) - 10)); ?>
+                        <?php /* translators: %d: number of additional scheduled sends not shown */ echo esc_html(sprintf(__('... and %d more', 'mailpn'), count($pending_for_tpl) - 10)); ?>
                       </td>
                     </tr>
                     <?php endif; ?>
@@ -1727,7 +1737,7 @@ class MAILPN_Mailing {
               <div class="mailpn-status-body mailpn-mt-12">
                 <h4 class="mailpn-section-header-mini">
                   <i class="material-icons-outlined mailpn-font-size-18">pending</i>
-                  <?php echo esc_html(sprintf(__('Pending registrations (%d)', 'mailpn'), count($unprocessed_regs))); ?>
+                  <?php /* translators: %d: number of pending registrations */ echo esc_html(sprintf(__('Pending registrations (%d)', 'mailpn'), count($unprocessed_regs))); ?>
                 </h4>
                 <table class="mailpn-emails-table mailpn-emails-table-compact">
                   <tbody>
@@ -1748,7 +1758,7 @@ class MAILPN_Mailing {
                     <?php if (count($unprocessed_regs) > 10): ?>
                     <tr>
                       <td colspan="2" class="mailpn-table-cell-empty">
-                        <?php echo esc_html(sprintf(__('... and %d more', 'mailpn'), count($unprocessed_regs) - 10)); ?>
+                        <?php /* translators: %d: number of additional pending registrations not shown */ echo esc_html(sprintf(__('... and %d more', 'mailpn'), count($unprocessed_regs) - 10)); ?>
                       </td>
                     </tr>
                     <?php endif; ?>
@@ -1971,7 +1981,7 @@ class MAILPN_Mailing {
 
     // Check if we need to reset the daily counter
     $last_reset_date = get_option('mailpn_mails_sent_today_last_reset');
-    $current_date = date('Y-m-d');
+    $current_date = gmdate('Y-m-d');
     if ($last_reset_date !== $current_date) {
       delete_option('mailpn_mails_sent_today');
       update_option('mailpn_mails_sent_today_last_reset', $current_date);
@@ -1987,7 +1997,19 @@ class MAILPN_Mailing {
 
     if (!empty($mailpn_queue)) {
       if (empty($mailpn_queue_paused)) {
+        // Prioritize non-timed emails: process immediate emails first, timed emails after
+        $immediate_queue = [];
+        $timed_queue = [];
         foreach ($mailpn_queue as $mail_id => $mail_users) {
+          if (get_post_meta($mail_id, 'mailpn_time', true) === 'on') {
+            $timed_queue[$mail_id] = $mail_users;
+          } else {
+            $immediate_queue[$mail_id] = $mail_users;
+          }
+        }
+        $sorted_queue = $immediate_queue + $timed_queue;
+
+        foreach ($sorted_queue as $mail_id => $mail_users) {
           if (!empty($mail_users)) {
             // Time window check: skip this template if outside its time window
             if (get_post_meta($mail_id, 'mailpn_time', true) === 'on') {
@@ -2055,10 +2077,21 @@ class MAILPN_Mailing {
                   // Send email to admin
                   $admin_email = get_option('admin_email');
                   $site_name = get_bloginfo('name');
+                  /* translators: %s: site name */
                   $subject = sprintf(__('[%s] Email sending stopped due to consecutive errors', 'mailpn'), $site_name);
 
                   $message = sprintf(
-                    __("The email sending process has been automatically paused due to %d consecutive errors.\n\nThis usually indicates a server capacity issue or SMTP configuration problem.\n\nPlease check your email server settings and use the 'Resend errors' button to resume sending when the issue is resolved.\n\nTemplate ID: %s\nTemplate: %s\n\nSite: %s", 'mailpn'),
+                    /* translators: %1$d: number of consecutive errors, %2$s: template ID, %3$s: template name, %4$s: site URL */
+                    __( 'The email sending process has been automatically paused due to %1$d consecutive errors.
+
+This usually indicates a server capacity issue or SMTP configuration problem.
+
+Please check your email server settings and use the Resend errors button to resume sending when the issue is resolved.
+
+Template ID: %2$s
+Template: %3$s
+
+Site: %4$s', 'mailpn' ),
                     $consecutive_errors_count,
                     $mail_id,
                     get_the_title($mail_id),

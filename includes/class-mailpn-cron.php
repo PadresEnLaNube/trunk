@@ -98,7 +98,7 @@ class MAILPN_Cron {
    */
   public function mailpn_reset_daily_counter() {
     $last_reset_date = get_option('mailpn_mails_sent_today_last_reset');
-    $current_date = date('Y-m-d');
+    $current_date = gmdate('Y-m-d');
 
     // Only reset if we haven't reset today yet
     if ($last_reset_date !== $current_date) {
@@ -677,7 +677,7 @@ class MAILPN_Cron {
       $days = 30;
     }
 
-    $cutoff_date = date('Y-m-d H:i:s', strtotime("-{$days} days"));
+    $cutoff_date = gmdate('Y-m-d H:i:s', strtotime("-{$days} days"));
 
     $old_records = get_posts([
       'post_type'      => 'mailpn_rec',

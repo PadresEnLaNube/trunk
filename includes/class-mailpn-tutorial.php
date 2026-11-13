@@ -255,7 +255,8 @@ class MAILPN_Tutorial
     ?>
     <div class="mailpn-tutorial-progress">
       <span class="mailpn-tutorial-progress-text">
-        <?php echo esc_html(sprintf(__('Step %d of %d', 'mailpn'), $current, $total)); ?>
+        <?php /* translators: %1$d: Current step number, %2$d: Total number of steps */ ?>
+        <?php echo esc_html(sprintf(__('Step %1$d of %2$d', 'mailpn'), $current, $total)); ?>
       </span>
       <div class="mailpn-tutorial-progress-bar">
         <div class="mailpn-tutorial-progress-fill" style="width: <?php echo esc_attr($percentage); ?>%;"></div>

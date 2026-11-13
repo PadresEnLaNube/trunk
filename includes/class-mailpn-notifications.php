@@ -115,13 +115,13 @@ class MAILPN_Notifications {
     $link_text = __('Go to MailPN templates', 'mailpn');
     if (is_admin()) {
       $notice = '<div class="notice notice-warning is-dismissible mailpn-admin-notice">'
-        . '<img src="https://padresenlanube.com/wp-content/plugins/mailpn/assets/media/mailpn-menu-icon.svg" alt="MailPN logo">'
+        . '<img src="' . esc_url( MAILPN_URL . 'assets/media/mailpn-menu-icon.svg' ) . '" alt="MailPN logo">'
         . '<p>' . esc_html($message) . ' <a href="' . esc_url($settings_url) . '">' . esc_html($link_text) . '</a></p>'
         . '</div>';
-      echo $notice;
+      echo wp_kses_post($notice);
     } else {
       echo '<div class="mailpn-admin-notice-front">'
-        . '<img src="https://padresenlanube.com/wp-content/plugins/mailpn/assets/media/mailpn-menu-icon.svg" alt="MailPN logo">'
+        . '<img src="' . esc_url( MAILPN_URL . 'assets/media/mailpn-menu-icon.svg' ) . '" alt="MailPN logo">'
         . '<p>' . esc_html($message) . ' <a href="' . esc_url($settings_url) . '">' . esc_html($link_text) . '</a></p>'
         . '</div>';
     }

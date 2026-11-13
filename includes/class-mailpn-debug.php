@@ -75,7 +75,7 @@ class MAILPN_Debug {
                 'user_id' => $user_id,
                 'user_email' => $user ? $user->user_email : 'User not found',
                 'cart_timestamp' => $cart_timestamp,
-                'cart_timestamp_human' => $cart_timestamp ? date('Y-m-d H:i:s', $cart_timestamp) : 'Not set',
+                'cart_timestamp_human' => $cart_timestamp ? gmdate('Y-m-d H:i:s', $cart_timestamp) : 'Not set',
                 'time_since_cart' => $cart_timestamp ? (time() - $cart_timestamp) : 'N/A',
                 'cart_items_count' => is_array($cart_items) ? count($cart_items) : 0,
                 'cart_items' => $cart_items
@@ -85,7 +85,7 @@ class MAILPN_Debug {
         // Check cron schedule
         $debug_info['cron_schedule'] = [
             'ten_minutes_scheduled' => wp_next_scheduled('mailpn_cron_ten_minutes'),
-            'ten_minutes_next_run' => wp_next_scheduled('mailpn_cron_ten_minutes') ? date('Y-m-d H:i:s', wp_next_scheduled('mailpn_cron_ten_minutes')) : 'Not scheduled',
+            'ten_minutes_next_run' => wp_next_scheduled('mailpn_cron_ten_minutes') ? gmdate('Y-m-d H:i:s', wp_next_scheduled('mailpn_cron_ten_minutes')) : 'Not scheduled',
             'cron_disabled' => defined('DISABLE_WP_CRON') && DISABLE_WP_CRON
         ];
         
@@ -168,7 +168,7 @@ class MAILPN_Debug {
                 'user_id' => $user_id,
                 'user_email' => $user ? $user->user_email : 'User not found',
                 'purchase_timestamp' => $purchase_timestamp,
-                'purchase_timestamp_human' => $purchase_timestamp ? date('Y-m-d H:i:s', $purchase_timestamp) : 'Not set',
+                'purchase_timestamp_human' => $purchase_timestamp ? gmdate('Y-m-d H:i:s', $purchase_timestamp) : 'Not set',
                 'time_since_purchase' => $purchase_timestamp ? (time() - $purchase_timestamp) : 'N/A',
                 'order_id' => $order_id,
                 'order_exists' => $order ? true : false,
@@ -333,7 +333,8 @@ class MAILPN_Debug {
         error_log($log_message);
         
         // Also save to a custom debug file
-        $debug_file = WP_CONTENT_DIR . '/mailpn-debug.log';
+        $upload_dir = wp_upload_dir();
+        $debug_file = $upload_dir['basedir'] . '/mailpn-debug.log';
         $timestamp = current_time('Y-m-d H:i:s');
         $log_entry = "[{$timestamp}] {$log_message}\n";
         
@@ -347,7 +348,8 @@ class MAILPN_Debug {
      * @since    1.0.0
      */
     public static function get_debug_log() {
-        $debug_file = WP_CONTENT_DIR . '/mailpn-debug.log';
+        $upload_dir = wp_upload_dir();
+        $debug_file = $upload_dir['basedir'] . '/mailpn-debug.log';
         
         if (!file_exists($debug_file)) {
             return 'Debug log file does not exist.';
@@ -368,10 +370,11 @@ class MAILPN_Debug {
      * @since    1.0.0
      */
     public static function clear_debug_log() {
-        $debug_file = WP_CONTENT_DIR . '/mailpn-debug.log';
+        $upload_dir = wp_upload_dir();
+        $debug_file = $upload_dir['basedir'] . '/mailpn-debug.log';
 
         if (file_exists($debug_file)) {
-            unlink($debug_file);
+            wp_delete_file($debug_file);
         }
     }
 
@@ -383,7 +386,8 @@ class MAILPN_Debug {
      * @since    1.0.55
      */
     public static function get_email_error_log($lines = 100) {
-        $error_file = WP_CONTENT_DIR . '/mailpn-email-errors.log';
+        $upload_dir = wp_upload_dir();
+        $error_file = $upload_dir['basedir'] . '/mailpn-email-errors.log';
 
         if (!file_exists($error_file)) {
             return 'Email error log file does not exist yet. No errors have been logged.';
@@ -423,10 +427,11 @@ class MAILPN_Debug {
      * @since    1.0.55
      */
     public static function clear_email_error_log() {
-        $error_file = WP_CONTENT_DIR . '/mailpn-email-errors.log';
+        $upload_dir = wp_upload_dir();
+        $error_file = $upload_dir['basedir'] . '/mailpn-email-errors.log';
 
         if (file_exists($error_file)) {
-            unlink($error_file);
+            wp_delete_file($error_file);
         }
     }
 
@@ -437,7 +442,8 @@ class MAILPN_Debug {
      * @since    1.0.55
      */
     public static function get_email_error_stats() {
-        $error_file = WP_CONTENT_DIR . '/mailpn-email-errors.log';
+        $upload_dir = wp_upload_dir();
+        $error_file = $upload_dir['basedir'] . '/mailpn-email-errors.log';
 
         if (!file_exists($error_file)) {
             return [

@@ -70,7 +70,7 @@ class MAILPN_Dashboard {
 	   ────────────────────────────────── */
 
 	public function get_recent_sent_emails_count() {
-		$one_week_ago = date('Y-m-d H:i:s', strtotime('-7 days'));
+		$one_week_ago = gmdate('Y-m-d H:i:s', strtotime('-7 days'));
 		$args = array(
 			'post_type'      => 'mailpn_rec',
 			'post_status'    => 'publish',
@@ -88,7 +88,7 @@ class MAILPN_Dashboard {
 	}
 
 	public function get_recent_sent_emails_details() {
-		$one_week_ago = date('Y-m-d H:i:s', strtotime('-7 days'));
+		$one_week_ago = gmdate('Y-m-d H:i:s', strtotime('-7 days'));
 		$args = array(
 			'post_type'      => 'mailpn_rec',
 			'post_status'    => 'publish',
@@ -147,8 +147,8 @@ class MAILPN_Dashboard {
 				'user_email'     => $user ? $user->user_email : __('Unknown User', 'mailpn'),
 				'user_name'      => $user ? $user->display_name : __('Unknown User', 'mailpn'),
 				'mail_subject'   => $mail_post ? $mail_post->post_title : __('Unknown Email', 'mailpn'),
-				'scheduled_date' => date('Y-m-d H:i:s', $scheduled_email['scheduled_time']),
-				'created_date'   => date('Y-m-d H:i:s', $scheduled_email['created_time']),
+				'scheduled_date' => gmdate('Y-m-d H:i:s', $scheduled_email['scheduled_time']),
+				'created_date'   => gmdate('Y-m-d H:i:s', $scheduled_email['created_time']),
 			);
 		}
 
@@ -292,10 +292,17 @@ class MAILPN_Dashboard {
 				break;
 		}
 
+		// Validate $group_format against an allow-list to prevent SQL injection.
+		$allowed_formats = array( '%Y-%m-%d', '%Y-%m', '%Y' );
+		if ( ! in_array( $group_format, $allowed_formats, true ) ) {
+			$group_format = '%Y-%m-%d';
+		}
+
 		$since = self::get_date_threshold($period);
 
 		// Sent
 		$where_since = $period === 'all' ? '' : $wpdb->prepare("AND post_date >= %s", $since);
+		// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- $group_format is validated against an allow-list above.
 		$sent_rows = $wpdb->get_results(
 			"SELECT DATE_FORMAT(post_date, '{$group_format}') AS period_key, COUNT(*) AS cnt
 			FROM {$wpdb->posts}
@@ -307,6 +314,7 @@ class MAILPN_Dashboard {
 		foreach ($sent_rows as $r) { $sent_map[$r['period_key']] = (int) $r['cnt']; }
 
 		// Opened
+		// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- $group_format is validated against an allow-list above.
 		$opened_rows = $wpdb->get_results(
 			"SELECT DATE_FORMAT(p.post_date, '{$group_format}') AS period_key, COUNT(DISTINCT pm.post_id) AS cnt
 			FROM {$wpdb->postmeta} pm
@@ -324,6 +332,7 @@ class MAILPN_Dashboard {
 		$clicked_map  = [];
 		if ($wpdb->get_var("SHOW TABLES LIKE '{$table_clicks}'") === $table_clicks) {
 			$click_where = $period === 'all' ? '' : $wpdb->prepare("WHERE clicked_at >= %s", $since);
+			// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- $group_format is validated against an allow-list above.
 			$click_rows = $wpdb->get_results(
 				"SELECT DATE_FORMAT(clicked_at, '{$group_format}') AS period_key, COUNT(*) AS cnt
 				FROM {$table_clicks} {$click_where}
@@ -562,14 +571,17 @@ class MAILPN_Dashboard {
 			],
 			'popups'    => [
 				'sent'    => [
+					/* translators: %s: time period label (e.g. "7 days", "30 days") */
 					'title' => sprintf(__('Emails sent (%s)', 'mailpn'), $period_labels[$period]),
 					'html'  => $sent['html'],
 				],
 				'opened'  => [
+					/* translators: %s: time period label (e.g. "7 days", "30 days") */
 					'title' => sprintf(__('Emails opened (%s)', 'mailpn'), $period_labels[$period]),
 					'html'  => $opened['html'],
 				],
 				'clicked' => [
+					/* translators: %s: time period label (e.g. "7 days", "30 days") */
 					'title' => sprintf(__('Clicks (%s)', 'mailpn'), $period_labels[$period]),
 					'html'  => $clicked['html'],
 				],
@@ -605,13 +617,18 @@ class MAILPN_Dashboard {
 		$charts     = self::get_charts_data($period);
 
 		$popup_titles = [
+			/* translators: %s: time period label (e.g. "7 days", "30 days") */
 			'sent'    => sprintf(__('Emails sent (%s)', 'mailpn'), $period_label),
+			/* translators: %s: time period label (e.g. "7 days", "30 days") */
 			'opened'  => sprintf(__('Emails opened (%s)', 'mailpn'), $period_label),
+			/* translators: %s: time period label (e.g. "7 days", "30 days") */
 			'clicked' => sprintf(__('Clicks (%s)', 'mailpn'), $period_label),
 		];
 		?>
 		<div class="mailpn-dashboard mailpn-max-width-1000 mailpn-margin-auto mailpn-mt-50 mailpn-mb-50">
-			<img src="<?php echo esc_url(MAILPN_URL . 'assets/media/banner-1544x500.png'); ?>" alt="<?php esc_html_e('Plugin main Banner', 'mailpn'); ?>" title="<?php esc_html_e('Plugin main Banner', 'mailpn'); ?>" class="mailpn-width-100-percent mailpn-border-radius-20 mailpn-mb-30">
+			<?php if (get_option('mailpn_show_banner', 'on') === 'on'): ?>
+				<img src="<?php echo esc_url(MAILPN_URL . 'assets/media/banner-1544x500.png'); ?>" alt="<?php esc_html_e('Plugin main Banner', 'mailpn'); ?>" title="<?php esc_html_e('Plugin main Banner', 'mailpn'); ?>" class="mailpn-width-100-percent mailpn-border-radius-20 mailpn-mb-30">
+			<?php endif; ?>
 
 			<!-- Header -->
 			<div class="mailpn-stats-header">
@@ -637,7 +654,9 @@ class MAILPN_Dashboard {
 					<div class="mailpn-stats-widget-icon"><span class="material-icons-outlined">send</span></div>
 					<div class="mailpn-stats-widget-value"><?php echo esc_html($sent['count']); ?></div>
 					<div class="mailpn-stats-widget-title">
-						<?php printf(esc_html__('Emails sent (%s)', 'mailpn'), esc_html($period_label)); ?>
+						<?php
+						/* translators: %s: time period label (e.g. "7 days", "30 days") */
+						printf(esc_html__('Emails sent (%s)', 'mailpn'), esc_html($period_label)); ?>
 					</div>
 				</div>
 
@@ -645,7 +664,9 @@ class MAILPN_Dashboard {
 					<div class="mailpn-stats-widget-icon"><span class="material-icons-outlined">mark_email_read</span></div>
 					<div class="mailpn-stats-widget-value"><?php echo esc_html($opened['count']); ?></div>
 					<div class="mailpn-stats-widget-title">
-						<?php printf(esc_html__('Emails opened (%s)', 'mailpn'), esc_html($period_label)); ?>
+						<?php
+						/* translators: %s: time period label (e.g. "7 days", "30 days") */
+						printf(esc_html__('Emails opened (%s)', 'mailpn'), esc_html($period_label)); ?>
 					</div>
 				</div>
 
@@ -653,7 +674,9 @@ class MAILPN_Dashboard {
 					<div class="mailpn-stats-widget-icon"><span class="material-icons-outlined">ads_click</span></div>
 					<div class="mailpn-stats-widget-value"><?php echo esc_html($clicked['count']); ?></div>
 					<div class="mailpn-stats-widget-title">
-						<?php printf(esc_html__('Clicks (%s)', 'mailpn'), esc_html($period_label)); ?>
+						<?php
+						/* translators: %s: time period label (e.g. "7 days", "30 days") */
+						printf(esc_html__('Clicks (%s)', 'mailpn'), esc_html($period_label)); ?>
 					</div>
 				</div>
 
@@ -661,7 +684,9 @@ class MAILPN_Dashboard {
 					<div class="mailpn-stats-widget-icon"><span class="material-icons-outlined">percent</span></div>
 					<div class="mailpn-stats-widget-value"><?php echo esc_html($open_rate); ?>%</div>
 					<div class="mailpn-stats-widget-title">
-						<?php printf(esc_html__('Open rate (%s)', 'mailpn'), esc_html($period_label)); ?>
+						<?php
+						/* translators: %s: time period label (e.g. "7 days", "30 days") */
+						printf(esc_html__('Open rate (%s)', 'mailpn'), esc_html($period_label)); ?>
 					</div>
 				</div>
 
@@ -669,7 +694,9 @@ class MAILPN_Dashboard {
 					<div class="mailpn-stats-widget-icon"><span class="material-icons-outlined">trending_up</span></div>
 					<div class="mailpn-stats-widget-value"><?php echo esc_html($click_rate); ?>%</div>
 					<div class="mailpn-stats-widget-title">
-						<?php printf(esc_html__('Click rate (%s)', 'mailpn'), esc_html($period_label)); ?>
+						<?php
+						/* translators: %s: time period label (e.g. "7 days", "30 days") */
+						printf(esc_html__('Click rate (%s)', 'mailpn'), esc_html($period_label)); ?>
 					</div>
 				</div>
 
@@ -711,28 +738,28 @@ class MAILPN_Dashboard {
 			<div id="mailpn-stats-popup-sent" class="mailpn-popup mailpn-popup-size-large">
 				<div class="mailpn-popup-content mailpn-pt-0">
 					<div class="mailpn-popup-header"><h3><?php echo esc_html($popup_titles['sent']); ?></h3></div>
-					<div class="mailpn-popup-body"><?php echo $sent['html']; ?></div>
+					<div class="mailpn-popup-body"><?php echo wp_kses_post($sent['html']); ?></div>
 				</div>
 			</div>
 
 			<div id="mailpn-stats-popup-opened" class="mailpn-popup mailpn-popup-size-large">
 				<div class="mailpn-popup-content mailpn-pt-0">
 					<div class="mailpn-popup-header"><h3><?php echo esc_html($popup_titles['opened']); ?></h3></div>
-					<div class="mailpn-popup-body"><?php echo $opened['html']; ?></div>
+					<div class="mailpn-popup-body"><?php echo wp_kses_post($opened['html']); ?></div>
 				</div>
 			</div>
 
 			<div id="mailpn-stats-popup-clicked" class="mailpn-popup mailpn-popup-size-large">
 				<div class="mailpn-popup-content mailpn-pt-0">
 					<div class="mailpn-popup-header"><h3><?php echo esc_html($popup_titles['clicked']); ?></h3></div>
-					<div class="mailpn-popup-body"><?php echo $clicked['html']; ?></div>
+					<div class="mailpn-popup-body"><?php echo wp_kses_post($clicked['html']); ?></div>
 				</div>
 			</div>
 
 			<div id="mailpn-stats-popup-pending" class="mailpn-popup mailpn-popup-size-large">
 				<div class="mailpn-popup-content mailpn-pt-0">
 					<div class="mailpn-popup-header"><h3><?php esc_html_e('Pending Scheduled Emails', 'mailpn'); ?></h3></div>
-					<div class="mailpn-popup-body"><?php echo $this->render_pending_scheduled_emails_list(); ?></div>
+					<div class="mailpn-popup-body"><?php echo wp_kses_post($this->render_pending_scheduled_emails_list()); ?></div>
 				</div>
 			</div>
 		</div>
@@ -760,7 +787,7 @@ class MAILPN_Dashboard {
 			<tbody>
 			<?php foreach ($emails as $email): ?>
 				<tr>
-					<td><?php echo esc_html(date('Y-m-d H:i', strtotime($email['date']))); ?></td>
+					<td><?php echo esc_html(gmdate('Y-m-d H:i', strtotime($email['date']))); ?></td>
 					<td><strong><?php echo esc_html($email['user_name']); ?></strong><br><small><?php echo esc_html($email['user_email']); ?></small></td>
 					<td><?php echo esc_html($email['mail_subject']); ?></td>
 					<td><?php echo esc_html($email['mail_type']); ?></td>

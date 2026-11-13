@@ -537,8 +537,10 @@ class MAILPN_Settings {
                 'input' => 'input',
                 'type' => 'text',
                 'multiple' => true,
-                'label' => esc_html(__('Domain (for example: @' . $mailpn_domain, 'mailpn')),
-                'placeholder' => esc_html(__('@' . $mailpn_domain, 'mailpn')),
+                /* translators: %s: Site domain name */
+                'label' => esc_html(sprintf(__('Domain (for example: @%s)', 'mailpn'), $mailpn_domain)),
+                /* translators: %s: Site domain name */
+                'placeholder' => esc_html(sprintf(__('@%s', 'mailpn'), $mailpn_domain)),
               ],
             ]
           ];
@@ -570,8 +572,10 @@ class MAILPN_Settings {
                   'input' => 'input',
                   'type' => 'text',
                   'multiple' => true,
-                  'label' => esc_html(__('Address (for example: comercial@' . $mailpn_domain, 'mailpn')),
-                  'placeholder' => esc_html(__('comercial@' . $mailpn_domain, 'mailpn')),
+                  /* translators: %s: Site domain name */
+                  'label' => esc_html(sprintf(__('Address (for example: comercial@%s)', 'mailpn'), $mailpn_domain)),
+                  /* translators: %s: Site domain name */
+                  'placeholder' => esc_html(sprintf(__('comercial@%s', 'mailpn'), $mailpn_domain)),
                 ],
               ]
             ];
@@ -604,8 +608,10 @@ class MAILPN_Settings {
                 'type' => 'text',
                 'multiple' => 'true',
                 'parent' => 'mailpn_exception_emails_addresses_list',
-                'label' => esc_html(__('Address (for example: info@' . $mailpn_domain, 'mailpn')),
-                'placeholder' => esc_html(__('info@' . $mailpn_domain, 'mailpn')),
+                /* translators: %s: Site domain name */
+                'label' => esc_html(sprintf(__('Address (for example: info@%s)', 'mailpn'), $mailpn_domain)),
+                /* translators: %s: Site domain name */
+                'placeholder' => esc_html(sprintf(__('info@%s', 'mailpn'), $mailpn_domain)),
               ],
             ]
           ];
@@ -1249,7 +1255,7 @@ class MAILPN_Settings {
               $pn_is_rec       = in_array($pn_slug, $pn_recommended, true);
             ?>
             <div class="pn-cm-rp-card" data-slug="<?php echo esc_attr($pn_slug); ?>">
-              <div class="pn-cm-rp-icon"><?php echo $pn_pl['icon']; ?></div>
+              <div class="pn-cm-rp-icon"><?php echo wp_kses_post($pn_pl['icon']); ?></div>
               <div class="pn-cm-rp-info">
                 <div class="pn-cm-rp-name">
                   <?php echo esc_html($pn_pl['name']); ?>
@@ -1788,11 +1794,11 @@ class MAILPN_Settings {
       $user_email = $user ? $user->user_email : 'User not found';
       $user_roles = $user ? implode(', ', $user->roles) : 'N/A';
       
-      echo "Registration #$index:\n";
-      echo "  User ID: $user_id\n";
-      echo "  Email: $user_email\n";
-      echo "  Roles: $user_roles\n";
-      echo "  Registration time: " . date('Y-m-d H:i:s', $registration_time) . " ($days_old days ago)\n";
+      echo "Registration #" . esc_html($index) . ":\n";
+      echo "  User ID: " . esc_html($user_id) . "\n";
+      echo "  Email: " . esc_html($user_email) . "\n";
+      echo "  Roles: " . esc_html($user_roles) . "\n";
+      echo "  Registration time: " . esc_html(gmdate('Y-m-d H:i:s', $registration_time)) . " (" . esc_html($days_old) . " days ago)\n";
       echo "  Processed: " . ($processed ? 'Yes' : 'No') . "\n";
       
       if (!$processed) {
@@ -1825,19 +1831,19 @@ class MAILPN_Settings {
             echo "  Reason: No welcome email templates found\n";
           } else {
             echo "  Reason: Welcome email templates exist but distribution may not match\n";
-            echo "  Available templates: " . implode(', ', $welcome_emails) . "\n";
+            echo "  Available templates: " . esc_html(implode(', ', $welcome_emails)) . "\n";
             
             // Check distribution for each template
             foreach ($welcome_emails as $email_id) {
               $distribution = get_post_meta($email_id, 'mailpn_distribution', true);
-              echo "    Template $email_id distribution: $distribution\n";
+              echo "    Template " . esc_html($email_id) . " distribution: " . esc_html($distribution) . "\n";
               
               if ($distribution === 'private_role') {
                 $user_roles = get_post_meta($email_id, 'mailpn_distribution_role', true);
-                echo "    Required roles: " . implode(', ', $user_roles) . "\n";
+                echo "    Required roles: " . esc_html(implode(', ', $user_roles)) . "\n";
               } elseif ($distribution === 'private_user') {
                 $user_list = get_post_meta($email_id, 'mailpn_distribution_user', true);
-                echo "    User list: " . implode(', ', $user_list) . "\n";
+                echo "    User list: " . esc_html(implode(', ', $user_list)) . "\n";
               }
             }
           }
@@ -1850,14 +1856,14 @@ class MAILPN_Settings {
     }
     
     echo "Summary:\n";
-    echo "  Total registrations: " . count($pending_registrations) . "\n";
-    echo "  Processed: $processed_count\n";
-    echo "  Unprocessed: $unprocessed_count\n";
+    echo "  Total registrations: " . intval(count($pending_registrations)) . "\n";
+    echo "  Processed: " . esc_html($processed_count) . "\n";
+    echo "  Unprocessed: " . esc_html($unprocessed_count) . "\n";
     
     // Check cron status
     $next_cron = wp_next_scheduled('mailpn_cron_ten_minutes');
     if ($next_cron) {
-      echo "  Next cron execution: " . date('Y-m-d H:i:s', $next_cron) . "\n";
+      echo "  Next cron execution: " . esc_html(gmdate('Y-m-d H:i:s', $next_cron)) . "\n";
     } else {
       echo "  Cron not scheduled!\n";
     }

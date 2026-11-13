@@ -213,6 +213,7 @@ class MAILPN_Common
 			'select_files' => esc_html(__('Select files', 'mailpn')),
 			'ordered_element' => esc_html(__('Ordered element', 'mailpn')),
 			'resend_errors_title' => esc_html(__('Resend emails with errors', 'mailpn')),
+			/* translators: %d: Number of emails with errors */
 			'resend_errors_description' => esc_html(__('The following %d email(s) had errors during sending. Click "Accept" to retry sending to these recipients.', 'mailpn')),
 			'confirm_resend' => esc_html(__('Accept and resend', 'mailpn')),
 			'cancel' => esc_html(__('Cancel', 'mailpn')),

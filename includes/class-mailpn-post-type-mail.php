@@ -636,7 +636,9 @@ class MAILPN_Post_Type_Mail
                 ?>
                 <span class="mailpn-column-meta-item" title="<?php esc_attr_e('Specific users', 'mailpn'); ?>">
                   <i class="material-icons-outlined">person</i>
-                  <?php echo esc_html(sprintf(_n('%d user', '%d users', $user_count, 'mailpn'), $user_count)); ?>
+                  <?php
+                  /* translators: %d: number of users */
+                  echo esc_html(sprintf(_n('%d user', '%d users', $user_count, 'mailpn'), $user_count)); ?>
                 </span>
               <?php elseif ($distribution === 'public'): ?>
                 <span class="mailpn-column-meta-item" title="<?php esc_attr_e('All users', 'mailpn'); ?>">
@@ -654,9 +656,13 @@ class MAILPN_Post_Type_Mail
                   $delay_unit = get_post_meta($post_id, 'mailpn_welcome_delay_unit', true);
                   if (!empty($delay_value) && !empty($delay_unit)) {
                     $unit_labels = [
+                      /* translators: %d: number of hours */
                       'hours' => _n_noop('%d hour', '%d hours', 'mailpn'),
+                      /* translators: %d: number of days */
                       'days' => _n_noop('%d day', '%d days', 'mailpn'),
+                      /* translators: %d: number of weeks */
                       'weeks' => _n_noop('%d week', '%d weeks', 'mailpn'),
+                      /* translators: %d: number of months */
                       'months' => _n_noop('%d month', '%d months', 'mailpn'),
                     ];
                     $delay_label = isset($unit_labels[$delay_unit])
@@ -691,7 +697,35 @@ class MAILPN_Post_Type_Mail
         $sent_count = count(get_posts(['fields' => 'ids', 'numberposts' => -1, 'post_type' => 'mailpn_rec', 'post_status' => ['any'], 'meta_key' => 'mailpn_rec_mail_id', 'meta_value' => $post_id]));
         $mailpn_timestamps = get_post_meta($post_id, 'mailpn_timestamp_sent', true);
         $last_sent = !empty($mailpn_timestamps) && is_array($mailpn_timestamps) ? end($mailpn_timestamps) : '';
+        /* translators: %d: number of emails sent */
         $send_count_label = $sent_count > 0 ? sprintf(__('%d sent', 'mailpn'), $sent_count) : '';
+
+        // Time window info
+        $time_window_label = '';
+        if (get_post_meta($post_id, 'mailpn_time', true) === 'on') {
+          $tw_date_start = get_post_meta($post_id, 'mailpn_date_start', true);
+          $tw_time_start = get_post_meta($post_id, 'mailpn_time_start', true);
+          $tw_date_end = get_post_meta($post_id, 'mailpn_date_end', true);
+          $tw_time_end = get_post_meta($post_id, 'mailpn_time_end', true);
+          $date_format = get_option('date_format');
+          if (!empty($tw_date_start)) {
+            $start_str = $tw_date_start . (!empty($tw_time_start) ? ' ' . $tw_time_start : ' 00:00');
+            $start_ts = strtotime($start_str);
+            if ($start_ts && $start_ts > current_time('timestamp')) {
+              /* translators: %s: scheduled date and time */
+              $time_window_label = sprintf(__('Scheduled: %s', 'mailpn'), date_i18n($date_format . ' H:i', $start_ts));
+            }
+          }
+          if (!empty($tw_date_end)) {
+            $end_str = $tw_date_end . (!empty($tw_time_end) ? ' ' . $tw_time_end : ' 23:59');
+            $end_ts = strtotime($end_str);
+            if ($end_ts) {
+              /* translators: %s: expiration date and time */
+              $end_label = sprintf(__('Expires: %s', 'mailpn'), date_i18n($date_format . ' H:i', $end_ts));
+              $time_window_label = !empty($time_window_label) ? $time_window_label . ' · ' . $end_label : $end_label;
+            }
+          }
+        }
 
         if ($mailpn_status === 'queue') {
           // Currently sending
@@ -705,6 +739,9 @@ class MAILPN_Post_Type_Mail
           </span>
           <?php if ($emails_total > 0): ?>
             <span class="mailpn-column-status-detail"><?php echo esc_html($sent_count); ?> <?php esc_html_e('of', 'mailpn'); ?> <?php echo esc_html($emails_total); ?></span>
+          <?php endif; ?>
+          <?php if (!empty($time_window_label)): ?>
+            <span class="mailpn-column-status-detail"><i class="material-icons-outlined mailpn-vertical-align-middle mailpn-font-size-16">schedule</i> <?php echo esc_html($time_window_label); ?></span>
           <?php endif; ?>
           <?php
 
@@ -722,7 +759,9 @@ class MAILPN_Post_Type_Mail
           <span class="mailpn-column-status-detail">
             <?php echo esc_html($send_count_label); ?>
             <?php if ($next_send > 0): ?>
-              · <?php echo esc_html(sprintf(__('Next: %s', 'mailpn'), date_i18n(get_option('date_format') . ' H:i', $next_send))); ?>
+              · <?php
+              /* translators: %s: next scheduled send date and time */
+              echo esc_html(sprintf(__('Next: %s', 'mailpn'), date_i18n(get_option('date_format') . ' H:i', $next_send))); ?>
             <?php endif; ?>
           </span>
           <?php
@@ -736,7 +775,9 @@ class MAILPN_Post_Type_Mail
           </span>
           <span class="mailpn-column-status-detail">
             <?php if ($sent_count > 0): ?>
-              <?php echo esc_html(sprintf(__('%d recipients', 'mailpn'), $sent_count)); ?>
+              <?php
+              /* translators: %d: number of email recipients */
+              echo esc_html(sprintf(__('%d recipients', 'mailpn'), $sent_count)); ?>
             <?php endif; ?>
             <?php if (!empty($last_sent)): ?>
               · <?php echo esc_html(date_i18n(get_option('date_format'), $last_sent)); ?>
@@ -753,7 +794,13 @@ class MAILPN_Post_Type_Mail
               <i class="material-icons-outlined mailpn-vertical-align-middle">schedule_send</i>
               <?php esc_html_e('Scheduled', 'mailpn'); ?>
             </span>
-            <span class="mailpn-column-status-detail"><?php esc_html_e('Waiting for first send', 'mailpn'); ?></span>
+            <span class="mailpn-column-status-detail">
+              <?php if (!empty($time_window_label)): ?>
+                <i class="material-icons-outlined mailpn-vertical-align-middle mailpn-font-size-16">schedule</i> <?php echo esc_html($time_window_label); ?>
+              <?php else: ?>
+                <?php esc_html_e('Waiting for first send', 'mailpn'); ?>
+              <?php endif; ?>
+            </span>
             <?php
           } elseif (in_array($mail_type, ['email_welcome', 'newsletter_welcome', 'email_verify_code', 'email_password_reset', 'email_coded', 'email_published_content', 'email_woocommerce_purchase', 'email_woocommerce_abandoned_cart'])) {
             // Event-triggered email
@@ -775,7 +822,9 @@ class MAILPN_Post_Type_Mail
               <i class="material-icons-outlined mailpn-vertical-align-middle">check_circle</i>
               <?php esc_html_e('Sent', 'mailpn'); ?>
             </span>
-            <span class="mailpn-column-status-detail"><?php echo esc_html(sprintf(__('%d recipients', 'mailpn'), $sent_count)); ?></span>
+            <span class="mailpn-column-status-detail"><?php
+            /* translators: %d: number of email recipients */
+            echo esc_html(sprintf(__('%d recipients', 'mailpn'), $sent_count)); ?></span>
             <?php
           } elseif ($mail_type === 'email_one_time') {
             // One-time ready to send
@@ -784,6 +833,9 @@ class MAILPN_Post_Type_Mail
               <i class="material-icons-outlined mailpn-vertical-align-middle">pending</i>
               <?php esc_html_e('Ready', 'mailpn'); ?>
             </span>
+            <?php if (!empty($time_window_label)): ?>
+              <span class="mailpn-column-status-detail"><i class="material-icons-outlined mailpn-vertical-align-middle mailpn-font-size-16">schedule</i> <?php echo esc_html($time_window_label); ?></span>
+            <?php endif; ?>
             <?php
           } else {
             // Other published types
@@ -952,10 +1004,13 @@ class MAILPN_Post_Type_Mail
                 $send_time = $next + ($i * $interval);
                 $diff      = $send_time - $now;
                 if ($diff < HOUR_IN_SECONDS) {
+                  /* translators: %d: number of minutes remaining */
                   $remaining = sprintf(__('%d min', 'mailpn'), max(1, intval($diff / 60)));
                 } elseif ($diff < DAY_IN_SECONDS) {
+                  /* translators: %d: number of hours remaining */
                   $remaining = sprintf(__('%d hours', 'mailpn'), intval($diff / HOUR_IN_SECONDS));
                 } else {
+                  /* translators: %d: number of days remaining */
                   $remaining = sprintf(__('%d days', 'mailpn'), intval($diff / DAY_IN_SECONDS));
                 }
               ?>
@@ -1004,7 +1059,9 @@ class MAILPN_Post_Type_Mail
             <?php if (count($timestamps_sent) > 10): ?>
             <tr>
               <td colspan="2" class="mailpn-table-td-muted-italic">
-                <?php echo esc_html(sprintf(__('... and %d more', 'mailpn'), count($timestamps_sent) - 10)); ?>
+                <?php
+                /* translators: %d: number of additional send history entries */
+                echo esc_html(sprintf(__('... and %d more', 'mailpn'), count($timestamps_sent) - 10)); ?>
               </td>
             </tr>
             <?php endif; ?>
@@ -1071,14 +1128,18 @@ class MAILPN_Post_Type_Mail
       <?php if ($queue_pending > 0): ?>
       <div class="mailpn-warning-banner">
         <i class="material-icons-outlined mailpn-warning-icon">hourglass_top</i>
-        <span><?php echo esc_html(sprintf(__('%d emails pending in queue', 'mailpn'), $queue_pending)); ?></span>
+        <span><?php
+        /* translators: %d: number of emails pending in the send queue */
+        echo esc_html(sprintf(__('%d emails pending in queue', 'mailpn'), $queue_pending)); ?></span>
       </div>
       <?php endif; ?>
 
       <?php if (!empty($last_sent)): ?>
       <div class="mailpn-meta-info">
         <i class="material-icons-outlined mailpn-table-icon mailpn-vertical-align-middle">schedule</i>
-        <?php echo esc_html(sprintf(__('Last sent: %s', 'mailpn'), date_i18n(get_option('date_format') . ' H:i', $last_sent))); ?>
+        <?php
+        /* translators: %s: date and time of the last send */
+        echo esc_html(sprintf(__('Last sent: %s', 'mailpn'), date_i18n(get_option('date_format') . ' H:i', $last_sent))); ?>
       </div>
       <?php endif; ?>
 
@@ -1115,10 +1176,13 @@ class MAILPN_Post_Type_Mail
                 $send_time = $next + ($i * $interval);
                 $diff = $send_time - $now;
                 if ($diff < HOUR_IN_SECONDS) {
+                  /* translators: %d: number of minutes remaining */
                   $remaining = sprintf(__('%d min', 'mailpn'), max(1, intval($diff / 60)));
                 } elseif ($diff < DAY_IN_SECONDS) {
+                  /* translators: %d: number of hours remaining */
                   $remaining = sprintf(__('%d hours', 'mailpn'), intval($diff / HOUR_IN_SECONDS));
                 } else {
+                  /* translators: %d: number of days remaining */
                   $remaining = sprintf(__('%d days', 'mailpn'), intval($diff / DAY_IN_SECONDS));
                 }
               ?>
@@ -1159,7 +1223,9 @@ class MAILPN_Post_Type_Mail
             <?php if (count($timestamps_sent) > 10): ?>
             <tr>
               <td class="mailpn-table-cell-muted">
-                <?php echo esc_html(sprintf(__('... and %d more', 'mailpn'), count($timestamps_sent) - 10)); ?>
+                <?php
+                /* translators: %d: number of additional send history entries */
+                echo esc_html(sprintf(__('... and %d more', 'mailpn'), count($timestamps_sent) - 10)); ?>
               </td>
             </tr>
             <?php endif; ?>
@@ -1190,7 +1256,9 @@ class MAILPN_Post_Type_Mail
           ?>
           <h4 class="mailpn-section-header-alt">
             <i class="material-icons-outlined mailpn-font-size-18">schedule_send</i>
-            <?php echo esc_html(sprintf(__('Scheduled sends (%d)', 'mailpn'), count($pending_for_template))); ?>
+            <?php
+            /* translators: %d: number of scheduled email sends */
+            echo esc_html(sprintf(__('Scheduled sends (%d)', 'mailpn'), count($pending_for_template))); ?>
           </h4>
           <table class="mailpn-emails-table mailpn-emails-table-spaced">
             <thead>
@@ -1210,10 +1278,13 @@ class MAILPN_Post_Type_Mail
                 if ($diff <= 0) {
                   $remaining = __('Imminent', 'mailpn');
                 } elseif ($diff < HOUR_IN_SECONDS) {
+                  /* translators: %d: number of minutes remaining */
                   $remaining = sprintf(__('%d min', 'mailpn'), max(1, intval($diff / 60)));
                 } elseif ($diff < DAY_IN_SECONDS) {
+                  /* translators: %d: number of hours remaining */
                   $remaining = sprintf(__('%d hours', 'mailpn'), intval($diff / HOUR_IN_SECONDS));
                 } else {
+                  /* translators: %d: number of days remaining */
                   $remaining = sprintf(__('%d days', 'mailpn'), intval($diff / DAY_IN_SECONDS));
                 }
               ?>
@@ -1224,7 +1295,9 @@ class MAILPN_Post_Type_Mail
                     <?php echo esc_html($entry_user->display_name); ?>
                     <span class="mailpn-user-email-small"><?php echo esc_html($entry_user->user_email); ?></span>
                   <?php else: ?>
-                    <span class="mailpn-user-email-small"><?php echo esc_html(sprintf(__('User #%d (deleted)', 'mailpn'), $entry['user_id'])); ?></span>
+                    <span class="mailpn-user-email-small"><?php
+                    /* translators: %d: user ID of a deleted user */
+                    echo esc_html(sprintf(__('User #%d (deleted)', 'mailpn'), $entry['user_id'])); ?></span>
                   <?php endif; ?>
                 </td>
                 <td class="mailpn-table-cell-normal">
@@ -1238,7 +1311,9 @@ class MAILPN_Post_Type_Mail
               <?php if (count($pending_for_template) > 15): ?>
               <tr>
                 <td colspan="3" class="mailpn-table-cell-empty">
-                  <?php echo esc_html(sprintf(__('... and %d more', 'mailpn'), count($pending_for_template) - 15)); ?>
+                  <?php
+                  /* translators: %d: number of additional scheduled sends */
+                  echo esc_html(sprintf(__('... and %d more', 'mailpn'), count($pending_for_template) - 15)); ?>
                 </td>
               </tr>
               <?php endif; ?>
@@ -1265,7 +1340,9 @@ class MAILPN_Post_Type_Mail
           ?>
           <h4 class="mailpn-section-header-alt">
             <i class="material-icons-outlined mailpn-font-size-18">pending</i>
-            <?php echo esc_html(sprintf(__('Pending registrations (%d)', 'mailpn'), count($unprocessed))); ?>
+            <?php
+            /* translators: %d: number of pending user registrations */
+            echo esc_html(sprintf(__('Pending registrations (%d)', 'mailpn'), count($unprocessed))); ?>
           </h4>
           <table class="mailpn-emails-table mailpn-emails-table-spaced">
             <tbody>
@@ -1286,7 +1363,9 @@ class MAILPN_Post_Type_Mail
               <?php if (count($unprocessed) > 10): ?>
               <tr>
                 <td colspan="2" class="mailpn-table-cell-empty">
-                  <?php echo esc_html(sprintf(__('... and %d more', 'mailpn'), count($unprocessed) - 10)); ?>
+                  <?php
+                  /* translators: %d: number of additional pending registrations */
+                  echo esc_html(sprintf(__('... and %d more', 'mailpn'), count($unprocessed) - 10)); ?>
                 </td>
               </tr>
               <?php endif; ?>

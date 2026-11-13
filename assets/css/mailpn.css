@@ -1253,6 +1253,9 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
 .mailpn-body footer h5.has-body-font-family::after{
   background-color:var(--mailpn-bg-color-main)!important;
 }
+.mailpn-cpt-list-wrapper{
+  padding-bottom:50px;
+}
 .mailpn-menu-more-overlay{
   display:none;
   width:100%;
@@ -1266,8 +1269,12 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
   position:absolute;
   right:0;
   min-width:250px;
+  max-height:70vh;
+  overflow-y:auto;
   background-color:#ffffff;
   border-radius:10px;
+  box-shadow:0 4px 24px rgba(0,0,0,0.15);
+  z-index:100;
 }
 .mailpn-menu-more ul{
   margin:0;

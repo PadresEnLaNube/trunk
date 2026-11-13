@@ -14,8 +14,7 @@
  * Plugin URI:        https://padresenlanube.com/plugins/mailpn/
  * Description:       Effortlessly manage your email campaigns with our WordPress Email Management Plugin. Schedule, send, and track emails directly from your dashboard to engage your audience like never before.
  * Version:           1.0.100
- * Requires at least: 3.0
- * Tested up to:      7.0
+ * Requires at least: 5.3
  * Requires PHP:      7.2
  * Author:            Padres en la Nube
  * Author URI:        https://padresenlanube.com/

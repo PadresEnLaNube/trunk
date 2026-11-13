@@ -130,25 +130,25 @@ class MAILPN_Notifications_Manager {
                                 
                                 <div class="mailpn-notification-actions">
                                     <div class="mailpn-tooltip">
-                                        <button type="button" class="mailpn-notification-icon-btn expand-content" data-notification-id="<?php echo esc_attr($post_id); ?>" title="<?php _e('View content', 'mailpn'); ?>">
+                                        <button type="button" class="mailpn-notification-icon-btn expand-content" data-notification-id="<?php echo esc_attr($post_id); ?>" title="<?php echo esc_attr__('View content', 'mailpn'); ?>">
                                             <i class="material-icons-outlined">expand_more</i>
                                         </button>
-                                        <span class="mailpn-tooltiptext"><?php _e('View content', 'mailpn'); ?></span>
+                                        <span class="mailpn-tooltiptext"><?php esc_html_e('View content', 'mailpn'); ?></span>
                                     </div>
                                     
                                     <?php if (!$is_read): ?>
                                         <div class="mailpn-tooltip">
-                                            <button type="button" class="mailpn-notification-icon-btn mark-read" data-notification-id="<?php echo esc_attr($post_id); ?>" title="<?php _e('Mark as read', 'mailpn'); ?>">
+                                            <button type="button" class="mailpn-notification-icon-btn mark-read" data-notification-id="<?php echo esc_attr($post_id); ?>" title="<?php echo esc_attr__('Mark as read', 'mailpn'); ?>">
                                                 <i class="material-icons-outlined">mark_email_read</i>
                                             </button>
-                                            <span class="mailpn-tooltiptext"><?php _e('Mark as read', 'mailpn'); ?></span>
+                                            <span class="mailpn-tooltiptext"><?php esc_html_e('Mark as read', 'mailpn'); ?></span>
                                         </div>
                                     <?php else: ?>
                                         <div class="mailpn-tooltip">
-                                            <button type="button" class="mailpn-notification-icon-btn mark-unread" data-notification-id="<?php echo esc_attr($post_id); ?>" title="<?php _e('Mark as unread', 'mailpn'); ?>">
+                                            <button type="button" class="mailpn-notification-icon-btn mark-unread" data-notification-id="<?php echo esc_attr($post_id); ?>" title="<?php echo esc_attr__('Mark as unread', 'mailpn'); ?>">
                                                 <i class="material-icons-outlined">mark_email_unread</i>
                                             </button>
-                                            <span class="mailpn-tooltiptext"><?php _e('Mark as unread', 'mailpn'); ?></span>
+                                            <span class="mailpn-tooltiptext"><?php esc_html_e('Mark as unread', 'mailpn'); ?></span>
                                         </div>
                                     <?php endif; ?>
                                 </div>
@@ -164,17 +164,17 @@ class MAILPN_Notifications_Manager {
                                     <span class="mailpn-notification-status">
                                         <?php if ($mail_result): ?>
                                             <i class="material-icons-outlined mailpn-color-green">check_circle</i>
-                                            <?php _e('Sent successfully', 'mailpn'); ?>
+                                            <?php esc_html_e('Sent successfully', 'mailpn'); ?>
                                         <?php else: ?>
                                             <i class="material-icons-outlined mailpn-color-red">error</i>
-                                            <?php _e('Failed to send', 'mailpn'); ?>
+                                            <?php esc_html_e('Failed to send', 'mailpn'); ?>
                                         <?php endif; ?>
                                     </span>
                                     
                                     <?php if ($opened): ?>
                                         <span class="mailpn-notification-opened">
                                             <i class="material-icons-outlined mailpn-color-blue">visibility</i>
-                                            <?php _e('Opened', 'mailpn'); ?>
+                                            <?php esc_html_e('Opened', 'mailpn'); ?>
                                         </span>
                                     <?php endif; ?>
                                 </div>
@@ -204,7 +204,7 @@ class MAILPN_Notifications_Manager {
                                             echo wp_kses_post(nl2br(esc_html($mail_content)));
                                         }
                                     } else {
-                                        echo '<p><em>' . __('No content available', 'mailpn') . '</em></p>';
+                                        echo '<p><em>' . esc_html__('No content available', 'mailpn') . '</em></p>';
                                     }
                                     ?>
                                 </div>
@@ -487,12 +487,15 @@ class MAILPN_Notifications_Manager {
             if ($minutes < 1) {
                 return __('Just now', 'mailpn');
             }
+            /* translators: %d: Number of minutes */
             return sprintf(_n('%d minute ago', '%d minutes ago', $minutes, 'mailpn'), $minutes);
         } elseif ($diff < 86400) { // Less than 24 hours
             $hours = floor($diff / 3600);
+            /* translators: %d: Number of hours */
             return sprintf(_n('%d hour ago', '%d hours ago', $hours, 'mailpn'), $hours);
         } elseif ($diff < 604800) { // Less than 1 week
             $days = floor($diff / 86400);
+            /* translators: %d: Number of days */
             return sprintf(_n('%d day ago', '%d days ago', $days, 'mailpn'), $days);
         } else {
             return date_i18n(get_option('date_format'), $timestamp);
@@ -587,17 +590,18 @@ class MAILPN_Notifications_Manager {
         <div class="mailpn-notifications-after-form">
             <div class="mailpn-notifications-summary">
                 <div class="mailpn-notifications-summary-header">
-                    <h4><?php _e('Email Notifications', 'mailpn'); ?></h4>
+                    <h4><?php esc_html_e('Email Notifications', 'mailpn'); ?></h4>
                     <div class="mailpn-notifications-actions">
                         <div class="mailpn-tooltip">
-                            <button type="button" class="mailpn-notification-icon-btn mark-all-read" data-user-id="<?php echo esc_attr($current_user_id); ?>" title="<?php _e('Mark all as read', 'mailpn'); ?>">
+                            <button type="button" class="mailpn-notification-icon-btn mark-all-read" data-user-id="<?php echo esc_attr($current_user_id); ?>" title="<?php echo esc_attr__('Mark all as read', 'mailpn'); ?>">
                                 <i class="material-icons-outlined">mark_email_read</i>
                             </button>
-                            <span class="mailpn-tooltiptext"><?php _e('Mark all as read', 'mailpn'); ?></span>
+                            <span class="mailpn-tooltiptext"><?php esc_html_e('Mark all as read', 'mailpn'); ?></span>
                         </div>
                     </div>
                 </div>
-                <p class="mailpn-notifications-summary-text"><?php printf(_n('You have %d unread email notification', 'You have %d unread email notifications', $unread_count, 'mailpn'), $unread_count); ?></p>
+                <?php /* translators: %d: Number of unread notifications */ ?>
+                <p class="mailpn-notifications-summary-text"><?php printf(esc_html(_n('You have %d unread email notification', 'You have %d unread email notifications', $unread_count, 'mailpn')), intval($unread_count)); ?></p>
                 <div class="mailpn-notifications-list">
                     <?php echo do_shortcode('[mailpn-notifications limit="5" show_read="false"]'); ?>
                 </div>

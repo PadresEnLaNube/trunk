@@ -456,6 +456,43 @@
     mailpn_toggle.siblings('.mailpn-toggle-content').fadeToggle();
   });
 
+  // ── Auto-expand settings section from URL ?section= parameter ──
+  // Format: ?section=parent_id.child_id (dot-separated for nested sections)
+  (function () {
+    var params = new URLSearchParams(window.location.search);
+    var sectionParam = params.get('section');
+    if (!sectionParam) return;
+
+    var sectionIds = sectionParam.split('.');
+
+    setTimeout(function () {
+      var $lastSection = null;
+
+      for (var i = 0; i < sectionIds.length; i++) {
+        var $section = $('#' + sectionIds[i]);
+        if (!$section.length) continue;
+
+        var $content = $section.children('.mailpn-toggle-content');
+        var $toggle = $section.children('.mailpn-toggle');
+
+        if ($content.length && $content.is(':hidden')) {
+          $content.removeClass('mailpn-display-none-soft').show();
+          if ($toggle.find('i').length) {
+            $toggle.find('i').first().text('clear');
+          }
+        }
+
+        $lastSection = $section;
+      }
+
+      if ($lastSection && $lastSection.length) {
+        $('html, body').animate({
+          scrollTop: $lastSection.offset().top - 40
+        }, 400);
+      }
+    }, 300);
+  })();
+
   // Role management functionality
   function mailpn_handle_role_action(action, btn) {
     var wrapper = btn.closest('.mailpn-user-role-selector-wrapper');

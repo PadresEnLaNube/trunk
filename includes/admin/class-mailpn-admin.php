@@ -94,7 +94,7 @@ class MAILPN_Admin {
 		// Load dashboard scripts if on dashboard page
 		if (isset($_GET['page']) && $_GET['page'] === 'mailpn_dashboard') {
 			// Load Chart.js for dashboard charts
-			wp_enqueue_script('chartjs', 'https://cdn.jsdelivr.net/npm/chart.js', [], '4.4.7', true);
+			wp_enqueue_script('chartjs', MAILPN_URL . 'assets/js/vendor/chart-4.min.js', [], '4.4.7', true);
 
 			// Load popups script first (dependency)
 			wp_enqueue_script($this->plugin_name . '-popups', MAILPN_URL . 'assets/js/mailpn-popups.js', ['jquery'], $this->version, false);
@@ -118,10 +118,15 @@ class MAILPN_Admin {
 			$period = isset($_GET['period']) ? sanitize_text_field(wp_unslash($_GET['period'])) : 'week';
 			$dashboard_obj = new MAILPN_Dashboard();
 			$widget_labels = [
+				/* translators: %s: Time period (e.g. "this week", "this month") */
 				'sent'       => __('Emails sent (%s)', 'mailpn'),
+				/* translators: %s: Time period (e.g. "this week", "this month") */
 				'opened'     => __('Emails opened (%s)', 'mailpn'),
+				/* translators: %s: Time period (e.g. "this week", "this month") */
 				'clicked'    => __('Clicks (%s)', 'mailpn'),
+				/* translators: %s: Time period (e.g. "this week", "this month") */
 				'open_rate'  => __('Open rate (%s)', 'mailpn'),
+				/* translators: %s: Time period (e.g. "this week", "this month") */
 				'click_rate' => __('Click rate (%s)', 'mailpn'),
 			];
 
@@ -197,7 +202,7 @@ class MAILPN_Admin {
 		// Load statistics scripts if on mail records page
 		if ($typenow === 'mailpn_rec') {
 			// Load Chart.js for charts
-			wp_enqueue_script('chartjs', 'https://cdn.jsdelivr.net/npm/chart.js', [], '3.9.1', false);
+			wp_enqueue_script('chartjs', MAILPN_URL . 'assets/js/vendor/chart-3.min.js', [], '3.9.1', false);
 			
 			// Load popups script first (dependency)
 			wp_enqueue_script($this->plugin_name . '-popups', MAILPN_URL . 'assets/js/mailpn-popups.js', ['jquery'], $this->version, false);

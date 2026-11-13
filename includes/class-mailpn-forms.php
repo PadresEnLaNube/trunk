@@ -456,6 +456,7 @@ class MAILPN_Forms {
         <div class="mailpn-user-role-selector-wrapper" <?php echo wp_kses_post($mailpn_parent_block); ?>>
           <?php if (!empty($users_with_role)): ?>
             <div class="mailpn-mb-20 mailpn-p-20 mailpn-users-with-role-box">
+              <?php /* translators: %s: User role name */ ?>
               <h4 class="mailpn-mb-10"><?php echo esc_html(sprintf(__('Users with %s Role', 'mailpn'), $role_label)); ?> <span class="mailpn-role-badge"><?php echo count($users_with_role); ?></span></h4>
               <div class="mailpn-users-with-role-list">
                 <?php foreach ($users_with_role as $user): ?>
@@ -464,6 +465,7 @@ class MAILPN_Forms {
               </div>
             </div>
           <?php else: ?>
+            <?php /* translators: %s: User role name */ ?>
             <div class="mailpn-mb-20 mailpn-p-20 mailpn-alert-warning"><p><i class="material-icons-outlined mailpn-vertical-align-middle">info</i> <?php echo esc_html(sprintf(__('No users currently have the %s role.', 'mailpn'), $role_label)); ?></p></div>
           <?php endif; ?>
           <div class="mailpn-mb-20">
@@ -476,7 +478,9 @@ class MAILPN_Forms {
           </div>
           <div class="mailpn-role-actions mailpn-mb-20">
             <input type="hidden" class="mailpn-role-nonce" value="<?php echo esc_attr(wp_create_nonce('mailpn-role-assignment')); ?>">
+            <?php /* translators: %s: User role name */ ?>
             <div class="mailpn-display-inline-block mailpn-mr-10"><button type="button" class="mailpn-btn-transparent mailpn-assign-role-btn" data-input-id="<?php echo esc_attr($mailpn_input['id']); ?>"><i class="material-icons-outlined mailpn-vertical-align-middle">person_add</i> <?php echo esc_html(sprintf(__('Assign %s Role', 'mailpn'), $role_label)); ?></button></div>
+            <?php /* translators: %s: User role name */ ?>
             <div class="mailpn-display-inline-block"><button type="button" class="mailpn-btn-transparent mailpn-remove-role-btn" data-input-id="<?php echo esc_attr($mailpn_input['id']); ?>"><i class="material-icons-outlined mailpn-vertical-align-middle">person_remove</i> <?php echo esc_html(sprintf(__('Remove %s Role', 'mailpn'), $role_label)); ?></button></div>
           </div>
           <div class="mailpn-role-message mailpn-mt-20 mailpn-display-none-soft"></div>
@@ -621,17 +625,19 @@ class MAILPN_Forms {
               <i class="material-icons-outlined mailpn-vertical-align-middle">search</i>
               <?php echo empty($scanner_results) ? esc_html__('Scan Plugins for Emails', 'mailpn') : esc_html__('Re-scan', 'mailpn'); ?>
             </a>
-            <?php echo MAILPN_Data::mailpn_loader(); ?>
+            <?php echo wp_kses_post(MAILPN_Data::mailpn_loader()); ?>
           </div>
 
           <div id="mailpn-scanner-results-container" style="overflow-x:auto;">
             <?php if (!empty($scanner_last_scan)): ?>
+              <?php /* translators: %s: Date and time of the last scan */ ?>
               <p class="mailpn-color-gray"><small><?php echo esc_html(sprintf(__('Last scan: %s', 'mailpn'), $scanner_last_scan)); ?></small></p>
             <?php endif; ?>
 
             <?php if (empty($scanner_results)): ?>
               <p class="mailpn-color-gray"><?php esc_html_e('No scan results yet. Click the button above to scan.', 'mailpn'); ?></p>
             <?php else: ?>
+              <?php /* translators: %d: Number of email send points found */ ?>
               <p class="mailpn-mb-10"><strong><?php echo esc_html(sprintf(__('Found %d email send(s) through mailpn', 'mailpn'), count($scanner_results))); ?></strong></p>
               <table class="mailpn-scanner-table" style="width:100%;border-collapse:collapse;font-size:13px;">
                 <thead>

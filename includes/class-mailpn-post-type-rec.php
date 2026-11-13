@@ -581,8 +581,9 @@ class MAILPN_Post_Type_Rec
               $total_clicks = count($clicks);
 
               printf(
-                _n('%d click', '%d clicks', $total_clicks, 'mailpn'),
-                $total_clicks
+                /* translators: %d: number of link clicks */
+                esc_html(_n('%d click', '%d clicks', $total_clicks, 'mailpn')),
+                intval($total_clicks)
               );
               ?>
             </a>
@@ -867,14 +868,14 @@ class MAILPN_Post_Type_Rec
       $opened = get_post_meta($record->ID, 'mailpn_rec_opened', true);
       $opened_at = get_post_meta($record->ID, 'mailpn_rec_opened_at', true);
       $clicks = get_post_meta($record->ID, 'mailpn_rec_clicks', true);
-      $sent_date = date('Y-m-d', strtotime($record->post_date));
+      $sent_date = gmdate('Y-m-d', strtotime($record->post_date));
 
       // Count opened emails
       if ($opened) {
         $stats['opened_emails']++;
 
         if ($opened_at) {
-          $opened_date = date('Y-m-d', strtotime($opened_at));
+          $opened_date = gmdate('Y-m-d', strtotime($opened_at));
           if (!isset($stats['opened_by_date'][$opened_date])) {
             $stats['opened_by_date'][$opened_date] = 0;
           }
