@@ -233,7 +233,12 @@ Transform your WordPress site into a powerful email management hub with our intu
 Perfect for bloggers, small businesses, e-commerce stores, and marketers who need a comprehensive email management solution without the complexity of external services. The plugin integrates seamlessly with WordPress and provides all the tools you need to create, send, track, and manage your email campaigns effectively.
 
 
-== Credits ==
+== Installation ==
+
+1. Upload `mailpn.php` to the `/wp-content/plugins/` directory
+1. Activate the plugin through the 'Plugins' menu in WordPress
+
+= Credits =
 This plugin stands on the shoulders of giants
 
 Owl Carousel v2.3.4
@@ -248,12 +253,6 @@ License MIT - Author : Alexandre Demode (Alex-D)
 https://github.com/Alex-D/Trumbowyg/blob/develop/src/ui/sass/trumbowyg.scss
 https://github.com/Alex-D/Trumbowyg/blob/develop/src/ui/sass/trumbowyg.scss
 https://github.com/Alex-D/Trumbowyg/blob/develop/src/trumbowyg.js
-
-
-== Installation ==
-
-1. Upload `mailpn.php` to the `/wp-content/plugins/` directory
-1. Activate the plugin through the 'Plugins' menu in WordPress
 
 == Frequently Asked Questions ==
 
@@ -310,7 +309,7 @@ The Mailing Manager - PN plugin is tested with the latest version of WordPress. 
 To uninstall the plugin, go to the 'Plugins' screen in WordPress, find the Mailing Manager - PN plugin, and click 'Deactivate'. After deactivating, you can click 'Delete' to remove the plugin and its files from your site. Note that this will not delete your recipes, but you should back up your data before uninstalling any plugin.
 
 
-== Developers ==
+= Developers =
 
 This section provides comprehensive documentation for developers who want to integrate or extend the MAILPN plugin functionality.
 
