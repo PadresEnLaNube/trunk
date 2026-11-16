@@ -2083,7 +2083,7 @@ class MAILPN_Settings {
     $meta_query = [];
 
     if (is_admin() && $pagenow == 'edit.php') {
-      switch (!empty($_GET['post_type']) && $_GET['post_type']) {
+      switch (!empty($_GET['post_type']) ? sanitize_key($_GET['post_type']) : '') {
         case 'mailpn_rec':
           if (!isset($_GET['orderby'])) {
             $query->set('orderby', 'publish_date');

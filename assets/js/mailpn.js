@@ -492,7 +492,7 @@
         popup_content += '<p>' + (mailpn_i18n.paused_daily_limit || 'Paused due to daily limit') + '</p>';
         if (result.resume_tomorrow) {
           popup_content += '<p class="mailpn-mt-8-text"><i class="material-icons-outlined mailpn-icon-16-middle">schedule</i> ';
-          popup_content += (mailpn_i18n.resume_at || 'Will resume at') + ': <strong>' + result.resume_tomorrow + '</strong></p>';
+          popup_content += (mailpn_i18n.resume_at || 'Will resume at') + ': <strong>' + mailpn_esc_html(result.resume_tomorrow) + '</strong></p>';
         }
       } else if (result.paused_daily_limit) {
         popup_content += '<p>' + (mailpn_i18n.paused_daily_limit || 'Paused due to daily limit') + '</p>';
@@ -515,9 +515,9 @@
     popup_content += '<div class="mailpn-queue-section">';
     popup_content += '<h4>' + (mailpn_i18n.statistics || 'Statistics') + '</h4>';
     popup_content += '<ul class="mailpn-queue-stats">';
-    popup_content += '<li><strong>' + (mailpn_i18n.total_pending || 'Total pending') + '</strong><div class="mailpn-queue-stat-value">' + result.total_pending + '</div></li>';
-    popup_content += '<li><strong>' + (mailpn_i18n.sent_today || 'Sent today') + '</strong><div class="mailpn-queue-stat-value">' + result.mails_sent_today + ' / ' + result.daily_limit + '</div></li>';
-    popup_content += '<li><strong>' + (mailpn_i18n.rate_limit || 'Rate limit') + '</strong><div class="mailpn-queue-stat-value">' + result.rate_limit + ' / 10min</div></li>';
+    popup_content += '<li><strong>' + (mailpn_i18n.total_pending || 'Total pending') + '</strong><div class="mailpn-queue-stat-value">' + mailpn_esc_html(result.total_pending) + '</div></li>';
+    popup_content += '<li><strong>' + (mailpn_i18n.sent_today || 'Sent today') + '</strong><div class="mailpn-queue-stat-value">' + mailpn_esc_html(result.mails_sent_today) + ' / ' + mailpn_esc_html(result.daily_limit) + '</div></li>';
+    popup_content += '<li><strong>' + (mailpn_i18n.rate_limit || 'Rate limit') + '</strong><div class="mailpn-queue-stat-value">' + mailpn_esc_html(result.rate_limit) + ' / 10min</div></li>';
     popup_content += '</ul>';
     popup_content += '</div>';
 
@@ -528,10 +528,10 @@
       popup_content += '<ul class="mailpn-queue-templates-list">';
       result.templates_in_queue.forEach(function(template) {
         popup_content += '<li>';
-        popup_content += '<strong>' + template.title + '</strong>';
-        popup_content += '<span class="mailpn-template-pending">' + template.pending + ' ' + (mailpn_i18n.pending || 'pending') + '</span>';
+        popup_content += '<strong>' + mailpn_esc_html(template.title) + '</strong>';
+        popup_content += '<span class="mailpn-template-pending">' + mailpn_esc_html(template.pending) + ' ' + (mailpn_i18n.pending || 'pending') + '</span>';
         if (template.scheduled_start) {
-          popup_content += '<span class="mailpn-template-scheduled"><i class="material-icons-outlined mailpn-icon-16-middle">schedule</i> ' + (mailpn_i18n.scheduled_for || 'Scheduled for') + ' ' + template.scheduled_start + '</span>';
+          popup_content += '<span class="mailpn-template-scheduled"><i class="material-icons-outlined mailpn-icon-16-middle">schedule</i> ' + (mailpn_i18n.scheduled_for || 'Scheduled for') + ' ' + mailpn_esc_html(template.scheduled_start) + '</span>';
         }
         popup_content += '</li>';
       });
@@ -586,7 +586,7 @@
           popup_content += '<span>' + batchLabel + '</span>';
           popup_content += '<span class="mailpn-batch-time">';
           popup_content += '<i class="material-icons-outlined">schedule</i> ';
-          popup_content += batch.time;
+          popup_content += mailpn_esc_html(batch.time);
           popup_content += '</span>';
           popup_content += '</h4>';
 
@@ -594,11 +594,11 @@
           batch.items.forEach(function(item) {
             popup_content += '<li>';
             popup_content += '<div class="mailpn-queue-item-info">';
-            popup_content += '<strong>#' + item.user_id + ' ' + item.name + '</strong>';
-            popup_content += '<span class="mailpn-user-email">' + item.email + '</span>';
-            popup_content += '<span class="mailpn-template-tag">' + item.template_title + '</span>';
+            popup_content += '<strong>#' + mailpn_esc_html(item.user_id) + ' ' + mailpn_esc_html(item.name) + '</strong>';
+            popup_content += '<span class="mailpn-user-email">' + mailpn_esc_html(item.email) + '</span>';
+            popup_content += '<span class="mailpn-template-tag">' + mailpn_esc_html(item.template_title) + '</span>';
             popup_content += '</div>';
-            popup_content += '<button class="mailpn-btn-remove-from-queue" data-mail-id="' + item.template_id + '" data-user-id="' + item.user_id + '">';
+            popup_content += '<button class="mailpn-btn-remove-from-queue" data-mail-id="' + mailpn_esc_attr(item.template_id) + '" data-user-id="' + mailpn_esc_attr(item.user_id) + '">';
             popup_content += '<i class="material-icons-outlined">delete</i>';
             popup_content += '</button>';
             popup_content += '</li>';
@@ -622,7 +622,7 @@
           popup_content += '<span>' + batchLabel + '</span>';
           popup_content += '<span class="mailpn-batch-time">';
           popup_content += '<i class="material-icons-outlined">schedule</i> ';
-          popup_content += batch.time;
+          popup_content += mailpn_esc_html(batch.time);
           popup_content += '</span>';
           popup_content += '</h4>';
 
@@ -630,11 +630,11 @@
           batch.items.forEach(function(item) {
             popup_content += '<li>';
             popup_content += '<div class="mailpn-queue-item-info">';
-            popup_content += '<strong>#' + item.user_id + ' ' + item.name + '</strong>';
-            popup_content += '<span class="mailpn-user-email">' + item.email + '</span>';
-            popup_content += '<span class="mailpn-template-tag">' + item.template_title + '</span>';
+            popup_content += '<strong>#' + mailpn_esc_html(item.user_id) + ' ' + mailpn_esc_html(item.name) + '</strong>';
+            popup_content += '<span class="mailpn-user-email">' + mailpn_esc_html(item.email) + '</span>';
+            popup_content += '<span class="mailpn-template-tag">' + mailpn_esc_html(item.template_title) + '</span>';
             popup_content += '</div>';
-            popup_content += '<button class="mailpn-btn-remove-from-queue" data-mail-id="' + item.template_id + '" data-user-id="' + item.user_id + '">';
+            popup_content += '<button class="mailpn-btn-remove-from-queue" data-mail-id="' + mailpn_esc_attr(item.template_id) + '" data-user-id="' + mailpn_esc_attr(item.user_id) + '">';
             popup_content += '<i class="material-icons-outlined">delete</i>';
             popup_content += '</button>';
             popup_content += '</li>';
@@ -649,14 +649,14 @@
       if (scheduledKeys.length > 0) {
         scheduledKeys.forEach(function(key) {
           var batch = scheduledBatches[key];
-          var batchLabel = (mailpn_i18n.scheduled_for || 'Scheduled for') + ' ' + batch.scheduled_start;
+          var batchLabel = (mailpn_i18n.scheduled_for || 'Scheduled for') + ' ' + mailpn_esc_html(batch.scheduled_start);
 
           popup_content += '<div class="mailpn-batch-group mailpn-batch-scheduled">';
           popup_content += '<h4 class="mailpn-batch-title">';
           popup_content += '<span>' + batchLabel + '</span>';
           popup_content += '<span class="mailpn-batch-time">';
           popup_content += '<i class="material-icons-outlined">event</i> ';
-          popup_content += batch.time;
+          popup_content += mailpn_esc_html(batch.time);
           popup_content += '</span>';
           popup_content += '</h4>';
 
@@ -664,11 +664,11 @@
           batch.items.forEach(function(item) {
             popup_content += '<li>';
             popup_content += '<div class="mailpn-queue-item-info">';
-            popup_content += '<strong>#' + item.user_id + ' ' + item.name + '</strong>';
-            popup_content += '<span class="mailpn-user-email">' + item.email + '</span>';
-            popup_content += '<span class="mailpn-template-tag">' + item.template_title + '</span>';
+            popup_content += '<strong>#' + mailpn_esc_html(item.user_id) + ' ' + mailpn_esc_html(item.name) + '</strong>';
+            popup_content += '<span class="mailpn-user-email">' + mailpn_esc_html(item.email) + '</span>';
+            popup_content += '<span class="mailpn-template-tag">' + mailpn_esc_html(item.template_title) + '</span>';
             popup_content += '</div>';
-            popup_content += '<button class="mailpn-btn-remove-from-queue" data-mail-id="' + item.template_id + '" data-user-id="' + item.user_id + '">';
+            popup_content += '<button class="mailpn-btn-remove-from-queue" data-mail-id="' + mailpn_esc_attr(item.template_id) + '" data-user-id="' + mailpn_esc_attr(item.user_id) + '">';
             popup_content += '<i class="material-icons-outlined">delete</i>';
             popup_content += '</button>';
             popup_content += '</li>';

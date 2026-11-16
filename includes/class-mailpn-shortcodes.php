@@ -18,7 +18,7 @@ class MAILPN_Shortcodes {
 	 */
   public function mailpn_call_to_action($atts) {
     // echo do_shortcode('[mailpn-call-to-action mailpn_call_to_action_icon="error_outline" mailpn_call_to_action_title="' . esc_html(__('Default title', 'mailpn')) . '" mailpn_call_to_action_content="' . esc_html(__('Default content', 'mailpn')) . '" mailpn_call_to_action_button_link="#" mailpn_call_to_action_button_text="' . esc_html(__('Button text', 'mailpn')) . '" mailpn_call_to_action_button_class="mailpn-class"]');
-    $a = extract(shortcode_atts(array(
+    $atts = shortcode_atts(array(
       'mailpn_call_to_action_class' => '',
       'mailpn_call_to_action_icon' => '',
       'mailpn_call_to_action_title' => '',
@@ -29,24 +29,24 @@ class MAILPN_Shortcodes {
       'mailpn_call_to_action_button_data_key' => '',
       'mailpn_call_to_action_button_data_value' => '',
       'mailpn_call_to_action_button_blank' => 0,
-    ), $atts));
+    ), $atts);
 
     ob_start();
     ?>
-      <div class="mailpn-call-to-action mailpn-text-align-center mailpn-pt-30 mailpn-pb-50 <?php echo esc_attr($mailpn_call_to_action_class); ?>">
+      <div class="mailpn-call-to-action mailpn-text-align-center mailpn-pt-30 mailpn-pb-50 <?php echo esc_attr($atts['mailpn_call_to_action_class']); ?>">
         <div class="mailpn-call-to-action-icon">
-          <i class="material-icons-outlined mailpn-font-size-75 mailpn-color-main-0"><?php echo esc_html($mailpn_call_to_action_icon); ?></i>
+          <i class="material-icons-outlined mailpn-font-size-75 mailpn-color-main-0"><?php echo esc_html($atts['mailpn_call_to_action_icon']); ?></i>
         </div>
 
-        <h4 class="mailpn-call-to-action-title mailpn-text-align-center mailpn-mt-10 mailpn-mb-20"><?php echo esc_html($mailpn_call_to_action_title); ?></h4>
-        
-        <?php if (!empty($mailpn_call_to_action_content)): ?>
-          <p class="mailpn-text-align-center"><?php echo esc_html($mailpn_call_to_action_content); ?></p>
+        <h4 class="mailpn-call-to-action-title mailpn-text-align-center mailpn-mt-10 mailpn-mb-20"><?php echo esc_html($atts['mailpn_call_to_action_title']); ?></h4>
+
+        <?php if (!empty($atts['mailpn_call_to_action_content'])): ?>
+          <p class="mailpn-text-align-center"><?php echo esc_html($atts['mailpn_call_to_action_content']); ?></p>
         <?php endif ?>
 
-        <?php if (!empty($mailpn_call_to_action_button_text)): ?>
+        <?php if (!empty($atts['mailpn_call_to_action_button_text'])): ?>
           <div class="mailpn-text-align-center mailpn-mt-20">
-            <a class="mailpn-btn mailpn-btn-transparent mailpn-margin-auto <?php echo esc_attr($mailpn_call_to_action_button_class); ?>" <?php echo ($mailpn_call_to_action_button_blank) ? 'target="_blank"' : ''; ?> href="<?php echo esc_url($mailpn_call_to_action_button_link); ?>" <?php echo (!empty($mailpn_call_to_action_button_data_key) && !empty($mailpn_call_to_action_button_data_value)) ? esc_attr($mailpn_call_to_action_button_data_key) . '="' . esc_attr($mailpn_call_to_action_button_data_value) . '"' : ''; ?>><?php echo esc_html($mailpn_call_to_action_button_text); ?></a>
+            <a class="mailpn-btn mailpn-btn-transparent mailpn-margin-auto <?php echo esc_attr($atts['mailpn_call_to_action_button_class']); ?>" <?php echo ($atts['mailpn_call_to_action_button_blank']) ? 'target="_blank"' : ''; ?> href="<?php echo esc_url($atts['mailpn_call_to_action_button_link']); ?>" <?php echo (!empty($atts['mailpn_call_to_action_button_data_key']) && !empty($atts['mailpn_call_to_action_button_data_value'])) ? esc_attr($atts['mailpn_call_to_action_button_data_key']) . '="' . esc_attr($atts['mailpn_call_to_action_button_data_value']) . '"' : ''; ?>><?php echo esc_html($atts['mailpn_call_to_action_button_text']); ?></a>
           </div>
         <?php endif ?>
       </div>
@@ -67,7 +67,7 @@ class MAILPN_Shortcodes {
    * @since    1.0.0
    */
   public function mailpn_debug_cart_shortcode($atts) {
-    if (!current_user_can('administrator')) {
+    if (!current_user_can('manage_options')) {
       return '<p>Access denied. Administrator privileges required.</p>';
     }
     
@@ -91,7 +91,7 @@ class MAILPN_Shortcodes {
    * @since    1.0.0
    */
   public function mailpn_debug_purchase_shortcode($atts) {
-    if (!current_user_can('administrator')) {
+    if (!current_user_can('manage_options')) {
       return '<p>Access denied. Administrator privileges required.</p>';
     }
     
@@ -115,7 +115,7 @@ class MAILPN_Shortcodes {
    * @since    1.0.0
    */
   public function mailpn_test_cart_processing_shortcode($atts) {
-    if (!current_user_can('administrator')) {
+    if (!current_user_can('manage_options')) {
       return '<p>Access denied. Administrator privileges required.</p>';
     }
     

@@ -13,6 +13,18 @@
 
 class MAILPN_Click_Tracking {
     /**
+     * Generate HMAC token for tracking URL verification.
+     *
+     * @param int    $mail_id The mail ID.
+     * @param int    $user_id The user ID.
+     * @param string $url     The original URL.
+     * @return string HMAC token.
+     */
+    public static function generate_tracking_token($mail_id, $user_id, $url) {
+        return wp_hash($mail_id . '|' . $user_id . '|' . $url);
+    }
+
+    /**
      * Track a click on a link
      *
      * @param int $mail_id The ID of the email
@@ -54,12 +66,12 @@ class MAILPN_Click_Tracking {
             $clicks = [];
         }
         
-        // Add new click
+        // Add new click (sanitize all stored data)
         $clicks[] = [
-            'url' => $original_url,
+            'url' => esc_url_raw($original_url),
             'clicked_at' => current_time('mysql'),
             'ip_address' => self::get_client_ip(),
-            'user_agent' => isset($_SERVER['HTTP_USER_AGENT']) ? $_SERVER['HTTP_USER_AGENT'] : ''
+            'user_agent' => isset($_SERVER['HTTP_USER_AGENT']) ? sanitize_text_field(wp_unslash($_SERVER['HTTP_USER_AGENT'])) : ''
         ];
         
         // Update meta
@@ -150,12 +162,14 @@ class MAILPN_Click_Tracking {
                 return $matches[0];
             }
 
-            // Create tracking URL
+            // Create tracking URL with HMAC token
+            $token = self::generate_tracking_token($mail_id, $user_id, $original_url);
             $tracking_url = add_query_arg([
                 'mailpn-track' => 1,
                 'mail_id' => $mail_id,
                 'user_id' => $user_id,
-                'url' => urlencode($original_url)
+                'url' => urlencode($original_url),
+                'token' => $token
             ], home_url('/'));
 
             // Replace the original URL with the tracking URL
@@ -169,14 +183,7 @@ class MAILPN_Click_Tracking {
      * @return string Client IP address
      */
     private static function get_client_ip() {
-        $ip = '';
-        if (isset($_SERVER['HTTP_CLIENT_IP'])) {
-            $ip = $_SERVER['HTTP_CLIENT_IP'];
-        } elseif (isset($_SERVER['HTTP_X_FORWARDED_FOR'])) {
-            $ip = $_SERVER['HTTP_X_FORWARDED_FOR'];
-        } elseif (isset($_SERVER['REMOTE_ADDR'])) {
-            $ip = $_SERVER['REMOTE_ADDR'];
-        }
-        return $ip;
+        $ip = isset($_SERVER['REMOTE_ADDR']) ? $_SERVER['REMOTE_ADDR'] : '';
+        return filter_var($ip, FILTER_VALIDATE_IP) ? $ip : '';
     }
 } 

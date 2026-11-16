@@ -154,7 +154,7 @@
         if (response.error_key === '') {
           resultSpan.html('<small class="mailpn-color-success">✓</small>');
         } else {
-          resultSpan.html('<small class="mailpn-color-error" title="' + (response.error_content || '') + '">✗</small>');
+          resultSpan.html('<small class="mailpn-color-error" title="' + mailpn_esc_attr(response.error_content || '') + '">✗</small>');
         }
       });
     });
@@ -182,10 +182,10 @@
 
         if (response.error_key == '') {
           mailpn_get_main_message(response.error_content);
-          result.html('<p class="mailpn-alert mailpn-alert-success">' + response.error_content + '</p>');
+          result.html('<p class="mailpn-alert mailpn-alert-success">' + mailpn_esc_html(response.error_content) + '</p>');
         } else {
           mailpn_get_main_message(response.error_content);
-          result.html('<p class="mailpn-alert mailpn-alert-error">' + response.error_content + '</p>');
+          result.html('<p class="mailpn-alert mailpn-alert-error">' + mailpn_esc_html(response.error_content) + '</p>');
         }
 
         btn.removeClass('mailpn-link-disabled');

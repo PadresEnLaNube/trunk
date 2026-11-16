@@ -377,10 +377,11 @@ class MAILPN_Post_Type_Rec
         case 'post':
           switch ($mailpn_form_subtype) {
             case 'post_new':
+              $mailpn_form_data = array();
               if (!empty($key_value)) {
                 foreach ($key_value as $key => $value) {
                   if (strpos($key, 'mailpn_') !== false) {
-                    ${$key} = $value;
+                    $mailpn_form_data[$key] = $value;
                     delete_post_meta($post_id, $key);
                   }
                 }
@@ -397,10 +398,11 @@ class MAILPN_Post_Type_Rec
 
               break;
             case 'post_edit':
+              $mailpn_form_data = array();
               if (!empty($key_value)) {
                 foreach ($key_value as $key => $value) {
                   if (strpos($key, 'mailpn_') !== false) {
-                    ${$key} = $value;
+                    $mailpn_form_data[$key] = $value;
                     delete_post_meta($post_id, $key);
                   }
                 }
@@ -420,10 +422,11 @@ class MAILPN_Post_Type_Rec
               self::mailpn_history_add($element_id);
               break;
             case 'post_uncheck':
+              $mailpn_form_data = array();
               if (!empty($key_value)) {
                 foreach ($key_value as $key => $value) {
                   if (strpos($key, 'mailpn_') !== false) {
-                    ${$key} = $value;
+                    $mailpn_form_data[$key] = $value;
                     delete_post_meta($element_id, $key);
                   }
                 }
@@ -799,7 +802,7 @@ class MAILPN_Post_Type_Rec
     // Debug log removed
 
     // Verify nonce
-    if (!wp_verify_nonce($_POST['nonce'], 'mailpn_statistics_nonce')) {
+    if (!isset($_POST['nonce']) || !wp_verify_nonce(sanitize_text_field(wp_unslash($_POST['nonce'])), 'mailpn_statistics_nonce')) {
       wp_die('Security check failed');
     }
 

@@ -881,20 +881,22 @@ class MAILPN_Post_Type_Mail
         case 'post':
           switch ($mailpn_form_subtype) {
             case 'post_new':
+              $mailpn_form_data = array();
               if (!empty($key_value)) {
                 foreach ($key_value as $key => $value) {
                   if (strpos($key, 'mailpn_') !== false) {
-                    ${$key} = $value;
+                    $mailpn_form_data[$key] = $value;
                     delete_post_meta($element_id, $key);
                   }
                 }
               }
               break;
             case 'post_edit':
+              $mailpn_form_data = array();
               if (!empty($key_value)) {
                 foreach ($key_value as $key => $value) {
                   if (strpos($key, 'mailpn_') !== false) {
-                    ${$key} = $value;
+                    $mailpn_form_data[$key] = $value;
                     delete_post_meta($element_id, $key);
                   }
                 }

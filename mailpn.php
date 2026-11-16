@@ -127,8 +127,6 @@ define('MAILPN_KSES', [
 	'form' => [
 		'id' => [],
 		'class' => [],
-		'action' => [],
-		'method' => [],
 	],
 	'input' => [
 		'name' => [],

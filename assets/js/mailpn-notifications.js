@@ -128,7 +128,7 @@ jQuery(document).ready(function($) {
                 $button.html(originalHTML).prop('disabled', false);
             },
             error: function() {
-                $icon.text(originalIcon).prop('disabled', false);
+                $button.html(originalHTML).prop('disabled', false);
             }
         });
     });

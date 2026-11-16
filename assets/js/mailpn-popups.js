@@ -67,7 +67,7 @@
               '<h3>Success</h3>' +
             '</div>' +
             '<div class="mailpn-popup-body">' +
-              '<p>' + message + '</p>' +
+              '<p>' + mailpn_esc_html(message) + '</p>' +
             '</div>' +
             '<div class="mailpn-popup-footer">' +
               '<button type="button" class="mailpn-popup-close">Close</button>' +
@@ -77,13 +77,13 @@
 
         // Remove existing popup if any
         $('#' + popupId).remove();
-        
+
         // Add popup to body
         $('body').append(popupHtml);
-        
+
         // Open popup
         this.open(popupId);
-        
+
         // Auto close after 3 seconds
         setTimeout(function() {
           MAILPN_Popups.close();
@@ -98,7 +98,7 @@
               '<h3>Error</h3>' +
             '</div>' +
             '<div class="mailpn-popup-body">' +
-              '<p>' + message + '</p>' +
+              '<p>' + mailpn_esc_html(message) + '</p>' +
             '</div>' +
             '<div class="mailpn-popup-footer">' +
               '<button type="button" class="mailpn-popup-close">Close</button>' +
@@ -108,13 +108,13 @@
 
         // Remove existing popup if any
         $('#' + popupId).remove();
-        
+
         // Add popup to body
         $('body').append(popupHtml);
-        
+
         // Open popup
         this.open(popupId);
-        
+
         // Auto close after 5 seconds for errors
         setTimeout(function() {
           MAILPN_Popups.close();

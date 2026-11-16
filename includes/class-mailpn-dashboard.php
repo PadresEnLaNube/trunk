@@ -293,7 +293,7 @@ class MAILPN_Dashboard {
 		}
 
 		// Validate $group_format against an allow-list to prevent SQL injection.
-		$allowed_formats = array( '%Y-%m-%d', '%Y-%m', '%Y' );
+		$allowed_formats = array( '%Y-%m-%d', '%Y-%m', '%Y', '%Y-%m-%d %H:00' );
 		if ( ! in_array( $group_format, $allowed_formats, true ) ) {
 			$group_format = '%Y-%m-%d';
 		}
@@ -549,6 +549,11 @@ class MAILPN_Dashboard {
 	}
 
 	public static function ajax_dashboard_stats_period() {
+		check_ajax_referer('mailpn-nonce', 'nonce');
+		if (!current_user_can('manage_options')) {
+			wp_send_json_error('Unauthorized');
+		}
+
 		$period = isset($_POST['period']) ? sanitize_text_field(wp_unslash($_POST['period'])) : 'week';
 		if (!in_array($period, self::$periods)) { $period = 'week'; }
 

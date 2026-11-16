@@ -41,24 +41,26 @@ class MAILPN_Ajax_Nopriv {
       $mailpn_ajax_keys = !empty($_POST['mailpn_ajax_keys']) ? wp_unslash($_POST['mailpn_ajax_keys']) : [];
       $mailpn_key_value = [];
 
+      $mailpn_form_data = array();
+
       if (!empty($mailpn_ajax_keys)) {
         foreach ($mailpn_ajax_keys as $mailpn_key) {
           if (strpos($mailpn_key['id'], '[]') !== false) {
             $mailpn_clear_key = str_replace('[]', '', $mailpn_key['id']);
-            ${$mailpn_clear_key} = $mailpn_key_value[$mailpn_clear_key] = [];
+            $mailpn_form_data[$mailpn_clear_key] = $mailpn_key_value[$mailpn_clear_key] = [];
 
             if (!empty($_POST[$mailpn_clear_key])) {
               foreach (wp_unslash($_POST[$mailpn_clear_key]) as $multi_key => $multi_value) {
                 $final_value = !empty($_POST[$mailpn_clear_key][$multi_key]) ? MAILPN_Forms::mailpn_sanitizer(wp_unslash($_POST[$mailpn_clear_key][$multi_key]), $mailpn_key['node'], $mailpn_key['type']) : '';
-                ${$mailpn_clear_key}[$multi_key] = $mailpn_key_value[$mailpn_clear_key][$multi_key] = $final_value;
+                $mailpn_form_data[$mailpn_clear_key][$multi_key] = $mailpn_key_value[$mailpn_clear_key][$multi_key] = $final_value;
               }
             }else{
-              ${$mailpn_clear_key} = '';
+              $mailpn_form_data[$mailpn_clear_key] = '';
               $mailpn_key_value[$mailpn_clear_key][$multi_key] = '';
             }
           }else{
             $mailpn_key_id = !empty($_POST[$mailpn_key['id']]) ? MAILPN_Forms::mailpn_sanitizer(wp_unslash($_POST[$mailpn_key['id']]), $mailpn_key['node'], $mailpn_key['type']) : '';
-            ${$mailpn_key['id']} = $mailpn_key_value[$mailpn_key['id']] = $mailpn_key_id;
+            $mailpn_form_data[$mailpn_key['id']] = $mailpn_key_value[$mailpn_key['id']] = $mailpn_key_id;
           }
         }
       }
@@ -108,6 +110,11 @@ class MAILPN_Ajax_Nopriv {
                         exit;
                       }
 
+                      $allowed_user_meta_keys = array(
+                        'mailpn_notifications', 'mailpn_newsletter', 'mailpn_newsletter_active',
+                        'mailpn_current_login', 'mailpn_last_login', 'mailpn_profile_updated',
+                      );
+
                       foreach ($mailpn_key_value as $mailpn_key => $mailpn_value) {
                         // Skip action and ajax type keys
                         if (in_array($mailpn_key, ['action', 'mailpn_ajax_nopriv_type'])) {
@@ -117,6 +124,10 @@ class MAILPN_Ajax_Nopriv {
                         // Ensure option name is prefixed with mailpn_
                         if (strpos($mailpn_key, 'mailpn_') !== 0) {
                           $mailpn_key = 'mailpn_' . $mailpn_key;
+                        }
+
+                        if (!in_array($mailpn_key, $allowed_user_meta_keys, true)) {
+                          continue;
                         }
 
                         update_user_meta($user_id, $mailpn_key, $mailpn_value);

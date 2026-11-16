@@ -340,7 +340,7 @@ class MAILPN_Notifications_Manager {
 
         // Verify the notification belongs to the user
         $notification_user_id = get_post_meta($notification_id, 'mailpn_rec_to', true);
-        if ($notification_user_id != $user_id) {
+        if ($notification_user_id !== (int) $user_id) {
             return false;
         }
 
@@ -366,7 +366,7 @@ class MAILPN_Notifications_Manager {
 
         // Verify the notification belongs to the user
         $notification_user_id = get_post_meta($notification_id, 'mailpn_rec_to', true);
-        if ($notification_user_id != $user_id) {
+        if ($notification_user_id !== (int) $user_id) {
             return false;
         }
 
@@ -479,7 +479,7 @@ class MAILPN_Notifications_Manager {
      */
     private function format_notification_date($date) {
         $timestamp = strtotime($date);
-        $now = current_time('timestamp');
+        $now = time();
         $diff = $now - $timestamp;
         
         if ($diff < 3600) { // Less than 1 hour

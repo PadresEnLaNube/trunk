@@ -87,7 +87,7 @@ class MAILPN_Functions_Post {
   public function mailpn_duplicate_post($post_id, $post_status = 'draft') {
     global $wpdb;
     $post = get_post($post_id);
-    $new_post_author = 1;
+    $new_post_author = get_current_user_id() ?: 1;
 
     if (isset($post) && $post != null) {
       $args = [

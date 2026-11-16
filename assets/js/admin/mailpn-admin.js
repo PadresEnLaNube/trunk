@@ -51,8 +51,8 @@
 
         error_list.forEach(function(error) {
           popup_content += '<li>';
-          popup_content += '<strong>#' + error.user_id + ' ' + error.name + '</strong>';
-          popup_content += '<br><a href="mailto:' + error.email + '">' + error.email + '</a>';
+          popup_content += '<strong>#' + mailpn_esc_html(error.user_id) + ' ' + mailpn_esc_html(error.name) + '</strong>';
+          popup_content += '<br><a href="mailto:' + mailpn_esc_attr(error.email) + '">' + mailpn_esc_html(error.email) + '</a>';
           popup_content += '</li>';
         });
 
@@ -726,14 +726,14 @@
         checksHTML += '<i class="material-icons-outlined mailpn-check-icon mailpn-color-' + checkColorClass + '">' + checkIcon + '</i>';
         checksHTML += '</div>';
         checksHTML += '<div class="mailpn-check-content-wrapper">';
-        checksHTML += '<strong class="mailpn-check-title">' + check.name + '</strong>';
-        checksHTML += '<p class="mailpn-check-message">' + check.message + '</p>';
+        checksHTML += '<strong class="mailpn-check-title">' + mailpn_esc_html(check.name) + '</strong>';
+        checksHTML += '<p class="mailpn-check-message">' + mailpn_esc_html(check.message) + '</p>';
 
         // Add suggestion if check failed or has warning
         if (check.suggestion && (check.status === 'failed' || check.status === 'warning')) {
           checksHTML += '<div class="mailpn-check-suggestion-box mailpn-border-color-' + checkColorClass + '">';
           checksHTML += '<strong class="mailpn-color-' + checkColorClass + '"><i class="material-icons-outlined mailpn-check-suggestion-icon">lightbulb</i> ' + (mailpn_i18n.suggestion || 'Suggestion') + ':</strong> ';
-          checksHTML += '<span class="mailpn-check-suggestion-text">' + check.suggestion + '</span>';
+          checksHTML += '<span class="mailpn-check-suggestion-text">' + mailpn_esc_html(check.suggestion) + '</span>';
           checksHTML += '</div>';
         }
 
@@ -882,7 +882,7 @@
 
         var resultHTML = '<div class="mailpn-info-banner-error">';
         resultHTML += '<i class="material-icons-outlined mailpn-vertical-align-middle mailpn-icon-error-red">error</i> ';
-        resultHTML += '<strong class="mailpn-color-dark-red">' + errorMsg + '</strong>';
+        resultHTML += '<strong class="mailpn-color-dark-red">' + mailpn_esc_html(errorMsg) + '</strong>';
         resultHTML += '</div>';
         $('#mailpn-test-email-result').html(resultHTML).removeClass('mailpn-display-none-soft');
         return;
@@ -892,7 +892,7 @@
 
       var resultHTML = '<div class="mailpn-info-banner-success-alt">';
       resultHTML += '<i class="material-icons-outlined mailpn-vertical-align-middle mailpn-color-success">check_circle</i> ';
-      resultHTML += '<strong class="mailpn-color-dark-green">' + result.message + '</strong>';
+      resultHTML += '<strong class="mailpn-color-dark-green">' + mailpn_esc_html(result.message) + '</strong>';
       resultHTML += '<p class="mailpn-m-10-0-5 mailpn-text-light-gray">';
       resultHTML += (mailpn_i18n.check_mailtester_results || 'Go back to Mail-Tester and click "Then check your score" to see your deliverability report.');
       resultHTML += '</p>';

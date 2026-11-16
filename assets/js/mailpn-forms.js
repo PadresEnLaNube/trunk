@@ -245,7 +245,7 @@
           $(attachments_arr).each(function(e){
             var sep = (e != (attachments_arr.length - 1))  ? ',' : '';
             ids += $(this)[0].id + sep;
-            mailpn_images_block.append('<img src="' + $(this)[0].url + '" class="">');
+            mailpn_images_block.append('<img src="' + mailpn_esc_attr($(this)[0].url) + '" class="">');
           });
 
           mailpn_input_btn.text((mailpn_images_block.attr('data-mailpn-multiple') == 'true') ? mailpn_i18n.select_images : mailpn_i18n.select_image);
@@ -307,7 +307,7 @@
           $(attachments_arr).each(function(e){
             var sep = (e != (attachments_arr.length - 1))  ? ',' : '';
             ids += $(this)[0].id + sep;
-            mailpn_audios_block.append('<div class="mailpn-audio mailpn-tooltip" title="' + $(this)[0].title + '"><i class="dashicons dashicons-media-audio"></i></div>');
+            mailpn_audios_block.append('<div class="mailpn-audio mailpn-tooltip" title="' + mailpn_esc_attr($(this)[0].title) + '"><i class="dashicons dashicons-media-audio"></i></div>');
           });
 
           mailpn_input_btn.text((mailpn_audios_block.attr('data-mailpn-multiple') == 'true') ? mailpn_i18n.select_audios : mailpn_i18n.select_audio);
@@ -369,7 +369,7 @@
           $(attachments_arr).each(function(e){
             var sep = (e != (attachments_arr.length - 1))  ? ',' : '';
             ids += $(this)[0].id + sep;
-            mailpn_videos_block.append('<div class="mailpn-video mailpn-tooltip" title="' + $(this)[0].title + '"><i class="dashicons dashicons-media-video"></i></div>');
+            mailpn_videos_block.append('<div class="mailpn-video mailpn-tooltip" title="' + mailpn_esc_attr($(this)[0].title) + '"><i class="dashicons dashicons-media-video"></i></div>');
           });
 
           mailpn_input_btn.text((mailpn_videos_block.attr('data-mailpn-multiple') == 'true') ? mailpn_i18n.select_videos : mailpn_i18n.select_video);
@@ -428,7 +428,7 @@
           $(attachments_arr).each(function(e){
             var sep = (e != (attachments_arr.length - 1))  ? ',' : '';
             ids += $(this)[0].id + sep;
-            mailpn_files_block.append('<embed src="' + $(this)[0].url + '" type="application/pdf" class="mailpn-embed-file"/>');
+            mailpn_files_block.append('<embed src="' + mailpn_esc_attr($(this)[0].url) + '" type="application/pdf" class="mailpn-embed-file"/>');
           });
 
           mailpn_input_btn.text((mailpn_files_block.attr('data-mailpn-multiple') == 'true') ? mailpn_i18n.edit_files : mailpn_i18n.edit_file);

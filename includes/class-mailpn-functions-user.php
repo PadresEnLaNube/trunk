@@ -21,6 +21,10 @@ class MAILPN_Functions_User {
     if (!empty($user_id)) {
       $user_info = get_userdata($user_id);
 
+      if (!$user_info) {
+        return '';
+      }
+
       if (!empty($user_info->first_name) && !empty($user_info->last_name)) {
         return $user_info->first_name . ' ' . $user_info->last_name;
       }elseif (!empty($user_info->first_name)) {
@@ -77,13 +81,15 @@ class MAILPN_Functions_User {
           $user_id = wp_create_user($mailpn_user_login, $mailpn_user_password, $mailpn_user_email);
         }
       }else{
-        $user_id = get_user_by('email', $mailpn_user_email)->ID;
+        $existing_user = get_user_by('email', $mailpn_user_email);
+        $user_id = $existing_user ? $existing_user->ID : 0;
       }
     }else{
       if (!username_exists($mailpn_user_login)) {
         $user_id = wp_create_user($mailpn_user_login, $mailpn_user_password);
       }else{
-        $user_id = get_user_by('login', $mailpn_user_login)->ID;
+        $existing_user = get_user_by('login', $mailpn_user_login);
+        $user_id = $existing_user ? $existing_user->ID : 0;
       }
     }
 
@@ -96,6 +102,7 @@ class MAILPN_Functions_User {
     $user = new WP_User($user_id);
     if (!empty($mailpn_user_role)) {
       foreach ($mailpn_user_role as $new_role) {
+        if (!wp_roles()->is_role($new_role)) { continue; }
         $user->add_role($new_role);
       }
     }
@@ -120,10 +127,10 @@ class MAILPN_Functions_User {
 
     if(!empty($current_login_time)){
       update_user_meta($user_id, 'mailpn_last_login', $current_login_time);
-      update_user_meta($user_id, 'mailpn_current_login', current_time('timestamp'));
+      update_user_meta($user_id, 'mailpn_current_login', time());
     }else {
-      update_user_meta($user_id, 'mailpn_current_login', current_time('timestamp'));
-      update_user_meta($user_id, 'mailpn_last_login', current_time('timestamp'));
+      update_user_meta($user_id, 'mailpn_current_login', time());
+      update_user_meta($user_id, 'mailpn_last_login', time());
     }
 
     update_user_meta($user_id, 'userspn_newsletter_active', true);

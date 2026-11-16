@@ -1,3 +1,18 @@
+/**
+ * Escape HTML special characters to prevent XSS.
+ */
+function mailpn_esc_html(str) {
+    if (typeof str !== 'string') str = String(str);
+    var div = document.createElement('div');
+    div.appendChild(document.createTextNode(str));
+    return div.innerHTML;
+}
+
+function mailpn_esc_attr(str) {
+    if (typeof str !== 'string') str = String(str);
+    return str.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/'/g, '&#39;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+
 (function($) {
 	'use strict';
 

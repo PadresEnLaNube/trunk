@@ -131,7 +131,8 @@ class MAILPN_Forms {
                   <p class="mailpn-m-10"><?php esc_html_e('No file found', 'mailpn'); ?></p>
                 <?php else: ?>
                   <p class="mailpn-m-10">
-                    <a href="<?php echo esc_url(get_post_meta($mailpn_id, $mailpn_input['id'], true)['url']); ?>" target="_blank"><?php echo esc_html(basename(get_post_meta($mailpn_id, $mailpn_input['id'], true)['url'])); ?></a>
+                    <?php $mailpn_file_meta = get_post_meta($mailpn_id, $mailpn_input['id'], true); ?>
+                    <a href="<?php echo esc_url($mailpn_file_meta['url']); ?>" target="_blank"><?php echo esc_html(basename($mailpn_file_meta['url'])); ?></a>
                   </p>
                 <?php endif ?>
               <?php
@@ -158,7 +159,7 @@ class MAILPN_Forms {
                   <?php endif ?>
                 </div>
 
-                <input type="<?php echo esc_attr($mailpn_input['type']); ?>" id="<?php echo esc_attr($mailpn_input['id']) . ((array_key_exists('multiple', $mailpn_input) && $mailpn_input['multiple']) ? '[]' : ''); ?>" name="<?php echo esc_attr($mailpn_input['id']); ?>" class="mailpn-input-range <?php echo array_key_exists('class', $mailpn_input) ? esc_attr($mailpn_input['class']) : ''; ?>" <?php echo ((array_key_exists('required', $mailpn_input) && $mailpn_input['required'] == true) ? 'required' : ''); ?> <?php echo (((array_key_exists('disabled', $mailpn_input) && $mailpn_input['disabled'] == 'true') || $disabled) ? 'disabled' : ''); ?> <?php echo (isset($mailpn_input['mailpn_max']) ? 'max=' . esc_attr($mailpn_input['mailpn_max']) : ''); ?> <?php echo (isset($mailpn_input['mailpn_min']) ? 'min=' . esc_attr($mailpn_input['mailpn_min']) : ''); ?> <?php echo (((array_key_exists('step', $mailpn_input) && $mailpn_input['step'] != '')) ? 'step="' . esc_attr($mailpn_input['step']) . '"' : ''); ?> <?php echo (array_key_exists('multiple', $mailpn_input) && $mailpn_input['multiple'] ? 'multiple' : ''); ?> value="<?php echo (!empty($mailpn_input['button_text']) ? esc_html($mailpn_input['button_text']) : esc_html($mailpn_value)); ?>"/>
+                <input type="<?php echo esc_attr($mailpn_input['type']); ?>" id="<?php echo esc_attr($mailpn_input['id']) . ((array_key_exists('multiple', $mailpn_input) && $mailpn_input['multiple']) ? '[]' : ''); ?>" name="<?php echo esc_attr($mailpn_input['id']); ?>" class="mailpn-input-range <?php echo array_key_exists('class', $mailpn_input) ? esc_attr($mailpn_input['class']) : ''; ?>" <?php echo ((array_key_exists('required', $mailpn_input) && $mailpn_input['required'] == true) ? 'required' : ''); ?> <?php echo (((array_key_exists('disabled', $mailpn_input) && $mailpn_input['disabled'] == 'true') || $disabled) ? 'disabled' : ''); ?> <?php echo (isset($mailpn_input['mailpn_max']) ? 'max="' . esc_attr($mailpn_input['mailpn_max']) . '"' : ''); ?> <?php echo (isset($mailpn_input['mailpn_min']) ? 'min="' . esc_attr($mailpn_input['mailpn_min']) . '"' : ''); ?> <?php echo (((array_key_exists('step', $mailpn_input) && $mailpn_input['step'] != '')) ? 'step="' . esc_attr($mailpn_input['step']) . '"' : ''); ?> <?php echo (array_key_exists('multiple', $mailpn_input) && $mailpn_input['multiple'] ? 'multiple' : ''); ?> value="<?php echo (!empty($mailpn_input['button_text']) ? esc_html($mailpn_input['button_text']) : esc_html($mailpn_value)); ?>"/>
                 <h3 class="mailpn-input-range-output"></h3>
               </div>
             <?php
@@ -245,7 +246,7 @@ class MAILPN_Forms {
             break;
           default:
             ?>
-              <input id="<?php echo esc_attr($mailpn_input['id']) . ((array_key_exists('multiple', $mailpn_input) && $mailpn_input['multiple']) ? '[]' : ''); ?>" name="<?php echo esc_attr($mailpn_input['id']) . ((array_key_exists('multiple', $mailpn_input) && $mailpn_input['multiple']) ? '[]' : ''); ?>" <?php echo (array_key_exists('multiple', $mailpn_input) && $mailpn_input['multiple'] ? 'multiple' : ''); ?> class="mailpn-field <?php echo array_key_exists('class', $mailpn_input) ? esc_attr($mailpn_input['class']) : ''; ?>" type="<?php echo esc_attr($mailpn_input['type']); ?>" <?php echo ((array_key_exists('required', $mailpn_input) && $mailpn_input['required'] == true) ? 'required' : ''); ?> <?php echo (((array_key_exists('disabled', $mailpn_input) && $mailpn_input['disabled'] == 'true') || $disabled) ? 'disabled' : ''); ?> <?php echo (((array_key_exists('step', $mailpn_input) && $mailpn_input['step'] != '')) ? 'step="' . esc_attr($mailpn_input['step']) . '"' : ''); ?> <?php echo (isset($mailpn_input['max']) ? 'max=' . esc_attr($mailpn_input['max']) : ''); ?> <?php echo (isset($mailpn_input['min']) ? 'min=' . esc_attr($mailpn_input['min']) : ''); ?> <?php echo (isset($mailpn_input['pattern']) ? 'pattern=' . esc_attr($mailpn_input['pattern']) : ''); ?> <?php echo (isset($mailpn_input['accept']) ? 'accept="' . esc_attr($mailpn_input['accept']) . '"' : ''); ?> <?php if ($mailpn_input['type'] !== 'file'): ?>value="<?php echo (!empty($mailpn_input['button_text']) ? esc_html($mailpn_input['button_text']) : esc_html($mailpn_value)); ?>"<?php endif; ?> placeholder="<?php echo (array_key_exists('placeholder', $mailpn_input) ? esc_html($mailpn_input['placeholder']) : ''); ?>" <?php echo wp_kses_post($mailpn_parent_block); ?>/>
+              <input id="<?php echo esc_attr($mailpn_input['id']) . ((array_key_exists('multiple', $mailpn_input) && $mailpn_input['multiple']) ? '[]' : ''); ?>" name="<?php echo esc_attr($mailpn_input['id']) . ((array_key_exists('multiple', $mailpn_input) && $mailpn_input['multiple']) ? '[]' : ''); ?>" <?php echo (array_key_exists('multiple', $mailpn_input) && $mailpn_input['multiple'] ? 'multiple' : ''); ?> class="mailpn-field <?php echo array_key_exists('class', $mailpn_input) ? esc_attr($mailpn_input['class']) : ''; ?>" type="<?php echo esc_attr($mailpn_input['type']); ?>" <?php echo ((array_key_exists('required', $mailpn_input) && $mailpn_input['required'] == true) ? 'required' : ''); ?> <?php echo (((array_key_exists('disabled', $mailpn_input) && $mailpn_input['disabled'] == 'true') || $disabled) ? 'disabled' : ''); ?> <?php echo (((array_key_exists('step', $mailpn_input) && $mailpn_input['step'] != '')) ? 'step="' . esc_attr($mailpn_input['step']) . '"' : ''); ?> <?php echo (isset($mailpn_input['max']) ? 'max="' . esc_attr($mailpn_input['max']) . '"' : ''); ?> <?php echo (isset($mailpn_input['min']) ? 'min="' . esc_attr($mailpn_input['min']) . '"' : ''); ?> <?php echo (isset($mailpn_input['pattern']) ? 'pattern="' . esc_attr($mailpn_input['pattern']) . '"' : ''); ?> <?php echo (isset($mailpn_input['accept']) ? 'accept="' . esc_attr($mailpn_input['accept']) . '"' : ''); ?> <?php if ($mailpn_input['type'] !== 'file'): ?>value="<?php echo (!empty($mailpn_input['button_text']) ? esc_html($mailpn_input['button_text']) : esc_html($mailpn_value)); ?>"<?php endif; ?> placeholder="<?php echo (array_key_exists('placeholder', $mailpn_input) ? esc_html($mailpn_input['placeholder']) : ''); ?>" <?php echo wp_kses_post($mailpn_parent_block); ?>/>
             <?php
             break;
         }
@@ -258,13 +259,16 @@ class MAILPN_Forms {
               <?php 
                 switch ($mailpn_type) {
                   case 'user':
-                    $mailpn_selected_values = !empty(get_user_meta($mailpn_id, $mailpn_input['id'], true)) ? get_user_meta($mailpn_id, $mailpn_input['id'], true) : [];
+                    $mailpn_selected_values = get_user_meta($mailpn_id, $mailpn_input['id'], true);
+                    $mailpn_selected_values = !empty($mailpn_selected_values) ? $mailpn_selected_values : [];
                     break;
                   case 'post':
-                    $mailpn_selected_values = !empty(get_post_meta($mailpn_id, $mailpn_input['id'], true)) ? get_post_meta($mailpn_id, $mailpn_input['id'], true) : [];
+                    $mailpn_selected_values = get_post_meta($mailpn_id, $mailpn_input['id'], true);
+                    $mailpn_selected_values = !empty($mailpn_selected_values) ? $mailpn_selected_values : [];
                     break;
                   case 'option':
-                    $mailpn_selected_values = !empty(get_option($mailpn_input['id'])) ? get_option($mailpn_input['id']) : [];
+                    $mailpn_selected_values = get_option($mailpn_input['id']);
+                    $mailpn_selected_values = !empty($mailpn_selected_values) ? $mailpn_selected_values : [];
                     break;
                 }
               ?>

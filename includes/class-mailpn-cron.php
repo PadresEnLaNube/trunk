@@ -161,7 +161,10 @@ class MAILPN_Cron {
     $settings_plugin = new MAILPN_Settings();
 
     // Process emails in a loop until no more are ready to be sent
-    while (true) {
+    $max_iterations = 50;
+    $iteration = 0;
+    while ($iteration < $max_iterations) {
+      $iteration++;
       $scheduled_emails = get_option('mailpn_scheduled_welcome_emails', []);
       
       // Ensure $scheduled_emails is always an array

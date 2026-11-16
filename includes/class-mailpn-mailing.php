@@ -183,7 +183,7 @@ class MAILPN_Mailing {
 
     // Time window check (skip for system emails)
     if (!$is_system_email && !empty($mailpn_id) && get_post_meta($mailpn_id, 'mailpn_time', true) === 'on') {
-      $mailpn_now = current_time('timestamp');
+      $mailpn_now = time();
 
       $date_start = get_post_meta($mailpn_id, 'mailpn_date_start', true);
       $time_start = get_post_meta($mailpn_id, 'mailpn_time_start', true);
@@ -262,7 +262,7 @@ class MAILPN_Mailing {
       $external_paths = is_array($atts['mailpn_attachments_paths'])
         ? $atts['mailpn_attachments_paths']
         : (is_serialized($atts['mailpn_attachments_paths'])
-          ? unserialize($atts['mailpn_attachments_paths'])
+          ? maybe_unserialize($atts['mailpn_attachments_paths'])
           : explode(',', $atts['mailpn_attachments_paths']));
 
       foreach ($external_paths as $path) {
@@ -431,7 +431,8 @@ class MAILPN_Mailing {
 
       // Log to custom error file for debugging
       $upload_dir = wp_upload_dir();
-      $log_file = $upload_dir['basedir'] . '/mailpn-email-errors.log';
+      $log_dir = $upload_dir['basedir'] . '/mailpn-logs';
+      $log_file = $log_dir . '/mailpn-email-errors.log';
       $log_message = sprintf(
         "[%s] Email Send Failed\nRecipient: %s\nType: %s\nSubject: %s\nError: %s\n\n",
         current_time('mysql'),
@@ -440,6 +441,7 @@ class MAILPN_Mailing {
         $mailpn_subject,
         $error_message
       );
+      MAILPN_Debug::ensure_log_directory_public($log_dir);
       file_put_contents($log_file, $log_message, FILE_APPEND | LOCK_EX);
 
       $post_functions->mailpn_insert_post($mailpn_subject, $mailpn_message, '', esc_url($mailpn_subject), 'mailpn_rec', 'publish', 1, 0, [], [], [
@@ -603,17 +605,8 @@ class MAILPN_Mailing {
         $phpmailer->Username = $smtp_username;
         $phpmailer->Password = $smtp_password;
         
-        // Additional Gmail-specific settings
-        if (strpos($smtp_host, 'gmail.com') !== false) {
-          // Gmail requires these specific settings
-          $phpmailer->SMTPOptions = array(
-            'ssl' => array(
-              'verify_peer' => false,
-              'verify_peer_name' => false,
-              'allow_self_signed' => true
-            )
-          );
-        }
+        // Gmail-specific SSL verification override removed for security.
+        // If needed, configure SSL settings at the server level instead.
       }
 
       // Set sender information if configured
@@ -1030,9 +1023,10 @@ class MAILPN_Mailing {
   }
 
   public function mailpn_user_name($atts) {
-    $a = extract(shortcode_atts([
+    $atts = shortcode_atts([
       'user_id' => 0,
-    ], $atts));
+    ], $atts);
+    $user_id = $atts['user_id'];
 
     if (!empty($user_id)) {
       $user_info = get_userdata($user_id);
@@ -1050,9 +1044,10 @@ class MAILPN_Mailing {
   }
 
   public function mailpn_post_name($atts) {
-    $a = extract(shortcode_atts([
+    $atts = shortcode_atts([
       'post_id' => 0,
-    ], $atts));
+    ], $atts);
+    $post_id = $atts['post_id'];
 
     if (!empty($post_id)) {
       ob_start();
@@ -1202,10 +1197,11 @@ class MAILPN_Mailing {
 
   public function mailpn_tools($atts) {
     /* echo do_shortcode('[mailpn-tools post_id="1"]'); */
-    $a = extract(shortcode_atts([
+    $atts = shortcode_atts([
       'post_id' => 0,
-    ], $atts));
-  
+    ], $atts);
+    $post_id = $atts['post_id'];
+
     if (empty($post_id)) {
       return false;
     }
@@ -1653,7 +1649,7 @@ class MAILPN_Mailing {
             });
 
             if (!empty($pending_for_tpl)) {
-              $now_ts = current_time('timestamp');
+              $now_ts = time();
               ?>
               <div class="mailpn-status-body mailpn-section-body">
                 <h4 class="mailpn-section-header-mini">
@@ -1987,13 +1983,13 @@ class MAILPN_Mailing {
       update_option('mailpn_mails_sent_today_last_reset', $current_date);
     }
 
-    $mailpn_mails_sent_today = (!empty(get_option('mailpn_mails_sent_today'))) ? get_option('mailpn_mails_sent_today') : 0;
-    $mails_sent_every_ten_minutes = (!empty(get_option('mailpn_sent_every_ten_minutes'))) ? get_option('mailpn_sent_every_ten_minutes') : 5;
-    $mails_sent_every_day = (!empty(get_option('mailpn_sent_every_day'))) ? get_option('mailpn_sent_every_day') : 500;
+    $mailpn_mails_sent_today = get_option('mailpn_mails_sent_today', 0);
+    $mails_sent_every_ten_minutes = get_option('mailpn_sent_every_ten_minutes', 5);
+    $mails_sent_every_day = get_option('mailpn_sent_every_day', 500);
 
     // Get consecutive errors counter and limit
     $consecutive_errors_count = get_option('mailpn_consecutive_errors_count', 0);
-    $consecutive_errors_limit = (!empty(get_option('mailpn_consecutive_errors_limit'))) ? intval(get_option('mailpn_consecutive_errors_limit')) : 10;
+    $consecutive_errors_limit = intval(get_option('mailpn_consecutive_errors_limit', 10));
 
     if (!empty($mailpn_queue)) {
       if (empty($mailpn_queue_paused)) {
@@ -2013,7 +2009,7 @@ class MAILPN_Mailing {
           if (!empty($mail_users)) {
             // Time window check: skip this template if outside its time window
             if (get_post_meta($mail_id, 'mailpn_time', true) === 'on') {
-              $mailpn_now = current_time('timestamp');
+              $mailpn_now = time();
               $date_start = get_post_meta($mail_id, 'mailpn_date_start', true);
               $time_start = get_post_meta($mail_id, 'mailpn_time_start', true);
               $date_end   = get_post_meta($mail_id, 'mailpn_date_end', true);
@@ -2122,7 +2118,7 @@ Site: %4$s', 'mailpn' ),
 
                 update_post_meta($mail_id, 'mailpn_status', 'sent');
 
-                $mailpn_meta_value = current_time('timestamp');
+                $mailpn_meta_value = time();
                 $existing_timestamps = get_post_meta($mail_id, 'mailpn_timestamp_sent', true);
                 if (empty($existing_timestamps) || !is_array($existing_timestamps)) {
                   update_post_meta($mail_id, 'mailpn_timestamp_sent', [$mailpn_meta_value]);
@@ -2132,8 +2128,6 @@ Site: %4$s', 'mailpn' ),
                 }
               }
 
-              update_option('mailpn_queue', $mailpn_queue);
-
               if ($mail_result) {
                 $mailing_counter++;
               }
@@ -2141,6 +2135,7 @@ Site: %4$s', 'mailpn' ),
               if ($mailing_counter >= $mails_sent_every_ten_minutes) {
                 $mailpn_mails_sent_today = $mailpn_mails_sent_today + $mailing_counter;
                 update_option('mailpn_mails_sent_today', $mailpn_mails_sent_today);
+                update_option('mailpn_queue', $mailpn_queue);
 
                 if ($mailpn_mails_sent_today >= ($mails_sent_every_day - $mails_sent_every_ten_minutes)) {
                   update_option('mailpn_queue_paused', strtotime('now'));
@@ -2149,6 +2144,8 @@ Site: %4$s', 'mailpn' ),
                 return true;
               }
             }
+
+            update_option('mailpn_queue', $mailpn_queue);
           }else{
             // Empty queue entry for this mail_id: clean it up and mark as sent
             // if the status was still 'queue' (meaning it was in progress).
@@ -2166,7 +2163,7 @@ Site: %4$s', 'mailpn' ),
               $last_ts = (!empty($existing_timestamps) && is_array($existing_timestamps)) ? end($existing_timestamps) : 0;
               // Only append a timestamp if none exists or the last one is older than 1 hour
               if (empty($last_ts) || (time() - $last_ts) > HOUR_IN_SECONDS) {
-                $mailpn_meta_value = current_time('timestamp');
+                $mailpn_meta_value = time();
                 if (empty($existing_timestamps) || !is_array($existing_timestamps)) {
                   update_post_meta($mail_id, 'mailpn_timestamp_sent', [$mailpn_meta_value]);
                 } else {
@@ -2303,7 +2300,6 @@ Site: %4$s', 'mailpn' ),
         if (!array_key_exists($mail_id, $mailpn_queue) || (array_key_exists($mail_id, $mailpn_queue) && !in_array($user_id, $mailpn_queue[$mail_id]))) {
           if (!array_key_exists($mail_id, $mailpn_queue)) {
             $mailpn_queue[$mail_id] = [];
-            update_option('mailpn_queue', $mailpn_queue);
           }
 
           $mailpn_queue[$mail_id][] = $user_id;

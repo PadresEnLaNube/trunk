@@ -334,10 +334,12 @@ class MAILPN_Debug {
         
         // Also save to a custom debug file
         $upload_dir = wp_upload_dir();
-        $debug_file = $upload_dir['basedir'] . '/mailpn-debug.log';
+        $log_dir = $upload_dir['basedir'] . '/mailpn-logs';
+        $debug_file = $log_dir . '/mailpn-debug.log';
         $timestamp = current_time('Y-m-d H:i:s');
         $log_entry = "[{$timestamp}] {$log_message}\n";
-        
+
+        self::ensure_log_directory($log_dir);
         file_put_contents($debug_file, $log_entry, FILE_APPEND | LOCK_EX);
     }
     
@@ -349,7 +351,7 @@ class MAILPN_Debug {
      */
     public static function get_debug_log() {
         $upload_dir = wp_upload_dir();
-        $debug_file = $upload_dir['basedir'] . '/mailpn-debug.log';
+        $debug_file = $upload_dir['basedir'] . '/mailpn-logs/mailpn-debug.log';
         
         if (!file_exists($debug_file)) {
             return 'Debug log file does not exist.';
@@ -371,7 +373,7 @@ class MAILPN_Debug {
      */
     public static function clear_debug_log() {
         $upload_dir = wp_upload_dir();
-        $debug_file = $upload_dir['basedir'] . '/mailpn-debug.log';
+        $debug_file = $upload_dir['basedir'] . '/mailpn-logs/mailpn-debug.log';
 
         if (file_exists($debug_file)) {
             wp_delete_file($debug_file);
@@ -387,7 +389,7 @@ class MAILPN_Debug {
      */
     public static function get_email_error_log($lines = 100) {
         $upload_dir = wp_upload_dir();
-        $error_file = $upload_dir['basedir'] . '/mailpn-email-errors.log';
+        $error_file = $upload_dir['basedir'] . '/mailpn-logs/mailpn-email-errors.log';
 
         if (!file_exists($error_file)) {
             return 'Email error log file does not exist yet. No errors have been logged.';
@@ -428,7 +430,7 @@ class MAILPN_Debug {
      */
     public static function clear_email_error_log() {
         $upload_dir = wp_upload_dir();
-        $error_file = $upload_dir['basedir'] . '/mailpn-email-errors.log';
+        $error_file = $upload_dir['basedir'] . '/mailpn-logs/mailpn-email-errors.log';
 
         if (file_exists($error_file)) {
             wp_delete_file($error_file);
@@ -443,7 +445,7 @@ class MAILPN_Debug {
      */
     public static function get_email_error_stats() {
         $upload_dir = wp_upload_dir();
-        $error_file = $upload_dir['basedir'] . '/mailpn-email-errors.log';
+        $error_file = $upload_dir['basedir'] . '/mailpn-logs/mailpn-email-errors.log';
 
         if (!file_exists($error_file)) {
             return [
@@ -489,5 +491,39 @@ class MAILPN_Debug {
             'file_size_human' => size_format($file_size),
             'last_error' => $last_error_line,
         ];
+    }
+
+    /**
+     * Public wrapper for ensure_log_directory for use by other classes
+     *
+     * @param string $log_dir Absolute path to the log directory
+     * @since    1.0.0
+     */
+    public static function ensure_log_directory_public($log_dir) {
+        self::ensure_log_directory($log_dir);
+    }
+
+    /**
+     * Ensure the log directory exists with .htaccess protection
+     *
+     * @param string $log_dir Absolute path to the log directory
+     * @since    1.0.0
+     */
+    private static function ensure_log_directory($log_dir) {
+        if (!is_dir($log_dir)) {
+            wp_mkdir_p($log_dir);
+
+            // Protect the directory from direct web access
+            $htaccess = $log_dir . '/.htaccess';
+            if (!file_exists($htaccess)) {
+                file_put_contents($htaccess, "Deny from all\n");
+            }
+
+            // Also add an index.php for servers that ignore .htaccess
+            $index = $log_dir . '/index.php';
+            if (!file_exists($index)) {
+                file_put_contents($index, "<?php\n// Silence is golden.\n");
+            }
+        }
     }
 }

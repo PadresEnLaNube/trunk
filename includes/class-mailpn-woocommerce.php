@@ -120,7 +120,11 @@ class MAILPN_WooCommerce {
         if (!is_user_logged_in()) {
             wp_die();
         }
-        
+
+        if (!isset($_POST['nonce']) || !wp_verify_nonce(sanitize_text_field(wp_unslash($_POST['nonce'])), 'mailpn-nonce')) {
+            wp_die();
+        }
+
         $user_id = get_current_user_id();
         
         // Get current cart items

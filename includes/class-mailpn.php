@@ -312,20 +312,24 @@ class MAILPN
 				// Try to directly manipulate Polylang's internal options
 				$options = get_option('polylang');
 				if ($options && is_array($options)) {
-					// Add our post types to Polylang's translatable post types
+					$needs_update = false;
 					if (!isset($options['post_types'])) {
 						$options['post_types'] = array();
 					}
-					$options['post_types']['mailpn_mail'] = 'mailpn_mail';
-
-					// Add our taxonomies to Polylang's translatable taxonomies
+					if (!isset($options['post_types']['mailpn_mail'])) {
+						$options['post_types']['mailpn_mail'] = 'mailpn_mail';
+						$needs_update = true;
+					}
 					if (!isset($options['taxonomies'])) {
 						$options['taxonomies'] = array();
 					}
-					$options['taxonomies']['mailpn_mail_category'] = 'mailpn_mail_category';
-
-					// Update the options
-					update_option('polylang', $options);
+					if (!isset($options['taxonomies']['mailpn_mail_category'])) {
+						$options['taxonomies']['mailpn_mail_category'] = 'mailpn_mail_category';
+						$needs_update = true;
+					}
+					if ($needs_update) {
+						update_option('polylang', $options);
+					}
 				}
 			}
 		}
@@ -338,17 +342,24 @@ class MAILPN
 					// Similar direct manipulation approach
 					$options = get_option('polylang');
 					if ($options && is_array($options)) {
+						$needs_update = false;
 						if (!isset($options['post_types'])) {
 							$options['post_types'] = array();
 						}
-						$options['post_types']['mailpn_mail'] = 'mailpn_mail';
-
+						if (!isset($options['post_types']['mailpn_mail'])) {
+							$options['post_types']['mailpn_mail'] = 'mailpn_mail';
+							$needs_update = true;
+						}
 						if (!isset($options['taxonomies'])) {
 							$options['taxonomies'] = array();
 						}
-						$options['taxonomies']['mailpn_mail_category'] = 'mailpn_mail_category';
-
-						update_option('polylang', $options);
+						if (!isset($options['taxonomies']['mailpn_mail_category'])) {
+							$options['taxonomies']['mailpn_mail_category'] = 'mailpn_mail_category';
+							$needs_update = true;
+						}
+						if ($needs_update) {
+							update_option('polylang', $options);
+						}
 					}
 				}
 			} catch (Exception $e) {
@@ -370,7 +381,6 @@ class MAILPN
 		$this->mailpn_loader->mailpn_add_action('wp_enqueue_scripts', $plugin_common, 'mailpn_enqueue_scripts');
 		$this->mailpn_loader->mailpn_add_action('admin_enqueue_scripts', $plugin_common, 'mailpn_enqueue_styles');
 		$this->mailpn_loader->mailpn_add_action('admin_enqueue_scripts', $plugin_common, 'mailpn_enqueue_scripts');
-		$this->mailpn_loader->mailpn_add_filter('body_class', $plugin_common, 'mailpn_body_classes');
 		$this->mailpn_loader->mailpn_add_filter('body_class', $plugin_common, 'mailpn_body_classes');
 
 		$plugin_post_type_mail = new MAILPN_Post_Type_Mail();
@@ -403,18 +413,29 @@ class MAILPN
 			$vars[] = 'mail_id';
 			$vars[] = 'user_id';
 			$vars[] = 'url';
+			$vars[] = 'token';
 			return $vars;
 		});
 
 		add_action('template_redirect', function () {
 			if (get_query_var('mailpn-track')) {
-				$mail_id = get_query_var('mail_id');
-				$user_id = get_query_var('user_id');
+				$mail_id = intval(get_query_var('mail_id'));
+				$user_id = intval(get_query_var('user_id'));
 				$url = urldecode(get_query_var('url'));
 
 				if ($mail_id && $user_id && $url) {
-					MAILPN_Click_Tracking::track_click($mail_id, $user_id, $url);
-					wp_redirect($url);
+					// Verify HMAC token to prevent click fraud and open redirect
+					$token = sanitize_text_field(get_query_var('token'));
+					$expected_token = MAILPN_Click_Tracking::generate_tracking_token($mail_id, $user_id, $url);
+
+					if (empty($token) || !hash_equals($expected_token, $token)) {
+						wp_die(esc_html__('Invalid tracking link.', 'mailpn'), '', array('response' => 403));
+					}
+
+					// Validate URL to prevent open redirect
+					$safe_url = wp_validate_redirect($url, home_url('/'));
+					MAILPN_Click_Tracking::track_click($mail_id, $user_id, $safe_url);
+					wp_redirect($safe_url);
 					exit;
 				}
 			}
@@ -659,11 +680,11 @@ class MAILPN
 		if (get_option('mailpn_smtp_enabled') === 'on' && get_option('mailpn_smtp_wp_native_emails') === 'on') {
 			add_action('phpmailer_init', [$plugin_mailing, 'mailpn_configure_smtp']);
 		}
-		if (get_option('mailpn_password_new') == 'on') {
+		if (get_option('mailpn_password_new') === 'on') {
 			$this->mailpn_loader->mailpn_add_filter('wp_new_user_notification_email', $plugin_mailing, 'mailpn_wp_new_user_notification_email', 10, 3);
 		}
 
-		if (get_option('mailpn_password_retrieve') == 'on') {
+		if (get_option('mailpn_password_retrieve') === 'on') {
 			$this->mailpn_loader->mailpn_add_filter('retrieve_password_message', $plugin_mailing, 'mailpn_retrieve_password_message', 10, 4);
 		}
 
@@ -673,13 +694,13 @@ class MAILPN
 		// check, so this filter skips them (detected by mailpn-table-main marker).
 		$this->mailpn_loader->mailpn_add_filter('wp_mail', $plugin_mailing, 'mailpn_wp_mail_exception_filter', 1, 1);
 
-		if (get_option('mailpn_wp_emails_wrapper') == 'on') {
+		if (get_option('mailpn_wp_emails_wrapper') === 'on') {
 			$this->mailpn_loader->mailpn_add_filter('wp_mail', $plugin_mailing, 'mailpn_wp_mail_wrapper', 99, 1);
 			add_action('wp_mail_succeeded', [$plugin_mailing, 'mailpn_log_wrapped_email']);
 		}
 
 		// WooCommerce emails wrapper
-		if (get_option('mailpn_wc_emails_wrapper') == 'on' && class_exists('WooCommerce')) {
+		if (get_option('mailpn_wc_emails_wrapper') === 'on' && class_exists('WooCommerce')) {
 			$this->mailpn_loader->mailpn_add_filter('wp_mail', $plugin_mailing, 'mailpn_wc_mail_wrapper', 98, 1);
 			$this->mailpn_loader->mailpn_add_filter('woocommerce_email_styles', $plugin_mailing, 'mailpn_wc_email_styles', 999, 2);
 		}

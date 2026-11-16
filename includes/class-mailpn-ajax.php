@@ -41,31 +41,35 @@ class MAILPN_Ajax {
       $mailpn_ajax_keys = !empty($_POST['mailpn_ajax_keys']) ? wp_unslash($_POST['mailpn_ajax_keys']) : [];
       $mailpn_mail_id = !empty($_POST['mailpn_mail_id']) ? MAILPN_Forms::mailpn_sanitizer(wp_unslash($_POST['mailpn_mail_id'])) : 0;
       $mailpn_key_value = [];
+      $mailpn_form_data = [];
 
       if (!empty($mailpn_ajax_keys)) {
         foreach ($mailpn_ajax_keys as $mailpn_key) {
           if (strpos($mailpn_key['id'], '[]') !== false) {
             $mailpn_clear_key = str_replace('[]', '', $mailpn_key['id']);
-            ${$mailpn_clear_key} = $mailpn_key_value[$mailpn_clear_key] = [];
+            $mailpn_form_data[$mailpn_clear_key] = $mailpn_key_value[$mailpn_clear_key] = [];
 
             if (!empty($_POST[$mailpn_clear_key])) {
               foreach (wp_unslash($_POST[$mailpn_clear_key]) as $multi_key => $multi_value) {
                 $final_value = !empty($_POST[$mailpn_clear_key][$multi_key]) ? MAILPN_Forms::mailpn_sanitizer(wp_unslash($_POST[$mailpn_clear_key][$multi_key]), $mailpn_key['node'], $mailpn_key['type']) : '';
-                ${$mailpn_clear_key}[$multi_key] = $mailpn_key_value[$mailpn_clear_key][$multi_key] = $final_value;
+                $mailpn_form_data[$mailpn_clear_key][$multi_key] = $mailpn_key_value[$mailpn_clear_key][$multi_key] = $final_value;
               }
             }else{
-              ${$mailpn_clear_key} = '';
-              $mailpn_key_value[$mailpn_clear_key][$multi_key] = '';
+              $mailpn_form_data[$mailpn_clear_key] = '';
+              $mailpn_key_value[$mailpn_clear_key] = '';
             }
           }else{
             $mailpn_key_id = !empty($_POST[$mailpn_key['id']]) ? MAILPN_Forms::mailpn_sanitizer(wp_unslash($_POST[$mailpn_key['id']]), $mailpn_key['node'], $mailpn_key['type']) : '';
-            ${$mailpn_key['id']} = $mailpn_key_value[$mailpn_key['id']] = $mailpn_key_id;
+            $mailpn_form_data[$mailpn_key['id']] = $mailpn_key_value[$mailpn_key['id']] = $mailpn_key_id;
           }
         }
       }
 
       switch ($mailpn_ajax_type) {
         case 'mailpn_mail_check':
+          if (!current_user_can('edit_mailpn_mails')) {
+            wp_send_json_error('Unauthorized');
+          }
           if (!empty($mailpn_mail_id)) {
             $plugin_post_type_mail = new MAILPN_Post_Type_Mail();
             echo wp_json_encode([
@@ -84,6 +88,9 @@ class MAILPN_Ajax {
           }
           break;
         case 'mailpn_get_errors_list':
+          if (!current_user_can('manage_options')) {
+            wp_send_json_error('Unauthorized');
+          }
           if (!empty($mailpn_mail_id)) {
             // Get limit parameter (default 20 for initial load, -1 for all)
             $limit = !empty($_POST['limit']) ? intval($_POST['limit']) : 20;
@@ -205,6 +212,9 @@ class MAILPN_Ajax {
           exit();
           break;
         case 'mailpn_resend_errors':
+          if (!current_user_can('manage_options')) {
+            wp_send_json_error('Unauthorized');
+          }
           if (!empty($mailpn_mail_id)) {
             $plugin_mailing = new MAILPN_Mailing();
             $plugin_mailing->mailpn_resend_errors($mailpn_mail_id);
@@ -217,6 +227,9 @@ class MAILPN_Ajax {
           echo wp_json_encode(['error_key' => '', ]);exit();
           break;
         case 'mailpn_resend_all':
+          if (!current_user_can('manage_options')) {
+            wp_send_json_error('Unauthorized');
+          }
           if (!empty($mailpn_mail_id)) {
             $plugin_mailing = new MAILPN_Mailing();
             $plugin_mailing->mailpn_resend_all($mailpn_mail_id);
@@ -2042,8 +2055,8 @@ class MAILPN_Ajax {
           update_user_meta($admin_user_id, 'userspn_notifications', 'on');
 
           // Read the source file and extract the do_shortcode call to recreate the email
-          $full_path = WP_PLUGIN_DIR . '/' . $scanner_file;
-          if (!file_exists($full_path)) {
+          $full_path = realpath(WP_PLUGIN_DIR . '/' . $scanner_file);
+          if (!$full_path || strpos($full_path, realpath(WP_PLUGIN_DIR)) !== 0 || !file_exists($full_path)) {
             echo wp_json_encode(['error_key' => 'file_not_found', 'error_content' => esc_html__('Source file not found.', 'mailpn')]);
             exit;
           }
@@ -2200,7 +2213,7 @@ class MAILPN_Ajax {
     }
     
     // Verify nonce
-    if (!wp_verify_nonce($_POST['nonce'], 'mailpn-nonce')) {
+    if (!isset($_POST['nonce']) || !wp_verify_nonce(sanitize_text_field(wp_unslash($_POST['nonce'])), 'mailpn-nonce')) {
       wp_die();
     }
     
@@ -2235,7 +2248,7 @@ class MAILPN_Ajax {
     }
 
     // Verify nonce
-    if (!wp_verify_nonce($_POST['nonce'], 'mailpn_notification_nonce')) {
+    if (!isset($_POST['nonce']) || !wp_verify_nonce(sanitize_text_field(wp_unslash($_POST['nonce'])), 'mailpn_notification_nonce')) {
       wp_send_json_error('Invalid nonce');
     }
 
@@ -2263,7 +2276,7 @@ class MAILPN_Ajax {
     }
 
     // Verify nonce
-    if (!wp_verify_nonce($_POST['nonce'], 'mailpn_notification_nonce')) {
+    if (!isset($_POST['nonce']) || !wp_verify_nonce(sanitize_text_field(wp_unslash($_POST['nonce'])), 'mailpn_notification_nonce')) {
       wp_send_json_error('Invalid nonce');
     }
 
@@ -2291,7 +2304,7 @@ class MAILPN_Ajax {
     }
 
     // Verify nonce
-    if (!wp_verify_nonce($_POST['nonce'], 'mailpn_notification_nonce')) {
+    if (!isset($_POST['nonce']) || !wp_verify_nonce(sanitize_text_field(wp_unslash($_POST['nonce'])), 'mailpn_notification_nonce')) {
       wp_send_json_error('Invalid nonce');
     }
 
@@ -2379,7 +2392,8 @@ class MAILPN_Ajax {
 
     // Log to custom mailpn log file
     $upload_dir = wp_upload_dir();
-    $log_file = $upload_dir['basedir'] . '/mailpn-email-errors.log';
+    $log_dir = $upload_dir['basedir'] . '/mailpn-logs';
+    $log_file = $log_dir . '/mailpn-email-errors.log';
     $log_message = sprintf(
       "[%s] %s: %s\nDetails: %s\n\n",
       $log_entry['timestamp'],
@@ -2388,6 +2402,7 @@ class MAILPN_Ajax {
       print_r($log_entry, true)
     );
 
+    MAILPN_Debug::ensure_log_directory_public($log_dir);
     file_put_contents($log_file, $log_message, FILE_APPEND | LOCK_EX);
 
     // Optionally send to admin if configured
