@@ -14,6 +14,7 @@ jQuery(document).ready(function ($) {
   var chartSent = null;
   var chartOpened = null;
   var chartClicked = null;
+  var chartBounced = null;
 
   var statsCfg = window.mailpnDashboardStats || {};
   var statsI18n = statsCfg.i18n || {};
@@ -207,6 +208,13 @@ jQuery(document).ready(function ($) {
       'rgba(255, 152, 0, 0.7)',
       'clicked'
     );
+    renderBarChart(
+      'mailpn-stats-chart-bounced',
+      data.labels,
+      data.bounced,
+      'rgba(230, 81, 0, 0.7)',
+      'bounced'
+    );
   }
 
   function renderCombinedChart(data) {
@@ -252,6 +260,17 @@ jQuery(document).ready(function ($) {
             pointHoverRadius: 5,
             borderWidth: 2,
           },
+          {
+            label: statsI18n.bounced || 'Bounced',
+            data: data.bounced,
+            borderColor: '#e65100',
+            backgroundColor: 'rgba(230, 81, 0, 0.08)',
+            fill: true,
+            tension: 0.3,
+            pointRadius: 3,
+            pointHoverRadius: 5,
+            borderWidth: 2,
+          },
         ],
       },
       options: {
@@ -274,6 +293,7 @@ jQuery(document).ready(function ($) {
     if (type === 'sent' && chartSent) chartSent.destroy();
     if (type === 'opened' && chartOpened) chartOpened.destroy();
     if (type === 'clicked' && chartClicked) chartClicked.destroy();
+    if (type === 'bounced' && chartBounced) chartBounced.destroy();
 
     var chart = new Chart(ctx.getContext('2d'), {
       type: 'bar',
@@ -303,6 +323,7 @@ jQuery(document).ready(function ($) {
     if (type === 'sent') chartSent = chart;
     if (type === 'opened') chartOpened = chart;
     if (type === 'clicked') chartClicked = chart;
+    if (type === 'bounced') chartBounced = chart;
   }
 
   // Initialize dashboard

@@ -8,15 +8,46 @@
 (function ($) {
   'use strict';
 
+  // ── DEBUG START ──────────────────────────────────────────────
+  var DEBUG = true;
+  function dbg(label, data) {
+    if (!DEBUG) return;
+    var prefix = '%c[MAILPN Tutorial Debug]';
+    var style = 'background:#86b3ac;color:#fff;padding:2px 6px;border-radius:3px;font-weight:bold';
+    if (data !== undefined) {
+      console.log(prefix + ' ' + label, style, data);
+    } else {
+      console.log(prefix + ' ' + label, style);
+    }
+  }
+
+  dbg('Script loaded. mailpnTutorial object:', typeof mailpnTutorial !== 'undefined' ? mailpnTutorial : '(not defined)');
+  if (typeof mailpnTutorial !== 'undefined' && mailpnTutorial.debug) {
+    dbg('PHP Options state:', mailpnTutorial.debug);
+  }
+  // ── DEBUG END ────────────────────────────────────────────────
+
   var currentStep = 1;
   var totalSteps = 5;
   var $overlay = $('#mailpn-tutorial-overlay');
   var $spotlight = $('.mailpn-tutorial-spotlight');
   var $tutorialBox = $('.mailpn-tutorial-box');
 
+  dbg('DOM elements found:', {
+    overlay: $overlay.length,
+    spotlight: $spotlight.length,
+    tutorialBox: $tutorialBox.length,
+    overlayVisible: $overlay.is(':visible'),
+    overlayCSS: $overlay.length ? { display: $overlay.css('display'), opacity: $overlay.css('opacity'), zIndex: $overlay.css('z-index') } : 'N/A'
+  });
+
   // Initialize tutorial
   function initTutorial() {
-    if ($overlay.length === 0) return;
+    if ($overlay.length === 0) {
+      dbg('initTutorial() — ABORTED: overlay not found in DOM');
+      return;
+    }
+    dbg('initTutorial() — Starting tutorial initialization');
 
     // Allow scrolling on body when tutorial is active
     $('body').css('overflow', 'auto');
@@ -34,9 +65,12 @@
     });
 
     // Show the tutorial overlay
+    dbg('Fading in overlay...');
     $overlay.fadeIn(300, function () {
+      dbg('Overlay fade-in complete. Overlay visible:', $overlay.is(':visible'));
       // Wait a bit more for everything to settle
       setTimeout(function() {
+        dbg('Calling showStep(1)');
         showStep(1);
       }, 100);
     });
@@ -44,6 +78,7 @@
 
   // Show specific step
   function showStep(step) {
+    dbg('showStep(' + step + ') called');
     currentStep = step;
 
     // Hide all steps
@@ -63,13 +98,16 @@
   function processStepPositioning($currentStep) {
     // Open the target section if it's collapsed FIRST, then position
     var target = $currentStep.data('target');
+    dbg('processStepPositioning for step ' + currentStep + ', target:', target);
     if (target) {
       var $target = $(target);
       if ($target.length > 0) {
+        dbg('Target found:', { id: $target.attr('id'), classes: $target.attr('class'), isSection: $target.hasClass('mailpn-section-wrapper') });
         // If it's a section, expand it BEFORE positioning
         if ($target.hasClass('mailpn-section-wrapper')) {
-          var $toggleContent = $target.find('.mailpn-toggle-content');
-          if ($toggleContent.hasClass('mailpn-display-none-soft')) {
+          var $toggleContent = $target.find('.mailpn-toggle-content').first();
+          if ($toggleContent.is(':hidden')) {
+            dbg('Expanding section:', $target.attr('id'));
             // Expand the section first
             $target.find('.mailpn-toggle').click();
 
@@ -297,14 +335,28 @@
 
   // Close tutorial
   function closeTutorial(completed) {
+    dbg('closeTutorial() called, completed:', completed);
+
+    // Log expanded sections before collapsing
+    var expandedSections = [];
+    $('.mailpn-section-wrapper').each(function() {
+      var $content = $(this).find('.mailpn-toggle-content').first();
+      // Use :visible instead of class check — fadeToggle() overrides
+      // the class via inline style="display:block" without removing it
+      if ($content.is(':visible')) {
+        expandedSections.push(this.id || $(this).attr('class'));
+      }
+    });
+    dbg('Sections currently expanded (will collapse):', expandedSections);
+
     // Collapse all expanded sections before closing
     $('.mailpn-section-wrapper').each(function() {
       var $section = $(this);
-      var $content = $section.find('.mailpn-toggle-content');
+      var $content = $section.find('.mailpn-toggle-content').first();
 
       // If section is expanded, collapse it
-      if (!$content.hasClass('mailpn-display-none-soft')) {
-        $section.find('.mailpn-toggle').click();
+      if ($content.is(':visible')) {
+        $section.find('.mailpn-toggle').first().click();
       }
     });
 
@@ -329,6 +381,13 @@
         completed: completed ? 1 : 0
       }
     });
+
+    // Uncheck the tutorial checkbox in System settings in real-time
+    var tutorialCheckbox = document.getElementById('mailpn_show_tutorial');
+    if (tutorialCheckbox) {
+      tutorialCheckbox.checked = false;
+      tutorialCheckbox.dispatchEvent(new Event('change', { bubbles: true }));
+    }
 
     // Clean up event listeners
     $(window).off('resize.tutorial');
@@ -412,8 +471,24 @@
 
   // Initialize on document ready
   $(document).ready(function () {
+    dbg('document.ready fired');
+    dbg('Sections state at page load:', (function() {
+      var sections = {};
+      $('.mailpn-section-wrapper').each(function() {
+        var id = this.id || 'no-id';
+        var $content = $(this).find('.mailpn-toggle-content');
+        sections[id] = {
+          expanded: !$content.hasClass('mailpn-display-none-soft'),
+          hasGrid: $content.css('display') === 'grid',
+          display: $content.css('display')
+        };
+      });
+      return sections;
+    })());
+
     // Ensure page is fully rendered before initializing
     setTimeout(function () {
+      dbg('600ms timeout fired, calling initTutorial()');
       initTutorial();
 
       // Set cursor on header to indicate it's draggable

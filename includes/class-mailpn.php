@@ -54,7 +54,7 @@ class MAILPN
 		if (defined('MAILPN_VERSION')) {
 			$this->mailpn_version = MAILPN_VERSION;
 		} else {
-			$this->mailpn_version = '1.0.105';
+			$this->mailpn_version = '1.0.111';
 		}
 
 		$this->mailpn_plugin_name = 'mailpn';

@@ -128,6 +128,10 @@ class MAILPN_Admin {
 				'open_rate'  => __('Open rate (%s)', 'mailpn'),
 				/* translators: %s: Time period (e.g. "this week", "this month") */
 				'click_rate' => __('Click rate (%s)', 'mailpn'),
+				/* translators: %s: Time period (e.g. "this week", "this month") */
+				'bounce_rate'      => __('Bounce rate (%s)', 'mailpn'),
+				/* translators: %s: Time period (e.g. "this week", "this month") */
+				'unsubscribe_rate' => __('Unsubscribe rate (%s)', 'mailpn'),
 			];
 
 			// We need to call the private method via a quick reflection or duplicate the chart query.
@@ -142,10 +146,12 @@ class MAILPN_Admin {
 				'period'       => $period,
 				'widgetLabels' => $widget_labels,
 				'i18n'         => array(
-					'sent'    => __('Sent', 'mailpn'),
-					'opened'  => __('Opened', 'mailpn'),
-					'clicked' => __('Clicks', 'mailpn'),
-					'loading' => __('Loading...', 'mailpn'),
+					'sent'         => __('Sent', 'mailpn'),
+					'opened'       => __('Opened', 'mailpn'),
+					'clicked'      => __('Clicks', 'mailpn'),
+					'bounced'      => __('Bounced', 'mailpn'),
+					'unsubscribed' => __('Unsubscribed', 'mailpn'),
+					'loading'      => __('Loading...', 'mailpn'),
 				),
 			));
 		}

@@ -1,5 +1,162 @@
 (function () {
   'use strict';
+
+  // ══════════════════════════════════════════════════════════════
+  //  MAILPN SETTINGS DEBUG — remove after debugging
+  // ══════════════════════════════════════════════════════════════
+  (function debugSettingsPage() {
+    var S = 'background:#d63638;color:#fff;padding:2px 8px;border-radius:3px;font-weight:bold';
+    var I = 'background:#2271b1;color:#fff;padding:2px 8px;border-radius:3px';
+    var G = 'background:#00a32a;color:#fff;padding:2px 8px;border-radius:3px';
+    var W = 'background:#dba617;color:#000;padding:2px 8px;border-radius:3px';
+
+    function log(style, label, data) {
+      if (data !== undefined) console.log('%c[MAILPN Debug] ' + label, style, data);
+      else console.log('%c[MAILPN Debug] ' + label, style);
+    }
+
+    // ── 1. CSS STYLESHEET CHECK ───────────────────────────────
+    log(I, '═══ CSS STYLESHEET ANALYSIS ═══');
+
+    var allSheets = Array.from(document.styleSheets);
+    var adminSheet = null;
+    var adminSheetUrl = '';
+
+    allSheets.forEach(function(sheet) {
+      try {
+        if (sheet.href && sheet.href.indexOf('mailpn-admin') !== -1) {
+          adminSheet = sheet;
+          adminSheetUrl = sheet.href;
+        }
+      } catch(e) {}
+    });
+
+    if (adminSheet) {
+      log(G, 'mailpn-admin.css LOADED:', adminSheetUrl);
+      log(I, '  → disabled:', adminSheet.disabled);
+      log(I, '  → media:', adminSheet.media.mediaText || '(all)');
+
+      // Count rules and search for config-block rules
+      try {
+        var rules = adminSheet.cssRules || adminSheet.rules;
+        log(I, '  → Total CSS rules:', rules.length);
+
+        var configRules = [];
+        for (var i = 0; i < rules.length; i++) {
+          if (rules[i].selectorText && rules[i].selectorText.indexOf('config-block') !== -1) {
+            configRules.push({
+              selector: rules[i].selectorText,
+              css: rules[i].cssText.substring(0, 200)
+            });
+          }
+        }
+
+        if (configRules.length > 0) {
+          log(G, '  → Config block CSS rules found: ' + configRules.length, configRules);
+        } else {
+          log(S, '  → ⚠ NO config-block CSS rules found in stylesheet! The file is cached without the new styles.');
+          log(W, '  → FIX: Hard refresh (Ctrl+Shift+R) or bump plugin version.');
+        }
+      } catch(e) {
+        log(W, '  → Cannot read CSS rules (cross-origin?):', e.message);
+      }
+    } else {
+      log(S, '⚠ mailpn-admin.css NOT FOUND in loaded stylesheets!');
+      log(I, 'All loaded stylesheets:', allSheets.map(function(s) { try { return s.href; } catch(e) { return '(inaccessible)'; } }));
+    }
+
+    // ── 2. CONFIG BLOCKS DOM CHECK ────────────────────────────
+    log(I, '═══ CONFIG BLOCKS DOM ANALYSIS ═══');
+
+    var blocksContainer = document.querySelector('.mailpn-config-blocks');
+    if (blocksContainer) {
+      var computed = window.getComputedStyle(blocksContainer);
+      log(I, 'Container .mailpn-config-blocks found');
+      log(I, '  → computed display:', computed.display);
+      log(I, '  → computed grid-template-columns:', computed.gridTemplateColumns);
+      log(I, '  → computed gap:', computed.gap);
+      log(I, '  → computed margin-bottom:', computed.marginBottom);
+
+      if (computed.display !== 'grid') {
+        log(S, '  → ⚠ display is NOT grid! CSS is not being applied.');
+      }
+
+      var blocks = blocksContainer.querySelectorAll('.mailpn-config-block');
+      blocks.forEach(function(block, idx) {
+        var bc = window.getComputedStyle(block);
+        var title = block.querySelector('.mailpn-config-block-title');
+        log(I, '  Block ' + idx + ' (' + (title ? title.textContent.trim() : '?') + '):', {
+          background: bc.background.substring(0, 60),
+          border: bc.border,
+          borderRadius: bc.borderRadius,
+          boxShadow: bc.boxShadow.substring(0, 60),
+          padding: bc.padding,
+          classes: block.className
+        });
+      });
+    } else {
+      log(S, '⚠ .mailpn-config-blocks container NOT FOUND in DOM');
+    }
+
+    // ── 3. SECTIONS VISIBILITY STATE ──────────────────────────
+    log(I, '═══ SECTIONS VISIBILITY STATE ═══');
+
+    var sections = document.querySelectorAll('.mailpn-section-wrapper');
+    sections.forEach(function(section) {
+      var id = section.id || '(no id)';
+      var toggleContent = section.querySelector('.mailpn-toggle-content');
+      if (toggleContent) {
+        var hasHiddenClass = toggleContent.classList.contains('mailpn-display-none-soft');
+        var isHiddenByJQuery = toggleContent.style.display === 'none';
+        var isVisible = toggleContent.offsetParent !== null;
+        var jqVisible = typeof jQuery !== 'undefined' ? jQuery(toggleContent).is(':visible') : 'N/A';
+        var computedDisplay = window.getComputedStyle(toggleContent).display;
+
+        var status = isVisible ? '🟢 VISIBLE' : '🔴 HIDDEN';
+        if (isVisible && hasHiddenClass) status = '🟡 VISIBLE (class says hidden but overridden!)';
+
+        log(isVisible ? W : I, '  ' + status + ' — ' + id, {
+          hasClass_display_none_soft: hasHiddenClass,
+          inlineStyle_display: toggleContent.style.display || '(none set)',
+          computed_display: computedDisplay,
+          jquery_visible: jqVisible
+        });
+      }
+    });
+
+    // ── 4. MONITOR SECTION CHANGES ────────────────────────────
+    log(I, '═══ SECTION MUTATION OBSERVER (live monitoring) ═══');
+
+    var observer = new MutationObserver(function(mutations) {
+      mutations.forEach(function(m) {
+        if (m.type === 'attributes') {
+          var el = m.target;
+          if (el.classList.contains('mailpn-toggle-content') || el.closest('.mailpn-section-wrapper')) {
+            var section = el.closest('.mailpn-section-wrapper');
+            var sectionId = section ? (section.id || section.className.substring(0, 60)) : '?';
+            var isVis = el.offsetParent !== null;
+            log(W, 'Section changed: ' + sectionId, {
+              attribute: m.attributeName,
+              newValue: m.attributeName === 'style' ? el.style.cssText.substring(0, 100) : el.getAttribute(m.attributeName),
+              visibleNow: isVis
+            });
+          }
+        }
+      });
+    });
+
+    sections.forEach(function(section) {
+      var tc = section.querySelector('.mailpn-toggle-content');
+      if (tc) {
+        observer.observe(tc, { attributes: true, attributeFilter: ['style', 'class'] });
+      }
+    });
+
+    log(G, 'MutationObserver active — will log section visibility changes in real-time');
+    log(I, '═══ END OF INITIAL DEBUG ═══');
+  })();
+  // ══════════════════════════════════════════════════════════════
+
   var saveBtn = document.getElementById('mailpn-settings-save');
   var exportBtn = document.getElementById('mailpn-settings-export');
   var importBtn = document.getElementById('mailpn-settings-import');

@@ -3465,16 +3465,16 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
 
 /* Design Layout - 2 Columns using CSS Grid */
 #mailpn_section_design_start > .mailpn-toggle-content {
-  display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 30px;
   align-items: start;
 }
+#mailpn_section_design_start > .mailpn-toggle-content:not(.mailpn-display-none-soft) {
+  display: grid;
+}
 
-/* Live Preview subsection - left column, sticky */
+/* Live Preview subsection - left column */
 #mailpn_section_design_start > .mailpn-toggle-content > .mailpn-design-preview-section {
-  position: sticky;
-  top: 32px;
   grid-column: 1;
   grid-row: 1 / 99;
 }
@@ -3491,7 +3491,6 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
   }
 
   #mailpn_section_design_start > .mailpn-toggle-content > .mailpn-design-preview-section {
-    position: static;
     grid-column: 1;
     grid-row: auto;
   }

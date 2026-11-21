@@ -210,6 +210,8 @@
 .mailpn-stats-bg-clicked    { background: linear-gradient(135deg, #ff9800 0%, #ffb74d 100%); }
 .mailpn-stats-bg-open-rate  { background: linear-gradient(135deg, #7b1fa2 0%, #ab47bc 100%); }
 .mailpn-stats-bg-click-rate { background: linear-gradient(135deg, #c62828 0%, #ef5350 100%); }
+.mailpn-stats-bg-bounce-rate      { background: linear-gradient(135deg, #e65100 0%, #ff8a65 100%); }
+.mailpn-stats-bg-unsubscribe-rate { background: linear-gradient(135deg, #4e342e 0%, #8d6e63 100%); }
 .mailpn-stats-bg-pending    { background: linear-gradient(135deg, #00838f 0%, #26c6da 100%); }
 
 /* Rate cards are not clickable */

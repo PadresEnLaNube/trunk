@@ -19,7 +19,13 @@ class MAILPN_Tutorial
    */
   public static function should_display()
   {
-    return !get_option('mailpn_tutorial_completed', false);
+    // Migrate legacy installs: if the old completion flag exists but the new
+    // setting has never been saved, initialise it so the tutorial stays off.
+    if (get_option('mailpn_tutorial_completed', false) && get_option('mailpn_show_tutorial', null) === null) {
+      update_option('mailpn_show_tutorial', '');
+    }
+
+    return get_option('mailpn_show_tutorial', 'on') === 'on';
   }
 
   /**
@@ -49,6 +55,11 @@ class MAILPN_Tutorial
     wp_localize_script('mailpn-tutorial', 'mailpnTutorial', [
       'ajaxUrl' => admin_url('admin-ajax.php'),
       'nonce' => wp_create_nonce('mailpn-nonce'),
+      'debug' => [
+        'show_tutorial_option' => get_option('mailpn_show_tutorial', '(not set)'),
+        'tutorial_completed_option' => get_option('mailpn_tutorial_completed', '(not set)'),
+        'should_display' => self::should_display(),
+      ],
     ]);
   }
 
@@ -61,6 +72,14 @@ class MAILPN_Tutorial
       return;
     }
     ?>
+    <!-- MAILPN Tutorial Debug:
+      mailpn_show_tutorial = <?php echo esc_html(var_export(get_option('mailpn_show_tutorial', '(not set)'), true)); ?>
+
+      mailpn_tutorial_completed = <?php echo esc_html(var_export(get_option('mailpn_tutorial_completed', '(not set)'), true)); ?>
+
+      should_display() = <?php echo self::should_display() ? 'true' : 'false'; ?>
+
+    -->
     <!-- Tutorial Onboarding Overlay -->
     <div id="mailpn-tutorial-overlay" class="mailpn-tutorial-overlay">
       <div class="mailpn-tutorial-spotlight"></div>

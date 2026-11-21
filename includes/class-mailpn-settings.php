@@ -13,6 +13,7 @@
 class MAILPN_Settings {
   public function mailpn_get_options() {
     $mailpn_options['mailpn_section_contents_start'] = [
+      'id' => 'mailpn_section_contents_start',
       'section' => 'start',
       'label' => __('Email contents', 'mailpn'),
       'description' => __('This options section sets information that the email will be showing.', 'mailpn'),
@@ -79,6 +80,7 @@ class MAILPN_Settings {
     ];
 
     $mailpn_options['mailpn_section_design_start'] = [
+      'id' => 'mailpn_section_design_start',
       'section' => 'start',
       'label' => __('Email Design', 'mailpn'),
       'description' => __('Customize the appearance of your emails including fonts, colors, and formats.', 'mailpn'),
@@ -673,6 +675,7 @@ class MAILPN_Settings {
 
     // SMTP Configuration Section
     $mailpn_options['mailpn_section_smtp_start'] = [
+      'id' => 'mailpn_section_smtp_start',
       'section' => 'start',
       'label' => __('SMTP Configuration', 'mailpn'),
       'description' => __('Configure your SMTP server settings for sending emails. To set up SMTP: 1) Enable SMTP by checking the "Enable SMTP" checkbox, 2) Enter your SMTP Host (e.g., smtp.gmail.com for Gmail, smtp.mail.yahoo.com for Yahoo), 3) Set the SMTP Port (commonly 587 for TLS or 465 for SSL), 4) Select the Security type (TLS, SSL, or None), 5) If your server requires authentication, enable "SMTP Authentication" and enter your Username and Password (for Gmail, you must use an App Password, not your regular password), 6) Optionally set the From Email and From Name that will appear as the sender. After configuration, test your settings by sending a test email.', 'mailpn'),
@@ -883,6 +886,16 @@ class MAILPN_Settings {
       'label' => __('System', 'mailpn'),
       'description' => __('General plugin settings, slugs, and user roles.', 'mailpn'),
     ];
+
+      $mailpn_options['mailpn_show_tutorial'] = [
+        'id' => 'mailpn_show_tutorial',
+        'class' => 'mailpn-input mailpn-width-100-percent',
+        'input' => 'input',
+        'type' => 'checkbox',
+        'label' => __('Show tutorial on settings page load', 'mailpn'),
+        'description' => __('Show the interactive onboarding tutorial when loading the plugin settings page.', 'mailpn'),
+        'default' => 'on',
+      ];
 
       $mailpn_options['mailpn_show_banner'] = [
         'id' => 'mailpn_show_banner',
@@ -1111,6 +1124,107 @@ class MAILPN_Settings {
     }
 	}
 
+	private static function mailpn_render_config_blocks()
+	{
+		// Block 1: SMTP
+		$smtp_on = get_option('mailpn_smtp_enabled', '') === 'on';
+		$smtp_host = get_option('mailpn_smtp_host', '');
+		$smtp_port = get_option('mailpn_smtp_port', '');
+		$smtp_secure = get_option('mailpn_smtp_secure', '');
+		$smtp_status = $smtp_on ? 'active' : 'inactive';
+
+		// Block 2: Email Mechanics
+		$rate_10min = get_option('mailpn_sent_every_ten_minutes', '');
+		$rate_day = get_option('mailpn_sent_every_day', '');
+		$open_tracking = get_option('mailpn_open_tracking', '') === 'on';
+		$click_tracking = get_option('mailpn_click_tracking', '') === 'on';
+		$mechanics_status = (!empty($rate_10min) || !empty($rate_day)) ? 'active' : 'inactive';
+
+		// Block 3: Email Design
+		$from_name = get_option('mailpn_from_name', '');
+		$from_email = get_option('mailpn_from_email', '');
+		$wp_wrapper = get_option('mailpn_wp_emails_wrapper', '') === 'on';
+		$design_status = (!empty($from_name) && !empty($from_email)) ? 'active' : 'inactive';
+
+		$not_set = '<span class="mailpn-config-block-value-muted">' . esc_html__('Not set', 'mailpn') . '</span>';
+		?>
+		<div class="mailpn-config-blocks mailpn-mb-30">
+
+			<div class="mailpn-config-block mailpn-config-block-<?php echo esc_attr($smtp_status); ?>">
+				<div class="mailpn-config-block-header mailpn-toggle">
+					<h3 class="mailpn-config-block-title"><i class="material-icons-outlined">dns</i> <?php esc_html_e('SMTP', 'mailpn'); ?></h3>
+					<i class="material-icons-outlined mailpn-config-block-arrow">add</i>
+				</div>
+				<div class="mailpn-config-block-body mailpn-toggle-content mailpn-display-none-soft">
+					<div class="mailpn-config-block-item">
+						<span class="mailpn-config-block-label"><?php esc_html_e('Status:', 'mailpn'); ?></span>
+						<span class="mailpn-config-block-value"><?php echo $smtp_on ? esc_html__('Enabled', 'mailpn') : esc_html__('Disabled', 'mailpn'); ?></span>
+					</div>
+					<div class="mailpn-config-block-item">
+						<span class="mailpn-config-block-label"><?php esc_html_e('Host:', 'mailpn'); ?></span>
+						<span class="mailpn-config-block-value"><?php echo !empty($smtp_host) ? esc_html($smtp_host) : $not_set; ?></span>
+					</div>
+					<div class="mailpn-config-block-item">
+						<span class="mailpn-config-block-label"><?php esc_html_e('Port:', 'mailpn'); ?></span>
+						<span class="mailpn-config-block-value"><?php echo !empty($smtp_port) ? esc_html($smtp_port) : $not_set; ?></span>
+					</div>
+					<div class="mailpn-config-block-item">
+						<span class="mailpn-config-block-label"><?php esc_html_e('Security:', 'mailpn'); ?></span>
+						<span class="mailpn-config-block-value"><?php echo !empty($smtp_secure) ? esc_html(strtoupper($smtp_secure)) : $not_set; ?></span>
+					</div>
+				</div>
+			</div>
+
+			<div class="mailpn-config-block mailpn-config-block-<?php echo esc_attr($mechanics_status); ?>">
+				<div class="mailpn-config-block-header mailpn-toggle">
+					<h3 class="mailpn-config-block-title"><i class="material-icons-outlined">tune</i> <?php esc_html_e('Email Mechanics', 'mailpn'); ?></h3>
+					<i class="material-icons-outlined mailpn-config-block-arrow">add</i>
+				</div>
+				<div class="mailpn-config-block-body mailpn-toggle-content mailpn-display-none-soft">
+					<div class="mailpn-config-block-item">
+						<span class="mailpn-config-block-label"><?php esc_html_e('Rate / 10 min:', 'mailpn'); ?></span>
+						<span class="mailpn-config-block-value"><?php echo !empty($rate_10min) ? esc_html($rate_10min) : $not_set; ?></span>
+					</div>
+					<div class="mailpn-config-block-item">
+						<span class="mailpn-config-block-label"><?php esc_html_e('Daily cap:', 'mailpn'); ?></span>
+						<span class="mailpn-config-block-value"><?php echo !empty($rate_day) ? esc_html($rate_day) : $not_set; ?></span>
+					</div>
+					<div class="mailpn-config-block-item">
+						<span class="mailpn-config-block-label"><?php esc_html_e('Open tracking:', 'mailpn'); ?></span>
+						<span class="mailpn-config-block-value"><?php echo $open_tracking ? esc_html__('Enabled', 'mailpn') : esc_html__('Disabled', 'mailpn'); ?></span>
+					</div>
+					<div class="mailpn-config-block-item">
+						<span class="mailpn-config-block-label"><?php esc_html_e('Click tracking:', 'mailpn'); ?></span>
+						<span class="mailpn-config-block-value"><?php echo $click_tracking ? esc_html__('Enabled', 'mailpn') : esc_html__('Disabled', 'mailpn'); ?></span>
+					</div>
+				</div>
+			</div>
+
+			<div class="mailpn-config-block mailpn-config-block-<?php echo esc_attr($design_status); ?>">
+				<div class="mailpn-config-block-header mailpn-toggle">
+					<h3 class="mailpn-config-block-title"><i class="material-icons-outlined">palette</i> <?php esc_html_e('Email Contents', 'mailpn'); ?></h3>
+					<i class="material-icons-outlined mailpn-config-block-arrow">add</i>
+				</div>
+				<div class="mailpn-config-block-body mailpn-toggle-content mailpn-display-none-soft">
+					<div class="mailpn-config-block-item">
+						<span class="mailpn-config-block-label"><?php esc_html_e('From name:', 'mailpn'); ?></span>
+						<span class="mailpn-config-block-value"><?php echo !empty($from_name) ? esc_html($from_name) : $not_set; ?></span>
+					</div>
+					<div class="mailpn-config-block-item">
+						<span class="mailpn-config-block-label"><?php esc_html_e('From email:', 'mailpn'); ?></span>
+						<span class="mailpn-config-block-value"><?php echo !empty($from_email) ? esc_html($from_email) : $not_set; ?></span>
+					</div>
+					<div class="mailpn-config-block-item">
+						<span class="mailpn-config-block-label"><?php esc_html_e('WP email wrapper:', 'mailpn'); ?></span>
+						<span class="mailpn-config-block-value"><?php echo $wp_wrapper ? esc_html__('Enabled', 'mailpn') : esc_html__('Disabled', 'mailpn'); ?></span>
+					</div>
+				</div>
+			</div>
+
+		</div>
+		<?php
+	}
+
 	public function mailpn_options() {
 	  ?>
 	    <div class="mailpn-options mailpn-max-width-1000 mailpn-margin-auto mailpn-mt-50 mailpn-mb-50">
@@ -1132,6 +1246,7 @@ class MAILPN_Settings {
           </div>
         </div>
 
+        <?php self::mailpn_render_config_blocks(); ?>
         <div class="mailpn-options-fields mailpn-mb-30 mailpn-settings-pb-80">
           <form action="" method="post" id="mailpn_form" class="mailpn-form mailpn-p-30">
             <?php
@@ -2071,6 +2186,26 @@ class MAILPN_Settings {
                 exit;
             }
             
+            // Find most recent mailpn_rec for this user and mark as unsubscribed
+            $recent_rec = get_posts([
+                'post_type'      => 'mailpn_rec',
+                'post_status'    => 'any',
+                'posts_per_page' => 1,
+                'orderby'        => 'date',
+                'order'          => 'DESC',
+                'fields'         => 'ids',
+                'meta_query'     => [
+                    [
+                        'key'   => 'mailpn_rec_to',
+                        'value' => $user_id,
+                    ],
+                ],
+            ]);
+            if ($recent_rec) {
+                update_post_meta($recent_rec[0], '_mailpn_unsubscribed', '1');
+                update_post_meta($recent_rec[0], '_mailpn_unsubscribed_at', current_time('mysql'));
+            }
+
             update_user_meta($user_id, 'userspn_notifications', '');
             wp_safe_redirect(home_url('?mailpn_notice=subscription-unsubscribe-success'));
             exit;

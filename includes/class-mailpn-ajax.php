@@ -1899,6 +1899,7 @@ class MAILPN_Ajax {
         case 'mailpn_complete_tutorial':
           $completed = !empty($_POST['completed']) ? intval($_POST['completed']) : 0;
           MAILPN_Tutorial::mark_completed($completed ? true : false);
+          update_option('mailpn_show_tutorial', '');
           echo wp_json_encode(['success' => true]);
           exit;
           break;

@@ -251,6 +251,70 @@ class MAILPN_Dashboard {
 		return $sent <= 0 ? 0 : round(($clicked / $sent) * 100, 1);
 	}
 
+	private static function get_bounce_rate($sent, $bounced) {
+		return $sent <= 0 ? 0 : round(($bounced / $sent) * 100, 1);
+	}
+
+	private static function get_unsubscribe_rate($sent, $unsubscribed) {
+		return $sent <= 0 ? 0 : round(($unsubscribed / $sent) * 100, 1);
+	}
+
+	/* ──────────────────────────────────
+	   Statistics — Emails bounced
+	   ────────────────────────────────── */
+
+	private static function get_stat_emails_bounced($period) {
+		global $wpdb;
+		$since = self::get_date_threshold($period);
+
+		$where_period = $period === 'all' ? '' : $wpdb->prepare("AND p.post_date >= %s", $since);
+
+		$count = (int) $wpdb->get_var(
+			"SELECT COUNT(DISTINCT pm.post_id) FROM {$wpdb->postmeta} pm
+			INNER JOIN {$wpdb->posts} p ON p.ID = pm.post_id
+			WHERE pm.meta_key = 'mailpn_rec_error' AND pm.meta_value != ''
+			AND p.post_type = 'mailpn_rec' {$where_period}"
+		);
+
+		$rows = $wpdb->get_results(
+			"SELECT p.ID, p.post_title, p.post_date, p.post_author FROM {$wpdb->posts} p
+			INNER JOIN {$wpdb->postmeta} pm ON p.ID = pm.post_id
+			WHERE pm.meta_key = 'mailpn_rec_error' AND pm.meta_value != ''
+			AND p.post_type = 'mailpn_rec' {$where_period}
+			ORDER BY p.post_date DESC LIMIT 50"
+		);
+
+		return ['count' => $count, 'html' => self::build_emails_table($rows, 'bounced')];
+	}
+
+	/* ──────────────────────────────────
+	   Statistics — Emails unsubscribed
+	   ────────────────────────────────── */
+
+	private static function get_stat_emails_unsubscribed($period) {
+		global $wpdb;
+		$since = self::get_date_threshold($period);
+
+		$where_period = $period === 'all' ? '' : $wpdb->prepare("AND p.post_date >= %s", $since);
+
+		$count = (int) $wpdb->get_var(
+			"SELECT COUNT(DISTINCT pm.post_id) FROM {$wpdb->postmeta} pm
+			INNER JOIN {$wpdb->posts} p ON p.ID = pm.post_id
+			WHERE pm.meta_key = '_mailpn_unsubscribed' AND pm.meta_value = '1'
+			AND p.post_type = 'mailpn_rec' {$where_period}"
+		);
+
+		$rows = $wpdb->get_results(
+			"SELECT p.ID, p.post_title, p.post_date, p.post_author FROM {$wpdb->posts} p
+			INNER JOIN {$wpdb->postmeta} pm ON p.ID = pm.post_id
+			WHERE pm.meta_key = '_mailpn_unsubscribed' AND pm.meta_value = '1'
+			AND p.post_type = 'mailpn_rec' {$where_period}
+			ORDER BY p.post_date DESC LIMIT 50"
+		);
+
+		return ['count' => $count, 'html' => self::build_emails_table($rows, 'unsubscribed')];
+	}
+
 	/* ──────────────────────────────────
 	   Statistics — Chart data
 	   ────────────────────────────────── */
@@ -342,11 +406,26 @@ class MAILPN_Dashboard {
 			foreach ($click_rows as $r) { $clicked_map[$r['period_key']] = (int) $r['cnt']; }
 		}
 
+		// Bounced
+		// phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- $group_format is validated against an allow-list above.
+		$bounced_rows = $wpdb->get_results(
+			"SELECT DATE_FORMAT(p.post_date, '{$group_format}') AS period_key, COUNT(DISTINCT pm.post_id) AS cnt
+			FROM {$wpdb->postmeta} pm
+			INNER JOIN {$wpdb->posts} p ON p.ID = pm.post_id
+			WHERE pm.meta_key = 'mailpn_rec_error' AND pm.meta_value != ''
+			AND p.post_type = 'mailpn_rec' {$where_since}
+			GROUP BY period_key ORDER BY period_key ASC",
+			ARRAY_A
+		);
+		$bounced_map = [];
+		foreach ($bounced_rows as $r) { $bounced_map[$r['period_key']] = (int) $r['cnt']; }
+
 		// Build arrays
-		$labels       = [];
-		$data_sent    = [];
-		$data_opened  = [];
-		$data_clicked = [];
+		$labels        = [];
+		$data_sent     = [];
+		$data_opened   = [];
+		$data_clicked  = [];
+		$data_bounced  = [];
 		$now = current_time('timestamp');
 
 		for ($i = $steps - 1; $i >= 0; $i--) {
@@ -368,10 +447,11 @@ class MAILPN_Dashboard {
 					break;
 			}
 
-			$labels[]       = $label;
-			$data_sent[]    = $sent_map[$key] ?? 0;
-			$data_opened[]  = $opened_map[$key] ?? 0;
-			$data_clicked[] = $clicked_map[$key] ?? 0;
+			$labels[]        = $label;
+			$data_sent[]     = $sent_map[$key] ?? 0;
+			$data_opened[]   = $opened_map[$key] ?? 0;
+			$data_clicked[]  = $clicked_map[$key] ?? 0;
+			$data_bounced[]  = $bounced_map[$key] ?? 0;
 		}
 
 		return [
@@ -379,6 +459,7 @@ class MAILPN_Dashboard {
 			'sent'    => $data_sent,
 			'opened'  => $data_opened,
 			'clicked' => $data_clicked,
+			'bounced' => $data_bounced,
 		];
 	}
 
@@ -391,7 +472,12 @@ class MAILPN_Dashboard {
 			return '<p class="mailpn-no-data">' . esc_html__('No data for this period.', 'mailpn') . '</p>';
 		}
 
-		$icon = $type === 'opened' ? 'mark_email_read' : 'send';
+		$icons = [
+			'opened'       => 'mark_email_read',
+			'bounced'      => 'error_outline',
+			'unsubscribed' => 'unsubscribe',
+		];
+		$icon = $icons[$type] ?? 'send';
 
 		ob_start();
 		?>
@@ -557,22 +643,28 @@ class MAILPN_Dashboard {
 		$period = isset($_POST['period']) ? sanitize_text_field(wp_unslash($_POST['period'])) : 'week';
 		if (!in_array($period, self::$periods)) { $period = 'week'; }
 
-		$period_labels = self::get_period_labels();
-		$sent    = self::get_stat_emails_sent($period);
-		$opened  = self::get_stat_emails_opened($period);
-		$clicked = self::get_stat_emails_clicked($period);
-		$open_rate  = self::get_open_rate($sent['count'], $opened['count']);
-		$click_rate = self::get_click_rate($sent['count'], $clicked['count']);
-		$charts  = self::get_charts_data($period);
+		$period_labels  = self::get_period_labels();
+		$sent           = self::get_stat_emails_sent($period);
+		$opened         = self::get_stat_emails_opened($period);
+		$clicked        = self::get_stat_emails_clicked($period);
+		$bounced        = self::get_stat_emails_bounced($period);
+		$unsubscribed   = self::get_stat_emails_unsubscribed($period);
+		$open_rate      = self::get_open_rate($sent['count'], $opened['count']);
+		$click_rate     = self::get_click_rate($sent['count'], $clicked['count']);
+		$bounce_rate    = self::get_bounce_rate($sent['count'], $bounced['count']);
+		$unsubscribe_rate = self::get_unsubscribe_rate($sent['count'], $unsubscribed['count']);
+		$charts         = self::get_charts_data($period);
 
 		echo wp_json_encode([
 			'error_key' => '',
 			'widgets'   => [
-				'sent'       => ['count' => $sent['count']],
-				'opened'     => ['count' => $opened['count']],
-				'clicked'    => ['count' => $clicked['count']],
-				'open_rate'  => ['count' => $open_rate . '%'],
-				'click_rate' => ['count' => $click_rate . '%'],
+				'sent'             => ['count' => $sent['count']],
+				'opened'           => ['count' => $opened['count']],
+				'clicked'          => ['count' => $clicked['count']],
+				'open_rate'        => ['count' => $open_rate . '%'],
+				'click_rate'       => ['count' => $click_rate . '%'],
+				'bounce_rate'      => ['count' => $bounce_rate . '%'],
+				'unsubscribe_rate' => ['count' => $unsubscribe_rate . '%'],
 			],
 			'popups'    => [
 				'sent'    => [
@@ -589,6 +681,16 @@ class MAILPN_Dashboard {
 					/* translators: %s: time period label (e.g. "7 days", "30 days") */
 					'title' => sprintf(__('Clicks (%s)', 'mailpn'), $period_labels[$period]),
 					'html'  => $clicked['html'],
+				],
+				'bounced' => [
+					/* translators: %s: time period label (e.g. "7 days", "30 days") */
+					'title' => sprintf(__('Bounced (%s)', 'mailpn'), $period_labels[$period]),
+					'html'  => $bounced['html'],
+				],
+				'unsubscribed' => [
+					/* translators: %s: time period label (e.g. "7 days", "30 days") */
+					'title' => sprintf(__('Unsubscribed (%s)', 'mailpn'), $period_labels[$period]),
+					'html'  => $unsubscribed['html'],
 				],
 			],
 			'charts'    => $charts,
@@ -614,20 +716,28 @@ class MAILPN_Dashboard {
 		$period_select_labels = self::get_period_select_labels();
 		$period_label         = $period_labels[$period];
 
-		$sent       = self::get_stat_emails_sent($period);
-		$opened     = self::get_stat_emails_opened($period);
-		$clicked    = self::get_stat_emails_clicked($period);
-		$open_rate  = self::get_open_rate($sent['count'], $opened['count']);
-		$click_rate = self::get_click_rate($sent['count'], $clicked['count']);
-		$charts     = self::get_charts_data($period);
+		$sent           = self::get_stat_emails_sent($period);
+		$opened         = self::get_stat_emails_opened($period);
+		$clicked        = self::get_stat_emails_clicked($period);
+		$bounced        = self::get_stat_emails_bounced($period);
+		$unsubscribed   = self::get_stat_emails_unsubscribed($period);
+		$open_rate      = self::get_open_rate($sent['count'], $opened['count']);
+		$click_rate     = self::get_click_rate($sent['count'], $clicked['count']);
+		$bounce_rate    = self::get_bounce_rate($sent['count'], $bounced['count']);
+		$unsubscribe_rate = self::get_unsubscribe_rate($sent['count'], $unsubscribed['count']);
+		$charts         = self::get_charts_data($period);
 
 		$popup_titles = [
 			/* translators: %s: time period label (e.g. "7 days", "30 days") */
-			'sent'    => sprintf(__('Emails sent (%s)', 'mailpn'), $period_label),
+			'sent'          => sprintf(__('Emails sent (%s)', 'mailpn'), $period_label),
 			/* translators: %s: time period label (e.g. "7 days", "30 days") */
-			'opened'  => sprintf(__('Emails opened (%s)', 'mailpn'), $period_label),
+			'opened'        => sprintf(__('Emails opened (%s)', 'mailpn'), $period_label),
 			/* translators: %s: time period label (e.g. "7 days", "30 days") */
-			'clicked' => sprintf(__('Clicks (%s)', 'mailpn'), $period_label),
+			'clicked'       => sprintf(__('Clicks (%s)', 'mailpn'), $period_label),
+			/* translators: %s: time period label (e.g. "7 days", "30 days") */
+			'bounced'       => sprintf(__('Bounced (%s)', 'mailpn'), $period_label),
+			/* translators: %s: time period label (e.g. "7 days", "30 days") */
+			'unsubscribed'  => sprintf(__('Unsubscribed (%s)', 'mailpn'), $period_label),
 		];
 		?>
 		<div class="mailpn-dashboard mailpn-max-width-1000 mailpn-margin-auto mailpn-mt-50 mailpn-mb-50">
@@ -705,6 +815,26 @@ class MAILPN_Dashboard {
 					</div>
 				</div>
 
+				<div class="mailpn-stats-widget mailpn-stats-bg-bounce-rate" data-popup="mailpn-stats-popup-bounced" data-widget="bounce_rate">
+					<div class="mailpn-stats-widget-icon"><span class="material-icons-outlined">error_outline</span></div>
+					<div class="mailpn-stats-widget-value"><?php echo esc_html($bounce_rate); ?>%</div>
+					<div class="mailpn-stats-widget-title">
+						<?php
+						/* translators: %s: time period label (e.g. "7 days", "30 days") */
+						printf(esc_html__('Bounce rate (%s)', 'mailpn'), esc_html($period_label)); ?>
+					</div>
+				</div>
+
+				<div class="mailpn-stats-widget mailpn-stats-bg-unsubscribe-rate" data-popup="mailpn-stats-popup-unsubscribed" data-widget="unsubscribe_rate">
+					<div class="mailpn-stats-widget-icon"><span class="material-icons-outlined">unsubscribe</span></div>
+					<div class="mailpn-stats-widget-value"><?php echo esc_html($unsubscribe_rate); ?>%</div>
+					<div class="mailpn-stats-widget-title">
+						<?php
+						/* translators: %s: time period label (e.g. "7 days", "30 days") */
+						printf(esc_html__('Unsubscribe rate (%s)', 'mailpn'), esc_html($period_label)); ?>
+					</div>
+				</div>
+
 				<div class="mailpn-stats-widget mailpn-stats-bg-pending" data-popup="mailpn-stats-popup-pending" data-widget="pending">
 					<div class="mailpn-stats-widget-icon"><span class="material-icons-outlined">schedule_send</span></div>
 					<div class="mailpn-stats-widget-value"><?php echo esc_html($pending_scheduled_count); ?></div>
@@ -736,6 +866,10 @@ class MAILPN_Dashboard {
 						<h3><span class="material-icons-outlined mailpn-icon-size-20-gray">ads_click</span> <?php esc_html_e('Clicks', 'mailpn'); ?></h3>
 						<div class="mailpn-stats-chart-wrap"><canvas id="mailpn-stats-chart-clicked"></canvas></div>
 					</div>
+					<div class="mailpn-stats-chart-card mailpn-stats-chart-wide">
+						<h3><span class="material-icons-outlined mailpn-icon-size-20-gray">error_outline</span> <?php esc_html_e('Bounced', 'mailpn'); ?></h3>
+						<div class="mailpn-stats-chart-wrap"><canvas id="mailpn-stats-chart-bounced"></canvas></div>
+					</div>
 				</div>
 			</div>
 
@@ -758,6 +892,20 @@ class MAILPN_Dashboard {
 				<div class="mailpn-popup-content mailpn-pt-0">
 					<div class="mailpn-popup-header"><h3><?php echo esc_html($popup_titles['clicked']); ?></h3></div>
 					<div class="mailpn-popup-body"><?php echo wp_kses_post($clicked['html']); ?></div>
+				</div>
+			</div>
+
+			<div id="mailpn-stats-popup-bounced" class="mailpn-popup mailpn-popup-size-large">
+				<div class="mailpn-popup-content mailpn-pt-0">
+					<div class="mailpn-popup-header"><h3><?php echo esc_html($popup_titles['bounced']); ?></h3></div>
+					<div class="mailpn-popup-body"><?php echo wp_kses_post($bounced['html']); ?></div>
+				</div>
+			</div>
+
+			<div id="mailpn-stats-popup-unsubscribed" class="mailpn-popup mailpn-popup-size-large">
+				<div class="mailpn-popup-content mailpn-pt-0">
+					<div class="mailpn-popup-header"><h3><?php echo esc_html($popup_titles['unsubscribed']); ?></h3></div>
+					<div class="mailpn-popup-body"><?php echo wp_kses_post($unsubscribed['html']); ?></div>
 				</div>
 			</div>
 
