@@ -878,6 +878,33 @@ input:checked + .mailpn-slider:before{
   color: #ffffff;
   background-color: var(--mailpn-color-main);
 }
+.mailpn-btn-icon{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  background:none;
+  border:1px solid transparent;
+  padding:6px;
+  border-radius:6px;
+  cursor:pointer;
+  color:#50575e;
+  transition:color .15s, background .15s;
+}
+.mailpn-btn-icon:hover{
+  color:#2271b1;
+  background:#f0f0f1;
+  transform:none;
+}
+.mailpn-btn-icon .material-icons-outlined{
+  font-size:20px;
+}
+.mailpn-btn-danger{
+  color:#d63638;
+}
+.mailpn-btn-danger:hover{
+  background:#fcf0f1;
+  color:#d63638;
+}
 .mailpn-cursor-pointer{
   cursor:pointer;
 }

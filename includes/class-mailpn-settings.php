@@ -880,6 +880,172 @@ class MAILPN_Settings {
       'section' => 'end',
     ];
 
+    // ── IMPORTS SECTION ──────────────────────────────────────
+    $mailpn_options['mailpn_section_imports_start'] = [
+      'section' => 'start',
+      'label' => __('Imports', 'mailpn'),
+      'description' => __('Import contacts and campaigns from external email marketing platforms.', 'mailpn'),
+    ];
+
+      $mailpn_options['mailpn_ac_enabled'] = [
+        'id' => 'mailpn_ac_enabled',
+        'class' => 'mailpn-input mailpn-width-100-percent',
+        'input' => 'input',
+        'type' => 'checkbox',
+        'parent' => 'this',
+        'label' => __('ActiveCampaign', 'mailpn'),
+        'description' => __('Enable ActiveCampaign integration to import contacts and campaigns.', 'mailpn'),
+      ];
+
+      $mailpn_options['mailpn_ac_api_url'] = [
+        'id' => 'mailpn_ac_api_url',
+        'class' => 'mailpn-input mailpn-width-100-percent',
+        'input' => 'input',
+        'type' => 'url',
+        'label' => __('ActiveCampaign API URL', 'mailpn'),
+        'placeholder' => 'https://youraccountname.api-us1.com',
+        'description' => __('Your ActiveCampaign account API URL. Found in Settings > Developer.', 'mailpn'),
+        'parent' => 'mailpn_ac_enabled',
+        'parent_option' => 'on',
+      ];
+
+      $mailpn_options['mailpn_ac_api_key'] = [
+        'id' => 'mailpn_ac_api_key',
+        'class' => 'mailpn-input mailpn-width-100-percent',
+        'input' => 'input',
+        'type' => 'password',
+        'label' => __('ActiveCampaign API Key', 'mailpn'),
+        'placeholder' => '',
+        'description' => __('Your ActiveCampaign account API key. Found in Settings > Developer.', 'mailpn'),
+        'parent' => 'mailpn_ac_enabled',
+        'parent_option' => 'on',
+      ];
+
+      $mailpn_options['mailpn_ac_import_link'] = [
+        'id' => 'mailpn_ac_import_link',
+        'input' => 'html',
+        'label' => '',
+        'html_content' => '<a href="' . esc_url(admin_url('admin.php?page=mailpn_imports')) . '">' . esc_html__('Go to Imports page', 'mailpn') . ' &rarr;</a>',
+        'parent' => 'mailpn_ac_enabled',
+        'parent_option' => 'on',
+      ];
+
+      $mailpn_options['mailpn_mc_enabled'] = [
+        'id' => 'mailpn_mc_enabled',
+        'class' => 'mailpn-input mailpn-width-100-percent',
+        'input' => 'input',
+        'type' => 'checkbox',
+        'parent' => 'this',
+        'label' => __('Mailchimp', 'mailpn'),
+        'description' => __('Enable Mailchimp integration to import contacts and campaigns.', 'mailpn'),
+      ];
+
+      $mailpn_options['mailpn_mc_api_key'] = [
+        'id' => 'mailpn_mc_api_key',
+        'class' => 'mailpn-input mailpn-width-100-percent',
+        'input' => 'input',
+        'type' => 'password',
+        'label' => __('Mailchimp API Key', 'mailpn'),
+        'placeholder' => '',
+        'description' => __('Your Mailchimp API key. Found in Account > Extras > API keys.', 'mailpn'),
+        'parent' => 'mailpn_mc_enabled',
+        'parent_option' => 'on',
+      ];
+
+      $mailpn_options['mailpn_mc_import_link'] = [
+        'id' => 'mailpn_mc_import_link',
+        'input' => 'html',
+        'label' => '',
+        'html_content' => '<a href="' . esc_url(admin_url('admin.php?page=mailpn_imports')) . '">' . esc_html__('Go to Imports page', 'mailpn') . ' &rarr;</a>',
+        'parent' => 'mailpn_mc_enabled',
+        'parent_option' => 'on',
+      ];
+
+      $mailpn_options['mailpn_mp_enabled'] = [
+        'id' => 'mailpn_mp_enabled',
+        'class' => 'mailpn-input mailpn-width-100-percent',
+        'input' => 'input',
+        'type' => 'checkbox',
+        'parent' => 'this',
+        'label' => __('MailPoet', 'mailpn'),
+        'description' => __('Enable MailPoet integration to import subscribers and newsletters. Requires the MailPoet plugin to be active.', 'mailpn'),
+      ];
+
+      $mailpn_options['mailpn_mp_import_link'] = [
+        'id' => 'mailpn_mp_import_link',
+        'input' => 'html',
+        'label' => '',
+        'html_content' => '<a href="' . esc_url(admin_url('admin.php?page=mailpn_imports')) . '">' . esc_html__('Go to Imports page', 'mailpn') . ' &rarr;</a>',
+        'parent' => 'mailpn_mp_enabled',
+        'parent_option' => 'on',
+      ];
+
+      $mailpn_options['mailpn_kl_enabled'] = [
+        'id' => 'mailpn_kl_enabled',
+        'class' => 'mailpn-input mailpn-width-100-percent',
+        'input' => 'input',
+        'type' => 'checkbox',
+        'parent' => 'this',
+        'label' => __('Klaviyo', 'mailpn'),
+        'description' => __('Enable Klaviyo integration to import contacts and campaigns.', 'mailpn'),
+      ];
+
+      $mailpn_options['mailpn_kl_api_key'] = [
+        'id' => 'mailpn_kl_api_key',
+        'class' => 'mailpn-input mailpn-width-100-percent',
+        'input' => 'input',
+        'type' => 'password',
+        'label' => __('Klaviyo Private API Key', 'mailpn'),
+        'placeholder' => '',
+        'description' => __('Your Klaviyo private API key. Found in Account > Settings > API Keys.', 'mailpn'),
+        'parent' => 'mailpn_kl_enabled',
+        'parent_option' => 'on',
+      ];
+
+      $mailpn_options['mailpn_kl_import_link'] = [
+        'id' => 'mailpn_kl_import_link',
+        'input' => 'html',
+        'label' => '',
+        'html_content' => '<a href="' . esc_url(admin_url('admin.php?page=mailpn_imports')) . '">' . esc_html__('Go to Imports page', 'mailpn') . ' &rarr;</a>',
+        'parent' => 'mailpn_kl_enabled',
+        'parent_option' => 'on',
+      ];
+
+      $mailpn_options['mailpn_br_enabled'] = [
+        'id' => 'mailpn_br_enabled',
+        'class' => 'mailpn-input mailpn-width-100-percent',
+        'input' => 'input',
+        'type' => 'checkbox',
+        'parent' => 'this',
+        'label' => __('Brevo', 'mailpn'),
+        'description' => __('Enable Brevo (formerly Sendinblue) integration to import contacts and campaigns.', 'mailpn'),
+      ];
+
+      $mailpn_options['mailpn_br_api_key'] = [
+        'id' => 'mailpn_br_api_key',
+        'class' => 'mailpn-input mailpn-width-100-percent',
+        'input' => 'input',
+        'type' => 'password',
+        'label' => __('Brevo API Key', 'mailpn'),
+        'placeholder' => '',
+        'description' => __('Your Brevo API key. Found in SMTP & API > API Keys.', 'mailpn'),
+        'parent' => 'mailpn_br_enabled',
+        'parent_option' => 'on',
+      ];
+
+      $mailpn_options['mailpn_br_import_link'] = [
+        'id' => 'mailpn_br_import_link',
+        'input' => 'html',
+        'label' => '',
+        'html_content' => '<a href="' . esc_url(admin_url('admin.php?page=mailpn_imports')) . '">' . esc_html__('Go to Imports page', 'mailpn') . ' &rarr;</a>',
+        'parent' => 'mailpn_br_enabled',
+        'parent_option' => 'on',
+      ];
+
+    $mailpn_options['mailpn_section_imports_end'] = [
+      'section' => 'end',
+    ];
+
     // ── SYSTEM SECTION ────────────────────────────────────────
     $mailpn_options['mailpn_section_system_start'] = [
       'section' => 'start',
@@ -1112,6 +1278,24 @@ class MAILPN_Settings {
       'manage_options',
       'mailpn_dashboard',
       [$this, 'mailpn_dashboard_page']
+    );
+
+    add_submenu_page(
+      'mailpn_options',
+      esc_html__('Imports', 'mailpn'),
+      esc_html__('Imports', 'mailpn'),
+      'manage_options',
+      'mailpn_imports',
+      [$this, 'mailpn_imports_page']
+    );
+
+    add_submenu_page(
+      'mailpn_options',
+      esc_html__('Distribution Lists', 'mailpn'),
+      esc_html__('Distribution Lists', 'mailpn'),
+      'manage_options',
+      'mailpn_distribution_lists',
+      [$this, 'mailpn_distribution_lists_page']
     );
 
     global $menu;
@@ -1429,6 +1613,7 @@ class MAILPN_Settings {
           'confirmHideBanner' => __('Are you sure you want to hide the banner image? You can re-enable it in System settings.', 'mailpn'),
         ],
       ]);
+
 	  ?>
 
 	  <?php
@@ -1448,7 +1633,1061 @@ class MAILPN_Settings {
 		$dashboard->render_dashboard_page();
 	}
 
+	/**
+	 * Imports page — dedicated page for data imports from external platforms.
+	 */
+	public function mailpn_imports_page() {
+		$ac_enabled = get_option('mailpn_ac_enabled', '') === 'on';
+		$ac_api_url = get_option('mailpn_ac_api_url', '');
+		$ac_api_key = get_option('mailpn_ac_api_key', '');
+		$has_credentials = $ac_enabled && !empty($ac_api_url) && !empty($ac_api_key);
 
+		$mc_enabled = get_option('mailpn_mc_enabled', '') === 'on';
+		$mc_api_key = get_option('mailpn_mc_api_key', '');
+		$mc_has_credentials = $mc_enabled && !empty($mc_api_key);
+
+		$mp_enabled = get_option('mailpn_mp_enabled', '') === 'on';
+		$mp_is_available = $mp_enabled && MAILPN_Import_MailPoet::is_available();
+
+		$kl_enabled = get_option('mailpn_kl_enabled', '') === 'on';
+		$kl_api_key = get_option('mailpn_kl_api_key', '');
+		$kl_has_credentials = $kl_enabled && !empty($kl_api_key);
+
+		$br_enabled = get_option('mailpn_br_enabled', '') === 'on';
+		$br_api_key = get_option('mailpn_br_api_key', '');
+		$br_has_credentials = $br_enabled && !empty($br_api_key);
+		?>
+		<div class="mailpn-max-width-1000 mailpn-margin-auto mailpn-p-30">
+			<h1 class="mailpn-m-0-0-20"><?php esc_html_e('Imports', 'mailpn'); ?></h1>
+
+			<!-- Tabs -->
+			<div class="mailpn-import-tabs">
+				<button type="button" class="mailpn-import-tab active" data-tab="activecampaign">ActiveCampaign</button>
+				<button type="button" class="mailpn-import-tab" data-tab="mailchimp">Mailchimp</button>
+				<button type="button" class="mailpn-import-tab" data-tab="mailpoet">MailPoet</button>
+				<button type="button" class="mailpn-import-tab" data-tab="klaviyo">Klaviyo</button>
+				<button type="button" class="mailpn-import-tab" data-tab="brevo">Brevo</button>
+				<button type="button" class="mailpn-import-tab" data-tab="coming-soon" disabled><?php esc_html_e('More coming soon', 'mailpn'); ?></button>
+			</div>
+
+			<!-- Tab: ActiveCampaign -->
+			<div class="mailpn-import-tab-content active" id="mailpn-import-tab-activecampaign">
+
+				<!-- Connection card -->
+				<div class="mailpn-import-connection-card">
+					<div class="mailpn-import-connection-header">
+						<span class="material-icons-outlined">cloud_sync</span>
+						<h2><?php esc_html_e('ActiveCampaign Connection', 'mailpn'); ?></h2>
+					</div>
+					<div class="mailpn-import-connection-body">
+						<?php if ($has_credentials) : ?>
+							<div class="mailpn-import-connection-status" id="mailpn-ac-connection-card-status">
+								<span class="mailpn-import-loading"><?php esc_html_e('Checking connection...', 'mailpn'); ?></span>
+							</div>
+							<p class="mailpn-import-api-url"><?php echo esc_html($ac_api_url); ?></p>
+						<?php else : ?>
+							<div class="mailpn-import-connection-status">
+								<span class="mailpn-import-error">
+									<span class="material-icons-outlined" style="font-size:16px;vertical-align:middle;">warning</span>
+									<?php esc_html_e('API credentials not configured.', 'mailpn'); ?>
+								</span>
+							</div>
+							<p>
+								<?php
+								/* translators: %s: URL to settings page */
+								printf(
+									esc_html__('Configure your ActiveCampaign API URL and Key in %s first.', 'mailpn'),
+									'<a href="' . esc_url(admin_url('admin.php?page=mailpn_options')) . '">' . esc_html__('Settings', 'mailpn') . '</a>'
+								);
+								?>
+							</p>
+						<?php endif; ?>
+						<button type="button" id="mailpn-ac-test-connection" class="mailpn-import-btn mailpn-import-btn-primary" <?php echo $has_credentials ? '' : 'disabled'; ?>>
+							<span class="material-icons-outlined" style="font-size:16px;vertical-align:middle;">sync</span>
+							<?php esc_html_e('Test Connection', 'mailpn'); ?>
+						</button>
+					</div>
+				</div>
+
+				<!-- Import history -->
+				<div class="mailpn-import-history-card">
+					<h3><?php esc_html_e('Import History', 'mailpn'); ?></h3>
+					<div id="mailpn-import-history-content">
+						<span class="mailpn-import-loading"><?php esc_html_e('Loading history...', 'mailpn'); ?></span>
+					</div>
+				</div>
+
+				<!-- New import section -->
+				<div class="mailpn-import-new-card">
+					<h3><?php esc_html_e('New Import', 'mailpn'); ?></h3>
+					<p><?php esc_html_e('Import contacts and campaigns from your ActiveCampaign account.', 'mailpn'); ?></p>
+					<button type="button" id="mailpn-import-start-wizard" class="mailpn-import-btn mailpn-import-btn-primary" <?php echo $has_credentials ? '' : 'disabled'; ?>>
+						<span class="material-icons-outlined" style="font-size:16px;vertical-align:middle;">download</span>
+						<?php esc_html_e('Start New Import', 'mailpn'); ?>
+					</button>
+				</div>
+
+				<!-- Wizard (hidden by default) -->
+				<div id="mailpn-import-wizard" class="mailpn-import-wizard mailpn-display-none-soft">
+					<div class="mailpn-import-steps">
+						<span class="mailpn-import-step-indicator active" id="mailpn-import-indicator-1">1</span>
+						<span class="mailpn-import-step-line"></span>
+						<span class="mailpn-import-step-indicator" id="mailpn-import-indicator-2">2</span>
+						<span class="mailpn-import-step-line"></span>
+						<span class="mailpn-import-step-indicator" id="mailpn-import-indicator-3">3</span>
+						<span class="mailpn-import-step-line"></span>
+						<span class="mailpn-import-step-indicator" id="mailpn-import-indicator-4">4</span>
+					</div>
+
+					<div id="mailpn-import-step-1" class="mailpn-import-step-content">
+						<h3><?php esc_html_e('Select What to Import', 'mailpn'); ?></h3>
+						<div id="mailpn-import-summary-content">
+							<span class="mailpn-import-loading"><?php esc_html_e('Loading data from ActiveCampaign...', 'mailpn'); ?></span>
+						</div>
+						<div class="mailpn-import-notifications-option" style="margin-top:16px;">
+							<label class="mailpn-import-check-item">
+								<input type="checkbox" id="mailpn-ac-enable-notifications" value="1">
+								<span><?php esc_html_e('Enable notifications for imported contacts', 'mailpn'); ?></span>
+							</label>
+							<p class="mailpn-color-muted" style="font-size:12px;margin:6px 0 0 28px;"><?php esc_html_e('When unchecked, imported users will not receive emails until manually enabled.', 'mailpn'); ?></p>
+						</div>
+					</div>
+
+					<div id="mailpn-import-step-2" class="mailpn-import-step-content mailpn-display-none-soft">
+						<h3><?php esc_html_e('Configure Mapping', 'mailpn'); ?></h3>
+						<div id="mailpn-import-mapping-content"></div>
+					</div>
+
+					<div id="mailpn-import-step-3" class="mailpn-import-step-content mailpn-display-none-soft">
+						<h3 class="mailpn-import-step3-title"><?php esc_html_e('Importing...', 'mailpn'); ?> <?php echo wp_kses_post(MAILPN_Data::mailpn_loader(true)); ?></h3>
+						<div class="mailpn-import-progress-wrapper">
+							<div class="mailpn-import-progress-track">
+								<div class="mailpn-import-progress-bar" id="mailpn-import-progress-bar"></div>
+								<span class="mailpn-import-progress-text" id="mailpn-import-progress-text">0%</span>
+							</div>
+						</div>
+						<div class="mailpn-import-current-type" id="mailpn-import-current-type"></div>
+						<div class="mailpn-import-counters">
+							<div class="mailpn-import-counter-group">
+								<h4><?php esc_html_e('Contacts', 'mailpn'); ?></h4>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Created', 'mailpn'); ?></span><span id="mailpn-import-contacts-created">0</span></div>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Updated', 'mailpn'); ?></span><span id="mailpn-import-contacts-updated">0</span></div>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Skipped', 'mailpn'); ?></span><span id="mailpn-import-contacts-skipped">0</span></div>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Errors', 'mailpn'); ?></span><span id="mailpn-import-contacts-errors">0</span></div>
+							</div>
+							<div class="mailpn-import-counter-group">
+								<h4><?php esc_html_e('Campaigns', 'mailpn'); ?></h4>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Created', 'mailpn'); ?></span><span id="mailpn-import-campaigns-created">0</span></div>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Skipped', 'mailpn'); ?></span><span id="mailpn-import-campaigns-skipped">0</span></div>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Errors', 'mailpn'); ?></span><span id="mailpn-import-campaigns-errors">0</span></div>
+							</div>
+						</div>
+					</div>
+
+					<div id="mailpn-import-step-4" class="mailpn-import-step-content mailpn-display-none-soft">
+						<h3><?php esc_html_e('Import Complete', 'mailpn'); ?></h3>
+						<div id="mailpn-import-summary-final"></div>
+					</div>
+
+					<div class="mailpn-import-buttons">
+						<div class="mailpn-import-buttons-left">
+							<button type="button" id="mailpn-import-btn-prev" class="mailpn-import-btn mailpn-import-btn-secondary mailpn-import-btn-sm mailpn-hidden"><span class="material-icons-outlined">arrow_back</span> <?php esc_html_e('Back', 'mailpn'); ?></button>
+							<button type="button" id="mailpn-import-btn-cancel" class="mailpn-import-btn mailpn-import-btn-secondary mailpn-import-btn-sm mailpn-hidden"><span class="material-icons-outlined">close</span> <?php esc_html_e('Cancel', 'mailpn'); ?></button>
+						</div>
+						<div class="mailpn-import-buttons-right">
+							<button type="button" id="mailpn-import-btn-action" class="mailpn-import-btn mailpn-import-btn-primary mailpn-hidden" disabled><span class="material-icons-outlined">arrow_forward</span> <?php esc_html_e('Next', 'mailpn'); ?></button>
+							<button type="button" id="mailpn-import-btn-retry" class="mailpn-import-btn mailpn-import-btn-warning mailpn-hidden"><span class="material-icons-outlined">refresh</span> <?php esc_html_e('Retry', 'mailpn'); ?></button>
+						</div>
+					</div>
+				</div>
+
+			</div>
+
+			<!-- Tab: Mailchimp -->
+			<div class="mailpn-import-tab-content" id="mailpn-import-tab-mailchimp" style="display:none;">
+
+				<!-- Connection card -->
+				<div class="mailpn-import-connection-card">
+					<div class="mailpn-import-connection-header">
+						<span class="material-icons-outlined">cloud_sync</span>
+						<h2><?php esc_html_e('Mailchimp Connection', 'mailpn'); ?></h2>
+					</div>
+					<div class="mailpn-import-connection-body">
+						<?php if ($mc_has_credentials) : ?>
+							<div class="mailpn-import-connection-status" id="mailpn-mc-connection-card-status">
+								<span class="mailpn-import-loading"><?php esc_html_e('Checking connection...', 'mailpn'); ?></span>
+							</div>
+							<p class="mailpn-import-api-url"><?php
+								/* translators: %s: partially masked API key */
+								printf( esc_html__('API Key: %s', 'mailpn'), esc_html( substr($mc_api_key, 0, 4) . '••••••••-' . MAILPN_Import_Mailchimp::extract_dc($mc_api_key) ) );
+							?></p>
+						<?php else : ?>
+							<div class="mailpn-import-connection-status">
+								<span class="mailpn-import-error">
+									<span class="material-icons-outlined" style="font-size:16px;vertical-align:middle;">warning</span>
+									<?php esc_html_e('API credentials not configured.', 'mailpn'); ?>
+								</span>
+							</div>
+							<p>
+								<?php
+								/* translators: %s: URL to settings page */
+								printf(
+									esc_html__('Configure your Mailchimp API Key in %s first.', 'mailpn'),
+									'<a href="' . esc_url(admin_url('admin.php?page=mailpn_options')) . '">' . esc_html__('Settings', 'mailpn') . '</a>'
+								);
+								?>
+							</p>
+						<?php endif; ?>
+						<button type="button" id="mailpn-mc-test-connection" class="mailpn-import-btn mailpn-import-btn-primary" <?php echo $mc_has_credentials ? '' : 'disabled'; ?>>
+							<span class="material-icons-outlined" style="font-size:16px;vertical-align:middle;">sync</span>
+							<?php esc_html_e('Test Connection', 'mailpn'); ?>
+						</button>
+					</div>
+				</div>
+
+				<!-- Import history -->
+				<div class="mailpn-import-history-card">
+					<h3><?php esc_html_e('Import History', 'mailpn'); ?></h3>
+					<div id="mailpn-mc-import-history-content">
+						<span class="mailpn-import-loading"><?php esc_html_e('Loading history...', 'mailpn'); ?></span>
+					</div>
+				</div>
+
+				<!-- New import section -->
+				<div class="mailpn-mc-import-new-card mailpn-import-new-card">
+					<h3><?php esc_html_e('New Import', 'mailpn'); ?></h3>
+					<p><?php esc_html_e('Import contacts and campaigns from your Mailchimp account.', 'mailpn'); ?></p>
+					<button type="button" id="mailpn-mc-import-start-wizard" class="mailpn-import-btn mailpn-import-btn-primary" <?php echo $mc_has_credentials ? '' : 'disabled'; ?>>
+						<span class="material-icons-outlined" style="font-size:16px;vertical-align:middle;">download</span>
+						<?php esc_html_e('Start New Import', 'mailpn'); ?>
+					</button>
+				</div>
+
+				<!-- Wizard (hidden by default) -->
+				<div id="mailpn-mc-import-wizard" class="mailpn-import-wizard mailpn-display-none-soft">
+					<div class="mailpn-import-steps">
+						<span class="mailpn-import-step-indicator mailpn-mc-import-step-indicator active" id="mailpn-mc-import-indicator-1">1</span>
+						<span class="mailpn-import-step-line"></span>
+						<span class="mailpn-import-step-indicator mailpn-mc-import-step-indicator" id="mailpn-mc-import-indicator-2">2</span>
+						<span class="mailpn-import-step-line"></span>
+						<span class="mailpn-import-step-indicator mailpn-mc-import-step-indicator" id="mailpn-mc-import-indicator-3">3</span>
+						<span class="mailpn-import-step-line"></span>
+						<span class="mailpn-import-step-indicator mailpn-mc-import-step-indicator" id="mailpn-mc-import-indicator-4">4</span>
+					</div>
+
+					<div id="mailpn-mc-import-step-1" class="mailpn-import-step-content mailpn-mc-import-step-content">
+						<h3><?php esc_html_e('Select What to Import', 'mailpn'); ?></h3>
+						<div id="mailpn-mc-import-summary-content">
+							<span class="mailpn-import-loading"><?php esc_html_e('Loading data from Mailchimp...', 'mailpn'); ?></span>
+						</div>
+						<div class="mailpn-import-notifications-option" style="margin-top:16px;">
+							<label class="mailpn-import-check-item">
+								<input type="checkbox" id="mailpn-mc-enable-notifications" value="1">
+								<span><?php esc_html_e('Enable notifications for imported contacts', 'mailpn'); ?></span>
+							</label>
+							<p class="mailpn-color-muted" style="font-size:12px;margin:6px 0 0 28px;"><?php esc_html_e('When unchecked, imported users will not receive emails until manually enabled.', 'mailpn'); ?></p>
+						</div>
+					</div>
+
+					<div id="mailpn-mc-import-step-2" class="mailpn-import-step-content mailpn-mc-import-step-content mailpn-display-none-soft">
+						<h3><?php esc_html_e('Configure Mapping', 'mailpn'); ?></h3>
+						<div id="mailpn-mc-import-mapping-content"></div>
+					</div>
+
+					<div id="mailpn-mc-import-step-3" class="mailpn-import-step-content mailpn-mc-import-step-content mailpn-display-none-soft">
+						<h3 class="mailpn-import-step3-title"><?php esc_html_e('Importing...', 'mailpn'); ?> <?php echo wp_kses_post(MAILPN_Data::mailpn_loader(true)); ?></h3>
+						<div class="mailpn-import-progress-wrapper">
+							<div class="mailpn-import-progress-track">
+								<div class="mailpn-import-progress-bar" id="mailpn-mc-import-progress-bar"></div>
+								<span class="mailpn-import-progress-text" id="mailpn-mc-import-progress-text">0%</span>
+							</div>
+						</div>
+						<div class="mailpn-import-current-type" id="mailpn-mc-import-current-type"></div>
+						<div class="mailpn-import-counters">
+							<div class="mailpn-import-counter-group">
+								<h4><?php esc_html_e('Contacts', 'mailpn'); ?></h4>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Created', 'mailpn'); ?></span><span id="mailpn-mc-import-contacts-created">0</span></div>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Updated', 'mailpn'); ?></span><span id="mailpn-mc-import-contacts-updated">0</span></div>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Skipped', 'mailpn'); ?></span><span id="mailpn-mc-import-contacts-skipped">0</span></div>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Errors', 'mailpn'); ?></span><span id="mailpn-mc-import-contacts-errors">0</span></div>
+							</div>
+							<div class="mailpn-import-counter-group">
+								<h4><?php esc_html_e('Campaigns', 'mailpn'); ?></h4>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Created', 'mailpn'); ?></span><span id="mailpn-mc-import-campaigns-created">0</span></div>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Skipped', 'mailpn'); ?></span><span id="mailpn-mc-import-campaigns-skipped">0</span></div>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Errors', 'mailpn'); ?></span><span id="mailpn-mc-import-campaigns-errors">0</span></div>
+							</div>
+						</div>
+					</div>
+
+					<div id="mailpn-mc-import-step-4" class="mailpn-import-step-content mailpn-mc-import-step-content mailpn-display-none-soft">
+						<h3><?php esc_html_e('Import Complete', 'mailpn'); ?></h3>
+						<div id="mailpn-mc-import-summary-final"></div>
+					</div>
+
+					<div class="mailpn-import-buttons">
+						<div class="mailpn-import-buttons-left">
+							<button type="button" id="mailpn-mc-import-btn-prev" class="mailpn-import-btn mailpn-import-btn-secondary mailpn-import-btn-sm mailpn-hidden"><span class="material-icons-outlined">arrow_back</span> <?php esc_html_e('Back', 'mailpn'); ?></button>
+							<button type="button" id="mailpn-mc-import-btn-cancel" class="mailpn-import-btn mailpn-import-btn-secondary mailpn-import-btn-sm mailpn-hidden"><span class="material-icons-outlined">close</span> <?php esc_html_e('Cancel', 'mailpn'); ?></button>
+						</div>
+						<div class="mailpn-import-buttons-right">
+							<button type="button" id="mailpn-mc-import-btn-action" class="mailpn-import-btn mailpn-import-btn-primary mailpn-hidden" disabled><span class="material-icons-outlined">arrow_forward</span> <?php esc_html_e('Next', 'mailpn'); ?></button>
+							<button type="button" id="mailpn-mc-import-btn-retry" class="mailpn-import-btn mailpn-import-btn-warning mailpn-hidden"><span class="material-icons-outlined">refresh</span> <?php esc_html_e('Retry', 'mailpn'); ?></button>
+						</div>
+					</div>
+				</div>
+
+			</div>
+
+			<!-- Tab: MailPoet -->
+			<div class="mailpn-import-tab-content" id="mailpn-import-tab-mailpoet" style="display:none;">
+
+				<!-- Connection card -->
+				<div class="mailpn-import-connection-card">
+					<div class="mailpn-import-connection-header">
+						<span class="material-icons-outlined">cloud_sync</span>
+						<h2><?php esc_html_e('MailPoet Connection', 'mailpn'); ?></h2>
+					</div>
+					<div class="mailpn-import-connection-body">
+						<?php if ($mp_is_available) : ?>
+							<div class="mailpn-import-connection-status" id="mailpn-mp-connection-card-status">
+								<span class="mailpn-import-loading"><?php esc_html_e('Checking connection...', 'mailpn'); ?></span>
+							</div>
+							<p class="mailpn-import-api-url"><?php esc_html_e('Using local MailPoet plugin data.', 'mailpn'); ?></p>
+						<?php elseif ($mp_enabled && !MAILPN_Import_MailPoet::is_available()) : ?>
+							<div class="mailpn-import-connection-status">
+								<span class="mailpn-import-error">
+									<span class="material-icons-outlined" style="font-size:16px;vertical-align:middle;">warning</span>
+									<?php esc_html_e('MailPoet plugin is not active.', 'mailpn'); ?>
+								</span>
+							</div>
+							<p><?php esc_html_e('Please install and activate the MailPoet plugin to use this import source.', 'mailpn'); ?></p>
+						<?php else : ?>
+							<div class="mailpn-import-connection-status">
+								<span class="mailpn-import-error">
+									<span class="material-icons-outlined" style="font-size:16px;vertical-align:middle;">warning</span>
+									<?php esc_html_e('MailPoet integration not enabled.', 'mailpn'); ?>
+								</span>
+							</div>
+							<p>
+								<?php
+								/* translators: %s: URL to settings page */
+								printf(
+									esc_html__('Enable the MailPoet integration in %s first.', 'mailpn'),
+									'<a href="' . esc_url(admin_url('admin.php?page=mailpn_options')) . '">' . esc_html__('Settings', 'mailpn') . '</a>'
+								);
+								?>
+							</p>
+						<?php endif; ?>
+						<button type="button" id="mailpn-mp-test-connection" class="mailpn-import-btn mailpn-import-btn-primary" <?php echo $mp_is_available ? '' : 'disabled'; ?>>
+							<span class="material-icons-outlined" style="font-size:16px;vertical-align:middle;">sync</span>
+							<?php esc_html_e('Test Connection', 'mailpn'); ?>
+						</button>
+					</div>
+				</div>
+
+				<!-- Import history -->
+				<div class="mailpn-import-history-card">
+					<h3><?php esc_html_e('Import History', 'mailpn'); ?></h3>
+					<div id="mailpn-mp-import-history-content">
+						<span class="mailpn-import-loading"><?php esc_html_e('Loading history...', 'mailpn'); ?></span>
+					</div>
+				</div>
+
+				<!-- New import section -->
+				<div class="mailpn-mp-import-new-card mailpn-import-new-card">
+					<h3><?php esc_html_e('New Import', 'mailpn'); ?></h3>
+					<p><?php esc_html_e('Import subscribers and newsletters from your MailPoet plugin.', 'mailpn'); ?></p>
+					<button type="button" id="mailpn-mp-import-start-wizard" class="mailpn-import-btn mailpn-import-btn-primary" <?php echo $mp_is_available ? '' : 'disabled'; ?>>
+						<span class="material-icons-outlined" style="font-size:16px;vertical-align:middle;">download</span>
+						<?php esc_html_e('Start New Import', 'mailpn'); ?>
+					</button>
+				</div>
+
+				<!-- Wizard (hidden by default) -->
+				<div id="mailpn-mp-import-wizard" class="mailpn-import-wizard mailpn-display-none-soft">
+					<div class="mailpn-import-steps">
+						<span class="mailpn-import-step-indicator mailpn-mp-import-step-indicator active" id="mailpn-mp-import-indicator-1">1</span>
+						<span class="mailpn-import-step-line"></span>
+						<span class="mailpn-import-step-indicator mailpn-mp-import-step-indicator" id="mailpn-mp-import-indicator-2">2</span>
+						<span class="mailpn-import-step-line"></span>
+						<span class="mailpn-import-step-indicator mailpn-mp-import-step-indicator" id="mailpn-mp-import-indicator-3">3</span>
+						<span class="mailpn-import-step-line"></span>
+						<span class="mailpn-import-step-indicator mailpn-mp-import-step-indicator" id="mailpn-mp-import-indicator-4">4</span>
+					</div>
+
+					<div id="mailpn-mp-import-step-1" class="mailpn-import-step-content mailpn-mp-import-step-content">
+						<h3><?php esc_html_e('Select What to Import', 'mailpn'); ?></h3>
+						<div id="mailpn-mp-import-summary-content">
+							<span class="mailpn-import-loading"><?php esc_html_e('Loading data from MailPoet...', 'mailpn'); ?></span>
+						</div>
+						<div class="mailpn-import-notifications-option" style="margin-top:16px;">
+							<label class="mailpn-import-check-item">
+								<input type="checkbox" id="mailpn-mp-enable-notifications" value="1">
+								<span><?php esc_html_e('Enable notifications for imported contacts', 'mailpn'); ?></span>
+							</label>
+							<p class="mailpn-color-muted" style="font-size:12px;margin:6px 0 0 28px;"><?php esc_html_e('When unchecked, imported users will not receive emails until manually enabled.', 'mailpn'); ?></p>
+						</div>
+					</div>
+
+					<div id="mailpn-mp-import-step-2" class="mailpn-import-step-content mailpn-mp-import-step-content mailpn-display-none-soft">
+						<h3><?php esc_html_e('Configure Mapping', 'mailpn'); ?></h3>
+						<div id="mailpn-mp-import-mapping-content"></div>
+					</div>
+
+					<div id="mailpn-mp-import-step-3" class="mailpn-import-step-content mailpn-mp-import-step-content mailpn-display-none-soft">
+						<h3 class="mailpn-import-step3-title"><?php esc_html_e('Importing...', 'mailpn'); ?> <?php echo wp_kses_post(MAILPN_Data::mailpn_loader(true)); ?></h3>
+						<div class="mailpn-import-progress-wrapper">
+							<div class="mailpn-import-progress-track">
+								<div class="mailpn-import-progress-bar" id="mailpn-mp-import-progress-bar"></div>
+								<span class="mailpn-import-progress-text" id="mailpn-mp-import-progress-text">0%</span>
+							</div>
+						</div>
+						<div class="mailpn-import-current-type" id="mailpn-mp-import-current-type"></div>
+						<div class="mailpn-import-counters">
+							<div class="mailpn-import-counter-group">
+								<h4><?php esc_html_e('Subscribers', 'mailpn'); ?></h4>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Created', 'mailpn'); ?></span><span id="mailpn-mp-import-contacts-created">0</span></div>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Updated', 'mailpn'); ?></span><span id="mailpn-mp-import-contacts-updated">0</span></div>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Skipped', 'mailpn'); ?></span><span id="mailpn-mp-import-contacts-skipped">0</span></div>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Errors', 'mailpn'); ?></span><span id="mailpn-mp-import-contacts-errors">0</span></div>
+							</div>
+							<div class="mailpn-import-counter-group">
+								<h4><?php esc_html_e('Newsletters', 'mailpn'); ?></h4>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Created', 'mailpn'); ?></span><span id="mailpn-mp-import-campaigns-created">0</span></div>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Skipped', 'mailpn'); ?></span><span id="mailpn-mp-import-campaigns-skipped">0</span></div>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Errors', 'mailpn'); ?></span><span id="mailpn-mp-import-campaigns-errors">0</span></div>
+							</div>
+						</div>
+					</div>
+
+					<div id="mailpn-mp-import-step-4" class="mailpn-import-step-content mailpn-mp-import-step-content mailpn-display-none-soft">
+						<h3><?php esc_html_e('Import Complete', 'mailpn'); ?></h3>
+						<div id="mailpn-mp-import-summary-final"></div>
+					</div>
+
+					<div class="mailpn-import-buttons">
+						<div class="mailpn-import-buttons-left">
+							<button type="button" id="mailpn-mp-import-btn-prev" class="mailpn-import-btn mailpn-import-btn-secondary mailpn-import-btn-sm mailpn-hidden"><span class="material-icons-outlined">arrow_back</span> <?php esc_html_e('Back', 'mailpn'); ?></button>
+							<button type="button" id="mailpn-mp-import-btn-cancel" class="mailpn-import-btn mailpn-import-btn-secondary mailpn-import-btn-sm mailpn-hidden"><span class="material-icons-outlined">close</span> <?php esc_html_e('Cancel', 'mailpn'); ?></button>
+						</div>
+						<div class="mailpn-import-buttons-right">
+							<button type="button" id="mailpn-mp-import-btn-action" class="mailpn-import-btn mailpn-import-btn-primary mailpn-hidden" disabled><span class="material-icons-outlined">arrow_forward</span> <?php esc_html_e('Next', 'mailpn'); ?></button>
+							<button type="button" id="mailpn-mp-import-btn-retry" class="mailpn-import-btn mailpn-import-btn-warning mailpn-hidden"><span class="material-icons-outlined">refresh</span> <?php esc_html_e('Retry', 'mailpn'); ?></button>
+						</div>
+					</div>
+				</div>
+
+			</div>
+
+			<!-- Tab: Klaviyo -->
+			<div class="mailpn-import-tab-content" id="mailpn-import-tab-klaviyo" style="display:none;">
+
+				<!-- Connection card -->
+				<div class="mailpn-import-connection-card">
+					<div class="mailpn-import-connection-header">
+						<span class="material-icons-outlined">cloud_sync</span>
+						<h2><?php esc_html_e('Klaviyo Connection', 'mailpn'); ?></h2>
+					</div>
+					<div class="mailpn-import-connection-body">
+						<?php if ($kl_has_credentials) : ?>
+							<div class="mailpn-import-connection-status" id="mailpn-kl-connection-card-status">
+								<span class="mailpn-import-loading"><?php esc_html_e('Checking connection...', 'mailpn'); ?></span>
+							</div>
+							<p class="mailpn-import-api-url"><?php
+								/* translators: %s: partially masked API key */
+								printf( esc_html__('API Key: %s', 'mailpn'), esc_html( substr($kl_api_key, 0, 6) . '••••••••' ) );
+							?></p>
+						<?php else : ?>
+							<div class="mailpn-import-connection-status">
+								<span class="mailpn-import-error">
+									<span class="material-icons-outlined" style="font-size:16px;vertical-align:middle;">warning</span>
+									<?php esc_html_e('API credentials not configured.', 'mailpn'); ?>
+								</span>
+							</div>
+							<p>
+								<?php
+								/* translators: %s: URL to settings page */
+								printf(
+									esc_html__('Configure your Klaviyo API Key in %s first.', 'mailpn'),
+									'<a href="' . esc_url(admin_url('admin.php?page=mailpn_options')) . '">' . esc_html__('Settings', 'mailpn') . '</a>'
+								);
+								?>
+							</p>
+						<?php endif; ?>
+						<button type="button" id="mailpn-kl-test-connection" class="mailpn-import-btn mailpn-import-btn-primary" <?php echo $kl_has_credentials ? '' : 'disabled'; ?>>
+							<span class="material-icons-outlined" style="font-size:16px;vertical-align:middle;">sync</span>
+							<?php esc_html_e('Test Connection', 'mailpn'); ?>
+						</button>
+					</div>
+				</div>
+
+				<!-- Import history -->
+				<div class="mailpn-import-history-card">
+					<h3><?php esc_html_e('Import History', 'mailpn'); ?></h3>
+					<div id="mailpn-kl-import-history-content">
+						<span class="mailpn-import-loading"><?php esc_html_e('Loading history...', 'mailpn'); ?></span>
+					</div>
+				</div>
+
+				<!-- New import section -->
+				<div class="mailpn-kl-import-new-card mailpn-import-new-card">
+					<h3><?php esc_html_e('New Import', 'mailpn'); ?></h3>
+					<p><?php esc_html_e('Import contacts and campaigns from your Klaviyo account.', 'mailpn'); ?></p>
+					<button type="button" id="mailpn-kl-import-start-wizard" class="mailpn-import-btn mailpn-import-btn-primary" <?php echo $kl_has_credentials ? '' : 'disabled'; ?>>
+						<span class="material-icons-outlined" style="font-size:16px;vertical-align:middle;">download</span>
+						<?php esc_html_e('Start New Import', 'mailpn'); ?>
+					</button>
+				</div>
+
+				<!-- Wizard (hidden by default) -->
+				<div id="mailpn-kl-import-wizard" class="mailpn-import-wizard mailpn-display-none-soft">
+					<div class="mailpn-import-steps">
+						<span class="mailpn-import-step-indicator mailpn-kl-import-step-indicator active" id="mailpn-kl-import-indicator-1">1</span>
+						<span class="mailpn-import-step-line"></span>
+						<span class="mailpn-import-step-indicator mailpn-kl-import-step-indicator" id="mailpn-kl-import-indicator-2">2</span>
+						<span class="mailpn-import-step-line"></span>
+						<span class="mailpn-import-step-indicator mailpn-kl-import-step-indicator" id="mailpn-kl-import-indicator-3">3</span>
+						<span class="mailpn-import-step-line"></span>
+						<span class="mailpn-import-step-indicator mailpn-kl-import-step-indicator" id="mailpn-kl-import-indicator-4">4</span>
+					</div>
+
+					<div id="mailpn-kl-import-step-1" class="mailpn-import-step-content mailpn-kl-import-step-content">
+						<h3><?php esc_html_e('Select What to Import', 'mailpn'); ?></h3>
+						<div id="mailpn-kl-import-summary-content">
+							<span class="mailpn-import-loading"><?php esc_html_e('Loading data from Klaviyo...', 'mailpn'); ?></span>
+						</div>
+						<div class="mailpn-import-notifications-option" style="margin-top:16px;">
+							<label class="mailpn-import-check-item">
+								<input type="checkbox" id="mailpn-kl-enable-notifications" value="1">
+								<span><?php esc_html_e('Enable notifications for imported contacts', 'mailpn'); ?></span>
+							</label>
+							<p class="mailpn-color-muted" style="font-size:12px;margin:6px 0 0 28px;"><?php esc_html_e('When unchecked, imported users will not receive emails until manually enabled.', 'mailpn'); ?></p>
+						</div>
+					</div>
+
+					<div id="mailpn-kl-import-step-2" class="mailpn-import-step-content mailpn-kl-import-step-content mailpn-display-none-soft">
+						<h3><?php esc_html_e('Configure Mapping', 'mailpn'); ?></h3>
+						<div id="mailpn-kl-import-mapping-content"></div>
+					</div>
+
+					<div id="mailpn-kl-import-step-3" class="mailpn-import-step-content mailpn-kl-import-step-content mailpn-display-none-soft">
+						<h3 class="mailpn-import-step3-title"><?php esc_html_e('Importing...', 'mailpn'); ?> <?php echo wp_kses_post(MAILPN_Data::mailpn_loader(true)); ?></h3>
+						<div class="mailpn-import-progress-wrapper">
+							<div class="mailpn-import-progress-track">
+								<div class="mailpn-import-progress-bar" id="mailpn-kl-import-progress-bar"></div>
+								<span class="mailpn-import-progress-text" id="mailpn-kl-import-progress-text">0%</span>
+							</div>
+						</div>
+						<div class="mailpn-import-current-type" id="mailpn-kl-import-current-type"></div>
+						<div class="mailpn-import-counters">
+							<div class="mailpn-import-counter-group">
+								<h4><?php esc_html_e('Contacts', 'mailpn'); ?></h4>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Created', 'mailpn'); ?></span><span id="mailpn-kl-import-contacts-created">0</span></div>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Updated', 'mailpn'); ?></span><span id="mailpn-kl-import-contacts-updated">0</span></div>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Skipped', 'mailpn'); ?></span><span id="mailpn-kl-import-contacts-skipped">0</span></div>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Errors', 'mailpn'); ?></span><span id="mailpn-kl-import-contacts-errors">0</span></div>
+							</div>
+							<div class="mailpn-import-counter-group">
+								<h4><?php esc_html_e('Campaigns', 'mailpn'); ?></h4>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Created', 'mailpn'); ?></span><span id="mailpn-kl-import-campaigns-created">0</span></div>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Skipped', 'mailpn'); ?></span><span id="mailpn-kl-import-campaigns-skipped">0</span></div>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Errors', 'mailpn'); ?></span><span id="mailpn-kl-import-campaigns-errors">0</span></div>
+							</div>
+						</div>
+					</div>
+
+					<div id="mailpn-kl-import-step-4" class="mailpn-import-step-content mailpn-kl-import-step-content mailpn-display-none-soft">
+						<h3><?php esc_html_e('Import Complete', 'mailpn'); ?></h3>
+						<div id="mailpn-kl-import-summary-final"></div>
+					</div>
+
+					<div class="mailpn-import-buttons">
+						<div class="mailpn-import-buttons-left">
+							<button type="button" id="mailpn-kl-import-btn-prev" class="mailpn-import-btn mailpn-import-btn-secondary mailpn-import-btn-sm mailpn-hidden"><span class="material-icons-outlined">arrow_back</span> <?php esc_html_e('Back', 'mailpn'); ?></button>
+							<button type="button" id="mailpn-kl-import-btn-cancel" class="mailpn-import-btn mailpn-import-btn-secondary mailpn-import-btn-sm mailpn-hidden"><span class="material-icons-outlined">close</span> <?php esc_html_e('Cancel', 'mailpn'); ?></button>
+						</div>
+						<div class="mailpn-import-buttons-right">
+							<button type="button" id="mailpn-kl-import-btn-action" class="mailpn-import-btn mailpn-import-btn-primary mailpn-hidden" disabled><span class="material-icons-outlined">arrow_forward</span> <?php esc_html_e('Next', 'mailpn'); ?></button>
+							<button type="button" id="mailpn-kl-import-btn-retry" class="mailpn-import-btn mailpn-import-btn-warning mailpn-hidden"><span class="material-icons-outlined">refresh</span> <?php esc_html_e('Retry', 'mailpn'); ?></button>
+						</div>
+					</div>
+				</div>
+
+			</div>
+
+			<!-- Tab: Brevo -->
+			<div class="mailpn-import-tab-content" id="mailpn-import-tab-brevo" style="display:none;">
+
+				<!-- Connection card -->
+				<div class="mailpn-import-connection-card">
+					<div class="mailpn-import-connection-header">
+						<span class="material-icons-outlined">cloud_sync</span>
+						<h2><?php esc_html_e('Brevo Connection', 'mailpn'); ?></h2>
+					</div>
+					<div class="mailpn-import-connection-body">
+						<?php if ($br_has_credentials) : ?>
+							<div class="mailpn-import-connection-status" id="mailpn-br-connection-card-status">
+								<span class="mailpn-import-loading"><?php esc_html_e('Checking connection...', 'mailpn'); ?></span>
+							</div>
+							<p class="mailpn-import-api-url"><?php
+								/* translators: %s: partially masked API key */
+								printf( esc_html__('API Key: %s', 'mailpn'), esc_html( substr($br_api_key, 0, 8) . '••••••••' ) );
+							?></p>
+						<?php else : ?>
+							<div class="mailpn-import-connection-status">
+								<span class="mailpn-import-error">
+									<span class="material-icons-outlined" style="font-size:16px;vertical-align:middle;">warning</span>
+									<?php esc_html_e('API credentials not configured.', 'mailpn'); ?>
+								</span>
+							</div>
+							<p>
+								<?php
+								/* translators: %s: URL to settings page */
+								printf(
+									esc_html__('Configure your Brevo API Key in %s first.', 'mailpn'),
+									'<a href="' . esc_url(admin_url('admin.php?page=mailpn_options')) . '">' . esc_html__('Settings', 'mailpn') . '</a>'
+								);
+								?>
+							</p>
+						<?php endif; ?>
+						<button type="button" id="mailpn-br-test-connection" class="mailpn-import-btn mailpn-import-btn-primary" <?php echo $br_has_credentials ? '' : 'disabled'; ?>>
+							<span class="material-icons-outlined" style="font-size:16px;vertical-align:middle;">sync</span>
+							<?php esc_html_e('Test Connection', 'mailpn'); ?>
+						</button>
+					</div>
+				</div>
+
+				<!-- Import history -->
+				<div class="mailpn-import-history-card">
+					<h3><?php esc_html_e('Import History', 'mailpn'); ?></h3>
+					<div id="mailpn-br-import-history-content">
+						<span class="mailpn-import-loading"><?php esc_html_e('Loading history...', 'mailpn'); ?></span>
+					</div>
+				</div>
+
+				<!-- New import section -->
+				<div class="mailpn-br-import-new-card mailpn-import-new-card">
+					<h3><?php esc_html_e('New Import', 'mailpn'); ?></h3>
+					<p><?php esc_html_e('Import contacts and campaigns from your Brevo account.', 'mailpn'); ?></p>
+					<button type="button" id="mailpn-br-import-start-wizard" class="mailpn-import-btn mailpn-import-btn-primary" <?php echo $br_has_credentials ? '' : 'disabled'; ?>>
+						<span class="material-icons-outlined" style="font-size:16px;vertical-align:middle;">download</span>
+						<?php esc_html_e('Start New Import', 'mailpn'); ?>
+					</button>
+				</div>
+
+				<!-- Wizard (hidden by default) -->
+				<div id="mailpn-br-import-wizard" class="mailpn-import-wizard mailpn-display-none-soft">
+					<div class="mailpn-import-steps">
+						<span class="mailpn-import-step-indicator mailpn-br-import-step-indicator active" id="mailpn-br-import-indicator-1">1</span>
+						<span class="mailpn-import-step-line"></span>
+						<span class="mailpn-import-step-indicator mailpn-br-import-step-indicator" id="mailpn-br-import-indicator-2">2</span>
+						<span class="mailpn-import-step-line"></span>
+						<span class="mailpn-import-step-indicator mailpn-br-import-step-indicator" id="mailpn-br-import-indicator-3">3</span>
+						<span class="mailpn-import-step-line"></span>
+						<span class="mailpn-import-step-indicator mailpn-br-import-step-indicator" id="mailpn-br-import-indicator-4">4</span>
+					</div>
+
+					<div id="mailpn-br-import-step-1" class="mailpn-import-step-content mailpn-br-import-step-content">
+						<h3><?php esc_html_e('Select What to Import', 'mailpn'); ?></h3>
+						<div id="mailpn-br-import-summary-content">
+							<span class="mailpn-import-loading"><?php esc_html_e('Loading data from Brevo...', 'mailpn'); ?></span>
+						</div>
+						<div class="mailpn-import-notifications-option" style="margin-top:16px;">
+							<label class="mailpn-import-check-item">
+								<input type="checkbox" id="mailpn-br-enable-notifications" value="1">
+								<span><?php esc_html_e('Enable notifications for imported contacts', 'mailpn'); ?></span>
+							</label>
+							<p class="mailpn-color-muted" style="font-size:12px;margin:6px 0 0 28px;"><?php esc_html_e('When unchecked, imported users will not receive emails until manually enabled.', 'mailpn'); ?></p>
+						</div>
+					</div>
+
+					<div id="mailpn-br-import-step-2" class="mailpn-import-step-content mailpn-br-import-step-content mailpn-display-none-soft">
+						<h3><?php esc_html_e('Configure Mapping', 'mailpn'); ?></h3>
+						<div id="mailpn-br-import-mapping-content"></div>
+					</div>
+
+					<div id="mailpn-br-import-step-3" class="mailpn-import-step-content mailpn-br-import-step-content mailpn-display-none-soft">
+						<h3 class="mailpn-import-step3-title"><?php esc_html_e('Importing...', 'mailpn'); ?> <?php echo wp_kses_post(MAILPN_Data::mailpn_loader(true)); ?></h3>
+						<div class="mailpn-import-progress-wrapper">
+							<div class="mailpn-import-progress-track">
+								<div class="mailpn-import-progress-bar" id="mailpn-br-import-progress-bar"></div>
+								<span class="mailpn-import-progress-text" id="mailpn-br-import-progress-text">0%</span>
+							</div>
+						</div>
+						<div class="mailpn-import-current-type" id="mailpn-br-import-current-type"></div>
+						<div class="mailpn-import-counters">
+							<div class="mailpn-import-counter-group">
+								<h4><?php esc_html_e('Contacts', 'mailpn'); ?></h4>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Created', 'mailpn'); ?></span><span id="mailpn-br-import-contacts-created">0</span></div>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Updated', 'mailpn'); ?></span><span id="mailpn-br-import-contacts-updated">0</span></div>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Skipped', 'mailpn'); ?></span><span id="mailpn-br-import-contacts-skipped">0</span></div>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Errors', 'mailpn'); ?></span><span id="mailpn-br-import-contacts-errors">0</span></div>
+							</div>
+							<div class="mailpn-import-counter-group">
+								<h4><?php esc_html_e('Campaigns', 'mailpn'); ?></h4>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Created', 'mailpn'); ?></span><span id="mailpn-br-import-campaigns-created">0</span></div>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Skipped', 'mailpn'); ?></span><span id="mailpn-br-import-campaigns-skipped">0</span></div>
+								<div class="mailpn-import-counter-row"><span><?php esc_html_e('Errors', 'mailpn'); ?></span><span id="mailpn-br-import-campaigns-errors">0</span></div>
+							</div>
+						</div>
+					</div>
+
+					<div id="mailpn-br-import-step-4" class="mailpn-import-step-content mailpn-br-import-step-content mailpn-display-none-soft">
+						<h3><?php esc_html_e('Import Complete', 'mailpn'); ?></h3>
+						<div id="mailpn-br-import-summary-final"></div>
+					</div>
+
+					<div class="mailpn-import-buttons">
+						<div class="mailpn-import-buttons-left">
+							<button type="button" id="mailpn-br-import-btn-prev" class="mailpn-import-btn mailpn-import-btn-secondary mailpn-import-btn-sm mailpn-hidden"><span class="material-icons-outlined">arrow_back</span> <?php esc_html_e('Back', 'mailpn'); ?></button>
+							<button type="button" id="mailpn-br-import-btn-cancel" class="mailpn-import-btn mailpn-import-btn-secondary mailpn-import-btn-sm mailpn-hidden"><span class="material-icons-outlined">close</span> <?php esc_html_e('Cancel', 'mailpn'); ?></button>
+						</div>
+						<div class="mailpn-import-buttons-right">
+							<button type="button" id="mailpn-br-import-btn-action" class="mailpn-import-btn mailpn-import-btn-primary mailpn-hidden" disabled><span class="material-icons-outlined">arrow_forward</span> <?php esc_html_e('Next', 'mailpn'); ?></button>
+							<button type="button" id="mailpn-br-import-btn-retry" class="mailpn-import-btn mailpn-import-btn-warning mailpn-hidden"><span class="material-icons-outlined">refresh</span> <?php esc_html_e('Retry', 'mailpn'); ?></button>
+						</div>
+					</div>
+				</div>
+
+			</div>
+
+			<!-- Tab: Coming soon -->
+			<div class="mailpn-import-tab-content" id="mailpn-import-tab-coming-soon" style="display:none;">
+				<p><?php esc_html_e('More import sources will be available in future updates.', 'mailpn'); ?></p>
+			</div>
+		</div>
+		<?php
+
+		wp_enqueue_style('mailpn-import', MAILPN_URL . 'assets/css/admin/mailpn-import.css', [], MAILPN_VERSION, 'all');
+
+		wp_enqueue_script(
+			'mailpn-import',
+			MAILPN_URL . 'assets/js/admin/mailpn-import.js',
+			['jquery'],
+			MAILPN_VERSION,
+			true
+		);
+
+		wp_localize_script('mailpn-import', 'mailpnImport', [
+			'ajaxUrl'        => admin_url('admin-ajax.php'),
+			'nonce'          => wp_create_nonce('mailpn-nonce'),
+			'hasCredentials' => $has_credentials,
+			'i18n'           => [
+				'testing'            => __('Testing connection...', 'mailpn'),
+				'connectionSuccess'  => __('Connection successful!', 'mailpn'),
+				'connectionFailed'   => __('Connection failed.', 'mailpn'),
+				'networkError'       => __('Network error. Please try again.', 'mailpn'),
+				'loadingData'        => __('Loading data from ActiveCampaign...', 'mailpn'),
+				'loadingMapping'     => __('Loading lists and tags...', 'mailpn'),
+				'contacts'           => __('Contacts', 'mailpn'),
+				'campaigns'          => __('Campaigns', 'mailpn'),
+				'listRoleMapping'    => __('Map ActiveCampaign Lists to WordPress Roles', 'mailpn'),
+				'acList'             => __('ActiveCampaign List', 'mailpn'),
+				'wpRole'             => __('WordPress Role', 'mailpn'),
+				'subscriber'         => __('Subscriber', 'mailpn'),
+				'tagsFound'          => __('Tags found in ActiveCampaign', 'mailpn'),
+				'noMappingNeeded'    => __('No lists or tags found. Contacts will be imported as subscribers.', 'mailpn'),
+				'importingContacts'  => __('Importing contacts...', 'mailpn'),
+				'importingCampaigns' => __('Importing campaigns...', 'mailpn'),
+				'created'            => __('Created', 'mailpn'),
+				'updated'            => __('Updated', 'mailpn'),
+				'skipped'            => __('Skipped', 'mailpn'),
+				'errorsLabel'        => __('Errors', 'mailpn'),
+				'noHistory'          => __('No imports have been performed yet.', 'mailpn'),
+				'importedContacts'   => __('Imported contacts', 'mailpn'),
+				'importedCampaigns'  => __('Imported campaigns', 'mailpn'),
+				'lastImport'         => __('Last import', 'mailpn'),
+				'loadingHistory'     => __('Loading history...', 'mailpn'),
+				'connected'          => __('Connected', 'mailpn'),
+				'notConfigured'      => __('Not configured', 'mailpn'),
+				'next'               => __('Next', 'mailpn'),
+				'startImport'        => __('Start Import', 'mailpn'),
+				'done'               => __('Done', 'mailpn'),
+			],
+		]);
+
+		wp_enqueue_script(
+			'mailpn-import-mc',
+			MAILPN_URL . 'assets/js/admin/mailpn-import-mc.js',
+			['jquery'],
+			MAILPN_VERSION,
+			true
+		);
+
+		wp_localize_script('mailpn-import-mc', 'mailpnImportMC', [
+			'ajaxUrl'        => admin_url('admin-ajax.php'),
+			'nonce'          => wp_create_nonce('mailpn-nonce'),
+			'hasCredentials' => $mc_has_credentials,
+			'i18n'           => [
+				'testing'            => __('Testing connection...', 'mailpn'),
+				'connectionSuccess'  => __('Connection successful!', 'mailpn'),
+				'connectionFailed'   => __('Connection failed.', 'mailpn'),
+				'networkError'       => __('Network error. Please try again.', 'mailpn'),
+				'loadingData'        => __('Loading data from Mailchimp...', 'mailpn'),
+				'loadingMapping'     => __('Loading lists and tags...', 'mailpn'),
+				'contacts'           => __('Contacts', 'mailpn'),
+				'campaigns'          => __('Campaigns', 'mailpn'),
+				'listRoleMapping'    => __('Map Mailchimp Audiences to WordPress Roles', 'mailpn'),
+				'mcList'             => __('Mailchimp Audience', 'mailpn'),
+				'wpRole'             => __('WordPress Role', 'mailpn'),
+				'subscriber'         => __('Subscriber', 'mailpn'),
+				'tagsFound'          => __('Tags found in Mailchimp', 'mailpn'),
+				'noMappingNeeded'    => __('No lists or tags found. Contacts will be imported as subscribers.', 'mailpn'),
+				'importingContacts'  => __('Importing contacts...', 'mailpn'),
+				'importingCampaigns' => __('Importing campaigns...', 'mailpn'),
+				'created'            => __('Created', 'mailpn'),
+				'updated'            => __('Updated', 'mailpn'),
+				'skipped'            => __('Skipped', 'mailpn'),
+				'errorsLabel'        => __('Errors', 'mailpn'),
+				'noHistory'          => __('No imports have been performed yet.', 'mailpn'),
+				'importedContacts'   => __('Imported contacts', 'mailpn'),
+				'importedCampaigns'  => __('Imported campaigns', 'mailpn'),
+				'lastImport'         => __('Last import', 'mailpn'),
+				'loadingHistory'     => __('Loading history...', 'mailpn'),
+				'connected'          => __('Connected', 'mailpn'),
+				'notConfigured'      => __('Not configured', 'mailpn'),
+				'next'               => __('Next', 'mailpn'),
+				'startImport'        => __('Start Import', 'mailpn'),
+				'done'               => __('Done', 'mailpn'),
+			],
+		]);
+
+		wp_enqueue_script(
+			'mailpn-import-mp',
+			MAILPN_URL . 'assets/js/admin/mailpn-import-mp.js',
+			['jquery'],
+			MAILPN_VERSION,
+			true
+		);
+
+		wp_localize_script('mailpn-import-mp', 'mailpnImportMP', [
+			'ajaxUrl'     => admin_url('admin-ajax.php'),
+			'nonce'       => wp_create_nonce('mailpn-nonce'),
+			'isAvailable' => $mp_is_available,
+			'i18n'        => [
+				'testing'            => __('Checking MailPoet...', 'mailpn'),
+				'connectionSuccess'  => __('MailPoet is active and responding!', 'mailpn'),
+				'connectionFailed'   => __('Could not connect to MailPoet.', 'mailpn'),
+				'networkError'       => __('Network error. Please try again.', 'mailpn'),
+				'loadingData'        => __('Loading data from MailPoet...', 'mailpn'),
+				'loadingMapping'     => __('Loading lists and tags...', 'mailpn'),
+				'contacts'           => __('Subscribers', 'mailpn'),
+				'newsletters'        => __('Newsletters', 'mailpn'),
+				'campaigns'          => __('Newsletters', 'mailpn'),
+				'listRoleMapping'    => __('Map MailPoet Lists to WordPress Roles', 'mailpn'),
+				'mpList'             => __('MailPoet List', 'mailpn'),
+				'wpRole'             => __('WordPress Role', 'mailpn'),
+				'subscriber'         => __('Subscriber', 'mailpn'),
+				'tagsFound'          => __('Tags found in MailPoet', 'mailpn'),
+				'noMappingNeeded'    => __('No lists or tags found. Subscribers will be imported as subscribers.', 'mailpn'),
+				'importingContacts'  => __('Importing subscribers...', 'mailpn'),
+				'importingCampaigns' => __('Importing newsletters...', 'mailpn'),
+				'created'            => __('Created', 'mailpn'),
+				'updated'            => __('Updated', 'mailpn'),
+				'skipped'            => __('Skipped', 'mailpn'),
+				'errorsLabel'        => __('Errors', 'mailpn'),
+				'noHistory'          => __('No imports have been performed yet.', 'mailpn'),
+				'importedContacts'   => __('Imported subscribers', 'mailpn'),
+				'importedCampaigns'  => __('Imported newsletters', 'mailpn'),
+				'lastImport'         => __('Last import', 'mailpn'),
+				'loadingHistory'     => __('Loading history...', 'mailpn'),
+				'connected'          => __('MailPoet active', 'mailpn'),
+				'notConfigured'      => __('Not configured', 'mailpn'),
+				'next'               => __('Next', 'mailpn'),
+				'startImport'        => __('Start Import', 'mailpn'),
+				'done'               => __('Done', 'mailpn'),
+			],
+		]);
+
+		wp_enqueue_script(
+			'mailpn-import-kl',
+			MAILPN_URL . 'assets/js/admin/mailpn-import-kl.js',
+			['jquery'],
+			MAILPN_VERSION,
+			true
+		);
+
+		wp_localize_script('mailpn-import-kl', 'mailpnImportKL', [
+			'ajaxUrl'        => admin_url('admin-ajax.php'),
+			'nonce'          => wp_create_nonce('mailpn-nonce'),
+			'hasCredentials' => $kl_has_credentials,
+			'i18n'           => [
+				'testing'            => __('Testing connection...', 'mailpn'),
+				'connectionSuccess'  => __('Connection successful!', 'mailpn'),
+				'connectionFailed'   => __('Connection failed.', 'mailpn'),
+				'networkError'       => __('Network error. Please try again.', 'mailpn'),
+				'loadingData'        => __('Loading data from Klaviyo...', 'mailpn'),
+				'loadingMapping'     => __('Loading lists and tags...', 'mailpn'),
+				'contacts'           => __('Contacts', 'mailpn'),
+				'campaigns'          => __('Campaigns', 'mailpn'),
+				'listRoleMapping'    => __('Map Klaviyo Lists to WordPress Roles', 'mailpn'),
+				'klList'             => __('Klaviyo List', 'mailpn'),
+				'wpRole'             => __('WordPress Role', 'mailpn'),
+				'subscriber'         => __('Subscriber', 'mailpn'),
+				'tagsFound'          => __('Tags found in Klaviyo', 'mailpn'),
+				'noMappingNeeded'    => __('No lists or tags found. Contacts will be imported as subscribers.', 'mailpn'),
+				'importingContacts'  => __('Importing contacts...', 'mailpn'),
+				'importingCampaigns' => __('Importing campaigns...', 'mailpn'),
+				'created'            => __('Created', 'mailpn'),
+				'updated'            => __('Updated', 'mailpn'),
+				'skipped'            => __('Skipped', 'mailpn'),
+				'errorsLabel'        => __('Errors', 'mailpn'),
+				'noHistory'          => __('No imports have been performed yet.', 'mailpn'),
+				'importedContacts'   => __('Imported contacts', 'mailpn'),
+				'importedCampaigns'  => __('Imported campaigns', 'mailpn'),
+				'lastImport'         => __('Last import', 'mailpn'),
+				'loadingHistory'     => __('Loading history...', 'mailpn'),
+				'connected'          => __('Connected', 'mailpn'),
+				'notConfigured'      => __('Not configured', 'mailpn'),
+				'next'               => __('Next', 'mailpn'),
+				'startImport'        => __('Start Import', 'mailpn'),
+				'done'               => __('Done', 'mailpn'),
+			],
+		]);
+
+		wp_enqueue_script(
+			'mailpn-import-br',
+			MAILPN_URL . 'assets/js/admin/mailpn-import-br.js',
+			['jquery'],
+			MAILPN_VERSION,
+			true
+		);
+
+		wp_localize_script('mailpn-import-br', 'mailpnImportBR', [
+			'ajaxUrl'        => admin_url('admin-ajax.php'),
+			'nonce'          => wp_create_nonce('mailpn-nonce'),
+			'hasCredentials' => $br_has_credentials,
+			'i18n'           => [
+				'testing'            => __('Testing connection...', 'mailpn'),
+				'connectionSuccess'  => __('Connection successful!', 'mailpn'),
+				'connectionFailed'   => __('Connection failed.', 'mailpn'),
+				'networkError'       => __('Network error. Please try again.', 'mailpn'),
+				'loadingData'        => __('Loading data from Brevo...', 'mailpn'),
+				'loadingMapping'     => __('Loading lists and tags...', 'mailpn'),
+				'contacts'           => __('Contacts', 'mailpn'),
+				'campaigns'          => __('Campaigns', 'mailpn'),
+				'listRoleMapping'    => __('Map Brevo Lists to WordPress Roles', 'mailpn'),
+				'brList'             => __('Brevo List', 'mailpn'),
+				'wpRole'             => __('WordPress Role', 'mailpn'),
+				'subscriber'         => __('Subscriber', 'mailpn'),
+				'tagsFound'          => __('Attributes found in Brevo', 'mailpn'),
+				'noMappingNeeded'    => __('No lists found. Contacts will be imported as subscribers.', 'mailpn'),
+				'importingContacts'  => __('Importing contacts...', 'mailpn'),
+				'importingCampaigns' => __('Importing campaigns...', 'mailpn'),
+				'created'            => __('Created', 'mailpn'),
+				'updated'            => __('Updated', 'mailpn'),
+				'skipped'            => __('Skipped', 'mailpn'),
+				'errorsLabel'        => __('Errors', 'mailpn'),
+				'noHistory'          => __('No imports have been performed yet.', 'mailpn'),
+				'importedContacts'   => __('Imported contacts', 'mailpn'),
+				'importedCampaigns'  => __('Imported campaigns', 'mailpn'),
+				'lastImport'         => __('Last import', 'mailpn'),
+				'loadingHistory'     => __('Loading history...', 'mailpn'),
+				'connected'          => __('Connected', 'mailpn'),
+				'notConfigured'      => __('Not configured', 'mailpn'),
+				'next'               => __('Next', 'mailpn'),
+				'startImport'        => __('Start Import', 'mailpn'),
+				'done'               => __('Done', 'mailpn'),
+			],
+		]);
+	}
+
+	/**
+	 * Distribution Lists page — manage distribution lists and their members.
+	 */
+	public function mailpn_distribution_lists_page() {
+		?>
+		<div class="mailpn-max-width-1000 mailpn-margin-auto mailpn-p-30">
+			<div class="mailpn-dl-header">
+				<h1 class="mailpn-m-0"><?php esc_html_e('Distribution Lists', 'mailpn'); ?></h1>
+				<button type="button" id="mailpn-dl-create-btn" class="mailpn-import-btn mailpn-import-btn-primary">
+					<span class="material-icons-outlined" style="font-size:16px;">add</span>
+					<?php esc_html_e('Create List', 'mailpn'); ?>
+				</button>
+			</div>
+
+			<!-- Lists container -->
+			<div id="mailpn-dl-lists-container" class="mailpn-dl-lists-container">
+				<span class="mailpn-import-loading"><?php esc_html_e('Loading lists...', 'mailpn'); ?></span>
+			</div>
+
+			<!-- Members panel -->
+			<div id="mailpn-dl-members-panel" class="mailpn-dl-members-panel mailpn-display-none-soft">
+				<div class="mailpn-dl-members-header">
+					<h2 id="mailpn-dl-members-title"></h2>
+					<button type="button" id="mailpn-dl-members-close" class="mailpn-import-btn mailpn-import-btn-secondary mailpn-import-btn-sm">
+						<span class="material-icons-outlined">close</span> <?php esc_html_e('Close', 'mailpn'); ?>
+					</button>
+				</div>
+				<div id="mailpn-dl-members-content">
+					<span class="mailpn-import-loading"><?php esc_html_e('Loading members...', 'mailpn'); ?></span>
+				</div>
+			</div>
+
+			<!-- Create/Edit Modal -->
+			<div id="mailpn-dl-modal" class="mailpn-dl-modal mailpn-display-none-soft">
+				<div class="mailpn-dl-modal-overlay"></div>
+				<div class="mailpn-dl-modal-content">
+					<h3 id="mailpn-dl-modal-title"><?php esc_html_e('Create Distribution List', 'mailpn'); ?></h3>
+					<div class="mailpn-dl-modal-body">
+						<label for="mailpn-dl-list-name"><?php esc_html_e('List Name', 'mailpn'); ?></label>
+						<input type="text" id="mailpn-dl-list-name" class="mailpn-input mailpn-width-100-percent" placeholder="<?php esc_attr_e('Enter list name...', 'mailpn'); ?>">
+					</div>
+					<div class="mailpn-dl-modal-footer">
+						<button type="button" id="mailpn-dl-modal-cancel" class="mailpn-import-btn mailpn-import-btn-secondary">
+							<?php esc_html_e('Cancel', 'mailpn'); ?>
+						</button>
+						<button type="button" id="mailpn-dl-modal-save" class="mailpn-import-btn mailpn-import-btn-primary">
+							<?php esc_html_e('Save', 'mailpn'); ?>
+						</button>
+					</div>
+				</div>
+			</div>
+		</div>
+		<?php
+
+		wp_enqueue_style('mailpn-distribution-lists', MAILPN_URL . 'assets/css/admin/mailpn-distribution-lists.css', [], MAILPN_VERSION, 'all');
+
+		wp_enqueue_script(
+			'mailpn-distribution-lists',
+			MAILPN_URL . 'assets/js/admin/mailpn-distribution-lists.js',
+			['jquery'],
+			MAILPN_VERSION,
+			true
+		);
+
+		wp_localize_script('mailpn-distribution-lists', 'mailpnDL', [
+			'ajaxUrl' => admin_url('admin-ajax.php'),
+			'nonce'   => wp_create_nonce('mailpn-nonce'),
+			'i18n'    => [
+				'loading'          => __('Loading...', 'mailpn'),
+				'noLists'          => __('No distribution lists found. Create one to get started.', 'mailpn'),
+				'name'             => __('Name', 'mailpn'),
+				'source'           => __('Source', 'mailpn'),
+				'members'          => __('Members', 'mailpn'),
+				'actions'          => __('Actions', 'mailpn'),
+				'manual'           => __('Manual', 'mailpn'),
+				'activecampaign'   => __('ActiveCampaign', 'mailpn'),
+				'mailchimp'        => __('Mailchimp', 'mailpn'),
+				'mailpoet'         => __('MailPoet', 'mailpn'),
+				'klaviyo'          => __('Klaviyo', 'mailpn'),
+				'brevo'            => __('Brevo', 'mailpn'),
+				'view'             => __('View', 'mailpn'),
+				'deleteList'       => __('Delete', 'mailpn'),
+				'confirmDelete'    => __('Are you sure you want to delete this list? Members will be unlinked.', 'mailpn'),
+				'noMembers'        => __('No members in this list.', 'mailpn'),
+				'email'            => __('Email', 'mailpn'),
+				'tags'             => __('Tags', 'mailpn'),
+				'remove'           => __('Remove', 'mailpn'),
+				'confirmRemove'    => __('Remove this member from the list?', 'mailpn'),
+				'networkError'     => __('Network error. Please try again.', 'mailpn'),
+				'created'          => __('Created', 'mailpn'),
+				'listNameRequired' => __('Please enter a list name.', 'mailpn'),
+				'createList'       => __('Create Distribution List', 'mailpn'),
+			],
+		]);
+	}
 
   public function mailpn_activated_plugin($plugin) {
     if($plugin == 'mailpn/mailpn.php') {

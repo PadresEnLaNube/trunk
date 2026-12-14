@@ -363,7 +363,7 @@ class MAILPN_Mailing {
     $post_functions = new MAILPN_Functions_Post();
 
     if ($mailpn_result) {
-      $post_functions->mailpn_insert_post($mailpn_subject, $mailpn_message, '', esc_url($mailpn_subject), 'mailpn_rec', 'publish', 1, 0, [], [], [
+      $post_functions->mailpn_insert_post($mailpn_subject, wp_strip_all_tags($mailpn_message), '', esc_url($mailpn_subject), 'mailpn_rec', 'publish', 1, 0, [], [], [
         'mailpn_rec_content' => $mailpn_message,
         'mailpn_rec_type' => $mailpn_type,
         'mailpn_rec_to' => $mailpn_user_to,
@@ -444,7 +444,7 @@ class MAILPN_Mailing {
       MAILPN_Debug::ensure_log_directory_public($log_dir);
       file_put_contents($log_file, $log_message, FILE_APPEND | LOCK_EX);
 
-      $post_functions->mailpn_insert_post($mailpn_subject, $mailpn_message, '', esc_url($mailpn_subject), 'mailpn_rec', 'publish', 1, 0, [], [], [
+      $post_functions->mailpn_insert_post($mailpn_subject, wp_strip_all_tags($mailpn_message), '', esc_url($mailpn_subject), 'mailpn_rec', 'publish', 1, 0, [], [], [
         'mailpn_rec_content' => $mailpn_message,
         'mailpn_rec_type' => $mailpn_type,
         'mailpn_rec_to' => $mailpn_user_to,
@@ -730,6 +730,59 @@ class MAILPN_Mailing {
         }
 
         return '<a href="' . esc_url($href) . '" style="' . $final_styles . '">' . $text . '</a>';
+      },
+      $content
+    );
+
+    // Unwrap outer wp-block-buttons container (plural) that Gutenberg adds around button groups.
+    // After button processing above, inner divs are now tables, so this regex safely matches.
+    // This div has no email-compatible styling and breaks layout inheritance in email clients.
+    $content = preg_replace(
+      '/<div[^>]*class="[^"]*wp-block-buttons[^"]*"[^>]*>(.*?)<\/div>/is',
+      '$1',
+      $content
+    );
+
+    // Add inline styles to <p> tags so they survive table nesting in email clients.
+    // Email clients (Gmail, Outlook) stop inheriting parent <td> styles after a nested <table>,
+    // so each paragraph needs its own font-family, font-size, color and line-height.
+    $font_family = get_option('mailpn_font_family', 'Arial, sans-serif');
+    $font_size   = get_option('mailpn_font_size_desktop', '14');
+    $text_color  = get_option('mailpn_text_color', '#333333');
+    $line_height = get_option('mailpn_line_height', '1.4');
+
+    $p_inline = 'font-family:' . esc_attr($font_family) . ';font-size:' . esc_attr($font_size) . 'px;color:' . esc_attr($text_color) . ';line-height:' . esc_attr($line_height) . ';';
+
+    $content = preg_replace_callback(
+      '/<p(\s[^>]*)?>/',
+      function($matches) use ($p_inline) {
+        $attrs = isset($matches[1]) ? $matches[1] : '';
+        // Merge with existing style attribute if present
+        if (preg_match('/style=["\']([^"\']*)["\']/', $attrs, $style_matches)) {
+          $existing = rtrim($style_matches[1], '; ');
+          $merged = $existing . ';' . $p_inline;
+          $attrs = str_replace($style_matches[0], 'style="' . $merged . '"', $attrs);
+        } else {
+          $attrs .= ' style="' . $p_inline . '"';
+        }
+        return '<p' . $attrs . '>';
+      },
+      $content
+    );
+
+    // Also apply inline styles to <li> elements
+    $content = preg_replace_callback(
+      '/<li(\s[^>]*)?>/',
+      function($matches) use ($p_inline) {
+        $attrs = isset($matches[1]) ? $matches[1] : '';
+        if (preg_match('/style=["\']([^"\']*)["\']/', $attrs, $style_matches)) {
+          $existing = rtrim($style_matches[1], '; ');
+          $merged = $existing . ';' . $p_inline;
+          $attrs = str_replace($style_matches[0], 'style="' . $merged . '"', $attrs);
+        } else {
+          $attrs .= ' style="' . $p_inline . '"';
+        }
+        return '<li' . $attrs . '>';
       },
       $content
     );
@@ -2786,7 +2839,7 @@ Site: %4$s', 'mailpn' ),
     $user_id = $user ? $user->ID : 0;
 
     $post_functions = new MAILPN_Functions_Post();
-    $post_functions->mailpn_insert_post($data['subject'], $data['message_html'], '', sanitize_title($data['subject']), 'mailpn_rec', 'publish', 1, 0, [], [], [
+    $post_functions->mailpn_insert_post($data['subject'], wp_strip_all_tags($data['message_html']), '', sanitize_title($data['subject']), 'mailpn_rec', 'publish', 1, 0, [], [], [
       'mailpn_rec_content' => $data['message_html'],
       'mailpn_rec_type' => 'wp_core_email',
       'mailpn_rec_to' => $user_id,

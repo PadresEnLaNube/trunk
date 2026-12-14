@@ -61,6 +61,7 @@
 /* Tutorial Step */
 .mailpn-tutorial-step {
   display: none;
+  overflow-y: auto;
 }
 
 /* Tutorial Header */

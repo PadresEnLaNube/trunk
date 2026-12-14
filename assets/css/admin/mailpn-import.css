@@ -1,0 +1,559 @@
+/* Force-hide — beats .mailpn-import-btn { display: inline-flex } */
+.mailpn-hidden {
+  display: none !important;
+}
+
+/* ── Import Page Layout ── */
+
+.mailpn-import-tabs {
+  display: flex;
+  gap: 0;
+  border-bottom: 2px solid #e0e0e0;
+  margin-bottom: 24px;
+}
+
+.mailpn-import-tab {
+  padding: 10px 24px;
+  border: none;
+  background: none;
+  font-size: 14px;
+  font-weight: 500;
+  color: #666;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.mailpn-import-tab:hover:not([disabled]) {
+  color: #356AE6;
+}
+
+.mailpn-import-tab.active {
+  color: #356AE6;
+  border-bottom-color: #356AE6;
+}
+
+.mailpn-import-tab[disabled] {
+  color: #bbb;
+  cursor: default;
+}
+
+.mailpn-import-tab-content {
+  display: none;
+}
+
+.mailpn-import-tab-content.active {
+  display: block;
+}
+
+/* ── Connection Card ── */
+
+.mailpn-import-connection-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px 24px;
+  margin-bottom: 20px;
+}
+
+.mailpn-import-connection-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.mailpn-import-connection-header h2 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.mailpn-import-connection-header .material-icons-outlined {
+  color: #356AE6;
+  font-size: 24px;
+}
+
+.mailpn-import-connection-body {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.mailpn-import-connection-status {
+  flex: 1 1 100%;
+}
+
+.mailpn-import-api-url {
+  margin: 0;
+  color: #888;
+  font-size: 13px;
+  flex: 1 1 auto;
+}
+
+/* ── History Card ── */
+
+.mailpn-import-history-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px 24px;
+  margin-bottom: 20px;
+}
+
+.mailpn-import-history-card h3 {
+  margin: 0 0 12px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.mailpn-import-history-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.mailpn-import-history-table th,
+.mailpn-import-history-table td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 13px;
+}
+
+.mailpn-import-history-table th {
+  background: #f9f9f9;
+  font-weight: 600;
+  color: #555;
+}
+
+/* ── New Import Card ── */
+
+.mailpn-import-new-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px 24px;
+  margin-bottom: 20px;
+}
+
+.mailpn-import-new-card h3 {
+  margin: 0 0 8px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.mailpn-import-new-card p {
+  margin: 0 0 16px;
+  color: #666;
+  font-size: 13px;
+}
+
+/* ── Import Wizard ── */
+
+.mailpn-import-wizard {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+/* Step indicators */
+.mailpn-import-steps {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  margin-bottom: 30px;
+}
+
+.mailpn-import-step-indicator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #ddd;
+  color: #666;
+  font-weight: 600;
+  font-size: 14px;
+  transition: background 0.3s, color 0.3s;
+  flex-shrink: 0;
+}
+
+.mailpn-import-step-indicator.active {
+  background: #356AE6;
+  color: #fff;
+}
+
+.mailpn-import-step-indicator.completed {
+  background: #4caf50;
+  color: #fff;
+}
+
+.mailpn-import-step-line {
+  flex: 1;
+  height: 2px;
+  background: #ddd;
+  max-width: 60px;
+}
+
+.mailpn-import-step-indicator.completed + .mailpn-import-step-line,
+.mailpn-import-step-indicator.active + .mailpn-import-step-line {
+  background: #356AE6;
+}
+
+/* Step content */
+.mailpn-import-step-content {
+  padding: 10px 0;
+}
+
+.mailpn-import-step-content h3 {
+  margin: 0 0 15px;
+  font-size: 16px;
+}
+
+.mailpn-import-step3-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mailpn-import-step3-title .mailpn-waiting {
+  display: inline !important;
+}
+
+/* Connection test */
+#mailpn-ac-connection-status,
+#mailpn-ac-connection-card-status {
+  min-height: 24px;
+}
+
+.mailpn-import-success {
+  color: #4caf50;
+  font-weight: 500;
+}
+
+.mailpn-import-error {
+  color: #d32f2f;
+  font-weight: 500;
+}
+
+.mailpn-import-loading {
+  color: #666;
+  font-style: italic;
+}
+
+.mailpn-import-loading::before {
+  content: '';
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border: 2px solid #356AE6;
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: mailpn-spin 0.8s linear infinite;
+  vertical-align: middle;
+  margin-right: 6px;
+}
+
+@keyframes mailpn-spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Checklist (Step 1) */
+.mailpn-import-checklist {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.mailpn-import-check-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  background: #f9f9f9;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.mailpn-import-check-item:hover {
+  border-color: #356AE6;
+}
+
+.mailpn-import-check-item input[type="checkbox"] {
+  margin: 0;
+}
+
+.mailpn-import-check-item input[type="checkbox"]:disabled + span {
+  opacity: 0.5;
+}
+
+/* Mapping table (Step 2) */
+.mailpn-import-mapping-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.mailpn-import-mapping-table th,
+.mailpn-import-mapping-table td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.mailpn-import-mapping-table th {
+  background: #f5f5f5;
+  font-weight: 600;
+  font-size: 13px;
+  color: #333;
+}
+
+.mailpn-import-mapping-table select {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Tags */
+.mailpn-import-tags-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.mailpn-import-tag {
+  display: inline-block;
+  padding: 4px 10px;
+  background: #e3ecfc;
+  color: #356AE6;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* Progress (Step 3) */
+.mailpn-import-progress-wrapper {
+  margin-bottom: 20px;
+}
+
+.mailpn-import-progress-track {
+  width: 100%;
+  height: 24px;
+  background: #e0e0e0;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+}
+
+.mailpn-import-progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #356AE6, #5b8def);
+  border-radius: 12px;
+  transition: width 0.4s ease;
+  width: 0%;
+}
+
+.mailpn-import-progress-text {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  line-height: 24px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #333;
+}
+
+.mailpn-import-current-type {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #666;
+}
+
+.mailpn-import-counters {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.mailpn-import-counter-group h4 {
+  margin: 0 0 8px;
+  font-size: 14px;
+  color: #333;
+}
+
+.mailpn-import-counter-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 0;
+  font-size: 13px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.mailpn-import-counter-row span:last-child {
+  font-weight: 600;
+}
+
+/* Summary (Step 4) */
+.mailpn-import-summary-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.mailpn-import-summary-card {
+  padding: 16px;
+  background: #f9f9f9;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+}
+
+.mailpn-import-summary-card h4 {
+  margin: 0 0 12px;
+  font-size: 15px;
+  color: #356AE6;
+}
+
+.mailpn-import-summary-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 0;
+  font-size: 13px;
+  border-bottom: 1px solid #eee;
+}
+
+.mailpn-import-summary-row:last-child {
+  border-bottom: none;
+}
+
+/* Buttons */
+.mailpn-import-buttons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.mailpn-import-buttons-left,
+.mailpn-import-buttons-right {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.mailpn-import-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 20px;
+  border: none;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.mailpn-import-btn:hover {
+  opacity: 0.85;
+}
+
+.mailpn-import-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.mailpn-import-btn-primary {
+  background: #356AE6;
+  color: #fff;
+}
+
+.mailpn-import-btn-secondary {
+  background: #e0e0e0;
+  color: #333;
+}
+
+.mailpn-import-btn-success {
+  background: #4caf50;
+  color: #fff;
+}
+
+.mailpn-import-btn-warning {
+  background: #ff9800;
+  color: #fff;
+}
+
+.mailpn-import-btn-sm {
+  padding: 6px 14px;
+  font-size: 12px;
+}
+
+.mailpn-import-btn-lg {
+  padding: 10px 28px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.mailpn-import-btn .material-icons-outlined {
+  font-size: 16px;
+  vertical-align: middle;
+  line-height: 1;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .mailpn-import-counters,
+  .mailpn-import-summary-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .mailpn-import-mapping-table th,
+  .mailpn-import-mapping-table td {
+    padding: 8px;
+    font-size: 12px;
+  }
+
+  .mailpn-import-steps {
+    gap: 0;
+  }
+
+  .mailpn-import-step-indicator {
+    width: 30px;
+    height: 30px;
+    font-size: 12px;
+  }
+
+  .mailpn-import-step-line {
+    max-width: 30px;
+  }
+
+  .mailpn-import-tabs {
+    flex-wrap: wrap;
+  }
+
+  .mailpn-import-tab {
+    padding: 8px 16px;
+    font-size: 13px;
+  }
+
+  .mailpn-import-connection-card,
+  .mailpn-import-history-card,
+  .mailpn-import-new-card,
+  .mailpn-import-wizard {
+    padding: 16px;
+  }
+}

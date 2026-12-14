@@ -51,11 +51,7 @@ class MAILPN
 	 */
 	public function __construct()
 	{
-		if (defined('MAILPN_VERSION')) {
-			$this->mailpn_version = MAILPN_VERSION;
-		} else {
-			$this->mailpn_version = '1.0.111';
-		}
+		$this->mailpn_version = MAILPN_VERSION;
 
 		$this->mailpn_plugin_name = 'mailpn';
 
@@ -74,6 +70,7 @@ class MAILPN
 		self::mailpn_load_shortcodes();
 		self::mailpn_load_cron();
 		self::mailpn_load_notifications();
+		self::mailpn_load_devtools();
 	}
 
 	/**
@@ -253,6 +250,31 @@ class MAILPN
 		 * The class responsible for selector functionality.
 		 */
 		require_once MAILPN_DIR . 'includes/class-mailpn-selector.php';
+
+		/**
+		 * The class responsible for ActiveCampaign import functionality.
+		 */
+		require_once MAILPN_DIR . 'includes/class-mailpn-import-activecampaign.php';
+
+		/**
+		 * The class responsible for Mailchimp import functionality.
+		 */
+		require_once MAILPN_DIR . 'includes/class-mailpn-import-mailchimp.php';
+
+		/**
+		 * The class responsible for MailPoet import functionality.
+		 */
+		require_once MAILPN_DIR . 'includes/class-mailpn-import-mailpoet.php';
+
+		/**
+		 * The class responsible for Klaviyo import functionality.
+		 */
+		require_once MAILPN_DIR . 'includes/class-mailpn-import-klaviyo.php';
+
+		/**
+		 * The class responsible for Brevo import functionality.
+		 */
+		require_once MAILPN_DIR . 'includes/class-mailpn-import-brevo.php';
 
 		$this->mailpn_loader = new MAILPN_Loader();
 	}
@@ -518,6 +540,17 @@ class MAILPN
 		// Add filter hooks for rec post type
 		$this->mailpn_loader->mailpn_add_action('restrict_manage_posts', $plugin_post_type_rec, 'mailpn_rec_filter_dropdown');
 		$this->mailpn_loader->mailpn_add_action('pre_get_posts', $plugin_post_type_rec, 'mailpn_rec_filter_query');
+
+		// Register distribution list CPT
+		add_action('init', function() {
+			register_post_type('mailpn_list', [
+				'public'       => false,
+				'show_ui'      => false,
+				'show_in_menu' => false,
+				'supports'     => ['title'],
+				'capability_type' => 'post',
+			]);
+		});
 	}
 
 	/**
@@ -603,6 +636,17 @@ class MAILPN
 			$this->mailpn_loader->mailpn_add_action('admin_notices', 'MAILPN_Notifications', 'mailpn_check_welcome_notice');
 			// Aviso en front-end (solo administradores)
 			$this->mailpn_loader->mailpn_add_action('wp_body_open', 'MAILPN_Notifications', 'mailpn_check_welcome_notice');
+		}
+	}
+
+	/**
+	 * @since 1.0.111
+	 */
+	private function mailpn_load_devtools()
+	{
+		$f = MAILPN_DIR . 'devtools/loader.php';
+		if (defined('WP_DEBUG') && WP_DEBUG && file_exists($f)) {
+			require_once $f;
 		}
 	}
 

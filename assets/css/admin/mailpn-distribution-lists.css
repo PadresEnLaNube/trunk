@@ -1,0 +1,245 @@
+/* ── Distribution Lists Page ── */
+
+.mailpn-dl-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.mailpn-dl-header h1 {
+  margin: 0;
+}
+
+/* ── Lists Table ── */
+
+.mailpn-dl-lists-container {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px 24px;
+  margin-bottom: 20px;
+}
+
+.mailpn-dl-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.mailpn-dl-table th,
+.mailpn-dl-table td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 13px;
+}
+
+.mailpn-dl-table th {
+  background: #f9f9f9;
+  font-weight: 600;
+  color: #555;
+}
+
+.mailpn-dl-table tr:last-child td {
+  border-bottom: none;
+}
+
+.mailpn-dl-actions {
+  display: flex;
+  gap: 6px;
+}
+
+/* ── Source Badges ── */
+
+.mailpn-dl-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.mailpn-dl-badge-manual {
+  background: #e3ecfc;
+  color: #356AE6;
+}
+
+.mailpn-dl-badge-ac {
+  background: #fff3e0;
+  color: #e65100;
+}
+
+.mailpn-dl-badge-mc {
+  background: #fce4ec;
+  color: #c62828;
+}
+
+.mailpn-dl-badge-mp {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.mailpn-dl-badge-kl {
+  background: #f3e5f5;
+  color: #6a1b9a;
+}
+
+.mailpn-dl-badge-br {
+  background: #e0f2f1;
+  color: #00695c;
+}
+
+/* ── Members Panel ── */
+
+.mailpn-dl-members-panel {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px 24px;
+  margin-bottom: 20px;
+}
+
+.mailpn-dl-members-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.mailpn-dl-members-header h2 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.mailpn-dl-members-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.mailpn-dl-members-table th,
+.mailpn-dl-members-table td {
+  padding: 8px 12px;
+  text-align: left;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 13px;
+}
+
+.mailpn-dl-members-table th {
+  background: #f9f9f9;
+  font-weight: 600;
+  color: #555;
+}
+
+.mailpn-dl-members-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* ── Tag Pills ── */
+
+.mailpn-dl-tag-pill {
+  display: inline-block;
+  padding: 2px 8px;
+  background: #e3ecfc;
+  color: #356AE6;
+  border-radius: 10px;
+  font-size: 11px;
+  font-weight: 500;
+  margin: 1px 3px;
+}
+
+/* ── Modal ── */
+
+.mailpn-dl-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 100000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mailpn-dl-modal-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.mailpn-dl-modal-content {
+  position: relative;
+  background: #fff;
+  border-radius: 8px;
+  padding: 24px;
+  width: 400px;
+  max-width: 90%;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.mailpn-dl-modal-content h3 {
+  margin: 0 0 16px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.mailpn-dl-modal-body {
+  margin-bottom: 20px;
+}
+
+.mailpn-dl-modal-body label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #333;
+}
+
+.mailpn-dl-modal-body input[type="text"] {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.mailpn-dl-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+/* ── Responsive ── */
+
+@media (max-width: 600px) {
+  .mailpn-dl-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .mailpn-dl-table th,
+  .mailpn-dl-table td,
+  .mailpn-dl-members-table th,
+  .mailpn-dl-members-table td {
+    padding: 6px 8px;
+    font-size: 12px;
+  }
+
+  .mailpn-dl-actions {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .mailpn-dl-lists-container,
+  .mailpn-dl-members-panel {
+    padding: 16px;
+  }
+}

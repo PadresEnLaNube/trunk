@@ -1083,7 +1083,7 @@ body.folded .mailpn-settings-footer{left:36px}
 }
 
 /* Config summary blocks */
-.mailpn-config-blocks{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-bottom:24px}
+.mailpn-config-blocks{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-bottom:24px;align-items:start}
 .mailpn-config-block{background:#fff;padding:10px;border-radius:8px;border:1px solid #ddd;box-shadow:0 2px 8px rgba(0,0,0,.1);transition:all .3s ease;position:relative;overflow:visible}
 .mailpn-config-block:hover{box-shadow:0 4px 12px rgba(0,0,0,.15)}
 .mailpn-config-block-active::before,.mailpn-config-block-inactive::before{content:'';position:absolute;top:-5px;right:5px;width:15px;height:15px;border-radius:50%;z-index:1}
