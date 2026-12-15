@@ -1346,15 +1346,15 @@ class MAILPN_Settings {
 					</div>
 					<div class="mailpn-config-block-item">
 						<span class="mailpn-config-block-label"><?php esc_html_e('Host:', 'mailpn'); ?></span>
-						<span class="mailpn-config-block-value"><?php echo !empty($smtp_host) ? esc_html($smtp_host) : $not_set; ?></span>
+						<span class="mailpn-config-block-value"><?php echo !empty($smtp_host) ? esc_html($smtp_host) : wp_kses_post( $not_set ); ?></span>
 					</div>
 					<div class="mailpn-config-block-item">
 						<span class="mailpn-config-block-label"><?php esc_html_e('Port:', 'mailpn'); ?></span>
-						<span class="mailpn-config-block-value"><?php echo !empty($smtp_port) ? esc_html($smtp_port) : $not_set; ?></span>
+						<span class="mailpn-config-block-value"><?php echo !empty($smtp_port) ? esc_html($smtp_port) : wp_kses_post( $not_set ); ?></span>
 					</div>
 					<div class="mailpn-config-block-item">
 						<span class="mailpn-config-block-label"><?php esc_html_e('Security:', 'mailpn'); ?></span>
-						<span class="mailpn-config-block-value"><?php echo !empty($smtp_secure) ? esc_html(strtoupper($smtp_secure)) : $not_set; ?></span>
+						<span class="mailpn-config-block-value"><?php echo !empty($smtp_secure) ? esc_html(strtoupper($smtp_secure)) : wp_kses_post( $not_set ); ?></span>
 					</div>
 				</div>
 			</div>
@@ -1367,11 +1367,11 @@ class MAILPN_Settings {
 				<div class="mailpn-config-block-body mailpn-toggle-content mailpn-display-none-soft">
 					<div class="mailpn-config-block-item">
 						<span class="mailpn-config-block-label"><?php esc_html_e('Rate / 10 min:', 'mailpn'); ?></span>
-						<span class="mailpn-config-block-value"><?php echo !empty($rate_10min) ? esc_html($rate_10min) : $not_set; ?></span>
+						<span class="mailpn-config-block-value"><?php echo !empty($rate_10min) ? esc_html($rate_10min) : wp_kses_post( $not_set ); ?></span>
 					</div>
 					<div class="mailpn-config-block-item">
 						<span class="mailpn-config-block-label"><?php esc_html_e('Daily cap:', 'mailpn'); ?></span>
-						<span class="mailpn-config-block-value"><?php echo !empty($rate_day) ? esc_html($rate_day) : $not_set; ?></span>
+						<span class="mailpn-config-block-value"><?php echo !empty($rate_day) ? esc_html($rate_day) : wp_kses_post( $not_set ); ?></span>
 					</div>
 					<div class="mailpn-config-block-item">
 						<span class="mailpn-config-block-label"><?php esc_html_e('Open tracking:', 'mailpn'); ?></span>
@@ -1392,11 +1392,11 @@ class MAILPN_Settings {
 				<div class="mailpn-config-block-body mailpn-toggle-content mailpn-display-none-soft">
 					<div class="mailpn-config-block-item">
 						<span class="mailpn-config-block-label"><?php esc_html_e('From name:', 'mailpn'); ?></span>
-						<span class="mailpn-config-block-value"><?php echo !empty($from_name) ? esc_html($from_name) : $not_set; ?></span>
+						<span class="mailpn-config-block-value"><?php echo !empty($from_name) ? esc_html($from_name) : wp_kses_post( $not_set ); ?></span>
 					</div>
 					<div class="mailpn-config-block-item">
 						<span class="mailpn-config-block-label"><?php esc_html_e('From email:', 'mailpn'); ?></span>
-						<span class="mailpn-config-block-value"><?php echo !empty($from_email) ? esc_html($from_email) : $not_set; ?></span>
+						<span class="mailpn-config-block-value"><?php echo !empty($from_email) ? esc_html($from_email) : wp_kses_post( $not_set ); ?></span>
 					</div>
 					<div class="mailpn-config-block-item">
 						<span class="mailpn-config-block-label"><?php esc_html_e('WP email wrapper:', 'mailpn'); ?></span>
@@ -1694,8 +1694,8 @@ class MAILPN_Settings {
 							</div>
 							<p>
 								<?php
-								/* translators: %s: URL to settings page */
 								printf(
+									/* translators: %s: link to settings page */
 									esc_html__('Configure your ActiveCampaign API URL and Key in %s first.', 'mailpn'),
 									'<a href="' . esc_url(admin_url('admin.php?page=mailpn_options')) . '">' . esc_html__('Settings', 'mailpn') . '</a>'
 								);
@@ -1830,8 +1830,8 @@ class MAILPN_Settings {
 							</div>
 							<p>
 								<?php
-								/* translators: %s: URL to settings page */
 								printf(
+									/* translators: %s: link to settings page */
 									esc_html__('Configure your Mailchimp API Key in %s first.', 'mailpn'),
 									'<a href="' . esc_url(admin_url('admin.php?page=mailpn_options')) . '">' . esc_html__('Settings', 'mailpn') . '</a>'
 								);
@@ -1971,8 +1971,8 @@ class MAILPN_Settings {
 							</div>
 							<p>
 								<?php
-								/* translators: %s: URL to settings page */
 								printf(
+									/* translators: %s: link to settings page */
 									esc_html__('Enable the MailPoet integration in %s first.', 'mailpn'),
 									'<a href="' . esc_url(admin_url('admin.php?page=mailpn_options')) . '">' . esc_html__('Settings', 'mailpn') . '</a>'
 								);
@@ -2107,8 +2107,8 @@ class MAILPN_Settings {
 							</div>
 							<p>
 								<?php
-								/* translators: %s: URL to settings page */
 								printf(
+									/* translators: %s: link to settings page */
 									esc_html__('Configure your Klaviyo API Key in %s first.', 'mailpn'),
 									'<a href="' . esc_url(admin_url('admin.php?page=mailpn_options')) . '">' . esc_html__('Settings', 'mailpn') . '</a>'
 								);
@@ -2243,8 +2243,8 @@ class MAILPN_Settings {
 							</div>
 							<p>
 								<?php
-								/* translators: %s: URL to settings page */
 								printf(
+									/* translators: %s: link to settings page */
 									esc_html__('Configure your Brevo API Key in %s first.', 'mailpn'),
 									'<a href="' . esc_url(admin_url('admin.php?page=mailpn_options')) . '">' . esc_html__('Settings', 'mailpn') . '</a>'
 								);

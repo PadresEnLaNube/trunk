@@ -11,7 +11,7 @@ Effortlessly manage your email campaigns. Schedule, send, and track emails direc
 
 == Description ==
 
-Transform your WordPress site into a powerful email management hub with our intuitive plugin. Whether you're running newsletters, promotional campaigns, or customer outreach, this tool empowers you to Schedule Emails (plan campaigns in advance with an easy-to-use scheduler), Personalize Content (Create tailored messages with dynamic content fields), Track Performance (Monitor open rates, click-through rates, and engagement metrics in real time), Seamless Integration (Connect with popular email services or use your SMTP server), Automation Features (Set up automated responses and drip campaigns to save time and boost engagement), Email Design System (Customize typography, colors, buttons, and headers/footers with a live preview panel), Deliverability Analysis (SPF, DKIM, DMARC, and MX record verification with a 0-100 score), Queue Monitoring (Floating status button, global queue popup with estimated completion times, and consecutive errors auto-pause), WooCommerce Email Wrapping (Apply your branded template to all WooCommerce transactional emails), Error Diagnostics (Detailed error logging, per-email retry, and admin notifications), Plugin Email Scanner (Discover every email sent through the system across all active plugins with test send capability), View in Browser (Token-based REST endpoint for recipients to view emails in their browser), and Admin UI Customization (Color pickers and custom CSS for the plugin interface). Perfect for bloggers, small businesses, and marketers, this plugin combines simplicity with robust functionality to ensure your emails get delivered and make an impact. Start growing your audience today!
+Transform your WordPress site into a powerful email management hub with our intuitive plugin. Whether you're running newsletters, promotional campaigns, or customer outreach, this tool empowers you to Schedule Emails (plan campaigns in advance with an easy-to-use scheduler), Personalize Content (Create tailored messages with dynamic content fields), Track Performance (Monitor open rates, click-through rates, bounce rates, and unsubscribe rates in real time), Seamless Integration (Connect with popular email services or use your SMTP server), Automation Features (Set up automated responses and drip campaigns to save time and boost engagement), Email Design System (Customize typography, colors, buttons, and headers/footers with a live preview panel), Deliverability Analysis (SPF, DKIM, DMARC, and MX record verification with a 0-100 score), Queue Monitoring (Floating status button, global queue popup with estimated completion times, and consecutive errors auto-pause), WooCommerce Email Wrapping (Apply your branded template to all WooCommerce transactional emails), Error Diagnostics (Detailed error logging, per-email retry, and admin notifications), Plugin Email Scanner (Discover every email sent through the system across all active plugins with test send capability), View in Browser (Token-based REST endpoint for recipients to view emails in their browser), Import from External Platforms (Migrate contacts, campaigns, lists, and tags from ActiveCampaign, Mailchimp, MailPoet, Klaviyo, and Brevo with a guided 4-step wizard), Distribution Lists (Organize subscribers into lists with source tracking across all import platforms), and Admin UI Customization (Color pickers and custom CSS for the plugin interface). Perfect for bloggers, small businesses, and marketers, this plugin combines simplicity with robust functionality to ensure your emails get delivered and make an impact. Start growing your audience today!
 
 = Core Features =
 
@@ -222,6 +222,20 @@ Transform your WordPress site into a powerful email management hub with our intu
 * **View in Browser**: Every sent email includes a "View in browser" link in the footer. Each email gets a unique 32-character token stored in its record, and the link opens a public REST API endpoint (/mailpn/v1/view/{token}) that serves the stored HTML content and marks the email as opened.
 
 * **Admin UI Design Customization**: Customize the plugin's admin interface colors (main, background, border, alternative, blue, green variants) via color pickers in the System > Design section. Colors are injected as CSS custom properties into :root. Add custom CSS rules for front-end plugin elements via a dedicated textarea.
+
+* **Import from External Platforms**: Migrate your contacts, campaigns, distribution lists, and tags from five major email marketing platforms through a guided 4-step wizard:
+  - **ActiveCampaign**: Import contacts and campaigns via API URL + API key, with list and tag assignment
+  - **Mailchimp**: Import members deduplicated across audiences, campaigns with HTML content, and per-subscriber tags
+  - **MailPoet**: Import subscribers and newsletters directly from the local MailPoet PHP API (no credentials needed)
+  - **Klaviyo**: Import profiles and campaigns with cursor-based pagination, list membership lookup, and tag fetching
+  - **Brevo**: Import contacts with list IDs and campaigns with HTML content via API key
+  - Each platform includes connection testing, masked credentials display, batch importing with progress UI, list-to-role mapping, notification opt-in toggle, and import history with counts and dates
+
+* **Distribution Lists**: Organize subscribers into named lists tracked by source platform. Create, view members, and manage lists from a dedicated admin page. Source badges identify where each list originated (Manual, ActiveCampaign, Mailchimp, MailPoet, Klaviyo, or Brevo).
+
+* **Bounce & Unsubscribe Tracking**: Dashboard widgets showing bounce rate and unsubscribe rate with time-series charts. Bounced emails are detected from error records; unsubscribes are tracked automatically when users opt out. Detail popup tables show individual bounced and unsubscribed records.
+
+* **Settings Configuration Summary**: Collapsible summary blocks above the settings form showing current SMTP, Email Mechanics, and Email Contents configuration at a glance with active/inactive status indicators.
 
 * **Developer-Friendly**:
   - Well-structured codebase following WordPress coding standards
@@ -521,6 +535,21 @@ MAILPN_Debug::get_email_error_log($lines); // returns last N lines from error lo
 MAILPN_Tutorial::should_display(); // returns bool
 MAILPN_Tutorial::mark_completed($completed); // stores 'completed' or 'skipped'
 MAILPN_Tutorial::reset(); // re-enables the tutorial
+
+// Import from external platforms (ActiveCampaign example; same pattern for Mailchimp, MailPoet, Klaviyo, Brevo)
+MAILPN_Import_ActiveCampaign::test_connection($api_url, $api_key); // returns true|WP_Error
+MAILPN_Import_ActiveCampaign::fetch_contacts($api_url, $api_key, $offset, $limit); // returns array|WP_Error
+MAILPN_Import_ActiveCampaign::fetch_campaigns($api_url, $api_key, $offset, $limit); // returns array|WP_Error
+MAILPN_Import_ActiveCampaign::fetch_lists($api_url, $api_key); // returns array|WP_Error
+MAILPN_Import_ActiveCampaign::fetch_tags($api_url, $api_key); // returns array|WP_Error
+MAILPN_Import_ActiveCampaign::import_contact($contact, $list_mapping, $tag_mapping, $enable_notifications, $ac_lists, $ac_tags); // returns array with user_id and status
+MAILPN_Import_ActiveCampaign::import_campaign_as_template($campaign, $html); // returns post_id
+
+// Dashboard statistics
+MAILPN_Dashboard::get_charts_data_for_enqueue($period); // returns array with sent, opened, clicked, bounced time-series data
+
+// Ensure protected log directory exists
+MAILPN_Debug::ensure_log_directory(); // creates /mailpn-logs/ with .htaccess protection
 ```
 
 === WooCommerce Integration ===
@@ -577,6 +606,12 @@ do_shortcode('[mailpn-sender
 * `includes/class-mailpn-click-tracking.php` - Click tracking
 * `includes/class-mailpn-tutorial.php` - Onboarding tutorial system
 * `includes/class-mailpn-debug.php` - Error logging and debugging utilities
+* `includes/class-mailpn-dashboard.php` - Dashboard statistics and charts
+* `includes/class-mailpn-import-activecampaign.php` - ActiveCampaign import
+* `includes/class-mailpn-import-mailchimp.php` - Mailchimp import
+* `includes/class-mailpn-import-mailpoet.php` - MailPoet import
+* `includes/class-mailpn-import-klaviyo.php` - Klaviyo import
+* `includes/class-mailpn-import-brevo.php` - Brevo import
 
 === Requirements ===
 

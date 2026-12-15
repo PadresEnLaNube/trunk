@@ -12,7 +12,7 @@
  * @wordpress-plugin
  * Plugin Name:       Mailing Manager - PN
  * Plugin URI:        https://padresenlanube.com/plugins/mailpn/
- * Description:       Effortlessly manage your email campaigns with our WordPress Email Management Plugin. Schedule, send, and track emails directly from your dashboard to engage your audience like never before.
+ * Description:       Effortlessly manage your email campaigns. Schedule, send, and track emails directly from your dashboard. Import contacts and campaigns from ActiveCampaign, Mailchimp, MailPoet, Klaviyo, and Brevo. Organize subscribers with distribution lists. Monitor bounce rates and unsubscribes. Design branded emails with live preview.
  * Version:           1.0.120
  * Requires at least: 5.3
  * Requires PHP:      7.2

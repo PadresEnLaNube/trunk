@@ -49,7 +49,12 @@ $upload_dir = wp_upload_dir();
 $log_dir = $upload_dir['basedir'] . '/mailpn-logs';
 if (is_dir($log_dir)) {
 	array_map('wp_delete_file', glob($log_dir . '/*'));
-	rmdir($log_dir);
+	global $wp_filesystem;
+	if (empty($wp_filesystem)) {
+		require_once ABSPATH . '/wp-admin/includes/file.php';
+		WP_Filesystem();
+	}
+	$wp_filesystem->rmdir($log_dir);
 }
 $old_logs = array('mailpn-debug.log', 'mailpn-email-errors.log');
 foreach ($old_logs as $log) {

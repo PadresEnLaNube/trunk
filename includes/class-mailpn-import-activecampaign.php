@@ -47,9 +47,9 @@ class MAILPN_Import_ActiveCampaign {
 
 		if ( $code < 200 || $code >= 300 ) {
 			$message = isset( $data['message'] ) ? $data['message'] : '';
-			/* translators: %1$d: HTTP status code, %2$s: error message */
 			return new WP_Error(
 				'ac_api_error',
+				/* translators: %1$d: HTTP status code, %2$s: error message */
 				sprintf( __( 'ActiveCampaign API error %1$d: %2$s', 'mailpn' ), $code, $message )
 			);
 		}

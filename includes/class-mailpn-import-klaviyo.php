@@ -64,9 +64,9 @@ class MAILPN_Import_Klaviyo {
 			} elseif ( isset( $data['message'] ) ) {
 				$message = $data['message'];
 			}
-			/* translators: %1$d: HTTP status code, %2$s: error message */
 			return new WP_Error(
 				'kl_api_error',
+				/* translators: %1$d: HTTP status code, %2$s: error message */
 				sprintf( __( 'Klaviyo API error %1$d: %2$s', 'mailpn' ), $code, $message )
 			);
 		}

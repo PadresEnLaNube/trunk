@@ -69,9 +69,9 @@ class MAILPN_Import_Mailchimp {
 
 		if ( $code < 200 || $code >= 300 ) {
 			$message = isset( $data['detail'] ) ? $data['detail'] : ( isset( $data['title'] ) ? $data['title'] : '' );
-			/* translators: %1$d: HTTP status code, %2$s: error message */
 			return new WP_Error(
 				'mc_api_error',
+				/* translators: %1$d: HTTP status code, %2$s: error message */
 				sprintf( __( 'Mailchimp API error %1$d: %2$s', 'mailpn' ), $code, $message )
 			);
 		}
