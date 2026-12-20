@@ -96,60 +96,45 @@
 
   // Process positioning for a step (separated for clarity)
   function processStepPositioning($currentStep) {
-    // Open the target section if it's collapsed FIRST, then position
+    // Collapse every section except the target (and its ancestors) and
+    // expand the target BEFORE measuring, so the spotlight always matches
+    // the section the step describes (previously the SMTP step highlighted
+    // the still-expanded previous sections / a pre-scroll position).
     var target = $currentStep.data('target');
     dbg('processStepPositioning for step ' + currentStep + ', target:', target);
-    if (target) {
-      var $target = $(target);
-      if ($target.length > 0) {
-        dbg('Target found:', { id: $target.attr('id'), classes: $target.attr('class'), isSection: $target.hasClass('mailpn-section-wrapper') });
-        // If it's a section, expand it BEFORE positioning
-        if ($target.hasClass('mailpn-section-wrapper')) {
-          var $toggleContent = $target.find('.mailpn-toggle-content').first();
-          if ($toggleContent.is(':hidden')) {
-            dbg('Expanding section:', $target.attr('id'));
-            // Expand the section first
-            $target.find('.mailpn-toggle').click();
-
-            // Wait for animation to complete, then position and scroll
-            setTimeout(function () {
-              // Now position with the expanded section
-              positionTutorial($currentStep);
-
-              // Force a second positioning after a delay to ensure everything is loaded
-              setTimeout(function() {
-                positionTutorial($currentStep);
-              }, 100);
-
-              // Scroll to target with offset for better visibility
-              var targetOffset = $target.offset().top - 100;
-              $('html, body').animate({ scrollTop: targetOffset }, 400);
-            }, 450);
-            return; // Exit here, everything will happen after animation
-          }
-        }
-
-        // Section is already expanded, position immediately
-        positionTutorial($currentStep);
-
-        // Force a second positioning to ensure dimensions are correct
-        setTimeout(function() {
-          positionTutorial($currentStep);
-        }, 100);
-
-        // Scroll to target with offset for better visibility
-        setTimeout(function () {
-          var targetOffset = $target.offset().top - 100;
-          $('html, body').animate({ scrollTop: targetOffset }, 400);
-        }, 100);
-      } else {
-        // Target not found, just position centered
-        positionTutorial($currentStep);
-      }
-    } else {
-      // No target specified, just position centered
+    $spotlight.hide();
+    if (!target || $(target).length === 0) {
       positionTutorial($currentStep);
+      return;
     }
+    var $target = $(target);
+    var toggled = false;
+    if ($target.hasClass('mailpn-section-wrapper')) {
+      $('.mailpn-section-wrapper').each(function () {
+        var $section = $(this);
+        if ($section.is($target) || $.contains($section[0], $target[0]) || $.contains($target[0], $section[0])) {
+          return;
+        }
+        var $content = $section.children('.mailpn-toggle-content').first();
+        if ($content.length && $content.is(':visible')) {
+          $section.children('.mailpn-toggle').first().click();
+          toggled = true;
+        }
+      });
+      var $targetContent = $target.children('.mailpn-toggle-content').first();
+      if ($targetContent.length && $targetContent.is(':hidden')) {
+        $target.children('.mailpn-toggle').first().click();
+        toggled = true;
+      }
+    }
+    // Wait for the fadeToggle animation (400ms) to finish, then scroll and
+    // only position the spotlight once scrolling has completed.
+    setTimeout(function () {
+      var targetOffset = Math.max(0, $target.offset().top - 100);
+      $('html, body').animate({ scrollTop: targetOffset }, 400, function () {
+        positionTutorial($currentStep);
+      });
+    }, toggled ? 500 : 50);
   }
 
   // Position tutorial elements around target
@@ -310,7 +295,7 @@
   // Skip tutorial
   $(document).on('click', '.mailpn-tutorial-skip', function (e) {
     e.preventDefault();
-    if (confirm('Are you sure you want to skip the tutorial? You can always view it again from the help section.')) {
+    if (confirm('Are you sure you want to skip the tutorial? You can replay it anytime with the Replay tutorial button at the bottom of the settings page.')) {
       closeTutorial(false);
     }
   });
@@ -326,7 +311,7 @@
     if (e.key === 'Escape' || e.keyCode === 27) {
       if ($overlay.is(':visible')) {
         e.preventDefault();
-        if (confirm('Are you sure you want to skip the tutorial? You can always view it again from the help section.')) {
+        if (confirm('Are you sure you want to skip the tutorial? You can replay it anytime with the Replay tutorial button at the bottom of the settings page.')) {
           closeTutorial(false);
         }
       }

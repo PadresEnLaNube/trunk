@@ -286,7 +286,7 @@
         .then(function (r) { return r.json(); })
         .then(function (res) {
           if (res.error_key) { if (typeof mailpn_get_main_message === 'function') mailpn_get_main_message(res.error_content || mailpnSettingsFooter.i18n.importError, 'red'); return; }
-          if (typeof mailpn_get_main_message === 'function') mailpn_get_main_message(mailpnSettingsFooter.i18n.importSuccess, 'green');
+          if (typeof mailpn_get_main_message === 'function') mailpn_get_main_message(res.skipped_secrets ? mailpnSettingsFooter.i18n.importSecretsSkipped : mailpnSettingsFooter.i18n.importSuccess, res.skipped_secrets ? 'orange' : 'green');
           setTimeout(function () { location.reload(); }, 1500);
         })
         .catch(function () { if (typeof mailpn_get_main_message === 'function') mailpn_get_main_message(mailpnSettingsFooter.i18n.importError, 'red'); });
@@ -776,7 +776,7 @@
         // Create popup with loading state
         var popupHtml = '<div id="' + popupId + '" class="mailpn-popup mailpn-popup-size-large mailpn-user-stats-popup">';
         popupHtml += '<div class="mailpn-popup-content">';
-        popupHtml += '<button type="button" class="mailpn-popup-close-wrapper"><i class="material-icons-outlined">close</i></button>';
+        popupHtml += '<button type="button" class="mailpn-popup-close-wrapper" aria-label="Close"><i class="material-icons-outlined" aria-hidden="true">close</i></button>';
         popupHtml += '<div class="mailpn-popup-body mailpn-popup-loading">';
         popupHtml += '<div class="mailpn-loader-circle-waiting"><div></div><div></div><div></div><div></div></div>';
         popupHtml += '<p class="mailpn-popup-loading-text">Loading statistics...</p>';
@@ -864,7 +864,7 @@
             contentHtml += '</div>'; // Close mailpn-popup-body
 
             document.getElementById(popupId).querySelector('.mailpn-popup-content').innerHTML =
-              '<button type="button" class="mailpn-popup-close-wrapper"><i class="material-icons-outlined">close</i></button>' + contentHtml;
+              '<button type="button" class="mailpn-popup-close-wrapper" aria-label="Close"><i class="material-icons-outlined" aria-hidden="true">close</i></button>' + contentHtml;
           })
           .catch(function () {
             document.getElementById(popupId).querySelector('.mailpn-popup-body').innerHTML =

@@ -324,13 +324,18 @@ class MAILPN_Debug {
      * @since    1.0.0
      */
     private static function log_debug($message, $data = null) {
+        // Debug logging (error_log + file) only with WP_DEBUG enabled.
+        if (!defined('WP_DEBUG') || !WP_DEBUG) {
+            return;
+        }
+
         $log_message = '[MAILPN DEBUG] ' . $message;
         
         if ($data !== null) {
             $log_message .= ': ' . print_r($data, true);
         }
         
-        error_log($log_message);
+        error_log($log_message); // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log -- Debug-only logging behind WP_DEBUG (see guard above).
         
         // Also save to a custom debug file
         $upload_dir = wp_upload_dir();

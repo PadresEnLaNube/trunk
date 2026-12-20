@@ -92,7 +92,10 @@ class MAILPN_Forms {
         case 'option':
           $option = get_option($mailpn_input['id']);
 
-          if ($option !== false) {
+          // Empty saved value falls back to the field default (e.g. From
+          // name/email pre-filled from site identity), except checkboxes
+          // where '' is a deliberate "off".
+          if ($option !== false && !($option === '' && array_key_exists('default', $mailpn_input) && (!isset($mailpn_input['type']) || $mailpn_input['type'] !== 'checkbox'))) {
             $mailpn_value = $option;
           }else{
             if (array_key_exists('value', $mailpn_input)) {
@@ -202,7 +205,7 @@ class MAILPN_Forms {
             break;
           case 'nonce':
             ?>
-              <input type="hidden" id="<?php echo esc_attr($mailpn_input['id']); ?>" name="<?php echo esc_attr($mailpn_input['id']); ?>" value="<?php echo esc_attr(wp_create_nonce('mailpn-nonce')); ?>" <?php echo (array_key_exists('multiple', $mailpn_input) && $mailpn_input['multiple'] == 'true' ? 'multiple' : ''); ?>>
+              <input type="hidden" id="<?php echo esc_attr($mailpn_input['id']); ?>" name="<?php echo esc_attr($mailpn_input['id']); ?>" value="<?php echo esc_attr(wp_create_nonce(is_admin() ? 'mailpn-admin-nonce' : 'mailpn-public-nonce')); ?>" <?php echo (array_key_exists('multiple', $mailpn_input) && $mailpn_input['multiple'] == 'true' ? 'multiple' : ''); ?>>
             <?php
             break;
           case 'password':
@@ -416,7 +419,7 @@ class MAILPN_Forms {
                   </div>
 
                   <div class="mailpn-text-align-right">
-                    <a href="#" class="mailpn-html-multi-remove-btn"><i class="material-icons-outlined mailpn-cursor-pointer mailpn-tooltip" title="<?php esc_html_e('Remove element', 'mailpn'); ?>">remove</i></a>
+                    <a href="#" class="mailpn-html-multi-remove-btn" aria-label="<?php esc_attr_e('Remove element', 'mailpn'); ?>"><i class="material-icons-outlined mailpn-cursor-pointer mailpn-tooltip" aria-hidden="true" title="<?php esc_html_e('Remove element', 'mailpn'); ?>">remove</i></a>
                   </div>
                 </div>
               <?php endforeach ?>
@@ -452,7 +455,7 @@ class MAILPN_Forms {
         }
         $users = get_users(['orderby' => 'display_name', 'order' => 'ASC']);
         $target_role = isset($mailpn_input['role']) ? $mailpn_input['role'] : 'mailpn_role_manager';
-        $role_label = isset($mailpn_input['role_label']) ? $mailpn_input['role_label'] : __('Mailing Manager - PN', 'mailpn');
+        $role_label = isset($mailpn_input['role_label']) ? $mailpn_input['role_label'] : __('MailPN', 'mailpn');
         $users_with_role = array_filter($users, function ($user) use ($target_role) {
           return in_array($target_role, (array) $user->roles);
         });
@@ -1083,38 +1086,49 @@ class MAILPN_Forms {
   }
 
   public static function mailpn_sanitizer($value, $node = '', $type = '') {
-    // MAILPN_Forms::mailpn_sanitizer($value, $node = '', $type = '')
-    switch (strtolower($node)) {
-      case 'input':
-        switch (strtolower($type)) {
-          case 'text':
-            return sanitize_text_field($value);
-          case 'email':
-            return sanitize_email($value);
-          case 'url':
-            return sanitize_url($value);
-          case 'color':
-            return sanitize_hex_color($value);
-          default:
-            return sanitize_text_field($value);
-        }
-      case 'select':
-        switch ($type) {
-          case 'select-multiple':
-            foreach ($value as $key => $values) {
-              $value[$key] = sanitize_text_field($values);
-            }
+    // Callers pass wp_unslash()-ed request data. Password-type values
+    // (SMTP password, API keys) are returned verbatim: text-field
+    // sanitization would silently alter secrets. They are never logged
+    // or echoed back by the dispatchers, and user passwords are excluded
+    // from the generic form-values map before this is reached.
+    $node = is_string($node) ? strtolower($node) : '';
+    $type = is_string($type) ? strtolower($type) : '';
 
-            return $value;
+    if (is_array($value)) {
+      $sanitized = [];
+      foreach ($value as $key => $item) {
+        $sanitized[sanitize_text_field((string) $key)] = self::mailpn_sanitizer($item, $node, $type);
+      }
+      return $sanitized;
+    }
+
+    if (!is_scalar($value) && $value !== null) {
+      return '';
+    }
+
+    switch ($node) {
+      case 'input':
+        switch ($type) {
+          case 'password':
+            return (string) $value;
+          case 'email':
+            return sanitize_email((string) $value);
+          case 'url':
+            return sanitize_url((string) $value);
+          case 'color':
+            $color = sanitize_hex_color((string) $value);
+            return $color ? $color : '';
+          case 'number':
+          case 'range':
+            return is_numeric($value) ? $value + 0 : '';
           default:
-            return sanitize_text_field($value);
+            return sanitize_text_field((string) $value);
         }
       case 'textarea':
-        return wp_kses_post($value);
       case 'editor':
-        return wp_kses_post($value);
+        return wp_kses_post((string) $value);
       default:
-        return sanitize_text_field($value);
+        return sanitize_text_field((string) $value);
     }
   }
 }

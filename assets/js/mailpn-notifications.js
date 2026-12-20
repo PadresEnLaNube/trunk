@@ -34,7 +34,7 @@ jQuery(document).ready(function($) {
                             $notification.removeClass('mailpn-notification-unread').addClass('mailpn-notification-read');
                             var $markButton = $notification.find('.mailpn-notification-icon-btn.mark-read');
                             if ($markButton.length) {
-                                $markButton.closest('.mailpn-tooltip').replaceWith('<div class="mailpn-tooltip"><button type="button" class="mailpn-notification-icon-btn mark-unread" data-notification-id="' + notificationId + '" title="' + mailpn_notifications_ajax.mark_unread_text + '"><i class="material-icons-outlined">mark_email_unread</i></button><span class="mailpn-tooltiptext">' + mailpn_notifications_ajax.mark_unread_text + '</span></div>');
+                                $markButton.closest('.mailpn-tooltip').replaceWith('<div class="mailpn-tooltip"><button type="button" class="mailpn-notification-icon-btn mark-unread" data-notification-id="' + notificationId + '" aria-label="' + mailpn_notifications_ajax.mark_unread_text + '" title="' + mailpn_notifications_ajax.mark_unread_text + '"><i class="material-icons-outlined">mark_email_unread</i></button><span class="mailpn-tooltiptext">' + mailpn_notifications_ajax.mark_unread_text + '</span></div>');
                             }
                         }
                     }
@@ -72,7 +72,7 @@ jQuery(document).ready(function($) {
             success: function(response) {
                 if (response.success) {
                     $notification.removeClass('mailpn-notification-unread').addClass('mailpn-notification-read');
-                    $button.closest('.mailpn-tooltip').replaceWith('<div class="mailpn-tooltip"><button type="button" class="mailpn-notification-icon-btn mark-unread" data-notification-id="' + notificationId + '" title="' + mailpn_notifications_ajax.mark_unread_text + '"><i class="material-icons-outlined">mark_email_unread</i></button><span class="mailpn-tooltiptext">' + mailpn_notifications_ajax.mark_unread_text + '</span></div>');
+                    $button.closest('.mailpn-tooltip').replaceWith('<div class="mailpn-tooltip"><button type="button" class="mailpn-notification-icon-btn mark-unread" data-notification-id="' + notificationId + '" aria-label="' + mailpn_notifications_ajax.mark_unread_text + '" title="' + mailpn_notifications_ajax.mark_unread_text + '"><i class="material-icons-outlined">mark_email_unread</i></button><span class="mailpn-tooltiptext">' + mailpn_notifications_ajax.mark_unread_text + '</span></div>');
                 }
             }
         });
@@ -95,7 +95,7 @@ jQuery(document).ready(function($) {
             success: function(response) {
                 if (response.success) {
                     $notification.removeClass('mailpn-notification-read').addClass('mailpn-notification-unread');
-                    $button.closest('.mailpn-tooltip').replaceWith('<div class="mailpn-tooltip"><button type="button" class="mailpn-notification-icon-btn mark-read" data-notification-id="' + notificationId + '" title="' + mailpn_notifications_ajax.mark_read_text + '"><i class="material-icons-outlined">mark_email_read</i></button><span class="mailpn-tooltiptext">' + mailpn_notifications_ajax.mark_read_text + '</span></div>');
+                    $button.closest('.mailpn-tooltip').replaceWith('<div class="mailpn-tooltip"><button type="button" class="mailpn-notification-icon-btn mark-read" data-notification-id="' + notificationId + '" aria-label="' + mailpn_notifications_ajax.mark_read_text + '" title="' + mailpn_notifications_ajax.mark_read_text + '"><i class="material-icons-outlined">mark_email_read</i></button><span class="mailpn-tooltiptext">' + mailpn_notifications_ajax.mark_read_text + '</span></div>');
                 }
             }
         });
@@ -122,7 +122,7 @@ jQuery(document).ready(function($) {
                     $('.mailpn-notification-unread').removeClass('mailpn-notification-unread').addClass('mailpn-notification-read');
                     $('.mailpn-notification-icon-btn.mark-read').each(function() {
                         var notificationId = $(this).data('notification-id');
-                        $(this).closest('.mailpn-tooltip').replaceWith('<div class="mailpn-tooltip"><button type="button" class="mailpn-notification-icon-btn mark-unread" data-notification-id="' + notificationId + '" title="' + mailpn_notifications_ajax.mark_unread_text + '"><i class="material-icons-outlined">mark_email_unread</i></button><span class="mailpn-tooltiptext">' + mailpn_notifications_ajax.mark_unread_text + '</span></div>');
+                        $(this).closest('.mailpn-tooltip').replaceWith('<div class="mailpn-tooltip"><button type="button" class="mailpn-notification-icon-btn mark-unread" data-notification-id="' + notificationId + '" aria-label="' + mailpn_notifications_ajax.mark_unread_text + '" title="' + mailpn_notifications_ajax.mark_unread_text + '"><i class="material-icons-outlined">mark_email_unread</i></button><span class="mailpn-tooltiptext">' + mailpn_notifications_ajax.mark_unread_text + '</span></div>');
                     });
                 }
                 $button.html(originalHTML).prop('disabled', false);

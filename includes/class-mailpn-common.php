@@ -42,15 +42,314 @@ class MAILPN_Common
 	{
 		$this->plugin_name = $plugin_name;
 		$this->version = $version;
+		self::$instance = $this;
+		if (!is_admin()) {
+			add_filter('do_shortcode_tag', [__CLASS__, 'mailpn_maybe_enqueue_on_shortcode'], 10, 2);
+			add_filter('render_block', [__CLASS__, 'mailpn_maybe_enqueue_on_block'], 10, 2);
+		}
 	}
+
+	/** Singleton used by the late (shortcode/block render) enqueue. */
+	private static $instance = null;
+
+	/** Cached front-end asset decision for this request (null = undecided). */
+	private static $front_assets_needed = null;
+
+	/**
+	 * Whether this wp-admin screen belongs to MailPN.
+	 *
+	 * Since 1.0.135 the common/admin/selector assets load only here:
+	 * MailPN menu pages, its post types (campaigns, sendings, lists,
+	 * segments, incl. their taxonomy screens) and the widgets screen
+	 * (MailPN blocks). Other wp-admin screens (dashboard, posts,
+	 * plugins, users...) no longer pay for the bundle; admin notices
+	 * use core notice markup and need no MailPN assets. Force the
+	 * assets on another screen with the mailpn_force_admin_assets
+	 * filter (receives the decision and the hook suffix).
+	 *
+	 * @param string $hook_suffix admin_enqueue_scripts hook suffix.
+	 * @return bool
+	 */
+	public static function mailpn_is_own_admin_screen($hook_suffix = '')
+	{
+		$pages = ['mailpn_options', 'mailpn_dashboard', 'mailpn_imports', 'mailpn_distribution_lists', 'mailpn_ai_integrations', 'mailpn_campaign_features', 'mailpn_segments'];
+		$needed = false;
+		if (is_string($hook_suffix) && '' !== $hook_suffix) {
+			foreach ($pages as $page) {
+				if (false !== strpos($hook_suffix, $page)) {
+					$needed = true;
+					break;
+				}
+			}
+			if ('widgets.php' === $hook_suffix) {
+				$needed = true;
+			}
+		}
+		if (!$needed && isset($_GET['page']) && is_string($_GET['page']) && in_array(sanitize_key(wp_unslash($_GET['page'])), $pages, true)) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only routing check.
+			$needed = true;
+		}
+		if (!$needed) {
+			$screen = function_exists('get_current_screen') ? get_current_screen() : null;
+			$post_type = $screen && !empty($screen->post_type) ? $screen->post_type : '';
+			if ('' === $post_type && isset($_GET['post_type']) && is_string($_GET['post_type'])) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only routing check.
+				$post_type = sanitize_key(wp_unslash($_GET['post_type']));
+			}
+			$needed = 0 === strpos($post_type, 'mailpn_');
+		}
+		return (bool) apply_filters('mailpn_force_admin_assets', $needed, $hook_suffix);
+	}
+
+	/** Front-end shortcodes whose output needs the common assets. */
+	private static function mailpn_front_shortcode_tags()
+	{
+		$tags = [
+			'mailpn-mail',
+			'mailpn-call-to-action',
+			'mailpn-notifications',
+			'mailpn-notifications-counter',
+			'mailpn-subscribe',
+			'mailpn-preferences',
+			'mailpn-test-cart-processing',
+		];
+		// The UsersPN profile popup is printed on every page and renders
+		// [userspn-profile] / [userspn-notifications] in the footer.
+		// MailPN markup only appears inside the notifications tab, which
+		// exists for logged-in users only; counting these tags for
+		// anonymous visitors loaded the whole MailPN bundle site-wide.
+		if (is_user_logged_in()) {
+			$tags[] = 'userspn-notifications';
+			$tags[] = 'userspn-profile';
+		}
+		return $tags;
+	}
+
+	/**
+	 * Whether the common assets are needed on this front-end request.
+	 *
+	 * The common bundle (popups, selector, tooltips, Trumbowyg, Owl,
+	 * forms/ajax and the main stylesheet) is an admin/form toolkit, so
+	 * since 1.0.133 it is no longer enqueued for every visitor. On the
+	 * front end it loads only when the page actually contains one of
+	 * this plugin's shortcodes/blocks/forms (post content, loop posts,
+	 * active widgets or page-builder data), when a plugin action/notice
+	 * is present in the URL, in the Customizer preview, or when forced
+	 * with the filter below. If a shortcode/block is rendered somewhere
+	 * this check cannot see (theme template, FSE template part, another
+	 * plugin), the assets are enqueued late at render time instead, so
+	 * existing forms keep working (styles then print in the footer).
+	 * In wp-admin they load only on MailPN screens (see
+	 * mailpn_is_own_admin_screen()).
+	 *
+	 * Force the assets on every front-end page (e.g. a form hardcoded
+	 * in the theme that must be styled in the head):
+	 *
+	 *     add_filter( 'mailpn_force_front_assets', '__return_true' );
+	 *
+	 * @since 1.0.133
+	 * @return bool
+	 */
+	public static function mailpn_front_assets_needed()
+	{
+		if (is_admin()) {
+			return true;
+		}
+		if (null !== self::$front_assets_needed) {
+			return self::$front_assets_needed;
+		}
+
+		$needed = (bool) apply_filters('mailpn_force_front_assets', false);
+
+		if (!$needed && function_exists('is_customize_preview') && is_customize_preview()) {
+			$needed = true;
+		}
+
+		if (!$needed) {
+			foreach (['mailpn_action', 'mailpn_notice', 'mailpn_popup', 'mailpn_subscribe', 'mailpn_btn_id', 'mailpn_tab'] as $param) {
+				// Presence only; the value is sanitized where it is used.
+				if (isset($_GET[$param])) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+					$needed = true;
+					break;
+				}
+			}
+		}
+
+		// Admin-only front-end UI: the floating queue button (shown
+		// when mail is pending) and the welcome-email notice.
+		if (!$needed && current_user_can('manage_options')) {
+			$queue = get_option('mailpn_queue', []);
+			if (is_array($queue)) {
+				foreach ($queue as $users) {
+					if (is_array($users) && !empty($users)) {
+						$needed = true;
+						break;
+					}
+				}
+			}
+			if (!$needed && get_option('userspn_newsletter_activation') === 'on') {
+				$needed = true;
+			}
+		}
+
+		if (!$needed) {
+			$needed = self::mailpn_page_content_needs_assets();
+		}
+
+		self::$front_assets_needed = $needed;
+		return $needed;
+	}
+
+	/** Scan queried/loop posts, builder data and active widgets. */
+	private static function mailpn_page_content_needs_assets()
+	{
+		$contents = [];
+		$post_ids = [];
+
+		$queried = function_exists('get_queried_object') ? get_queried_object() : null;
+		if ($queried instanceof WP_Post) {
+			$contents[] = $queried->post_content;
+			$post_ids[] = (int) $queried->ID;
+		}
+
+		global $wp_query;
+		if (isset($wp_query->posts) && is_array($wp_query->posts)) {
+			foreach ($wp_query->posts as $post) {
+				if ($post instanceof WP_Post) {
+					$contents[] = $post->post_content;
+					$post_ids[] = (int) $post->ID;
+				}
+			}
+		}
+
+		foreach ($contents as $content) {
+			if (self::mailpn_content_needs_assets($content)) {
+				return true;
+			}
+		}
+
+		// Page builders keep the form/shortcode outside post_content.
+		$builder_keys = ['_elementor_data', '_fl_builder_data', '_bricks_page_content_2'];
+		foreach (array_slice(array_unique($post_ids), 0, 20) as $post_id) {
+			foreach ($builder_keys as $key) {
+				$value = get_post_meta($post_id, $key, true);
+				if (!empty($value) && self::mailpn_value_needs_assets($value)) {
+					return true;
+				}
+			}
+		}
+
+		// Active widgets (text/block/custom HTML with a shortcode, etc.).
+		$sidebars = get_option('sidebars_widgets', []);
+		if (is_array($sidebars)) {
+			$checked = [];
+			foreach ($sidebars as $sidebar_id => $widgets) {
+				if ('wp_inactive_widgets' === $sidebar_id || 'array_version' === $sidebar_id || !is_array($widgets)) {
+					continue;
+				}
+				foreach ($widgets as $widget_id) {
+					if (!is_string($widget_id)) {
+						continue;
+					}
+					$base = preg_replace('/-\d+$/', '', $widget_id);
+					if (isset($checked[$base])) {
+						continue;
+					}
+					$checked[$base] = true;
+					$value = get_option('widget_' . $base, []);
+					if (!empty($value) && self::mailpn_value_needs_assets($value)) {
+						return true;
+					}
+				}
+			}
+		}
+
+		return false;
+	}
+
+	private static function mailpn_content_needs_assets($content)
+	{
+		if (!is_string($content) || '' === $content) {
+			return false;
+		}
+		foreach (self::mailpn_front_shortcode_tags() as $tag) {
+			if (function_exists('has_shortcode') && has_shortcode($content, $tag)) {
+				return true;
+			}
+		}
+		return self::mailpn_value_needs_assets($content);
+	}
+
+	/** Shortcode/block/class markers inside a string, array or object. */
+	private static function mailpn_value_needs_assets($value)
+	{
+		if (is_array($value) || is_object($value)) {
+			$value = function_exists('wp_json_encode') ? wp_json_encode($value) : '';
+		}
+		if (!is_string($value) || '' === $value) {
+			return false;
+		}
+		foreach (self::mailpn_front_shortcode_tags() as $tag) {
+			if (false !== strpos($value, '[' . $tag)) {
+				return true;
+			}
+		}
+		if (false !== strpos($value, '<!-- wp:mailpn/')) {
+			return true;
+		}
+		return (bool) preg_match('/(mailpn-(subscribe|preferences|notifications|call-to-action|form|popup)[\s"\x27]|data-mailpn-)/', $value);
+	}
+
+	/**
+	 * Enqueue the common assets at render time. Safety net for a
+	 * shortcode/block the enqueue-time check could not see (theme or
+	 * FSE template, another plugin's output): WordPress prints the
+	 * late styles/scripts in the footer, so the form still works.
+	 */
+	public static function mailpn_enqueue_front_assets_late()
+	{
+		if (is_admin() || null === self::$instance) {
+			return;
+		}
+		if (wp_style_is(self::$instance->plugin_name, 'enqueued') && wp_script_is(self::$instance->plugin_name, 'enqueued')) {
+			return;
+		}
+		self::$front_assets_needed = true;
+		self::$instance->mailpn_enqueue_styles(true);
+		self::$instance->mailpn_enqueue_scripts(true);
+	}
+
+	/** do_shortcode_tag filter: late-enqueue for our shortcodes. */
+	public static function mailpn_maybe_enqueue_on_shortcode($output, $tag)
+	{
+		if (!is_admin() && in_array($tag, self::mailpn_front_shortcode_tags(), true)) {
+			self::mailpn_enqueue_front_assets_late();
+		}
+		return $output;
+	}
+
+	/** render_block filter: late-enqueue for our blocks. */
+	public static function mailpn_maybe_enqueue_on_block($block_content, $block)
+	{
+		if (!is_admin() && isset($block['blockName']) && is_string($block['blockName']) && 0 === strpos($block['blockName'], 'mailpn/')) {
+			self::mailpn_enqueue_front_assets_late();
+		}
+		return $block_content;
+	}
+
 
 	/**
 	 * Register the stylesheets.
 	 *
 	 * @since    1.0.0
 	 */
-	public function mailpn_enqueue_styles()
+	public function mailpn_enqueue_styles($force = false)
 	{
+		// Front end: only when needed (see mailpn_front_assets_needed).
+		// $force === true is the late render-time enqueue; in wp-admin
+		// $force is the hook suffix and assets load only on MailPN
+		// screens (mailpn_is_own_admin_screen()).
+		if (true !== $force && ((is_admin() && !self::mailpn_is_own_admin_screen(is_string($force) ? $force : '')) || (!is_admin() && !self::mailpn_front_assets_needed()))) {
+			return;
+		}
 		if (!wp_style_is('wph-material-icons-outlined', 'enqueued')) {
 			wp_enqueue_style('wph-material-icons-outlined', MAILPN_URL . 'assets/css/material-icons-outlined.min.css', [], $this->version, 'all');
 		}
@@ -114,8 +413,11 @@ class MAILPN_Common
 	 *
 	 * @since    1.0.0
 	 */
-	public function mailpn_enqueue_scripts()
+	public function mailpn_enqueue_scripts($force = false)
 	{
+		if (true !== $force && ((is_admin() && !self::mailpn_is_own_admin_screen(is_string($force) ? $force : '')) || (!is_admin() && !self::mailpn_front_assets_needed()))) {
+			return;
+		}
 		if (!wp_script_is('jquery-ui-sortable', 'enqueued')) {
 			wp_enqueue_script('jquery-ui-sortable');
 		}
@@ -149,16 +451,32 @@ class MAILPN_Common
 			wp_enqueue_script($this->plugin_name . '-notifications', MAILPN_URL . 'assets/js/mailpn-notifications.js', ['jquery'], $this->version, false, ['in_footer' => true, 'strategy' => 'defer']);
 			wp_localize_script($this->plugin_name . '-notifications', 'mailpn_notifications_ajax', [
 				'ajax_url' => admin_url('admin-ajax.php'),
-				'nonce' => wp_create_nonce('mailpn_notification_nonce'),
+				'nonce' => is_user_logged_in() ? wp_create_nonce('mailpn_notification_nonce') : '',
 				'mark_read_text' => __('Mark as read', 'mailpn'),
 				'mark_unread_text' => __('Mark as unread', 'mailpn'),
 				'processing_text' => __('Processing...', 'mailpn'),
 			]);
 		}
 
+		// Nonces are split per surface (1.0.121): public forms, logged-in
+		// user actions (cart) and the private admin dispatcher. The admin
+		// nonce is only localized for users who may use the dispatcher, so
+		// anonymous visitors no longer receive it in the page HTML.
+		$mailpn_public_nonce = wp_create_nonce('mailpn-public-nonce');
+		$mailpn_user_nonce = is_user_logged_in() ? wp_create_nonce('mailpn-user-nonce') : '';
+		$mailpn_admin_nonce = (current_user_can('manage_options') || current_user_can('edit_mailpn_mail'))
+			? wp_create_nonce('mailpn-admin-nonce')
+			: '';
+
 		wp_localize_script($this->plugin_name, 'mailpn_ajax', [
 			'ajax_url' => admin_url('admin-ajax.php'),
-			'mailpn_ajax_nonce' => wp_create_nonce('mailpn-nonce'),
+			// Legacy field kept for existing JS: the strongest nonce this
+			// visitor is entitled to (admin > user > public).
+			'mailpn_ajax_nonce' => $mailpn_admin_nonce !== '' ? $mailpn_admin_nonce : ($mailpn_user_nonce !== '' ? $mailpn_user_nonce : $mailpn_public_nonce),
+			'mailpn_public_nonce' => $mailpn_public_nonce,
+			'mailpn_user_nonce' => $mailpn_user_nonce,
+			'mailpn_admin_nonce' => $mailpn_admin_nonce,
+			'nonce' => $mailpn_user_nonce,
 		]);
 
 		wp_localize_script($this->plugin_name, 'mailpn_path', [

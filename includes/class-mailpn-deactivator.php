@@ -48,6 +48,8 @@ class MAILPN_Deactivator {
       }
     }
 
+    wp_clear_scheduled_hook('mailpn_notification_queue_process');
+
     update_option('mailpn_options_changed', true);
 	}
 }

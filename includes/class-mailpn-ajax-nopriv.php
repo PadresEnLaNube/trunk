@@ -28,7 +28,17 @@ class MAILPN_Ajax_Nopriv {
         exit;
       }
 
-      if (!wp_verify_nonce(sanitize_text_field(wp_unslash($_POST['mailpn_ajax_nopriv_nonce'])), 'mailpn-nonce')) {
+      $mailpn_nopriv_nonce = sanitize_text_field(wp_unslash($_POST['mailpn_ajax_nopriv_nonce']));
+      $mailpn_nopriv_valid = wp_verify_nonce($mailpn_nopriv_nonce, 'mailpn-public-nonce')
+        || wp_verify_nonce($mailpn_nopriv_nonce, 'mailpn-user-nonce')
+        || wp_verify_nonce($mailpn_nopriv_nonce, 'mailpn-admin-nonce');
+      if (!$mailpn_nopriv_valid && wp_verify_nonce($mailpn_nopriv_nonce, 'mailpn-nonce')) {
+        // Transition release: legacy shared nonce, public dispatcher only.
+        // Remove this branch in the next release.
+        if (defined('WP_DEBUG') && WP_DEBUG) { error_log('MAILPN: legacy mailpn-nonce used on public AJAX dispatcher'); } // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log -- Debug-only logging behind WP_DEBUG.
+        $mailpn_nopriv_valid = true;
+      }
+      if (!$mailpn_nopriv_valid) {
         echo wp_json_encode([
           'error_key' => 'mailpn_ajax_nopriv_nonce_error_invalid',
           'error_content' => esc_html(__('Security check failed: Invalid nonce.', 'mailpn')),
@@ -37,26 +47,38 @@ class MAILPN_Ajax_Nopriv {
         exit;
       }
 
-  		$mailpn_ajax_nopriv_type = MAILPN_Forms::mailpn_sanitizer(wp_unslash($_POST['mailpn_ajax_nopriv_type']));
-      $mailpn_ajax_keys = !empty($_POST['mailpn_ajax_keys']) ? wp_unslash($_POST['mailpn_ajax_keys']) : [];
+  		$mailpn_ajax_nopriv_type = is_string($_POST['mailpn_ajax_nopriv_type']) ? sanitize_key(wp_unslash($_POST['mailpn_ajax_nopriv_type'])) : '';
+      $mailpn_ajax_keys = !empty($_POST['mailpn_ajax_keys']) && is_array($_POST['mailpn_ajax_keys']) ? wp_unslash($_POST['mailpn_ajax_keys']) : []; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Each key descriptor is validated and every value is sanitized below.
       $mailpn_key_value = [];
 
       $mailpn_form_data = array();
 
       if (!empty($mailpn_ajax_keys)) {
         foreach ($mailpn_ajax_keys as $mailpn_key) {
+          // Validate the client-supplied key descriptor before using it.
+          if (!is_array($mailpn_key) || empty($mailpn_key['id']) || !is_string($mailpn_key['id'])) {
+            continue;
+          }
+          $mailpn_key['node'] = isset($mailpn_key['node']) && is_string($mailpn_key['node']) ? sanitize_key($mailpn_key['node']) : '';
+          $mailpn_key['type'] = isset($mailpn_key['type']) && is_string($mailpn_key['type']) ? sanitize_key($mailpn_key['type']) : '';
+          // Never collect a user password into the generic values map: it
+          // must not be stored as meta/option, passed to hooks, logged or
+          // returned. It is read separately, only for user creation.
+          if (in_array(strtolower(str_replace('[]', '', $mailpn_key['id'])), ['user_password', 'user_pass', 'password', 'pass', 'pwd'], true)) {
+            continue;
+          }
           if (strpos($mailpn_key['id'], '[]') !== false) {
             $mailpn_clear_key = str_replace('[]', '', $mailpn_key['id']);
             $mailpn_form_data[$mailpn_clear_key] = $mailpn_key_value[$mailpn_clear_key] = [];
 
-            if (!empty($_POST[$mailpn_clear_key])) {
-              foreach (wp_unslash($_POST[$mailpn_clear_key]) as $multi_key => $multi_value) {
-                $final_value = !empty($_POST[$mailpn_clear_key][$multi_key]) ? MAILPN_Forms::mailpn_sanitizer(wp_unslash($_POST[$mailpn_clear_key][$multi_key]), $mailpn_key['node'], $mailpn_key['type']) : '';
+            if (!empty($_POST[$mailpn_clear_key]) && is_array($_POST[$mailpn_clear_key])) {
+              foreach (wp_unslash($_POST[$mailpn_clear_key]) as $multi_key => $multi_value) { // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Sanitized per value on the next line.
+                $final_value = MAILPN_Forms::mailpn_sanitizer($multi_value, $mailpn_key['node'], $mailpn_key['type']);
                 $mailpn_form_data[$mailpn_clear_key][$multi_key] = $mailpn_key_value[$mailpn_clear_key][$multi_key] = $final_value;
               }
             }else{
               $mailpn_form_data[$mailpn_clear_key] = '';
-              $mailpn_key_value[$mailpn_clear_key][$multi_key] = '';
+              $mailpn_key_value[$mailpn_clear_key] = '';
             }
           }else{
             $mailpn_key_id = !empty($_POST[$mailpn_key['id']]) ? MAILPN_Forms::mailpn_sanitizer(wp_unslash($_POST[$mailpn_key['id']]), $mailpn_key['node'], $mailpn_key['type']) : '';
@@ -67,27 +89,21 @@ class MAILPN_Ajax_Nopriv {
 
       switch ($mailpn_ajax_nopriv_type) {
         case 'mailpn_form_save':
-          $mailpn_form_type = !empty($_POST['mailpn_form_type']) ? MAILPN_Forms::mailpn_sanitizer(wp_unslash($_POST['mailpn_form_type'])) : '';
+          $mailpn_form_type = !empty($_POST['mailpn_form_type']) && is_string($_POST['mailpn_form_type']) ? sanitize_key(wp_unslash($_POST['mailpn_form_type'])) : '';
 
           if (!empty($mailpn_key_value) && !empty($mailpn_form_type)) {
-            $mailpn_form_id = !empty($_POST['mailpn_form_id']) ? MAILPN_Forms::mailpn_sanitizer(wp_unslash($_POST['mailpn_form_id'])) : 0;
-            $mailpn_form_subtype = !empty($_POST['mailpn_form_subtype']) ? MAILPN_Forms::mailpn_sanitizer(wp_unslash($_POST['mailpn_form_subtype'])) : '';
-            $user_id = !empty($_POST['mailpn_form_user_id']) ? MAILPN_Forms::mailpn_sanitizer(wp_unslash($_POST['mailpn_form_user_id'])) : 0;
-            $post_id = !empty($_POST['mailpn_form_post_id']) ? MAILPN_Forms::mailpn_sanitizer(wp_unslash($_POST['mailpn_form_post_id'])) : 0;
-            $post_type = !empty($_POST['mailpn_form_post_type']) ? MAILPN_Forms::mailpn_sanitizer(wp_unslash($_POST['mailpn_form_post_type'])) : '';
+            $mailpn_form_id = !empty($_POST['mailpn_form_id']) && is_string($_POST['mailpn_form_id']) ? sanitize_text_field(wp_unslash($_POST['mailpn_form_id'])) : '';
+            $mailpn_form_subtype = !empty($_POST['mailpn_form_subtype']) && is_string($_POST['mailpn_form_subtype']) ? sanitize_key(wp_unslash($_POST['mailpn_form_subtype'])) : '';
+            $user_id = !empty($_POST['mailpn_form_user_id']) ? absint(wp_unslash($_POST['mailpn_form_user_id'])) : 0;
+            $post_id = !empty($_POST['mailpn_form_post_id']) ? absint(wp_unslash($_POST['mailpn_form_post_id'])) : 0;
+            $post_type = !empty($_POST['mailpn_form_post_type']) && is_string($_POST['mailpn_form_post_type']) ? sanitize_key(wp_unslash($_POST['mailpn_form_post_type'])) : '';
 
             if (($mailpn_form_type == 'user' && empty($user_id) && !in_array($mailpn_form_subtype, ['user_alt_new'])) || ($mailpn_form_type == 'post' && (empty($post_id) && !(!empty($mailpn_form_subtype) && in_array($mailpn_form_subtype, ['post_new', 'post_edit'])))) || ($mailpn_form_type == 'option' && !is_user_logged_in())) {
-              session_start();
-
-              $_SESSION['mailpn_form'] = [];
-              $_SESSION['mailpn_form'][$mailpn_form_id] = [];
-              $_SESSION['mailpn_form'][$mailpn_form_id]['form_type'] = $mailpn_form_type;
-              $_SESSION['mailpn_form'][$mailpn_form_id]['values'] = $mailpn_key_value;
-
-              if (!empty($post_id)) {
-                $_SESSION['mailpn_form'][$mailpn_form_id]['post_id'] = $post_id;
-              }
-
+              // No PHP session is started here (Site Health / Plugin
+              // Check): nothing in the plugin ever read the stored form
+              // values back, and starting a session on a public AJAX
+              // endpoint breaks page caching. The client already handles
+              // this error by prompting the visitor to log in.
               echo wp_json_encode(['error_key' => 'mailpn_form_save_error_unlogged', ]);exit;
             }else{
               switch ($mailpn_form_type) {
@@ -95,11 +111,15 @@ class MAILPN_Ajax_Nopriv {
                   if (!in_array($mailpn_form_subtype, ['user_alt_new'])) {
                     if (empty($user_id)) {
                       if (MAILPN_Functions_User::is_user_admin(get_current_user_id())) {
-                        $user_login = !empty($_POST['user_login']) ? MAILPN_Forms::mailpn_sanitizer(wp_unslash($_POST['user_login'])) : 0;
-                        $user_password = !empty($_POST['user_password']) ? MAILPN_Forms::mailpn_sanitizer(wp_unslash($_POST['user_password'])) : 0;
-                        $user_email = !empty($_POST['user_email']) ? MAILPN_Forms::mailpn_sanitizer(wp_unslash($_POST['user_email'])) : 0;
+                        $user_login = !empty($_POST['user_login']) && is_string($_POST['user_login']) ? sanitize_user(wp_unslash($_POST['user_login']), true) : '';
+                        // Password: unslash only. Sanitizing would alter it;
+                        // it is passed straight to user creation and is
+                        // never stored, logged or returned.
+                        $user_password = !empty($_POST['user_password']) && is_string($_POST['user_password']) ? wp_unslash($_POST['user_password']) : ''; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Passwords must not be sanitized.
+                        $user_email = !empty($_POST['user_email']) && is_string($_POST['user_email']) ? sanitize_email(wp_unslash($_POST['user_email'])) : '';
 
                         $user_id = MAILPN_Functions_User::insert_user($user_login, $user_password, $user_email);
+                        $user_password = '';
                       }
                     }
 
@@ -142,8 +162,8 @@ class MAILPN_Ajax_Nopriv {
                     if (empty($post_id)) {
                       if (MAILPN_Functions_User::is_user_admin(get_current_user_id())) {
                         $post_functions = new MAILPN_Functions_Post();
-                        $title = !empty($_POST[$post_type . '_title']) ? MAILPN_Forms::mailpn_sanitizer(wp_unslash($_POST[$post_type . '_title'])) : '';
-                        $description = !empty($_POST[$post_type . '_description']) ? MAILPN_Forms::mailpn_sanitizer(wp_unslash($_POST[$post_type . '_description'])) : '';
+                        $title = !empty($_POST[$post_type . '_title']) && is_string($_POST[$post_type . '_title']) ? sanitize_text_field(wp_unslash($_POST[$post_type . '_title'])) : '';
+                        $description = !empty($_POST[$post_type . '_description']) && is_string($_POST[$post_type . '_description']) ? wp_kses_post(wp_unslash($_POST[$post_type . '_description'])) : '';
                         
                         $post_id = $post_functions->mailpn_mailpn_insert_post($title, $description, '', sanitize_title($title), $post_type, 'publish', get_current_user_id());
                       }
@@ -162,6 +182,10 @@ class MAILPN_Ajax_Nopriv {
                       }
 
                       foreach ($mailpn_key_value as $mailpn_key => $mailpn_value) {
+                        if (in_array(strtolower((string) $mailpn_key), ['user_password', 'user_pass', 'password', 'pass', 'pwd'], true)) {
+                          continue;
+                        }
+
                         if ($mailpn_key == $post_type . '_title') {
                           wp_update_post([
                             'ID' => $post_id,

@@ -9,7 +9,7 @@ if (get_option('mailpn_options_remove') !== 'on') {
 }
 
 // Remove custom post types and their meta
-$post_types = array('mailpn_mail', 'mailpn_rec');
+$post_types = array('mailpn_mail', 'mailpn_rec', 'mailpn_segment', 'mailpn_list');
 foreach ($post_types as $post_type) {
 	$posts = get_posts(array(
 		'post_type'   => $post_type,
@@ -43,6 +43,8 @@ foreach ($roles->role_objects as $role) {
 wp_clear_scheduled_hook('mailpn_cron_daily');
 wp_clear_scheduled_hook('mailpn_cron_ten_minutes');
 wp_clear_scheduled_hook('mailpn_cron_weekly');
+wp_clear_scheduled_hook('mailpn_ab_evaluate');
+wp_clear_scheduled_hook('mailpn_notification_queue_process');
 
 // Remove log files
 $upload_dir = wp_upload_dir();
@@ -66,6 +68,8 @@ foreach ($old_logs as $log) {
 
 // Drop custom tables
 $wpdb->query("DROP TABLE IF EXISTS {$wpdb->prefix}mailpn_click_tracking");
+$wpdb->query("DROP TABLE IF EXISTS {$wpdb->prefix}mailpn_suppression");
+$wpdb->query("DROP TABLE IF EXISTS {$wpdb->prefix}mailpn_notification_queue");
 
 // Flush rewrite rules
 flush_rewrite_rules();

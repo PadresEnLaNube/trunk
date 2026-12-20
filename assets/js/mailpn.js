@@ -431,7 +431,7 @@
 				type: 'POST',
 				data: {
 					action: 'mailpn_update_cart_timestamp',
-					nonce: mailpn_ajax.nonce
+					nonce: mailpn_ajax.mailpn_user_nonce || mailpn_ajax.nonce || mailpn_ajax.mailpn_ajax_nonce
 				},
 				success: function(response) {
 					// Cart timestamp updated

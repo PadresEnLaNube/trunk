@@ -1,108 +1,279 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Filkers WooCommerce Marketing\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-07-31 14:21+0000\n"
-"PO-Revision-Date: 2025-10-31 09:47+0000\n"
-"Last-Translator: \n"
-"Language-Team: Portuguese (Portugal)\n"
+"POT-Creation-Date: 2024-07-31 14:12+0000\n"
+"PO-Revision-Date: 2026-12-19 19:01+0100\n"
+"Last-Translator: Padres en la Nube (machine-assisted, informal address)\n"
+"Language-Team: Português\n"
 "Language: pt_PT\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Loco https://localise.biz/\n"
-"X-Loco-Version: 2.8.0; wp-6.8.2; php-8.3.13\n"
-"X-Domain: filkers"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Domain: filkers\n"
+"X-Generator: PN i18n (machine-assisted from es_ES)\n"
 
-#: includes/class-mailpn-post-type-rec.php:553
+#: includes/class-mailpn-ajax.php:1331
+msgid "\""
+msgstr "\""
+
+#: includes/class-mailpn-post-type-rec.php:584
 msgid "%d click"
 msgid_plural "%d clicks"
 msgstr[0] "%d clique"
-msgstr[1] "%d cliques"
+msgstr[1] "Cliques %d"
 
-#: includes/class-mailpn-notifications-manager.php:560
+#: includes/class-mailpn-post-type-mail.php:658
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "Dia %d"
+msgstr[1] "Dias %d"
+
+#: includes/class-mailpn-notifications-manager.php:496
 msgid "%d day ago"
 msgid_plural "%d days ago"
 msgstr[0] "%d dias atrás"
 msgstr[1] "%d dias atrás"
 
-#: includes/class-mailpn-notifications-manager.php:557
+#: includes/class-mailpn-mailing.php:1676
+#: includes/class-mailpn-post-type-mail.php:996
+#: includes/class-mailpn-post-type-mail.php:1159
+#: includes/class-mailpn-post-type-mail.php:1254
+msgid "%d days"
+msgstr "Dias %d"
+
+#: includes/class-mailpn-post-type-mail.php:1111
+msgid "%d emails pending in queue"
+msgstr "%d e-mails pendentes na fila"
+
+#: includes/class-mailpn-mailing.php:1323
+#| msgid "Some errors occurred during sending."
+msgid "%d error occurred during sending."
+msgid_plural "%d errors occurred during sending."
+msgstr[0] "Ocorreu um erro %d durante o envio."
+msgstr[1] "Erros %d ocorreram durante o envio."
+
+#: includes/class-mailpn-post-type-mail.php:657
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "Hora %d"
+msgstr[1] "Horas %d"
+
+#: includes/class-mailpn-notifications-manager.php:493
 msgid "%d hour ago"
 msgid_plural "%d hours ago"
-msgstr[0] "%d hora atrás"
+msgstr[0] "%d horas atrás"
 msgstr[1] "%d horas atrás"
 
-#: includes/class-mailpn-notifications-manager.php:554
+#: includes/class-mailpn-mailing.php:1674
+#: includes/class-mailpn-post-type-mail.php:994
+#: includes/class-mailpn-post-type-mail.php:1157
+#: includes/class-mailpn-post-type-mail.php:1252
+msgid "%d hours"
+msgstr "Horas %d"
+
+#: includes/class-mailpn-mailing.php:1672
+#: includes/class-mailpn-post-type-mail.php:992
+#: includes/class-mailpn-post-type-mail.php:1155
+#: includes/class-mailpn-post-type-mail.php:1250
+msgid "%d min"
+msgstr "%d min"
+
+#: includes/class-mailpn-notifications-manager.php:490
 msgid "%d minute ago"
 msgid_plural "%d minutes ago"
 msgstr[0] "%d minutos atrás"
 msgstr[1] "%d minutos atrás"
 
-#: includes/class-mailpn-notifications-manager.php:281
-#: includes/class-mailpn-notifications-manager.php:712
-#: includes/class-mailpn-notifications-manager.php:715
-msgid "%d unread notification"
-msgid_plural "%d unread notifications"
-msgstr[0] "%d notificação não lida"
-msgstr[1] "%d notificações não lidas"
+#: includes/class-mailpn-post-type-mail.php:660
+msgid "%d month"
+msgid_plural "%d months"
+msgstr[0] "Mês %d"
+msgstr[1] "Meses %d"
 
-#: includes/class-mailpn-notifications-manager.php:530
+#: includes/class-mailpn-post-type-mail.php:767
+#: includes/class-mailpn-post-type-mail.php:812
+msgid "%d recipients"
+msgstr "Destinatários %d"
+
+#: includes/class-mailpn-post-type-mail.php:694
+msgid "%d sent"
+msgstr "%d enviado"
+
+#: includes/class-mailpn-post-type-mail.php:639
+msgid "%d user"
+msgid_plural "%d users"
+msgstr[0] "Usuário %d"
+msgstr[1] "Usuários %d"
+
+#: includes/class-mailpn-ajax.php:687
+#, php-format
+msgid "%d user(s) have been assigned the %s role."
+msgstr "Os usuários %d foram atribuídos à função %s."
+
+#: includes/class-mailpn-ajax.php:689
+#, php-format
+msgid "%d user(s) have been removed from the %s role."
+msgstr "Os usuários %d da função %s foram removidos."
+
+#: includes/class-mailpn-post-type-mail.php:659
+msgid "%d week"
+msgid_plural "%d weeks"
+msgstr[0] "Semana %d"
+msgstr[1] "Semanas %d"
+
+#: includes/class-mailpn-mailing.php:1410
+#, php-format
+msgid "%s hour"
+msgid_plural "%s hours"
+msgstr[0] "Hora %s"
+msgstr[1] "Horas %s"
+
+#: includes/class-mailpn-mailing.php:1412
+#: includes/class-mailpn-mailing.php:1415
+#, php-format
+msgid "%s minute"
+msgid_plural "%s minutes"
+msgstr[0] "Minuto %s"
+msgstr[1] "Minutos %s"
+
+#. %s: Post type name
+#: includes/class-mailpn-settings.php:915
+#, php-format
+msgid "%s slug"
+msgstr "Lesma %s"
+
+#: includes/class-mailpn-ajax.php:2490
+msgid "(dynamic)"
+msgstr "(dinâmico)"
+
+#: includes/class-mailpn-ajax.php:2440 includes/class-mailpn-ajax.php:2487
+msgid "(from mail template)"
+msgstr "(do modelo de e-mail)"
+
+#: includes/class-mailpn-mailing.php:1700
+#: includes/class-mailpn-mailing.php:1750
+#: includes/class-mailpn-post-type-mail.php:1044
+#: includes/class-mailpn-post-type-mail.php:1199
+#: includes/class-mailpn-post-type-mail.php:1278
+#: includes/class-mailpn-post-type-mail.php:1326
+msgid "... and %d more"
+msgstr "...e %d mais"
+
+#: includes/class-mailpn-dashboard.php:31
+msgid "1 year"
+msgstr "1 ano"
+
+#: includes/class-mailpn-dashboard.php:28
+msgid "24 h"
+msgstr "24 horas"
+
+#: includes/class-mailpn-dashboard.php:30
+msgid "30 days"
+msgstr "30 dias"
+
+#: includes/class-mailpn-dashboard.php:29
+msgid "7 days"
+msgstr "7 dias"
+
+#: includes/class-mailpn-mailing.php:2069
+#, php-format
+msgid "[%s] Email sending stopped due to consecutive errors"
+msgstr "[%s] O envio de e-mail foi interrompido devido a erros consecutivos."
+
+#: includes/class-mailpn-notifications-manager.php:466
 msgid "Abandoned Cart"
-msgstr "Carrinho abandonado"
+msgstr "carro abandonado"
 
 #: includes/class-mailpn-data.php:87
 msgid "Abandoned cart email"
-msgstr "E-mail de carrinho abandonado"
+msgstr "Email de carrinho abandonado"
+
+#: includes/class-mailpn-common.php:217
+msgid "Accept and resend"
+msgstr "Aceitar e reenviar"
 
 #: includes/class-mailpn-data.php:79
 msgid "Account verification code"
 msgstr "Código de verificação da conta"
 
-#: includes/class-mailpn-settings.php:795
-#: includes/class-mailpn-settings.php:1902
+#: includes/class-mailpn-ajax.php:2553 includes/class-mailpn-forms.php:645
+msgid "Action"
+msgstr "Ação"
+
+#: includes/class-mailpn-dashboard.php:397
 msgid "Actions"
-msgstr "Ações"
+msgstr "Comportamento"
 
-#: includes/class-mailpn-settings.php:732
-msgid "Activate Cron Jobs"
-msgstr "Ativar tarefas Cron"
+#: includes/class-mailpn-settings.php:1266
+#: includes/class-mailpn-settings.php:1307
+#| msgid "ACTIVE"
+msgid "Activate"
+msgstr "Ativar"
 
-#: includes/class-mailpn-settings.php:1980
-msgid "ACTIVE"
-msgstr "ATIVO"
+#: includes/class-mailpn-settings.php:1303
+msgid "Activating..."
+msgstr "Ativando..."
 
-#: includes/class-mailpn-settings.php:716
+#: includes/class-mailpn-common.php:225
+#: includes/class-mailpn-settings.php:1264
+#: includes/class-mailpn-settings.php:1306
+#: includes/class-mailpn-post-type-mail.php:748
+#: includes/class-mailpn-post-type-mail.php:797
+#: includes/class-mailpn-post-type-mail.php:830
 msgid "Active"
 msgstr "Ativo"
 
-#: includes/class-mailpn-forms.php:330
+#: includes/class-mailpn-mailing.php:1612
+msgid "Active — triggered automatically by events."
+msgstr "Ativo: Ativado automaticamente por eventos."
+
+#: includes/class-mailpn-ajax.php:1276
+msgid ""
+"Add a TXT record to your DNS: \"v=spf1 mx a ~all\" or contact your hosting "
+"provider to configure SPF."
+msgstr ""
+"Adicione um registro TXT ao seu DNS: \"v=spf1 mx a ~all\" ou entre em "
+"contato com seu provedor de hospedagem para configurar o SPF."
+
+#: includes/class-mailpn-forms.php:346
 msgid "Add audio"
 msgstr "Adicionar áudio"
 
-#: includes/class-mailpn-forms.php:330
+#: includes/class-mailpn-forms.php:346
 msgid "Add audios"
 msgstr "Adicionar áudios"
 
-#: includes/class-mailpn-forms.php:421
-msgid "Add element"
-msgstr "Adicionar elemento"
+#: includes/class-mailpn-settings.php:1024
+msgid "Add custom CSS rules for the plugin front-end elements."
+msgstr ""
+"Adicione regras CSS personalizadas para os elementos da interface do plugin."
 
-#: includes/class-mailpn-forms.php:351
+#: includes/class-mailpn-forms.php:437
+msgid "Add element"
+msgstr "Adicionar item"
+
+#: includes/class-mailpn-forms.php:367
 msgid "Add file"
 msgstr "Adicionar arquivo"
 
-#: includes/class-mailpn-forms.php:351
+#: includes/class-mailpn-forms.php:367
 msgid "Add files"
 msgstr "Adicionar arquivos"
 
-#: includes/class-mailpn-forms.php:288
+#: includes/class-mailpn-forms.php:304
 msgid "Add image"
 msgstr "Adicionar imagem"
 
-#: includes/class-mailpn-forms.php:288
+#: includes/class-mailpn-forms.php:304
 msgid "Add images"
 msgstr "Adicionar imagens"
+
+#: includes/class-mailpn-tutorial.php:128
+msgid "Add legal information and company details"
+msgstr "Adicione informações legais e detalhes da empresa."
 
 #: includes/class-mailpn-taxonomies-mail.php:30
 #| msgid "Add New Recipe category"
@@ -118,30 +289,41 @@ msgstr "Adicionar novo registro de e-mail"
 msgid "Add New Mail Record category"
 msgstr "Adicionar nova categoria de registro de e-mail"
 
-#: includes/class-mailpn-post-type-mail.php:335
-#: includes/class-mailpn-post-type-mail.php:336
+#: includes/class-mailpn-post-type-mail.php:376
+#: includes/class-mailpn-post-type-mail.php:377
 msgid "Add new Mail template"
 msgstr "Adicionar novo modelo de e-mail"
 
-#: includes/class-mailpn-forms.php:309
+#: includes/class-mailpn-forms.php:325
 msgid "Add video"
 msgstr "Adicionar vídeo"
 
-#: includes/class-mailpn-forms.php:309
+#: includes/class-mailpn-forms.php:325
 msgid "Add videos"
 msgstr "Adicionar vídeos"
 
-#: includes/class-mailpn-settings.php:711
-msgid "ago"
-msgstr "atrás"
+#: includes/class-mailpn-common.php:286
+msgid "Advanced Header Analysis"
+msgstr "Análise avançada de cabeçalho"
 
-#: includes/class-mailpn-ajax.php:310
+#: includes/class-mailpn-settings.php:826
+msgid "Advanced Header Analysis (Optional)"
+msgstr "Análise avançada de cabeçalho (opcional)"
+
+#: includes/class-mailpn-ajax.php:2170
 msgid "AJAX type not specified"
 msgstr "Tipo AJAX não especificado"
 
-#: includes/class-mailpn-notifications.php:35
+#: includes/class-mailpn-tutorial.php:158
+msgid ""
+"All design changes are reflected instantly in both desktop and mobile views."
+msgstr ""
+"Todas as alterações de design são refletidas instantaneamente nas versões "
+"desktop e móvel."
+
+#: includes/class-mailpn-notifications.php:34
 msgid "All done! You have been unsubscribed."
-msgstr "Pronto! Sua inscrição foi cancelada."
+msgstr "Preparar! Você recebeu alta."
 
 #: includes/class-mailpn-taxonomies-mail.php:25
 #| msgid "All Recipe categories"
@@ -150,171 +332,583 @@ msgstr "Todas as categorias de e-mail"
 
 #: includes/class-mailpn-taxonomies-rec.php:25
 msgid "All Mail Record categories"
-msgstr "Todas as categorias de registros de e-mail"
+msgstr "Todas as categorias de registro de e-mail"
 
 #: includes/class-mailpn-post-type-rec.php:173
 msgid "All Mail records"
-msgstr "Todos os registros de e-mail"
+msgstr "Todos os registros de correio"
 
-#: includes/class-mailpn-post-type-mail.php:333
+#: includes/class-mailpn-post-type-mail.php:374
 msgid "All Mail templates"
 msgstr "Todos os modelos de e-mail"
 
-#: includes/class-mailpn-post-type-rec.php:651
+#: includes/class-mailpn-post-type-rec.php:682
 msgid "All mail templates"
 msgstr "Todos os modelos de e-mail"
 
-#: includes/class-mailpn-post-type-rec.php:623
+#: includes/class-mailpn-post-type-rec.php:654
 msgid "All mail types"
 msgstr "Todos os tipos de correio"
 
-#: includes/class-mailpn-mailing.php:490
+#: includes/class-mailpn-mailing.php:861
 msgid "All rights reserved"
 msgstr "Todos os direitos reservados"
 
-#: includes/class-mailpn-post-type-rec.php:704
+#: includes/class-mailpn-dashboard.php:32
+#: includes/class-mailpn-dashboard.php:42
+msgid "All time"
+msgstr "Todo o tempo"
+
+#: includes/class-mailpn-post-type-rec.php:735
+#: includes/class-mailpn-post-type-mail.php:642
+#: includes/class-mailpn-post-type-mail.php:644
 msgid "All users"
 msgstr "Todos os usuários"
 
-#: includes/class-mailpn-mailing.php:787
+#: includes/class-mailpn-dashboard.php:63
+msgid "All-time trend"
+msgstr "Tendência histórica"
+
+#: includes/class-mailpn-settings.php:554
+msgid ""
+"Allow specific email addresses to receive emails even if their domain is "
+"excluded."
+msgstr ""
+"Permita que determinados endereços de e-mail recebam e-mails mesmo que seu "
+"domínio esteja excluído."
+
+#: includes/class-mailpn-mailing.php:1585
 msgid ""
 "Also there are new contents to be published in the future and sent by email."
 msgstr ""
-"Também há novos conteúdos a serem publicados no futuro e enviados por e-mail."
+"Há também novos conteúdos que serão publicados futuramente e enviados por "
+"e-mail."
 
-#: includes/class-mailpn-common.php:144
+#: includes/class-mailpn-settings.php:983
+msgid "Alternative background color"
+msgstr "Cor de fundo alternativa"
+
+#: includes/class-mailpn-settings.php:993
+msgid "Alternative border color"
+msgstr "Cor alternativa da borda"
+
+#: includes/class-mailpn-settings.php:973
+msgid "Alternative color"
+msgstr "Cor alternativa"
+
+#: includes/class-mailpn-common.php:195
 msgid "An error has occurred. Please try again in a few minutes."
-msgstr "Ocorreu um erro. Por favor, tente novamente em alguns minutos."
+msgstr "Ocorreu um erro. Tente novamente em alguns minutos."
 
 #: includes/class-mailpn-ajax.php:80
 #| msgid "An error occurred while checking the BaseCPT."
 msgid "An error occurred while checking the Mail."
 msgstr "Ocorreu um erro ao verificar o e-mail."
 
-#: includes/class-mailpn-ajax.php:93
-msgid "An error occurred while resending the errors."
-msgstr "Ocorreu um erro ao reenviar os erros."
+#: includes/class-mailpn-ajax.php:202
+msgid "An error occurred while getting the errors list."
+msgstr "Ocorreu um erro ao obter a lista de erros."
 
-#: includes/class-mailpn-mailing.php:784
+#: includes/class-mailpn-ajax.php:214
+msgid "An error occurred while resending the errors."
+msgstr "Ocorreu um erro ao reenviar erros."
+
+#: includes/class-mailpn-ajax.php:226
+msgid "An error occurred while resending the mail."
+msgstr "Ocorreu um erro ao encaminhar o e-mail."
+
+#: includes/class-mailpn-common.php:288 includes/class-mailpn-forms.php:549
+msgid "Analyze Headers"
+msgstr "Analisar cabeçalhos"
+
+#: includes/class-mailpn-settings.php:804
+msgid ""
+"Analyze your email configuration to ensure maximum deliverability and avoid "
+"spam filters. This tool checks DNS records (SPF, DKIM, DMARC), blacklists, "
+"and email content."
+msgstr ""
+"Analise suas configurações de e-mail para garantir a máxima capacidade de "
+"entrega e evitar filtros de spam. Esta ferramenta verifica registros DNS "
+"(SPF, DKIM, DMARC), listas negras e conteúdo de e-mail."
+
+#: includes/class-mailpn-common.php:272 includes/class-mailpn-forms.php:513
+msgid "Analyzing email configuration..."
+msgstr "Analisando a configuração do e-mail..."
+
+#: includes/class-mailpn-ajax.php:335
+msgid "and spacing to match your brand."
+msgstr "e espaçamento adequado à sua marca."
+
+#: includes/class-mailpn-mailing.php:1582
 msgid "Any content you publish in the post type selected will be sent."
 msgstr ""
-"Qualquer conteúdo que você publicar no tipo de postagem selecionado será "
+"Qualquer conteúdo que você postar no tipo de postagem selecionado será "
 "enviado."
 
-#: includes/class-mailpn-settings.php:1865
-msgid "Are you sure you want to clear the entire email queue?"
-msgstr "Tem certeza de que deseja limpar toda a fila de e-mails?"
+#: includes/class-mailpn-common.php:301
+msgid "Are you sure you want to clear the error log?"
+msgstr "Tem certeza de que deseja excluir o log de erros?"
 
-#: includes/class-mailpn-settings.php:1952
+#: includes/class-mailpn-settings.php:1308
 msgid ""
-"Are you sure you want to remove all emails for this template from the queue?"
+"Are you sure you want to hide the banner image? You can re-enable it in "
+"System settings."
 msgstr ""
-"Tem certeza de que deseja remover todos os e-mails deste modelo da fila?"
+"Tem certeza de que deseja ocultar a imagem do banner? Você pode ativá-lo "
+"novamente nas configurações do sistema."
 
-#: includes/class-mailpn-settings.php:839
-msgid "Are you sure you want to remove this scheduled email?"
-msgstr "Tem certeza de que deseja remover este e-mail agendado?"
+#: includes/class-mailpn-common.php:243
+msgid "Are you sure you want to remove this email from the queue?"
+msgstr "Tem certeza de que deseja remover este e-mail da fila?"
 
-#: includes/class-mailpn-settings.php:834
-msgid "Are you sure you want to send this email now?"
-msgstr "Tem certeza de que deseja enviar este e-mail agora?"
+#: includes/class-mailpn-common.php:238
+msgid ""
+"Are you sure you want to resume the queue? Make sure you have fixed the "
+"issue that caused the errors."
+msgstr ""
+"Tem certeza de que deseja retomar a fila? Certifique-se de ter corrigido o "
+"problema que causou os erros."
 
-#: includes/class-mailpn-forms.php:223
+#: includes/class-mailpn-forms.php:479
+#, php-format
+msgid "Assign %s Role"
+msgstr "Atribuir função a %s"
+
+#: includes/class-mailpn-forms.php:239
 msgid "Atleast 8 Character"
 msgstr "Pelo menos 8 caracteres"
 
-#: includes/class-mailpn-dashboard.php:192
-msgid "Awaiting delivery"
-msgstr "Aguardando entrega"
+#: includes/class-mailpn-settings.php:635
+msgid "Auto-delete old mail records"
+msgstr "Exclua automaticamente registros de e-mail antigos."
 
-#: includes/class-mailpn-settings.php:736
-msgid "Clear Debug Log"
-msgstr "Limpar log de depuração"
+#: includes/class-mailpn-settings.php:811
+msgid ""
+"Automatically checks your email configuration including DNS records (SPF, "
+"DKIM, DMARC, MX), SMTP settings, and sender configuration. Provides a "
+"deliverability score (0-100) and specific recommendations for improving "
+"email delivery and avoiding spam filters."
+msgstr ""
+"Verifique automaticamente suas configurações de e-mail, incluindo registros "
+"DNS (SPF, DKIM, DMARC, MX), configurações de SMTP e configurações de "
+"remetente. Fornece uma pontuação de capacidade de entrega (0 a 100) e "
+"recomendações específicas para melhorar a capacidade de entrega de e-mails e"
+" evitar filtros de spam."
 
-#: includes/class-mailpn-settings.php:1865
-msgid "Clear Queue"
-msgstr "Limpar fila"
+#: includes/class-mailpn-settings.php:636
+msgid ""
+"Automatically delete mail records older than the specified number of days to"
+" save database space."
+msgstr ""
+"Exclua automaticamente registros de e-mail anteriores ao número de dias "
+"especificado para economizar espaço no banco de dados."
 
-#: includes/class-mailpn-post-type-rec.php:562
+#: includes/class-mailpn-settings.php:497
+msgid ""
+"Automatically wrap all WooCommerce emails (order confirmations, shipping "
+"notifications, etc.) with the MailPN email template. Requires WooCommerce "
+"plugin to be active. Adds header/footer, applies custom styling, and logs "
+"all sends."
+msgstr ""
+"Envolva automaticamente todos os e-mails WooCommerce (confirmações de "
+"pedidos, notificações de envio, etc.) com o modelo de e-mail MailPN. Requer "
+"que o plugin WooCommerce esteja ativo. Adicione cabeçalho e rodapé, aplique "
+"estilos personalizados e registre todos os envios."
+
+#: includes/class-mailpn-settings.php:487
+msgid ""
+"Automatically wrap all WordPress core emails (password change, email change,"
+" admin notifications, etc.) with the MailPN email template. Adds "
+"header/footer, makes links clickable, removes [Site Name] from subjects, and"
+" logs all sends."
+msgstr ""
+"Envolva automaticamente todos os principais e-mails do WordPress (alteração "
+"de senha, alteração de e-mail, notificações de administrador, etc.) com o "
+"modelo de e-mail MailPN. Adicione cabeçalho/rodapé, permita links clicáveis,"
+" remova [Nombre del sitio] das linhas de assunto e registre todos os envios."
+
+#: includes/class-mailpn-tutorial.php:235
+#: includes/class-mailpn-tutorial.php:275
+msgid "Back"
+msgstr "de volta"
+
+#: includes/class-mailpn-settings.php:303
+msgid "Background color for buttons in emails. Default: #2271b1"
+msgstr "Cor de fundo dos botões em e-mails. Padrão: #2271b1"
+
+#: includes/class-mailpn-settings.php:353
+msgid "Background color for email footer section. Default: #ffffff (white)"
+msgstr "Cor de fundo do rodapé do email. Padrão: #ffffff (branco)"
+
+#: includes/class-mailpn-settings.php:343
+msgid "Background color for email header section. Default: #ffffff (white)"
+msgstr "Cor de fundo da seção do cabeçalho do email. Padrão: #ffffff (branco)"
+
+#: includes/class-mailpn-settings.php:273
+msgid "Background color for the email content. Default: #ffffff (white)"
+msgstr "Cor de fundo do conteúdo do email. Padrão: #ffffff (branco)"
+
+#: includes/class-mailpn-settings.php:191
+msgid "Base font size for desktop email viewing. Default: 14px"
+msgstr ""
+"Tamanho de fonte base para exibição de e-mail em desktop. Padrão: 14 pixels."
+
+#: includes/class-mailpn-settings.php:204
+msgid ""
+"Base font size for mobile email viewing (screens under 600px). Default: 14px"
+msgstr ""
+"Tamanho base da fonte para exibição de e-mail em dispositivos móveis (telas "
+"menores que 600px). Padrão: 14 pixels."
+
+#: includes/class-mailpn-settings.php:2130
+msgid "Based on current rate limit:"
+msgstr "Com base no limite de frequência atual:"
+
+#: includes/class-mailpn-common.php:255
+msgid "Batch"
+msgstr "Lote"
+
+#: includes/class-mailpn-common.php:275
+msgid "Blacklist Check"
+msgstr "Verificação da lista negra"
+
+#: includes/class-mailpn-settings.php:323
+msgid ""
+"Border radius for buttons. 0 = square, higher values = more rounded. "
+"Default: 4px"
+msgstr ""
+"Raio da borda para botões. 0 = quadrado, valores maiores = mais "
+"arredondados. Valor padrão: 4px"
+
+#: includes/class-mailpn-settings.php:302
+msgid "Button Background Color"
+msgstr "Cor de fundo do botão"
+
+#: includes/class-mailpn-settings.php:322
+msgid "Button Border Radius (px)"
+msgstr "Raio da borda do botão (px)"
+
+#: includes/class-mailpn-ajax.php:348
+msgid "Button Example"
+msgstr "Exemplo de botão"
+
+#: includes/class-mailpn-settings.php:312
+msgid "Button Text Color"
+msgstr "Cor do texto do botão"
+
+#: includes/class-mailpn-common.php:218
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: includes/class-mailpn-ajax.php:337
+msgid "Changes will be reflected in"
+msgstr "As mudanças serão refletidas em"
+
+#: includes/class-mailpn-common.php:271 includes/class-mailpn-forms.php:498
+msgid "Check Deliverability"
+msgstr "Verifique a capacidade de entrega"
+
+#: includes/class-mailpn-tutorial.php:227
+msgid ""
+"Check our documentation or use the tooltips throughout the interface for "
+"guidance."
+msgstr ""
+"Confira nossa documentação ou use as dicas disponíveis em toda a interface "
+"para obter ajuda."
+
+#: includes/class-mailpn-common.php:297
+msgid "Clear Log"
+msgstr "Excluir registro"
+
+#: includes/class-mailpn-common.php:302
+msgid "Clearing..."
+msgstr "Limpando..."
+
+#: includes/class-mailpn-forms.php:572
+msgid "Click \"Open Mail-Tester\" to get a unique test email address"
+msgstr ""
+"Clique em \"Open Mail-Tester\" para obter um endereço de e-mail de teste "
+"exclusivo."
+
+#: includes/class-mailpn-mailing.php:1329
+msgid ""
+"Click \"Resend errors\" button below to retry sending to all failed "
+"recipients."
+msgstr ""
+"Clique no botão \"Reenviar erros\" abaixo para tentar enviar o e-mail para "
+"todos os destinatários com falha."
+
+#: includes/class-mailpn-dashboard.php:672
+#: includes/admin/class-mailpn-admin.php:125
+#, php-format
+msgid "Click rate (%s)"
+msgstr "Taxa de cliques (%s)"
+
+#: includes/class-mailpn-post-type-rec.php:593
 msgid "Click Statistics"
-msgstr "Estatísticas de cliques"
+msgstr "Clique em estatísticas"
 
-#: includes/class-mailpn-post-type-rec.php:587
-#: includes/admin/class-mailpn-admin.php:130
+#: includes/class-mailpn-dashboard.php:224
+msgid "Click tracking table not available."
+msgstr "A tabela de rastreamento de cliques não está disponível."
+
+#: includes/class-mailpn-dashboard.php:498
+msgid "Clicked URL"
+msgstr "URL clicado"
+
+#: includes/class-mailpn-post-type-rec.php:618
+#: includes/class-mailpn-dashboard.php:704
+#: includes/admin/class-mailpn-admin.php:142
+#: includes/admin/class-mailpn-admin.php:221
 msgid "Clicks"
 msgstr "Cliques"
 
-#: includes/admin/class-mailpn-admin.php:127
+#: includes/class-mailpn-dashboard.php:573
+#: includes/class-mailpn-dashboard.php:610
+#: includes/class-mailpn-dashboard.php:656
+#: includes/admin/class-mailpn-admin.php:123
+#, php-format
+msgid "Clicks (%s)"
+msgstr "Cliques (%s)"
+
+#: includes/admin/class-mailpn-admin.php:218
 msgid "Clicks by URL"
 msgstr "Cliques por URL"
 
-#: includes/admin/class-mailpn-admin.php:128
+#: includes/admin/class-mailpn-admin.php:219
 msgid "Clicks Details"
-msgstr "Detalhes dos cliques"
+msgstr "Clique em detalhes"
 
-#: includes/class-mailpn-settings.php:401
-msgid "Color of the email links"
-msgstr "Cor dos links de e-mail"
+#: includes/class-mailpn-common.php:237
+msgid "Close"
+msgstr "Fechar"
 
-#: includes/class-mailpn-settings.php:268
-msgid "Configure your SMTP server settings for sending emails."
-msgstr "Configure as configurações do seu servidor SMTP para enviar e-mails."
+#: includes/class-mailpn-settings.php:293
+msgid "Color for links in emails. Default: #2271b1"
+msgstr "Cor para links em e-mails. Padrão: #2271b1"
 
-#: includes/class-mailpn-mailing.php:1080
+#: includes/class-mailpn-ajax.php:342
+msgid "Color schemes"
+msgstr "combinações de cores"
+
+#: includes/class-mailpn-settings.php:265
+msgid "Colors"
+msgstr "Bandeira"
+
+#: includes/class-mailpn-tutorial.php:118
+msgid "Configure Email Contents"
+msgstr "Configurar conteúdo de e-mail"
+
+#: includes/class-mailpn-ajax.php:1545
+msgid "Configure Return-Path header for better bounce handling."
+msgstr ""
+"Configure o cabeçalho Return-Path para melhor tratamento de devoluções."
+
+#: includes/class-mailpn-tutorial.php:126
+msgid "Configure sender name and email address"
+msgstr "Definir nome do remetente e endereço de e-mail"
+
+#: includes/class-mailpn-tutorial.php:186
+msgid "Configure SMTP host, port, and security"
+msgstr "Configure o host, a porta e a segurança SMTP."
+
+#: includes/class-mailpn-ajax.php:1367
+msgid ""
+"Configure SMTP in Settings → SMTP Configuration. Use services like Gmail, "
+"SendGrid, or Mailgun for better deliverability."
+msgstr ""
+"Configure o SMTP em Configurações → Configurações de SMTP. Use serviços como"
+" Gmail, SendGrid ou Mailgun para melhor entrega de e-mail."
+
+#: includes/class-mailpn-tutorial.php:184
+msgid ""
+"Configure SMTP settings to ensure reliable email delivery. Connect to Gmail,"
+" Outlook, or any custom SMTP server."
+msgstr ""
+"Defina as configurações de SMTP para garantir uma entrega confiável de "
+"e-mail. Conecte-se ao Gmail, Outlook ou qualquer servidor SMTP "
+"personalizado."
+
+#: includes/class-mailpn-settings.php:935
+msgid "Configure the design of the plugin."
+msgstr "Configure o layout do plugin."
+
+#: includes/class-mailpn-settings.php:904
+msgid ""
+"Configure the URL slugs for the custom post types registered by this plugin."
+msgstr ""
+"Defina URLs amigáveis para tipos de postagem personalizados registrados por "
+"este plugin."
+
+#: includes/class-mailpn-settings.php:672
+msgid ""
+"Configure your SMTP server settings for sending emails. To set up SMTP: 1) "
+"Enable SMTP by checking the \"Enable SMTP\" checkbox, 2) Enter your SMTP "
+"Host (e.g., smtp.gmail.com for Gmail, smtp.mail.yahoo.com for Yahoo), 3) Set"
+" the SMTP Port (commonly 587 for TLS or 465 for SSL), 4) Select the Security"
+" type (TLS, SSL, or None), 5) If your server requires authentication, enable"
+" \"SMTP Authentication\" and enter your Username and Password (for Gmail, "
+"you must use an App Password, not your regular password), 6) Optionally set "
+"the From Email and From Name that will appear as the sender. After "
+"configuration, test your settings by sending a test email."
+msgstr ""
+"Defina as configurações do servidor SMTP para enviar e-mails. Para "
+"configurar o SMTP: 1) Habilite o SMTP marcando a caixa \"Ativar SMTP\". 2) "
+"Insira seu host SMTP (por exemplo, smtp.gmail.com para Gmail, "
+"smtp.mail.yahoo.com para Yahoo). 3) Configure a porta SMTP (normalmente 587 "
+"para TLS ou 465 para SSL). 4) Selecione o tipo de segurança (TLS, SSL ou "
+"Nenhum). 5) Se o seu servidor exigir autenticação, habilite \"Autenticação "
+"SMTP\" e digite seu nome de usuário e senha (para Gmail, você deve usar uma "
+"senha de aplicativo, não sua senha normal). 6) Opcionalmente, defina o "
+"e-mail e o nome do remetente que aparecerá como remetente. Após a "
+"configuração, teste a configuração enviando um email de teste."
+
+#: includes/class-mailpn-common.php:282
+msgid "Configured"
+msgstr "Configurado"
+
+#: includes/class-mailpn-ajax.php:1377
+#, php-format
+msgid "Configured: %s"
+msgstr "Configurado: %s"
+
+#: includes/class-mailpn-common.php:228
+msgid "Consecutive errors"
+msgstr "Erros consecutivos"
+
+#: includes/class-mailpn-settings.php:625
+msgid "Consecutive errors limit"
+msgstr "Limite de erro consecutivo"
+
+#: includes/class-mailpn-ajax.php:1424
+msgid ""
+"Consider adding a text/plain version alongside HTML for better compatibility"
+" and deliverability. Many spam filters prefer multipart emails."
+msgstr ""
+"Considere adicionar uma versão em texto simples junto com a versão HTML para"
+" melhor compatibilidade e entrega. Muitos filtros de spam preferem emails "
+"multipartes."
+
+#: includes/class-mailpn-ajax.php:1404
+msgid ""
+"Consider disabling \"Enable open tracking\" in Settings → Email mechanics to"
+" improve deliverability. Spam filters penalize JavaScript in emails."
+msgstr ""
+"Considere desligar a opção “Ativar rastreamento aberto” em Configurações → "
+"Mecânica de e-mail para melhorar a capacidade de entrega. Os filtros de spam"
+" penalizam o uso de JavaScript em emails."
+
+#: includes/class-mailpn-ajax.php:1309
+msgid ""
+"Contact your email provider or hosting to enable DKIM signing. They will "
+"provide DNS records to add to your domain."
+msgstr ""
+"Entre em contato com seu e-mail ou provedor de hospedagem na web para ativar"
+" a assinatura DKIM. Eles fornecerão os registros DNS que você deve adicionar"
+" ao seu domínio."
+
+#: includes/class-mailpn-ajax.php:1344
+msgid "Contact your hosting provider to configure MX records for your domain."
+msgstr ""
+"Entre em contato com seu provedor de hospedagem na web para configurar "
+"registros MX para seu domínio."
+
+#: includes/class-mailpn-ajax.php:2549 includes/class-mailpn-forms.php:641
+msgid "Content"
+msgstr "Conteúdo"
+
+#: includes/class-mailpn-ajax.php:2501
+msgid "Content from mail template"
+msgstr "Conteúdo do modelo de e-mail"
+
+#: includes/class-mailpn-ajax.php:2496
+msgid "Content from mail template (queued)"
+msgstr "Conteúdo do modelo de email (na fila)"
+
+#: includes/class-mailpn-tutorial.php:188
+msgid "Control sending rates and daily limits"
+msgstr "Controle as taxas de envio e os limites diários."
+
+#: includes/class-mailpn-settings.php:1195
+msgid "Cookie consent and GDPR compliance."
+msgstr "Consentimento de cookies e conformidade com GDPR."
+
+#: includes/class-mailpn-forms.php:573
+msgid "Copy the email address (e.g., test-xxxxx@srv1.mail-tester.com)"
+msgstr ""
+"Copie o endereço de e-mail (por exemplo, test-xxxxx@srv1.mail-tester.com)"
+
+#: includes/class-mailpn-ajax.php:1473
+msgid ""
+"Could not detect SPF validation in headers. This might indicate the headers "
+"are incomplete."
+msgstr ""
+"Não foi possível detectar a validação SPF nos cabeçalhos. Isso pode indicar "
+"que os cabeçalhos estão incompletos."
+
+#: includes/class-mailpn-settings.php:903
+msgid "CPT Slugs"
+msgstr "Lesmas CPT"
+
+#: includes/class-mailpn-tutorial.php:94
+msgid "Create and manage unlimited email templates"
+msgstr "Crie e gerencie modelos de e-mail ilimitados."
+
+#: includes/class-mailpn-tutorial.php:219
+msgid "Create email templates under \"Mail\" menu"
+msgstr "Crie modelos de e-mail no menu \"Correio\"."
+
+#: includes/class-mailpn-mailing.php:2536
 msgid "Create new password"
 msgstr "Criar nova senha"
 
-#: includes/class-mailpn-dashboard.php:299
+#: includes/class-mailpn-dashboard.php:787
 msgid "Created Date"
 msgstr "Data de criação"
 
-#: includes/class-mailpn-settings.php:793
-msgid "Created Time"
-msgstr "Tempo de criação"
+#: includes/class-mailpn-settings.php:1174
+msgid "CRM with AI-powered WhatsApp and Instagram chat."
+msgstr "CRM com WhatsApp e chat do Instagram alimentado por IA."
 
-#: includes/class-mailpn-settings.php:742
-msgid "Cron Debug Log"
-msgstr "Log de depuração do Cron"
+#: includes/class-mailpn-settings.php:1023
+msgid "Custom CSS"
+msgstr "CSS personalizado"
 
-#: includes/class-mailpn-settings.php:547
-msgid "Cron jobs activated successfully."
-msgstr "Tarefas Cron ativadas com sucesso."
-
-#: includes/class-mailpn-settings.php:693
-msgid "Cron Status Information"
-msgstr "Informações de status do Cron"
-
-#: includes/class-mailpn-settings.php:714
-msgid "Cron Status:"
-msgstr "Status do Cron:"
-
-#: includes/class-mailpn-settings.php:941
-msgid "Current Time"
-msgstr "Hora atual"
-
-#: includes/class-mailpn-settings.php:707
-msgid "Current Time:"
-msgstr "Hora atual:"
-
-#: includes/class-mailpn-notifications-manager.php:531
+#: includes/class-mailpn-notifications-manager.php:467
 msgid "Custom Email"
 msgstr "E-mail personalizado"
 
-#: includes/class-mailpn-settings.php:151
-#: includes/class-mailpn-settings.php:152
+#: includes/class-mailpn-settings.php:459
+#: includes/class-mailpn-settings.php:460
 msgid "Custom Password reset email"
-msgstr "E-mail personalizado para redefinição de senha"
+msgstr "E-mail de redefinição de senha personalizado"
 
 #: includes/class-mailpn-settings.php:74 includes/class-mailpn-settings.php:75
 msgid "Custom reasons to receive email block"
-msgstr "Motivos personalizados para receber bloqueio de e-mail"
+msgstr "Razões personalizadas para receber bloqueio de e-mail"
 
-#: includes/class-mailpn-settings.php:434
-#: includes/class-mailpn-settings.php:435
-msgid "Dashboard"
-msgstr "Painel"
+#: includes/class-mailpn-tutorial.php:147
+msgid "Customize Email Design"
+msgstr "Personalize o layout do e-mail"
 
-#: includes/class-mailpn-dashboard.php:254
+#: includes/class-mailpn-settings.php:84
+msgid ""
+"Customize the appearance of your emails including fonts, colors, and "
+"formats."
+msgstr ""
+"Personalize a aparência dos seus e-mails, incluindo fontes, cores e "
+"formatos."
+
+#: includes/class-mailpn-mailing.php:1305
+#: includes/class-mailpn-mailing.php:1427
+#: includes/class-mailpn-mailing.php:1523
+msgid "Daily"
+msgstr "diariamente"
+
+#: includes/class-mailpn-dashboard.php:395
+#: includes/class-mailpn-dashboard.php:499
+#: includes/class-mailpn-dashboard.php:755
+#: includes/class-mailpn-post-type-mail.php:1025
 msgid "Date"
 msgstr "Data"
 
@@ -330,86 +924,201 @@ msgstr "Data e hora em que o e-mail foi enviado"
 msgid "Date sent"
 msgstr "Data de envio"
 
-#: includes/class-mailpn-post-type-mail.php:88
-#: includes/class-mailpn-post-type-mail.php:181
-#: includes/class-mailpn-post-type-mail.php:211
-msgid "Days"
-msgstr "Dias"
+#: includes/class-mailpn-ajax.php:1635
+msgid "Date:"
+msgstr "Data:"
 
-#: includes/class-mailpn-settings.php:900
-msgid "days"
+#: includes/class-mailpn-post-type-mail.php:111
+#: includes/class-mailpn-post-type-mail.php:204
+#: includes/class-mailpn-post-type-mail.php:234
+msgid "Days"
 msgstr "dias"
 
-#: includes/class-mailpn-settings.php:553
-msgid "Debug log cleared successfully."
-msgstr "Log de depuração limpo com sucesso."
+#: includes/class-mailpn-settings.php:645
+msgid "Days to keep mail records"
+msgstr "Dias para reter registros de e-mail"
 
-#: includes/class-mailpn-settings.php:879
-msgid "Delay"
-msgstr "Atraso"
+#: includes/class-mailpn-settings.php:283
+msgid "Default text color for email content. Default: #333333"
+msgstr "Cor de texto padrão para conteúdo de e-mail. Padrão: #333333"
 
-#: includes/class-mailpn-post-type-mail.php:95
-#: includes/class-mailpn-post-type-mail.php:185
-#: includes/class-mailpn-post-type-mail.php:215
+#: includes/class-mailpn-settings.php:95
+msgid ""
+"Default values are already optimized for good readability on both desktop "
+"and mobile devices."
+msgstr ""
+"Os valores padrão já estão otimizados para boa legibilidade em desktops e "
+"dispositivos móveis."
+
+#: includes/class-mailpn-post-type-mail.php:118
+#: includes/class-mailpn-post-type-mail.php:208
+#: includes/class-mailpn-post-type-mail.php:238
 msgid "Delay unit"
-msgstr "Unidade de atraso"
+msgstr "unidade de atraso"
 
-#: includes/class-mailpn-post-type-mail.php:77
-#: includes/class-mailpn-post-type-mail.php:169
-#: includes/class-mailpn-post-type-mail.php:199
+#: includes/class-mailpn-post-type-mail.php:100
+#: includes/class-mailpn-post-type-mail.php:192
+#: includes/class-mailpn-post-type-mail.php:222
 msgid "Delay value"
-msgstr "Valor de atraso"
+msgstr "valor de atraso"
 
-#: includes/class-mailpn-post-type-mail.php:104
-#: includes/class-mailpn-post-type-mail.php:134
+#: includes/class-mailpn-dashboard.php:118
+msgid "Deleted user"
+msgstr "Usuário excluído"
+
+#: includes/class-mailpn-post-type-rec.php:509
+msgid "Deleted user."
+msgstr "Usuário removido."
+
+#: includes/class-mailpn-settings.php:810
+msgid "Deliverability Analysis"
+msgstr "Análise de entregabilidade"
+
+#: includes/class-mailpn-common.php:273
+msgid "Deliverability Score"
+msgstr "Pontuação de capacidade de entrega"
+
+#: includes/class-mailpn-ajax.php:1625
+#, php-format
+msgid "Deliverability Test from %s"
+msgstr "Teste de entregabilidade %s"
+
+#: includes/class-mailpn-settings.php:934
+msgid "Design"
+msgstr "Projeto"
+
+#: includes/class-mailpn-settings.php:106
+msgid "Desktop"
+msgstr "escritório"
+
+#: includes/class-mailpn-settings.php:190
+msgid "Desktop Font Size (px)"
+msgstr "Tamanho da fonte da área de trabalho (px)"
+
+#: includes/class-mailpn-ajax.php:1308
+msgid "DKIM record found"
+msgstr "Um registro DKIM foi encontrado."
+
+#: includes/class-mailpn-ajax.php:1308
+msgid "DKIM record not found. DKIM helps prevent email spoofing."
+msgstr ""
+"Registro DKIM não encontrado. O DKIM ajuda a prevenir phishing por e-mail."
+
+#: includes/class-mailpn-ajax.php:1493
+msgid "DKIM result not found in headers"
+msgstr "Nenhum resultado DKIM encontrado nos cabeçalhos."
+
+#: includes/class-mailpn-ajax.php:1485
+#, php-format
+msgid "DKIM Result: %s"
+msgstr "Resultado DKIM: %s"
+
+#: includes/class-mailpn-ajax.php:1494
+msgid ""
+"DKIM signature not detected. Consider enabling DKIM signing for better email"
+" authentication."
+msgstr ""
+"Assinatura DKIM não detectada. Considere ativar a assinatura DKIM para "
+"melhor autenticação de e-mail."
+
+#: includes/class-mailpn-ajax.php:1486
+msgid ""
+"DKIM signature verification failed. Ensure DKIM is properly configured on "
+"your email server."
+msgstr ""
+"A verificação da assinatura DKIM falhou. Certifique-se de que o DKIM esteja "
+"configurado corretamente em seu servidor de e-mail."
+
+#: includes/class-mailpn-ajax.php:1330
+msgid "DMARC not configured. Recommended for better deliverability."
+msgstr "DMARC não está configurado. É recomendado para melhor entrega."
+
+#: includes/class-mailpn-ajax.php:1330
+msgid "DMARC policy configured"
+msgstr "Política DMARC configurada"
+
+#: includes/class-mailpn-ajax.php:1506
+#, php-format
+msgid "DMARC Result: %s"
+msgstr "Resultado DMARC: %s"
+
+#: includes/class-mailpn-ajax.php:1507
+msgid "DMARC validation failed. Review your DMARC policy and alignment."
+msgstr "A validação DMARC falhou. Revise sua política e alinhamento do DMARC."
+
+#: includes/class-mailpn-common.php:274
+msgid "DNS Records"
+msgstr "Registros DNS"
+
+#: includes/class-mailpn-post-type-mail.php:843
+msgid "Draft"
+msgstr "Rascunho"
+
+#: includes/class-mailpn-ajax.php:2525
+#, php-format
+msgid "Dynamic content ($%s)"
+msgstr "Conteúdo dinâmico ($%s)"
+
+#: includes/class-mailpn-post-type-mail.php:127
+#: includes/class-mailpn-post-type-mail.php:157
+#: includes/class-mailpn-post-type-mail.php:958
+#: includes/class-mailpn-post-type-mail.php:1129
 msgid "Each day"
-msgstr "Cada dia"
+msgstr "todos os dias"
 
-#: includes/class-mailpn-post-type-mail.php:104
-#: includes/class-mailpn-post-type-mail.php:134
+#: includes/class-mailpn-post-type-mail.php:127
+#: includes/class-mailpn-post-type-mail.php:157
+#: includes/class-mailpn-post-type-mail.php:957
+#: includes/class-mailpn-post-type-mail.php:1128
 msgid "Each hour"
-msgstr "A cada hora"
+msgstr "a cada hora"
 
-#: includes/class-mailpn-post-type-mail.php:104
-#: includes/class-mailpn-post-type-mail.php:134
+#: includes/class-mailpn-post-type-mail.php:127
+#: includes/class-mailpn-post-type-mail.php:157
+#: includes/class-mailpn-post-type-mail.php:960
+#: includes/class-mailpn-post-type-mail.php:1131
 msgid "Each month"
-msgstr "Cada mês"
+msgstr "todo mês"
 
-#: includes/class-mailpn-post-type-mail.php:124
+#: includes/class-mailpn-post-type-mail.php:147
 msgid "Each new content"
 msgstr "Cada novo conteúdo"
 
-#: includes/class-mailpn-post-type-mail.php:104
-#: includes/class-mailpn-post-type-mail.php:134
+#: includes/class-mailpn-post-type-mail.php:127
+#: includes/class-mailpn-post-type-mail.php:157
+#: includes/class-mailpn-post-type-mail.php:959
+#: includes/class-mailpn-post-type-mail.php:1130
 msgid "Each week"
-msgstr "Cada semana"
+msgstr "Toda semana"
 
-#: includes/class-mailpn-post-type-mail.php:104
-#: includes/class-mailpn-post-type-mail.php:134
+#: includes/class-mailpn-post-type-mail.php:127
+#: includes/class-mailpn-post-type-mail.php:157
+#: includes/class-mailpn-post-type-mail.php:961
+#: includes/class-mailpn-post-type-mail.php:1132
 msgid "Each year"
-msgstr "A cada ano"
+msgstr "todos os anos"
 
-#: includes/class-mailpn-common.php:155 includes/class-mailpn-forms.php:326
+#: includes/class-mailpn-common.php:206 includes/class-mailpn-forms.php:342
 msgid "Edit audio"
 msgstr "Editar áudio"
 
-#: includes/class-mailpn-common.php:156 includes/class-mailpn-forms.php:326
+#: includes/class-mailpn-common.php:207 includes/class-mailpn-forms.php:342
 msgid "Edit audios"
 msgstr "Editar áudios"
 
-#: includes/class-mailpn-common.php:159 includes/class-mailpn-forms.php:347
+#: includes/class-mailpn-common.php:210 includes/class-mailpn-forms.php:363
 msgid "Edit file"
 msgstr "Editar arquivo"
 
-#: includes/class-mailpn-common.php:160 includes/class-mailpn-forms.php:347
+#: includes/class-mailpn-common.php:211 includes/class-mailpn-forms.php:363
 msgid "Edit files"
 msgstr "Editar arquivos"
 
-#: includes/class-mailpn-common.php:147 includes/class-mailpn-forms.php:284
+#: includes/class-mailpn-common.php:198 includes/class-mailpn-forms.php:300
 msgid "Edit image"
 msgstr "Editar imagem"
 
-#: includes/class-mailpn-common.php:148 includes/class-mailpn-forms.php:284
+#: includes/class-mailpn-common.php:199 includes/class-mailpn-forms.php:300
 msgid "Edit images"
 msgstr "Editar imagens"
 
@@ -426,69 +1135,111 @@ msgstr "Editar registro de e-mail"
 msgid "Edit Mail Record category"
 msgstr "Editar categoria de registro de e-mail"
 
-#: includes/class-mailpn-post-type-mail.php:337
+#: includes/class-mailpn-post-type-mail.php:378
 msgid "Edit Mail template"
 msgstr "Editar modelo de e-mail"
 
-#: includes/class-mailpn-common.php:151 includes/class-mailpn-forms.php:305
+#: includes/class-mailpn-common.php:202 includes/class-mailpn-forms.php:321
 msgid "Edit video"
 msgstr "Editar vídeo"
 
-#: includes/class-mailpn-common.php:152 includes/class-mailpn-forms.php:305
+#: includes/class-mailpn-common.php:203 includes/class-mailpn-forms.php:321
 msgid "Edit videos"
 msgstr "Editar vídeos"
 
 #. Description of the plugin
 msgid ""
-"Effortlessly manage your email campaigns with our WordPress Email Management "
-"Plugin. Schedule, send, and track emails directly from your dashboard to "
+"Effortlessly manage your email campaigns with our WordPress Email Management"
+" Plugin. Schedule, send, and track emails directly from your dashboard to "
 "engage your audience like never before."
 msgstr ""
-"Gerencie suas campanhas de e-mail sem esforço com nosso plugin de "
-"gerenciamento de e-mail para WordPress. Agende, envie e acompanhe e-mails "
-"diretamente do seu painel para interagir com seu público como nunca antes."
+"Gerencie facilmente suas campanhas de email marketing com nosso plugin de "
+"gerenciamento de email marketing para WordPress. Programe, envie e monitore "
+"seus e-mails diretamente do seu painel de controle para se conectar com seu "
+"público como nunca antes."
 
-#: includes/class-mailpn-mailing.php:1076
-#: includes/class-mailpn-settings.php:642
+#: includes/class-mailpn-mailing.php:2532
+#: includes/class-mailpn-dashboard.php:497
 msgid "Email"
 msgstr "E-mail"
+
+#: includes/class-mailpn-ajax.php:283
+msgid ""
+"Email added to queue for retry. It will be sent at the next processing "
+"cycle."
+msgstr ""
+"Correio adicionado à fila para nova tentativa. Será enviado no próximo ciclo"
+" de processamento."
+
+#: includes/class-mailpn-dashboard.php:115
+msgid "Email address"
+msgstr "Endereço de e-mail"
 
 #: includes/class-mailpn-data.php:86
 msgid "Email after purchase"
 msgstr "E-mail após a compra"
 
-#: includes/class-mailpn-ajax.php:202
+#: includes/class-mailpn-settings.php:272
+msgid "Email Background Color"
+msgstr "Cor de fundo do e-mail"
+
+#: includes/class-mailpn-ajax.php:394 includes/class-mailpn-ajax.php:537
 msgid "Email configuration error"
 msgstr "Erro de configuração de e-mail"
 
+#: includes/class-mailpn-ajax.php:1631
+msgid "Email Configuration:"
+msgstr "Configurações de e-mail:"
+
+#: includes/class-mailpn-ajax.php:2530
+msgid "Email content"
+msgstr "Conteúdo de e-mail"
+
+#: includes/class-mailpn-mailing.php:1022
+msgid "Email content not available."
+msgstr "O conteúdo do e-mail não está disponível."
+
 #: includes/class-mailpn-settings.php:17
 msgid "Email contents"
-msgstr "Conteúdo do e-mail"
+msgstr "Conteúdo de e-mail"
 
-#: includes/class-mailpn-settings.php:142
+#: includes/class-mailpn-settings.php:450
 msgid "Email contents after password creation link"
-msgstr "Conteúdo do e-mail após o link de criação da senha"
+msgstr "Conteúdo do e-mail após link de criação de senha"
 
-#: includes/class-mailpn-settings.php:170
+#: includes/class-mailpn-settings.php:478
 msgid "Email contents after reset password link"
-msgstr "Conteúdo do e-mail após o link de redefinição de senha"
+msgstr "Conteúdo do e-mail após link de redefinição de senha"
 
-#: includes/class-mailpn-settings.php:133
+#: includes/class-mailpn-settings.php:441
 msgid "Email contents before password creation link"
-msgstr "Conteúdo do e-mail antes do link de criação da senha"
+msgstr "Conteúdo do e-mail antes do link de criação de senha"
 
-#: includes/class-mailpn-settings.php:161
+#: includes/class-mailpn-settings.php:469
 msgid "Email contents before reset password link"
 msgstr "Conteúdo do e-mail antes do link de redefinição de senha"
 
-#: includes/class-mailpn-settings.php:386
-msgid "Email design"
+#: includes/class-mailpn-ajax.php:1628
+msgid "Email Deliverability Test"
+msgstr "Teste de capacidade de entrega de e-mail"
+
+#: includes/class-mailpn-settings.php:83
+#: includes/class-mailpn-settings.php:1138
+msgid "Email Design"
 msgstr "Design de e-mail"
 
-#: includes/class-mailpn-post-type-mail.php:226
-#: includes/class-mailpn-post-type-mail.php:227
+#: includes/class-mailpn-post-type-mail.php:249
+#: includes/class-mailpn-post-type-mail.php:250
 msgid "Email distribution"
 msgstr "Distribuição de e-mail"
+
+#: includes/class-mailpn-ajax.php:1587
+msgid "Email error log cleared successfully"
+msgstr "O log de erros de e-mail foi apagado com sucesso."
+
+#: includes/class-mailpn-settings.php:161
+msgid "Email Font Family"
+msgstr "Família de fontes de e-mail"
 
 #: includes/class-mailpn-post-type-rec.php:73
 msgid "Email Headers"
@@ -496,34 +1247,37 @@ msgstr "Cabeçalhos de e-mail"
 
 #: includes/class-mailpn-post-type-rec.php:74
 msgid "Email headers (From, Reply-To, CC, BCC)"
-msgstr "Cabeçalhos de e-mail (De, Responder para, CC, BCC)"
+msgstr "Cabeçalhos de e-mail (de, resposta para, CC, Cco)"
 
 #: includes/class-mailpn-post-type-rec.php:55
 msgid "Email HTML Content"
-msgstr "Conteúdo HTML de e-mail"
+msgstr "Conteúdo HTML por e-mail"
 
 #: includes/class-mailpn-post-type-rec.php:56
 msgid "Email HTML content"
-msgstr "Conteúdo HTML de e-mail"
+msgstr "Conteúdo HTML por e-mail"
 
 #: includes/class-mailpn-settings.php:66 includes/class-mailpn-settings.php:67
 msgid "Email legal address"
 msgstr "Endereço de e-mail legal"
 
-#: includes/class-mailpn-settings.php:393
-#: includes/class-mailpn-settings.php:394
-msgid "Email max width in pixels"
-msgstr "Largura máxima do e-mail em pixels"
+#: includes/class-mailpn-settings.php:180
+msgid "Email max width (px)"
+msgstr "Largura máxima do e-mail (px)"
 
-#: includes/class-mailpn-settings.php:82
+#: includes/class-mailpn-settings.php:376
 msgid "Email mechanics"
 msgstr "Mecânica de e-mail"
 
-#: includes/class-mailpn-post-type-rec.php:523
-msgid "Email not sent. Errors have been found."
-msgstr "E-mail não enviado. Foram encontrados erros."
+#: includes/class-mailpn-mailing.php:1008
+msgid "Email not found."
+msgstr "E-mail não encontrado."
 
-#: includes/class-mailpn-notifications-manager.php:654
+#: includes/class-mailpn-post-type-rec.php:544
+msgid "Email not sent. Errors have been found."
+msgstr "E-mail não enviado. Erros foram encontrados."
+
+#: includes/class-mailpn-notifications-manager.php:590
 msgid "Email Notifications"
 msgstr "Notificações por e-mail"
 
@@ -531,254 +1285,487 @@ msgstr "Notificações por e-mail"
 msgid "Email plain text content"
 msgstr "Conteúdo de texto simples do e-mail"
 
-#: includes/class-mailpn-settings.php:470
-#: includes/class-mailpn-settings.php:471
-msgid "Email Queue"
-msgstr "Fila de e-mail"
+#: includes/class-mailpn-ajax.php:2133
+msgid "Email Scanner - Test Email"
+msgstr "Scanner de e-mail - Teste de e-mail"
 
-#: includes/class-mailpn-settings.php:1829
-msgid "Email queue cleared successfully."
-msgstr "Fila de e-mails limpa com sucesso."
+#: includes/class-mailpn-settings.php:803
+msgid "Email Security & Deliverability"
+msgstr "Segurança e capacidade de entrega de e-mail"
 
-#: includes/class-mailpn-settings.php:1856
-msgid "Email Queue Management"
-msgstr "Gerenciamento de fila de e-mail"
-
-#: includes/class-mailpn-settings.php:1823
-msgid "Email queue processed successfully."
-msgstr "Fila de e-mails processada com sucesso."
-
-#: includes/class-mailpn-settings.php:1848
-msgid "Email removed from queue successfully."
-msgstr "E-mail removido da fila com sucesso."
-
-#: includes/class-mailpn-ajax.php:265 includes/class-mailpn-ajax.php:269
-#: includes/class-mailpn-ajax.php:275 includes/class-mailpn-ajax.php:282
-#: includes/class-mailpn-ajax.php:291
+#: includes/class-mailpn-ajax.php:427 includes/class-mailpn-ajax.php:434
+#: includes/class-mailpn-ajax.php:442 includes/class-mailpn-ajax.php:451
+#: includes/class-mailpn-ajax.php:596 includes/class-mailpn-ajax.php:601
+#: includes/class-mailpn-ajax.php:608 includes/class-mailpn-ajax.php:616
+#: includes/class-mailpn-ajax.php:626 includes/class-mailpn-ajax.php:1667
+#: includes/class-mailpn-ajax.php:2152
 msgid "Email sending failed"
-msgstr "Falha no envio de e-mail"
+msgstr "Erro ao enviar e-mail"
+
+#: includes/class-mailpn-post-type-rec.php:501
+msgid "Email sent by email address."
+msgstr "E-mail enviado do endereço de e-mail."
 
 #: includes/class-mailpn-data.php:80
 msgid "Email sent from code"
 msgstr "E-mail enviado do código"
 
-#: includes/class-mailpn-settings.php:577
-msgid "Email sent immediately and removed from scheduled list."
-msgstr "E-mail enviado imediatamente e removido da lista agendada."
-
-#: includes/class-mailpn-settings.php:424
-#: includes/class-mailpn-settings.php:425
-#| msgid "Mail Settings"
-msgid "Email Settings"
-msgstr "Configurações de e-mail"
-
-#: includes/class-mailpn-post-type-rec.php:911
+#: includes/class-mailpn-post-type-rec.php:942
 msgid "Email Statistics"
 msgstr "Estatísticas de e-mail"
 
 #: includes/class-mailpn-post-type-rec.php:46
-#: includes/class-mailpn-dashboard.php:256
-#: includes/class-mailpn-dashboard.php:298
+#: includes/class-mailpn-dashboard.php:757
+#: includes/class-mailpn-dashboard.php:786
 msgid "Email Subject"
 msgstr "Assunto do e-mail"
 
 #: includes/class-mailpn-post-type-rec.php:47
 msgid "Email subject line"
-msgstr "Assunto do e-mail"
+msgstr "Linha de assunto do e-mail"
 
-#: includes/class-mailpn-settings.php:790
-#: includes/class-mailpn-settings.php:875
-#: includes/class-mailpn-settings.php:1899
-msgid "Email Template"
-msgstr "Modelo de e-mail"
+#: includes/class-mailpn-post-type-mail.php:65
+#: includes/class-mailpn-post-type-mail.php:66
+msgid "Email subtitle"
+msgstr "Legenda do e-mail"
 
-#: includes/class-mailpn-settings.php:443
-#: includes/class-mailpn-settings.php:444
-#| msgid "Mail Templates"
-msgid "Email Templates"
-msgstr "Modelos de e-mail"
+#: includes/class-mailpn-ajax.php:256
+msgid "Email template is not available or not published"
+msgstr "O modelo de e-mail não está disponível ou publicado"
 
 #: includes/class-mailpn-post-type-rec.php:64
 msgid "Email Text Content"
-msgstr "Conteúdo de texto do e-mail"
+msgstr "Conteúdo de texto de e-mail"
 
 #: includes/class-mailpn-post-type-rec.php:35
 #: includes/class-mailpn-post-type-rec.php:36
-#: includes/class-mailpn-post-type-mail.php:53
-#: includes/class-mailpn-post-type-mail.php:54
+#: includes/class-mailpn-post-type-mail.php:76
+#: includes/class-mailpn-post-type-mail.php:77
 msgid "Email type"
 msgstr "Tipo de e-mail"
 
-#: includes/class-mailpn-settings.php:1945
-msgid "emails"
-msgstr "e-mails"
+#: includes/class-mailpn-ajax.php:2509
+msgid "Email verification code"
+msgstr "Código de verificação de e-mail"
 
-#: includes/class-mailpn-mailing.php:728
+#: includes/class-mailpn-settings.php:2134
+msgid "emails every 10 min"
+msgstr "e-mails a cada 10 minutos"
+
+#: includes/class-mailpn-common.php:232
+msgid "emails every 10 minutes"
+msgstr "e-mails a cada 10 minutos"
+
+#: includes/class-mailpn-mailing.php:1397
 msgid "emails every ten minutes"
 msgstr "e-mails a cada dez minutos"
 
-#: includes/class-mailpn-settings.php:1987
-msgid "Emails Per Batch"
-msgstr "E-mails por lote"
+#: includes/class-mailpn-dashboard.php:700
+msgid "Emails opened"
+msgstr "Abrir e-mails"
 
-#: includes/class-mailpn-settings.php:451
-#: includes/class-mailpn-settings.php:452
+#: includes/class-mailpn-dashboard.php:569
+#: includes/class-mailpn-dashboard.php:609
+#: includes/class-mailpn-dashboard.php:648
+#: includes/admin/class-mailpn-admin.php:122
+#, php-format
+msgid "Emails opened (%s)"
+msgstr "Abrir e-mails (%s)"
+
+#: includes/class-mailpn-dashboard.php:696
+#: includes/class-mailpn-post-type-mail.php:935
 msgid "Emails sent"
 msgstr "E-mails enviados"
 
-#: includes/class-mailpn-mailing.php:724
+#: includes/class-mailpn-mailing.php:1297
+#: includes/class-mailpn-mailing.php:1396
+#: includes/class-mailpn-mailing.php:1622
 msgid "emails sent"
 msgstr "e-mails enviados"
 
-#: includes/class-mailpn-settings.php:98
-msgid "Emails sent every day"
-msgstr "E-mails enviados todos os dias"
+#: includes/class-mailpn-dashboard.php:565
+#: includes/class-mailpn-dashboard.php:608
+#: includes/class-mailpn-dashboard.php:640
+#: includes/admin/class-mailpn-admin.php:121
+#, php-format
+msgid "Emails sent (%s)"
+msgstr "E-mails enviados (%s)"
 
-#: includes/class-mailpn-settings.php:90
+#: includes/class-mailpn-ajax.php:1423
+msgid "Emails sent as HTML only"
+msgstr "Emails enviados apenas em formato HTML."
+
+#: includes/class-mailpn-settings.php:384
 msgid "Emails sent every ten minutes"
-msgstr "E-mails enviados a cada dez minutos"
+msgstr "Emails enviados a cada dez minutos"
 
-#: includes/class-mailpn-settings.php:1983
-msgid "Emails Sent Today"
-msgstr "E-mails enviados hoje"
+#: includes/class-mailpn-settings.php:2120
+#: includes/class-mailpn-settings.php:2138
+msgid "emails/day"
+msgstr "e-mails/dia"
 
-#: includes/class-mailpn-settings.php:115
+#: includes/class-mailpn-settings.php:423
 msgid "Enable click tracking"
-msgstr "Habilitar rastreamento de cliques"
+msgstr "Ativar rastreamento de cliques"
 
-#: includes/class-mailpn-post-type-mail.php:65
+#: includes/class-mailpn-post-type-mail.php:88
 msgid "Enable delayed sending"
-msgstr "Habilitar envio atrasado"
+msgstr "Ativar envio diferido"
 
-#: includes/class-mailpn-settings.php:328
+#: includes/class-mailpn-settings.php:732
 msgid "Enable if your SMTP server requires authentication."
-msgstr "Ative se o seu servidor SMTP exigir autenticação."
+msgstr "Habilite esta opção se o seu servidor SMTP exigir autenticação."
 
-#: includes/class-mailpn-settings.php:277
+#: includes/class-mailpn-settings.php:415
+msgid "Enable open tracking"
+msgstr "Ativar rastreamento aberto"
+
+#: includes/class-mailpn-settings.php:681
 msgid "Enable SMTP"
 msgstr "Habilitar SMTP"
 
-#: includes/class-mailpn-settings.php:278
+#: includes/class-mailpn-settings.php:682
 msgid ""
 "Enable SMTP for sending emails instead of using the default mail() function."
 msgstr ""
-"Habilite o SMTP para enviar e-mails em vez de usar a função mail() padrão."
+"Permite que o SMTP envie e-mails em vez de usar a função mail() padrão."
 
-#: includes/class-mailpn-post-type-mail.php:78
-#: includes/class-mailpn-post-type-mail.php:170
-#: includes/class-mailpn-post-type-mail.php:200
+#: includes/class-mailpn-settings.php:1244
+msgid "Enhance your workflow with these companion plugins."
+msgstr "Otimize seu fluxo de trabalho com esses plug-ins complementares."
+
+#: includes/class-mailpn-post-type-mail.php:101
+#: includes/class-mailpn-post-type-mail.php:193
+#: includes/class-mailpn-post-type-mail.php:223
 msgid "Enter delay value"
 msgstr "Insira o valor do atraso"
 
+#: includes/class-mailpn-forms.php:721
+msgid "Enter email or name..."
+msgstr "Digite seu e-mail ou nome..."
+
 #: includes/class-mailpn-settings.php:58 includes/class-mailpn-settings.php:59
 msgid "Enterprise legal name"
-msgstr "Nome legal da empresa"
+msgstr "Razão social da empresa"
 
+#: includes/class-mailpn-settings.php:1305
+msgid "Error activating plugin."
+msgstr "Erro ao ativar o plugin."
+
+#: includes/class-mailpn-common.php:259
+msgid "Error Details"
+msgstr "Detalhes do erro"
+
+#: includes/class-mailpn-settings.php:1301
+msgid "Error exporting settings."
+msgstr "Erro ao exportar a configuração."
+
+#: includes/class-mailpn-settings.php:1299
+msgid "Error importing settings."
+msgstr "Erro ao importar a configuração."
+
+#: includes/class-mailpn-settings.php:1304
+msgid "Error installing plugin."
+msgstr "Erro ao instalar o plugin."
+
+#: includes/class-mailpn-common.php:303
+msgid "Error log has been cleared"
+msgstr "O log de erros foi limpo."
+
+#: includes/class-mailpn-common.php:263
 #: includes/class-mailpn-post-type-rec.php:82
 msgid "Error Message"
 msgstr "Mensagem de erro"
 
 #: includes/class-mailpn-post-type-rec.php:83
 msgid "Error message if email failed to send"
-msgstr "Mensagem de erro se o e-mail não foi enviado"
+msgstr "Mensagem de erro se o e-mail não puder ser enviado"
 
-#: includes/class-mailpn-ajax-nopriv.php:231
+#: includes/class-mailpn-ajax-nopriv.php:248
 msgid "Error saving form."
 msgstr "Erro ao salvar o formulário."
 
+#: includes/class-mailpn-mailing.php:1418
+#, php-format
+msgid "Estimated completion: %s (%s)"
+msgstr "Conclusão estimada: %s (%s)"
+
+#: includes/class-mailpn-settings.php:2118
+msgid "Estimated daily capacity"
+msgstr "Capacidade diária estimada"
+
 #: includes/class-mailpn-cron.php:36
 msgid "Every 10 minutes"
-msgstr "A cada 10 minutos"
+msgstr "a cada 10 minutos"
 
-#: includes/class-mailpn-settings.php:1992
-msgid "Every 10 minutes via cron job"
-msgstr "A cada 10 minutos via tarefa cron"
-
-#: includes/class-mailpn-post-type-mail.php:224
+#: includes/class-mailpn-post-type-mail.php:247
 msgid "Everybody will receive"
 msgstr "Todos receberão"
 
-#: includes/class-mailpn-settings.php:179
-#: includes/class-mailpn-settings.php:180
+#: includes/class-mailpn-settings.php:506
+#: includes/class-mailpn-settings.php:507
 msgid "Exception emails"
-msgstr "E-mails de exceção"
+msgstr "E-mails excluídos"
 
-#: includes/class-mailpn-settings.php:225
-#: includes/class-mailpn-settings.php:226
+#: includes/class-mailpn-settings.php:585
+#: includes/class-mailpn-settings.php:586
 msgid "Exception emails addresses"
-msgstr "Endereços de e-mail de exceção"
+msgstr "Endereços de e-mail excluídos"
 
-#: includes/class-mailpn-settings.php:236
-#: includes/class-mailpn-settings.php:237
+#: includes/class-mailpn-settings.php:596
+#: includes/class-mailpn-settings.php:597
 msgid "Exception emails addresses list"
-msgstr "Lista de endereços de e-mail de exceção"
+msgstr "Lista de endereços de e-mail excluídos"
 
-#: includes/class-mailpn-settings.php:192
-#: includes/class-mailpn-settings.php:193
+#: includes/class-mailpn-settings.php:519
+#: includes/class-mailpn-settings.php:520
 msgid "Exception emails domains"
-msgstr "Domínios de e-mails de exceção"
+msgstr "Domínios de e-mail excluídos"
 
-#: includes/class-mailpn-settings.php:203
-#: includes/class-mailpn-settings.php:204
+#: includes/class-mailpn-settings.php:530
+#: includes/class-mailpn-settings.php:531
 msgid "Exception emails domains list"
-msgstr "Lista de domínios de e-mails de exceção"
+msgstr "Lista de domínios de e-mail excluídos"
+
+#: includes/class-mailpn-post-type-mail.php:715
+#, php-format
+msgid "Expires: %s"
+msgstr "Expira em: %s"
+
+#: includes/class-mailpn-settings.php:1229
+msgid "Export settings"
+msgstr "Exportar configurações"
+
+#: includes/class-mailpn-common.php:289
+msgid "External Service Test"
+msgstr "Teste de serviço externo"
+
+#: includes/class-mailpn-settings.php:842
+msgid "External Service Test (Optional)"
+msgstr "Teste de serviço externo (opcional)"
+
+#: includes/class-mailpn-common.php:279
+msgid "Failed"
+msgstr "Falha"
 
 #: includes/class-mailpn-notifications-manager.php:170
 msgid "Failed to send"
-msgstr "Falha ao enviar"
+msgstr "Não foi possível enviar"
 
-#: includes/class-mailpn-settings.php:579
-msgid "Failed to send email."
-msgstr "Falha ao enviar e-mail."
-
-#: includes/class-mailpn-ajax.php:125 includes/class-mailpn-ajax.php:261
-#: includes/class-mailpn-ajax.php:290
+#: includes/class-mailpn-ajax.php:422 includes/class-mailpn-ajax.php:450
+#: includes/class-mailpn-ajax.php:591 includes/class-mailpn-ajax.php:625
+#: includes/class-mailpn-ajax.php:2150
 msgid "Failed to send test email"
-msgstr "Falha ao enviar e-mail de teste"
+msgstr "Não foi possível enviar o e-mail de teste"
 
-#: includes/class-mailpn-mailing.php:1071
+#: includes/class-mailpn-ajax.php:339
+msgid "Features included:"
+msgstr "Recursos incluídos:"
+
+#: includes/class-mailpn-ajax.php:2550 includes/class-mailpn-forms.php:642
+msgid "File"
+msgstr "Arquivo"
+
+#: includes/class-mailpn-tutorial.php:238
+msgid "Finish Tutorial"
+msgstr "Concluir o tutorial"
+
+#: includes/class-mailpn-mailing.php:2527
 msgid "First of all, access the url below and use any of these credentials:"
 msgstr ""
-"Primeiramente, acesse a url abaixo e utilize qualquer uma dessas credenciais:"
+"Primeiro, acesse o seguinte URL e use qualquer uma destas credenciais:"
 
-#: includes/class-mailpn-mailing.php:459
+#: includes/class-mailpn-mailing.php:830
 msgid "Follow us to keep in touch."
 msgstr "Siga-nos para manter contato."
 
-#: includes/class-mailpn-settings.php:363
-msgid "From Email (SMTP)"
-msgstr "De e-mail (SMTP)"
+#: includes/class-mailpn-settings.php:217
+#| msgid "Font size for H1 headings on mobile. Default: 26px"
+msgid "Font size for H1 headings. Default: 22px"
+msgstr "Tamanho da fonte para cabeçalhos H1. Padrão: 22px"
 
-#: includes/class-mailpn-settings.php:375
+#: includes/class-mailpn-settings.php:230
+msgid "Font size for H2 headings. Default: 18px"
+msgstr "Tamanho da fonte para cabeçalhos H2. Padrão: 18px"
+
+#: includes/class-mailpn-settings.php:243
+msgid "Font size for H3 headings. Default: 16px"
+msgstr "Tamanho da fonte para cabeçalhos H3. Padrão: 16px"
+
+#: includes/class-mailpn-ajax.php:335
+msgid "fonts, sizes, colors"
+msgstr "fontes, tamanhos, cores"
+
+#: includes/class-mailpn-settings.php:352
+msgid "Footer Background Color"
+msgstr "Cor de fundo do rodapé"
+
+#: includes/class-mailpn-settings.php:362
+msgid "Footer Text Color"
+msgstr "Cor do texto do rodapé"
+
+#: includes/class-mailpn-mailing.php:1347
+#: includes/class-mailpn-mailing.php:1488
+#: includes/class-mailpn-mailing.php:1543
+msgid "Force send now"
+msgstr "Enviar agora"
+
+#: includes/class-mailpn-settings.php:496
+msgid "Format all WooCommerce emails"
+msgstr "Formate todos os e-mails WooCommerce"
+
+#: includes/class-mailpn-settings.php:486
+msgid "Format all WordPress emails"
+msgstr "Formate todos os e-mails do WordPress"
+
+#: includes/class-mailpn-common.php:281
+msgid "Found"
+msgstr "encontrado"
+
+#: includes/class-mailpn-ajax.php:2543 includes/class-mailpn-forms.php:635
+msgid "Found %d email send(s) through mailpn"
+msgstr "Foram encontrados e-mails %d enviados via mailpn"
+
+#: includes/class-mailpn-settings.php:768
+msgid "From Email (SMTP)"
+msgstr "Do e-mail (SMTP)"
+
+#: includes/class-mailpn-ajax.php:1384
+msgid "From email not configured or invalid"
+msgstr "O e-mail não está configurado ou é inválido."
+
+#: includes/class-mailpn-settings.php:780
 msgid "From Name (SMTP)"
 msgstr "Nome do remetente (SMTP)"
 
-#: includes/class-mailpn-settings.php:702
-msgid "from now"
-msgstr "a partir de agora"
-
-#: includes/class-mailpn-post-type-mail.php:124
+#: includes/class-mailpn-post-type-mail.php:147
 msgid "From time to time"
-msgstr "De tempos em tempos"
+msgstr "de vez em quando"
 
-#: includes/class-mailpn-notifications.php:116
+#: includes/class-mailpn-ajax.php:1633
+msgid "From:"
+msgstr "De:"
+
+#: includes/class-mailpn-tutorial.php:97
+msgid "Full SMTP configuration and customization"
+msgstr "Configuração e personalização completa do SMTP"
+
+#: includes/class-mailpn-settings.php:878
+msgid "General plugin settings, slugs, and user roles."
+msgstr ""
+"Configurações gerais do plugin, identificadores exclusivos e funções de "
+"usuário."
+
+#: includes/class-mailpn-tutorial.php:103
+msgid "Get Started"
+msgstr "Começar"
+
+#: includes/class-mailpn-common.php:293
+msgid "Global Error Log"
+msgstr "Log de erros globais"
+
+#: includes/class-mailpn-forms.php:575
+msgid "Go back to Mail-Tester and click \"Then check your score\" to see results"
+msgstr ""
+"Retorne ao Mail-Tester e clique em \"Verificar sua pontuação\" para ver os "
+"resultados."
+
+#: includes/class-mailpn-common.php:292
+msgid ""
+"Go back to Mail-Tester and click \"Then check your score\" to see your "
+"deliverability report."
+msgstr ""
+"Retorne ao Mail-Tester e clique em \"Verificar sua pontuação\" para "
+"visualizar seu relatório de capacidade de entrega."
+
+#: includes/class-mailpn-notifications.php:115
 msgid "Go to MailPN templates"
-msgstr "Ir para modelos MailPN"
+msgstr "Vá para modelos MailPN"
 
-#: includes/class-mailpn-mailing.php:1033
-#: includes/class-mailpn-mailing.php:1068 includes/class-mailpn-ajax.php:114
+#: includes/class-mailpn-ajax.php:1284
+msgid "Go to Settings → Email contents and configure \"From Email\" field."
+msgstr ""
+"Vá para Configurações → Conteúdo do e-mail e defina o campo “E-mail do "
+"remetente”."
+
+#: includes/class-mailpn-ajax.php:1385
+msgid ""
+"Go to Settings → Email contents and configure a valid email address in "
+"\"From Email\" field."
+msgstr ""
+"Vá para Configurações → Conteúdo do e-mail e defina um endereço de e-mail "
+"válido no campo \"E-mail do remetente\"."
+
+#: includes/class-mailpn-ajax.php:2585 includes/class-mailpn-forms.php:678
+msgid "Go to templates"
+msgstr "Ir para modelos"
+
+#: includes/class-mailpn-settings.php:216
+msgid "H1 Heading Size (px)"
+msgstr "Tamanho do cabeçalho H1 (px)"
+
+#: includes/class-mailpn-settings.php:229
+msgid "H2 Heading Size (px)"
+msgstr "Tamanho do cabeçalho H2 (px)"
+
+#: includes/class-mailpn-settings.php:242
+msgid "H3 Heading Size (px)"
+msgstr "Tamanho do cabeçalho H3 (px)"
+
+#: includes/class-mailpn-settings.php:335
+msgid "Header & Footer"
+msgstr "Cabeçalho e rodapé"
+
+#: includes/class-mailpn-settings.php:342
+msgid "Header Background Color"
+msgstr "Cor de fundo do cabeçalho"
+
+#: includes/class-mailpn-common.php:268
+msgid "Headers"
+msgstr "Cabeçalhos"
+
+#: includes/class-mailpn-mailing.php:2489
+#: includes/class-mailpn-mailing.php:2524 includes/class-mailpn-ajax.php:333
 msgid "Hello"
 msgstr "Olá"
 
-#: includes/class-mailpn-post-type-mail.php:87
-#: includes/class-mailpn-post-type-mail.php:180
-#: includes/class-mailpn-post-type-mail.php:210
+#: includes/class-mailpn-settings.php:1114
+msgid "Hide image"
+msgstr "Ocultar imagem"
+
+#: includes/class-mailpn-mailing.php:1336
+#: includes/class-mailpn-mailing.php:1477
+#: includes/class-mailpn-mailing.php:1766
+msgid "History"
+msgstr "História"
+
+#: includes/class-mailpn-ajax.php:2314
+msgid "Host is empty"
+msgstr "O host está vazio"
+
+#: includes/class-mailpn-mailing.php:1304
+#: includes/class-mailpn-mailing.php:1426
+#: includes/class-mailpn-mailing.php:1522
+msgid "Hourly"
+msgstr "a cada hora"
+
+#: includes/class-mailpn-post-type-mail.php:110
+#: includes/class-mailpn-post-type-mail.php:203
+#: includes/class-mailpn-post-type-mail.php:233
 msgid "Hours"
 msgstr "Horas"
 
-#: includes/class-mailpn-settings.php:902
+#: includes/class-mailpn-settings.php:2136
 msgid "hours"
 msgstr "horas"
+
+#: includes/class-mailpn-forms.php:530
+msgid "How to get email headers:"
+msgstr "Como obter os cabeçalhos do e-mail:"
+
+#: includes/class-mailpn-forms.php:569
+msgid "How to use Mail-Tester:"
+msgstr "Como usar o Mail-Tester:"
 
 #. Author URI of the plugin
 msgid "https://padresenlanube.com/"
@@ -792,146 +1779,311 @@ msgstr "https://padresenlanube.com/plugins/mailpn/"
 msgid "ID of the post/page where the email was sent from"
 msgstr "ID da postagem/página de onde o e-mail foi enviado"
 
-#: includes/class-mailpn-post-type-mail.php:66
+#: includes/class-mailpn-post-type-mail.php:89
 msgid ""
 "If enabled, the welcome email will be sent after a specified delay instead "
 "of immediately upon user registration."
 msgstr ""
-"Se ativado, o e-mail de boas-vindas será enviado após um atraso especificado,"
-" em vez de imediatamente após o registro do usuário."
+"Se ativado, o e-mail de boas-vindas será enviado após um atraso "
+"especificado, em vez de imediatamente após o registro do usuário."
 
-#: includes/class-mailpn-settings.php:143
+#: includes/class-mailpn-post-type-mail.php:271
+msgid ""
+"If multiple welcome emails target the same user through different roles, "
+"only the first priority email will be sent. This prevents users with "
+"multiple roles from receiving duplicate welcome sequences."
+msgstr ""
+"Se vários emails de boas-vindas forem endereçados ao mesmo usuário com "
+"funções diferentes, apenas o email prioritário será enviado. Isso evita que "
+"usuários com diversas funções recebam sequências de boas-vindas duplicadas."
+
+#: includes/class-mailpn-settings.php:897
+msgid ""
+"If you activate this option the plugin will remove all options on "
+"deactivation. Please, be careful. This process cannot be undone."
+msgstr ""
+"Se você habilitar esta opção, o plugin removerá todas as outras opções após "
+"a desativação. Tenha cuidado, esse processo é irreversível."
+
+#: includes/class-mailpn-settings.php:451
 msgid ""
 "If you complete this field the contents after the password creation link of "
 "the email will be customized with your information."
 msgstr ""
-"Se você preencher este campo, o conteúdo após o link de criação de senha do "
+"Se você preencher este campo, o conteúdo após o link de criação de senha no "
 "e-mail será personalizado com suas informações."
 
-#: includes/class-mailpn-settings.php:171
+#: includes/class-mailpn-settings.php:479
 msgid ""
-"If you complete this field the contents after the reset password link of the "
-"email will be customized with your information."
+"If you complete this field the contents after the reset password link of the"
+" email will be customized with your information."
 msgstr ""
-"Se você preencher este campo, o conteúdo após o link de redefinição de senha "
-"do e-mail será personalizado com suas informações."
+"Se você preencher este campo, o conteúdo após o link de redefinição de senha"
+" no e-mail será personalizado com suas informações."
 
-#: includes/class-mailpn-settings.php:134
+#: includes/class-mailpn-settings.php:442
 msgid ""
-"If you complete this field the contents before the password creation link of "
-"the email will be customized with your information."
+"If you complete this field the contents before the password creation link of"
+" the email will be customized with your information."
 msgstr ""
 "Se você preencher este campo, o conteúdo antes do link de criação de senha "
-"do e-mail será personalizado com suas informações."
+"no e-mail será personalizado com suas informações."
 
-#: includes/class-mailpn-settings.php:162
+#: includes/class-mailpn-settings.php:470
 msgid ""
 "If you complete this field the contents before the reset password link of "
 "the email will be customized with your information."
 msgstr ""
 "Se você preencher este campo, o conteúdo antes do link de redefinição de "
-"senha do e-mail será personalizado com suas informações."
+"senha no e-mail será personalizado com suas informações."
 
-#: includes/class-mailpn-mailing.php:1045
+#: includes/class-mailpn-mailing.php:2501
 msgid "If you didn't make this request, ignore this email or"
 msgstr "Se você não fez esta solicitação, ignore este e-mail ou"
 
-#: includes/class-mailpn-post-type-mail.php:260
+#: includes/class-mailpn-post-type-mail.php:293
 msgid ""
 "If you select this option, the email will be active only in the temporal "
 "frame selected, after the date and time start, and before the date and time "
 "end."
 msgstr ""
-"Se você selecionar esta opção, o e-mail ficará ativo somente no período "
+"Se você selecionar esta opção, o e-mail ficará ativo apenas no período "
 "selecionado, após a data e hora de início e antes da data e hora de término."
 
-#: includes/class-mailpn-settings.php:108
+#: includes/class-mailpn-settings.php:408
 msgid ""
 "If you turn on this options the system will activate users notifications "
 "automatically on new accounts creation. It implieas that contacts will "
 "receive platform communications from the their user creation. Please, take "
 "into account to add this feature in your policies pages."
 msgstr ""
-"Se você ativar esta opção, o sistema ativará notificações de usuários "
-"automaticamente na criação de novas contas. Isso implica que os contatos "
-"receberão comunicações da plataforma a partir da criação do usuário. Por "
-"favor, considere adicionar este recurso nas suas páginas de políticas."
+"Se você ativar esta opção, o sistema ativará automaticamente as notificações"
+" do usuário ao criar novas contas. Isto implica que os contactos receberão "
+"comunicações da plataforma a partir da criação da sua conta. Observe que "
+"você deve adicionar esse recurso nas páginas de sua política."
 
-#: includes/class-mailpn-settings.php:907
-msgid "Immediate"
-msgstr "Imediato"
+#: includes/class-mailpn-mailing.php:1670
+#: includes/class-mailpn-post-type-mail.php:1248
+msgid "Imminent"
+msgstr "Iminente"
 
-#: includes/class-mailpn-post-type-mail.php:124
+#: includes/class-mailpn-settings.php:1226
+msgid "Import settings"
+msgstr "Importar configurações"
+
+#: includes/class-mailpn-post-type-mail.php:147
 msgid "In a specific date"
 msgstr "Em uma data específica"
 
-#: includes/class-mailpn-post-type-mail.php:144
+#: includes/class-mailpn-post-type-mail.php:167
 msgid "In a specific day each month"
 msgstr "Em um dia específico de cada mês"
 
-#: includes/class-mailpn-post-type-mail.php:144
+#: includes/class-mailpn-post-type-mail.php:167
 msgid "In a specific day each week"
 msgstr "Em um dia específico de cada semana"
 
-#: includes/class-mailpn-post-type-mail.php:144
+#: includes/class-mailpn-post-type-mail.php:167
 msgid "In a specific hour each day"
-msgstr "Em uma hora específica de cada dia"
+msgstr "Em um horário específico todos os dias"
 
-#: includes/class-mailpn-post-type-mail.php:144
+#: includes/class-mailpn-post-type-mail.php:167
 msgid "In a specific minute each hour"
 msgstr "Em um minuto específico a cada hora"
 
-#: includes/class-mailpn-post-type-mail.php:144
+#: includes/class-mailpn-post-type-mail.php:167
 msgid "In a specific month each year"
-msgstr "Em um mês específico de cada ano"
+msgstr "Em um mês específico a cada ano"
 
-#: includes/class-mailpn-post-type-mail.php:144
+#: includes/class-mailpn-post-type-mail.php:167
 msgid "In a specific week each year"
 msgstr "Em uma semana específica de cada ano"
 
-#: includes/class-mailpn-settings.php:718
-msgid "Inactive or needs attention"
-msgstr "Inativo ou precisa de atenção"
+#: includes/class-mailpn-post-type-mail.php:940
+msgid "In queue"
+msgstr "na fila"
+
+#: includes/class-mailpn-ajax.php:2527
+msgid "Inline HTML content"
+msgstr "Conteúdo HTML embutido"
+
+#: includes/class-mailpn-settings.php:1268
+msgid "Install"
+msgstr "Instalar"
+
+#: includes/class-mailpn-settings.php:1302
+msgid "Installing..."
+msgstr "Instalando..."
+
+#: includes/class-mailpn-post-type-mail.php:1066
+msgid "Invalid email template."
+msgstr "Modelo de e-mail inválido."
+
+#: includes/class-mailpn-settings.php:1300
+msgid "Invalid JSON file."
+msgstr "Arquivo JSON inválido."
+
+#: includes/class-mailpn-ajax.php:1748
+msgid "Invalid parameters."
+msgstr "Parâmetros inválidos."
+
+#: includes/class-mailpn-ajax.php:249
+msgid "Invalid record data"
+msgstr "Dados cadastrais inválidos"
+
+#: includes/class-mailpn-ajax.php:662
+msgid "Invalid role specified."
+msgstr "Função especificada inválida."
+
+#: includes/class-mailpn-mailing.php:990
+msgid "Invalid token."
+msgstr "Token inválido."
+
+#: includes/class-mailpn-ajax.php:1776
+msgid "Invalid user."
+msgstr "Usuário inválido."
 
 #: includes/class-mailpn-post-type-rec.php:93
 msgid "IP address of originating server"
 msgstr "Endereço IP do servidor de origem"
 
-#: includes/class-mailpn-notifications.php:47
+#: includes/class-mailpn-notifications.php:46
 msgid ""
 "It looks like the link followed has expired. Please, set your notification "
 "preferences."
 msgstr ""
-"Parece que o link acessado expirou. Por favor, defina suas preferências de "
+"Parece que o link que você seguiu expirou. Configure suas preferências de "
 "notificação."
 
-#: includes/class-mailpn-notifications-manager.php:552
+#: includes/class-mailpn-notifications-manager.php:488
 msgid "Just now"
-msgstr "Agora mesmo"
+msgstr "Neste momento"
 
-#: includes/class-mailpn-dashboard.php:180
+#: includes/class-mailpn-dashboard.php:38
+msgid "Last 24 hours"
+msgstr "Últimas 24 horas"
+
+#: includes/class-mailpn-dashboard.php:59
+msgid "Last 24 hours trend"
+msgstr "Tendência das últimas 24 horas"
+
+#: includes/class-mailpn-dashboard.php:40
+msgid "Last 30 days"
+msgstr "Últimos 30 dias"
+
+#: includes/class-mailpn-dashboard.php:61
+msgid "Last 30 days trend"
+msgstr "Tendência dos últimos 30 dias"
+
+#: includes/class-mailpn-dashboard.php:39
 msgid "Last 7 days"
 msgstr "Últimos 7 dias"
 
-#: includes/class-mailpn-settings.php:709
-msgid "Last Cron Run:"
-msgstr "Última execução do Cron:"
+#: includes/class-mailpn-dashboard.php:60
+msgid "Last 7 days trend"
+msgstr "Tendência dos últimos 7 dias"
+
+#: includes/class-mailpn-ajax.php:2537 includes/class-mailpn-forms.php:629
+#, php-format
+msgid "Last scan: %s"
+msgstr "Última verificação: %s"
+
+#: includes/class-mailpn-post-type-mail.php:946
+msgid "Last sent"
+msgstr "Último enviado"
+
+#: includes/class-mailpn-post-type-mail.php:1118
+#, php-format
+msgid "Last sent: %s"
+msgstr "Última remessa: %s"
+
+#: includes/class-mailpn-dashboard.php:41
+msgid "Last year"
+msgstr "ano passado"
+
+#: includes/class-mailpn-dashboard.php:62
+msgid "Last year trend"
+msgstr "Tendência do ano passado"
 
 #: includes/class-mailpn-settings.php:57
 msgid "Legal name"
 msgstr "Nome legal"
 
-#: includes/class-mailpn-post-type-rec.php:916
+#: includes/class-mailpn-tutorial.php:92
+msgid ""
+"Let us guide you through the main features of this powerful email management"
+" plugin."
+msgstr ""
+"Deixe-nos guiá-lo pelos principais recursos deste poderoso plugin de "
+"gerenciamento de e-mail."
+
+#: includes/class-mailpn-ajax.php:2551 includes/class-mailpn-forms.php:643
+msgid "Line"
+msgstr "Linha"
+
+#: includes/class-mailpn-settings.php:255
+msgid "Line Height"
+msgstr "altura da linha"
+
+#: includes/class-mailpn-settings.php:256
+#| msgid ""
+#| "Line height for email content. Use decimals like 1.6 or percentages like "
+#| "160%. Default: 1.6"
+msgid ""
+"Line height for email content. Use decimals like 1.4 or percentages like "
+"140%. Default: 1.4"
+msgstr ""
+"Espaçamento entre linhas para conteúdo de e-mail. Use decimais como 1,4 ou "
+"porcentagens como 140%. Valor padrão: 1,4"
+
+#: includes/class-mailpn-settings.php:292
+msgid "Link Color"
+msgstr "Cor do link"
+
+#: includes/class-mailpn-ajax.php:1414
+msgid "List-Unsubscribe header configured for all emails"
+msgstr "Cabeçalho List-Unsubscribe definido para todos os e-mails."
+
+#: includes/class-mailpn-settings.php:88
+msgid "Live Preview"
+msgstr "Visualização ao vivo"
+
+#: includes/class-mailpn-tutorial.php:157
+msgid "Live Preview:"
+msgstr "Visualização ao vivo:"
+
+#: includes/class-mailpn-common.php:221
+msgid "Load all {count} errors"
+msgstr "Carregar todos os erros {count}"
+
+#: includes/class-mailpn-common.php:245
+msgid "Load more"
+msgstr "Carregar mais"
+
+#: includes/class-mailpn-common.php:295
+msgid "Loading"
+msgstr "Carregando"
+
+#: includes/class-mailpn-common.php:270
+msgid "Loading error details..."
+msgstr "Carregando detalhes do erro..."
+
+#: includes/class-mailpn-post-type-rec.php:947
 msgid "Loading statistics..."
 msgstr "Carregando estatísticas..."
 
-#: includes/class-mailpn-notifications.php:56
-msgid "Login"
-msgstr "Conecte-se"
+#: includes/class-mailpn-common.php:246
+#: includes/admin/class-mailpn-admin.php:143
+msgid "Loading..."
+msgstr "Carregando..."
 
-#: includes/class-mailpn-forms.php:211
+#: includes/class-mailpn-notifications.php:55
+msgid "Login"
+msgstr "Acesso"
+
+#: includes/class-mailpn-forms.php:227
 msgid "Lowercase & Uppercase"
-msgstr "Letras maiúsculas e minúsculas"
+msgstr "Letras minúsculas e maiúsculas"
 
 #: includes/class-mailpn-post-type-rec.php:131
 #: includes/class-mailpn-post-type-rec.php:132
@@ -940,10 +2092,10 @@ msgstr "Destinatário do correio"
 
 #: includes/class-mailpn-post-type-rec.php:141
 #: includes/class-mailpn-post-type-rec.php:142
-#: includes/class-mailpn-post-type-mail.php:308
-#: includes/class-mailpn-post-type-mail.php:309
+#: includes/class-mailpn-post-type-mail.php:341
+#: includes/class-mailpn-post-type-mail.php:342
 msgid "Mail attachments"
-msgstr "Anexos de e-mail"
+msgstr "Anexos de correio"
 
 #: includes/class-mailpn-taxonomies-mail.php:32
 msgid "Mail categories"
@@ -956,7 +2108,11 @@ msgstr "Detalhes do e-mail"
 #: includes/class-mailpn-post-type-rec.php:149
 #: includes/class-mailpn-post-type-rec.php:150
 msgid "Mail HTML content"
-msgstr "Enviar conteúdo HTML"
+msgstr "Conteúdo HTML do e-mail"
+
+#: includes/class-mailpn-ajax.php:1644
+msgid "Mail Method:"
+msgstr "Método de envio postal:"
 
 #: includes/class-mailpn-post-type-rec.php:187
 msgid "Mail record"
@@ -964,37 +2120,45 @@ msgstr "Registro de correio"
 
 #: includes/class-mailpn-taxonomies-rec.php:32
 msgid "Mail Record categories"
-msgstr "Categorias de registros de correspondência"
+msgstr "Categorias de registro de correio"
 
 #: includes/class-mailpn-post-type-rec.php:188
 msgid "Mail record description"
-msgstr "Descrição do registro de correio"
+msgstr "Descrição do registro de e-mail"
 
 #: includes/class-mailpn-post-type-rec.php:171
 msgid "Mail records"
 msgstr "Registros de correio"
 
-#: includes/class-mailpn-post-type-mail.php:289
-#: includes/class-mailpn-post-type-mail.php:290
-msgid "Mail sending end date"
-msgstr "Data final de envio de e-mail"
+#: includes/class-mailpn-settings.php:646
+msgid ""
+"Mail records older than this number of days will be permanently deleted. "
+"Minimum: 30 days."
+msgstr ""
+"Os registros de e-mail anteriores a esse número de dias serão excluídos "
+"permanentemente. Mínimo: 30 dias."
 
-#: includes/class-mailpn-post-type-mail.php:299
-#: includes/class-mailpn-post-type-mail.php:300
+#: includes/class-mailpn-post-type-mail.php:322
+#: includes/class-mailpn-post-type-mail.php:323
+msgid "Mail sending end date"
+msgstr "Data de término do envio de e-mail"
+
+#: includes/class-mailpn-post-type-mail.php:332
+#: includes/class-mailpn-post-type-mail.php:333
 msgid "Mail sending end time"
 msgstr "Horário de término do envio de e-mail"
 
-#: includes/class-mailpn-post-type-mail.php:269
-#: includes/class-mailpn-post-type-mail.php:270
+#: includes/class-mailpn-post-type-mail.php:302
+#: includes/class-mailpn-post-type-mail.php:303
 msgid "Mail sending start date"
 msgstr "Data de início do envio de e-mail"
 
-#: includes/class-mailpn-post-type-mail.php:279
-#: includes/class-mailpn-post-type-mail.php:280
+#: includes/class-mailpn-post-type-mail.php:312
+#: includes/class-mailpn-post-type-mail.php:313
 msgid "Mail sending start time"
-msgstr "Hora de início do envio de e-mail"
+msgstr "Horário de início do envio de e-mail"
 
-#: includes/class-mailpn-mailing.php:153 includes/class-mailpn-mailing.php:179
+#: includes/class-mailpn-mailing.php:219 includes/class-mailpn-mailing.php:247
 msgid "Mail subject"
 msgstr "Assunto do e-mail"
 
@@ -1002,89 +2166,204 @@ msgstr "Assunto do e-mail"
 msgid "Mail Template"
 msgstr "Modelo de e-mail"
 
-#: includes/class-mailpn-post-type-mail.php:347
+#: includes/class-mailpn-post-type-mail.php:388
 msgid "Mail template"
 msgstr "Modelo de e-mail"
 
-#: includes/class-mailpn-post-type-mail.php:348
+#: includes/class-mailpn-post-type-mail.php:389
 msgid "Mail template description"
 msgstr "Descrição do modelo de e-mail"
 
-#: includes/class-mailpn-post-type-mail.php:408
+#: includes/class-mailpn-post-type-mail.php:449
 msgid "Mail template details"
 msgstr "Detalhes do modelo de e-mail"
 
-#: includes/class-mailpn-post-type-mail.php:331
+#: includes/class-mailpn-post-type-mail.php:372
 msgid "Mail templates"
 msgstr "Modelos de e-mail"
 
-#: includes/class-mailpn-post-type-mail.php:552
+#: includes/class-mailpn-post-type-mail.php:589
 msgid "Mail Type"
 msgstr "Tipo de correio"
 
-#: includes/class-mailpn-settings.php:481
+#: includes/class-mailpn-settings.php:1102
 msgid "Mailing Manager"
-msgstr "Gerente de correspondência"
+msgstr "Administrador de correio"
 
-#: includes/class-mailpn-dashboard.php:166
-msgid "Mailing Manager - Dashboard"
-msgstr "Gerenciador de correspondências - Painel"
-
-#: includes/class-mailpn-settings.php:494
+#: includes/class-mailpn-settings.php:1122
 msgid "Mailing Manager - MAILPN Settings"
-msgstr "Gerenciador de correspondências - Configurações do MAILPN"
+msgstr "Gerenciador de correio - Configurações MAILPN"
 
 #. Name of the plugin
 #: includes/class-mailpn-activator.php:28
+#: includes/class-mailpn-settings.php:1044 includes/class-mailpn-ajax.php:659
+#: includes/class-mailpn-forms.php:451
 msgid "Mailing Manager - PN"
-msgstr "Gerente de Correspondência - PN"
+msgstr "Gerenciador de e-mail - PN"
 
-#: includes/class-mailpn-ajax.php:113
-msgid "MAILPN Test email"
-msgstr "E-mail de teste MAILPN"
+#: includes/class-mailpn-settings.php:1042
+msgid "Mailing Manager - PN Role"
+msgstr "Gestor de correio - Função PN"
 
-#: includes/class-mailpn-mailing.php:502
+#: includes/class-mailpn-settings.php:953
+msgid "Main background color"
+msgstr "Cor de fundo principal"
+
+#: includes/class-mailpn-settings.php:1003
+msgid "Main blue color"
+msgstr "Cor azul principal"
+
+#: includes/class-mailpn-settings.php:963
+msgid "Main border color"
+msgstr "Cor da borda principal"
+
+#: includes/class-mailpn-settings.php:943
+msgid "Main color"
+msgstr "Cor principal"
+
+#: includes/class-mailpn-settings.php:1013
+msgid "Main green color"
+msgstr "Cor verde principal"
+
+#: includes/class-mailpn-mailing.php:873
 msgid "Manage subscription"
 msgstr "Gerenciar assinatura"
 
-#: includes/class-mailpn-notifications-manager.php:657
-#: includes/class-mailpn-notifications-manager.php:660
+#: includes/class-mailpn-settings.php:858
+msgid ""
+"Manage users who have email notifications enabled. Search for users, enable "
+"or disable their notifications, and view their sending history."
+msgstr ""
+"Gerencie usuários com notificações por e-mail ativadas. Pesquise usuários, "
+"ative ou desative suas notificações e verifique seu histórico de envio."
+
+#: includes/class-mailpn-settings.php:1036
+msgid ""
+"Manage which users have the Mailing Manager role. Users with this role can "
+"manage email campaigns and settings."
+msgstr ""
+"Gerencie quais usuários têm a função de Administrador de Email. Os usuários "
+"com esta função podem gerenciar campanhas e configurações de email."
+
+#: includes/class-mailpn-settings.php:955
+msgid "Maps to --mailpn-bg-color-main"
+msgstr "Atribuir a --mailpn-bg-color-main"
+
+#: includes/class-mailpn-settings.php:985
+msgid "Maps to --mailpn-bg-color-main-alt"
+msgstr "Mapas para --mailpn-bg-color-main-alt"
+
+#: includes/class-mailpn-settings.php:965
+msgid "Maps to --mailpn-border-color-main"
+msgstr "Mapas para --mailpn-border-color-main"
+
+#: includes/class-mailpn-settings.php:995
+msgid "Maps to --mailpn-border-color-main-alt"
+msgstr "Mapas para --mailpn-border-color-main-alt"
+
+#: includes/class-mailpn-settings.php:945
+msgid "Maps to --mailpn-color-main"
+msgstr "Mapas para --mailpn-color-main"
+
+#: includes/class-mailpn-settings.php:975
+msgid "Maps to --mailpn-color-main-alt"
+msgstr "Mapeia para --mailpn-color-main-alt"
+
+#: includes/class-mailpn-settings.php:1005
+msgid "Maps to --mailpn-color-main-blue"
+msgstr "Mapeia para --mailpn-color-main-blue"
+
+#: includes/class-mailpn-settings.php:1015
+msgid "Maps to --mailpn-color-main-green"
+msgstr "Mapas para --mailpn-color-main-green"
+
+#: includes/class-mailpn-notifications-manager.php:593
+#: includes/class-mailpn-notifications-manager.php:596
 msgid "Mark all as read"
 msgstr "Marcar tudo como lido"
 
+#: includes/class-mailpn-common.php:153
 #: includes/class-mailpn-notifications-manager.php:141
 #: includes/class-mailpn-notifications-manager.php:144
-#: includes/class-mailpn-notifications-manager.php:223
 msgid "Mark as read"
 msgstr "Marcar como lido"
 
+#: includes/class-mailpn-common.php:154
 #: includes/class-mailpn-notifications-manager.php:148
 #: includes/class-mailpn-notifications-manager.php:151
-#: includes/class-mailpn-notifications-manager.php:224
 msgid "Mark as unread"
-msgstr "Marcar como não lida"
+msgstr "Marcar como não lido"
 
-#: includes/class-mailpn-post-type-mail.php:179
-#: includes/class-mailpn-post-type-mail.php:209
+#: includes/class-mailpn-settings.php:398
+msgid "Maximum emails sent per day"
+msgstr "Máximo de e-mails enviados por dia"
+
+#: includes/class-mailpn-settings.php:181
+msgid ""
+"Maximum width for the email on large screens. The email will be responsive "
+"and adapt to smaller screens. Default: 700"
+msgstr ""
+"Largura máxima do email em telas grandes. O e-mail será responsivo e caberá "
+"em telas menores. Valor padrão: 700"
+
+#: includes/class-mailpn-post-type-mail.php:202
+#: includes/class-mailpn-post-type-mail.php:232
 msgid "Minutes"
 msgstr "Minutos"
 
-#: includes/class-mailpn-settings.php:904
-msgid "minutes"
-msgstr "minutos"
+#: includes/class-mailpn-ajax.php:310 includes/class-mailpn-ajax.php:711
+msgid "Missing email ID."
+msgstr "O endereço de e-mail está faltando."
 
-#: includes/class-mailpn-ajax.php:139
+#: includes/class-mailpn-ajax.php:240
+msgid "Missing record ID"
+msgstr "O ID do registro está faltando"
+
+#: includes/class-mailpn-ajax.php:474
 msgid "Missing required parameters"
-msgstr "Parâmetros obrigatórios ausentes"
+msgstr "Os parâmetros obrigatórios estão faltando"
 
-#: includes/class-mailpn-post-type-mail.php:90
+#: includes/class-mailpn-ajax.php:2025
+msgid "Missing required parameters."
+msgstr "Os parâmetros obrigatórios estão faltando."
+
+#: includes/class-mailpn-settings.php:110
+msgid "Mobile"
+msgstr "Móvel"
+
+#: includes/class-mailpn-settings.php:203
+msgid "Mobile Font Size (px)"
+msgstr "Tamanho da fonte móvel (px)"
+
+#: includes/class-mailpn-tutorial.php:220
+msgid "Monitor email activity in the Dashboard"
+msgstr "Monitore a atividade de e-mail no Painel de Controle"
+
+#: includes/class-mailpn-mailing.php:1307
+#: includes/class-mailpn-mailing.php:1429
+#: includes/class-mailpn-mailing.php:1525
+msgid "Monthly"
+msgstr "Mensalmente"
+
+#: includes/class-mailpn-post-type-mail.php:113
 msgid "Months"
-msgstr "Meses"
+msgstr "meses"
 
-#: includes/class-mailpn-settings.php:656
-#: includes/class-mailpn-settings.php:657
-msgid "N/A"
-msgstr "N / D"
+#: includes/class-mailpn-ajax.php:1343
+msgid "MX records configured"
+msgstr "Registros MX configurados"
+
+#: includes/class-mailpn-ajax.php:1343
+msgid "MX records not found"
+msgstr "Nenhum registro MX encontrado"
+
+#: includes/class-mailpn-tutorial.php:226
+msgid "Need help?"
+msgstr "Você precisa de ajuda?"
+
+#: includes/class-mailpn-common.php:300
+msgid "Network error"
+msgstr "Erro de rede"
 
 #: includes/class-mailpn-taxonomies-mail.php:31
 msgid "New Mail category"
@@ -1094,106 +2373,156 @@ msgstr "Nova categoria de e-mail"
 msgid "New Mail Record category"
 msgstr "Nova categoria de registro de e-mail"
 
-#: includes/class-mailpn-mailing.php:1097
-#: includes/class-mailpn-mailing.php:1099
+#: includes/class-mailpn-mailing.php:2553
+#: includes/class-mailpn-mailing.php:2556
 msgid "New user"
 msgstr "Novo usuário"
 
-#: includes/class-mailpn-settings.php:124
+#: includes/class-mailpn-settings.php:432
 msgid "New user creation welcome email"
 msgstr "E-mail de boas-vindas para criação de novo usuário"
 
-#: includes/class-mailpn-settings.php:107
+#: includes/class-mailpn-settings.php:407
 msgid "New users active notifications"
 msgstr "Notificações ativas de novos usuários"
 
-#: includes/class-mailpn-notifications-manager.php:526
+#: includes/class-mailpn-notifications-manager.php:462
 msgid "Newsletter"
 msgstr "Boletim informativo"
 
-#: includes/class-mailpn-data.php:78
+#: includes/class-mailpn-ajax.php:2516 includes/class-mailpn-data.php:78
 msgid "Newsletter welcome email"
 msgstr "E-mail de boas-vindas do boletim informativo"
 
-#: includes/class-mailpn-settings.php:949
-msgid "Next 10-minute Cron"
-msgstr "Próximo Cron de 10 minutos"
+#: includes/class-mailpn-tutorial.php:278
+msgid "Next"
+msgstr "Seguinte"
 
-#: includes/class-mailpn-settings.php:699
-msgid "Next Cron Execution:"
-msgstr "Próxima execução do Cron:"
+#: includes/class-mailpn-common.php:253
+msgid "Next Batch"
+msgstr "Próximo lote"
 
-#: includes/class-mailpn-settings.php:1991
-msgid "Next Processing"
-msgstr "Próximo processamento"
+#: includes/class-mailpn-mailing.php:1312
+#: includes/class-mailpn-mailing.php:1435
+msgid "Next send:"
+msgstr "Próxima remessa:"
 
-#: includes/class-mailpn-notifications-manager.php:204
+#: includes/class-mailpn-post-type-mail.php:753
+#, php-format
+msgid "Next: %s"
+msgstr "Próximo: %s"
+
+#: includes/class-mailpn-forms.php:939
+msgid "No"
+msgstr "Não"
+
+#: includes/class-mailpn-notifications-manager.php:207
 msgid "No content available"
 msgstr "Nenhum conteúdo disponível"
 
-#: includes/class-mailpn-settings.php:746
-msgid "No debug logs available yet."
-msgstr "Nenhum log de depuração disponível ainda."
+#: includes/class-mailpn-dashboard.php:382
+#: includes/class-mailpn-dashboard.php:489
+msgid "No data for this period."
+msgstr "Não há dados para este período."
 
-#: includes/class-mailpn-settings.php:1887
-msgid "No emails in queue."
-msgstr "Nenhum e-mail na fila."
+#: includes/class-mailpn-ajax.php:1283
+msgid "No email configured. Configure email in settings first."
+msgstr ""
+"Não há e-mail configurado. Primeiro, configure o e-mail nas configurações."
 
-#: includes/class-mailpn-dashboard.php:246
+#: includes/class-mailpn-ajax.php:2541
+msgid "No email sends found through the mailpn system."
+msgstr "Nenhum envio de e-mail foi encontrado através do sistema mailpn."
+
+#: includes/class-mailpn-common.php:236
+msgid "No emails pending in queue"
+msgstr "Não há e-mails pendentes na fila."
+
+#: includes/class-mailpn-dashboard.php:749
 msgid "No emails sent in the last 7 days."
-msgstr "Nenhum e-mail enviado nos últimos 7 dias."
+msgstr "Nenhum e-mail foi enviado nos últimos 7 dias."
 
-#: includes/class-mailpn-forms.php:116
+#: includes/class-mailpn-common.php:264
+msgid "No error details available"
+msgstr "Nenhum detalhe do erro disponível"
+
+#: includes/class-mailpn-common.php:298
+msgid "No errors in log"
+msgstr "Não há erros no registro."
+
+#: includes/class-mailpn-forms.php:131
 msgid "No file found"
 msgstr "Nenhum arquivo encontrado"
 
-#: includes/class-mailpn-notifications.php:115
+#: includes/class-mailpn-forms.php:931
+msgid "No file uploaded"
+msgstr "Nenhum arquivo enviado"
+
+#: includes/class-mailpn-ajax.php:1449
+msgid "No headers provided"
+msgstr "Nenhum cabeçalho fornecido"
+
+#: includes/class-mailpn-forms.php:1021
+msgid "No images uploaded"
+msgstr "Nenhuma imagem enviada"
+
+#: includes/class-mailpn-ajax.php:388
+msgid "No mail server configured (sendmail_path or mail() function)"
+msgstr ""
+"Não há nenhum servidor de e-mail configurado (rota de envio de e-mail ou "
+"função mail())."
+
+#: includes/class-mailpn-notifications.php:114
 msgid ""
 "No newsletter welcome emails configured in MailPN. Please, create one to "
 "make the newsletter work correctly."
 msgstr ""
-"Não há e-mails de boas-vindas para newsletters configurados no MailPN. Crie "
-"um para que a newsletter funcione corretamente."
+"Não há e-mails de boas-vindas de boletins informativos configurados no "
+"MailPN. Por favor, crie um para que o boletim informativo funcione "
+"corretamente."
 
 #: includes/class-mailpn-notifications-manager.php:96
 msgid "No notifications found."
 msgstr "Nenhuma notificação encontrada."
 
-#: includes/class-mailpn-notifications-manager.php:730
-msgid "No notifications section found on this page."
-msgstr "Nenhuma seção de notificações foi encontrada nesta página."
-
-#: includes/class-mailpn-dashboard.php:288
+#: includes/class-mailpn-dashboard.php:778
 msgid "No pending scheduled emails."
-msgstr "Nenhum e-mail agendado pendente."
+msgstr "Não há e-mails agendados pendentes."
 
-#: includes/class-mailpn-settings.php:780
-msgid "No pending scheduled welcome emails."
-msgstr "Não há e-mails de boas-vindas agendados pendentes."
+#: includes/class-mailpn-forms.php:633
+msgid "No scan results yet. Click the button above to scan."
+msgstr ""
+"Nenhum resultado de verificação ainda. Clique no botão acima para "
+"digitalizar."
 
-#: includes/class-mailpn-settings.php:635
-msgid "No pending welcome registrations."
-msgstr "Não há inscrições de boas-vindas pendentes."
+#: includes/class-mailpn-post-type-mail.php:1340
+msgid ""
+"No scheduled sends at this time. Emails will be sent when new users "
+"register."
+msgstr ""
+"No momento, não há remessas programadas. Os e-mails serão enviados quando "
+"novos usuários se registrarem."
 
-#: includes/class-mailpn-settings.php:865
-msgid "No recently sent scheduled welcome emails."
-msgstr "Nenhum e-mail de boas-vindas agendado foi enviado recentemente."
+#: includes/class-mailpn-forms.php:467
+#, php-format
+msgid "No users currently have the %s role."
+msgstr "Atualmente nenhum usuário possui a função %s."
 
-#: includes/class-mailpn-settings.php:661
-msgid "No roles"
-msgstr "Nenhuma função"
+#: includes/class-mailpn-ajax.php:667
+msgid "No users selected."
+msgstr "Nenhum usuário foi selecionado."
 
-#: includes/class-mailpn-notifications-manager.php:279
-msgid "No unread notifications"
-msgstr "Nenhuma notificação não lida"
-
-#: includes/class-mailpn-settings.php:1941
-msgid "No valid recipients"
-msgstr "Nenhum destinatário válido"
-
-#: includes/class-mailpn-settings.php:312
+#: includes/class-mailpn-settings.php:716
 msgid "None"
 msgstr "Nenhum"
+
+#: includes/class-mailpn-common.php:283
+msgid "Not configured"
+msgstr "Não configurado"
+
+#: includes/class-mailpn-common.php:280
+msgid "Not found"
+msgstr "Perdido"
 
 #: includes/class-mailpn-post-type-rec.php:180
 msgid "Not Mail record found"
@@ -1201,200 +2530,304 @@ msgstr "Nenhum registro de e-mail encontrado"
 
 #: includes/class-mailpn-post-type-rec.php:181
 msgid "Not Mail record found in Trash"
-msgstr "Nenhum registro de e-mail encontrado na Lixeira"
+msgstr "Nenhum registro de e-mail encontrado na lixeira"
 
-#: includes/class-mailpn-post-type-mail.php:340
+#: includes/class-mailpn-post-type-mail.php:381
 msgid "Not Mail template found"
 msgstr "Modelo de e-mail não encontrado"
 
-#: includes/class-mailpn-post-type-mail.php:341
+#: includes/class-mailpn-post-type-mail.php:382
 msgid "Not Mail template found in Trash"
-msgstr "Modelo de e-mail não encontrado na Lixeira"
+msgstr "Modelo de e-mail não encontrado na lixeira"
 
-#: includes/class-mailpn-post-type-rec.php:608
+#: includes/class-mailpn-post-type-rec.php:639
+#: includes/class-mailpn-dashboard.php:431
 msgid "Not opened"
 msgstr "Não aberto"
 
-#: includes/class-mailpn-settings.php:704
-#: includes/class-mailpn-settings.php:956
-msgid "Not scheduled"
-msgstr "Não agendado"
+#: includes/class-mailpn-ajax.php:1757
+msgid "Notification status updated successfully."
+msgstr "O status da notificação foi atualizado com sucesso."
 
-#: includes/class-mailpn-settings.php:721
-msgid ""
-"Note: Emails are automatically processed every 10 minutes via WordPress cron."
-" If cron is inactive, you can process them manually using the \"Process "
-"Scheduled Emails\" button below."
-msgstr ""
-"Observação: os e-mails são processados automaticamente a cada 10 minutos "
-"pelo cron do WordPress. Se o cron estiver inativo, você pode processá-los "
-"manualmente usando o botão \"Processar e-mails agendados\" abaixo."
-
-#: includes/class-mailpn-notifications.php:50
+#: includes/class-mailpn-notifications.php:49
 msgid "Notifications"
 msgstr "Notificações"
 
-#: includes/class-mailpn-forms.php:215
+#: includes/class-mailpn-forms.php:231
 msgid "Number (0-9)"
 msgstr "Número (0-9)"
 
-#: includes/class-mailpn-mailing.php:724
+#: includes/class-mailpn-mailing.php:1396 includes/class-mailpn-common.php:248
+#: includes/class-mailpn-post-type-mail.php:732
 msgid "of"
 msgstr "de"
-
-#: includes/class-mailpn-mailing.php:724
-msgid "of total job"
-msgstr "do trabalho total"
 
 #: includes/class-mailpn-data.php:74
 msgid "One time email"
 msgstr "E-mail único"
 
-#: includes/class-mailpn-post-type-mail.php:157
-msgid "Only send once"
-msgstr "Enviar apenas uma vez"
+#: includes/class-mailpn-ajax.php:2511
+msgid "One-time email"
+msgstr "E-mail único"
 
-#: includes/class-mailpn-post-type-mail.php:224
+#: includes/class-mailpn-post-type-mail.php:180
+msgid "Only send once"
+msgstr "Envie apenas uma vez"
+
+#: includes/class-mailpn-post-type-mail.php:247
 msgid "Only specific users will receive"
 msgstr "Somente usuários específicos receberão"
 
-#: includes/class-mailpn-post-type-mail.php:224
+#: includes/class-mailpn-post-type-mail.php:247
 msgid "Only users with specific role will receive"
-msgstr "Somente usuários com função específica receberão"
+msgstr "Somente usuários com uma função específica receberão"
 
-#: includes/admin/class-mailpn-admin.php:124
+#: includes/class-mailpn-forms.php:533
+msgid "Open email → Click three dots (⋮) → Show original"
+msgstr "Abra o e-mail → Clique nos três pontos (⋮) → Mostrar original"
+
+#: includes/class-mailpn-forms.php:534
+msgid "Open email → File → Properties → Copy from \"Internet headers\""
+msgstr ""
+"Abra E-mail → Arquivo → Propriedades → Copiar de “Cabeçalhos da Internet”"
+
+#: includes/class-mailpn-forms.php:535
+msgid "Open email → More → View raw message"
+msgstr "Abrir e-mail → Mais → Ver mensagem original"
+
+#: includes/class-mailpn-forms.php:582
+msgid "Open Mail-Tester"
+msgstr "testador de e-mail aberto"
+
+#: includes/admin/class-mailpn-admin.php:215
 msgid "Open rate"
 msgstr "Taxa de abertura"
 
-#: includes/class-mailpn-post-type-rec.php:447
-#: includes/class-mailpn-post-type-rec.php:537
+#: includes/class-mailpn-dashboard.php:664
+#: includes/admin/class-mailpn-admin.php:124
+#, php-format
+msgid "Open rate (%s)"
+msgstr "Taxa de abertura (%s)"
+
+#: includes/class-mailpn-ajax.php:1396
+msgid "Open tracking disabled - no JavaScript in emails"
+msgstr ""
+"Rastreamento aberto desativado: JavaScript não é permitido em e-mails."
+
+#: includes/class-mailpn-ajax.php:1403
+msgid ""
+"Open tracking enabled - uses inline JavaScript which may affect spam score"
+msgstr ""
+"Rastreamento aberto ativado: usa JavaScript embutido, o que pode afetar a "
+"pontuação de spam."
+
+#: includes/class-mailpn-post-type-rec.php:450
+#: includes/class-mailpn-post-type-rec.php:567
+#: includes/class-mailpn-dashboard.php:431
 #: includes/class-mailpn-notifications-manager.php:177
+#: includes/admin/class-mailpn-admin.php:141
 msgid "Opened"
-msgstr "Aberto"
+msgstr "Abrir"
 
-#: includes/admin/class-mailpn-admin.php:123
+#: includes/admin/class-mailpn-admin.php:214
 msgid "Opened emails"
-msgstr "E-mails abertos"
+msgstr "Abrir e-mails"
 
-#: includes/class-mailpn-notifications.php:44
+#: includes/class-mailpn-notifications.php:43
 msgid "Oppps! We are not able to unsubscribe your account."
-msgstr "Ops! Não conseguimos cancelar a assinatura da sua conta."
+msgstr "Ops! Não podemos cancelar sua conta."
 
-#: includes/class-mailpn-notifications-manager.php:529
+#: includes/class-mailpn-post-type-mail.php:67
+msgid ""
+"Optional subtitle that will be displayed below the title in the email body."
+msgstr "Legenda opcional a ser exibida abaixo do título no corpo do e-mail."
+
+#: includes/class-mailpn-notifications-manager.php:465
 msgid "Order Complete"
 msgstr "Pedido concluído"
 
-#: includes/class-mailpn-notifications-manager.php:528
+#: includes/class-mailpn-notifications-manager.php:464
 msgid "Order Confirmation"
 msgstr "Confirmação do pedido"
 
-#: includes/class-mailpn-forms.php:395 includes/class-mailpn-forms.php:411
+#: includes/class-mailpn-forms.php:411 includes/class-mailpn-forms.php:427
 msgid "Order element"
-msgstr "Elemento de pedido"
+msgstr "Ordenar elemento"
 
-#: includes/class-mailpn-common.php:163
+#: includes/class-mailpn-common.php:214
 msgid "Ordered element"
-msgstr "Elemento ordenado"
+msgstr "elemento ordenado"
 
 #. Author of the plugin
 msgid "Padres en la Nube"
-msgstr "Heróis do Wordpress"
+msgstr "Pais na nuvem"
 
 #: includes/class-mailpn-taxonomies-mail.php:26
 #| msgid "Parent Recipe category"
 msgid "Parent Mail category"
-msgstr "Categoria de correio dos pais"
+msgstr "Categoria superior de correio"
 
 #: includes/class-mailpn-taxonomies-mail.php:27
 #| msgid "Parent Recipe category:"
 msgid "Parent Mail category:"
-msgstr "Categoria de correio dos pais:"
+msgstr "Categoria superior de correio:"
 
 #: includes/class-mailpn-post-type-rec.php:172
 msgid "Parent Mail record"
-msgstr "Registro de correio dos pais"
+msgstr "Registo de correio superior"
 
 #: includes/class-mailpn-taxonomies-rec.php:26
 msgid "Parent Mail Record category"
-msgstr "Categoria de registro de correspondência dos pais"
+msgstr "Categoria superior de registo de correio"
 
 #: includes/class-mailpn-taxonomies-rec.php:27
 msgid "Parent Mail Record category:"
-msgstr "Categoria de registro de correspondência dos pais:"
+msgstr "Categoria superior de registo de correio:"
 
-#: includes/class-mailpn-post-type-mail.php:332
+#: includes/class-mailpn-post-type-mail.php:373
 msgid "Parent Mail template"
-msgstr "Modelo de correspondência para pais"
+msgstr "Modelo de correio superior"
 
-#: includes/class-mailpn-notifications-manager.php:527
+#: includes/class-mailpn-common.php:277
+msgid "Passed"
+msgstr "Aprovado"
+
+#: includes/class-mailpn-ajax.php:2318
+msgid "Password is empty"
+msgstr "A senha está vazia."
+
+#: includes/class-mailpn-notifications-manager.php:463
 msgid "Password Reset"
-msgstr "Redefinição de senha"
+msgstr "Redefinir senha"
 
-#: includes/class-mailpn-mailing.php:1053
+#: includes/class-mailpn-mailing.php:2509
 msgid "Password reset"
-msgstr "Redefinição de senha"
+msgstr "Redefinir senha"
 
-#: includes/class-mailpn-data.php:81
+#: includes/class-mailpn-ajax.php:2508 includes/class-mailpn-data.php:81
 msgid "Password reset email"
-msgstr "E-mail para redefinição de senha"
+msgstr "E-mail de redefinição de senha"
 
-#: includes/class-mailpn-forms.php:207
+#: includes/class-mailpn-forms.php:223
 msgid "Password strength checker"
 msgstr "Verificador de força de senha"
 
-#: includes/class-mailpn-settings.php:1980
-msgid "PAUSED"
-msgstr "PAUSADO"
+#: includes/class-mailpn-forms.php:541
+msgid "Paste complete email headers here:"
+msgstr "Cole os cabeçalhos completos do e-mail aqui:"
 
-#: includes/class-mailpn-settings.php:667
-msgid "Pending"
-msgstr "Pendente"
+#: includes/class-mailpn-common.php:287
+msgid "Paste email headers"
+msgstr "Colar cabeçalhos de e-mail"
 
-#: includes/class-mailpn-settings.php:1872
-msgid "Pending Email Queue"
-msgstr "Fila de e-mails pendentes"
+#: includes/class-mailpn-forms.php:574
+msgid "Paste it below and click \"Send Test Email\""
+msgstr "Cole-o abaixo e clique em “Enviar e-mail de teste”."
 
-#: includes/class-mailpn-settings.php:600
-msgid "Pending registrations processed successfully."
-msgstr "Inscrições pendentes processadas com sucesso."
+#: includes/class-mailpn-forms.php:588
+msgid "Paste the test email address:"
+msgstr "Cole o endereço de e-mail de teste:"
 
-#: includes/class-mailpn-dashboard.php:190
-#: includes/class-mailpn-dashboard.php:216
+#: includes/class-mailpn-common.php:224
+#| msgid "PAUSED"
+msgid "Paused"
+msgstr "em pausa"
+
+#: includes/class-mailpn-common.php:226
+msgid "Paused due to consecutive errors"
+msgstr "Pausa devido a erros consecutivos"
+
+#: includes/class-mailpn-common.php:227
+msgid "Paused due to daily limit"
+msgstr "Pausado devido ao limite diário"
+
+#: includes/class-mailpn-common.php:233
+msgid "Pending Emails"
+msgstr "E-mails pendentes"
+
+#: includes/class-mailpn-mailing.php:1729
+#: includes/class-mailpn-post-type-mail.php:1305
+msgid "Pending registrations (%d)"
+msgstr "Registros pendentes (%d)"
+
+#: includes/class-mailpn-dashboard.php:680
+msgid "Pending scheduled"
+msgstr "Programação pendente"
+
+#: includes/class-mailpn-dashboard.php:734
 msgid "Pending Scheduled Emails"
 msgstr "E-mails agendados pendentes"
 
-#: includes/class-mailpn-settings.php:623
-msgid "Pending Welcome Registrations"
-msgstr "Inscrições de boas-vindas pendentes"
+#: includes/class-mailpn-settings.php:2135
+msgid "per hour"
+msgstr "por hora"
+
+#: includes/class-mailpn-dashboard.php:622
+msgid "Period:"
+msgstr "Período:"
+
+#: includes/class-mailpn-ajax.php:2512
+msgid "Periodic email"
+msgstr "E-mail periódico"
 
 #: includes/class-mailpn-data.php:75
 msgid "Periodic time email"
 msgstr "E-mail periódico"
 
-#: includes/class-mailpn-common.php:145
+#: includes/class-mailpn-tutorial.php:153
+msgid ""
+"Personalize the appearance of your emails with fonts, colors, and styles. "
+"See changes in real-time with the live preview."
+msgstr ""
+"Personalize a aparência dos seus e-mails com fontes, cores e estilos. Veja "
+"as alterações em tempo real com a visualização ao vivo."
+
+#: includes/class-mailpn-common.php:196
 msgid "Please create a new user or login to save the information."
-msgstr "Crie um novo usuário ou faça login para salvar as informações."
+msgstr ""
+"Por favor, crie um novo usuário ou faça login para salvar as informações."
 
-#: includes/class-mailpn-mailing.php:1045
+#: includes/class-mailpn-ajax.php:1687
+msgid "Please enter a search term."
+msgstr "Insira um termo de pesquisa."
+
+#: includes/class-mailpn-ajax.php:1603
+msgid "Please provide a valid email address"
+msgstr "Forneça um endereço de e-mail válido."
+
+#: includes/class-mailpn-mailing.php:2501
 msgid "please report it"
-msgstr "por favor denuncie"
+msgstr "Por favor, denuncie"
 
-#: includes/class-mailpn-notifications.php:53
+#: includes/class-mailpn-notifications.php:52
 msgid "Please, login to edit your preferences."
-msgstr "Por favor, faça login para editar suas preferências."
+msgstr "Faça login para editar suas preferências."
 
-#: includes/class-mailpn-settings.php:490
-#: includes/class-mailpn-dashboard.php:162
-#: includes/class-mailpn-dashboard.php:162
+#: includes/class-mailpn-ajax.php:2547 includes/class-mailpn-forms.php:639
+msgid "Plugin"
+msgstr "plug-in"
+
+#: includes/class-mailpn-settings.php:651
+msgid "Plugin Email Scanner"
+msgstr "Verificador de e-mail (plug-in)"
+
+#: includes/class-mailpn-settings.php:1113
+#: includes/class-mailpn-dashboard.php:614
+#: includes/class-mailpn-dashboard.php:614
 msgid "Plugin main Banner"
-msgstr "Banner principal do plugin"
+msgstr "Banner principal do plug-in"
+
+#: includes/class-mailpn-ajax.php:2315
+msgid "Port is empty"
+msgstr "A porta está vazia"
 
 #: includes/class-mailpn-functions-post.php:140
 msgid "Post creation failed, could not find original post:"
 msgstr ""
-"Falha na criação da postagem, não foi possível encontrar a postagem original:"
+"Falha na criação da postagem, não foi possível encontrar a postagem "
+"original:"
 
-#: includes/class-mailpn-ajax.php:158
+#: includes/class-mailpn-ajax.php:493
 msgid "Post not found"
 msgstr "Postagem não encontrada"
 
@@ -1403,7 +2836,7 @@ msgctxt "Post Type general name"
 msgid "Mail records"
 msgstr "Registros de correio"
 
-#: includes/class-mailpn-post-type-mail.php:329
+#: includes/class-mailpn-post-type-mail.php:370
 msgctxt "Post Type general name"
 msgid "Mail templates"
 msgstr "Modelos de e-mail"
@@ -1413,76 +2846,79 @@ msgctxt "Post Type singular name"
 msgid "Mail record"
 msgstr "Registro de correio"
 
-#: includes/class-mailpn-post-type-mail.php:330
+#: includes/class-mailpn-post-type-mail.php:371
 msgctxt "Post Type singular name"
 msgid "Mail template"
 msgstr "Modelo de e-mail"
 
-#: includes/class-mailpn-settings.php:616
-msgid "Process Pending Registrations"
-msgstr "Processo Pendente de Registros"
+#: includes/class-mailpn-post-type-mail.php:270
+msgid "Priority welcome email"
+msgstr "E-mail de boas-vindas prioritário"
 
-#: includes/class-mailpn-settings.php:1861
-msgid "Process Queue Now"
-msgstr "Processar fila agora"
+#: includes/class-mailpn-common.php:242
+msgid "Processing queue"
+msgstr "Fila de processamento"
 
-#: includes/class-mailpn-settings.php:612
-msgid "Process Scheduled Emails"
-msgstr "Processar e-mails agendados"
-
-#: includes/class-mailpn-settings.php:728
-msgid "Process Scheduled Emails Now"
-msgstr "Processe e-mails agendados agora"
-
-#: includes/class-mailpn-settings.php:666
-msgid "Processed"
-msgstr "Processado"
-
-#: includes/class-mailpn-notifications-manager.php:225
+#: includes/class-mailpn-common.php:155
 msgid "Processing..."
-msgstr "Processamento..."
+msgstr "Tratamento..."
 
-#: includes/class-mailpn-mailing.php:732
+#: includes/class-mailpn-ajax.php:2507
+msgid "Programmatic email (inline content)"
+msgstr "E-mail programático (conteúdo online)"
+
+#: includes/class-mailpn-mailing.php:1515
+#: includes/class-mailpn-mailing.php:1615
 msgid "Publish or update to begin sending."
 msgstr "Publique ou atualize para começar a enviar."
 
-#: includes/class-mailpn-data.php:76
+#: includes/class-mailpn-ajax.php:2513 includes/class-mailpn-data.php:76
 msgid "Published content email"
-msgstr "E-mail de conteúdo publicado"
+msgstr "Email com conteúdo publicado"
 
-#: includes/class-mailpn-settings.php:1901
-msgid "Queue Count"
-msgstr "Contagem de filas"
+#: includes/class-mailpn-common.php:222
+msgid "Queue Details"
+msgstr "Detalhes da cauda"
 
-#: includes/class-mailpn-settings.php:1968
-msgid "Queue Statistics"
-msgstr "Estatísticas de fila"
+#: includes/class-mailpn-mailing.php:1449
+msgid "Queue Paused"
+msgstr "Fila pausada"
 
-#: includes/class-mailpn-settings.php:1979
+#: includes/class-mailpn-common.php:241
+msgid "Queue resumed successfully"
+msgstr "A fila foi retomada com sucesso."
+
+#: includes/class-mailpn-common.php:223
 msgid "Queue Status"
 msgstr "Status da fila"
 
-#: includes/class-mailpn-settings.php:813
-msgid "Ready to send"
-msgstr "Pronto para enviar"
+#: includes/class-mailpn-common.php:231
+msgid "Rate limit"
+msgstr "Limite de taxa"
 
-#: includes/class-mailpn-dashboard.php:178
-msgid "Recent Sent Emails"
-msgstr "E-mails enviados recentemente"
+#: includes/class-mailpn-forms.php:622
+msgid "Re-scan"
+msgstr "Digitalizar novamente"
 
-#: includes/class-mailpn-dashboard.php:202
-msgid "Recent Sent Emails - Last 7 Days"
-msgstr "E-mails enviados recentemente - últimos 7 dias"
+#: includes/class-mailpn-post-type-mail.php:819
+msgid "Ready"
+msgstr "Pronto"
 
-#: includes/class-mailpn-settings.php:854
-msgid "Recently Sent Scheduled Emails"
-msgstr "E-mails agendados enviados recentemente"
+#: includes/class-mailpn-ajax.php:337
+msgid "real-time"
+msgstr "em tempo real"
 
+#: includes/class-mailpn-common.php:294
+msgid "Recent errors from all email sending attempts"
+msgstr "Erros recentes em todas as tentativas de envio de email"
+
+#: includes/class-mailpn-common.php:260
 #: includes/class-mailpn-post-type-rec.php:445
-#: includes/class-mailpn-dashboard.php:255
-#: includes/class-mailpn-dashboard.php:297
+#: includes/class-mailpn-dashboard.php:394
+#: includes/class-mailpn-dashboard.php:756
+#: includes/class-mailpn-dashboard.php:785
 msgid "Recipient"
-msgstr "Destinatário"
+msgstr "Beneficiário"
 
 #: includes/class-mailpn-post-type-rec.php:112
 msgid "Recipient Email"
@@ -1492,81 +2928,166 @@ msgstr "E-mail do destinatário"
 msgid "Recipient email address"
 msgstr "Endereço de e-mail do destinatário"
 
-#: includes/class-mailpn-settings.php:1900
-msgid "Recipients"
-msgstr "Destinatários"
+#: includes/class-mailpn-common.php:284
+#: includes/class-mailpn-settings.php:1257
+msgid "Recommended"
+msgstr "Recomendado"
 
-#: includes/class-mailpn-settings.php:643
-msgid "Registration Time"
-msgstr "Horário de inscrição"
+#: includes/class-mailpn-settings.php:1243
+msgid "Recommended Plugins"
+msgstr "Plug-ins recomendados"
 
-#: includes/class-mailpn-settings.php:839
-msgid "Remove"
-msgstr "Remover"
+#: includes/class-mailpn-settings.php:1219
+msgid "Recommended plugins"
+msgstr "Plug-ins recomendados"
 
-#: includes/class-mailpn-settings.php:1952
-msgid "Remove All"
-msgstr "Remover tudo"
+#: includes/class-mailpn-common.php:269
+msgid "Record ID"
+msgstr "ID de registro"
 
-#: includes/class-mailpn-forms.php:399 includes/class-mailpn-forms.php:415
+#: includes/class-mailpn-forms.php:480
+#, php-format
+msgid "Remove %s Role"
+msgstr "Excluir função %s"
+
+#: includes/class-mailpn-forms.php:415 includes/class-mailpn-forms.php:431
 msgid "Remove element"
-msgstr "Remover elemento"
+msgstr "Excluir elemento"
 
-#: includes/class-mailpn-forms.php:460
+#: includes/class-mailpn-common.php:244
+msgid "Remove from queue"
+msgstr "Remover da fila"
+
+#: includes/class-mailpn-settings.php:896
+msgid "Remove plugin options on deactivation"
+msgstr "Remova as opções do plugin após a desativação."
+
+#: includes/class-mailpn-forms.php:789 includes/class-mailpn-forms.php:869
 msgid "Required field"
 msgstr "Campo obrigatório"
 
-#: includes/class-mailpn-mailing.php:706
-msgid "Resend emails"
-msgstr "Reenviar e-mails"
+#: includes/class-mailpn-common.php:215
+msgid "Resend emails with errors"
+msgstr "Reenviar e-mails com erros"
 
-#: includes/class-mailpn-mailing.php:1039
+#: includes/class-mailpn-mailing.php:1357
+msgid "Resend errors"
+msgstr "Erros de encaminhamento"
+
+#: includes/class-mailpn-mailing.php:1352
+msgid "Resend to all"
+msgstr "Encaminhe para todos"
+
+#: includes/class-mailpn-mailing.php:2495
 msgid "Reset your password"
 msgstr "Redefinir sua senha"
+
+#: includes/class-mailpn-ajax.php:343
+msgid "Responsive design"
+msgstr "Design Responsivo"
 
 #: includes/class-mailpn-post-type-rec.php:446
 msgid "Result"
 msgstr "Resultado"
 
-#: includes/class-mailpn-post-type-mail.php:237
-#: includes/class-mailpn-post-type-mail.php:238
-msgid "Roles receiving the email"
-msgstr "Funções que recebem o e-mail"
+#: includes/class-mailpn-mailing.php:1468 includes/class-mailpn-common.php:240
+msgid "Resume Queue"
+msgstr "Retomar fila"
 
-#: includes/class-mailpn-settings.php:411
+#: includes/class-mailpn-common.php:239
+msgid "Resuming..."
+msgstr "Retomando..."
+
+#: includes/class-mailpn-post-type-rec.php:551
+msgid "Retry"
+msgstr "Tentar novamente"
+
+#: includes/class-mailpn-ajax.php:1537
+#, php-format
+msgid "Return-Path configured: %s"
+msgstr "Rota de retorno configurada: %s"
+
+#: includes/class-mailpn-ajax.php:1544
+msgid "Return-Path not found"
+msgstr "Rota de retorno não encontrada"
+
+#: includes/class-mailpn-post-type-mail.php:260
+#: includes/class-mailpn-post-type-mail.php:261
+msgid "Roles receiving the email"
+msgstr "Funções que recebem o email"
+
+#: includes/class-mailpn-post-type-mail.php:621
+msgid "Roles receiving this email"
+msgstr "Funções que recebem este e-mail"
+
+#: includes/class-mailpn-settings.php:1161
+#: includes/class-mailpn-settings.php:1233
 msgid "Save options"
 msgstr "Salvar opções"
 
-#: includes/class-mailpn-common.php:146
+#: includes/class-mailpn-common.php:197
 msgid "Saved successfully"
 msgstr "Salvo com sucesso"
 
-#: includes/class-mailpn-settings.php:814
+#: includes/class-mailpn-settings.php:652
+msgid ""
+"Scan all active plugins for wp_mail() calls to identify which plugins send "
+"emails."
+msgstr ""
+"Verifica todos os plug-ins ativos em busca de chamadas para wp_mail() para "
+"identificar quais plug-ins enviam e-mails."
+
+#: includes/class-mailpn-forms.php:622
+msgid "Scan Plugins for Emails"
+msgstr "Verifique plug-ins em busca de e-mails"
+
+#: includes/class-mailpn-ajax.php:2064
+#, php-format
+msgid "Scanner Test: %s (line %d)"
+msgstr "Teste do scanner: %s (linha %d)"
+
+#: includes/class-mailpn-tutorial.php:95
+msgid "Schedule and queue email delivery"
+msgstr "Agendar e enfileirar a entrega de e-mail"
+
+#: includes/class-mailpn-post-type-mail.php:782
 msgid "Scheduled"
 msgstr "Agendado"
 
-#: includes/class-mailpn-dashboard.php:296
+#: includes/class-mailpn-dashboard.php:784
 msgid "Scheduled Date"
 msgstr "Data agendada"
 
-#: includes/class-mailpn-settings.php:593
-msgid "Scheduled email removed successfully."
-msgstr "E-mail agendado removido com sucesso."
+#: includes/class-mailpn-mailing.php:1660
+#: includes/class-mailpn-post-type-mail.php:983
+#: includes/class-mailpn-post-type-mail.php:1236
+#| msgid "Scheduled Time"
+msgid "Scheduled date"
+msgstr "Data agendada"
 
-#: includes/class-mailpn-settings.php:540
-msgid "Scheduled emails processed successfully."
-msgstr "E-mails agendados foram processados com sucesso."
+#: includes/class-mailpn-common.php:258
+msgid "Scheduled for"
+msgstr "Agendado para"
 
-#: includes/class-mailpn-settings.php:792
-#: includes/class-mailpn-settings.php:877
-msgid "Scheduled Time"
-msgstr "Horário agendado"
+#: includes/class-mailpn-mailing.php:1654
+#: includes/class-mailpn-post-type-mail.php:1230
+msgid "Scheduled sends (%d)"
+msgstr "Remessas programadas (%d)"
 
-#: includes/class-mailpn-settings.php:689
-msgid "Scheduled Welcome Emails"
-msgstr "E-mails de boas-vindas agendados"
+#: includes/class-mailpn-mailing.php:1513
+msgid "Scheduled — will be sent on the next cron cycle."
+msgstr "Agendado: Será enviado no próximo ciclo cron."
 
-#: includes/admin/class-mailpn-admin.php:94
+#: includes/class-mailpn-post-type-mail.php:708
+#, php-format
+msgid "Scheduled: %s"
+msgstr "Programado: %s"
+
+#: includes/class-mailpn-forms.php:725
+msgid "Search"
+msgstr "Pesquisar"
+
+#: includes/admin/class-mailpn-admin.php:107
 msgid "Search emails..."
 msgstr "Pesquisar e-mails..."
 
@@ -1577,18 +3098,34 @@ msgstr "Pesquisar categorias de e-mail"
 
 #: includes/class-mailpn-taxonomies-rec.php:24
 msgid "Search Mail Record categories"
-msgstr "Pesquisar categorias de registros de e-mail"
+msgstr "Pesquisar categorias de registro de e-mail"
 
 #: includes/class-mailpn-post-type-rec.php:179
 msgid "Search Mail records"
 msgstr "Pesquisar registros de e-mail"
 
-#: includes/class-mailpn-post-type-mail.php:339
+#: includes/class-mailpn-post-type-mail.php:380
 msgid "Search Mail templates"
 msgstr "Pesquisar modelos de e-mail"
 
-#: includes/class-mailpn-settings.php:1734
-#: includes/class-mailpn-settings.php:1754
+#: includes/class-mailpn-forms.php:717
+msgid "Search user by email or name:"
+msgstr "Pesquise usuário por e-mail ou nome:"
+
+#: includes/class-mailpn-forms.php:733
+msgid "Searching users..."
+msgstr "Procurando usuários..."
+
+#: includes/class-mailpn-ajax.php:330
+msgid "Secondary Subtitle (H2)"
+msgstr "Legenda secundária (H2)"
+
+#: includes/class-mailpn-ajax.php:654
+msgid "Security check failed."
+msgstr "A verificação de segurança falhou."
+
+#: includes/class-mailpn-settings.php:2025
+#: includes/class-mailpn-settings.php:2045
 msgid "Security check failed: invalid nonce"
 msgstr "Falha na verificação de segurança: nonce inválido"
 
@@ -1598,100 +3135,202 @@ msgstr "Falha na verificação de segurança: nonce inválido."
 
 #: includes/class-mailpn-ajax-nopriv.php:25 includes/class-mailpn-ajax.php:25
 msgid "Security check failed: Nonce is required."
-msgstr "Falha na verificação de segurança: Nonce é necessário."
+msgstr "Falha na verificação de segurança: Nonce necessário."
 
-#: includes/class-mailpn-forms.php:260
+#: includes/class-mailpn-forms.php:276
 msgid "Select an option"
 msgstr "Selecione uma opção"
 
-#: includes/class-mailpn-common.php:157
+#: includes/class-mailpn-common.php:208
 msgid "Select audio"
 msgstr "Selecione o áudio"
 
-#: includes/class-mailpn-common.php:158
+#: includes/class-mailpn-common.php:209
 msgid "Select audios"
 msgstr "Selecione áudios"
 
-#: includes/class-mailpn-common.php:161
+#: includes/class-mailpn-common.php:212
 msgid "Select file"
 msgstr "Selecione o arquivo"
 
-#: includes/class-mailpn-common.php:162
+#: includes/class-mailpn-common.php:213
 msgid "Select files"
-msgstr "Selecionar arquivos"
+msgstr "Selecione os arquivos"
 
-#: includes/class-mailpn-common.php:149
+#: includes/class-mailpn-common.php:200
 msgid "Select image"
 msgstr "Selecione a imagem"
 
-#: includes/class-mailpn-common.php:150
+#: includes/class-mailpn-common.php:201
 msgid "Select images"
 msgstr "Selecione imagens"
 
-#: includes/class-mailpn-post-type-mail.php:96
-#: includes/class-mailpn-post-type-mail.php:186
-#: includes/class-mailpn-post-type-mail.php:216
+#: includes/class-mailpn-settings.php:162
+msgid "Select the font family for email content."
+msgstr "Selecione a família de fontes para o conteúdo do email."
+
+#: includes/class-mailpn-post-type-mail.php:119
+#: includes/class-mailpn-post-type-mail.php:209
+#: includes/class-mailpn-post-type-mail.php:239
 msgid "Select time unit"
 msgstr "Selecione a unidade de tempo"
 
-#: includes/class-mailpn-common.php:153
+#: includes/class-mailpn-forms.php:470
+msgid "Select Users"
+msgstr "Selecione usuários"
+
+#: includes/class-mailpn-common.php:204
 msgid "Select video"
 msgstr "Selecione o vídeo"
 
-#: includes/class-mailpn-common.php:154
+#: includes/class-mailpn-common.php:205
 msgid "Select videos"
 msgstr "Selecione vídeos"
 
-#: includes/class-mailpn-settings.php:153
+#: includes/class-mailpn-mailing.php:1343
+#: includes/class-mailpn-mailing.php:1485
+#: includes/class-mailpn-mailing.php:1540
+msgid "Send"
+msgstr "Enviar"
+
+#: includes/class-mailpn-settings.php:461
 msgid "Send a custom Password reset email instead of the WP template."
 msgstr ""
 "Envie um e-mail personalizado de redefinição de senha em vez do modelo WP."
 
-#: includes/class-mailpn-settings.php:125
+#: includes/class-mailpn-settings.php:433
 msgid "Send a New user creation welcome email instead of the WP template."
 msgstr ""
-"Envie um e-mail de boas-vindas para criação de novo usuário em vez do modelo "
-"WP."
+"Envie um e-mail de boas-vindas para criação de novos usuários em vez do "
+"modelo WP."
 
-#: includes/class-mailpn-settings.php:258
+#: includes/class-mailpn-settings.php:827
+msgid ""
+"Send a test email to yourself, then copy and paste the complete email "
+"headers here for deep analysis. This will check authentication results, DKIM"
+" signatures, SPF validation, and more."
+msgstr ""
+"Envie um e-mail de teste para você mesmo e copie e cole os cabeçalhos "
+"completos aqui para uma análise completa. Isso verificará os resultados da "
+"autenticação, assinaturas DKIM, validação SPF e muito mais."
+
+#: includes/class-mailpn-settings.php:618
 msgid ""
 "Send an email to the administrator account whenever an error is produced on "
 "sending. It can reduce dramatically the number of emails sent to the users."
 msgstr ""
-"Envie um e-mail para a conta do administrador sempre que ocorrer um erro no "
+"Envie um e-mail para a conta do administrador sempre que ocorrer um erro de "
 "envio. Isso pode reduzir drasticamente o número de e-mails enviados aos "
 "usuários."
 
-#: includes/class-mailpn-settings.php:257
+#: includes/class-mailpn-settings.php:617
 msgid "Send errors to admin account"
-msgstr "Enviar erros para a conta de administrador"
+msgstr "Envie erros para a conta do administrador"
 
-#: includes/class-mailpn-settings.php:834
-msgid "Send Now"
-msgstr "Enviar agora"
+#: includes/class-mailpn-post-type-mail.php:1019
+#: includes/class-mailpn-post-type-mail.php:1181
+msgid "Send history"
+msgstr "Enviar histórico"
 
-#: includes/class-mailpn-mailing.php:754 includes/class-mailpn-mailing.php:1113
+#: includes/class-mailpn-post-type-mail.php:930
+msgid "Send overview"
+msgstr "Enviar resumo"
+
+#: includes/class-mailpn-ajax.php:2592 includes/class-mailpn-forms.php:685
+msgid "Send Test"
+msgstr "Enviar comprovante"
+
+#: includes/class-mailpn-common.php:291 includes/class-mailpn-forms.php:597
+msgid "Send Test Email"
+msgstr "Enviar e-mail de teste"
+
+#: includes/class-mailpn-mailing.php:1368
+#: includes/class-mailpn-mailing.php:1499
+#: includes/class-mailpn-mailing.php:1553
+#: includes/class-mailpn-mailing.php:1779
+#: includes/class-mailpn-mailing.php:2570
 msgid "Send test email"
 msgstr "Enviar e-mail de teste"
 
-#: includes/class-mailpn-mailing.php:728
-msgid "Sending"
-msgstr "Enviando"
+#: includes/class-mailpn-ajax.php:2334
+msgid "Sender email (From) is not configured in plugin settings"
+msgstr ""
+"O e-mail do remetente (De) não está configurado nas configurações do plugin."
 
-#: includes/class-mailpn-post-type-mail.php:107
-#: includes/class-mailpn-post-type-mail.php:108
-#: includes/class-mailpn-post-type-mail.php:137
-#: includes/class-mailpn-post-type-mail.php:138
-#: includes/class-mailpn-post-type-mail.php:147
-#: includes/class-mailpn-post-type-mail.php:148
+#: includes/class-mailpn-post-type-mail.php:666
+msgid "Sending delay"
+msgstr "Atraso no envio"
+
+#: includes/class-mailpn-common.php:229
+msgid "Sending Limits"
+msgstr "Limites de envio"
+
+#: includes/class-mailpn-common.php:254
+msgid "Sending now"
+msgstr "Enviando agora"
+
+#: includes/class-mailpn-post-type-mail.php:130
+#: includes/class-mailpn-post-type-mail.php:131
+#: includes/class-mailpn-post-type-mail.php:160
+#: includes/class-mailpn-post-type-mail.php:161
+#: includes/class-mailpn-post-type-mail.php:170
+#: includes/class-mailpn-post-type-mail.php:171
 msgid "Sending period"
 msgstr "Período de envio"
 
-#: includes/admin/class-mailpn-admin.php:131
+#: includes/class-mailpn-mailing.php:1454
+msgid ""
+"Sending stopped automatically due to %d consecutive errors (limit: %d)."
+msgstr ""
+"O envio foi interrompido automaticamente devido a erros %d consecutivos "
+"(limite: %d)."
+
+#: includes/class-mailpn-common.php:257
+msgid "Sending tomorrow"
+msgstr "vou enviar amanhã"
+
+#: includes/class-mailpn-mailing.php:1389 includes/class-mailpn-common.php:219
+#: includes/class-mailpn-post-type-mail.php:729
+#| msgid "Sending"
+msgid "Sending..."
+msgstr "Enviando..."
+
+#: includes/class-mailpn-settings.php:1083
+#: includes/class-mailpn-settings.php:1084
+msgid "Sendings"
+msgstr "Envio"
+
+#: includes/class-mailpn-ajax.php:2328
+msgid ""
+"sendmail_path is not configured on this server — PHP mail() may not work"
+msgstr ""
+"sendmail_path não está configurado neste servidor; A função mail() do PHP "
+"pode não funcionar."
+
+#: includes/class-mailpn-mailing.php:1370
+#: includes/class-mailpn-mailing.php:1501
+#: includes/class-mailpn-mailing.php:1555
+#: includes/class-mailpn-mailing.php:1781
+msgid "Sends to your email, bypassing queue"
+msgstr ""
+"Envie o e-mail diretamente para sua caixa de entrada, sem passar pela fila."
+
+#: includes/class-mailpn-mailing.php:1290
+#: includes/class-mailpn-post-type-mail.php:763
+#: includes/class-mailpn-post-type-mail.php:810
+#: includes/admin/class-mailpn-admin.php:140
+msgid "Sent"
+msgstr "Enviado"
+
+#: includes/admin/class-mailpn-admin.php:222
 msgid "Sent emails"
 msgstr "E-mails enviados"
 
-#: includes/class-mailpn-post-type-rec.php:516
+#: includes/class-mailpn-ajax.php:335
+msgid "sent from the MAILPN plugin. You can customize the"
+msgstr "enviado do plugin MAILPN. Você pode personalizar o"
+
+#: includes/class-mailpn-post-type-rec.php:537
 msgid "Sent from:"
 msgstr "Enviado de:"
 
@@ -1699,128 +3338,325 @@ msgstr "Enviado de:"
 msgid "Sent successfully"
 msgstr "Enviado com sucesso"
 
-#: includes/class-mailpn-settings.php:878
-msgid "Sent Time"
-msgstr "Hora de envio"
+#: includes/class-mailpn-common.php:230 includes/class-mailpn-common.php:251
+msgid "Sent today"
+msgstr "Enviado hoje"
 
-#: includes/admin/class-mailpn-admin.php:126
+#: includes/admin/class-mailpn-admin.php:217
 msgid "Sent vs Opened"
-msgstr "Enviado vs Aberto"
+msgstr "Enviado x aberto"
+
+#: includes/class-mailpn-common.php:267
+msgid "Server IP"
+msgstr "Endereço IP do servidor"
 
 #: includes/class-mailpn-post-type-rec.php:92
 msgid "Server IP Address"
 msgstr "Endereço IP do servidor"
 
-#: includes/class-mailpn-settings.php:238
+#: includes/class-mailpn-tutorial.php:187
+msgid "Set authentication credentials"
+msgstr "Definir credenciais de autenticação"
+
+#: includes/class-mailpn-settings.php:598
 msgid ""
 "Set the addresses that will be excluded from the email sending. You can set "
 "the addresses separated by commas."
 msgstr ""
-"Defina os endereços que serão excluídos do envio de e-mails. Você pode "
-"definir os endereços separados por vírgulas."
+"Define os endereços que serão excluídos do envio de emails. Você pode "
+"separá-los com vírgulas."
 
-#: includes/class-mailpn-settings.php:205
+#: includes/class-mailpn-settings.php:532
 msgid ""
 "Set the domains that will be excluded from the email sending. You can set "
 "the domains separated by commas."
 msgstr ""
-"Defina os domínios que serão excluídos do envio de e-mails. Você pode "
-"definir os domínios separados por vírgulas."
+"Define os domínios que serão excluídos do envio de emails. Você pode separá-"
+"los com vírgulas."
 
-#: includes/class-mailpn-settings.php:181
+#: includes/class-mailpn-settings.php:508
 msgid ""
 "Set the email addresses or domains that will be excluded from the email "
 "sending."
 msgstr ""
-"Defina os endereços de e-mail ou domínios que serão excluídos do envio de e-"
-"mail."
+"Define os endereços de e-mail ou domínios que serão excluídos do envio de "
+"e-mail."
 
-#: includes/class-mailpn-settings.php:91
+#: includes/class-mailpn-settings.php:565
 msgid ""
-"Set the number of emails that the system will send every 10 mimutes. Default "
-"emails sent will be 5."
+"Set the email addresses that will be allowed to receive emails even if their"
+" domain is excluded."
 msgstr ""
-"Defina o número de e-mails que o sistema enviará a cada 10 minutos. O número "
-"padrão de e-mails enviados será 5."
+"Configure endereços de e-mail que possam receber e-mails mesmo que seu "
+"domínio seja excluído."
 
-#: includes/class-mailpn-settings.php:83
+#: includes/class-mailpn-settings.php:626
+msgid ""
+"Set the maximum number of consecutive errors allowed before stopping the "
+"sending process. When this limit is reached, the queue will be paused and an"
+" email will be sent to the administrator. Default: 10, Minimum: 1."
+msgstr ""
+"Define o número máximo de erros consecutivos permitidos antes de interromper"
+" o processo de envio. Quando esse limite for atingido, a fila será pausada e"
+" um email será enviado ao administrador. Valor padrão: 10. Valor mínimo: 1."
+
+#: includes/class-mailpn-settings.php:399
+msgid ""
+"Set the maximum number of emails that can be sent per day. Check your mail "
+"server settings and the system will automatically be adjusted to this "
+"number. Default is 500."
+msgstr ""
+"Defina o número máximo de e-mails que podem ser enviados por dia. Verifique "
+"as configurações do seu servidor de e-mail e o sistema se ajustará "
+"automaticamente a esse número. Por padrão é 500."
+
+#: includes/class-mailpn-settings.php:385
+#| msgid ""
+#| "Set the number of emails that the system will send every 10 mimutes. Default"
+#| " emails sent will be 5."
+msgid ""
+"Set the number of emails that the system will send every 10 minutes. Default"
+" emails sent will be 5."
+msgstr ""
+"Define o número de e-mails que o sistema enviará a cada 10 minutos. O número"
+" padrão de e-mails enviados será 5."
+
+#: includes/class-mailpn-settings.php:377
 msgid "Set the way in which the emails will be sent."
-msgstr "Defina a forma como os e-mails serão enviados."
+msgstr "Define como os e-mails serão enviados."
 
-#: includes/class-mailpn-settings.php:1807
+#: includes/class-mailpn-tutorial.php:124
+msgid ""
+"Set up your email sender information, header and footer images, and legal "
+"details."
+msgstr ""
+"Configure as informações do remetente do e-mail, imagens de cabeçalho e "
+"rodapé e detalhes legais."
+
+#: includes/class-mailpn-settings.php:1065
+#: includes/class-mailpn-settings.php:1066
+#: includes/class-mailpn-settings.php:2098
 msgid "Settings"
 msgstr "Configurações"
 
-#: includes/class-mailpn-settings.php:327
+#: includes/class-mailpn-settings.php:1298
+msgid "Settings imported successfully. Reloading..."
+msgstr "Configuração importada com sucesso. Recarregando..."
+
+#: includes/class-mailpn-post-type-mail.php:50
+msgid "Shortcodes"
+msgstr "Códigos curtos"
+
+#: includes/class-mailpn-ajax.php:2601 includes/class-mailpn-forms.php:694
+msgid "Show code context"
+msgstr "Mostrar contexto do código"
+
+#: includes/class-mailpn-settings.php:886
+msgid "Show settings banner image"
+msgstr "Mostrar imagem do banner de configurações"
+
+#: includes/class-mailpn-settings.php:887
+msgid "Show the banner image at the top of the settings page."
+msgstr ""
+"Mostre a imagem do banner na parte superior da página de configurações."
+
+#: includes/class-mailpn-common.php:247
+msgid "Showing"
+msgstr "Mostrando"
+
+#: includes/class-mailpn-common.php:234
+msgid "Showing first 10 of {count}"
+msgstr "Mostrando os 10 primeiros de {count}"
+
+#: includes/class-mailpn-common.php:235
+msgid "Showing first 30 of {count}"
+msgstr "Mostrando os primeiros 30 de {count}"
+
+#: includes/class-mailpn-common.php:220
+msgid "Showing {showing} of {total} errors"
+msgstr "Mostrando {showing} de {total} erros"
+
+#: includes/class-mailpn-ajax.php:1634
+msgid "Site:"
+msgstr "Local:"
+
+#: includes/class-mailpn-tutorial.php:87
+#: includes/class-mailpn-tutorial.php:119
+#: includes/class-mailpn-tutorial.php:148
+#: includes/class-mailpn-tutorial.php:179
+msgid "Skip tutorial"
+msgstr "Pular tutorial"
+
+#: includes/class-mailpn-settings.php:731
 msgid "SMTP Authentication"
 msgstr "Autenticação SMTP"
 
-#: includes/class-mailpn-settings.php:267
+#: includes/class-mailpn-common.php:276 includes/class-mailpn-tutorial.php:178
+#: includes/class-mailpn-settings.php:671
 msgid "SMTP Configuration"
 msgstr "Configuração SMTP"
 
-#: includes/class-mailpn-settings.php:288
-msgid "SMTP Host"
-msgstr "Host SMTP"
+#: includes/class-mailpn-ajax.php:1359
+#, php-format
+msgid "SMTP enabled (%s:%s with %s)"
+msgstr "SMTP ativado (%s:%s com %s)"
 
-#: includes/class-mailpn-settings.php:350
+#: includes/class-mailpn-settings.php:692
+msgid "SMTP Host"
+msgstr "Anfitrião SMTP"
+
+#: includes/class-mailpn-ajax.php:372
+msgid "SMTP Host is empty"
+msgstr "O servidor SMTP está vazio."
+
+#: includes/class-mailpn-ajax.php:2326
+msgid "SMTP is disabled, using server PHP mail()"
+msgstr "SMTP está desabilitado, o servidor PHP mail() está sendo usado."
+
+#: includes/class-mailpn-ajax.php:2323
+msgid ""
+"SMTP is enabled and configured. The server may have rejected the connection "
+"or the credentials may be incorrect"
+msgstr ""
+"O SMTP está habilitado e configurado. O servidor pode ter recusado a conexão"
+" ou as credenciais podem estar incorretas."
+
+#: includes/class-mailpn-ajax.php:2321
+msgid "SMTP is enabled but has configuration issues"
+msgstr "O SMTP está ativado, mas apresenta problemas de configuração."
+
+#: includes/class-mailpn-ajax.php:1366
+msgid ""
+"SMTP not configured. Using PHP mail() function may have lower "
+"deliverability."
+msgstr ""
+"SMTP não está configurado. Usar a função mail() do PHP pode ter uma taxa de "
+"entrega menor."
+
+#: includes/class-mailpn-settings.php:755
 msgid "SMTP Password"
 msgstr "Senha SMTP"
 
-#: includes/class-mailpn-settings.php:300
+#: includes/class-mailpn-ajax.php:382
+msgid "SMTP Password is empty"
+msgstr "A senha SMTP está vazia."
+
+#: includes/class-mailpn-settings.php:704
 msgid "SMTP Port"
 msgstr "Porta SMTP"
 
-#: includes/class-mailpn-settings.php:316
+#: includes/class-mailpn-ajax.php:375
+msgid "SMTP Port is empty"
+msgstr "A porta SMTP está vazia."
+
+#: includes/class-mailpn-settings.php:720
 msgid "SMTP Security"
 msgstr "Segurança SMTP"
 
-#: includes/class-mailpn-settings.php:338
+#: includes/class-mailpn-settings.php:742
 msgid "SMTP Username"
 msgstr "Nome de usuário SMTP"
 
-#: includes/class-mailpn-mailing.php:692
-msgid ""
-"Some errors have occurred. Please check if contacts have their notifications "
-"enabled."
-msgstr ""
-"Ocorreram alguns erros. Verifique se as notificações dos contatos estão "
-"ativadas."
+#: includes/class-mailpn-ajax.php:379
+msgid "SMTP Username is empty"
+msgstr "O nome de usuário SMTP está vazio."
+
+#: includes/class-mailpn-ajax.php:1642
+msgid "SMTP:"
+msgstr "SMTP:"
 
 #: includes/class-mailpn-post-type-rec.php:231
-#: includes/class-mailpn-post-type-mail.php:392
+#: includes/class-mailpn-post-type-mail.php:433
 msgid "Sorry, you are not allowed to access this endpoint."
-msgstr ""
-"Desculpe, você não tem permissão para acessar este ponto de extremidade."
+msgstr "Desculpe, você não tem permissão para acessar este endpoint."
+
+#: includes/class-mailpn-ajax.php:2035
+msgid "Source file not found."
+msgstr "O arquivo de origem não foi encontrado."
 
 #: includes/class-mailpn-post-type-rec.php:122
 msgid "Source post/page ID"
 msgstr "ID da postagem/página de origem"
 
-#: includes/class-mailpn-forms.php:219
+#: includes/class-mailpn-forms.php:235
 msgid "Special Character (!@#$%^&*)"
 msgstr "Caractere especial (!@#$%^&*)"
 
-#: includes/class-mailpn-settings.php:313
+#: includes/class-mailpn-post-type-mail.php:637
+msgid "Specific users"
+msgstr "Usuários específicos"
+
+#: includes/class-mailpn-ajax.php:1275
+msgid "SPF record found and configured"
+msgstr "O registro SPF foi encontrado e configurado."
+
+#: includes/class-mailpn-ajax.php:1275
+msgid "SPF record not found. Add an SPF record to authorize your server."
+msgstr ""
+"Registro SPF não encontrado. Adicione um registro SPF para autorizar seu "
+"servidor."
+
+#: includes/class-mailpn-ajax.php:1472
+msgid "SPF result not found in headers"
+msgstr "Nenhum resultado SPF encontrado nos cabeçalhos."
+
+#: includes/class-mailpn-ajax.php:1464
+#, php-format
+msgid "SPF Result: %s"
+msgstr "Resultado FPS: %s"
+
+#: includes/class-mailpn-ajax.php:1465
+msgid ""
+"SPF validation failed. Check your SPF records and ensure your sending server"
+" is authorized."
+msgstr ""
+"A validação do SPF falhou. Verifique seus registros SPF e certifique-se de "
+"que seu servidor de envio esteja autorizado."
+
+#: includes/class-mailpn-settings.php:717
 msgid "SSL"
 msgstr "SSL"
 
-#: includes/class-mailpn-settings.php:645
-#: includes/class-mailpn-settings.php:794
-msgid "Status"
-msgstr "Status"
+#: includes/class-mailpn-common.php:249
+#: includes/class-mailpn-settings.php:1091
+#: includes/class-mailpn-settings.php:1092
+#: includes/class-mailpn-dashboard.php:618
+msgid "Statistics"
+msgstr "Estatísticas"
 
-#: includes/class-mailpn-notifications.php:38
+#: includes/class-mailpn-dashboard.php:396
+#: includes/class-mailpn-post-type-mail.php:590
+msgid "Status"
+msgstr "Estado"
+
+#: includes/class-mailpn-tutorial.php:258
+msgid "Step %d of %d"
+msgstr "Etapa %d de %d"
+
+#: includes/class-mailpn-common.php:262 includes/class-mailpn-ajax.php:2548
+#: includes/class-mailpn-dashboard.php:393 includes/class-mailpn-forms.php:640
+msgid "Subject"
+msgstr "Assunto"
+
+#: includes/class-mailpn-notifications.php:37
 msgid "Subscribe again"
 msgstr "Inscreva-se novamente"
 
-#: includes/class-mailpn-post-type-rec.php:511
+#: includes/class-mailpn-post-type-rec.php:532
 msgid "Successfully sent."
 msgstr "Enviado com sucesso."
 
-#: includes/class-mailpn-settings.php:937
-msgid "System Information"
-msgstr "Informações do sistema"
+#: includes/class-mailpn-common.php:285
+msgid "Suggestion"
+msgstr "Dica"
+
+#: includes/class-mailpn-settings.php:877
+msgid "System"
+msgstr "Sistema"
+
+#: includes/class-mailpn-settings.php:1188
+msgid "Task and project management."
+msgstr "Gerenciamento de tarefas e projetos."
 
 #: includes/class-mailpn-taxonomies-mail.php:22
 #| msgid "Recipe categories"
@@ -1831,7 +3667,7 @@ msgstr "Categorias de correio"
 #: includes/class-mailpn-taxonomies-rec.php:22
 msgctxt "Taxonomy general name"
 msgid "Mail Record categories"
-msgstr "Categorias de registros de correspondência"
+msgstr "Categorias de registro de correio"
 
 #: includes/class-mailpn-taxonomies-mail.php:23
 #| msgid "Recipe category"
@@ -1844,225 +3680,419 @@ msgctxt "Taxonomy singular name"
 msgid "Mail Record category"
 msgstr "Categoria de registro de correio"
 
+#: includes/class-mailpn-common.php:265
+msgid "Technical Details"
+msgstr "Detalhes técnicos"
+
+#: includes/class-mailpn-common.php:261
+msgid "Template"
+msgstr "Modelo"
+
+#: includes/class-mailpn-settings.php:1075
+#: includes/class-mailpn-settings.php:1076
+msgid "Templates"
+msgstr "Modelos"
+
+#: includes/class-mailpn-common.php:252
+msgid "Templates in Queue"
+msgstr "Modelos em fila"
+
+#: includes/class-mailpn-ajax.php:331
+msgid "Tertiary Heading (H3)"
+msgstr "Título terciário (H3)"
+
 #: includes/class-mailpn-activator.php:42
 msgid "Test email"
 msgstr "E-mail de teste"
+
+#: includes/class-mailpn-ajax.php:335
+msgid "test email"
+msgstr "e-mail de teste"
+
+#: includes/class-mailpn-ajax.php:329
+msgid "Test Email - Main Title (H1)"
+msgstr "E-mail de teste - Título principal (H1)"
 
 #: includes/class-mailpn-activator.php:43
 msgid "Test email content"
 msgstr "Teste o conteúdo do e-mail"
 
-#: includes/class-mailpn-ajax.php:109
+#: includes/class-mailpn-ajax.php:325
 msgid "Test email from MAILPN"
-msgstr "E-mail de teste do MAILPN"
+msgstr "E-mail de teste MAILPN"
 
-#: includes/class-mailpn-ajax.php:123
+#: includes/class-mailpn-ajax.php:419 includes/class-mailpn-ajax.php:2148
 msgid "Test email sent successfully"
 msgstr "E-mail de teste enviado com sucesso"
 
-#: includes/class-mailpn-ajax.php:258
+#: includes/class-mailpn-ajax.php:588
 msgid "Test email sent successfully to"
 msgstr "E-mail de teste enviado com sucesso para"
 
-#: includes/class-mailpn-mailing.php:1047
-#: includes/class-mailpn-mailing.php:1086
+#: includes/class-mailpn-ajax.php:1662
+#, php-format
+msgid "Test email sent successfully to %s. Check Mail-Tester for results."
+msgstr ""
+"E-mail de teste enviado com sucesso para %s. Verifique Mail-Tester para ver "
+"os resultados."
+
+#: includes/class-mailpn-common.php:290
+msgid "Test with Mail-Tester"
+msgstr "Experimente o Mail-Tester"
+
+#: includes/class-mailpn-mailing.php:1363
+#: includes/class-mailpn-mailing.php:1494
+#: includes/class-mailpn-mailing.php:1548
+#: includes/class-mailpn-mailing.php:1774
+msgid "Testing"
+msgstr "Testes"
+
+#: includes/class-mailpn-settings.php:282
+msgid "Text Color"
+msgstr "Cor do texto"
+
+#: includes/class-mailpn-settings.php:313
+msgid "Text color for buttons in emails. Default: #ffffff (white)"
+msgstr "Cor do texto dos botões em e-mails. Padrão: #ffffff (branco)"
+
+#: includes/class-mailpn-settings.php:363
+msgid "Text color for email footer. Default: #6c757d"
+msgstr "Cor do texto do rodapé do email. Padrão: #6c757d"
+
+#: includes/class-mailpn-mailing.php:2503
+#: includes/class-mailpn-mailing.php:2542
 msgid "Thank you!"
 msgstr "Obrigado!"
 
-#: includes/class-mailpn-settings.php:365
+#: includes/class-mailpn-settings.php:770
 msgid "The email address that will be used as the sender when using SMTP."
-msgstr "O endereço de e-mail que será usado como remetente ao utilizar SMTP."
+msgstr "O endereço de email a ser usado como remetente ao usar SMTP."
 
-#: includes/class-mailpn-settings.php:290
+#: includes/class-mailpn-mailing.php:2072
+#, php-format
+msgid ""
+"The email sending process has been automatically paused due to %d consecutive errors.\n"
+"\n"
+"This usually indicates a server capacity issue or SMTP configuration problem.\n"
+"\n"
+"Please check your email server settings and use the 'Resend errors' button to resume sending when the issue is resolved.\n"
+"\n"
+"Template ID: %s\n"
+"Template: %s\n"
+"\n"
+"Site: %s"
+msgstr ""
+"O envio de e-mail foi pausado automaticamente devido a erros %d consecutivos.\n"
+"\n"
+"Isso geralmente indica um problema de capacidade do servidor ou de configuração SMTP.\n"
+"\n"
+"Verifique as configurações do seu servidor de e-mail e use o botão \"Reenviar erros\" para retomar o envio assim que o problema for resolvido.\n"
+"\n"
+"ID do modelo: %s\n"
+"Modelo:%s\n"
+"Local: %s"
+
+#: includes/class-mailpn-common.php:216
+msgid ""
+"The following %d email(s) had errors during sending. Click \"Accept\" to "
+"retry sending to these recipients."
+msgstr ""
+"Ocorreram erros ao enviar os seguintes e-mails %d. Clique em “OK” para "
+"tentar enviá-los novamente a esses destinatários."
+
+#: includes/class-mailpn-settings.php:694
 msgid "The hostname of your SMTP server."
 msgstr "O nome do host do seu servidor SMTP."
 
-#: includes/class-mailpn-mailing.php:736
-msgid "The mail queue is paused. Please check the mail queue settings."
+#: includes/class-mailpn-mailing.php:1460
+msgid ""
+"The mail queue is paused. This may be due to reaching the daily sending "
+"limit."
 msgstr ""
-"A fila de e-mails está pausada. Verifique as configurações da fila de e-"
-"mails."
+"A fila de correio está pausada. Isso pode ocorrer porque o limite diário de "
+"envio foi atingido."
 
-#: includes/class-mailpn-settings.php:377
+#: includes/class-mailpn-settings.php:782
 msgid "The name that will be used as the sender when using SMTP."
-msgstr "O nome que será usado como remetente ao utilizar SMTP."
+msgstr "O nome a ser usado como remetente ao usar SMTP."
 
-#: includes/class-mailpn-post-type-mail.php:201
+#: includes/class-mailpn-post-type-mail.php:224
 msgid ""
 "The number of time units to wait before sending the abandoned cart email."
 msgstr ""
-"O número de unidades de tempo de espera antes de enviar o e-mail de carrinho "
+"O número de unidades de tempo de espera antes de enviar o email do carrinho "
 "abandonado."
 
-#: includes/class-mailpn-post-type-mail.php:171
+#: includes/class-mailpn-post-type-mail.php:194
 msgid ""
 "The number of time units to wait before sending the email after purchase."
 msgstr ""
 "O número de unidades de tempo de espera antes de enviar o e-mail após a "
 "compra."
 
-#: includes/class-mailpn-post-type-mail.php:79
+#: includes/class-mailpn-post-type-mail.php:102
 msgid "The number of time units to wait before sending the welcome email."
 msgstr ""
-"O número de unidades de tempo de espera antes de enviar o e-mail de boas-"
+"O número de unidades de tempo de espera antes de enviar o email de boas-"
 "vindas."
 
-#: includes/class-mailpn-settings.php:302
+#: includes/class-mailpn-ajax.php:2135
+msgid ""
+"The original email content is generated dynamically and could not be fully "
+"reconstructed for this test."
+msgstr ""
+"O conteúdo original do email é gerado dinamicamente e não pôde ser "
+"completamente reconstruído para este teste."
+
+#: includes/class-mailpn-settings.php:706
 msgid ""
 "The port number of your SMTP server. Common ports: 587 (TLS), 465 (SSL)."
 msgstr ""
 "O número da porta do seu servidor SMTP. Portas comuns: 587 (TLS), 465 (SSL)."
 
-#: includes/class-mailpn-settings.php:317
+#: includes/class-mailpn-settings.php:721
 msgid "The security type for your SMTP connection."
-msgstr "O tipo de segurança para sua conexão SMTP."
+msgstr "O tipo de segurança da sua conexão SMTP."
 
-#: includes/class-mailpn-post-type-mail.php:97
-#: includes/class-mailpn-post-type-mail.php:187
-#: includes/class-mailpn-post-type-mail.php:217
+#: includes/class-mailpn-post-type-mail.php:120
+#: includes/class-mailpn-post-type-mail.php:210
+#: includes/class-mailpn-post-type-mail.php:240
 msgid "The time unit for the delay period."
 msgstr "A unidade de tempo para o período de atraso."
 
-#: includes/class-mailpn-settings.php:1873
-msgid ""
-"These are emails waiting to be sent. They will be processed automatically "
-"every 10 minutes or you can process them manually."
+#: includes/class-mailpn-ajax.php:2097
+#, php-format
+msgid "This email content is loaded dynamically from post meta: %s"
 msgstr ""
-"Estes são e-mails aguardando envio. Eles serão processados automaticamente a "
-"cada 10 minutos ou você pode processá-los manualmente."
+"O conteúdo deste e-mail é carregado dinamicamente a partir dos metadados da "
+"postagem: %s"
 
-#: includes/class-mailpn-settings.php:624
+#: includes/class-mailpn-ajax.php:295
+msgid "This email is not a periodic email."
+msgstr "Este e-mail não é um e-mail periódico."
+
+#: includes/class-mailpn-post-type-mail.php:1358
 msgid ""
-"These are user registrations waiting to be processed for welcome emails. "
-"They will be processed automatically when user roles are properly defined."
+"This email is triggered automatically by events (new users, purchases, "
+"etc.)."
 msgstr ""
-"Estes são registros de usuários aguardando processamento para e-mails de "
-"boas-vindas. Eles serão processados automaticamente quando as funções dos "
-"usuários forem definidas corretamente."
+"Este e-mail é acionado automaticamente com base em determinados eventos "
+"(novos usuários, compras, etc.)."
 
-#: includes/class-mailpn-ajax.php:115
-msgid "This is a test email sent from the MAILPN plugin."
-msgstr "Este é um e-mail de teste enviado pelo plugin MAILPN."
+#: includes/class-mailpn-ajax.php:1649
+msgid "This email was sent using MailPN plugin for WordPress."
+msgstr "Este e-mail foi enviado usando o plugin MailPN para WordPress."
 
-#: includes/class-mailpn-mailing.php:711
-msgid "This mail has already been sent."
-msgstr "Este e-mail já foi enviado."
+#: includes/class-mailpn-ajax.php:335
+msgid "This is a"
+msgstr "Este é um"
 
-#: includes/class-mailpn-mailing.php:721
-msgid "This mail is being sent."
-msgstr "Este e-mail está sendo enviado."
+#: includes/class-mailpn-post-type-mail.php:1365
+msgid ""
+"This is a one-time email. Use \"Resend All\" from the tools to send it "
+"again."
+msgstr ""
+"Este é um e-mail único. Use a opção “Reenviar tudo” nas ferramentas para "
+"enviá-lo novamente."
+
+#: includes/class-mailpn-post-type-mail.php:1351
+msgid ""
+"This is a recurring email. It will be sent again automatically based on the "
+"configured period."
+msgstr ""
+"Este é um e-mail recorrente. Ele será enviado novamente automaticamente de "
+"acordo com o período configurado."
+
+#: includes/class-mailpn-ajax.php:1629
+#, php-format
+msgid "This is a test email sent from %s to verify email deliverability."
+msgstr ""
+"Este é um e-mail de teste enviado de %s para verificar a capacidade de "
+"entrega do e-mail."
+
+#: includes/class-mailpn-ajax.php:2134
+#, php-format
+msgid "This is a test of the email found in %s at line %d."
+msgstr "Esta é a prova do e-mail encontrado em %s na linha %d."
+
+#: includes/class-mailpn-ajax.php:352
+msgid "This is a test to verify all formatting styles are applied correctly."
+msgstr ""
+"Este é um teste para verificar se todos os estilos de formatação foram "
+"aplicados corretamente."
+
+#: includes/class-mailpn-settings.php:2141
+msgid ""
+"This is the theoretical maximum. The actual daily limit below may be lower "
+"based on your email server capacity."
+msgstr ""
+"Este é o máximo teórico. O limite diário real abaixo pode ser menor "
+"dependendo da capacidade do seu servidor de e-mail."
+
+#. %1$s: Post type name
+#: includes/class-mailpn-settings.php:921
+#, php-format
+msgid "This option sets the slug of the %1$s pages."
+msgstr "Esta opção define o slug para páginas %1$s."
 
 #: includes/class-mailpn-settings.php:18
 msgid "This options section sets information that the email will be showing."
-msgstr "Esta seção de opções define as informações que o e-mail mostrará."
-
-#: includes/class-mailpn-mailing.php:758
-msgid ""
-"This will send a test email to your current email address using the same "
-"template and content as this mail campaign, bypassing all restrictions and "
-"queue system."
 msgstr ""
-"Isso enviará um e-mail de teste para seu endereço de e-mail atual usando o "
-"mesmo modelo e conteúdo desta campanha de e-mail, ignorando todas as "
-"restrições e sistema de fila."
+"Esta seção de opções define as informações que serão exibidas no email."
 
-#: includes/class-mailpn-post-type-mail.php:258
-#: includes/class-mailpn-post-type-mail.php:259
+#: includes/class-mailpn-mailing.php:1458
+msgid ""
+"This usually indicates a server capacity issue or SMTP configuration "
+"problem."
+msgstr ""
+"Isso geralmente indica um problema de capacidade do servidor ou de "
+"configuração SMTP."
+
+#: includes/class-mailpn-settings.php:1297
+msgid "This will overwrite your current settings. Continue?"
+msgstr "Isso substituirá suas configurações atuais. Continuar?"
+
+#: includes/class-mailpn-post-type-mail.php:291
+#: includes/class-mailpn-post-type-mail.php:292
 msgid "Time email"
-msgstr "E-mail de tempo"
+msgstr "E-mail cronometrado"
 
-#: includes/class-mailpn-settings.php:945
-msgid "Timezone"
-msgstr "Fuso horário"
+#: includes/class-mailpn-mailing.php:1661
+#: includes/class-mailpn-post-type-mail.php:984
+#: includes/class-mailpn-post-type-mail.php:1237
+msgid "Time remaining"
+msgstr "Tempo restante"
 
-#: includes/class-mailpn-settings.php:314
+#: includes/class-mailpn-common.php:266
+msgid "Timestamp"
+msgstr "carimbo de data/hora"
+
+#: includes/class-mailpn-tutorial.php:193
+msgid "Tip:"
+msgstr "Dica:"
+
+#: includes/class-mailpn-post-type-mail.php:588
+msgid "Title"
+msgstr "Título"
+
+#: includes/class-mailpn-settings.php:718
 msgid "TLS"
 msgstr "TLS"
 
-#: includes/admin/class-mailpn-admin.php:125
+#: includes/admin/class-mailpn-admin.php:216
 msgid "Total clicks"
 msgstr "Total de cliques"
 
-#: includes/class-mailpn-post-type-rec.php:578
+#: includes/class-mailpn-post-type-rec.php:609
 msgid "Total Clicks:"
 msgstr "Total de cliques:"
 
-#: includes/admin/class-mailpn-admin.php:122
+#: includes/admin/class-mailpn-admin.php:213
 msgid "Total emails"
 msgstr "Total de e-mails"
 
-#: includes/class-mailpn-settings.php:1894
-msgid "Total emails in queue: %d"
-msgstr "Total de e-mails na fila: %d"
+#: includes/class-mailpn-common.php:299
+msgid "Total errors"
+msgstr "Erros totais"
 
-#: includes/class-mailpn-settings.php:970
-msgid "Total Pending Registrations"
-msgstr "Total de inscrições pendentes"
+#: includes/class-mailpn-common.php:250
+msgid "Total pending"
+msgstr "Total pendente"
 
-#: includes/class-mailpn-settings.php:962
-msgid "Total Scheduled Emails"
-msgstr "Total de e-mails agendados"
+#: includes/class-mailpn-post-type-mail.php:1103
+msgid "Total sent"
+msgstr "Total enviado"
 
-#: includes/class-mailpn-settings.php:966
-msgid "Total Sent Logs"
-msgstr "Total de Logs Enviados"
-
-#: includes/class-mailpn-settings.php:116
+#: includes/class-mailpn-settings.php:424
 msgid ""
 "Track clicks on links in emails to gather statistics about user engagement."
 msgstr ""
 "Rastreie cliques em links em e-mails para coletar estatísticas sobre o "
-"engajamento do usuário."
+"envolvimento do usuário."
 
-#: includes/class-mailpn-dashboard.php:257
+#: includes/class-mailpn-tutorial.php:96
+msgid "Track email opens and clicks"
+msgstr "Rastreie aberturas e cliques de e-mail."
+
+#: includes/class-mailpn-tutorial.php:221
+msgid "Track opens and clicks in email records"
+msgstr "Rastreie aberturas e cliques em registros de e-mail."
+
+#: includes/class-mailpn-settings.php:416
+msgid ""
+"Track when recipients open emails using a tracking pixel. Warning: Uses "
+"inline JavaScript which may affect spam score. Disable if you prioritize "
+"deliverability over tracking."
+msgstr ""
+"Registra quando os destinatários abrem e-mails usando um pixel de "
+"rastreamento. Aviso: usa JavaScript incorporado, o que pode afetar a "
+"pontuação de spam. Desative-o se você priorizar a capacidade de entrega em "
+"vez do rastreamento."
+
+#: includes/class-mailpn-ajax.php:2552 includes/class-mailpn-dashboard.php:758
+#: includes/class-mailpn-forms.php:644
+#: includes/class-mailpn-post-type-mail.php:1099
 msgid "Type"
 msgstr "Tipo"
 
-#: includes/class-mailpn-ajax.php:100 includes/class-mailpn-ajax.php:131
+#: includes/class-mailpn-settings.php:155
+msgid "Typography"
+msgstr "Tipografia"
+
+#: includes/class-mailpn-ajax.php:341
+msgid "Typography customization"
+msgstr "Personalização tipográfica"
+
+#: includes/class-mailpn-ajax.php:233 includes/class-mailpn-ajax.php:289
+#: includes/class-mailpn-ajax.php:316 includes/class-mailpn-ajax.php:466
+#: includes/class-mailpn-ajax.php:1561 includes/class-mailpn-ajax.php:1579
+#: includes/class-mailpn-ajax.php:1893 includes/class-mailpn-ajax.php:2002
+#: includes/class-mailpn-ajax.php:2017
 msgid "Unauthorized access"
 msgstr "Acesso não autorizado"
 
-#: includes/class-mailpn-post-type-rec.php:579
+#: includes/class-mailpn-ajax.php:644
+msgid "Unauthorized access."
+msgstr "Acesso não autorizado."
+
+#: includes/class-mailpn-post-type-rec.php:610
 msgid "Unique URLs:"
-msgstr "URLs exclusivas:"
+msgstr "URLs exclusivos:"
 
-#: includes/class-mailpn-settings.php:805
-#: includes/class-mailpn-settings.php:806
-#: includes/class-mailpn-settings.php:807
-#: includes/class-mailpn-settings.php:889
-#: includes/class-mailpn-settings.php:890
-#: includes/class-mailpn-settings.php:891
-msgid "Unknown"
-msgstr "Desconhecido"
-
-#: includes/class-mailpn-ajax.php:302
+#: includes/class-mailpn-ajax.php:2162
 msgid "Unknown AJAX type"
 msgstr "Tipo AJAX desconhecido"
 
-#: includes/class-mailpn-dashboard.php:103
-#: includes/class-mailpn-dashboard.php:137
+#: includes/class-mailpn-dashboard.php:127
+#: includes/class-mailpn-dashboard.php:149
 msgid "Unknown Email"
 msgstr "E-mail desconhecido"
 
-#: includes/class-mailpn-settings.php:1910
-msgid "Unknown Template"
-msgstr "Modelo desconhecido"
-
-#: includes/class-mailpn-dashboard.php:101
-#: includes/class-mailpn-dashboard.php:102
-#: includes/class-mailpn-dashboard.php:135
-#: includes/class-mailpn-dashboard.php:136
+#: includes/class-mailpn-dashboard.php:147
+#: includes/class-mailpn-dashboard.php:148
 msgid "Unknown User"
 msgstr "Usuário desconhecido"
 
-#: includes/class-mailpn-post-type-rec.php:470
-#: includes/class-mailpn-post-type-mail.php:579
-msgid "Unset email type."
-msgstr "Desativar tipo de e-mail."
+#: includes/class-mailpn-ajax.php:107 includes/class-mailpn-ajax.php:174
+msgid "Unknown user"
+msgstr "Usuário desconhecido"
 
-#: includes/class-mailpn-mailing.php:833
+#: includes/class-mailpn-post-type-rec.php:474
+#: includes/class-mailpn-post-type-mail.php:682
+msgid "Unset email type."
+msgstr "Tipo de e-mail não definido."
+
+#: includes/class-mailpn-mailing.php:1959
 msgid "Unsubscribe"
 msgstr "Cancelar inscrição"
+
+#: includes/class-mailpn-post-type-mail.php:976
+msgid "Upcoming scheduled sends"
+msgstr "Próximas remessas programadas"
+
+#: includes/class-mailpn-post-type-mail.php:1146
+msgid "Upcoming sends"
+msgstr "Próximas remessas"
 
 #: includes/class-mailpn-taxonomies-mail.php:29
 #| msgid "Update Recipe category"
@@ -2077,172 +4107,360 @@ msgstr "Atualizar registro de e-mail"
 msgid "Update Mail Record category"
 msgstr "Atualizar categoria de registro de e-mail"
 
-#: includes/class-mailpn-post-type-mail.php:338
+#: includes/class-mailpn-post-type-mail.php:379
 msgid "Update Mail template"
 msgstr "Atualizar modelo de e-mail"
 
-#: includes/class-mailpn-post-type-rec.php:586
-#: includes/admin/class-mailpn-admin.php:129
+#: includes/class-mailpn-tutorial.php:127
+msgid "Upload header and footer images for branding"
+msgstr "Faça upload de imagens de cabeçalho e rodapé para branding."
+
+#: includes/class-mailpn-post-type-rec.php:617
+#: includes/admin/class-mailpn-admin.php:220
 msgid "URL"
 msgstr "URL"
 
-#: includes/class-mailpn-settings.php:641
-#: includes/class-mailpn-settings.php:791
-#: includes/class-mailpn-settings.php:876
+#: includes/class-mailpn-settings.php:843
+msgid ""
+"Use external services like Mail-Tester to get a comprehensive spam score and"
+" detailed deliverability report."
+msgstr ""
+"Use serviços externos como Mail-Tester para obter uma pontuação completa de "
+"spam e um relatório detalhado sobre capacidade de entrega."
+
+#: includes/class-mailpn-settings.php:792
+msgid "Use SMTP for native WordPress emails"
+msgstr "Use SMTP para e-mails nativos do WordPress"
+
+#: includes/class-mailpn-tutorial.php:194
+msgid ""
+"Use the test email feature to verify your SMTP configuration before sending "
+"to users."
+msgstr ""
+"Use o recurso de teste de e-mail para verificar suas configurações de SMTP "
+"antes de enviar e-mails aos usuários."
+
+#: includes/class-mailpn-mailing.php:1659
+#: includes/class-mailpn-post-type-mail.php:1235
 msgid "User"
 msgstr "Usuário"
 
-#: includes/class-mailpn-settings.php:655 includes/class-mailpn-ajax.php:146
+#: includes/class-mailpn-mailing.php:1686
+#: includes/class-mailpn-post-type-mail.php:1264
+msgid "User #%d (deleted)"
+msgstr "Usuário #%d (excluído)"
+
+#: includes/class-mailpn-settings.php:1181
+msgid "User management and registration forms."
+msgstr "Formulários de gerenciamento e registro de usuários."
+
+#: includes/class-mailpn-ajax.php:481
 msgid "User not found"
 msgstr "Usuário não encontrado"
 
-#: includes/class-mailpn-post-type-rec.php:492
-msgid "User removed or email sent by email address."
-msgstr "Usuário removido ou e-mail enviado por endereço de e-mail."
+#: includes/class-mailpn-ajax.php:1785
+msgid "User not found."
+msgstr "Usuário não encontrado."
 
-#: includes/class-mailpn-settings.php:644
+#: includes/class-mailpn-settings.php:1035
 msgid "User Roles"
-msgstr "Funções do usuário"
+msgstr "Funções de usuário"
 
-#: includes/class-mailpn-mailing.php:1075
+#: includes/class-mailpn-mailing.php:2531
 msgid "Username"
 msgstr "Nome de usuário"
 
-#: includes/class-mailpn-post-type-mail.php:249
-#: includes/class-mailpn-post-type-mail.php:250
+#: includes/class-mailpn-ajax.php:2317
+msgid "Username is empty"
+msgstr "O nome de usuário está vazio"
+
+#: includes/class-mailpn-settings.php:857
+msgid "Users Receiving Emails"
+msgstr "Usuários recebendo e-mails"
+
+#: includes/class-mailpn-post-type-mail.php:282
+#: includes/class-mailpn-post-type-mail.php:283
 msgid "Users receiving the email"
-msgstr "Usuários recebendo o e-mail"
+msgstr "Usuários que recebem o e-mail"
+
+#: includes/class-mailpn-forms.php:459
+#, php-format
+msgid "Users with %s Role"
+msgstr "Usuários com função %s"
+
+#: includes/class-mailpn-dashboard.php:473
+msgid "View"
+msgstr "Ver"
 
 #: includes/class-mailpn-notifications-manager.php:133
 #: includes/class-mailpn-notifications-manager.php:136
 msgid "View content"
 msgstr "Ver conteúdo"
 
-#: includes/class-mailpn-mailing.php:742
-msgid "View latest submissions"
-msgstr "Ver os últimos envios"
+#: includes/class-mailpn-post-type-rec.php:547
+msgid "View Details"
+msgstr "Ver detalhes"
+
+#: includes/class-mailpn-common.php:296
+msgid "View Full Log"
+msgstr "Ver registro completo"
+
+#: includes/class-mailpn-mailing.php:891
+msgid "View in browser"
+msgstr "Ver no navegador"
 
 #: includes/class-mailpn-post-type-rec.php:174
 msgid "View Mail record"
 msgstr "Ver registro de e-mail"
 
-#: includes/class-mailpn-post-type-mail.php:334
+#: includes/class-mailpn-post-type-mail.php:375
 msgid "View Mail template"
 msgstr "Ver modelo de e-mail"
 
-#: includes/class-mailpn-post-type-rec.php:903
+#: includes/class-mailpn-mailing.php:1464
+msgid "View Queue Details"
+msgstr "Ver detalhes da fila"
+
+#: includes/class-mailpn-post-type-rec.php:934
 msgid "View Statistics"
 msgstr "Ver estatísticas"
 
-#: includes/class-mailpn-mailing.php:1035
+#: includes/class-mailpn-mailing.php:1339
+#: includes/class-mailpn-mailing.php:1480
+#: includes/class-mailpn-mailing.php:1769
+msgid "View submissions"
+msgstr "Ver remessas"
+
+#: includes/class-mailpn-post-type-mail.php:788
+msgid "Waiting for first send"
+msgstr "Aguardando a primeira remessa"
+
+#: includes/class-mailpn-post-type-mail.php:802
+msgid "Waiting for trigger"
+msgstr "Esperando pelo gatilho"
+
+#: includes/class-mailpn-common.php:278
+msgid "Warning"
+msgstr "Aviso"
+
+#: includes/class-mailpn-mailing.php:2491
 msgid ""
 "We have received a request to reset the password for your account. If you "
 "made this request, click the link below to change your password:"
 msgstr ""
-"Recebemos uma solicitação para redefinir a senha da sua conta. Se você fez "
-"essa solicitação, clique no link abaixo para alterar sua senha:"
+"Recebemos uma solicitação para redefinir a senha da sua conta. Se você já "
+"solicitou, clique no link abaixo para alterá-lo:"
 
-#: includes/class-mailpn-post-type-mail.php:89
+#: includes/class-mailpn-mailing.php:1306
+#: includes/class-mailpn-mailing.php:1428
+#: includes/class-mailpn-mailing.php:1524
+msgid "Weekly"
+msgstr "Semanalmente"
+
+#: includes/class-mailpn-post-type-mail.php:112
 msgid "Weeks"
-msgstr "Semanas"
+msgstr "semanas"
 
-#: includes/class-mailpn-notifications-manager.php:525
+#: includes/class-mailpn-notifications-manager.php:461
 msgid "Welcome Email"
 msgstr "E-mail de boas-vindas"
 
-#: includes/class-mailpn-data.php:77
+#: includes/class-mailpn-ajax.php:2510 includes/class-mailpn-data.php:77
 msgid "Welcome email"
 msgstr "E-mail de boas-vindas"
 
-#: includes/class-mailpn-settings.php:460
-#: includes/class-mailpn-settings.php:461
-#: includes/class-mailpn-settings.php:607
-msgid "Welcome Email Management"
-msgstr "Gerenciamento de e-mail de boas-vindas"
+#: includes/class-mailpn-tutorial.php:86
+msgid "Welcome to Mailing Manager - PN"
+msgstr "Bem-vindo ao Mail Manager - PN"
 
-#: includes/class-mailpn-post-type-mail.php:127
-#: includes/class-mailpn-post-type-mail.php:128
+#: includes/class-mailpn-settings.php:793
+msgid ""
+"When enabled, all native WordPress emails (password recovery, new user "
+"notification, comment notifications, admin notifications, etc.) will be sent"
+" via your SMTP server instead of the default PHP mail(). Requires SMTP to be"
+" enabled and configured above."
+msgstr ""
+"Ao ativar esta opção, todos os e-mails nativos do WordPress (recuperação de "
+"senha, notificações de novos usuários, notificações de comentários, "
+"notificações de administrador, etc.) serão enviados através do seu servidor "
+"SMTP em vez do e-mail PHP padrão. Requer que o SMTP esteja habilitado e "
+"configurado conforme acima."
+
+#: includes/class-mailpn-post-type-mail.php:150
+#: includes/class-mailpn-post-type-mail.php:151
 msgid "When will it be sent?"
 msgstr "Quando será enviado?"
 
-#: includes/class-mailpn-post-type-mail.php:117
-#: includes/class-mailpn-post-type-mail.php:118
+#: includes/class-mailpn-post-type-mail.php:140
+#: includes/class-mailpn-post-type-mail.php:141
 msgid "Which content will be sent?"
 msgstr "Qual conteúdo será enviado?"
 
-#: includes/class-mailpn-post-type-mail.php:91
-msgid "Years"
-msgstr "Anos"
+#: includes/class-mailpn-ajax.php:337
+msgid "while you adjust the options."
+msgstr "enquanto ajusta as opções."
 
-#: includes/class-mailpn-post-type-mail.php:310
+#: includes/class-mailpn-settings.php:552
+#: includes/class-mailpn-settings.php:553
+msgid "Whitelist addresses from excluded domains"
+msgstr "Coloca endereços na lista de permissões de domínios excluídos."
+
+#: includes/class-mailpn-settings.php:563
+#: includes/class-mailpn-settings.php:564
+msgid "Whitelisted email addresses"
+msgstr "Endereços de e-mail permitidos"
+
+#: includes/class-mailpn-common.php:256
+msgid "Will resume at"
+msgstr "Será retomado em"
+
+#: includes/class-mailpn-ajax.php:2515
+msgid "WooCommerce abandoned cart email"
+msgstr "E-mail de carrinho abandonado WooCommerce"
+
+#: includes/class-mailpn-ajax.php:2514
+msgid "WooCommerce purchase email"
+msgstr "E-mail de compra WooCommerce"
+
+#: includes/class-mailpn-mailing.php:1308
+#: includes/class-mailpn-mailing.php:1430
+#: includes/class-mailpn-mailing.php:1526
+msgid "Yearly"
+msgstr "Anual"
+
+#: includes/class-mailpn-post-type-mail.php:114
+msgid "Years"
+msgstr "anos"
+
+#: includes/class-mailpn-forms.php:939
+msgid "Yes"
+msgstr "Sim"
+
+#: includes/class-mailpn-ajax-nopriv.php:107
+#: includes/class-mailpn-ajax-nopriv.php:144
+#: includes/class-mailpn-ajax-nopriv.php:149
+msgid "You are not authorized to perform this action."
+msgstr "Você não tem permissão para executar esta ação."
+
+#: includes/class-mailpn-post-type-mail.php:343
 msgid ""
 "You can include several files to be sent with this email as attachments. To "
 "see the files here, please upload them in the library and then refresh this "
 "page."
 msgstr ""
-"Você pode incluir vários arquivos para enviar com este e-mail como anexos. "
-"Para ver os arquivos aqui, carregue-os na biblioteca e atualize esta página."
+"Você pode anexar vários arquivos a este e-mail. Para visualizá-los, "
+"carregue-os em sua biblioteca e atualize esta página."
 
-#: includes/class-mailpn-settings.php:99
-msgid ""
-"You can limit the number of emails sent everyday. Check your mail server "
-"settings and the system will automatically be adjusted to this number. "
-"Default emails sent will be 500."
-msgstr ""
-"Você pode limitar o número de e-mails enviados diariamente. Verifique as "
-"configurações do seu servidor de e-mail e o sistema se ajustará "
-"automaticamente a esse número. O número padrão de e-mails enviados será 500."
-
-#: includes/class-mailpn-settings.php:194
+#: includes/class-mailpn-settings.php:521
 msgid ""
 "You can set complete domains that will be excluded from the email sending."
 msgstr ""
-"Você pode definir domínios completos que serão excluídos do envio de e-mail."
+"Você pode configurar domínios inteiros para serem excluídos do envio de "
+"e-mail."
 
-#: includes/class-mailpn-settings.php:227
-msgid "You can set the addresses that will be excluded from the email sending."
-msgstr "Você pode definir os endereços que serão excluídos do envio de e-mail."
+#: includes/class-mailpn-settings.php:587
+msgid ""
+"You can set the addresses that will be excluded from the email sending."
+msgstr ""
+"Você pode configurar os endereços que serão excluídos do envio de email."
 
-#: includes/class-mailpn-notifications-manager.php:664
+#: includes/class-mailpn-forms.php:710
+msgid "You do not have permission to access this feature."
+msgstr "Você não tem permissão para acessar este recurso."
+
+#: includes/class-mailpn-forms.php:445
+msgid "You do not have permission to manage user roles."
+msgstr "Você não tem permissão para gerenciar funções de usuário."
+
+#: includes/class-mailpn-ajax.php:1677 includes/class-mailpn-ajax.php:1737
+#: includes/class-mailpn-ajax.php:1766
+msgid "You do not have permission to perform this action."
+msgstr "Você não tem permissão para executar esta ação."
+
+#: includes/class-mailpn-ajax.php:697 includes/class-mailpn-ajax.php:706
+#: includes/class-mailpn-forms.php:489 includes/class-mailpn-forms.php:521
+#: includes/class-mailpn-forms.php:560 includes/class-mailpn-forms.php:611
+msgid "You do not have permission."
+msgstr "Você não tem permissão."
+
+#: includes/class-mailpn-notifications-manager.php:600
 msgid "You have %d unread email notification"
 msgid_plural "You have %d unread email notifications"
-msgstr[0] "Você tem %d notificações de e-mail não lidas"
-msgstr[1] "Você tem %d notificações de e-mail não lidas"
+msgstr[0] "Você tem notificações por e-mail não lidas %d"
+msgstr[1] "Você tem notificações por e-mail não lidas %d"
 
-#: includes/class-mailpn-mailing.php:1070
+#: includes/class-mailpn-mailing.php:2526
 msgid ""
-"You have a new user created on our platform. Please create a strong password "
-"to login."
+"You have a new user created on our platform. Please create a strong password"
+" to login."
 msgstr ""
-"Você criou um novo usuário em nossa plataforma. Crie uma senha forte para "
+"Você tem um novo usuário em nossa plataforma. Crie uma senha forte para "
 "fazer login."
 
 #: includes/class-mailpn-notifications-manager.php:25
 msgid "You must be logged in to view notifications."
-msgstr "Você precisa estar conectado para visualizar as notificações."
+msgstr "Você deve fazer login para ver as notificações."
 
-#: includes/class-mailpn-mailing.php:495
+#: includes/class-mailpn-tutorial.php:217
+msgid ""
+"You now know the basics of Mailing Manager - PN. Start by creating your "
+"first email template or configuring your SMTP settings."
+msgstr ""
+"Agora você conhece o básico do Mailing Manager - PN. Comece criando seu "
+"primeiro modelo de e-mail ou definindo suas configurações de SMTP."
+
+#: includes/class-mailpn-mailing.php:866
 msgid "You receive this email for your relationship with the project."
-msgstr "Você recebe este e-mail devido ao seu relacionamento com o projeto."
+msgstr "Você receberá este e-mail para seu relacionamento com o projeto."
 
-#: includes/class-mailpn-settings.php:352
+#: includes/class-mailpn-tutorial.php:214
+msgid "You're All Set!"
+msgstr "Está tudo pronto!"
+
+#: includes/class-mailpn-ajax.php:1524
+msgid ""
+"Your email triggered spam filters. Review content for spam keywords, ensure "
+"proper authentication, and check blacklists."
+msgstr ""
+"Seu e-mail acionou filtros de spam. Revise o conteúdo em busca de palavras-"
+"chave de spam, certifique-se de ter a autenticação correta e verifique as "
+"listas negras."
+
+#: includes/class-mailpn-settings.php:757
 msgid ""
 "Your SMTP password or app password. For Gmail, you MUST use an App Password "
 "(not your regular password). To create an App Password: 1) Enable 2-Factor "
-"Authentication on your Google Account, 2) Go to Security → App passwords, 3) "
-"Generate a password for \"Mail\"."
+"Authentication on your Google Account, 2) Go to Security → App passwords, 3)"
+" Generate a password for \"Mail\"."
 msgstr ""
-"Sua senha SMTP ou senha do aplicativo. Para o Gmail, você DEVE usar uma "
-"Senha de Aplicativo (não sua senha normal). Para criar uma Senha de "
-"Aplicativo: 1) Ative a Autenticação de Dois Fatores na sua Conta do Google, "
-"2) Acesse Segurança → Senhas de Aplicativo, 3) Gere uma senha para o "
-"\"Mail\"."
+"Seu SMTP ou senha do aplicativo. Para o Gmail, você DEVE usar uma senha de "
+"aplicativo (não sua senha normal). Para criar uma senha de aplicativo: 1) "
+"Ative a autenticação de dois fatores em sua Conta do Google. 2) Vá para "
+"Segurança → Senhas de aplicativos. 3) Gere uma senha para \"Mail\"."
 
-#: includes/class-mailpn-settings.php:340
+#: includes/class-mailpn-settings.php:744
 msgid "Your SMTP username or email address."
 msgstr "Seu nome de usuário SMTP ou endereço de e-mail."
 
-#: includes/class-mailpn-settings.php:339
-#: includes/class-mailpn-settings.php:364
+#: includes/class-mailpn-settings.php:743
+#: includes/class-mailpn-settings.php:769
 msgid "your@email.com"
-msgstr "seu@email.com"
+msgstr "você@email.com"
+
+msgid "Customers Manager"
+msgstr "Gerente de clientes"
+
+msgid "Tasks Manager"
+msgstr "Gerenciador de tarefas"
+
+msgid "Cookies Manager"
+msgstr "Gerenciador de cookies"
+
+msgid "Learning Manager"
+msgstr "Gerente de treinamento"
+
+msgid "Mail Manager"
+msgstr "Gerenciador de correio"
+
+msgid "Mail Manager Settings"
+msgstr "Configurações do gerenciador de e-mail"

@@ -23,18 +23,20 @@ class MAILPN_Settings {
         'class' => 'mailpn-input mailpn-vertical-align-top mailpn-width-100-percent',
         'input' => 'input',
         'type' => 'text',
-        'label' => 'From name',
-        'placeholder' => 'Email sent from name...',
-        'description' => 'This option sets the sender name that will appear in the emails that the system sends.',
+        'label' => __('From name', 'mailpn'),
+        'placeholder' => get_bloginfo('name'),
+        'default' => get_bloginfo('name'),
+        'description' => __('This option sets the sender name that will appear in the emails that the system sends. Defaults to your site name.', 'mailpn'),
       ];
       $mailpn_options['mailpn_from_email'] = [
         'id' => 'mailpn_from_email',
         'class' => 'mailpn-input mailpn-vertical-align-top mailpn-width-100-percent',
         'input' => 'input',
         'type' => 'email',
-        'label' => 'From email address',
-        'placeholder' => 'example@test.com',
-        'description' => 'This option sets the sender email that will appear in the emails that the system sends.',
+        'label' => __('From email address', 'mailpn'),
+        'placeholder' => get_option('admin_email'),
+        'default' => get_option('admin_email'),
+        'description' => __('This option sets the sender email that will appear in the emails that the system sends. Defaults to your site admin email.', 'mailpn'),
       ];
       $mailpn_options['mailpn_image_header'] = [
         'id' => 'mailpn_image_header',
@@ -120,28 +122,28 @@ class MAILPN_Settings {
               </div>
               <div class="mailpn-device-screen">
                 <div id="mailpn-design-preview-content" class="mailpn-preview-content">
-                  <h1 id="preview-h1" class="mailpn-preview-h1">Título Principal (H1)</h1>
-                  <h2 id="preview-h2" class="mailpn-preview-h2">Subtítulo Secundario (H2)</h2>
-                  <h3 id="preview-h3" class="mailpn-preview-h3">Encabezado Terciario (H3)</h3>
+                  <h1 id="preview-h1" class="mailpn-preview-h1">Main Heading (H1)</h1>
+                  <h2 id="preview-h2" class="mailpn-preview-h2">Secondary Heading (H2)</h2>
+                  <h3 id="preview-h3" class="mailpn-preview-h3">Tertiary Heading (H3)</h3>
                   <p id="preview-paragraph" class="mailpn-preview-p">
-                    Este es un <strong>ejemplo de párrafo</strong> que muestra cómo se verá el texto del correo electrónico con los ajustes seleccionados.
-                    Puedes personalizar la <em>fuente, tamaños, colores</em> y espaciado para que coincida con tu marca.
+                    This is a <strong>sample paragraph</strong> showing how your email text will look with the selected settings.
+                    You can customize the <em>font, sizes, colors</em> and spacing to match your brand.
                   </p>
                   <p id="preview-paragraph-2" class="mailpn-preview-p">
-                    Los cambios se reflejarán en <a href="#" class="mailpn-preview-link">tiempo real</a> mientras ajustas las opciones.
+                    Changes are reflected in <a href="#" class="mailpn-preview-link">real time</a> as you adjust the options.
                   </p>
                   <ul id="preview-list" class="mailpn-preview-list">
-                    <li>Elemento de lista 1</li>
-                    <li>Elemento de lista 2</li>
-                    <li>Elemento de lista 3</li>
+                    <li>List item 1</li>
+                    <li>List item 2</li>
+                    <li>List item 3</li>
                   </ul>
                   <div class="mailpn-preview-button-wrapper">
                     <a id="preview-button" href="#" class="mailpn-preview-button">
-                      Botón de Ejemplo
+                      Sample Button
                     </a>
                   </div>
                   <div id="preview-footer" class="mailpn-preview-footer">
-                    <small>Texto de pie de página de ejemplo</small>
+                    <small>Sample footer text</small>
                   </div>
                 </div>
               </div>
@@ -1218,15 +1220,15 @@ class MAILPN_Settings {
       $mailpn_options['mailpn_subsection_roles_start'] = [
         'section' => 'start',
         'label' => __('User Roles', 'mailpn'),
-        'description' => __('Manage which users have the Mailing Manager role. Users with this role can manage email campaigns and settings.', 'mailpn'),
+        'description' => __('Manage which users have the MailPN role. Users with this role can manage email campaigns and settings.', 'mailpn'),
       ];
 
         $mailpn_options['mailpn_role_manager_selector'] = [
           'id' => 'mailpn_role_manager_selector',
           'input' => 'user_role_selector',
-          'label' => __('Mailing Manager - PN Role', 'mailpn'),
+          'label' => __('MailPN Role', 'mailpn'),
           'role' => 'mailpn_role_manager',
-          'role_label' => __('Mailing Manager - PN', 'mailpn'),
+          'role_label' => __('MailPN', 'mailpn'),
         ];
 
       $mailpn_options['mailpn_subsection_roles_end'] = [
@@ -1246,19 +1248,32 @@ class MAILPN_Settings {
 	 * @since    1.0.0
 	 */
 	public function mailpn_admin_menu() {
+    // PN suite menu block (keep consecutive in every PN plugin):
+    // 80.1 PN Customers Manager, 80.2 MailPN, 80.3 UsersPN,
+    // 80.4 PN Tasks Manager, 80.5 PN Cookies Manager, 80.6 PN Learning Manager.
     add_menu_page(
-      esc_html__('Settings', 'mailpn'),
-      esc_html__('Settings', 'mailpn'),
-      'manage_options', 
-      'mailpn_options', 
-      [$this, 'mailpn_options'], 
+      esc_html__('Mail Manager Settings', 'mailpn'),
+      esc_html__('Mail Manager', 'mailpn'),
+      'manage_options',
+      'mailpn_options',
+      [$this, 'mailpn_options'],
       esc_url(MAILPN_URL . 'assets/media/mailpn-menu-icon.svg'),
+      80.2
     );
 
     add_submenu_page(
       'mailpn_options',
-      esc_html__('Templates', 'mailpn'),
-      esc_html__('Templates', 'mailpn'),
+      esc_html__('Settings', 'mailpn'),
+      esc_html__('Settings', 'mailpn'),
+      'manage_options',
+      'mailpn_options',
+      [$this, 'mailpn_options']
+    );
+
+    add_submenu_page(
+      'mailpn_options',
+      esc_html__('Campaigns', 'mailpn'),
+      esc_html__('Campaigns', 'mailpn'),
       'manage_options',
       'edit.php?post_type=mailpn_mail',
     );
@@ -1297,116 +1312,48 @@ class MAILPN_Settings {
       'mailpn_distribution_lists',
       [$this, 'mailpn_distribution_lists_page']
     );
-
-    global $menu;
-    if (!empty($menu)) {
-      foreach ($menu as $menu_index => $menu_item) {
-        if ($menu_item[2] == 'mailpn_options') {
-          $menu[$menu_index][0] = esc_html__('Mailing Manager', 'mailpn');
-        }
-      }
-    }
 	}
 
-	private static function mailpn_render_config_blocks()
+	/**
+	 * Render the "Suite Pro" section at the bottom of the settings screen.
+	 *
+	 * Upsell only, on this plugin's own settings screen: no locked or
+	 * time/quota-limited features, no Pro code, no tracking, and this
+	 * plugin never downloads, installs or updates Pro (WordPress.org
+	 * guidelines 5, 8 and 11). When the separate PN Suite Pro add-on is
+	 * active it defines PN_SUITE_PRO_VERSION / PN_SUITE_PRO_ACTIVE or the
+	 * PN_Suite_Pro class, and this section just reports "Pro active".
+	 *
+	 * @since 1.0.131
+	 */
+	private function mailpn_render_suite_pro_section()
 	{
-		// Block 1: SMTP
-		$smtp_on = get_option('mailpn_smtp_enabled', '') === 'on';
-		$smtp_host = get_option('mailpn_smtp_host', '');
-		$smtp_port = get_option('mailpn_smtp_port', '');
-		$smtp_secure = get_option('mailpn_smtp_secure', '');
-		$smtp_status = $smtp_on ? 'active' : 'inactive';
-
-		// Block 2: Email Mechanics
-		$rate_10min = get_option('mailpn_sent_every_ten_minutes', '');
-		$rate_day = get_option('mailpn_sent_every_day', '');
-		$open_tracking = get_option('mailpn_open_tracking', '') === 'on';
-		$click_tracking = get_option('mailpn_click_tracking', '') === 'on';
-		$mechanics_status = (!empty($rate_10min) || !empty($rate_day)) ? 'active' : 'inactive';
-
-		// Block 3: Email Design
-		$from_name = get_option('mailpn_from_name', '');
-		$from_email = get_option('mailpn_from_email', '');
-		$wp_wrapper = get_option('mailpn_wp_emails_wrapper', '') === 'on';
-		$design_status = (!empty($from_name) && !empty($from_email)) ? 'active' : 'inactive';
-
-		$not_set = '<span class="mailpn-config-block-value-muted">' . esc_html__('Not set', 'mailpn') . '</span>';
-		?>
-		<div class="mailpn-config-blocks mailpn-mb-30">
-
-			<div class="mailpn-config-block mailpn-config-block-<?php echo esc_attr($smtp_status); ?>">
-				<div class="mailpn-config-block-header mailpn-toggle">
-					<h3 class="mailpn-config-block-title"><i class="material-icons-outlined">dns</i> <?php esc_html_e('SMTP', 'mailpn'); ?></h3>
-					<i class="material-icons-outlined mailpn-config-block-arrow">add</i>
-				</div>
-				<div class="mailpn-config-block-body mailpn-toggle-content mailpn-display-none-soft">
-					<div class="mailpn-config-block-item">
-						<span class="mailpn-config-block-label"><?php esc_html_e('Status:', 'mailpn'); ?></span>
-						<span class="mailpn-config-block-value"><?php echo $smtp_on ? esc_html__('Enabled', 'mailpn') : esc_html__('Disabled', 'mailpn'); ?></span>
-					</div>
-					<div class="mailpn-config-block-item">
-						<span class="mailpn-config-block-label"><?php esc_html_e('Host:', 'mailpn'); ?></span>
-						<span class="mailpn-config-block-value"><?php echo !empty($smtp_host) ? esc_html($smtp_host) : wp_kses_post( $not_set ); ?></span>
-					</div>
-					<div class="mailpn-config-block-item">
-						<span class="mailpn-config-block-label"><?php esc_html_e('Port:', 'mailpn'); ?></span>
-						<span class="mailpn-config-block-value"><?php echo !empty($smtp_port) ? esc_html($smtp_port) : wp_kses_post( $not_set ); ?></span>
-					</div>
-					<div class="mailpn-config-block-item">
-						<span class="mailpn-config-block-label"><?php esc_html_e('Security:', 'mailpn'); ?></span>
-						<span class="mailpn-config-block-value"><?php echo !empty($smtp_secure) ? esc_html(strtoupper($smtp_secure)) : wp_kses_post( $not_set ); ?></span>
-					</div>
-				</div>
-			</div>
-
-			<div class="mailpn-config-block mailpn-config-block-<?php echo esc_attr($mechanics_status); ?>">
-				<div class="mailpn-config-block-header mailpn-toggle">
-					<h3 class="mailpn-config-block-title"><i class="material-icons-outlined">tune</i> <?php esc_html_e('Email Mechanics', 'mailpn'); ?></h3>
-					<i class="material-icons-outlined mailpn-config-block-arrow">add</i>
-				</div>
-				<div class="mailpn-config-block-body mailpn-toggle-content mailpn-display-none-soft">
-					<div class="mailpn-config-block-item">
-						<span class="mailpn-config-block-label"><?php esc_html_e('Rate / 10 min:', 'mailpn'); ?></span>
-						<span class="mailpn-config-block-value"><?php echo !empty($rate_10min) ? esc_html($rate_10min) : wp_kses_post( $not_set ); ?></span>
-					</div>
-					<div class="mailpn-config-block-item">
-						<span class="mailpn-config-block-label"><?php esc_html_e('Daily cap:', 'mailpn'); ?></span>
-						<span class="mailpn-config-block-value"><?php echo !empty($rate_day) ? esc_html($rate_day) : wp_kses_post( $not_set ); ?></span>
-					</div>
-					<div class="mailpn-config-block-item">
-						<span class="mailpn-config-block-label"><?php esc_html_e('Open tracking:', 'mailpn'); ?></span>
-						<span class="mailpn-config-block-value"><?php echo $open_tracking ? esc_html__('Enabled', 'mailpn') : esc_html__('Disabled', 'mailpn'); ?></span>
-					</div>
-					<div class="mailpn-config-block-item">
-						<span class="mailpn-config-block-label"><?php esc_html_e('Click tracking:', 'mailpn'); ?></span>
-						<span class="mailpn-config-block-value"><?php echo $click_tracking ? esc_html__('Enabled', 'mailpn') : esc_html__('Disabled', 'mailpn'); ?></span>
-					</div>
-				</div>
-			</div>
-
-			<div class="mailpn-config-block mailpn-config-block-<?php echo esc_attr($design_status); ?>">
-				<div class="mailpn-config-block-header mailpn-toggle">
-					<h3 class="mailpn-config-block-title"><i class="material-icons-outlined">palette</i> <?php esc_html_e('Email Contents', 'mailpn'); ?></h3>
-					<i class="material-icons-outlined mailpn-config-block-arrow">add</i>
-				</div>
-				<div class="mailpn-config-block-body mailpn-toggle-content mailpn-display-none-soft">
-					<div class="mailpn-config-block-item">
-						<span class="mailpn-config-block-label"><?php esc_html_e('From name:', 'mailpn'); ?></span>
-						<span class="mailpn-config-block-value"><?php echo !empty($from_name) ? esc_html($from_name) : wp_kses_post( $not_set ); ?></span>
-					</div>
-					<div class="mailpn-config-block-item">
-						<span class="mailpn-config-block-label"><?php esc_html_e('From email:', 'mailpn'); ?></span>
-						<span class="mailpn-config-block-value"><?php echo !empty($from_email) ? esc_html($from_email) : wp_kses_post( $not_set ); ?></span>
-					</div>
-					<div class="mailpn-config-block-item">
-						<span class="mailpn-config-block-label"><?php esc_html_e('WP email wrapper:', 'mailpn'); ?></span>
-						<span class="mailpn-config-block-value"><?php echo $wp_wrapper ? esc_html__('Enabled', 'mailpn') : esc_html__('Disabled', 'mailpn'); ?></span>
-					</div>
-				</div>
-			</div>
-
-		</div>
-		<?php
+	  if (!current_user_can('manage_options')) {
+	    return;
+	  }
+	  $mailpn_suite_pro_active = (defined('PN_SUITE_PRO_VERSION') && PN_SUITE_PRO_VERSION)
+	    || (defined('PN_SUITE_PRO_ACTIVE') && PN_SUITE_PRO_ACTIVE)
+	    || class_exists('PN_Suite_Pro', false);
+	  ?>
+	  <section class="mailpn-suite-pro" style="background:#fff;border:1px solid #dcdcde;border-radius:8px;padding:20px 24px;margin:0 0 30px;">
+	    <h2 style="margin:0 0 8px;"><?php esc_html_e('Suite Pro', 'mailpn'); ?></h2>
+	    <?php if ($mailpn_suite_pro_active): ?>
+	      <p><strong><?php esc_html_e('Pro active', 'mailpn'); ?></strong></p>
+	      <p><?php esc_html_e('PN Suite Pro is active on this site, so there is nothing to upgrade here.', 'mailpn'); ?></p>
+	    <?php else: ?>
+	      <p><?php esc_html_e('PN Suite Pro is a separate add-on for the whole PN suite, sold and installed outside WordPress.org. For MailPN it adds:', 'mailpn'); ?></p>
+	      <ul style="list-style:disc;padding-left:20px;">
+	        <li><?php esc_html_e('Conditional automations for the CRM (field/operator/value conditions and trigger-wide gates) alongside your email journeys', 'mailpn'); ?></li>
+	        <li><?php esc_html_e('Agency reports: branded printable HTML (Print to PDF) with cookie-consent aggregates and the CRM pipeline', 'mailpn'); ?></li>
+	        <li><?php esc_html_e('One licence for the whole suite (1, 5 or unlimited sites), with signed updates from padresenlanube.com', 'mailpn'); ?></li>
+	        <li><?php esc_html_e('Priority support', 'mailpn'); ?></li>
+	      </ul>
+	      <p><a class="button button-secondary" href="<?php echo esc_url('https://padresenlanube.com/'); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e('See PN Suite Pro at padresenlanube.com', 'mailpn'); ?></a></p>
+	      <p><em><?php esc_html_e('Pricing placeholder: plans and pricing will be published at padresenlanube.com.', 'mailpn'); ?></em></p>
+	    <?php endif; ?>
+	    <p><?php esc_html_e('MailPN free stays complete: every current feature keeps working without Pro, with nothing locked, time-limited or quota-limited.', 'mailpn'); ?></p>
+	  </section>
+	  <?php
 	}
 
 	public function mailpn_options() {
@@ -1415,7 +1362,7 @@ class MAILPN_Settings {
         <?php if (get_option('mailpn_show_banner', 'on') === 'on'): ?>
         <div class="mailpn-banner-wrapper">
           <img src="<?php echo esc_url(MAILPN_URL . 'assets/media/banner-1544x500.png'); ?>" alt="<?php esc_html_e('Plugin main Banner', 'mailpn'); ?>" title="<?php esc_html_e('Plugin main Banner', 'mailpn'); ?>" class="mailpn-width-100-percent mailpn-border-radius-20 mailpn-mb-30">
-          <button type="button" id="mailpn-banner-hide-btn" class="mailpn-banner-hide-btn mailpn-tooltip" title="<?php esc_attr_e('Hide image', 'mailpn'); ?>">
+          <button type="button" id="mailpn-banner-hide-btn" class="mailpn-banner-hide-btn mailpn-tooltip" title="<?php esc_attr_e('Hide image', 'mailpn'); ?>" aria-label="<?php esc_attr_e('Hide image', 'mailpn'); ?>">
             <i class="material-icons-outlined">close</i>
           </button>
         </div>
@@ -1423,14 +1370,13 @@ class MAILPN_Settings {
 
         <div class="mailpn-display-table mailpn-width-100-percent">
           <div class="mailpn-display-inline-table mailpn-width-70-percent mailpn-tablet-display-block mailpn-tablet-width-100-percent">
-            <h1 class="mailpn-mb-30"><?php esc_html_e('Mailing Manager - MAILPN Settings', 'mailpn'); ?></h1>
+            <h1 class="mailpn-mb-30"><?php esc_html_e('Mail Manager Settings', 'mailpn'); ?></h1>
           </div>
           <div class="mailpn-display-inline-table mailpn-width-30-percent mailpn-tablet-display-block mailpn-tablet-width-100-percent mailpn-text-align-center">
             <?php echo do_shortcode('[mailpn-test-email-button]'); ?>
           </div>
         </div>
 
-        <?php self::mailpn_render_config_blocks(); ?>
         <div class="mailpn-options-fields mailpn-mb-30 mailpn-settings-pb-80">
           <form action="" method="post" id="mailpn_form" class="mailpn-form mailpn-p-30">
             <?php
@@ -1466,11 +1412,19 @@ class MAILPN_Settings {
             <input type="submit" name="mailpn_submit" id="mailpn_submit" class="mailpn-settings-hidden-submit" data-mailpn-type="option" value="<?php esc_attr_e('Save options', 'mailpn'); ?>">
           </form>
         </div>
+        <?php $this->mailpn_render_suite_pro_section(); ?>
       </div>
 
       <?php
       // --- Recommended plugins ---
       $pn_family = [
+        'mailpn' => [
+          'name' => 'MailPN',
+          'file' => 'mailpn/mailpn.php',
+          'icon' => '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M160-160q-33 0-56.5-23.5T80-240v-480q0-33 23.5-56.5T160-800h640q33 0 56.5 23.5T880-720v480q0 33-23.5 56.5T800-160H160Zm320-280 320-200v-80L480-520 160-720v80l320 200ZM160-240h640v-400L480-440 160-640v400Zm0-400v400-400Z" fill="#2271b1"/></svg>',
+          'settings_page' => 'mailpn_options',
+          'desc' => __('Newsletter and email marketing with SMTP delivery.', 'mailpn'),
+        ],
         'pn-customers-manager' => [
           'name' => 'PN Customers Manager',
           'file' => 'pn-customers-manager/pn-customers-manager.php',
@@ -1499,6 +1453,13 @@ class MAILPN_Settings {
           'settings_page' => 'pn_cookies_manager_options',
           'desc' => __('Cookie consent and GDPR compliance.', 'mailpn'),
         ],
+        'pn-learning-manager' => [
+          'name' => 'PN Learning Manager',
+          'file' => 'pn-learning-manager/pn-learning-manager.php',
+          'icon' => '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-120 80-320v-80l400-200 400 200v80L480-120ZM200-440v240q0 33 23.5 56.5T280-120h400q33 0 56.5-23.5T760-200v-240l-80 40v200H280v-200l-80-40Z" fill="#7c3aed"/></svg>',
+          'settings_page' => 'pn-learning-manager-options',
+          'desc' => __('LMS with online courses, quizzes and certificates.', 'mailpn'),
+        ],
       ];
       $pn_recommended = ['userspn'];
       if (!function_exists('get_plugins')) {
@@ -1517,22 +1478,29 @@ class MAILPN_Settings {
       <div id="mailpn-settings-footer" class="mailpn-settings-footer">
         <div class="mailpn-settings-footer-inner">
           <div class="mailpn-settings-footer-left">
-            <span class="mailpn-settings-footer-plugin-name">Mailing Manager</span>
+            <span class="mailpn-settings-footer-plugin-name">MailPN</span>
             <span class="mailpn-settings-footer-version">v<?php echo esc_html(MAILPN_VERSION); ?></span>
           </div>
           <div class="mailpn-settings-footer-right">
-            <button type="button" id="mailpn-settings-recommended" class="mailpn-settings-footer-icon-btn pn-cm-rp-btn mailpn-tooltip" title="<?php esc_attr_e('Recommended plugins', 'mailpn'); ?>">
+            <a href="<?php echo esc_url(admin_url('admin.php?page=mailpn_options&mailpn_tutorial=1')); ?>" id="mailpn-settings-replay-tutorial" class="mailpn-settings-footer-icon-btn mailpn-settings-footer-labeled-btn mailpn-tooltip" title="<?php esc_attr_e('Replay the onboarding tutorial', 'mailpn'); ?>">
+              <span class="material-icons-outlined">school</span>
+              <span><?php esc_html_e('Replay tutorial', 'mailpn'); ?></span>
+            </a>
+            <button type="button" id="mailpn-settings-recommended" class="mailpn-settings-footer-icon-btn mailpn-settings-footer-labeled-btn pn-cm-rp-btn mailpn-tooltip" title="<?php esc_attr_e('Recommended plugins', 'mailpn'); ?>">
               <span class="material-icons-outlined">add</span>
+              <span><?php esc_html_e('Recommended plugins', 'mailpn'); ?></span>
               <?php if ($pn_rp_badge > 0) : ?>
                 <span class="pn-cm-rp-badge"><?php echo (int) $pn_rp_badge; ?></span>
               <?php endif; ?>
             </button>
             <input type="file" id="mailpn-settings-import-file" class="mailpn-settings-hidden-input" accept=".json">
-            <button type="button" id="mailpn-settings-import" class="mailpn-settings-footer-icon-btn mailpn-tooltip" title="<?php esc_attr_e('Import settings', 'mailpn'); ?>">
+            <button type="button" id="mailpn-settings-import" class="mailpn-settings-footer-icon-btn mailpn-settings-footer-labeled-btn mailpn-tooltip" title="<?php esc_attr_e('Import settings', 'mailpn'); ?>">
               <span class="material-icons-outlined">file_upload</span>
+              <span><?php esc_html_e('Import', 'mailpn'); ?></span>
             </button>
-            <button type="button" id="mailpn-settings-export" class="mailpn-settings-footer-icon-btn mailpn-tooltip" title="<?php esc_attr_e('Export settings', 'mailpn'); ?>">
+            <button type="button" id="mailpn-settings-export" class="mailpn-settings-footer-icon-btn mailpn-settings-footer-labeled-btn mailpn-tooltip" title="<?php esc_attr_e('Export settings', 'mailpn'); ?>">
               <span class="material-icons-outlined">file_download</span>
+              <span><?php esc_html_e('Export', 'mailpn'); ?></span>
             </button>
             <button type="button" id="mailpn-settings-save" class="mailpn-btn mailpn-btn-mini">
               <?php esc_html_e('Save options', 'mailpn'); ?>
@@ -1596,11 +1564,12 @@ class MAILPN_Settings {
       wp_localize_script('mailpn-settings-footer', 'mailpnSettingsFooter', [
         'ajaxUrl' => admin_url('admin-ajax.php'),
         'adminUrl' => admin_url(),
-        'nonce'   => wp_create_nonce('mailpn-nonce'),
+        'nonce'   => wp_create_nonce('mailpn-admin-nonce'),
         'settingsPages' => $pn_rp_settings,
         'i18n'    => [
           'confirmImport'  => __('This will overwrite your current settings. Continue?', 'mailpn'),
           'importSuccess'  => __('Settings imported successfully. Reloading...', 'mailpn'),
+          'importSecretsSkipped' => __('Settings imported. API keys and passwords are not imported for security: please re-enter them manually. Reloading...', 'mailpn'),
           'importError'    => __('Error importing settings.', 'mailpn'),
           'invalidFile'    => __('Invalid JSON file.', 'mailpn'),
           'exportError'    => __('Error exporting settings.', 'mailpn'),
@@ -1656,6 +1625,254 @@ class MAILPN_Settings {
 		$br_enabled = get_option('mailpn_br_enabled', '') === 'on';
 		$br_api_key = get_option('mailpn_br_api_key', '');
 		$br_has_credentials = $br_enabled && !empty($br_api_key);
+
+		wp_enqueue_style('mailpn-import', MAILPN_URL . 'assets/css/admin/mailpn-import.css', [], MAILPN_VERSION, 'all');
+
+		wp_enqueue_script(
+			'mailpn-import',
+			MAILPN_URL . 'assets/js/admin/mailpn-import.js',
+			['jquery'],
+			MAILPN_VERSION,
+			true
+		);
+
+		wp_localize_script('mailpn-import', 'mailpnImport', [
+			'ajaxUrl'        => admin_url('admin-ajax.php'),
+			'nonce'          => wp_create_nonce('mailpn-admin-nonce'),
+			'hasCredentials' => $has_credentials,
+			'i18n'           => [
+				'testing'            => __('Testing connection...', 'mailpn'),
+				'connectionSuccess'  => __('Connection successful!', 'mailpn'),
+				'connectionFailed'   => __('Connection failed.', 'mailpn'),
+				'networkError'       => __('Network error. Please try again.', 'mailpn'),
+				'loadingData'        => __('Loading data from ActiveCampaign...', 'mailpn'),
+				'loadingMapping'     => __('Loading lists and tags...', 'mailpn'),
+				'contacts'           => __('Contacts', 'mailpn'),
+				'campaigns'          => __('Campaigns', 'mailpn'),
+				'listRoleMapping'    => __('Map ActiveCampaign Lists to WordPress Roles', 'mailpn'),
+				'acList'             => __('ActiveCampaign List', 'mailpn'),
+				'wpRole'             => __('WordPress Role', 'mailpn'),
+				'subscriber'         => __('Subscriber', 'mailpn'),
+				'tagsFound'          => __('Tags found in ActiveCampaign', 'mailpn'),
+				'noMappingNeeded'    => __('No lists or tags found. Contacts will be imported as subscribers.', 'mailpn'),
+				'importingContacts'  => __('Importing contacts...', 'mailpn'),
+				'importingCampaigns' => __('Importing campaigns...', 'mailpn'),
+				'created'            => __('Created', 'mailpn'),
+				'updated'            => __('Updated', 'mailpn'),
+				'skipped'            => __('Skipped', 'mailpn'),
+				'errorsLabel'        => __('Errors', 'mailpn'),
+				'noHistory'          => __('No imports have been performed yet.', 'mailpn'),
+				'importedContacts'   => __('Imported contacts', 'mailpn'),
+				'importedCampaigns'  => __('Imported campaigns', 'mailpn'),
+				'lastImport'         => __('Last import', 'mailpn'),
+				'loadingHistory'     => __('Loading history...', 'mailpn'),
+				'connected'          => __('Connected', 'mailpn'),
+				'notConfigured'      => __('Not configured', 'mailpn'),
+				'next'               => __('Next', 'mailpn'),
+				'startImport'        => __('Start Import', 'mailpn'),
+				'done'               => __('Done', 'mailpn'),
+				'reloadPage'         => __('Reload page', 'mailpn'),
+				'importing'          => __('Importing...', 'mailpn'),
+				'importPaused'       => __('Import paused', 'mailpn'),
+			],
+		]);
+
+		wp_enqueue_script(
+			'mailpn-import-mc',
+			MAILPN_URL . 'assets/js/admin/mailpn-import-mc.js',
+			['jquery'],
+			MAILPN_VERSION,
+			true
+		);
+
+		wp_localize_script('mailpn-import-mc', 'mailpnImportMC', [
+			'ajaxUrl'        => admin_url('admin-ajax.php'),
+			'nonce'          => wp_create_nonce('mailpn-admin-nonce'),
+			'hasCredentials' => $mc_has_credentials,
+			'i18n'           => [
+				'testing'            => __('Testing connection...', 'mailpn'),
+				'connectionSuccess'  => __('Connection successful!', 'mailpn'),
+				'connectionFailed'   => __('Connection failed.', 'mailpn'),
+				'networkError'       => __('Network error. Please try again.', 'mailpn'),
+				'loadingData'        => __('Loading data from Mailchimp...', 'mailpn'),
+				'loadingMapping'     => __('Loading lists and tags...', 'mailpn'),
+				'contacts'           => __('Contacts', 'mailpn'),
+				'campaigns'          => __('Campaigns', 'mailpn'),
+				'listRoleMapping'    => __('Map Mailchimp Audiences to WordPress Roles', 'mailpn'),
+				'mcList'             => __('Mailchimp Audience', 'mailpn'),
+				'wpRole'             => __('WordPress Role', 'mailpn'),
+				'subscriber'         => __('Subscriber', 'mailpn'),
+				'tagsFound'          => __('Tags found in Mailchimp', 'mailpn'),
+				'noMappingNeeded'    => __('No lists or tags found. Contacts will be imported as subscribers.', 'mailpn'),
+				'importingContacts'  => __('Importing contacts...', 'mailpn'),
+				'importingCampaigns' => __('Importing campaigns...', 'mailpn'),
+				'created'            => __('Created', 'mailpn'),
+				'updated'            => __('Updated', 'mailpn'),
+				'skipped'            => __('Skipped', 'mailpn'),
+				'errorsLabel'        => __('Errors', 'mailpn'),
+				'noHistory'          => __('No imports have been performed yet.', 'mailpn'),
+				'importedContacts'   => __('Imported contacts', 'mailpn'),
+				'importedCampaigns'  => __('Imported campaigns', 'mailpn'),
+				'lastImport'         => __('Last import', 'mailpn'),
+				'loadingHistory'     => __('Loading history...', 'mailpn'),
+				'connected'          => __('Connected', 'mailpn'),
+				'notConfigured'      => __('Not configured', 'mailpn'),
+				'next'               => __('Next', 'mailpn'),
+				'startImport'        => __('Start Import', 'mailpn'),
+				'done'               => __('Done', 'mailpn'),
+				'reloadPage'         => __('Reload page', 'mailpn'),
+				'importing'          => __('Importing...', 'mailpn'),
+				'importPaused'       => __('Import paused', 'mailpn'),
+			],
+		]);
+
+		wp_enqueue_script(
+			'mailpn-import-mp',
+			MAILPN_URL . 'assets/js/admin/mailpn-import-mp.js',
+			['jquery'],
+			MAILPN_VERSION,
+			true
+		);
+
+		wp_localize_script('mailpn-import-mp', 'mailpnImportMP', [
+			'ajaxUrl'     => admin_url('admin-ajax.php'),
+			'nonce'       => wp_create_nonce('mailpn-admin-nonce'),
+			'isAvailable' => $mp_is_available,
+			'i18n'        => [
+				'testing'            => __('Checking MailPoet...', 'mailpn'),
+				'connectionSuccess'  => __('MailPoet is active and responding!', 'mailpn'),
+				'connectionFailed'   => __('Could not connect to MailPoet.', 'mailpn'),
+				'networkError'       => __('Network error. Please try again.', 'mailpn'),
+				'loadingData'        => __('Loading data from MailPoet...', 'mailpn'),
+				'loadingMapping'     => __('Loading lists and tags...', 'mailpn'),
+				'contacts'           => __('Subscribers', 'mailpn'),
+				'newsletters'        => __('Newsletters', 'mailpn'),
+				'campaigns'          => __('Newsletters', 'mailpn'),
+				'listRoleMapping'    => __('Map MailPoet Lists to WordPress Roles', 'mailpn'),
+				'mpList'             => __('MailPoet List', 'mailpn'),
+				'wpRole'             => __('WordPress Role', 'mailpn'),
+				'subscriber'         => __('Subscriber', 'mailpn'),
+				'tagsFound'          => __('Tags found in MailPoet', 'mailpn'),
+				'noMappingNeeded'    => __('No lists or tags found. Subscribers will be imported as subscribers.', 'mailpn'),
+				'importingContacts'  => __('Importing subscribers...', 'mailpn'),
+				'importingCampaigns' => __('Importing newsletters...', 'mailpn'),
+				'created'            => __('Created', 'mailpn'),
+				'updated'            => __('Updated', 'mailpn'),
+				'skipped'            => __('Skipped', 'mailpn'),
+				'errorsLabel'        => __('Errors', 'mailpn'),
+				'noHistory'          => __('No imports have been performed yet.', 'mailpn'),
+				'importedContacts'   => __('Imported subscribers', 'mailpn'),
+				'importedCampaigns'  => __('Imported newsletters', 'mailpn'),
+				'lastImport'         => __('Last import', 'mailpn'),
+				'loadingHistory'     => __('Loading history...', 'mailpn'),
+				'connected'          => __('MailPoet active', 'mailpn'),
+				'notConfigured'      => __('Not configured', 'mailpn'),
+				'next'               => __('Next', 'mailpn'),
+				'startImport'        => __('Start Import', 'mailpn'),
+				'done'               => __('Done', 'mailpn'),
+				'reloadPage'         => __('Reload page', 'mailpn'),
+				'importing'          => __('Importing...', 'mailpn'),
+				'importPaused'       => __('Import paused', 'mailpn'),
+			],
+		]);
+
+		wp_enqueue_script(
+			'mailpn-import-kl',
+			MAILPN_URL . 'assets/js/admin/mailpn-import-kl.js',
+			['jquery'],
+			MAILPN_VERSION,
+			true
+		);
+
+		wp_localize_script('mailpn-import-kl', 'mailpnImportKL', [
+			'ajaxUrl'        => admin_url('admin-ajax.php'),
+			'nonce'          => wp_create_nonce('mailpn-admin-nonce'),
+			'hasCredentials' => $kl_has_credentials,
+			'i18n'           => [
+				'testing'            => __('Testing connection...', 'mailpn'),
+				'connectionSuccess'  => __('Connection successful!', 'mailpn'),
+				'connectionFailed'   => __('Connection failed.', 'mailpn'),
+				'networkError'       => __('Network error. Please try again.', 'mailpn'),
+				'loadingData'        => __('Loading data from Klaviyo...', 'mailpn'),
+				'loadingMapping'     => __('Loading lists and tags...', 'mailpn'),
+				'contacts'           => __('Contacts', 'mailpn'),
+				'campaigns'          => __('Campaigns', 'mailpn'),
+				'listRoleMapping'    => __('Map Klaviyo Lists to WordPress Roles', 'mailpn'),
+				'klList'             => __('Klaviyo List', 'mailpn'),
+				'wpRole'             => __('WordPress Role', 'mailpn'),
+				'subscriber'         => __('Subscriber', 'mailpn'),
+				'tagsFound'          => __('Tags found in Klaviyo', 'mailpn'),
+				'noMappingNeeded'    => __('No lists or tags found. Contacts will be imported as subscribers.', 'mailpn'),
+				'importingContacts'  => __('Importing contacts...', 'mailpn'),
+				'importingCampaigns' => __('Importing campaigns...', 'mailpn'),
+				'created'            => __('Created', 'mailpn'),
+				'updated'            => __('Updated', 'mailpn'),
+				'skipped'            => __('Skipped', 'mailpn'),
+				'errorsLabel'        => __('Errors', 'mailpn'),
+				'noHistory'          => __('No imports have been performed yet.', 'mailpn'),
+				'importedContacts'   => __('Imported contacts', 'mailpn'),
+				'importedCampaigns'  => __('Imported campaigns', 'mailpn'),
+				'lastImport'         => __('Last import', 'mailpn'),
+				'loadingHistory'     => __('Loading history...', 'mailpn'),
+				'connected'          => __('Connected', 'mailpn'),
+				'notConfigured'      => __('Not configured', 'mailpn'),
+				'next'               => __('Next', 'mailpn'),
+				'startImport'        => __('Start Import', 'mailpn'),
+				'done'               => __('Done', 'mailpn'),
+				'reloadPage'         => __('Reload page', 'mailpn'),
+				'importing'          => __('Importing...', 'mailpn'),
+				'importPaused'       => __('Import paused', 'mailpn'),
+			],
+		]);
+
+		wp_enqueue_script(
+			'mailpn-import-br',
+			MAILPN_URL . 'assets/js/admin/mailpn-import-br.js',
+			['jquery'],
+			MAILPN_VERSION,
+			true
+		);
+
+		wp_localize_script('mailpn-import-br', 'mailpnImportBR', [
+			'ajaxUrl'        => admin_url('admin-ajax.php'),
+			'nonce'          => wp_create_nonce('mailpn-admin-nonce'),
+			'hasCredentials' => $br_has_credentials,
+			'i18n'           => [
+				'testing'            => __('Testing connection...', 'mailpn'),
+				'connectionSuccess'  => __('Connection successful!', 'mailpn'),
+				'connectionFailed'   => __('Connection failed.', 'mailpn'),
+				'networkError'       => __('Network error. Please try again.', 'mailpn'),
+				'loadingData'        => __('Loading data from Brevo...', 'mailpn'),
+				'loadingMapping'     => __('Loading lists and tags...', 'mailpn'),
+				'contacts'           => __('Contacts', 'mailpn'),
+				'campaigns'          => __('Campaigns', 'mailpn'),
+				'listRoleMapping'    => __('Map Brevo Lists to WordPress Roles', 'mailpn'),
+				'brList'             => __('Brevo List', 'mailpn'),
+				'wpRole'             => __('WordPress Role', 'mailpn'),
+				'subscriber'         => __('Subscriber', 'mailpn'),
+				'tagsFound'          => __('Attributes found in Brevo', 'mailpn'),
+				'noMappingNeeded'    => __('No lists found. Contacts will be imported as subscribers.', 'mailpn'),
+				'importingContacts'  => __('Importing contacts...', 'mailpn'),
+				'importingCampaigns' => __('Importing campaigns...', 'mailpn'),
+				'created'            => __('Created', 'mailpn'),
+				'updated'            => __('Updated', 'mailpn'),
+				'skipped'            => __('Skipped', 'mailpn'),
+				'errorsLabel'        => __('Errors', 'mailpn'),
+				'noHistory'          => __('No imports have been performed yet.', 'mailpn'),
+				'importedContacts'   => __('Imported contacts', 'mailpn'),
+				'importedCampaigns'  => __('Imported campaigns', 'mailpn'),
+				'lastImport'         => __('Last import', 'mailpn'),
+				'loadingHistory'     => __('Loading history...', 'mailpn'),
+				'connected'          => __('Connected', 'mailpn'),
+				'notConfigured'      => __('Not configured', 'mailpn'),
+				'next'               => __('Next', 'mailpn'),
+				'startImport'        => __('Start Import', 'mailpn'),
+				'done'               => __('Done', 'mailpn'),
+				'reloadPage'         => __('Reload page', 'mailpn'),
+				'importing'          => __('Importing...', 'mailpn'),
+				'importPaused'       => __('Import paused', 'mailpn'),
+			],
+		]);
 		?>
 		<div class="mailpn-max-width-1000 mailpn-margin-auto mailpn-p-30">
 			<h1 class="mailpn-m-0-0-20"><?php esc_html_e('Imports', 'mailpn'); ?></h1>
@@ -1682,7 +1899,7 @@ class MAILPN_Settings {
 					<div class="mailpn-import-connection-body">
 						<?php if ($has_credentials) : ?>
 							<div class="mailpn-import-connection-status" id="mailpn-ac-connection-card-status">
-								<span class="mailpn-import-loading"><?php esc_html_e('Checking connection...', 'mailpn'); ?></span>
+								<?php echo wp_kses_post(MAILPN_Data::mailpn_loader(true)); ?>
 							</div>
 							<p class="mailpn-import-api-url"><?php echo esc_html($ac_api_url); ?></p>
 						<?php else : ?>
@@ -1713,7 +1930,7 @@ class MAILPN_Settings {
 				<div class="mailpn-import-history-card">
 					<h3><?php esc_html_e('Import History', 'mailpn'); ?></h3>
 					<div id="mailpn-import-history-content">
-						<span class="mailpn-import-loading"><?php esc_html_e('Loading history...', 'mailpn'); ?></span>
+						<?php echo wp_kses_post(MAILPN_Data::mailpn_loader(true)); ?>
 					</div>
 				</div>
 
@@ -1742,7 +1959,7 @@ class MAILPN_Settings {
 					<div id="mailpn-import-step-1" class="mailpn-import-step-content">
 						<h3><?php esc_html_e('Select What to Import', 'mailpn'); ?></h3>
 						<div id="mailpn-import-summary-content">
-							<span class="mailpn-import-loading"><?php esc_html_e('Loading data from ActiveCampaign...', 'mailpn'); ?></span>
+							<?php echo wp_kses_post(MAILPN_Data::mailpn_loader(true)); ?>
 						</div>
 						<div class="mailpn-import-notifications-option" style="margin-top:16px;">
 							<label class="mailpn-import-check-item">
@@ -1759,7 +1976,19 @@ class MAILPN_Settings {
 					</div>
 
 					<div id="mailpn-import-step-3" class="mailpn-import-step-content mailpn-display-none-soft">
-						<h3 class="mailpn-import-step3-title"><?php esc_html_e('Importing...', 'mailpn'); ?> <?php echo wp_kses_post(MAILPN_Data::mailpn_loader(true)); ?></h3>
+						<div class="mailpn-import-step3-header">
+							<div class="mailpn-import-step3-title">
+								<h3><?php esc_html_e('Importing...', 'mailpn'); ?></h3>
+								<?php echo wp_kses_post(MAILPN_Data::mailpn_loader(true)); ?>
+							</div>
+							<button type="button" id="mailpn-import-btn-stop-inline" class="mailpn-import-btn-stop-inline mailpn-hidden"><span class="material-icons-outlined" style="font-size:16px;vertical-align:middle;">stop</span> <?php esc_html_e('Stop Import', 'mailpn'); ?></button>
+						</div>
+						<div id="mailpn-import-paused-controls" class="mailpn-import-paused-controls mailpn-hidden">
+							<span class="material-icons-outlined" style="font-size:18px;color:#ff9800;">pause_circle</span>
+							<?php esc_html_e('Import paused', 'mailpn'); ?>
+							<button type="button" id="mailpn-import-btn-resume" class="mailpn-import-btn mailpn-import-btn-success mailpn-import-btn-sm"><span class="material-icons-outlined" style="font-size:14px;">play_arrow</span> <?php esc_html_e('Resume', 'mailpn'); ?></button>
+							<button type="button" id="mailpn-import-btn-finish" class="mailpn-import-btn mailpn-import-btn-secondary mailpn-import-btn-sm"><span class="material-icons-outlined" style="font-size:14px;">check</span> <?php esc_html_e('Finish', 'mailpn'); ?></button>
+						</div>
 						<div class="mailpn-import-progress-wrapper">
 							<div class="mailpn-import-progress-track">
 								<div class="mailpn-import-progress-bar" id="mailpn-import-progress-bar"></div>
@@ -1796,6 +2025,7 @@ class MAILPN_Settings {
 						</div>
 						<div class="mailpn-import-buttons-right">
 							<button type="button" id="mailpn-import-btn-action" class="mailpn-import-btn mailpn-import-btn-primary mailpn-hidden" disabled><span class="material-icons-outlined">arrow_forward</span> <?php esc_html_e('Next', 'mailpn'); ?></button>
+							<button type="button" id="mailpn-import-btn-stop" class="mailpn-import-btn mailpn-import-btn-secondary mailpn-hidden"><span class="material-icons-outlined">stop</span> <?php esc_html_e('Stop Import', 'mailpn'); ?></button>
 							<button type="button" id="mailpn-import-btn-retry" class="mailpn-import-btn mailpn-import-btn-warning mailpn-hidden"><span class="material-icons-outlined">refresh</span> <?php esc_html_e('Retry', 'mailpn'); ?></button>
 						</div>
 					</div>
@@ -1815,7 +2045,7 @@ class MAILPN_Settings {
 					<div class="mailpn-import-connection-body">
 						<?php if ($mc_has_credentials) : ?>
 							<div class="mailpn-import-connection-status" id="mailpn-mc-connection-card-status">
-								<span class="mailpn-import-loading"><?php esc_html_e('Checking connection...', 'mailpn'); ?></span>
+								<?php echo wp_kses_post(MAILPN_Data::mailpn_loader(true)); ?>
 							</div>
 							<p class="mailpn-import-api-url"><?php
 								/* translators: %s: partially masked API key */
@@ -1849,7 +2079,7 @@ class MAILPN_Settings {
 				<div class="mailpn-import-history-card">
 					<h3><?php esc_html_e('Import History', 'mailpn'); ?></h3>
 					<div id="mailpn-mc-import-history-content">
-						<span class="mailpn-import-loading"><?php esc_html_e('Loading history...', 'mailpn'); ?></span>
+						<?php echo wp_kses_post(MAILPN_Data::mailpn_loader(true)); ?>
 					</div>
 				</div>
 
@@ -1878,7 +2108,7 @@ class MAILPN_Settings {
 					<div id="mailpn-mc-import-step-1" class="mailpn-import-step-content mailpn-mc-import-step-content">
 						<h3><?php esc_html_e('Select What to Import', 'mailpn'); ?></h3>
 						<div id="mailpn-mc-import-summary-content">
-							<span class="mailpn-import-loading"><?php esc_html_e('Loading data from Mailchimp...', 'mailpn'); ?></span>
+							<?php echo wp_kses_post(MAILPN_Data::mailpn_loader(true)); ?>
 						</div>
 						<div class="mailpn-import-notifications-option" style="margin-top:16px;">
 							<label class="mailpn-import-check-item">
@@ -1895,7 +2125,19 @@ class MAILPN_Settings {
 					</div>
 
 					<div id="mailpn-mc-import-step-3" class="mailpn-import-step-content mailpn-mc-import-step-content mailpn-display-none-soft">
-						<h3 class="mailpn-import-step3-title"><?php esc_html_e('Importing...', 'mailpn'); ?> <?php echo wp_kses_post(MAILPN_Data::mailpn_loader(true)); ?></h3>
+						<div class="mailpn-import-step3-header">
+							<div class="mailpn-import-step3-title">
+								<h3><?php esc_html_e('Importing...', 'mailpn'); ?></h3>
+								<?php echo wp_kses_post(MAILPN_Data::mailpn_loader(true)); ?>
+							</div>
+							<button type="button" id="mailpn-mc-import-btn-stop-inline" class="mailpn-import-btn-stop-inline mailpn-hidden"><span class="material-icons-outlined" style="font-size:16px;vertical-align:middle;">stop</span> <?php esc_html_e('Stop Import', 'mailpn'); ?></button>
+						</div>
+						<div id="mailpn-mc-import-paused-controls" class="mailpn-import-paused-controls mailpn-hidden">
+							<span class="material-icons-outlined" style="font-size:18px;color:#ff9800;">pause_circle</span>
+							<?php esc_html_e('Import paused', 'mailpn'); ?>
+							<button type="button" id="mailpn-mc-import-btn-resume" class="mailpn-import-btn mailpn-import-btn-success mailpn-import-btn-sm"><span class="material-icons-outlined" style="font-size:14px;">play_arrow</span> <?php esc_html_e('Resume', 'mailpn'); ?></button>
+							<button type="button" id="mailpn-mc-import-btn-finish" class="mailpn-import-btn mailpn-import-btn-secondary mailpn-import-btn-sm"><span class="material-icons-outlined" style="font-size:14px;">check</span> <?php esc_html_e('Finish', 'mailpn'); ?></button>
+						</div>
 						<div class="mailpn-import-progress-wrapper">
 							<div class="mailpn-import-progress-track">
 								<div class="mailpn-import-progress-bar" id="mailpn-mc-import-progress-bar"></div>
@@ -1932,6 +2174,7 @@ class MAILPN_Settings {
 						</div>
 						<div class="mailpn-import-buttons-right">
 							<button type="button" id="mailpn-mc-import-btn-action" class="mailpn-import-btn mailpn-import-btn-primary mailpn-hidden" disabled><span class="material-icons-outlined">arrow_forward</span> <?php esc_html_e('Next', 'mailpn'); ?></button>
+							<button type="button" id="mailpn-mc-import-btn-stop" class="mailpn-import-btn mailpn-import-btn-secondary mailpn-hidden"><span class="material-icons-outlined">stop</span> <?php esc_html_e('Stop Import', 'mailpn'); ?></button>
 							<button type="button" id="mailpn-mc-import-btn-retry" class="mailpn-import-btn mailpn-import-btn-warning mailpn-hidden"><span class="material-icons-outlined">refresh</span> <?php esc_html_e('Retry', 'mailpn'); ?></button>
 						</div>
 					</div>
@@ -1951,7 +2194,7 @@ class MAILPN_Settings {
 					<div class="mailpn-import-connection-body">
 						<?php if ($mp_is_available) : ?>
 							<div class="mailpn-import-connection-status" id="mailpn-mp-connection-card-status">
-								<span class="mailpn-import-loading"><?php esc_html_e('Checking connection...', 'mailpn'); ?></span>
+								<?php echo wp_kses_post(MAILPN_Data::mailpn_loader(true)); ?>
 							</div>
 							<p class="mailpn-import-api-url"><?php esc_html_e('Using local MailPoet plugin data.', 'mailpn'); ?></p>
 						<?php elseif ($mp_enabled && !MAILPN_Import_MailPoet::is_available()) : ?>
@@ -1990,7 +2233,7 @@ class MAILPN_Settings {
 				<div class="mailpn-import-history-card">
 					<h3><?php esc_html_e('Import History', 'mailpn'); ?></h3>
 					<div id="mailpn-mp-import-history-content">
-						<span class="mailpn-import-loading"><?php esc_html_e('Loading history...', 'mailpn'); ?></span>
+						<?php echo wp_kses_post(MAILPN_Data::mailpn_loader(true)); ?>
 					</div>
 				</div>
 
@@ -2019,7 +2262,7 @@ class MAILPN_Settings {
 					<div id="mailpn-mp-import-step-1" class="mailpn-import-step-content mailpn-mp-import-step-content">
 						<h3><?php esc_html_e('Select What to Import', 'mailpn'); ?></h3>
 						<div id="mailpn-mp-import-summary-content">
-							<span class="mailpn-import-loading"><?php esc_html_e('Loading data from MailPoet...', 'mailpn'); ?></span>
+							<?php echo wp_kses_post(MAILPN_Data::mailpn_loader(true)); ?>
 						</div>
 						<div class="mailpn-import-notifications-option" style="margin-top:16px;">
 							<label class="mailpn-import-check-item">
@@ -2036,7 +2279,19 @@ class MAILPN_Settings {
 					</div>
 
 					<div id="mailpn-mp-import-step-3" class="mailpn-import-step-content mailpn-mp-import-step-content mailpn-display-none-soft">
-						<h3 class="mailpn-import-step3-title"><?php esc_html_e('Importing...', 'mailpn'); ?> <?php echo wp_kses_post(MAILPN_Data::mailpn_loader(true)); ?></h3>
+						<div class="mailpn-import-step3-header">
+							<div class="mailpn-import-step3-title">
+								<h3><?php esc_html_e('Importing...', 'mailpn'); ?></h3>
+								<?php echo wp_kses_post(MAILPN_Data::mailpn_loader(true)); ?>
+							</div>
+							<button type="button" id="mailpn-mp-import-btn-stop-inline" class="mailpn-import-btn-stop-inline mailpn-hidden"><span class="material-icons-outlined" style="font-size:16px;vertical-align:middle;">stop</span> <?php esc_html_e('Stop Import', 'mailpn'); ?></button>
+						</div>
+						<div id="mailpn-mp-import-paused-controls" class="mailpn-import-paused-controls mailpn-hidden">
+							<span class="material-icons-outlined" style="font-size:18px;color:#ff9800;">pause_circle</span>
+							<?php esc_html_e('Import paused', 'mailpn'); ?>
+							<button type="button" id="mailpn-mp-import-btn-resume" class="mailpn-import-btn mailpn-import-btn-success mailpn-import-btn-sm"><span class="material-icons-outlined" style="font-size:14px;">play_arrow</span> <?php esc_html_e('Resume', 'mailpn'); ?></button>
+							<button type="button" id="mailpn-mp-import-btn-finish" class="mailpn-import-btn mailpn-import-btn-secondary mailpn-import-btn-sm"><span class="material-icons-outlined" style="font-size:14px;">check</span> <?php esc_html_e('Finish', 'mailpn'); ?></button>
+						</div>
 						<div class="mailpn-import-progress-wrapper">
 							<div class="mailpn-import-progress-track">
 								<div class="mailpn-import-progress-bar" id="mailpn-mp-import-progress-bar"></div>
@@ -2073,6 +2328,7 @@ class MAILPN_Settings {
 						</div>
 						<div class="mailpn-import-buttons-right">
 							<button type="button" id="mailpn-mp-import-btn-action" class="mailpn-import-btn mailpn-import-btn-primary mailpn-hidden" disabled><span class="material-icons-outlined">arrow_forward</span> <?php esc_html_e('Next', 'mailpn'); ?></button>
+							<button type="button" id="mailpn-mp-import-btn-stop" class="mailpn-import-btn mailpn-import-btn-secondary mailpn-hidden"><span class="material-icons-outlined">stop</span> <?php esc_html_e('Stop Import', 'mailpn'); ?></button>
 							<button type="button" id="mailpn-mp-import-btn-retry" class="mailpn-import-btn mailpn-import-btn-warning mailpn-hidden"><span class="material-icons-outlined">refresh</span> <?php esc_html_e('Retry', 'mailpn'); ?></button>
 						</div>
 					</div>
@@ -2092,7 +2348,7 @@ class MAILPN_Settings {
 					<div class="mailpn-import-connection-body">
 						<?php if ($kl_has_credentials) : ?>
 							<div class="mailpn-import-connection-status" id="mailpn-kl-connection-card-status">
-								<span class="mailpn-import-loading"><?php esc_html_e('Checking connection...', 'mailpn'); ?></span>
+								<?php echo wp_kses_post(MAILPN_Data::mailpn_loader(true)); ?>
 							</div>
 							<p class="mailpn-import-api-url"><?php
 								/* translators: %s: partially masked API key */
@@ -2126,7 +2382,7 @@ class MAILPN_Settings {
 				<div class="mailpn-import-history-card">
 					<h3><?php esc_html_e('Import History', 'mailpn'); ?></h3>
 					<div id="mailpn-kl-import-history-content">
-						<span class="mailpn-import-loading"><?php esc_html_e('Loading history...', 'mailpn'); ?></span>
+						<?php echo wp_kses_post(MAILPN_Data::mailpn_loader(true)); ?>
 					</div>
 				</div>
 
@@ -2155,7 +2411,7 @@ class MAILPN_Settings {
 					<div id="mailpn-kl-import-step-1" class="mailpn-import-step-content mailpn-kl-import-step-content">
 						<h3><?php esc_html_e('Select What to Import', 'mailpn'); ?></h3>
 						<div id="mailpn-kl-import-summary-content">
-							<span class="mailpn-import-loading"><?php esc_html_e('Loading data from Klaviyo...', 'mailpn'); ?></span>
+							<?php echo wp_kses_post(MAILPN_Data::mailpn_loader(true)); ?>
 						</div>
 						<div class="mailpn-import-notifications-option" style="margin-top:16px;">
 							<label class="mailpn-import-check-item">
@@ -2172,7 +2428,19 @@ class MAILPN_Settings {
 					</div>
 
 					<div id="mailpn-kl-import-step-3" class="mailpn-import-step-content mailpn-kl-import-step-content mailpn-display-none-soft">
-						<h3 class="mailpn-import-step3-title"><?php esc_html_e('Importing...', 'mailpn'); ?> <?php echo wp_kses_post(MAILPN_Data::mailpn_loader(true)); ?></h3>
+						<div class="mailpn-import-step3-header">
+							<div class="mailpn-import-step3-title">
+								<h3><?php esc_html_e('Importing...', 'mailpn'); ?></h3>
+								<?php echo wp_kses_post(MAILPN_Data::mailpn_loader(true)); ?>
+							</div>
+							<button type="button" id="mailpn-kl-import-btn-stop-inline" class="mailpn-import-btn-stop-inline mailpn-hidden"><span class="material-icons-outlined" style="font-size:16px;vertical-align:middle;">stop</span> <?php esc_html_e('Stop Import', 'mailpn'); ?></button>
+						</div>
+						<div id="mailpn-kl-import-paused-controls" class="mailpn-import-paused-controls mailpn-hidden">
+							<span class="material-icons-outlined" style="font-size:18px;color:#ff9800;">pause_circle</span>
+							<?php esc_html_e('Import paused', 'mailpn'); ?>
+							<button type="button" id="mailpn-kl-import-btn-resume" class="mailpn-import-btn mailpn-import-btn-success mailpn-import-btn-sm"><span class="material-icons-outlined" style="font-size:14px;">play_arrow</span> <?php esc_html_e('Resume', 'mailpn'); ?></button>
+							<button type="button" id="mailpn-kl-import-btn-finish" class="mailpn-import-btn mailpn-import-btn-secondary mailpn-import-btn-sm"><span class="material-icons-outlined" style="font-size:14px;">check</span> <?php esc_html_e('Finish', 'mailpn'); ?></button>
+						</div>
 						<div class="mailpn-import-progress-wrapper">
 							<div class="mailpn-import-progress-track">
 								<div class="mailpn-import-progress-bar" id="mailpn-kl-import-progress-bar"></div>
@@ -2209,6 +2477,7 @@ class MAILPN_Settings {
 						</div>
 						<div class="mailpn-import-buttons-right">
 							<button type="button" id="mailpn-kl-import-btn-action" class="mailpn-import-btn mailpn-import-btn-primary mailpn-hidden" disabled><span class="material-icons-outlined">arrow_forward</span> <?php esc_html_e('Next', 'mailpn'); ?></button>
+							<button type="button" id="mailpn-kl-import-btn-stop" class="mailpn-import-btn mailpn-import-btn-secondary mailpn-hidden"><span class="material-icons-outlined">stop</span> <?php esc_html_e('Stop Import', 'mailpn'); ?></button>
 							<button type="button" id="mailpn-kl-import-btn-retry" class="mailpn-import-btn mailpn-import-btn-warning mailpn-hidden"><span class="material-icons-outlined">refresh</span> <?php esc_html_e('Retry', 'mailpn'); ?></button>
 						</div>
 					</div>
@@ -2228,7 +2497,7 @@ class MAILPN_Settings {
 					<div class="mailpn-import-connection-body">
 						<?php if ($br_has_credentials) : ?>
 							<div class="mailpn-import-connection-status" id="mailpn-br-connection-card-status">
-								<span class="mailpn-import-loading"><?php esc_html_e('Checking connection...', 'mailpn'); ?></span>
+								<?php echo wp_kses_post(MAILPN_Data::mailpn_loader(true)); ?>
 							</div>
 							<p class="mailpn-import-api-url"><?php
 								/* translators: %s: partially masked API key */
@@ -2262,7 +2531,7 @@ class MAILPN_Settings {
 				<div class="mailpn-import-history-card">
 					<h3><?php esc_html_e('Import History', 'mailpn'); ?></h3>
 					<div id="mailpn-br-import-history-content">
-						<span class="mailpn-import-loading"><?php esc_html_e('Loading history...', 'mailpn'); ?></span>
+						<?php echo wp_kses_post(MAILPN_Data::mailpn_loader(true)); ?>
 					</div>
 				</div>
 
@@ -2291,7 +2560,7 @@ class MAILPN_Settings {
 					<div id="mailpn-br-import-step-1" class="mailpn-import-step-content mailpn-br-import-step-content">
 						<h3><?php esc_html_e('Select What to Import', 'mailpn'); ?></h3>
 						<div id="mailpn-br-import-summary-content">
-							<span class="mailpn-import-loading"><?php esc_html_e('Loading data from Brevo...', 'mailpn'); ?></span>
+							<?php echo wp_kses_post(MAILPN_Data::mailpn_loader(true)); ?>
 						</div>
 						<div class="mailpn-import-notifications-option" style="margin-top:16px;">
 							<label class="mailpn-import-check-item">
@@ -2308,7 +2577,19 @@ class MAILPN_Settings {
 					</div>
 
 					<div id="mailpn-br-import-step-3" class="mailpn-import-step-content mailpn-br-import-step-content mailpn-display-none-soft">
-						<h3 class="mailpn-import-step3-title"><?php esc_html_e('Importing...', 'mailpn'); ?> <?php echo wp_kses_post(MAILPN_Data::mailpn_loader(true)); ?></h3>
+						<div class="mailpn-import-step3-header">
+							<div class="mailpn-import-step3-title">
+								<h3><?php esc_html_e('Importing...', 'mailpn'); ?></h3>
+								<?php echo wp_kses_post(MAILPN_Data::mailpn_loader(true)); ?>
+							</div>
+							<button type="button" id="mailpn-br-import-btn-stop-inline" class="mailpn-import-btn-stop-inline mailpn-hidden"><span class="material-icons-outlined" style="font-size:16px;vertical-align:middle;">stop</span> <?php esc_html_e('Stop Import', 'mailpn'); ?></button>
+						</div>
+						<div id="mailpn-br-import-paused-controls" class="mailpn-import-paused-controls mailpn-hidden">
+							<span class="material-icons-outlined" style="font-size:18px;color:#ff9800;">pause_circle</span>
+							<?php esc_html_e('Import paused', 'mailpn'); ?>
+							<button type="button" id="mailpn-br-import-btn-resume" class="mailpn-import-btn mailpn-import-btn-success mailpn-import-btn-sm"><span class="material-icons-outlined" style="font-size:14px;">play_arrow</span> <?php esc_html_e('Resume', 'mailpn'); ?></button>
+							<button type="button" id="mailpn-br-import-btn-finish" class="mailpn-import-btn mailpn-import-btn-secondary mailpn-import-btn-sm"><span class="material-icons-outlined" style="font-size:14px;">check</span> <?php esc_html_e('Finish', 'mailpn'); ?></button>
+						</div>
 						<div class="mailpn-import-progress-wrapper">
 							<div class="mailpn-import-progress-track">
 								<div class="mailpn-import-progress-bar" id="mailpn-br-import-progress-bar"></div>
@@ -2345,6 +2626,7 @@ class MAILPN_Settings {
 						</div>
 						<div class="mailpn-import-buttons-right">
 							<button type="button" id="mailpn-br-import-btn-action" class="mailpn-import-btn mailpn-import-btn-primary mailpn-hidden" disabled><span class="material-icons-outlined">arrow_forward</span> <?php esc_html_e('Next', 'mailpn'); ?></button>
+							<button type="button" id="mailpn-br-import-btn-stop" class="mailpn-import-btn mailpn-import-btn-secondary mailpn-hidden"><span class="material-icons-outlined">stop</span> <?php esc_html_e('Stop Import', 'mailpn'); ?></button>
 							<button type="button" id="mailpn-br-import-btn-retry" class="mailpn-import-btn mailpn-import-btn-warning mailpn-hidden"><span class="material-icons-outlined">refresh</span> <?php esc_html_e('Retry', 'mailpn'); ?></button>
 						</div>
 					</div>
@@ -2358,258 +2640,492 @@ class MAILPN_Settings {
 			</div>
 		</div>
 		<?php
-
-		wp_enqueue_style('mailpn-import', MAILPN_URL . 'assets/css/admin/mailpn-import.css', [], MAILPN_VERSION, 'all');
-
-		wp_enqueue_script(
-			'mailpn-import',
-			MAILPN_URL . 'assets/js/admin/mailpn-import.js',
-			['jquery'],
-			MAILPN_VERSION,
-			true
-		);
-
-		wp_localize_script('mailpn-import', 'mailpnImport', [
-			'ajaxUrl'        => admin_url('admin-ajax.php'),
-			'nonce'          => wp_create_nonce('mailpn-nonce'),
-			'hasCredentials' => $has_credentials,
-			'i18n'           => [
-				'testing'            => __('Testing connection...', 'mailpn'),
-				'connectionSuccess'  => __('Connection successful!', 'mailpn'),
-				'connectionFailed'   => __('Connection failed.', 'mailpn'),
-				'networkError'       => __('Network error. Please try again.', 'mailpn'),
-				'loadingData'        => __('Loading data from ActiveCampaign...', 'mailpn'),
-				'loadingMapping'     => __('Loading lists and tags...', 'mailpn'),
-				'contacts'           => __('Contacts', 'mailpn'),
-				'campaigns'          => __('Campaigns', 'mailpn'),
-				'listRoleMapping'    => __('Map ActiveCampaign Lists to WordPress Roles', 'mailpn'),
-				'acList'             => __('ActiveCampaign List', 'mailpn'),
-				'wpRole'             => __('WordPress Role', 'mailpn'),
-				'subscriber'         => __('Subscriber', 'mailpn'),
-				'tagsFound'          => __('Tags found in ActiveCampaign', 'mailpn'),
-				'noMappingNeeded'    => __('No lists or tags found. Contacts will be imported as subscribers.', 'mailpn'),
-				'importingContacts'  => __('Importing contacts...', 'mailpn'),
-				'importingCampaigns' => __('Importing campaigns...', 'mailpn'),
-				'created'            => __('Created', 'mailpn'),
-				'updated'            => __('Updated', 'mailpn'),
-				'skipped'            => __('Skipped', 'mailpn'),
-				'errorsLabel'        => __('Errors', 'mailpn'),
-				'noHistory'          => __('No imports have been performed yet.', 'mailpn'),
-				'importedContacts'   => __('Imported contacts', 'mailpn'),
-				'importedCampaigns'  => __('Imported campaigns', 'mailpn'),
-				'lastImport'         => __('Last import', 'mailpn'),
-				'loadingHistory'     => __('Loading history...', 'mailpn'),
-				'connected'          => __('Connected', 'mailpn'),
-				'notConfigured'      => __('Not configured', 'mailpn'),
-				'next'               => __('Next', 'mailpn'),
-				'startImport'        => __('Start Import', 'mailpn'),
-				'done'               => __('Done', 'mailpn'),
-			],
-		]);
-
-		wp_enqueue_script(
-			'mailpn-import-mc',
-			MAILPN_URL . 'assets/js/admin/mailpn-import-mc.js',
-			['jquery'],
-			MAILPN_VERSION,
-			true
-		);
-
-		wp_localize_script('mailpn-import-mc', 'mailpnImportMC', [
-			'ajaxUrl'        => admin_url('admin-ajax.php'),
-			'nonce'          => wp_create_nonce('mailpn-nonce'),
-			'hasCredentials' => $mc_has_credentials,
-			'i18n'           => [
-				'testing'            => __('Testing connection...', 'mailpn'),
-				'connectionSuccess'  => __('Connection successful!', 'mailpn'),
-				'connectionFailed'   => __('Connection failed.', 'mailpn'),
-				'networkError'       => __('Network error. Please try again.', 'mailpn'),
-				'loadingData'        => __('Loading data from Mailchimp...', 'mailpn'),
-				'loadingMapping'     => __('Loading lists and tags...', 'mailpn'),
-				'contacts'           => __('Contacts', 'mailpn'),
-				'campaigns'          => __('Campaigns', 'mailpn'),
-				'listRoleMapping'    => __('Map Mailchimp Audiences to WordPress Roles', 'mailpn'),
-				'mcList'             => __('Mailchimp Audience', 'mailpn'),
-				'wpRole'             => __('WordPress Role', 'mailpn'),
-				'subscriber'         => __('Subscriber', 'mailpn'),
-				'tagsFound'          => __('Tags found in Mailchimp', 'mailpn'),
-				'noMappingNeeded'    => __('No lists or tags found. Contacts will be imported as subscribers.', 'mailpn'),
-				'importingContacts'  => __('Importing contacts...', 'mailpn'),
-				'importingCampaigns' => __('Importing campaigns...', 'mailpn'),
-				'created'            => __('Created', 'mailpn'),
-				'updated'            => __('Updated', 'mailpn'),
-				'skipped'            => __('Skipped', 'mailpn'),
-				'errorsLabel'        => __('Errors', 'mailpn'),
-				'noHistory'          => __('No imports have been performed yet.', 'mailpn'),
-				'importedContacts'   => __('Imported contacts', 'mailpn'),
-				'importedCampaigns'  => __('Imported campaigns', 'mailpn'),
-				'lastImport'         => __('Last import', 'mailpn'),
-				'loadingHistory'     => __('Loading history...', 'mailpn'),
-				'connected'          => __('Connected', 'mailpn'),
-				'notConfigured'      => __('Not configured', 'mailpn'),
-				'next'               => __('Next', 'mailpn'),
-				'startImport'        => __('Start Import', 'mailpn'),
-				'done'               => __('Done', 'mailpn'),
-			],
-		]);
-
-		wp_enqueue_script(
-			'mailpn-import-mp',
-			MAILPN_URL . 'assets/js/admin/mailpn-import-mp.js',
-			['jquery'],
-			MAILPN_VERSION,
-			true
-		);
-
-		wp_localize_script('mailpn-import-mp', 'mailpnImportMP', [
-			'ajaxUrl'     => admin_url('admin-ajax.php'),
-			'nonce'       => wp_create_nonce('mailpn-nonce'),
-			'isAvailable' => $mp_is_available,
-			'i18n'        => [
-				'testing'            => __('Checking MailPoet...', 'mailpn'),
-				'connectionSuccess'  => __('MailPoet is active and responding!', 'mailpn'),
-				'connectionFailed'   => __('Could not connect to MailPoet.', 'mailpn'),
-				'networkError'       => __('Network error. Please try again.', 'mailpn'),
-				'loadingData'        => __('Loading data from MailPoet...', 'mailpn'),
-				'loadingMapping'     => __('Loading lists and tags...', 'mailpn'),
-				'contacts'           => __('Subscribers', 'mailpn'),
-				'newsletters'        => __('Newsletters', 'mailpn'),
-				'campaigns'          => __('Newsletters', 'mailpn'),
-				'listRoleMapping'    => __('Map MailPoet Lists to WordPress Roles', 'mailpn'),
-				'mpList'             => __('MailPoet List', 'mailpn'),
-				'wpRole'             => __('WordPress Role', 'mailpn'),
-				'subscriber'         => __('Subscriber', 'mailpn'),
-				'tagsFound'          => __('Tags found in MailPoet', 'mailpn'),
-				'noMappingNeeded'    => __('No lists or tags found. Subscribers will be imported as subscribers.', 'mailpn'),
-				'importingContacts'  => __('Importing subscribers...', 'mailpn'),
-				'importingCampaigns' => __('Importing newsletters...', 'mailpn'),
-				'created'            => __('Created', 'mailpn'),
-				'updated'            => __('Updated', 'mailpn'),
-				'skipped'            => __('Skipped', 'mailpn'),
-				'errorsLabel'        => __('Errors', 'mailpn'),
-				'noHistory'          => __('No imports have been performed yet.', 'mailpn'),
-				'importedContacts'   => __('Imported subscribers', 'mailpn'),
-				'importedCampaigns'  => __('Imported newsletters', 'mailpn'),
-				'lastImport'         => __('Last import', 'mailpn'),
-				'loadingHistory'     => __('Loading history...', 'mailpn'),
-				'connected'          => __('MailPoet active', 'mailpn'),
-				'notConfigured'      => __('Not configured', 'mailpn'),
-				'next'               => __('Next', 'mailpn'),
-				'startImport'        => __('Start Import', 'mailpn'),
-				'done'               => __('Done', 'mailpn'),
-			],
-		]);
-
-		wp_enqueue_script(
-			'mailpn-import-kl',
-			MAILPN_URL . 'assets/js/admin/mailpn-import-kl.js',
-			['jquery'],
-			MAILPN_VERSION,
-			true
-		);
-
-		wp_localize_script('mailpn-import-kl', 'mailpnImportKL', [
-			'ajaxUrl'        => admin_url('admin-ajax.php'),
-			'nonce'          => wp_create_nonce('mailpn-nonce'),
-			'hasCredentials' => $kl_has_credentials,
-			'i18n'           => [
-				'testing'            => __('Testing connection...', 'mailpn'),
-				'connectionSuccess'  => __('Connection successful!', 'mailpn'),
-				'connectionFailed'   => __('Connection failed.', 'mailpn'),
-				'networkError'       => __('Network error. Please try again.', 'mailpn'),
-				'loadingData'        => __('Loading data from Klaviyo...', 'mailpn'),
-				'loadingMapping'     => __('Loading lists and tags...', 'mailpn'),
-				'contacts'           => __('Contacts', 'mailpn'),
-				'campaigns'          => __('Campaigns', 'mailpn'),
-				'listRoleMapping'    => __('Map Klaviyo Lists to WordPress Roles', 'mailpn'),
-				'klList'             => __('Klaviyo List', 'mailpn'),
-				'wpRole'             => __('WordPress Role', 'mailpn'),
-				'subscriber'         => __('Subscriber', 'mailpn'),
-				'tagsFound'          => __('Tags found in Klaviyo', 'mailpn'),
-				'noMappingNeeded'    => __('No lists or tags found. Contacts will be imported as subscribers.', 'mailpn'),
-				'importingContacts'  => __('Importing contacts...', 'mailpn'),
-				'importingCampaigns' => __('Importing campaigns...', 'mailpn'),
-				'created'            => __('Created', 'mailpn'),
-				'updated'            => __('Updated', 'mailpn'),
-				'skipped'            => __('Skipped', 'mailpn'),
-				'errorsLabel'        => __('Errors', 'mailpn'),
-				'noHistory'          => __('No imports have been performed yet.', 'mailpn'),
-				'importedContacts'   => __('Imported contacts', 'mailpn'),
-				'importedCampaigns'  => __('Imported campaigns', 'mailpn'),
-				'lastImport'         => __('Last import', 'mailpn'),
-				'loadingHistory'     => __('Loading history...', 'mailpn'),
-				'connected'          => __('Connected', 'mailpn'),
-				'notConfigured'      => __('Not configured', 'mailpn'),
-				'next'               => __('Next', 'mailpn'),
-				'startImport'        => __('Start Import', 'mailpn'),
-				'done'               => __('Done', 'mailpn'),
-			],
-		]);
-
-		wp_enqueue_script(
-			'mailpn-import-br',
-			MAILPN_URL . 'assets/js/admin/mailpn-import-br.js',
-			['jquery'],
-			MAILPN_VERSION,
-			true
-		);
-
-		wp_localize_script('mailpn-import-br', 'mailpnImportBR', [
-			'ajaxUrl'        => admin_url('admin-ajax.php'),
-			'nonce'          => wp_create_nonce('mailpn-nonce'),
-			'hasCredentials' => $br_has_credentials,
-			'i18n'           => [
-				'testing'            => __('Testing connection...', 'mailpn'),
-				'connectionSuccess'  => __('Connection successful!', 'mailpn'),
-				'connectionFailed'   => __('Connection failed.', 'mailpn'),
-				'networkError'       => __('Network error. Please try again.', 'mailpn'),
-				'loadingData'        => __('Loading data from Brevo...', 'mailpn'),
-				'loadingMapping'     => __('Loading lists and tags...', 'mailpn'),
-				'contacts'           => __('Contacts', 'mailpn'),
-				'campaigns'          => __('Campaigns', 'mailpn'),
-				'listRoleMapping'    => __('Map Brevo Lists to WordPress Roles', 'mailpn'),
-				'brList'             => __('Brevo List', 'mailpn'),
-				'wpRole'             => __('WordPress Role', 'mailpn'),
-				'subscriber'         => __('Subscriber', 'mailpn'),
-				'tagsFound'          => __('Attributes found in Brevo', 'mailpn'),
-				'noMappingNeeded'    => __('No lists found. Contacts will be imported as subscribers.', 'mailpn'),
-				'importingContacts'  => __('Importing contacts...', 'mailpn'),
-				'importingCampaigns' => __('Importing campaigns...', 'mailpn'),
-				'created'            => __('Created', 'mailpn'),
-				'updated'            => __('Updated', 'mailpn'),
-				'skipped'            => __('Skipped', 'mailpn'),
-				'errorsLabel'        => __('Errors', 'mailpn'),
-				'noHistory'          => __('No imports have been performed yet.', 'mailpn'),
-				'importedContacts'   => __('Imported contacts', 'mailpn'),
-				'importedCampaigns'  => __('Imported campaigns', 'mailpn'),
-				'lastImport'         => __('Last import', 'mailpn'),
-				'loadingHistory'     => __('Loading history...', 'mailpn'),
-				'connected'          => __('Connected', 'mailpn'),
-				'notConfigured'      => __('Not configured', 'mailpn'),
-				'next'               => __('Next', 'mailpn'),
-				'startImport'        => __('Start Import', 'mailpn'),
-				'done'               => __('Done', 'mailpn'),
-			],
-		]);
 	}
 
 	/**
 	 * Distribution Lists page — manage distribution lists and their members.
 	 */
+	/**
+	 * Render the lists table HTML.
+	 *
+	 * @param array $lists Array of list data arrays.
+	 * @return string Rendered HTML.
+	 */
+	/**
+	 * Render <tbody> rows for the lists table.
+	 *
+	 * @param array $lists Array of list data arrays.
+	 * @return string Rendered HTML (rows only, no <table>/<thead>).
+	 */
+	public static function render_dl_lists_table_body($lists) {
+		if (empty($lists)) {
+			return '<tr><td colspan="6" class="mailpn-color-muted" style="text-align:center;padding:24px;">' . esc_html__('No distribution lists found. Create one to get started.', 'mailpn') . '</td></tr>';
+		}
+
+		$source_map = self::get_dl_source_map();
+
+		ob_start();
+		foreach ($lists as $list) :
+			$src = isset($source_map[$list['source']]) ? $source_map[$list['source']] : $source_map['manual'];
+		?>
+		<tr>
+			<td class="mailpn-dl-td-check"><input type="checkbox" class="mailpn-dl-row-check" value="<?php echo esc_attr($list['id']); ?>"></td>
+			<td><strong><?php echo esc_html($list['name']); ?></strong></td>
+			<td><span class="mailpn-dl-badge <?php echo esc_attr($src['class']); ?>"><?php echo esc_html($src['label']); ?></span></td>
+			<td><?php echo esc_html($list['member_count']); ?></td>
+			<td><?php echo esc_html($list['created'] ?: '—'); ?></td>
+			<td class="mailpn-dl-actions">
+				<button type="button" class="mailpn-btn-icon mailpn-tooltip mailpn-dl-view-btn" data-hostpn-tooltip="<?php esc_attr_e('View', 'mailpn'); ?>" data-list-id="<?php echo esc_attr($list['id']); ?>" data-list-name="<?php echo esc_attr($list['name']); ?>"><span class="material-icons-outlined">group</span></button>
+				<button type="button" class="mailpn-btn-icon mailpn-btn-danger mailpn-tooltip mailpn-dl-delete-btn" data-hostpn-tooltip="<?php esc_attr_e('Delete', 'mailpn'); ?>" data-list-id="<?php echo esc_attr($list['id']); ?>"><span class="material-icons-outlined">delete</span></button>
+			</td>
+		</tr>
+		<?php endforeach;
+		return ob_get_clean();
+	}
+
+	/**
+	 * Get source badge map.
+	 *
+	 * @return array
+	 */
+	public static function get_dl_source_map() {
+		return [
+			'manual'          => ['class' => 'mailpn-dl-badge-manual', 'label' => __('Manual', 'mailpn')],
+			'activecampaign'  => ['class' => 'mailpn-dl-badge-ac',     'label' => __('ActiveCampaign', 'mailpn')],
+			'mailchimp'       => ['class' => 'mailpn-dl-badge-mc',     'label' => __('Mailchimp', 'mailpn')],
+			'mailpoet'        => ['class' => 'mailpn-dl-badge-mp',     'label' => __('MailPoet', 'mailpn')],
+			'klaviyo'         => ['class' => 'mailpn-dl-badge-kl',     'label' => __('Klaviyo', 'mailpn')],
+			'brevo'           => ['class' => 'mailpn-dl-badge-br',     'label' => __('Brevo', 'mailpn')],
+		];
+	}
+
+	/**
+	 * Render <tbody> rows for the lists table (legacy wrapper).
+	 *
+	 * @param array $lists Array of list data arrays.
+	 * @return string Rendered HTML.
+	 */
+	public static function render_dl_lists_table($lists) {
+		return self::render_dl_lists_table_body($lists);
+	}
+
+	/**
+	 * Render the members table HTML.
+	 *
+	 * @param array $members Array of member data arrays.
+	 * @return string Rendered HTML.
+	 */
+	/**
+	 * Render <tbody> rows for the members table.
+	 *
+	 * @param array $members Array of member data arrays.
+	 * @return string Rendered HTML (rows only).
+	 */
+	public static function render_dl_members_table_body($members) {
+		if (empty($members)) {
+			return '<tr><td colspan="4" class="mailpn-color-muted" style="text-align:center;padding:24px;">' . esc_html__('No members in this list.', 'mailpn') . '</td></tr>';
+		}
+
+		ob_start();
+		foreach ($members as $member) :
+		?>
+		<tr>
+			<td><?php echo esc_html($member['display_name']); ?></td>
+			<td><?php echo esc_html($member['email']); ?></td>
+			<td>
+				<?php if (!empty($member['tags'])) : ?>
+					<?php foreach ($member['tags'] as $tag) : ?>
+						<span class="mailpn-dl-tag-pill"><?php echo esc_html($tag); ?></span>
+					<?php endforeach; ?>
+				<?php else : ?>
+					—
+				<?php endif; ?>
+			</td>
+			<td>
+				<button type="button" class="mailpn-btn-icon mailpn-btn-danger mailpn-tooltip mailpn-dl-remove-member-btn" data-hostpn-tooltip="<?php esc_attr_e('Remove', 'mailpn'); ?>" data-user-id="<?php echo esc_attr($member['user_id']); ?>"><span class="material-icons-outlined">person_remove</span></button>
+			</td>
+		</tr>
+		<?php endforeach;
+		return ob_get_clean();
+	}
+
+	/**
+	 * Render members table (legacy wrapper for AJAX fetch_members handler).
+	 *
+	 * @param array $members Array of member data arrays.
+	 * @return string Rendered HTML.
+	 */
+	public static function render_dl_members_table($members) {
+		return self::render_dl_members_table_body($members);
+	}
+
+	/**
+	 * Get distribution lists data.
+	 *
+	 * @return array
+	 */
+	public static function get_dl_lists_data() {
+		global $wpdb;
+
+		$list_posts = get_posts([
+			'post_type'   => 'mailpn_list',
+			'post_status' => 'publish',
+			'numberposts' => -1,
+			'orderby'     => 'title',
+			'order'       => 'ASC',
+		]);
+
+		$lists = [];
+		foreach ($list_posts as $list_post) {
+			$source  = get_post_meta($list_post->ID, 'mailpn_list_source', true);
+			$created = get_post_meta($list_post->ID, 'mailpn_list_created', true);
+
+			// Use COUNT(DISTINCT) to avoid inflated counts from duplicate meta entries.
+			$member_count = (int) $wpdb->get_var($wpdb->prepare(
+				"SELECT COUNT(DISTINCT user_id) FROM {$wpdb->usermeta} WHERE meta_key = 'mailpn_user_list' AND meta_value = %s",
+				strval($list_post->ID)
+			));
+
+			$lists[] = [
+				'id'           => $list_post->ID,
+				'name'         => $list_post->post_title,
+				'source'       => $source ?: 'manual',
+				'member_count' => $member_count,
+				'created'      => $created ? gmdate('Y-m-d', intval($created)) : '',
+			];
+		}
+
+		return $lists;
+	}
+
+	/**
+	 * Get distribution list members data.
+	 *
+	 * @param int $list_id List post ID.
+	 * @return array
+	 */
+	public static function get_dl_members_data($list_id) {
+		global $wpdb;
+
+		// Query distinct user IDs to avoid duplicates from multiple meta entries.
+		$user_ids = $wpdb->get_col($wpdb->prepare(
+			"SELECT DISTINCT user_id FROM {$wpdb->usermeta} WHERE meta_key = 'mailpn_user_list' AND meta_value = %s",
+			strval($list_id)
+		));
+
+		$members = [];
+		foreach ($user_ids as $uid) {
+			$user = get_userdata(intval($uid));
+			if (!$user) {
+				continue;
+			}
+			$tags = get_user_meta($user->ID, 'mailpn_user_tag');
+			$members[] = [
+				'user_id'      => $user->ID,
+				'display_name' => $user->display_name,
+				'email'        => $user->user_email,
+				'tags'         => is_array($tags) ? $tags : [],
+			];
+		}
+
+		return $members;
+	}
+
+	/**
+	 * Get distribution lists data with sorting, filtering, searching, and pagination.
+	 *
+	 * @param array $args {
+	 *     @type string $sort_column    Column to sort by (name|source|members|created).
+	 *     @type string $sort_direction Sort direction (asc|desc).
+	 *     @type string $search         Search term (matches post title).
+	 *     @type string $filter_source  Source filter value (empty = all).
+	 *     @type int    $page           Current page number.
+	 *     @type int    $per_page       Items per page.
+	 * }
+	 * @return array { items, total_items, total_pages, current_page }
+	 */
+	public static function get_dl_lists_data_paged($args = []) {
+		global $wpdb;
+
+		$sort_column    = isset($args['sort_column']) ? $args['sort_column'] : 'name';
+		$sort_direction = isset($args['sort_direction']) && $args['sort_direction'] === 'desc' ? 'DESC' : 'ASC';
+		$search         = isset($args['search']) ? $args['search'] : '';
+		$filter_source  = isset($args['filter_source']) ? $args['filter_source'] : '';
+		$page           = isset($args['page']) ? max(1, intval($args['page'])) : 1;
+		$per_page       = isset($args['per_page']) ? max(1, intval($args['per_page'])) : 20;
+
+		// Build base query args.
+		$query_args = [
+			'post_type'   => 'mailpn_list',
+			'post_status' => 'publish',
+			'numberposts' => -1,
+		];
+
+		// Search filter.
+		if (!empty($search)) {
+			$query_args['s'] = $search;
+		}
+
+		// Source filter via meta_query.
+		if (!empty($filter_source)) {
+			$query_args['meta_query'] = [
+				[
+					'key'   => 'mailpn_list_source',
+					'value' => $filter_source,
+				],
+			];
+		}
+
+		// Fetch all matching posts (we need to compute member counts for sorting).
+		$list_posts = get_posts($query_args);
+
+		$lists = [];
+		foreach ($list_posts as $list_post) {
+			$source  = get_post_meta($list_post->ID, 'mailpn_list_source', true);
+			$created = get_post_meta($list_post->ID, 'mailpn_list_created', true);
+
+			$member_count = (int) $wpdb->get_var($wpdb->prepare(
+				"SELECT COUNT(DISTINCT user_id) FROM {$wpdb->usermeta} WHERE meta_key = 'mailpn_user_list' AND meta_value = %s",
+				strval($list_post->ID)
+			));
+
+			$lists[] = [
+				'id'           => $list_post->ID,
+				'name'         => $list_post->post_title,
+				'source'       => $source ?: 'manual',
+				'member_count' => $member_count,
+				'created'      => $created ? gmdate('Y-m-d', intval($created)) : '',
+				'created_raw'  => intval($created),
+			];
+		}
+
+		// Sort in PHP (since member counts are computed).
+		$allowed_sort = ['name', 'source', 'members', 'created'];
+		if (!in_array($sort_column, $allowed_sort, true)) {
+			$sort_column = 'name';
+		}
+
+		usort($lists, function ($a, $b) use ($sort_column, $sort_direction) {
+			switch ($sort_column) {
+				case 'name':
+					$cmp = strnatcasecmp($a['name'], $b['name']);
+					break;
+				case 'source':
+					$cmp = strnatcasecmp($a['source'], $b['source']);
+					break;
+				case 'members':
+					$cmp = $a['member_count'] - $b['member_count'];
+					break;
+				case 'created':
+					$cmp = $a['created_raw'] - $b['created_raw'];
+					break;
+				default:
+					$cmp = 0;
+			}
+			return $sort_direction === 'DESC' ? -$cmp : $cmp;
+		});
+
+		// Paginate.
+		$total_items = count($lists);
+		$total_pages = max(1, intval(ceil($total_items / $per_page)));
+		$page        = min($page, $total_pages);
+		$offset      = ($page - 1) * $per_page;
+		$items       = array_slice($lists, $offset, $per_page);
+
+		return [
+			'items'        => $items,
+			'total_items'  => $total_items,
+			'total_pages'  => $total_pages,
+			'current_page' => $page,
+		];
+	}
+
+	/**
+	 * Get distribution list members data with sorting, searching, and pagination.
+	 *
+	 * @param int   $list_id List post ID.
+	 * @param array $args    { sort_column, sort_direction, search, page, per_page }
+	 * @return array { items, total_items, total_pages, current_page }
+	 */
+	public static function get_dl_members_data_paged($list_id, $args = []) {
+		global $wpdb;
+
+		$sort_column    = isset($args['sort_column']) ? $args['sort_column'] : 'name';
+		$sort_direction = isset($args['sort_direction']) && $args['sort_direction'] === 'desc' ? 'DESC' : 'ASC';
+		$search         = isset($args['search']) ? $args['search'] : '';
+		$page           = isset($args['page']) ? max(1, intval($args['page'])) : 1;
+		$per_page       = isset($args['per_page']) ? max(1, intval($args['per_page'])) : 20;
+
+		// Get all member user IDs.
+		$user_ids = $wpdb->get_col($wpdb->prepare(
+			"SELECT DISTINCT user_id FROM {$wpdb->usermeta} WHERE meta_key = 'mailpn_user_list' AND meta_value = %s",
+			strval($list_id)
+		));
+
+		$members = [];
+		foreach ($user_ids as $uid) {
+			$user = get_userdata(intval($uid));
+			if (!$user) {
+				continue;
+			}
+
+			// Search filter.
+			if (!empty($search)) {
+				$search_lower = strtolower($search);
+				if (
+					strpos(strtolower($user->display_name), $search_lower) === false &&
+					strpos(strtolower($user->user_email), $search_lower) === false
+				) {
+					continue;
+				}
+			}
+
+			$tags = get_user_meta($user->ID, 'mailpn_user_tag');
+			$members[] = [
+				'user_id'      => $user->ID,
+				'display_name' => $user->display_name,
+				'email'        => $user->user_email,
+				'tags'         => is_array($tags) ? $tags : [],
+			];
+		}
+
+		// Sort.
+		$allowed_sort = ['name', 'email'];
+		if (!in_array($sort_column, $allowed_sort, true)) {
+			$sort_column = 'name';
+		}
+
+		usort($members, function ($a, $b) use ($sort_column, $sort_direction) {
+			if ($sort_column === 'email') {
+				$cmp = strnatcasecmp($a['email'], $b['email']);
+			} else {
+				$cmp = strnatcasecmp($a['display_name'], $b['display_name']);
+			}
+			return $sort_direction === 'DESC' ? -$cmp : $cmp;
+		});
+
+		// Paginate.
+		$total_items = count($members);
+		$total_pages = max(1, intval(ceil($total_items / $per_page)));
+		$page        = min($page, $total_pages);
+		$offset      = ($page - 1) * $per_page;
+		$items       = array_slice($members, $offset, $per_page);
+
+		return [
+			'items'        => $items,
+			'total_items'  => $total_items,
+			'total_pages'  => $total_pages,
+			'current_page' => $page,
+		];
+	}
+
 	public function mailpn_distribution_lists_page() {
+		// The shared BasePN table component is optional: MailPN must work
+		// standalone, so load the compatible fallback when BasePN is not
+		// active instead of fataling with "Class BASEPN_Tables not found".
+		// Lazy load, after every plugin has loaded, avoids any redeclare
+		// clash with the real BasePN class.
+		if (!class_exists('BASEPN_Tables') && defined('MAILPN_DIR')) {
+			require_once MAILPN_DIR . 'includes/class-mailpn-tables-fallback.php';
+		}
+		wp_enqueue_style('mailpn-popups', MAILPN_URL . 'assets/css/mailpn-popups.css', [], MAILPN_VERSION, 'all');
+		wp_enqueue_style('mailpn-import', MAILPN_URL . 'assets/css/admin/mailpn-import.css', [], MAILPN_VERSION, 'all');
+		wp_enqueue_style('mailpn-tables', MAILPN_URL . 'assets/css/mailpn-tables.css', [], MAILPN_VERSION, 'all');
+		wp_enqueue_style('mailpn-distribution-lists', MAILPN_URL . 'assets/css/admin/mailpn-distribution-lists.css', ['mailpn-import', 'mailpn-tables'], MAILPN_VERSION, 'all');
+
+		wp_enqueue_script('mailpn-popups', MAILPN_URL . 'assets/js/mailpn-popups.js', ['jquery'], MAILPN_VERSION, false);
+		wp_enqueue_script('mailpn-tables', MAILPN_URL . 'assets/js/mailpn-tables.js', ['jquery'], MAILPN_VERSION, true);
+		wp_enqueue_script(
+			'mailpn-distribution-lists',
+			MAILPN_URL . 'assets/js/admin/mailpn-distribution-lists.js',
+			['jquery', 'mailpn-popups', 'mailpn-tables'],
+			MAILPN_VERSION,
+			true
+		);
+
+		wp_localize_script('mailpn-distribution-lists', 'mailpnDL', [
+			'ajaxUrl' => admin_url('admin-ajax.php'),
+			'nonce'   => wp_create_nonce('mailpn-admin-nonce'),
+			'i18n'    => [
+				'confirmDelete'    => __('Are you sure you want to delete this list? Members will be unlinked.', 'mailpn'),
+				'confirmRemove'    => __('Remove this member from the list?', 'mailpn'),
+				'networkError'     => __('Network error. Please try again.', 'mailpn'),
+				'listNameRequired' => __('Please enter a list name.', 'mailpn'),
+				'confirm'          => __('Confirm', 'mailpn'),
+				/* translators: %d: number of lists selected for bulk deletion */
+				'confirmBulkDelete' => __('Are you sure you want to delete %d selected lists? Members will be unlinked.', 'mailpn'),
+			],
+		]);
+
+		// Fetch first page of data server-side.
+		$per_page     = 20;
+		$initial_data = self::get_dl_lists_data_paged([
+			'sort_column'    => 'name',
+			'sort_direction' => 'asc',
+			'page'           => 1,
+			'per_page'       => $per_page,
+		]);
+
+		// Toolbar right: action buttons.
+		ob_start();
+		?>
+		<button type="button" id="mailpn-dl-bulk-delete-btn" class="mailpn-import-btn mailpn-import-btn-secondary mailpn-display-none-soft">
+			<span class="material-icons-outlined">delete_sweep</span>
+			<?php esc_html_e('Delete Selected', 'mailpn'); ?>
+		</button>
+		<button type="button" id="mailpn-dl-create-btn" class="mailpn-import-btn mailpn-import-btn-primary mailpn-dl-create-trigger">
+			<span class="material-icons-outlined">add</span>
+			<?php esc_html_e('Create List', 'mailpn'); ?>
+		</button>
+		<?php
+		$toolbar_right = ob_get_clean();
+
+		$table_options = [
+			'columns' => [
+				['key' => 'checkbox', 'label' => '<input type="checkbox" id="mailpn-dl-select-all">', 'sortable' => false, 'th_class' => 'mailpn-dl-th-check'],
+				['key' => 'name',    'label' => __('Name', 'mailpn'),    'sortable' => true],
+				['key' => 'source',  'label' => __('Source', 'mailpn'),  'sortable' => true],
+				['key' => 'members', 'label' => __('Members', 'mailpn'), 'sortable' => true],
+				['key' => 'created', 'label' => __('Created', 'mailpn'), 'sortable' => true],
+				['key' => 'actions', 'label' => __('Actions', 'mailpn'), 'sortable' => false],
+			],
+			'filters' => [
+				[
+					'key'     => 'source',
+					'label'   => __('Source', 'mailpn'),
+					'options' => [
+						''               => __('All', 'mailpn'),
+						'manual'         => __('Manual', 'mailpn'),
+						'activecampaign' => __('ActiveCampaign', 'mailpn'),
+						'mailchimp'      => __('Mailchimp', 'mailpn'),
+						'mailpoet'       => __('MailPoet', 'mailpn'),
+						'klaviyo'        => __('Klaviyo', 'mailpn'),
+						'brevo'          => __('Brevo', 'mailpn'),
+					],
+				],
+			],
+			'searchable'           => true,
+			'search_placeholder'   => __('Search lists…', 'mailpn'),
+			'per_page'             => $per_page,
+			'initial_sort_column'  => 'name',
+			'initial_sort_dir'     => 'asc',
+		];
 		?>
 		<div class="mailpn-max-width-1000 mailpn-margin-auto mailpn-p-30">
-			<div class="mailpn-dl-header">
-				<h1 class="mailpn-m-0"><?php esc_html_e('Distribution Lists', 'mailpn'); ?></h1>
-				<button type="button" id="mailpn-dl-create-btn" class="mailpn-import-btn mailpn-import-btn-primary">
-					<span class="material-icons-outlined" style="font-size:16px;">add</span>
-					<?php esc_html_e('Create List', 'mailpn'); ?>
-				</button>
-			</div>
+			<h1 class="mailpn-m-0 mailpn-mb-20"><?php esc_html_e('Distribution Lists', 'mailpn'); ?></h1>
 
-			<!-- Lists container -->
+			<!-- Lists table (server-rendered initial page) -->
 			<div id="mailpn-dl-lists-container" class="mailpn-dl-lists-container">
-				<span class="mailpn-import-loading"><?php esc_html_e('Loading lists...', 'mailpn'); ?></span>
+				<?php
+				BASEPN_Tables::render_wrapper(
+					'mailpn-dl-table',
+					$table_options,
+					$toolbar_right,
+					self::render_dl_lists_table_body($initial_data['items']),
+					$initial_data['total_items'],
+					$initial_data['total_pages']
+				);
+				?>
 			</div>
 
 			<!-- Members panel -->
@@ -2620,21 +3136,21 @@ class MAILPN_Settings {
 						<span class="material-icons-outlined">close</span> <?php esc_html_e('Close', 'mailpn'); ?>
 					</button>
 				</div>
-				<div id="mailpn-dl-members-content">
-					<span class="mailpn-import-loading"><?php esc_html_e('Loading members...', 'mailpn'); ?></span>
-				</div>
+				<div id="mailpn-dl-members-content"></div>
 			</div>
 
-			<!-- Create/Edit Modal -->
-			<div id="mailpn-dl-modal" class="mailpn-dl-modal mailpn-display-none-soft">
-				<div class="mailpn-dl-modal-overlay"></div>
-				<div class="mailpn-dl-modal-content">
-					<h3 id="mailpn-dl-modal-title"><?php esc_html_e('Create Distribution List', 'mailpn'); ?></h3>
-					<div class="mailpn-dl-modal-body">
-						<label for="mailpn-dl-list-name"><?php esc_html_e('List Name', 'mailpn'); ?></label>
-						<input type="text" id="mailpn-dl-list-name" class="mailpn-input mailpn-width-100-percent" placeholder="<?php esc_attr_e('Enter list name...', 'mailpn'); ?>">
+			<!-- Create List Popup -->
+			<div id="mailpn-dl-create-popup" class="mailpn-popup mailpn-popup-size-small">
+				<div class="mailpn-popup-content mailpn-dl-popup-content">
+					<div class="mailpn-popup-header">
+						<h3><?php esc_html_e('Create Distribution List', 'mailpn'); ?></h3>
 					</div>
-					<div class="mailpn-dl-modal-footer">
+					<div class="mailpn-popup-body">
+						<label for="mailpn-dl-list-name" class="mailpn-dl-popup-label"><?php esc_html_e('List Name', 'mailpn'); ?></label>
+						<input type="text" id="mailpn-dl-list-name" class="mailpn-input mailpn-width-100-percent" placeholder="<?php esc_attr_e('Enter list name...', 'mailpn'); ?>">
+						<p id="mailpn-dl-list-name-error" class="mailpn-display-none-soft mailpn-dl-popup-error"></p>
+					</div>
+					<div class="mailpn-popup-footer mailpn-dl-popup-footer">
 						<button type="button" id="mailpn-dl-modal-cancel" class="mailpn-import-btn mailpn-import-btn-secondary">
 							<?php esc_html_e('Cancel', 'mailpn'); ?>
 						</button>
@@ -2644,49 +3160,28 @@ class MAILPN_Settings {
 					</div>
 				</div>
 			</div>
+
+			<!-- Confirm Popup -->
+			<div id="mailpn-dl-confirm-popup" class="mailpn-popup mailpn-popup-size-small">
+				<div class="mailpn-popup-content mailpn-dl-popup-content">
+					<div class="mailpn-popup-header">
+						<h3 id="mailpn-dl-confirm-title"></h3>
+					</div>
+					<div class="mailpn-popup-body">
+						<p id="mailpn-dl-confirm-message"></p>
+					</div>
+					<div class="mailpn-popup-footer mailpn-dl-popup-footer">
+						<button type="button" id="mailpn-dl-confirm-cancel" class="mailpn-import-btn mailpn-import-btn-secondary">
+							<?php esc_html_e('Cancel', 'mailpn'); ?>
+						</button>
+						<button type="button" id="mailpn-dl-confirm-ok" class="mailpn-import-btn mailpn-import-btn-warning">
+							<?php esc_html_e('Confirm', 'mailpn'); ?>
+						</button>
+					</div>
+				</div>
+			</div>
 		</div>
 		<?php
-
-		wp_enqueue_style('mailpn-distribution-lists', MAILPN_URL . 'assets/css/admin/mailpn-distribution-lists.css', [], MAILPN_VERSION, 'all');
-
-		wp_enqueue_script(
-			'mailpn-distribution-lists',
-			MAILPN_URL . 'assets/js/admin/mailpn-distribution-lists.js',
-			['jquery'],
-			MAILPN_VERSION,
-			true
-		);
-
-		wp_localize_script('mailpn-distribution-lists', 'mailpnDL', [
-			'ajaxUrl' => admin_url('admin-ajax.php'),
-			'nonce'   => wp_create_nonce('mailpn-nonce'),
-			'i18n'    => [
-				'loading'          => __('Loading...', 'mailpn'),
-				'noLists'          => __('No distribution lists found. Create one to get started.', 'mailpn'),
-				'name'             => __('Name', 'mailpn'),
-				'source'           => __('Source', 'mailpn'),
-				'members'          => __('Members', 'mailpn'),
-				'actions'          => __('Actions', 'mailpn'),
-				'manual'           => __('Manual', 'mailpn'),
-				'activecampaign'   => __('ActiveCampaign', 'mailpn'),
-				'mailchimp'        => __('Mailchimp', 'mailpn'),
-				'mailpoet'         => __('MailPoet', 'mailpn'),
-				'klaviyo'          => __('Klaviyo', 'mailpn'),
-				'brevo'            => __('Brevo', 'mailpn'),
-				'view'             => __('View', 'mailpn'),
-				'deleteList'       => __('Delete', 'mailpn'),
-				'confirmDelete'    => __('Are you sure you want to delete this list? Members will be unlinked.', 'mailpn'),
-				'noMembers'        => __('No members in this list.', 'mailpn'),
-				'email'            => __('Email', 'mailpn'),
-				'tags'             => __('Tags', 'mailpn'),
-				'remove'           => __('Remove', 'mailpn'),
-				'confirmRemove'    => __('Remove this member from the list?', 'mailpn'),
-				'networkError'     => __('Network error. Please try again.', 'mailpn'),
-				'created'          => __('Created', 'mailpn'),
-				'listNameRequired' => __('Please enter a list name.', 'mailpn'),
-				'createList'       => __('Create Distribution List', 'mailpn'),
-			],
-		]);
 	}
 
   public function mailpn_activated_plugin($plugin) {
@@ -2736,12 +3231,20 @@ class MAILPN_Settings {
 
   public function mailpn_wp_mail_from($email_address) {
     $from_mail = get_option('mailpn_from_email');
-    return !empty($from_mail) ? $from_mail : $email_address;
+    if (!empty($from_mail)) {
+      return $from_mail;
+    }
+    $admin_email = get_option('admin_email');
+    return !empty($admin_email) ? $admin_email : $email_address;
   }
   
   public function mailpn_wp_mail_from_name($email_name) {
     $from_name = get_option('mailpn_from_name');
-    return !empty($from_name) ? $from_name : $email_name;
+    if (!empty($from_name)) {
+      return $from_name;
+    }
+    $blog_name = get_bloginfo('name');
+    return !empty($blog_name) ? $blog_name : $email_name;
   }
 
   public function mailpn_user_register($user_id) {
@@ -3267,14 +3770,14 @@ class MAILPN_Settings {
         $cleaned_registrations[] = $registration;
       } else {
         $removed_count++;
-        error_log("MAILPN: Removed stuck registration for user {$registration['user_id']} (older than 30 days)");
+        if (defined('WP_DEBUG') && WP_DEBUG) { error_log("MAILPN: Removed stuck registration for user {$registration['user_id']} (older than 30 days)"); } // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log -- Debug-only logging behind WP_DEBUG.
       }
     }
     
     update_option('mailpn_pending_welcome_registrations', $cleaned_registrations);
     
     if ($removed_count > 0) {
-      error_log("MAILPN: Cleaned up $removed_count stuck pending registrations");
+      if (defined('WP_DEBUG') && WP_DEBUG) { error_log("MAILPN: Cleaned up $removed_count stuck pending registrations"); } // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log -- Debug-only logging behind WP_DEBUG.
     }
     
     return $removed_count;
@@ -3303,7 +3806,7 @@ class MAILPN_Settings {
       if (!$user) {
         $removed_count++;
         $removed_reasons['non_existent_users'] = ($removed_reasons['non_existent_users'] ?? 0) + 1;
-        error_log("MAILPN: Removed registration for non-existent user $reg_user_id");
+        if (defined('WP_DEBUG') && WP_DEBUG) { error_log("MAILPN: Removed registration for non-existent user $reg_user_id"); } // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log -- Debug-only logging behind WP_DEBUG.
         continue;
       }
       
@@ -3311,7 +3814,7 @@ class MAILPN_Settings {
       if (in_array('userspn_newsletter_subscriber', $user->roles)) {
         $removed_count++;
         $removed_reasons['newsletter_subscribers'] = ($removed_reasons['newsletter_subscribers'] ?? 0) + 1;
-        error_log("MAILPN: Removed registration for newsletter subscriber user $reg_user_id");
+        if (defined('WP_DEBUG') && WP_DEBUG) { error_log("MAILPN: Removed registration for newsletter subscriber user $reg_user_id"); } // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log -- Debug-only logging behind WP_DEBUG.
         continue;
       }
       
@@ -3319,7 +3822,7 @@ class MAILPN_Settings {
       if ($this->mailpn_is_email_excepted($reg_user_id)) {
         $removed_count++;
         $removed_reasons['excepted_emails'] = ($removed_reasons['excepted_emails'] ?? 0) + 1;
-        error_log("MAILPN: Removed registration for excepted email user $reg_user_id");
+        if (defined('WP_DEBUG') && WP_DEBUG) { error_log("MAILPN: Removed registration for excepted email user $reg_user_id"); } // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log -- Debug-only logging behind WP_DEBUG.
         continue;
       }
       
@@ -3350,7 +3853,7 @@ class MAILPN_Settings {
       if (!$can_receive_emails) {
         $removed_count++;
         $removed_reasons['role_mismatch'] = ($removed_reasons['role_mismatch'] ?? 0) + 1;
-        error_log("MAILPN: Removed registration for user $reg_user_id - no matching email templates");
+        if (defined('WP_DEBUG') && WP_DEBUG) { error_log("MAILPN: Removed registration for user $reg_user_id - no matching email templates"); } // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log -- Debug-only logging behind WP_DEBUG.
         continue;
       }
       
@@ -3361,9 +3864,9 @@ class MAILPN_Settings {
     update_option('mailpn_pending_welcome_registrations', $cleaned_registrations);
     
     if ($removed_count > 0) {
-      error_log("MAILPN: Cleaned up $removed_count problematic pending registrations");
+      if (defined('WP_DEBUG') && WP_DEBUG) { error_log("MAILPN: Cleaned up $removed_count problematic pending registrations"); } // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log -- Debug-only logging behind WP_DEBUG.
       foreach ($removed_reasons as $reason => $count) {
-        error_log("MAILPN: - $reason: $count");
+        if (defined('WP_DEBUG') && WP_DEBUG) { error_log("MAILPN: - $reason: $count"); } // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log -- Debug-only logging behind WP_DEBUG.
       }
     }
     
@@ -3379,7 +3882,7 @@ class MAILPN_Settings {
         return;
     }
 
-    switch (sanitize_text_field($_GET['mailpn_action'])) {
+    switch (is_string($_GET['mailpn_action']) ? sanitize_key(wp_unslash($_GET['mailpn_action'])) : '') { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Each action verifies its own nonce or signed token below.
         case 'popup_open':
           if (!isset($_GET['_wpnonce'])) {
               wp_die(esc_html__('Security check failed: invalid nonce', 'mailpn'));
@@ -3394,7 +3897,7 @@ class MAILPN_Settings {
           } else {
               // Try user-specific nonces - check if it's a user-specific nonce format
               if (isset($_GET['user_id'])) {
-                  $user_id = absint($_GET['user_id']);
+                  $user_id = absint(wp_unslash($_GET['user_id']));
                   if ($user_id && wp_verify_nonce($nonce, 'mailpn_action_' . $user_id)) {
                       $nonce_valid = true;
                   }
@@ -3412,40 +3915,104 @@ class MAILPN_Settings {
           // The popup will be handled by JavaScript
           break;
         case 'subscription-unsubscribe':
-            if (!isset($_GET['subscription-unsubscribe-nonce']) || 
-                !wp_verify_nonce(sanitize_text_field(wp_unslash($_GET['subscription-unsubscribe-nonce'])), 'subscription-unsubscribe')) {
-                wp_safe_redirect(home_url('?mailpn_notice=subscription-unsubscribe-error'));
-                exit;
-            }
-            
-            // Add user check
-            $user_id = isset($_GET['user']) ? absint($_GET['user']) : 0;
-            if (!$user_id || !current_user_can('edit_user', $user_id)) {
-                wp_safe_redirect(home_url('?mailpn_notice=subscription-unsubscribe-error'));
-                exit;
-            }
-            
-            // Find most recent mailpn_rec for this user and mark as unsubscribed
-            $recent_rec = get_posts([
-                'post_type'      => 'mailpn_rec',
-                'post_status'    => 'any',
-                'posts_per_page' => 1,
-                'orderby'        => 'date',
-                'order'          => 'DESC',
-                'fields'         => 'ids',
-                'meta_query'     => [
-                    [
-                        'key'   => 'mailpn_rec_to',
-                        'value' => $user_id,
-                    ],
-                ],
-            ]);
-            if ($recent_rec) {
-                update_post_meta($recent_rec[0], '_mailpn_unsubscribed', '1');
-                update_post_meta($recent_rec[0], '_mailpn_unsubscribed_at', current_time('mysql'));
+            // Signed token (1.0.121): works logged out and does not expire
+            // like a nonce. Legacy nonce links from recent emails are still
+            // accepted; possession of the link is the credential, so no
+            // session or capability is required.
+            $user_id = isset($_GET['user']) ? absint(wp_unslash($_GET['user'])) : 0;
+            $list_id = isset($_GET['list']) ? absint(wp_unslash($_GET['list'])) : 0;
+            $email = isset($_GET['email']) ? sanitize_email(wp_unslash($_GET['email'])) : '';
+            $token = isset($_GET['t']) ? sanitize_text_field(wp_unslash($_GET['t'])) : '';
+            $is_post = isset($_SERVER['REQUEST_METHOD']) && strtoupper(sanitize_text_field(wp_unslash($_SERVER['REQUEST_METHOD']))) === 'POST';
+
+            $mailpn_unsub_valid = false;
+            if ($user_id && $token !== '') {
+                $mailpn_unsub_valid = hash_equals(wp_hash('unsub|' . $user_id . '|' . $list_id), $token);
+            } elseif ($email !== '' && $token !== '') {
+                $mailpn_unsub_valid = hash_equals(wp_hash('unsub|' . strtolower($email)), $token);
+            } elseif ($user_id && isset($_GET['subscription-unsubscribe-nonce'])) {
+                $mailpn_unsub_valid = wp_verify_nonce(sanitize_text_field(wp_unslash($_GET['subscription-unsubscribe-nonce'])), 'subscription-unsubscribe');
             }
 
-            update_user_meta($user_id, 'userspn_notifications', '');
+            if (!$mailpn_unsub_valid || (!$user_id && $email === '')) {
+                if ($is_post) {
+                    status_header(403);
+                    echo esc_html__('Invalid unsubscribe link.', 'mailpn');
+                    exit;
+                }
+                wp_safe_redirect(home_url('?mailpn_notice=subscription-unsubscribe-error'));
+                exit;
+            }
+
+            if (!$is_post) {
+                // GET (footer/header link, link scanners): show a
+                // confirmation form instead of unsubscribing immediately.
+                $mailpn_confirm_args = ['mailpn_action' => 'subscription-unsubscribe'];
+                if ($user_id) {
+                    $mailpn_confirm_args['user'] = $user_id;
+                    $mailpn_confirm_args['list'] = $list_id;
+                }
+                if ($email !== '') {
+                    $mailpn_confirm_args['email'] = $email;
+                }
+                if ($token !== '') {
+                    $mailpn_confirm_args['t'] = $token;
+                } elseif (isset($_GET['subscription-unsubscribe-nonce'])) {
+                    $mailpn_confirm_args['subscription-unsubscribe-nonce'] = sanitize_text_field(wp_unslash($_GET['subscription-unsubscribe-nonce']));
+                }
+                $mailpn_confirm_url = add_query_arg($mailpn_confirm_args, home_url('/'));
+                $mailpn_confirm_html = '<p>' . esc_html__('Do you want to unsubscribe from our emails?', 'mailpn') . '</p>'
+                    . '<form method="post" action="' . esc_url($mailpn_confirm_url) . '">'
+                    . '<input type="hidden" name="mailpn_unsub_confirm" value="1" />'
+                    . '<p><button type="submit">' . esc_html__('Unsubscribe', 'mailpn') . '</button></p>'
+                    . '</form>';
+                wp_die($mailpn_confirm_html, esc_html__('Unsubscribe', 'mailpn'), ['response' => 200]); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Built from escaped parts above.
+            }
+
+            // POST: one-click (RFC 8058) or confirmation form submission.
+            if ($user_id) {
+                // Find most recent mailpn_rec for this user and mark as unsubscribed
+                $recent_rec = get_posts([
+                    'post_type'      => 'mailpn_rec',
+                    'post_status'    => 'any',
+                    'posts_per_page' => 1,
+                    'orderby'        => 'date',
+                    'order'          => 'DESC',
+                    'fields'         => 'ids',
+                    'meta_query'     => [
+                        [
+                            'key'   => 'mailpn_rec_to',
+                            'value' => $user_id,
+                        ],
+                    ],
+                ]);
+                if ($recent_rec) {
+                    update_post_meta($recent_rec[0], '_mailpn_unsubscribed', '1');
+                    update_post_meta($recent_rec[0], '_mailpn_unsubscribed_at', current_time('mysql'));
+                }
+
+                update_user_meta($user_id, 'userspn_notifications', '');
+                $mailpn_unsub_user = get_userdata($user_id);
+                if ($mailpn_unsub_user && !empty($mailpn_unsub_user->user_email)) {
+                    MAILPN_Suppression::add($mailpn_unsub_user->user_email, 'unsubscribe', 'unsubscribe-link');
+                }
+            }
+
+            if ($email !== '') {
+                MAILPN_Suppression::add($email, 'unsubscribe', 'unsubscribe-link');
+                $mailpn_unsub_user = get_user_by('email', $email);
+                if ($mailpn_unsub_user) {
+                    update_user_meta($mailpn_unsub_user->ID, 'userspn_notifications', '');
+                }
+            }
+
+            if (!isset($_POST['mailpn_unsub_confirm'])) {
+                // One-click POST from the mail provider: plain 200, no redirect.
+                status_header(200);
+                echo esc_html__('You have been unsubscribed.', 'mailpn');
+                exit;
+            }
+
             wp_safe_redirect(home_url('?mailpn_notice=subscription-unsubscribe-success'));
             exit;
             break;
@@ -3457,9 +4024,9 @@ class MAILPN_Settings {
     $meta_query = [];
 
     if (is_admin() && $pagenow == 'edit.php') {
-      switch (!empty($_GET['post_type']) ? sanitize_key($_GET['post_type']) : '') {
+      switch (!empty($_GET['post_type']) && is_string($_GET['post_type']) ? sanitize_key(wp_unslash($_GET['post_type'])) : '') { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only core list-table parameter.
         case 'mailpn_rec':
-          if (!isset($_GET['orderby'])) {
+          if (!isset($_GET['orderby'])) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only core list-table parameter.
             $query->set('orderby', 'publish_date');
             $query->set('order', 'desc');
           }

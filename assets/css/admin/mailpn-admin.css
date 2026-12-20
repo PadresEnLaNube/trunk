@@ -594,6 +594,7 @@ body.folded .mailpn-settings-footer{left:36px}
 .mailpn-settings-footer-icon-btn{background:none;border:1px solid #dcdcde;border-radius:6px;color:#787c82;cursor:pointer;width:34px;height:34px;display:flex;align-items:center;justify-content:center;padding:0;transition:all .2s ease}
 .mailpn-settings-footer-icon-btn:hover{background:#f0f0f1;border-color:#8c8f94;color:#1d2327}
 .mailpn-settings-footer-icon-btn .material-icons-outlined{font-size:20px}
+.mailpn-settings-footer-labeled-btn{width:auto;padding:0 10px;gap:6px;font-size:12px;font-weight:600;text-decoration:none;white-space:nowrap}
 .mailpn-settings-footer .mailpn-btn{margin:0}
 #mailpn_submit.mailpn-settings-hidden-submit,#mailpn-settings-import-file.mailpn-settings-hidden-input{display:none !important}
 
@@ -1101,3 +1102,44 @@ body.folded .mailpn-settings-footer{left:36px}
 .mailpn-config-block-value{font-size:13px;color:#1d2327;text-align:right;font-weight:400}
 .mailpn-config-block-value-muted{color:#a7aaad;font-style:italic}
 @media(max-width:600px){.mailpn-config-blocks{grid-template-columns:1fr}}
+
+/* Visible keyboard focus on plugin admin screens. */
+.wrap :is(a, button, input, select, textarea, [tabindex]):focus-visible {
+	outline: 2px solid #2271b1;
+	outline-offset: 2px;
+}
+
+/* PN responsive layer 2026-12-20 (360/768/1024) */
+/* Admin screens of this plugin only (this sheet is not loaded elsewhere):
+   44px touch targets, 16px fields on phones, sticky footer that fits 360px.
+   WordPress core already stacks .form-table/.widefat at 782px; not fought. */
+@media screen and (max-width: 1024px) {
+  .wrap .mailpn-btn, .wrap .mailpn-btn-small, .wrap .button.mailpn-btn { min-height: 44px; box-sizing: border-box; }
+  .mailpn-settings-footer-icon-btn, .mailpn-settings-footer-labelled-btn,
+  .mailpn-settings-footer-labeled-btn { width: 44px; height: 44px; min-width: 44px; }
+  .mailpn-settings-footer-labelled-btn, .mailpn-settings-footer-labeled-btn { width: auto; padding: 0 12px; }
+  .mailpn-banner-hide-btn { min-width: 44px; min-height: 44px; display: inline-flex;
+    align-items: center; justify-content: center; }
+  
+  .mailpn-popup.mailpn-stats-popup .mailpn-popup-content { width: calc(100vw - 32px);
+    max-width: 600px; box-sizing: border-box; max-height: min(90vh, 90dvh); }
+  .mailpn-popup-close, .mailpn-sc-btn, .mailpn-btn-copy, .mailpn-btn-load-all-errors {
+    min-width: 44px; min-height: 44px; box-sizing: border-box; }
+  .mailpn-stats-table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .mailpn-config-blocks { grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr)); }
+  .mailpn-config-block-header { min-height: 44px; box-sizing: border-box; }
+  .mailpn-config-block-value-muted { color: #646970; }
+
+}
+@media screen and (max-width: 782px) {
+  .wrap :is(input, select, textarea):not([type="checkbox"]):not([type="radio"]):not([type="hidden"]):not([type="range"]):not([type="file"]) { font-size: 16px; }
+  .mailpn-settings-footer { height: auto; min-height: 56px;
+    padding-bottom: env(safe-area-inset-bottom, 0px); }
+  .mailpn-settings-footer-inner { padding: 6px 12px; gap: 8px; flex-wrap: wrap; }
+  .mailpn-settings-footer-left, .mailpn-settings-footer-right { gap: 6px; flex-wrap: wrap; }
+  body.toplevel_page_mailpn_options .mailpn-input-wrapper.mailpn_submit { left: 12px; right: 12px; text-align: center; }
+  
+}
+.wrap :is(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid #2271b1; outline-offset: 2px;
+}

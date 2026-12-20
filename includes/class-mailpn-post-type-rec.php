@@ -165,27 +165,29 @@ class MAILPN_Post_Type_Rec
    */
   public function mailpn_register_post_type()
   {
+    // Sendings in the admin (per-recipient sending records), matching
+    // the MailPN > Sendings menu. Slug stays mailpn_rec.
     $labels = [
-      'name' => _x('Mail records', 'Post Type general name', 'mailpn'),
-      'singular_name' => _x('Mail record', 'Post Type singular name', 'mailpn'),
-      'menu_name' => esc_html(__('Mail records', 'mailpn')),
-      'parent_item_colon' => esc_html(__('Parent Mail record', 'mailpn')),
-      'all_items' => esc_html(__('All Mail records', 'mailpn')),
-      'view_item' => esc_html(__('View Mail record', 'mailpn')),
-      'add_new_item' => esc_html(__('Add new Mail record', 'mailpn')),
-      'add_new' => esc_html(__('Add new Mail record', 'mailpn')),
-      'edit_item' => esc_html(__('Edit Mail record', 'mailpn')),
-      'update_item' => esc_html(__('Update Mail record', 'mailpn')),
-      'search_items' => esc_html(__('Search Mail records', 'mailpn')),
-      'not_found' => esc_html(__('Not Mail record found', 'mailpn')),
-      'not_found_in_trash' => esc_html(__('Not Mail record found in Trash', 'mailpn')),
+      'name' => _x('Sendings', 'Post Type general name', 'mailpn'),
+      'singular_name' => _x('Sending', 'Post Type singular name', 'mailpn'),
+      'menu_name' => esc_html(__('Sendings', 'mailpn')),
+      'parent_item_colon' => esc_html(__('Parent Sending', 'mailpn')),
+      'all_items' => esc_html(__('All Sendings', 'mailpn')),
+      'view_item' => esc_html(__('View Sending', 'mailpn')),
+      'add_new_item' => esc_html(__('Add new Sending', 'mailpn')),
+      'add_new' => esc_html(__('Add new Sending', 'mailpn')),
+      'edit_item' => esc_html(__('Edit Sending', 'mailpn')),
+      'update_item' => esc_html(__('Update Sending', 'mailpn')),
+      'search_items' => esc_html(__('Search Sendings', 'mailpn')),
+      'not_found' => esc_html(__('No Sending found', 'mailpn')),
+      'not_found_in_trash' => esc_html(__('No Sending found in Trash', 'mailpn')),
     ];
 
     $args = [
       'labels' => $labels,
       'rewrite' => ['slug' => 'mail-record', 'with_front' => false],
-      'label' => esc_html(__('Mail record', 'mailpn')),
-      'description' => esc_html(__('Mail record description', 'mailpn')),
+      'label' => esc_html(__('Sending', 'mailpn')),
+      'description' => esc_html(__('MailPN sending record', 'mailpn')),
       'supports' => ['title', 'editor', 'author', 'thumbnail', 'revisions',],
       'hierarchical' => false,
       'public' => false,
@@ -220,7 +222,7 @@ class MAILPN_Post_Type_Rec
     // Check if this is a request to the mailpn_rec endpoint
     if (strpos($current_route, '/wp-json/wp/v2/mailpn_rec') !== false) {
       // Allow all POST/PUT/DELETE requests (needed for saving/updating posts)
-      if ($_SERVER['REQUEST_METHOD'] !== 'GET') {
+      if (!isset($_SERVER['REQUEST_METHOD']) || !is_string($_SERVER['REQUEST_METHOD']) || strtoupper(sanitize_text_field(wp_unslash($_SERVER['REQUEST_METHOD']))) !== 'GET') {
         return $errors;
       }
 
@@ -287,7 +289,7 @@ class MAILPN_Post_Type_Rec
       return;
     }
 
-    if (!wp_verify_nonce(sanitize_text_field(wp_unslash($_POST['mailpn_ajax_nonce'])), 'mailpn-nonce')) {
+    if (!wp_verify_nonce(sanitize_text_field(wp_unslash($_POST['mailpn_ajax_nonce'])), 'mailpn-admin-nonce')) {
       return;
     }
 
@@ -302,7 +304,8 @@ class MAILPN_Post_Type_Rec
         $mailpn_input = array_key_exists('input', $mailpn_field) ? $mailpn_field['input'] : '';
 
         if (array_key_exists($mailpn_field['id'], $_POST) || $mailpn_input == 'html_multi') {
-          $mailpn_value = array_key_exists($mailpn_field['id'], $_POST) ? MAILPN_Forms::mailpn_sanitizer($_POST[$mailpn_field['id']], $mailpn_field['input'], (!empty($mailpn_field['type']) ? $mailpn_field['type'] : '')) : '';
+          // phpcs:ignoreNextLine WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Sanitized by MAILPN_Forms::mailpn_sanitizer() per field type; nonce verified above.
+          $mailpn_value = array_key_exists($mailpn_field['id'], $_POST) ? MAILPN_Forms::mailpn_sanitizer(wp_unslash($_POST[$mailpn_field['id']]), $mailpn_field['input'], (!empty($mailpn_field['type']) ? $mailpn_field['type'] : '')) : '';
 
           if (!empty($mailpn_input)) {
             switch ($mailpn_input) {
@@ -323,7 +326,7 @@ class MAILPN_Post_Type_Rec
                   $multi_array = [];
                   $empty = true;
 
-                  foreach ($_POST[$mailpn_field['id']] as $multi_value) {
+                  foreach ((isset($_POST[$mailpn_field['id']]) && is_array($_POST[$mailpn_field['id']]) ? wp_unslash($_POST[$mailpn_field['id']]) : []) as $multi_value) { // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Each value is sanitized in the loop.
                     $multi_array[] = MAILPN_Forms::mailpn_sanitizer($multi_value, $mailpn_field['input'], (!empty($mailpn_field['type']) ? $mailpn_field['type'] : ''));
                   }
 
@@ -339,7 +342,7 @@ class MAILPN_Post_Type_Rec
                     $multi_array = [];
                     $empty = true;
 
-                    foreach ($_POST[$mailpn_multi_field['id']] as $multi_value) {
+                    foreach ((isset($_POST[$mailpn_multi_field['id']]) && is_array($_POST[$mailpn_multi_field['id']]) ? wp_unslash($_POST[$mailpn_multi_field['id']]) : []) as $multi_value) { // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Each value is sanitized in the loop.
                       if (!empty($multi_value)) {
                         $empty = false;
                       }
@@ -442,6 +445,20 @@ class MAILPN_Post_Type_Rec
   {
     unset($columns['author']);
     unset($columns['date']);
+    unset($columns['comments']);
+
+    // Subject right after Title, before the other record columns.
+    $mailpn_subject_column = ['mailpn_rec_subject' => __('Subject', 'mailpn')];
+    $mailpn_title_pos = array_search('title', array_keys($columns), true);
+    if ($mailpn_title_pos === false) {
+      $columns = array_merge($mailpn_subject_column, $columns);
+    } else {
+      $columns = array_merge(
+        array_slice($columns, 0, $mailpn_title_pos + 1, true),
+        $mailpn_subject_column,
+        array_slice($columns, $mailpn_title_pos + 1, null, true)
+      );
+    }
 
     $columns['mailpn_rec_date_sent'] = __('Date sent', 'mailpn');
     $columns['mailpn_rec_mail_template'] = __('Mail Template', 'mailpn');
@@ -459,6 +476,10 @@ class MAILPN_Post_Type_Rec
   public function mailpn_rec_posts_custom_column($column_slug, $post_id)
   {
     switch ($column_slug) {
+      case 'mailpn_rec_subject':
+        $mailpn_rec_subject = get_post_meta($post_id, 'mailpn_rec_subject', true);
+        echo esc_html(!empty($mailpn_rec_subject) ? $mailpn_rec_subject : get_the_title($post_id));
+        break;
       case 'mailpn_rec_mail_template':
         $mail_id = get_post_meta($post_id, 'mailpn_rec_mail_id', true);
         $mail_type = get_post_meta($post_id, 'mailpn_rec_type', true);
@@ -652,7 +673,7 @@ class MAILPN_Post_Type_Rec
     global $typenow;
     if ($typenow == 'mailpn_rec') {
       // Mail Type Filter
-      $selected_type = isset($_GET['mailpn_type_filter']) ? sanitize_text_field($_GET['mailpn_type_filter']) : '';
+      $selected_type = isset($_GET['mailpn_type_filter']) && is_string($_GET['mailpn_type_filter']) ? sanitize_text_field(wp_unslash($_GET['mailpn_type_filter'])) : ''; // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only list-table filter; core list form/pagination carry no plugin nonce.
       ?>
       <select name="mailpn_type_filter">
         <option value=""><?php echo esc_html__('All mail types', 'mailpn'); ?></option>
@@ -665,7 +686,7 @@ class MAILPN_Post_Type_Rec
 
       <?php
       // Mail Template Filter
-      $selected_template = isset($_GET['mailpn_template_filter']) ? sanitize_text_field($_GET['mailpn_template_filter']) : '';
+      $selected_template = isset($_GET['mailpn_template_filter']) && is_string($_GET['mailpn_template_filter']) ? sanitize_text_field(wp_unslash($_GET['mailpn_template_filter'])) : ''; // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only list-table filter; core list form/pagination carry no plugin nonce.
 
       $args = [
         'fields' => 'ids',
@@ -697,7 +718,7 @@ class MAILPN_Post_Type_Rec
 
       <?php
       // Recipient Filter - Only show users who have received emails
-      $selected_recipient = isset($_GET['mailpn_recipient_filter']) ? sanitize_text_field($_GET['mailpn_recipient_filter']) : '';
+      $selected_recipient = isset($_GET['mailpn_recipient_filter']) && is_string($_GET['mailpn_recipient_filter']) ? sanitize_text_field(wp_unslash($_GET['mailpn_recipient_filter'])) : ''; // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only list-table filter; core list form/pagination carry no plugin nonce.
 
       // Get unique user IDs from email records
       $recipient_user_ids = get_posts([
@@ -760,26 +781,26 @@ class MAILPN_Post_Type_Rec
       $meta_query = [];
 
       // Filter by recipient if set and not empty
-      if (isset($_GET['mailpn_recipient_filter']) && $_GET['mailpn_recipient_filter'] !== '') {
+      if (isset($_GET['mailpn_recipient_filter']) && is_string($_GET['mailpn_recipient_filter']) && $_GET['mailpn_recipient_filter'] !== '') { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only list-table filter; core list form/pagination carry no plugin nonce.
         $meta_query[] = [
           'key' => 'mailpn_rec_to',
-          'value' => sanitize_text_field($_GET['mailpn_recipient_filter'])
+          'value' => sanitize_text_field(wp_unslash($_GET['mailpn_recipient_filter']))
         ];
       }
 
       // Filter by mail type if set and not empty
-      if (isset($_GET['mailpn_type_filter']) && $_GET['mailpn_type_filter'] !== '') {
+      if (isset($_GET['mailpn_type_filter']) && is_string($_GET['mailpn_type_filter']) && $_GET['mailpn_type_filter'] !== '') { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only list-table filter; core list form/pagination carry no plugin nonce.
         $meta_query[] = [
           'key' => 'mailpn_rec_type',
-          'value' => sanitize_text_field($_GET['mailpn_type_filter'])
+          'value' => sanitize_text_field(wp_unslash($_GET['mailpn_type_filter']))
         ];
       }
 
       // Filter by mail template if set and not empty
-      if (isset($_GET['mailpn_template_filter']) && $_GET['mailpn_template_filter'] !== '') {
+      if (isset($_GET['mailpn_template_filter']) && is_string($_GET['mailpn_template_filter']) && $_GET['mailpn_template_filter'] !== '') { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only list-table filter; core list form/pagination carry no plugin nonce.
         $meta_query[] = [
           'key' => 'mailpn_rec_mail_id',
-          'value' => sanitize_text_field($_GET['mailpn_template_filter']),
+          'value' => sanitize_text_field(wp_unslash($_GET['mailpn_template_filter'])),
           'compare' => '='
         ];
       }
@@ -806,13 +827,15 @@ class MAILPN_Post_Type_Rec
       wp_die('Security check failed');
     }
 
-    
+    if (!current_user_can('manage_options')) {
+      wp_send_json_error('Unauthorized', 403);
+    }
 
     // Get current filters
     $filters = [
-      'recipient' => isset($_POST['recipient_filter']) ? sanitize_text_field($_POST['recipient_filter']) : '',
-      'type' => isset($_POST['type_filter']) ? sanitize_text_field($_POST['type_filter']) : '',
-      'template' => isset($_POST['template_filter']) ? sanitize_text_field($_POST['template_filter']) : '',
+      'recipient' => isset($_POST['recipient_filter']) && is_string($_POST['recipient_filter']) ? sanitize_text_field(wp_unslash($_POST['recipient_filter'])) : '',
+      'type' => isset($_POST['type_filter']) && is_string($_POST['type_filter']) ? sanitize_text_field(wp_unslash($_POST['type_filter'])) : '',
+      'template' => isset($_POST['template_filter']) && is_string($_POST['template_filter']) ? sanitize_text_field(wp_unslash($_POST['template_filter'])) : '',
     ];
 
     // Build query args

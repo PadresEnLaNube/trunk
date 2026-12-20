@@ -579,7 +579,7 @@ class MAILPN_Notifications_Manager {
         
         if ($unread_count == 0) {
             $no_notifications = '<div class="mailpn-no-notifications">';
-            $no_notifications .= '<p>No hay notificaciones de correo electrónico sin leer.</p>';
+            $no_notifications .= '<p>' . esc_html__('No unread email notifications.', 'mailpn') . '</p>';
             $no_notifications .= '</div>';
             return $content . $no_notifications;
         }

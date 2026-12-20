@@ -151,6 +151,54 @@
     cursor: pointer;
 }
 
+/* ── Quick links ── */
+
+.mailpn-stats-quick-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.mailpn-stats-quick-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 16px;
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #444;
+    text-decoration: none;
+    transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.mailpn-stats-quick-link:hover,
+.mailpn-stats-quick-link:focus {
+    border-color: var(--mailpn-color-main, #356AE6);
+    color: var(--mailpn-color-main, #356AE6);
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.mailpn-stats-quick-link .material-icons-outlined {
+    font-size: 18px;
+}
+
+.mailpn-stats-quick-link-highlight {
+    background: #fff8e1;
+    border-color: #ffb300;
+    color: #e65100;
+    font-weight: 600;
+}
+
+.mailpn-stats-quick-link-highlight:hover,
+.mailpn-stats-quick-link-highlight:focus {
+    border-color: #e65100;
+    color: #bf360c;
+}
+
 /* ── Loading overlay ── */
 .mailpn-dashboard.mailpn-stats-loading {
     opacity: 0.5;

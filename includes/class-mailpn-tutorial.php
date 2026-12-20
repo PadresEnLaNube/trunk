@@ -25,6 +25,11 @@ class MAILPN_Tutorial
       update_option('mailpn_show_tutorial', '');
     }
 
+    // Explicit replay from the settings footer ("Replay tutorial" button).
+    if (!empty($_GET['mailpn_tutorial'])) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- display-only flag on an admin settings page.
+      return true;
+    }
+
     return get_option('mailpn_show_tutorial', 'on') === 'on';
   }
 
@@ -54,7 +59,7 @@ class MAILPN_Tutorial
 
     wp_localize_script('mailpn-tutorial', 'mailpnTutorial', [
       'ajaxUrl' => admin_url('admin-ajax.php'),
-      'nonce' => wp_create_nonce('mailpn-nonce'),
+      'nonce' => wp_create_nonce('mailpn-admin-nonce'),
       'debug' => [
         'show_tutorial_option' => get_option('mailpn_show_tutorial', '(not set)'),
         'tutorial_completed_option' => get_option('mailpn_tutorial_completed', '(not set)'),
@@ -102,7 +107,7 @@ class MAILPN_Tutorial
     ?>
     <div class="mailpn-tutorial-step" data-step="1" data-target=".mailpn-options">
       <div class="mailpn-tutorial-header">
-        <h2><?php esc_html_e('Welcome to Mailing Manager - PN', 'mailpn'); ?></h2>
+        <h2><?php esc_html_e('Welcome to MailPN', 'mailpn'); ?></h2>
         <button type="button" class="mailpn-tutorial-skip" title="<?php esc_attr_e('Skip tutorial', 'mailpn'); ?>">
           <i class="material-icons-outlined">close</i>
         </button>
@@ -112,8 +117,11 @@ class MAILPN_Tutorial
         <ul class="mailpn-tutorial-features">
           <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Create and manage unlimited email templates', 'mailpn'); ?></li>
           <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Schedule and queue email delivery', 'mailpn'); ?></li>
-          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Track email opens and clicks', 'mailpn'); ?></li>
-          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Full SMTP configuration and customization', 'mailpn'); ?></li>
+          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Track email opens, clicks, bounces and unsubscribes', 'mailpn'); ?></li>
+          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Import contacts from ActiveCampaign, Mailchimp, MailPoet, Klaviyo and Brevo', 'mailpn'); ?></li>
+          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Organize subscribers with distribution lists', 'mailpn'); ?></li>
+          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Suppression list, A/B subject testing and dynamic segments', 'mailpn'); ?></li>
+          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Multichannel notifications via email, Telegram, WhatsApp and SMS', 'mailpn'); ?></li>
         </ul>
       </div>
       <div class="mailpn-tutorial-footer">
@@ -233,17 +241,20 @@ class MAILPN_Tutorial
         <h2><?php esc_html_e('You\'re All Set!', 'mailpn'); ?></h2>
       </div>
       <div class="mailpn-tutorial-content">
-        <p><?php esc_html_e('You now know the basics of Mailing Manager - PN. Start by creating your first email template or configuring your SMTP settings.', 'mailpn'); ?></p>
+        <p><?php esc_html_e('You now know the basics of MailPN. Create your first campaign from the MailPN > Campaigns menu, then check results under MailPN > Statistics.', 'mailpn'); ?></p>
         <ul class="mailpn-tutorial-features">
-          <li><i class="material-icons-outlined">mail</i> <?php esc_html_e('Create email templates under "Mail" menu', 'mailpn'); ?></li>
-          <li><i class="material-icons-outlined">dashboard</i> <?php esc_html_e('Monitor email activity in the Dashboard', 'mailpn'); ?></li>
-          <li><i class="material-icons-outlined">analytics</i> <?php esc_html_e('Track opens and clicks in email records', 'mailpn'); ?></li>
+          <li><i class="material-icons-outlined">mail</i> <a href="<?php echo esc_url(admin_url('post-new.php?post_type=mailpn_mail')); ?>"><?php esc_html_e('Create your first campaign (MailPN > Campaigns > Add new)', 'mailpn'); ?></a></li>
+          <li><i class="material-icons-outlined">dashboard</i> <?php esc_html_e('Monitor email activity under MailPN > Statistics', 'mailpn'); ?></li>
+          <li><i class="material-icons-outlined">analytics</i> <?php esc_html_e('Track opens and clicks under MailPN > Sendings', 'mailpn'); ?></li>
         </ul>
         <p class="mailpn-tutorial-tip">
           <i class="material-icons-outlined">help_outline</i>
           <span>
             <strong><?php esc_html_e('Need help?', 'mailpn'); ?></strong>
-            <?php esc_html_e('Check our documentation or use the tooltips throughout the interface for guidance.', 'mailpn'); ?>
+            <a href="https://padresenlanube.com/plugins/mailpn/" target="_blank" rel="noopener noreferrer"><?php esc_html_e('Read the documentation', 'mailpn'); ?></a>
+            <?php esc_html_e('or', 'mailpn'); ?>
+            <a href="https://wordpress.org/support/plugin/mailpn/" target="_blank" rel="noopener noreferrer"><?php esc_html_e('ask in the support forum', 'mailpn'); ?></a>.
+            <?php esc_html_e('You can replay this tutorial anytime with the "Replay tutorial" button at the bottom of this page.', 'mailpn'); ?>
           </span>
         </p>
       </div>

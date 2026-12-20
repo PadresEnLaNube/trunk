@@ -168,13 +168,27 @@ class MAILPN_Mailing {
       return 'skipped'; // Validation issue, not a sending error
     }
 
+    // Suppression list check (skip for system emails: password resets and
+    // verification codes must still be delivered to unsubscribed users)
+    if (!$is_system_email && !empty($user_email) && MAILPN_Suppression::is_suppressed($user_email)) {
+      return 'skipped';
+    }
+
+    // Phase 2 gate (1.0.130): pending double opt-in subscribers and
+    // explicit opt-outs receive no campaign/welcome mail, and the
+    // weekly/monthly frequency preference holds back campaigns.
+    if (!$is_system_email && class_exists('MAILPN_Phase2')
+      && !MAILPN_Phase2::can_send_to($mailpn_id, $mailpn_user_to)) {
+      return 'skipped';
+    }
+
     // Check if mail template is published - don't send drafts or other unpublished states
     if (!empty($mailpn_id)) {
       $mail_post_status = get_post_status($mailpn_id);
       if ($mail_post_status !== 'publish') {
         // Log for debugging if needed
         if (defined('WP_DEBUG') && WP_DEBUG) {
-          error_log(sprintf('MAILPN: Attempted to send email with template ID %d but status is "%s" (not published)', $mailpn_id, $mail_post_status));
+          error_log(sprintf('MAILPN: Attempted to send email with template ID %d but status is "%s" (not published)', $mailpn_id, $mail_post_status)); // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log -- Debug-only logging behind WP_DEBUG.
         }
         // Return 'skipped' string to indicate this is a validation issue, not a sending error
         return 'skipped';
@@ -196,7 +210,7 @@ class MAILPN_Mailing {
         $start_timestamp = strtotime($start_string);
         if ($start_timestamp && $mailpn_now < $start_timestamp) {
           if (defined('WP_DEBUG') && WP_DEBUG) {
-            error_log(sprintf('MAILPN: Email template ID %d skipped - before time window start (%s)', $mailpn_id, $start_string));
+            error_log(sprintf('MAILPN: Email template ID %d skipped - before time window start (%s)', $mailpn_id, $start_string)); // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log -- Debug-only logging behind WP_DEBUG.
           }
           return 'skipped';
         }
@@ -209,14 +223,26 @@ class MAILPN_Mailing {
         $end_timestamp = strtotime($end_string);
         if ($end_timestamp && $mailpn_now > $end_timestamp) {
           if (defined('WP_DEBUG') && WP_DEBUG) {
-            error_log(sprintf('MAILPN: Email template ID %d skipped - after time window end (%s)', $mailpn_id, $end_string));
+            error_log(sprintf('MAILPN: Email template ID %d skipped - after time window end (%s)', $mailpn_id, $end_string)); // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log -- Debug-only logging behind WP_DEBUG.
           }
           return 'skipped';
         }
       }
     }
 
+    // Explicit subject passed by the caller wins; otherwise the
+    // campaign's Email subject field, falling back to its title.
+    if (empty($mailpn_subject) && !empty($mailpn_id)) {
+      $mailpn_subject = trim((string) get_post_meta($mailpn_id, 'mailpn_subject', true));
+    }
     $mailpn_subject = !empty($mailpn_subject) ? $mailpn_subject : (!empty($mailpn_id) ? esc_html(get_the_title($mailpn_id)) : esc_html(__('Mail subject', 'mailpn')));
+
+    // A/B subject test (1.0.125): only when no explicit subject was
+    // passed, so test/system sends keep their subject.
+    $mailpn_ab_variant = '';
+    if (!empty($mailpn_id) && empty($atts['mailpn_subject']) && class_exists('MAILPN_Features')) {
+      $mailpn_subject = MAILPN_Features::subject_for($mailpn_id, $mailpn_user_to, $mailpn_subject, $mailpn_ab_variant);
+    }
 
     $mailpn_content = !empty($mailpn_id) ? get_post($mailpn_id)->post_content : $mailpn_content;
 
@@ -237,6 +263,12 @@ class MAILPN_Mailing {
     }
 
     $mailpn_content = do_shortcode($mailpn_content);
+
+    // Automatic UTM + attribution ref (1.0.125), before click tracking
+    // so parameters travel inside the signed destination URL.
+    if (!empty($mailpn_id) && class_exists('MAILPN_Features')) {
+      $mailpn_content = MAILPN_Features::decorate_content($mailpn_content, $mailpn_id);
+    }
     
     // Replace links with tracking links if click tracking is enabled
     if (!empty($mailpn_id) && !empty($mailpn_user_to) && get_option('mailpn_click_tracking') === 'on') {
@@ -282,30 +314,31 @@ class MAILPN_Mailing {
 
     $headers[] = 'Content-Type: text/html; charset=UTF-8';
 
-    // List-Unsubscribe header (required by Gmail/Outlook to avoid spam)
-    // Add for all emails to improve deliverability
-    if (!filter_var($mailpn_user_to, FILTER_VALIDATE_EMAIL) && class_exists('USERSPN')) {
-      // User ID with UsersPN - use specific unsubscribe URL with nonce
-      $unsubscribe_url = add_query_arg([
-        'mailpn_action' => 'subscription-unsubscribe',
-        'user' => $mailpn_user_to,
-      ], home_url());
-      $unsubscribe_url = wp_nonce_url($unsubscribe_url, 'subscription-unsubscribe', 'subscription-unsubscribe-nonce');
-      $headers[] = 'List-Unsubscribe: <' . esc_url($unsubscribe_url) . '>';
+    // List-Unsubscribe header (required by Gmail/Outlook to avoid spam).
+    // Signed token with no short expiry: the recipient can unsubscribe
+    // logged out, including one-click POST (RFC 8058), weeks later.
+    $mailpn_unsub_args = ['mailpn_action' => 'subscription-unsubscribe'];
+    if (!empty($mailpn_user_to) && !filter_var($mailpn_user_to, FILTER_VALIDATE_EMAIL)) {
+      $mailpn_unsub_args['user'] = $mailpn_user_to;
+      $mailpn_unsub_args['list'] = 0;
+      $mailpn_unsub_args['t'] = wp_hash('unsub|' . $mailpn_user_to . '|0');
+    } elseif (filter_var($mailpn_user_to, FILTER_VALIDATE_EMAIL)) {
+      // Email-only recipient: the token signs the address itself.
+      $mailpn_unsub_args['email'] = strtolower($mailpn_user_to);
+      $mailpn_unsub_args['t'] = wp_hash('unsub|' . strtolower($mailpn_user_to));
+    }
+
+    if (isset($mailpn_unsub_args['t'])) {
+      $unsubscribe_url = add_query_arg($mailpn_unsub_args, home_url('/'));
+      $headers[] = 'List-Unsubscribe: <' . esc_url_raw($unsubscribe_url) . '>';
       $headers[] = 'List-Unsubscribe-Post: List-Unsubscribe=One-Click';
     } else {
-      // Direct email or no UsersPN - add generic unsubscribe options
-      $admin_email = get_option('admin_email');
+      // No identifiable recipient (e.g. wrapped system email): mailto only.
       $from_email = get_option('mailpn_from_email');
       if (empty($from_email)) {
-        $from_email = $admin_email;
+        $from_email = get_option('admin_email');
       }
-
-      // Generic unsubscribe page URL
-      $unsubscribe_page = home_url('/unsubscribe/');
-
-      // Add both URL and mailto for better compatibility
-      $headers[] = 'List-Unsubscribe: <' . esc_url($unsubscribe_page) . '>, <mailto:' . esc_attr($from_email) . '?subject=Unsubscribe>';
+      $headers[] = 'List-Unsubscribe: <mailto:' . esc_attr($from_email) . '?subject=Unsubscribe>';
     }
 
     $mailpn_view_token = wp_generate_password(32, false);
@@ -374,13 +407,18 @@ class MAILPN_Mailing {
         'mailpn_rec_post_id' => $post_id,
         'mailpn_rec_headers' => implode("\n", $headers),
         'mailpn_rec_error' => '',
-        'mailpn_rec_server_ip' => $_SERVER['SERVER_ADDR'] ?? '',
+        'mailpn_rec_server_ip' => isset($_SERVER['SERVER_ADDR']) && is_string($_SERVER['SERVER_ADDR']) ? sanitize_text_field(wp_unslash($_SERVER['SERVER_ADDR'])) : '',
         'mailpn_rec_sent_datetime' => current_time('mysql'),
         'mailpn_rec_subject' => $mailpn_subject,
         'mailpn_rec_content_html' => $mailpn_message,
         'mailpn_rec_content_text' => wp_strip_all_tags($mailpn_message),
         'mailpn_rec_view_token' => $mailpn_view_token,
+        'mailpn_rec_ab_variant' => $mailpn_ab_variant,
       ], false);
+
+      if (class_exists('MAILPN_Phase2')) {
+        MAILPN_Phase2::record_campaign_sent($mailpn_id, $mailpn_user_to, $mailpn_type);
+      }
 
       return true;
     }else{
@@ -412,7 +450,7 @@ class MAILPN_Mailing {
         $error_details[] = 'Server Information:';
         $error_details[] = '- PHP Version: ' . PHP_VERSION;
         $error_details[] = '- WordPress Version: ' . get_bloginfo('version');
-        $error_details[] = '- Server Software: ' . ($_SERVER['SERVER_SOFTWARE'] ?? 'Unknown');
+        $error_details[] = '- Server Software: ' . (isset($_SERVER['SERVER_SOFTWARE']) && is_string($_SERVER['SERVER_SOFTWARE']) ? sanitize_text_field(wp_unslash($_SERVER['SERVER_SOFTWARE'])) : 'Unknown');
       } else {
         $error_message = 'PHPMailer object not available';
         $error_details[] = 'PHPMailer Error: ' . $error_message;
@@ -455,12 +493,13 @@ class MAILPN_Mailing {
         'mailpn_rec_post_id' => $post_id,
         'mailpn_rec_headers' => implode("\n", $headers),
         'mailpn_rec_error' => implode("\n", $error_details),
-        'mailpn_rec_server_ip' => $_SERVER['SERVER_ADDR'] ?? '',
+        'mailpn_rec_server_ip' => isset($_SERVER['SERVER_ADDR']) && is_string($_SERVER['SERVER_ADDR']) ? sanitize_text_field(wp_unslash($_SERVER['SERVER_ADDR'])) : '',
         'mailpn_rec_sent_datetime' => current_time('mysql'),
         'mailpn_rec_subject' => $mailpn_subject,
         'mailpn_rec_content_html' => $mailpn_message,
         'mailpn_rec_content_text' => wp_strip_all_tags($mailpn_message),
         'mailpn_rec_view_token' => $mailpn_view_token,
+        'mailpn_rec_ab_variant' => $mailpn_ab_variant,
       ], false);
 
       if (get_option('mailpn_errors_to_admin') == 'on') {
@@ -931,6 +970,14 @@ class MAILPN_Mailing {
                         </table>
                       <?php endif ?>
 
+                      <?php if (!empty($mailpn_user_to) && !filter_var($mailpn_user_to, FILTER_VALIDATE_EMAIL) && class_exists('MAILPN_Phase2')): ?>
+                        <p>
+                          <a href="<?php echo esc_url(MAILPN_Phase2::preferences_url($mailpn_user_to)); ?>">
+                            <small><?php esc_html_e('Manage email preferences', 'mailpn'); ?></small>
+                          </a>
+                        </p>
+                      <?php endif ?>
+
                       <?php if (!empty($mailpn_view_token)): ?>
                         <p>
                           <a href="<?php echo esc_url(home_url('wp-json/mailpn/v1/view/' . $mailpn_view_token)); ?>"
@@ -946,7 +993,7 @@ class MAILPN_Mailing {
                 </td>
                 <?php if (get_option('mailpn_open_tracking') == 'on'): ?>
                 <td>
-                  <img src="<?php echo esc_url(home_url('wp-json/mailpn/v1/track/' . $mailpn_user_to . '/' . $mailpn_id)); ?>" width="1" height="1" alt="" style="display:none;" />
+                  <img src="<?php echo esc_url(home_url('wp-json/mailpn/v1/track/' . $mailpn_user_to . '/' . $mailpn_id . '?t=' . wp_hash('open|' . $mailpn_user_to . '|' . $mailpn_id))); ?>" width="1" height="1" alt="" style="display:none;" />
                 </td>
                 <?php endif; ?>
               </tr>
@@ -964,6 +1011,9 @@ class MAILPN_Mailing {
    * Register the tracking pixel endpoint
    */
   public function register_tracking_endpoint() {
+    // Public by design: email clients have no WordPress session, so no
+    // nonce is possible. Both routes are authenticated by signed,
+    // unguessable tokens instead (open-pixel HMAC / view token).
     register_rest_route('mailpn/v1', '/track/(?P<user_id>\d+)/(?P<mail_id>\d+)', [
       'methods' => 'GET',
       'callback' => [$this, 'handle_tracking_pixel'],
@@ -981,9 +1031,25 @@ class MAILPN_Mailing {
    * Handle the tracking pixel request
    */
   public function handle_tracking_pixel($request) {
-    $user_id = $request->get_param('user_id');
-    $mail_id = $request->get_param('mail_id');
-    
+    $user_id = absint($request->get_param('user_id'));
+    $mail_id = absint($request->get_param('mail_id'));
+
+    // Signed pixel (1.0.121): a present-but-invalid token never marks an
+    // open. A missing token is only accepted during the 30-day
+    // compatibility window for emails sent before the update, and those
+    // opens are flagged separately on the record.
+    $mailpn_pixel_token = $request->get_param('t');
+    $mailpn_pixel_unsigned = false;
+    if (is_string($mailpn_pixel_token) && $mailpn_pixel_token !== '') {
+      $mailpn_pixel_valid = hash_equals(wp_hash('open|' . $user_id . '|' . $mail_id), $mailpn_pixel_token);
+    } else {
+      $mailpn_unsigned_until = intval(get_option('mailpn_open_tracking_unsigned_until', 0));
+      // Fail closed: no window configured (0) means unsigned pixels are
+      // not accepted; the window is set on first admin load after update.
+      $mailpn_pixel_valid = ($mailpn_unsigned_until > 0 && time() <= $mailpn_unsigned_until);
+      $mailpn_pixel_unsigned = $mailpn_pixel_valid;
+    }
+
     // Build meta query based on whether we have a specific mail_id
     $meta_query = [
       [
@@ -1011,12 +1077,18 @@ class MAILPN_Mailing {
     
     $query = new WP_Query($args);
     
-    if ($query->have_posts()) {
+    if ($mailpn_pixel_valid && $query->have_posts()) {
       $post = $query->posts[0];
-      
+
       // Update the email open status
       update_post_meta($post->ID, 'mailpn_rec_opened', true);
       update_post_meta($post->ID, 'mailpn_rec_opened_at', current_time('mysql'));
+      if (class_exists('MAILPN_Phase2')) {
+        MAILPN_Phase2::on_open($user_id, $mail_id, $post->ID);
+      }
+      if ($mailpn_pixel_unsigned) {
+        update_post_meta($post->ID, '_mailpn_opened_unsigned', '1');
+      }
     }
     
     // Return a 1x1 transparent pixel
@@ -1031,7 +1103,7 @@ class MAILPN_Mailing {
   }
 
   public function handle_view_in_browser($request) {
-    $token = $request->get_param('token');
+    $token = sanitize_text_field((string) $request->get_param('token'));
 
     if (empty($token) || !preg_match('/^[a-zA-Z0-9]{32}$/', $token)) {
       return new WP_Error('invalid_token', __('Invalid token.', 'mailpn'), ['status' => 400]);
@@ -1057,8 +1129,32 @@ class MAILPN_Mailing {
 
     $post = $query->posts[0];
 
+    // Constant-time comparison against the stored token.
+    $stored_token = get_post_meta($post->ID, 'mailpn_rec_view_token', true);
+    if (!is_string($stored_token) || !hash_equals($stored_token, $token)) {
+      return new WP_Error('not_found', __('Email not found.', 'mailpn'), ['status' => 404]);
+    }
+
+    // View links expire 90 days after sending.
+    $sent_datetime = get_post_meta($post->ID, 'mailpn_rec_sent_datetime', true);
+    if (!empty($sent_datetime)) {
+      $expired = strtotime($sent_datetime) + 90 * DAY_IN_SECONDS < current_time('timestamp');
+    } else {
+      $expired = get_post_time('U', true, $post) + 90 * DAY_IN_SECONDS < time();
+    }
+    if ($expired) {
+      return new WP_Error('expired', __('This email view link has expired.', 'mailpn'), ['status' => 410]);
+    }
+
     // Mark as opened
     update_post_meta($post->ID, 'mailpn_rec_opened', true);
+    if (class_exists('MAILPN_Phase2')) {
+      MAILPN_Phase2::on_open(
+        intval(get_post_meta($post->ID, 'mailpn_rec_to', true)),
+        intval(get_post_meta($post->ID, 'mailpn_rec_mail_id', true)),
+        $post->ID
+      );
+    }
     if (empty(get_post_meta($post->ID, 'mailpn_rec_opened_at', true))) {
       update_post_meta($post->ID, 'mailpn_rec_opened_at', current_time('mysql'));
     }
@@ -1996,8 +2092,8 @@ class MAILPN_Mailing {
     $status_icon = empty($queue_paused) ? 'send' : 'pause_circle';
     ?>
     <div id="mailpn-queue-status-float" class="mailpn-queue-float-button <?php echo esc_attr($status_class); ?>">
-      <button class="mailpn-queue-float-btn" id="mailpn-open-queue-status">
-        <i class="material-icons-outlined"><?php echo esc_html($status_icon); ?></i>
+      <button type="button" class="mailpn-queue-float-btn" id="mailpn-open-queue-status" aria-label="<?php echo esc_attr(sprintf(/* translators: %d: number of pending emails. */ __('Open email queue status, %d pending', 'mailpn'), (int) $total_pending)); ?>">
+        <i class="material-icons-outlined" aria-hidden="true"><?php echo esc_html($status_icon); ?></i>
         <span class="mailpn-queue-count"><?php echo esc_html($total_pending); ?></span>
       </button>
     </div>
@@ -2010,13 +2106,13 @@ class MAILPN_Mailing {
     $url = add_query_arg([
         'mailpn_action' => 'subscription-unsubscribe',
         'user' => $user_id,
+        'list' => 0,
+        't' => wp_hash('unsub|' . $user_id . '|0'),
       ],
-      esc_url(home_url())
+      home_url('/')
     );
-
-    $url_nonced = wp_nonce_url(html_entity_decode($url), 'subscription-unsubscribe', 'subscription-unsubscribe-nonce');
     ?>
-      <a href="<?php echo esc_attr($url_nonced); ?>"><small><?php esc_html_e('Unsubscribe', 'mailpn'); ?></small></a>
+      <a href="<?php echo esc_url($url); ?>"><small><?php esc_html_e('Unsubscribe', 'mailpn'); ?></small></a>
     <?php
     $mailpn_return_string = ob_get_contents(); 
     ob_end_clean(); 
@@ -2086,7 +2182,7 @@ class MAILPN_Mailing {
                   update_option('mailpn_queue', $mailpn_queue);
                   update_post_meta($mail_id, 'mailpn_status', 'expired');
                   if (defined('WP_DEBUG') && WP_DEBUG) {
-                    error_log(sprintf('MAILPN: Email template ID %d expired - time window ended (%s)', $mail_id, $end_string));
+                    error_log(sprintf('MAILPN: Email template ID %d expired - time window ended (%s)', $mail_id, $end_string)); // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log -- Debug-only logging behind WP_DEBUG.
                   }
                   continue;
                 }
@@ -2108,7 +2204,7 @@ class MAILPN_Mailing {
                 // Skipped due to validation (not published, empty content, etc.)
                 // Don't count as error, just remove from queue
                 if (defined('WP_DEBUG') && WP_DEBUG) {
-                  error_log(sprintf('MAILPN: Email skipped (validation issue) - Mail ID: %d, User ID: %d', $mail_id, $user_id));
+                  error_log(sprintf('MAILPN: Email skipped (validation issue) - Mail ID: %d, User ID: %d', $mail_id, $user_id)); // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log -- Debug-only logging behind WP_DEBUG.
                 }
                 // Don't increment error counter for validation issues
                 // The email will be removed from queue below (continues processing)
@@ -2323,9 +2419,31 @@ Site: %4$s', 'mailpn' ),
       $mail_post_status = get_post_status($mail_id);
       if ($mail_post_status !== 'publish') {
         if (defined('WP_DEBUG') && WP_DEBUG) {
-          error_log(sprintf('MAILPN: Attempted to queue email with template ID %d but status is "%s" (not published)', $mail_id, $mail_post_status));
+          error_log(sprintf('MAILPN: Attempted to queue email with template ID %d but status is "%s" (not published)', $mail_id, $mail_post_status)); // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log -- Debug-only logging behind WP_DEBUG.
         }
         return false;
+      }
+
+      // Phase 2 gate (1.0.130): pending double opt-in subscribers,
+      // explicit opt-outs and frequency preferences are not queued.
+      if (class_exists('MAILPN_Phase2') && !MAILPN_Phase2::can_send_to($mail_id, $user_id)) {
+        return false;
+      }
+
+      // Suppression list: do not queue suppressed addresses (system
+      // templates bypass, mirroring the send-time check)
+      $mailpn_queue_type = get_post_meta($mail_id, 'mailpn_type', true);
+      if (!in_array($mailpn_queue_type, ['email_password_reset', 'email_verify_code', 'email_welcome'], true)) {
+        $mailpn_queue_email = '';
+        if (filter_var($user_id, FILTER_VALIDATE_EMAIL)) {
+          $mailpn_queue_email = $user_id;
+        } elseif (is_numeric($user_id)) {
+          $mailpn_queue_user = get_userdata($user_id);
+          $mailpn_queue_email = $mailpn_queue_user ? $mailpn_queue_user->user_email : '';
+        }
+        if (!empty($mailpn_queue_email) && MAILPN_Suppression::is_suppressed($mailpn_queue_email)) {
+          return false;
+        }
       }
 
       // Check if user is blocked before adding to queue
@@ -2394,14 +2512,21 @@ Site: %4$s', 'mailpn' ),
     // Only get users for published mail templates
     if (get_post_status($mail_id) !== 'publish') {
       if (defined('WP_DEBUG') && WP_DEBUG) {
-        error_log(sprintf('MAILPN: Attempted to get users for template ID %d but status is "%s" (not published)', $mail_id, get_post_status($mail_id)));
+        error_log(sprintf('MAILPN: Attempted to get users for template ID %d but status is "%s" (not published)', $mail_id, get_post_status($mail_id))); // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log -- Debug-only logging behind WP_DEBUG.
       }
       return false;
     }
 
     $mail_distribution = get_post_meta($mail_id, 'mailpn_distribution', true);
 
-    if ($mail_distribution == 'private_role') {
+    if ($mail_distribution == 'segment') {
+      // Dynamic segment (1.0.130): membership is recalculated now,
+      // at send/queue time, never stored as a static list.
+      $segment_id = intval(get_post_meta($mail_id, 'mailpn_distribution_segment', true));
+      $user_ids = ($segment_id && class_exists('MAILPN_Phase2'))
+        ? MAILPN_Phase2::resolve_segment($segment_id) : [];
+      return self::mailpn_filter_blocked_users($user_ids, $mail_id);
+    }elseif ($mail_distribution == 'private_role') {
       $user_ids = [];
       $mailpn_distribution_role = get_post_meta($mail_id, 'mailpn_distribution_role', true);
 
@@ -2457,6 +2582,11 @@ Site: %4$s', 'mailpn' ),
     $filtered_ids = [];
 
     foreach ($user_ids as $user_id) {
+      // Phase 2 (1.0.130): pending double opt-in / explicit opt-out.
+      if (class_exists('MAILPN_Phase2') && !MAILPN_Phase2::can_send_to($mail_id, $user_id)) {
+        continue;
+      }
+
       // Check notification status
       if (class_exists('USERSPN') && get_user_meta($user_id, 'userspn_notifications', true) != 'on') {
         continue;
@@ -2504,6 +2634,10 @@ Site: %4$s', 'mailpn' ),
       case 'private_user':
         $user_list = get_post_meta($email_id, 'mailpn_distribution_user', true);
         return !empty($user_list) && is_array($user_list) && in_array($user_id, $user_list);
+      case 'segment':
+        $segment_id = intval(get_post_meta($email_id, 'mailpn_distribution_segment', true));
+        return $segment_id && class_exists('MAILPN_Phase2')
+          && MAILPN_Phase2::user_in_segment($segment_id, $user_id);
       default:
         return false;
     }
@@ -2850,7 +2984,7 @@ Site: %4$s', 'mailpn' ),
       'mailpn_rec_post_id' => 0,
       'mailpn_rec_headers' => 'Content-Type: text/html; charset=UTF-8',
       'mailpn_rec_error' => '',
-      'mailpn_rec_server_ip' => $_SERVER['SERVER_ADDR'] ?? '',
+      'mailpn_rec_server_ip' => isset($_SERVER['SERVER_ADDR']) && is_string($_SERVER['SERVER_ADDR']) ? sanitize_text_field(wp_unslash($_SERVER['SERVER_ADDR'])) : '',
       'mailpn_rec_sent_datetime' => current_time('mysql'),
       'mailpn_rec_subject' => $data['subject'],
       'mailpn_rec_content_html' => $data['message_html'],

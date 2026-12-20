@@ -70,7 +70,6 @@ class MAILPN
 		self::mailpn_load_shortcodes();
 		self::mailpn_load_cron();
 		self::mailpn_load_notifications();
-		self::mailpn_load_devtools();
 	}
 
 	/**
@@ -110,6 +109,13 @@ class MAILPN
 		 * The class responsible for orchestrating the actions and filters of the core plugin.
 		 */
 		require_once MAILPN_DIR . 'includes/class-mailpn-loader.php';
+
+		/**
+		 * Suppression list and secrets handling (1.0.121).
+		 */
+		require_once MAILPN_DIR . 'includes/class-mailpn-suppression.php';
+		require_once MAILPN_DIR . 'includes/class-mailpn-secrets.php';
+		MAILPN_Secrets::register();
 
 		/**
 		 * The class responsible for defining internationalization functionality of the plugin.
@@ -276,6 +282,11 @@ class MAILPN
 		 */
 		require_once MAILPN_DIR . 'includes/class-mailpn-import-brevo.php';
 
+		/**
+		 * The class responsible for the visual flow editor.
+		 */
+		require_once MAILPN_DIR . 'includes/class-mailpn-visual-flow.php';
+
 		$this->mailpn_loader = new MAILPN_Loader();
 	}
 
@@ -289,8 +300,8 @@ class MAILPN
 	 */
 	private function mailpn_load_i18n()
 	{
-		$plugin_i18n = new MAILPN_i18n();
-		$this->mailpn_loader->mailpn_add_action('init', $plugin_i18n, 'mailpn_load_plugin_textdomain', 20);
+		// Translations are loaded by WordPress for the "mailpn" text domain;
+		// no manual load_plugin_textdomain() call (Plugin Check).
 
 		// Initialize Polylang integration - use a single, consolidated approach
 		if (class_exists('Polylang')) {
@@ -398,6 +409,10 @@ class MAILPN
 	 */
 	private function mailpn_define_common_hooks()
 	{
+		// Create the suppression table / encrypt stored secrets after update.
+		add_action('admin_init', ['MAILPN_Suppression', 'maybe_create_table']);
+		add_action('admin_init', ['MAILPN_Secrets', 'maybe_migrate']);
+
 		$plugin_common = new MAILPN_Common(self::mailpn_get_plugin_name(), self::mailpn_get_version());
 		$this->mailpn_loader->mailpn_add_action('wp_enqueue_scripts', $plugin_common, 'mailpn_enqueue_styles');
 		$this->mailpn_loader->mailpn_add_action('wp_enqueue_scripts', $plugin_common, 'mailpn_enqueue_scripts');
@@ -443,21 +458,29 @@ class MAILPN
 			if (get_query_var('mailpn-track')) {
 				$mail_id = intval(get_query_var('mail_id'));
 				$user_id = intval(get_query_var('user_id'));
-				$url = urldecode(get_query_var('url'));
+				// Signed tracking link (HMAC verified below): recipients have
+				// no session in their mail client, so no nonce is possible.
+				$url = urldecode((string) get_query_var('url'));
 
 				if ($mail_id && $user_id && $url) {
 					// Verify HMAC token to prevent click fraud and open redirect
-					$token = sanitize_text_field(get_query_var('token'));
+					$token = sanitize_text_field((string) get_query_var('token'));
 					$expected_token = MAILPN_Click_Tracking::generate_tracking_token($mail_id, $user_id, $url);
 
 					if (empty($token) || !hash_equals($expected_token, $token)) {
 						wp_die(esc_html__('Invalid tracking link.', 'mailpn'), '', array('response' => 403));
 					}
 
-					// Validate URL to prevent open redirect
-					$safe_url = wp_validate_redirect($url, home_url('/'));
-					MAILPN_Click_Tracking::track_click($mail_id, $user_id, $safe_url);
-					wp_redirect($safe_url);
+					// The HMAC above already proves we generated this link, so
+					// external destinations are legitimate. Only the scheme is
+					// validated (wp_validate_redirect would send external
+					// campaign links to the homepage).
+					$scheme = wp_parse_url($url, PHP_URL_SCHEME);
+					if (!in_array($scheme, ['http', 'https'], true)) {
+						wp_die(esc_html__('Invalid tracking link.', 'mailpn'), '', array('response' => 403));
+					}
+					MAILPN_Click_Tracking::track_click($mail_id, $user_id, $url);
+					wp_redirect($url); // phpcs:ignore WordPress.Security.SafeRedirect.wp_redirect_wp_redirect -- Signed tracking link, external destination is intended.
 					exit;
 				}
 			}
@@ -504,10 +527,6 @@ class MAILPN
 		// Register newsletter activation hook only if method exists to avoid invalid callback fatals
 		if (method_exists($plugin_user, 'mailpn_newsletter_activation_hook')) {
 			$this->mailpn_loader->mailpn_add_action('updated_user_meta', $plugin_user, 'mailpn_newsletter_activation_hook', 10, 4);
-		} else {
-			if (function_exists('error_log')) {
-				// Debug logging removed
-			}
 		}
 	}
 
@@ -639,16 +658,6 @@ class MAILPN
 		}
 	}
 
-	/**
-	 * @since 1.0.111
-	 */
-	private function mailpn_load_devtools()
-	{
-		$f = MAILPN_DIR . 'devtools/loader.php';
-		if (defined('WP_DEBUG') && WP_DEBUG && file_exists($f)) {
-			require_once $f;
-		}
-	}
 
 	/**
 	 * Register settings.

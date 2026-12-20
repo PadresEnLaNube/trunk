@@ -1,0 +1,4529 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Filkers WooCommerce Marketing\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-07-31 14:12+0000\n"
+"PO-Revision-Date: 2026-12-19 19:01+0100\n"
+"Last-Translator: Padres en la Nube (machine-assisted, informal address)\n"
+"Language-Team: Asturianu\n"
+"Language: ast\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Domain: filkers\n"
+"X-Generator: PN i18n (machine-assisted from es_ES)\n"
+
+#: includes/class-mailpn-ajax.php:1331
+msgid "\""
+msgstr "\""
+
+#: includes/class-mailpn-post-type-rec.php:584
+msgid "%d click"
+msgid_plural "%d clicks"
+msgstr[0] "%d clic"
+msgstr[1] "%d clics"
+
+#: includes/class-mailpn-post-type-mail.php:658
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d día"
+msgstr[1] "%d díes"
+
+#: includes/class-mailpn-notifications-manager.php:496
+msgid "%d day ago"
+msgid_plural "%d days ago"
+msgstr[0] "Fai %d díes"
+msgstr[1] "Fai %d díes"
+
+#: includes/class-mailpn-mailing.php:1676
+#: includes/class-mailpn-post-type-mail.php:996
+#: includes/class-mailpn-post-type-mail.php:1159
+#: includes/class-mailpn-post-type-mail.php:1254
+msgid "%d days"
+msgstr "%d díes"
+
+#: includes/class-mailpn-post-type-mail.php:1111
+msgid "%d emails pending in queue"
+msgstr "%d correos electrónicos pindios na cola"
+
+#: includes/class-mailpn-mailing.php:1323
+#| msgid "Some errors occurred during sending."
+msgid "%d error occurred during sending."
+msgid_plural "%d errors occurred during sending."
+msgstr[0] "Producióse un erru %d mientres la unviada ."
+msgstr[1] "Produciéronse %d erros mientres la unviada ."
+
+#: includes/class-mailpn-post-type-mail.php:657
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d hora"
+msgstr[1] "%d hores"
+
+#: includes/class-mailpn-notifications-manager.php:493
+msgid "%d hour ago"
+msgid_plural "%d hours ago"
+msgstr[0] "Fai %d hores"
+msgstr[1] "Fai %d hores"
+
+#: includes/class-mailpn-mailing.php:1674
+#: includes/class-mailpn-post-type-mail.php:994
+#: includes/class-mailpn-post-type-mail.php:1157
+#: includes/class-mailpn-post-type-mail.php:1252
+msgid "%d hours"
+msgstr "%d hores"
+
+#: includes/class-mailpn-mailing.php:1672
+#: includes/class-mailpn-post-type-mail.php:992
+#: includes/class-mailpn-post-type-mail.php:1155
+#: includes/class-mailpn-post-type-mail.php:1250
+msgid "%d min"
+msgstr "%d min"
+
+#: includes/class-mailpn-notifications-manager.php:490
+msgid "%d minute ago"
+msgid_plural "%d minutes ago"
+msgstr[0] "Fai %d minutos"
+msgstr[1] "Fai %d minutos"
+
+#: includes/class-mailpn-post-type-mail.php:660
+msgid "%d month"
+msgid_plural "%d months"
+msgstr[0] "%d mes"
+msgstr[1] "%d meses"
+
+#: includes/class-mailpn-post-type-mail.php:767
+#: includes/class-mailpn-post-type-mail.php:812
+msgid "%d recipients"
+msgstr "%d destinatarios"
+
+#: includes/class-mailpn-post-type-mail.php:694
+msgid "%d sent"
+msgstr "%d unviáu"
+
+#: includes/class-mailpn-post-type-mail.php:639
+msgid "%d user"
+msgid_plural "%d users"
+msgstr[0] "%d usuariu"
+msgstr[1] "%d usuarios"
+
+#: includes/class-mailpn-ajax.php:687
+#, php-format
+msgid "%d user(s) have been assigned the %s role."
+msgstr "%d usuariu (s) asignáronse al rol %s."
+
+#: includes/class-mailpn-ajax.php:689
+#, php-format
+msgid "%d user(s) have been removed from the %s role."
+msgstr "Esaniciáronse %d usuarios del rol %s."
+
+#: includes/class-mailpn-post-type-mail.php:659
+msgid "%d week"
+msgid_plural "%d weeks"
+msgstr[0] "%d selmana"
+msgstr[1] "%d selmanes"
+
+#: includes/class-mailpn-mailing.php:1410
+#, php-format
+msgid "%s hour"
+msgid_plural "%s hours"
+msgstr[0] "%s hora"
+msgstr[1] "%s hores"
+
+#: includes/class-mailpn-mailing.php:1412
+#: includes/class-mailpn-mailing.php:1415
+#, php-format
+msgid "%s minute"
+msgid_plural "%s minutes"
+msgstr[0] "%s minutu"
+msgstr[1] "%s minutos"
+
+#. %s: Post type name
+#: includes/class-mailpn-settings.php:915
+#, php-format
+msgid "%s slug"
+msgstr "%s slug"
+
+#: includes/class-mailpn-ajax.php:2490
+msgid "(dynamic)"
+msgstr "(dinámica )"
+
+#: includes/class-mailpn-ajax.php:2440 includes/class-mailpn-ajax.php:2487
+msgid "(from mail template)"
+msgstr "(de la plantiya de corréu )"
+
+#: includes/class-mailpn-mailing.php:1700
+#: includes/class-mailpn-mailing.php:1750
+#: includes/class-mailpn-post-type-mail.php:1044
+#: includes/class-mailpn-post-type-mail.php:1199
+#: includes/class-mailpn-post-type-mail.php:1278
+#: includes/class-mailpn-post-type-mail.php:1326
+msgid "... and %d more"
+msgstr "... y %d más"
+
+#: includes/class-mailpn-dashboard.php:31
+msgid "1 year"
+msgstr "1 añu"
+
+#: includes/class-mailpn-dashboard.php:28
+msgid "24 h"
+msgstr "24 hores"
+
+#: includes/class-mailpn-dashboard.php:30
+msgid "30 days"
+msgstr "30 díes"
+
+#: includes/class-mailpn-dashboard.php:29
+msgid "7 days"
+msgstr "7 díes"
+
+#: includes/class-mailpn-mailing.php:2069
+#, php-format
+msgid "[%s] Email sending stopped due to consecutive errors"
+msgstr ""
+"[%s] La unviada de corréu electrónicu detúvose  por cuenta d'erros "
+"consecutivos."
+
+#: includes/class-mailpn-notifications-manager.php:466
+msgid "Abandoned Cart"
+msgstr "Carro abandonáu"
+
+#: includes/class-mailpn-data.php:87
+msgid "Abandoned cart email"
+msgstr "Corréu electrónicu de carrín abandonáu"
+
+#: includes/class-mailpn-common.php:217
+msgid "Accept and resend"
+msgstr "Aceptar y reenviar"
+
+#: includes/class-mailpn-data.php:79
+msgid "Account verification code"
+msgstr "Códigu de verificación de cuenta"
+
+#: includes/class-mailpn-ajax.php:2553 includes/class-mailpn-forms.php:645
+msgid "Action"
+msgstr "Acción"
+
+#: includes/class-mailpn-dashboard.php:397
+msgid "Actions"
+msgstr "Comportamientu"
+
+#: includes/class-mailpn-settings.php:1266
+#: includes/class-mailpn-settings.php:1307
+#| msgid "ACTIVE"
+msgid "Activate"
+msgstr "Activar"
+
+#: includes/class-mailpn-settings.php:1303
+msgid "Activating..."
+msgstr "Activando ..."
+
+#: includes/class-mailpn-common.php:225
+#: includes/class-mailpn-settings.php:1264
+#: includes/class-mailpn-settings.php:1306
+#: includes/class-mailpn-post-type-mail.php:748
+#: includes/class-mailpn-post-type-mail.php:797
+#: includes/class-mailpn-post-type-mail.php:830
+msgid "Active"
+msgstr "Activu"
+
+#: includes/class-mailpn-mailing.php:1612
+msgid "Active — triggered automatically by events."
+msgstr "Activu : actívase automáticamente por eventos."
+
+#: includes/class-mailpn-ajax.php:1276
+msgid ""
+"Add a TXT record to your DNS: \"v=spf1 mx a ~all\" or contact your hosting "
+"provider to configure SPF."
+msgstr ""
+"Añede un rexistru TXT a la to DNS: \"v=spf1 mx a ~all\" o ponte en contactu "
+"col to provisor d'agospiamientu pa configurar SPF."
+
+#: includes/class-mailpn-forms.php:346
+msgid "Add audio"
+msgstr "Amestar audiu"
+
+#: includes/class-mailpn-forms.php:346
+msgid "Add audios"
+msgstr "Amestar audios"
+
+#: includes/class-mailpn-settings.php:1024
+msgid "Add custom CSS rules for the plugin front-end elements."
+msgstr ""
+"Añede riegles CSS personalizaes pa los elementos de la interfaz del plugin."
+
+#: includes/class-mailpn-forms.php:437
+msgid "Add element"
+msgstr "Añedir elementu"
+
+#: includes/class-mailpn-forms.php:367
+msgid "Add file"
+msgstr "Amestar arquivu"
+
+#: includes/class-mailpn-forms.php:367
+msgid "Add files"
+msgstr "Amestar arquivos"
+
+#: includes/class-mailpn-forms.php:304
+msgid "Add image"
+msgstr "Añedir imaxe"
+
+#: includes/class-mailpn-forms.php:304
+msgid "Add images"
+msgstr "Añedir imaxes"
+
+#: includes/class-mailpn-tutorial.php:128
+msgid "Add legal information and company details"
+msgstr "Añede información llegal y detalles de la empresa ."
+
+#: includes/class-mailpn-taxonomies-mail.php:30
+#| msgid "Add New Recipe category"
+msgid "Add New Mail category"
+msgstr "Amestar nueva categoría de corréu"
+
+#: includes/class-mailpn-post-type-rec.php:175
+#: includes/class-mailpn-post-type-rec.php:176
+msgid "Add new Mail record"
+msgstr "Amestar nuevu rexistru de corréu"
+
+#: includes/class-mailpn-taxonomies-rec.php:30
+msgid "Add New Mail Record category"
+msgstr "Amestar nueva categoría de rexistru de corréu"
+
+#: includes/class-mailpn-post-type-mail.php:376
+#: includes/class-mailpn-post-type-mail.php:377
+msgid "Add new Mail template"
+msgstr "Amestar nueva plantiya de corréu"
+
+#: includes/class-mailpn-forms.php:325
+msgid "Add video"
+msgstr "Amestar vídeu"
+
+#: includes/class-mailpn-forms.php:325
+msgid "Add videos"
+msgstr "Amestar vídeos"
+
+#: includes/class-mailpn-common.php:286
+msgid "Advanced Header Analysis"
+msgstr "Analís avanzáu d'encabezaos"
+
+#: includes/class-mailpn-settings.php:826
+msgid "Advanced Header Analysis (Optional)"
+msgstr "Analís avanzáu d'encabezadures (opcional)"
+
+#: includes/class-mailpn-ajax.php:2170
+msgid "AJAX type not specified"
+msgstr "Tipu AJAX non especificáu"
+
+#: includes/class-mailpn-tutorial.php:158
+msgid ""
+"All design changes are reflected instantly in both desktop and mobile views."
+msgstr ""
+"Tou los cambeos de diseñu refléxense instantáneamente tanto na versión "
+"d'escritoriu como na versión móvil."
+
+#: includes/class-mailpn-notifications.php:34
+msgid "All done! You have been unsubscribed."
+msgstr "¡Llistu ! diósete de baxa ."
+
+#: includes/class-mailpn-taxonomies-mail.php:25
+#| msgid "All Recipe categories"
+msgid "All Mail categories"
+msgstr "Toles categoríes de corréu"
+
+#: includes/class-mailpn-taxonomies-rec.php:25
+msgid "All Mail Record categories"
+msgstr "Toles categoríes de rexistros de corréu"
+
+#: includes/class-mailpn-post-type-rec.php:173
+msgid "All Mail records"
+msgstr "Tolos rexistros de corréu"
+
+#: includes/class-mailpn-post-type-mail.php:374
+msgid "All Mail templates"
+msgstr "Tou les plantiyes de corréu"
+
+#: includes/class-mailpn-post-type-rec.php:682
+msgid "All mail templates"
+msgstr "Tou les plantiyes de corréu"
+
+#: includes/class-mailpn-post-type-rec.php:654
+msgid "All mail types"
+msgstr "Tou los tipos de corréu"
+
+#: includes/class-mailpn-mailing.php:861
+msgid "All rights reserved"
+msgstr "Reservaos tolos derechos"
+
+#: includes/class-mailpn-dashboard.php:32
+#: includes/class-mailpn-dashboard.php:42
+msgid "All time"
+msgstr "Tou el tiempu"
+
+#: includes/class-mailpn-post-type-rec.php:735
+#: includes/class-mailpn-post-type-mail.php:642
+#: includes/class-mailpn-post-type-mail.php:644
+msgid "All users"
+msgstr "Tou los usuarios"
+
+#: includes/class-mailpn-dashboard.php:63
+msgid "All-time trend"
+msgstr "Enclín históricu"
+
+#: includes/class-mailpn-settings.php:554
+msgid ""
+"Allow specific email addresses to receive emails even if their domain is "
+"excluded."
+msgstr ""
+"Dexar que determinaes direcciones de corréu electrónicu reciban correos "
+"electrónicos anque el to dominiu tea escluyíu ."
+
+#: includes/class-mailpn-mailing.php:1585
+msgid ""
+"Also there are new contents to be published in the future and sent by email."
+msgstr ""
+"Tamién hai nuevos conteníos que se van publicar nel futuru y van unviase per"
+" corréu electrónicu ."
+
+#: includes/class-mailpn-settings.php:983
+msgid "Alternative background color"
+msgstr "Color de fondu alternativu"
+
+#: includes/class-mailpn-settings.php:993
+msgid "Alternative border color"
+msgstr "Color de cantu alternativu"
+
+#: includes/class-mailpn-settings.php:973
+msgid "Alternative color"
+msgstr "Color alternativu"
+
+#: includes/class-mailpn-common.php:195
+msgid "An error has occurred. Please try again in a few minutes."
+msgstr "Producióse un erru . Inténtalo de nuevu n'unos minutos."
+
+#: includes/class-mailpn-ajax.php:80
+#| msgid "An error occurred while checking the BaseCPT."
+msgid "An error occurred while checking the Mail."
+msgstr "Producióse un erru al verificar el corréu ."
+
+#: includes/class-mailpn-ajax.php:202
+msgid "An error occurred while getting the errors list."
+msgstr "Producióse un erru al llograr la llista d'erros."
+
+#: includes/class-mailpn-ajax.php:214
+msgid "An error occurred while resending the errors."
+msgstr "Producióse un erru al reenviar los erros."
+
+#: includes/class-mailpn-ajax.php:226
+msgid "An error occurred while resending the mail."
+msgstr "Producióse un erru al reenviar el corréu ."
+
+#: includes/class-mailpn-common.php:288 includes/class-mailpn-forms.php:549
+msgid "Analyze Headers"
+msgstr "Analizar encabezaos"
+
+#: includes/class-mailpn-settings.php:804
+msgid ""
+"Analyze your email configuration to ensure maximum deliverability and avoid "
+"spam filters. This tool checks DNS records (SPF, DKIM, DMARC), blacklists, "
+"and email content."
+msgstr ""
+"Analiza la configuración del to corréu electrónicu pa garantizar la máxima "
+"entregabilidad y evitar los filtros de spam. Esta ferramienta verifica los "
+"rexistros DNS (SPF, DKIM, DMARC), les llistes negres y el conteníu del "
+"corréu electrónicu ."
+
+#: includes/class-mailpn-common.php:272 includes/class-mailpn-forms.php:513
+msgid "Analyzing email configuration..."
+msgstr "Analizando la configuración del corréu electrónicu ..."
+
+#: includes/class-mailpn-ajax.php:335
+msgid "and spacing to match your brand."
+msgstr "y un espaciado que s'afaiga a la to marca ."
+
+#: includes/class-mailpn-mailing.php:1582
+msgid "Any content you publish in the post type selected will be sent."
+msgstr ""
+"Cualquier conteníu que publiques nel tipu de publicación escoyíu va ser "
+"unviáu ."
+
+#: includes/class-mailpn-common.php:301
+msgid "Are you sure you want to clear the error log?"
+msgstr "¿Seguru que quies borrar el rexistru d'erros?"
+
+#: includes/class-mailpn-settings.php:1308
+msgid ""
+"Are you sure you want to hide the banner image? You can re-enable it in "
+"System settings."
+msgstr ""
+"¿Seguru que quies despintar la imaxe del banner? Puedes volver activala na "
+"configuración del sistema ."
+
+#: includes/class-mailpn-common.php:243
+msgid "Are you sure you want to remove this email from the queue?"
+msgstr "¿Seguru que quies esaniciar esti corréu electrónicu de la cola ?"
+
+#: includes/class-mailpn-common.php:238
+msgid ""
+"Are you sure you want to resume the queue? Make sure you have fixed the "
+"issue that caused the errors."
+msgstr ""
+"¿Seguru que quies volver a entamar la cola ? Asegúrate de solucionar el "
+"problema que causó los erros."
+
+#: includes/class-mailpn-forms.php:479
+#, php-format
+msgid "Assign %s Role"
+msgstr "Asignar rol a %s"
+
+#: includes/class-mailpn-forms.php:239
+msgid "Atleast 8 Character"
+msgstr "Siquier 8 calteres"
+
+#: includes/class-mailpn-settings.php:635
+msgid "Auto-delete old mail records"
+msgstr "Esaniciar automáticamente los rexistros de corréu antiguos."
+
+#: includes/class-mailpn-settings.php:811
+msgid ""
+"Automatically checks your email configuration including DNS records (SPF, "
+"DKIM, DMARC, MX), SMTP settings, and sender configuration. Provides a "
+"deliverability score (0-100) and specific recommendations for improving "
+"email delivery and avoiding spam filters."
+msgstr ""
+"Comprueba automáticamente la configuración del to corréu electrónicu , "
+"incluyendo los rexistros DNS (SPF, DKIM, DMARC, MX), la configuración SMTP y"
+" la configuración del remitente . Apurre una puntuación de entregabilidad "
+"(0-100) y encamientos específicos p'ameyorar la entrega de correos y evitar "
+"los filtros de spam."
+
+#: includes/class-mailpn-settings.php:636
+msgid ""
+"Automatically delete mail records older than the specified number of days to"
+" save database space."
+msgstr ""
+"Esaniciar automáticamente los rexistros de corréu electrónicu con una "
+"antigüedá cimera al númberu de díes especificáu p'aforrar espaciu na base de"
+" datos."
+
+#: includes/class-mailpn-settings.php:497
+msgid ""
+"Automatically wrap all WooCommerce emails (order confirmations, shipping "
+"notifications, etc.) with the MailPN email template. Requires WooCommerce "
+"plugin to be active. Adds header/footer, applies custom styling, and logs "
+"all sends."
+msgstr ""
+"Envolubra automáticamente tolos correos electrónicos de WooCommerce "
+"(confirmaciones de pidíu , notificaciones d'unviada, etc.) cola plantiya de "
+"corréu electrónicu de MailPN. Rique qu'el plugin de WooCommerce tea activu ."
+" Amiesta encabezáu y pie de páxina , aplica estilos personalizaos y rexistra"
+" toos les unviaes."
+
+#: includes/class-mailpn-settings.php:487
+msgid ""
+"Automatically wrap all WordPress core emails (password change, email change,"
+" admin notifications, etc.) with the MailPN email template. Adds "
+"header/footer, makes links clickable, removes [Site Name] from subjects, and"
+" logs all sends."
+msgstr ""
+"Envolubra automáticamente tolos correos electrónicos principales de "
+"WordPress (cambéu de contraseña , cambéu de corréu electrónicu , "
+"notificaciones d'alministrador, etc.) cola plantiya de corréu MailPN. Añede "
+"encabezáu/pie de páxina , dexa faer clic nos enllaces, esanicia [Nombre del "
+"sitio] de los asuntos y rexistra toos les unviaes."
+
+#: includes/class-mailpn-tutorial.php:235
+#: includes/class-mailpn-tutorial.php:275
+msgid "Back"
+msgstr "Tras"
+
+#: includes/class-mailpn-settings.php:303
+msgid "Background color for buttons in emails. Default: #2271b1"
+msgstr ""
+"Color de fondu pa los botones nos correos electrónicos. Predeterminado: "
+"2271b1"
+
+#: includes/class-mailpn-settings.php:353
+msgid "Background color for email footer section. Default: #ffffff (white)"
+msgstr ""
+"Color de fondu pal pie de páxina del corréu electrónicu . Predeterminado: "
+"ffffff (blancu )"
+
+#: includes/class-mailpn-settings.php:343
+msgid "Background color for email header section. Default: #ffffff (white)"
+msgstr ""
+"Color de fondu pa la sección de la encabezadura del corréu electrónicu . "
+"Predeterminado: ffffff (blancu )"
+
+#: includes/class-mailpn-settings.php:273
+msgid "Background color for the email content. Default: #ffffff (white)"
+msgstr ""
+"Color de fondu pal conteníu del corréu electrónicu . Predeterminado: ffffff "
+"(blancu )"
+
+#: includes/class-mailpn-settings.php:191
+msgid "Base font size for desktop email viewing. Default: 14px"
+msgstr ""
+"Tamañu de fonte base pa la visualización de corréu electrónicu n'escritoriu."
+" Predeterminado: 14 píxeles."
+
+#: includes/class-mailpn-settings.php:204
+msgid ""
+"Base font size for mobile email viewing (screens under 600px). Default: 14px"
+msgstr ""
+"Tamañu de fonte base pa visualización de corréu electrónicu en dispositivos "
+"móviles (pantalles de menos de 600 px). Predeterminado: 14 px."
+
+#: includes/class-mailpn-settings.php:2130
+msgid "Based on current rate limit:"
+msgstr "Basáu na llende de frecuencia actual:"
+
+#: includes/class-mailpn-common.php:255
+msgid "Batch"
+msgstr "Llote"
+
+#: includes/class-mailpn-common.php:275
+msgid "Blacklist Check"
+msgstr "Verificación de llista negra"
+
+#: includes/class-mailpn-settings.php:323
+msgid ""
+"Border radius for buttons. 0 = square, higher values = more rounded. "
+"Default: 4px"
+msgstr ""
+"Radio del cantu pa los botones. 0 = cuadráu , valores más altos = más "
+"arrondáu . Valor predeterminado: 4px"
+
+#: includes/class-mailpn-settings.php:302
+msgid "Button Background Color"
+msgstr "Color de fondu del botón"
+
+#: includes/class-mailpn-settings.php:322
+msgid "Button Border Radius (px)"
+msgstr "Radio del cantu del botón (px)"
+
+#: includes/class-mailpn-ajax.php:348
+msgid "Button Example"
+msgstr "Ejemplo de botón"
+
+#: includes/class-mailpn-settings.php:312
+msgid "Button Text Color"
+msgstr "Color del testu del botón"
+
+#: includes/class-mailpn-common.php:218
+msgid "Cancel"
+msgstr "Atayar"
+
+#: includes/class-mailpn-ajax.php:337
+msgid "Changes will be reflected in"
+msgstr "Los cambeos van reflexar en"
+
+#: includes/class-mailpn-common.php:271 includes/class-mailpn-forms.php:498
+msgid "Check Deliverability"
+msgstr "Comprobar la capacidá d'entrega"
+
+#: includes/class-mailpn-tutorial.php:227
+msgid ""
+"Check our documentation or use the tooltips throughout the interface for "
+"guidance."
+msgstr ""
+"Consulta la nuesa documentación o utiliza les suxerencies emerxentes "
+"disponibles en tola interfaz pa llograr ayuda ."
+
+#: includes/class-mailpn-common.php:297
+msgid "Clear Log"
+msgstr "Borrar rexistru"
+
+#: includes/class-mailpn-common.php:302
+msgid "Clearing..."
+msgstr "Llimpiando..."
+
+#: includes/class-mailpn-forms.php:572
+msgid "Click \"Open Mail-Tester\" to get a unique test email address"
+msgstr ""
+"Fai clic en \"Abrir Mail-Probador\" pa llograr una dirección de corréu "
+"electrónicu de prueba única ."
+
+#: includes/class-mailpn-mailing.php:1329
+msgid ""
+"Click \"Resend errors\" button below to retry sending to all failed "
+"recipients."
+msgstr ""
+"Fai clic nel botón \"Reenviar erros\" qu'apaez de siguío pa intentar unviar "
+"el corréu a tolos destinatarios que fallaron."
+
+#: includes/class-mailpn-dashboard.php:672
+#: includes/admin/class-mailpn-admin.php:125
+#, php-format
+msgid "Click rate (%s)"
+msgstr "Tasa de clics (%s)"
+
+#: includes/class-mailpn-post-type-rec.php:593
+msgid "Click Statistics"
+msgstr "Estadístiques de clics"
+
+#: includes/class-mailpn-dashboard.php:224
+msgid "Click tracking table not available."
+msgstr "Tabla de siguimientu de clics non disponible ."
+
+#: includes/class-mailpn-dashboard.php:498
+msgid "Clicked URL"
+msgstr "URL na que se fixo clic"
+
+#: includes/class-mailpn-post-type-rec.php:618
+#: includes/class-mailpn-dashboard.php:704
+#: includes/admin/class-mailpn-admin.php:142
+#: includes/admin/class-mailpn-admin.php:221
+msgid "Clicks"
+msgstr "Clics"
+
+#: includes/class-mailpn-dashboard.php:573
+#: includes/class-mailpn-dashboard.php:610
+#: includes/class-mailpn-dashboard.php:656
+#: includes/admin/class-mailpn-admin.php:123
+#, php-format
+msgid "Clicks (%s)"
+msgstr "Clics (%s)"
+
+#: includes/admin/class-mailpn-admin.php:218
+msgid "Clicks by URL"
+msgstr "Clics por URL"
+
+#: includes/admin/class-mailpn-admin.php:219
+msgid "Clicks Details"
+msgstr "Detalles de clics"
+
+#: includes/class-mailpn-common.php:237
+msgid "Close"
+msgstr "Cerrar"
+
+#: includes/class-mailpn-settings.php:293
+msgid "Color for links in emails. Default: #2271b1"
+msgstr ""
+"Color pa los enllaces nos correos electrónicos. Predeterminado: 2271b1"
+
+#: includes/class-mailpn-ajax.php:342
+msgid "Color schemes"
+msgstr "combinaciones de colores"
+
+#: includes/class-mailpn-settings.php:265
+msgid "Colors"
+msgstr "Bandera"
+
+#: includes/class-mailpn-tutorial.php:118
+msgid "Configure Email Contents"
+msgstr "Configurar el conteníu del corréu electrónicu"
+
+#: includes/class-mailpn-ajax.php:1545
+msgid "Configure Return-Path header for better bounce handling."
+msgstr "Configura la encabezadura Return-Path pa un meyor manexu de rebotes."
+
+#: includes/class-mailpn-tutorial.php:126
+msgid "Configure sender name and email address"
+msgstr "Configurar el nome del remitente y la dirección de corréu electrónicu"
+
+#: includes/class-mailpn-tutorial.php:186
+msgid "Configure SMTP host, port, and security"
+msgstr "Configurar el host, el puertu y la seguridá SMTP."
+
+#: includes/class-mailpn-ajax.php:1367
+msgid ""
+"Configure SMTP in Settings → SMTP Configuration. Use services like Gmail, "
+"SendGrid, or Mailgun for better deliverability."
+msgstr ""
+"Configura SMTP en Ajuste → Configuración de SMTP. Utiliza servicios como "
+"Gmail, SendGrid o Mailgun pa una meyor apurre de correos."
+
+#: includes/class-mailpn-tutorial.php:184
+msgid ""
+"Configure SMTP settings to ensure reliable email delivery. Connect to Gmail,"
+" Outlook, or any custom SMTP server."
+msgstr ""
+"Configura los axustes SMTP pa garantizar una entrega de corréu electrónicu "
+"fiable . Conéctese a Gmail, Outlook o cualquier servidor SMTP personalizáu ."
+
+#: includes/class-mailpn-settings.php:935
+msgid "Configure the design of the plugin."
+msgstr "Configura el diseñu del plugin."
+
+#: includes/class-mailpn-settings.php:904
+msgid ""
+"Configure the URL slugs for the custom post types registered by this plugin."
+msgstr ""
+"Configura les URL amigables pa los tipos de publicaciones personalizaes "
+"rexistraes por esti plugin."
+
+#: includes/class-mailpn-settings.php:672
+msgid ""
+"Configure your SMTP server settings for sending emails. To set up SMTP: 1) "
+"Enable SMTP by checking the \"Enable SMTP\" checkbox, 2) Enter your SMTP "
+"Host (e.g., smtp.gmail.com for Gmail, smtp.mail.yahoo.com for Yahoo), 3) Set"
+" the SMTP Port (commonly 587 for TLS or 465 for SSL), 4) Select the Security"
+" type (TLS, SSL, or None), 5) If your server requires authentication, enable"
+" \"SMTP Authentication\" and enter your Username and Password (for Gmail, "
+"you must use an App Password, not your regular password), 6) Optionally set "
+"the From Email and From Name that will appear as the sender. After "
+"configuration, test your settings by sending a test email."
+msgstr ""
+"Configura los axustes del to servidor SMTP pa unviar correos electrónicos. "
+"Pa configurar SMTP: 1) Habilita SMTP marcando el caxellu \"Habilitar SMTP\"."
+" 2) Introduz el to host SMTP (p. ex., smtp.gmail.com pa Gmail, "
+"smtp.mail.yahoo.com pa Yahoo). 3) Configura el puertu SMTP (de normal 587 pa"
+" TLS o 465 pa SSL). 4) Escueye el tipu de seguridá (TLS, SSL o Nenguna ). 5)"
+" Si el to servidor rique autenticación, habilita \"Autenticación SMTP\" ya "
+"ingrese el to nome d'usuariu y contraseña (pa Gmail, tienes d'usar una "
+"contraseña d'aplicación, non la to contraseña habitual). 6) Opcionalmente, "
+"configure el corréu electrónicu y el nome del remitente que van apaecer como"
+" remitente . Dempués de la configuración, pruebe la configuración unviando "
+"un corréu electrónicu de prueba ."
+
+#: includes/class-mailpn-common.php:282
+msgid "Configured"
+msgstr "Configuráu"
+
+#: includes/class-mailpn-ajax.php:1377
+#, php-format
+msgid "Configured: %s"
+msgstr "Configuráu : %s"
+
+#: includes/class-mailpn-common.php:228
+msgid "Consecutive errors"
+msgstr "Erros consecutivos"
+
+#: includes/class-mailpn-settings.php:625
+msgid "Consecutive errors limit"
+msgstr "Llende d'erros consecutivos"
+
+#: includes/class-mailpn-ajax.php:1424
+msgid ""
+"Consider adding a text/plain version alongside HTML for better compatibility"
+" and deliverability. Many spam filters prefer multipart emails."
+msgstr ""
+"Considere amestar una versión de testu planu xuntu cola versión HTML pa una "
+"meyor compatibilidá y entrega . Munchos filtros de spam prefieren los "
+"correos electrónicos multipart."
+
+#: includes/class-mailpn-ajax.php:1404
+msgid ""
+"Consider disabling \"Enable open tracking\" in Settings → Email mechanics to"
+" improve deliverability. Spam filters penalize JavaScript in emails."
+msgstr ""
+"Considera desactivar la opción \"Habilitar siguimientu d'apertura\" en "
+"Configuración → Mecánica del corréu electrónicu p'ameyorar la "
+"entregabilidad. Los filtros de spam penalicen l'usu de JavaScript nos "
+"correos electrónicos."
+
+#: includes/class-mailpn-ajax.php:1309
+msgid ""
+"Contact your email provider or hosting to enable DKIM signing. They will "
+"provide DNS records to add to your domain."
+msgstr ""
+"Contacta col to provisor de corréu electrónicu o de alojamiento web "
+"p'habilitar la firma DKIM. van apurrite los rexistros DNS que tienes "
+"d'añedir al to dominiu ."
+
+#: includes/class-mailpn-ajax.php:1344
+msgid "Contact your hosting provider to configure MX records for your domain."
+msgstr ""
+"Contacta col to provisor de alojamiento web pa configurar los rexistros MX "
+"del to dominiu ."
+
+#: includes/class-mailpn-ajax.php:2549 includes/class-mailpn-forms.php:641
+msgid "Content"
+msgstr "Conteníu"
+
+#: includes/class-mailpn-ajax.php:2501
+msgid "Content from mail template"
+msgstr "Conteníu de la plantiya de corréu"
+
+#: includes/class-mailpn-ajax.php:2496
+msgid "Content from mail template (queued)"
+msgstr "Conteníu de la plantiya de corréu (en cola )"
+
+#: includes/class-mailpn-tutorial.php:188
+msgid "Control sending rates and daily limits"
+msgstr "Controla les tases d'unviada y les llendes diaries."
+
+#: includes/class-mailpn-settings.php:1195
+msgid "Cookie consent and GDPR compliance."
+msgstr "Consentimientu de cookies y cumplimientu del RGPD."
+
+#: includes/class-mailpn-forms.php:573
+msgid "Copy the email address (e.g., test-xxxxx@srv1.mail-tester.com)"
+msgstr ""
+"Copia la dirección de corréu electrónicu (por casu, test-@xxxxx\\@srv1.mail-"
+"tester.com)"
+
+#: includes/class-mailpn-ajax.php:1473
+msgid ""
+"Could not detect SPF validation in headers. This might indicate the headers "
+"are incomplete."
+msgstr ""
+"Non pudo detectase la validación SPF nes encabezadures. Esto podría indicar "
+"que les encabezadures tán incompletos."
+
+#: includes/class-mailpn-settings.php:903
+msgid "CPT Slugs"
+msgstr "CPT Slugs"
+
+#: includes/class-mailpn-tutorial.php:94
+msgid "Create and manage unlimited email templates"
+msgstr "Crea y xestiona plantiyes de corréu electrónicu ilimitaes."
+
+#: includes/class-mailpn-tutorial.php:219
+msgid "Create email templates under \"Mail\" menu"
+msgstr "Crea plantiyes de corréu electrónicu nel menú \"Corréu\"."
+
+#: includes/class-mailpn-mailing.php:2536
+msgid "Create new password"
+msgstr "Crear nueva contraseña"
+
+#: includes/class-mailpn-dashboard.php:787
+msgid "Created Date"
+msgstr "Fecha de creación"
+
+#: includes/class-mailpn-settings.php:1174
+msgid "CRM with AI-powered WhatsApp and Instagram chat."
+msgstr "CRM con chat de WhatsApp y Instagram impulsáu por IA."
+
+#: includes/class-mailpn-settings.php:1023
+msgid "Custom CSS"
+msgstr "CSS personalizáu"
+
+#: includes/class-mailpn-notifications-manager.php:467
+msgid "Custom Email"
+msgstr "Corréu electrónicu personalizáu"
+
+#: includes/class-mailpn-settings.php:459
+#: includes/class-mailpn-settings.php:460
+msgid "Custom Password reset email"
+msgstr "Correo electrónicu de restablecimiento de contraseña personalizáu"
+
+#: includes/class-mailpn-settings.php:74 includes/class-mailpn-settings.php:75
+msgid "Custom reasons to receive email block"
+msgstr "Motivos personalizaos pa recibir el bloquéu de corréu electrónicu"
+
+#: includes/class-mailpn-tutorial.php:147
+msgid "Customize Email Design"
+msgstr "Personaliza el diseñu del corréu electrónicu"
+
+#: includes/class-mailpn-settings.php:84
+msgid ""
+"Customize the appearance of your emails including fonts, colors, and "
+"formats."
+msgstr ""
+"Personaliza l'apariencia de los tos correos electrónicos, incluyendo fontes,"
+" colores y formatos."
+
+#: includes/class-mailpn-mailing.php:1305
+#: includes/class-mailpn-mailing.php:1427
+#: includes/class-mailpn-mailing.php:1523
+msgid "Daily"
+msgstr "A diariu"
+
+#: includes/class-mailpn-dashboard.php:395
+#: includes/class-mailpn-dashboard.php:499
+#: includes/class-mailpn-dashboard.php:755
+#: includes/class-mailpn-post-type-mail.php:1025
+msgid "Date"
+msgstr "Fecha"
+
+#: includes/class-mailpn-post-type-rec.php:102
+msgid "Date and Time Sent"
+msgstr "Fecha y hora d'unviada"
+
+#: includes/class-mailpn-post-type-rec.php:103
+msgid "Date and time when email was sent"
+msgstr "Fecha y hora en que s'unvió el corréu electrónicu"
+
+#: includes/class-mailpn-post-type-rec.php:443
+msgid "Date sent"
+msgstr "Fecha d'unviada"
+
+#: includes/class-mailpn-ajax.php:1635
+msgid "Date:"
+msgstr "Fecha :"
+
+#: includes/class-mailpn-post-type-mail.php:111
+#: includes/class-mailpn-post-type-mail.php:204
+#: includes/class-mailpn-post-type-mail.php:234
+msgid "Days"
+msgstr "Díes"
+
+#: includes/class-mailpn-settings.php:645
+msgid "Days to keep mail records"
+msgstr "Díes pa caltener los rexistros de correo"
+
+#: includes/class-mailpn-settings.php:283
+msgid "Default text color for email content. Default: #333333"
+msgstr ""
+"Color de testu predeterminado pal conteníu del corréu electrónicu . "
+"Predeterminado: 333333"
+
+#: includes/class-mailpn-settings.php:95
+msgid ""
+"Default values are already optimized for good readability on both desktop "
+"and mobile devices."
+msgstr ""
+"Los valores predeterminados yá tán optimizaos pa una bona legibilidad tanto "
+"n'ordenadores d'escritoriu como en dispositivos móviles."
+
+#: includes/class-mailpn-post-type-mail.php:118
+#: includes/class-mailpn-post-type-mail.php:208
+#: includes/class-mailpn-post-type-mail.php:238
+msgid "Delay unit"
+msgstr "Unidá de retardo"
+
+#: includes/class-mailpn-post-type-mail.php:100
+#: includes/class-mailpn-post-type-mail.php:192
+#: includes/class-mailpn-post-type-mail.php:222
+msgid "Delay value"
+msgstr "Valor de retardo"
+
+#: includes/class-mailpn-dashboard.php:118
+msgid "Deleted user"
+msgstr "Usuariu esaniciáu"
+
+#: includes/class-mailpn-post-type-rec.php:509
+msgid "Deleted user."
+msgstr "Usuariu esaniciáu ."
+
+#: includes/class-mailpn-settings.php:810
+msgid "Deliverability Analysis"
+msgstr "Analís de entregabilidad"
+
+#: includes/class-mailpn-common.php:273
+msgid "Deliverability Score"
+msgstr "Puntuación de entregabilidad"
+
+#: includes/class-mailpn-ajax.php:1625
+#, php-format
+msgid "Deliverability Test from %s"
+msgstr "Prueba de entregabilidad de %s"
+
+#: includes/class-mailpn-settings.php:934
+msgid "Design"
+msgstr "Diseño"
+
+#: includes/class-mailpn-settings.php:106
+msgid "Desktop"
+msgstr "D'oficina"
+
+#: includes/class-mailpn-settings.php:190
+msgid "Desktop Font Size (px)"
+msgstr "Tamañu de fonte d'escritoriu (px)"
+
+#: includes/class-mailpn-ajax.php:1308
+msgid "DKIM record found"
+msgstr "Atopóse un rexistru DKIM."
+
+#: includes/class-mailpn-ajax.php:1308
+msgid "DKIM record not found. DKIM helps prevent email spoofing."
+msgstr ""
+"Nun s'atopó el rexistru DKIM. DKIM ayuda a prevenir la suplantación "
+"d'identidá per corréu electrónicu ."
+
+#: includes/class-mailpn-ajax.php:1493
+msgid "DKIM result not found in headers"
+msgstr "Nun s'atopó la resultancia de DKIM nes encabezadures."
+
+#: includes/class-mailpn-ajax.php:1485
+#, php-format
+msgid "DKIM Result: %s"
+msgstr "Resultada DKIM: %s"
+
+#: includes/class-mailpn-ajax.php:1494
+msgid ""
+"DKIM signature not detected. Consider enabling DKIM signing for better email"
+" authentication."
+msgstr ""
+"Nun se detectó la firma DKIM. Considere habilitar la firma DKIM pa una meyor"
+" autenticación del corréu electrónicu ."
+
+#: includes/class-mailpn-ajax.php:1486
+msgid ""
+"DKIM signature verification failed. Ensure DKIM is properly configured on "
+"your email server."
+msgstr ""
+"La verificación de la firma DKIM falló . Asegúrate de que DKIM tea "
+"configuráu correchamente nel to servidor de corréu electrónicu ."
+
+#: includes/class-mailpn-ajax.php:1330
+msgid "DMARC not configured. Recommended for better deliverability."
+msgstr "DMARC nun ta configuráu . Encamentar pa una meyor apurre ."
+
+#: includes/class-mailpn-ajax.php:1330
+msgid "DMARC policy configured"
+msgstr "Política DMARC configurada"
+
+#: includes/class-mailpn-ajax.php:1506
+#, php-format
+msgid "DMARC Result: %s"
+msgstr "Resultáu de DMARC: %s"
+
+#: includes/class-mailpn-ajax.php:1507
+msgid "DMARC validation failed. Review your DMARC policy and alignment."
+msgstr ""
+"La validación DMARC falló . Revisa la so política DMARC y la so alliniación."
+
+#: includes/class-mailpn-common.php:274
+msgid "DNS Records"
+msgstr "Rexistros DNS"
+
+#: includes/class-mailpn-post-type-mail.php:843
+msgid "Draft"
+msgstr "Borrador"
+
+#: includes/class-mailpn-ajax.php:2525
+#, php-format
+msgid "Dynamic content ($%s)"
+msgstr "Conteníu dinámico ($%s)"
+
+#: includes/class-mailpn-post-type-mail.php:127
+#: includes/class-mailpn-post-type-mail.php:157
+#: includes/class-mailpn-post-type-mail.php:958
+#: includes/class-mailpn-post-type-mail.php:1129
+msgid "Each day"
+msgstr "Acaldía"
+
+#: includes/class-mailpn-post-type-mail.php:127
+#: includes/class-mailpn-post-type-mail.php:157
+#: includes/class-mailpn-post-type-mail.php:957
+#: includes/class-mailpn-post-type-mail.php:1128
+msgid "Each hour"
+msgstr "Cada hora"
+
+#: includes/class-mailpn-post-type-mail.php:127
+#: includes/class-mailpn-post-type-mail.php:157
+#: includes/class-mailpn-post-type-mail.php:960
+#: includes/class-mailpn-post-type-mail.php:1131
+msgid "Each month"
+msgstr "Cada mes"
+
+#: includes/class-mailpn-post-type-mail.php:147
+msgid "Each new content"
+msgstr "Cada nuevu conteníu"
+
+#: includes/class-mailpn-post-type-mail.php:127
+#: includes/class-mailpn-post-type-mail.php:157
+#: includes/class-mailpn-post-type-mail.php:959
+#: includes/class-mailpn-post-type-mail.php:1130
+msgid "Each week"
+msgstr "Cada selmana"
+
+#: includes/class-mailpn-post-type-mail.php:127
+#: includes/class-mailpn-post-type-mail.php:157
+#: includes/class-mailpn-post-type-mail.php:961
+#: includes/class-mailpn-post-type-mail.php:1132
+msgid "Each year"
+msgstr "Cada añu"
+
+#: includes/class-mailpn-common.php:206 includes/class-mailpn-forms.php:342
+msgid "Edit audio"
+msgstr "Editar audiu"
+
+#: includes/class-mailpn-common.php:207 includes/class-mailpn-forms.php:342
+msgid "Edit audios"
+msgstr "Editar audios"
+
+#: includes/class-mailpn-common.php:210 includes/class-mailpn-forms.php:363
+msgid "Edit file"
+msgstr "Editar arquivu"
+
+#: includes/class-mailpn-common.php:211 includes/class-mailpn-forms.php:363
+msgid "Edit files"
+msgstr "Editar arquivos"
+
+#: includes/class-mailpn-common.php:198 includes/class-mailpn-forms.php:300
+msgid "Edit image"
+msgstr "Editar imaxe"
+
+#: includes/class-mailpn-common.php:199 includes/class-mailpn-forms.php:300
+msgid "Edit images"
+msgstr "Editar imaxes"
+
+#: includes/class-mailpn-taxonomies-mail.php:28
+#| msgid "Edit Recipe category"
+msgid "Edit Mail category"
+msgstr "Editar categoría de corréu"
+
+#: includes/class-mailpn-post-type-rec.php:177
+msgid "Edit Mail record"
+msgstr "Editar rexistru de corréu"
+
+#: includes/class-mailpn-taxonomies-rec.php:28
+msgid "Edit Mail Record category"
+msgstr "Editar categoría de rexistru de corréu"
+
+#: includes/class-mailpn-post-type-mail.php:378
+msgid "Edit Mail template"
+msgstr "Editar plantiya de corréu"
+
+#: includes/class-mailpn-common.php:202 includes/class-mailpn-forms.php:321
+msgid "Edit video"
+msgstr "Editar video"
+
+#: includes/class-mailpn-common.php:203 includes/class-mailpn-forms.php:321
+msgid "Edit videos"
+msgstr "Editar vídeo"
+
+#. Description of the plugin
+msgid ""
+"Effortlessly manage your email campaigns with our WordPress Email Management"
+" Plugin. Schedule, send, and track emails directly from your dashboard to "
+"engage your audience like never before."
+msgstr ""
+"Xestiona fácilmente les tos campañes de email marketing col nuesu plugin de "
+"xestión de email marketing pa WordPress. Programa , unvia y monitoriza los "
+"tos emails directamente dende el to panel de control pa conectar cola to "
+"audiencia como nunca antes."
+
+#: includes/class-mailpn-mailing.php:2532
+#: includes/class-mailpn-dashboard.php:497
+msgid "Email"
+msgstr "Corréu electrónicu"
+
+#: includes/class-mailpn-ajax.php:283
+msgid ""
+"Email added to queue for retry. It will be sent at the next processing "
+"cycle."
+msgstr ""
+"Corréu añedíu a lo cabero pa reintento. va unviar nel próximu ciclu de "
+"procesamientu ."
+
+#: includes/class-mailpn-dashboard.php:115
+msgid "Email address"
+msgstr "Dirección de corréu electrónicu"
+
+#: includes/class-mailpn-data.php:86
+msgid "Email after purchase"
+msgstr "Corréu electrónicu dempués de mercar"
+
+#: includes/class-mailpn-settings.php:272
+msgid "Email Background Color"
+msgstr "Color de fondu del corréu electrónicu"
+
+#: includes/class-mailpn-ajax.php:394 includes/class-mailpn-ajax.php:537
+msgid "Email configuration error"
+msgstr "Erru de configuración de corréu electrónicu"
+
+#: includes/class-mailpn-ajax.php:1631
+msgid "Email Configuration:"
+msgstr "Configuración de corréu electrónicu :"
+
+#: includes/class-mailpn-ajax.php:2530
+msgid "Email content"
+msgstr "Conteníu del corréu electrónicu"
+
+#: includes/class-mailpn-mailing.php:1022
+msgid "Email content not available."
+msgstr "El conteníu del corréu electrónicu nun ta disponible ."
+
+#: includes/class-mailpn-settings.php:17
+msgid "Email contents"
+msgstr "Conteníu del corréu electrónicu"
+
+#: includes/class-mailpn-settings.php:450
+msgid "Email contents after password creation link"
+msgstr ""
+"Conteníu del corréu electrónicu dempués del enllaz de creación de contraseña"
+
+#: includes/class-mailpn-settings.php:478
+msgid "Email contents after reset password link"
+msgstr ""
+"Conteníu del corréu electrónicu dempués del enllaz pa restablecer la "
+"contraseña"
+
+#: includes/class-mailpn-settings.php:441
+msgid "Email contents before password creation link"
+msgstr ""
+"Conteníu del corréu electrónicu antes del enllaz de creación de contraseña"
+
+#: includes/class-mailpn-settings.php:469
+msgid "Email contents before reset password link"
+msgstr ""
+"Conteníu del corréu electrónicu antes del enllaz de restablecimiento de "
+"contraseña"
+
+#: includes/class-mailpn-ajax.php:1628
+msgid "Email Deliverability Test"
+msgstr "Prueba de entregabilidad de corréu electrónicu"
+
+#: includes/class-mailpn-settings.php:83
+#: includes/class-mailpn-settings.php:1138
+msgid "Email Design"
+msgstr "Diseñu de corréu electrónicu"
+
+#: includes/class-mailpn-post-type-mail.php:249
+#: includes/class-mailpn-post-type-mail.php:250
+msgid "Email distribution"
+msgstr "Distribución de corréu electrónicu"
+
+#: includes/class-mailpn-ajax.php:1587
+msgid "Email error log cleared successfully"
+msgstr "El rexistru d'erros de corréu electrónicu borróse correchamente ."
+
+#: includes/class-mailpn-settings.php:161
+msgid "Email Font Family"
+msgstr "Familia tipográfica de corréu electrónicu"
+
+#: includes/class-mailpn-post-type-rec.php:73
+msgid "Email Headers"
+msgstr "Encabezaos de corréu electrónicu"
+
+#: includes/class-mailpn-post-type-rec.php:74
+msgid "Email headers (From, Reply-To, CC, BCC)"
+msgstr "Encabezadures de corréu electrónicu (De , Responder a , CC, CCO)"
+
+#: includes/class-mailpn-post-type-rec.php:55
+msgid "Email HTML Content"
+msgstr "Conteníu HTML del corréu electrónicu"
+
+#: includes/class-mailpn-post-type-rec.php:56
+msgid "Email HTML content"
+msgstr "Conteníu HTML del corréu electrónicu"
+
+#: includes/class-mailpn-settings.php:66 includes/class-mailpn-settings.php:67
+msgid "Email legal address"
+msgstr "Dirección llegal de corréu electrónicu"
+
+#: includes/class-mailpn-settings.php:180
+msgid "Email max width (px)"
+msgstr "Anchu máximu del corréu electrónicu (px)"
+
+#: includes/class-mailpn-settings.php:376
+msgid "Email mechanics"
+msgstr "Mecánica del corréu electrónicu"
+
+#: includes/class-mailpn-mailing.php:1008
+msgid "Email not found."
+msgstr "Corréu electrónicu non atopáu ."
+
+#: includes/class-mailpn-post-type-rec.php:544
+msgid "Email not sent. Errors have been found."
+msgstr "Corréu electrónicu non unviáu . Atopáronse erros."
+
+#: includes/class-mailpn-notifications-manager.php:590
+msgid "Email Notifications"
+msgstr "Notificaciones per corréu electrónicu"
+
+#: includes/class-mailpn-post-type-rec.php:65
+msgid "Email plain text content"
+msgstr "Conteníu de testu ensin formatu del corréu electrónicu"
+
+#: includes/class-mailpn-ajax.php:2133
+msgid "Email Scanner - Test Email"
+msgstr "Escáner de corréu electrónicu - Prueba de corréu electrónicu"
+
+#: includes/class-mailpn-settings.php:803
+msgid "Email Security & Deliverability"
+msgstr "Seguridá y entregabilidad del corréu electrónicu"
+
+#: includes/class-mailpn-ajax.php:427 includes/class-mailpn-ajax.php:434
+#: includes/class-mailpn-ajax.php:442 includes/class-mailpn-ajax.php:451
+#: includes/class-mailpn-ajax.php:596 includes/class-mailpn-ajax.php:601
+#: includes/class-mailpn-ajax.php:608 includes/class-mailpn-ajax.php:616
+#: includes/class-mailpn-ajax.php:626 includes/class-mailpn-ajax.php:1667
+#: includes/class-mailpn-ajax.php:2152
+msgid "Email sending failed"
+msgstr "Erru na unviada del corréu electrónicu"
+
+#: includes/class-mailpn-post-type-rec.php:501
+msgid "Email sent by email address."
+msgstr "Corréu electrónicu unviáu dende la dirección de corréu electrónicu ."
+
+#: includes/class-mailpn-data.php:80
+msgid "Email sent from code"
+msgstr "Corréu electrónicu unviáu dende el códigu"
+
+#: includes/class-mailpn-post-type-rec.php:942
+msgid "Email Statistics"
+msgstr "Estadístiques de corréu electrónicu"
+
+#: includes/class-mailpn-post-type-rec.php:46
+#: includes/class-mailpn-dashboard.php:757
+#: includes/class-mailpn-dashboard.php:786
+msgid "Email Subject"
+msgstr "Asuntu del corréu electrónicu"
+
+#: includes/class-mailpn-post-type-rec.php:47
+msgid "Email subject line"
+msgstr "Llínea d'asuntu del corréu electrónicu"
+
+#: includes/class-mailpn-post-type-mail.php:65
+#: includes/class-mailpn-post-type-mail.php:66
+msgid "Email subtitle"
+msgstr "Subtítulu del corréu electrónicu"
+
+#: includes/class-mailpn-ajax.php:256
+msgid "Email template is not available or not published"
+msgstr "La plantiya de corréu nun ta disponible o nun ta publicada"
+
+#: includes/class-mailpn-post-type-rec.php:64
+msgid "Email Text Content"
+msgstr "Conteníu del testu del corréu electrónicu"
+
+#: includes/class-mailpn-post-type-rec.php:35
+#: includes/class-mailpn-post-type-rec.php:36
+#: includes/class-mailpn-post-type-mail.php:76
+#: includes/class-mailpn-post-type-mail.php:77
+msgid "Email type"
+msgstr "Tipu de corréu electrónicu"
+
+#: includes/class-mailpn-ajax.php:2509
+msgid "Email verification code"
+msgstr "Códigu de verificación de corréu electrónicu"
+
+#: includes/class-mailpn-settings.php:2134
+msgid "emails every 10 min"
+msgstr "corréivos cada 10 min"
+
+#: includes/class-mailpn-common.php:232
+msgid "emails every 10 minutes"
+msgstr "correos electrónicos cada 10 minutos"
+
+#: includes/class-mailpn-mailing.php:1397
+msgid "emails every ten minutes"
+msgstr "corréivos electrónicos cada diez minutos"
+
+#: includes/class-mailpn-dashboard.php:700
+msgid "Emails opened"
+msgstr "Correos electrónicos abiertos"
+
+#: includes/class-mailpn-dashboard.php:569
+#: includes/class-mailpn-dashboard.php:609
+#: includes/class-mailpn-dashboard.php:648
+#: includes/admin/class-mailpn-admin.php:122
+#, php-format
+msgid "Emails opened (%s)"
+msgstr "Correos electrónicos abiertos (%s)"
+
+#: includes/class-mailpn-dashboard.php:696
+#: includes/class-mailpn-post-type-mail.php:935
+msgid "Emails sent"
+msgstr "Correos electrónicos unviaos"
+
+#: includes/class-mailpn-mailing.php:1297
+#: includes/class-mailpn-mailing.php:1396
+#: includes/class-mailpn-mailing.php:1622
+msgid "emails sent"
+msgstr "corréivos electrónicos unviaos"
+
+#: includes/class-mailpn-dashboard.php:565
+#: includes/class-mailpn-dashboard.php:608
+#: includes/class-mailpn-dashboard.php:640
+#: includes/admin/class-mailpn-admin.php:121
+#, php-format
+msgid "Emails sent (%s)"
+msgstr "Correos electrónicos unviaos (%s)"
+
+#: includes/class-mailpn-ajax.php:1423
+msgid "Emails sent as HTML only"
+msgstr "Corréivos electrónicos unviaos namá en formatu HTML."
+
+#: includes/class-mailpn-settings.php:384
+msgid "Emails sent every ten minutes"
+msgstr "Correos electrónicos unviaos cada diez minutos"
+
+#: includes/class-mailpn-settings.php:2120
+#: includes/class-mailpn-settings.php:2138
+msgid "emails/day"
+msgstr "corréivos/día"
+
+#: includes/class-mailpn-settings.php:423
+msgid "Enable click tracking"
+msgstr "Habilitar el siguimientu de clics"
+
+#: includes/class-mailpn-post-type-mail.php:88
+msgid "Enable delayed sending"
+msgstr "Habilitar unviada diferida"
+
+#: includes/class-mailpn-settings.php:732
+msgid "Enable if your SMTP server requires authentication."
+msgstr "Habilita esta opción si el to servidor SMTP rique autenticación."
+
+#: includes/class-mailpn-settings.php:415
+msgid "Enable open tracking"
+msgstr "Habilitar el siguimientu abiertu"
+
+#: includes/class-mailpn-settings.php:681
+msgid "Enable SMTP"
+msgstr "Habilitar SMTP"
+
+#: includes/class-mailpn-settings.php:682
+msgid ""
+"Enable SMTP for sending emails instead of using the default mail() function."
+msgstr ""
+"Habilita SMTP pa unviar correos electrónicos en llugar d'utilizar la función"
+" mail() predeterminada."
+
+#: includes/class-mailpn-settings.php:1244
+msgid "Enhance your workflow with these companion plugins."
+msgstr "Optimiza el to fluxu de trabayu con estos plugins complementarios."
+
+#: includes/class-mailpn-post-type-mail.php:101
+#: includes/class-mailpn-post-type-mail.php:193
+#: includes/class-mailpn-post-type-mail.php:223
+msgid "Enter delay value"
+msgstr "Introduz el valor de retardo"
+
+#: includes/class-mailpn-forms.php:721
+msgid "Enter email or name..."
+msgstr "Introduz el to corréu electrónicu o nome ..."
+
+#: includes/class-mailpn-settings.php:58 includes/class-mailpn-settings.php:59
+msgid "Enterprise legal name"
+msgstr "Nome llegal de la empresa"
+
+#: includes/class-mailpn-settings.php:1305
+msgid "Error activating plugin."
+msgstr "Erru al activar el complementu ."
+
+#: includes/class-mailpn-common.php:259
+msgid "Error Details"
+msgstr "Detalles del erru"
+
+#: includes/class-mailpn-settings.php:1301
+msgid "Error exporting settings."
+msgstr "Erru al esportar la configuración."
+
+#: includes/class-mailpn-settings.php:1299
+msgid "Error importing settings."
+msgstr "Erru al importar la configuración."
+
+#: includes/class-mailpn-settings.php:1304
+msgid "Error installing plugin."
+msgstr "Erru al instalar el complementu ."
+
+#: includes/class-mailpn-common.php:303
+msgid "Error log has been cleared"
+msgstr "El rexistru d'erros borróse ."
+
+#: includes/class-mailpn-common.php:263
+#: includes/class-mailpn-post-type-rec.php:82
+msgid "Error Message"
+msgstr "Mensaje d'erru"
+
+#: includes/class-mailpn-post-type-rec.php:83
+msgid "Error message if email failed to send"
+msgstr "Mensaxe d'erru si non pudo unviase el corréu electrónicu"
+
+#: includes/class-mailpn-ajax-nopriv.php:248
+msgid "Error saving form."
+msgstr "Erru al guardar el formulariu ."
+
+#: includes/class-mailpn-mailing.php:1418
+#, php-format
+msgid "Estimated completion: %s (%s)"
+msgstr "Finalización envalorada : %s (%s)"
+
+#: includes/class-mailpn-settings.php:2118
+msgid "Estimated daily capacity"
+msgstr "Capacidad diaria envalorada"
+
+#: includes/class-mailpn-cron.php:36
+msgid "Every 10 minutes"
+msgstr "Cada 10 minutos"
+
+#: includes/class-mailpn-post-type-mail.php:247
+msgid "Everybody will receive"
+msgstr "Toos van recibir"
+
+#: includes/class-mailpn-settings.php:506
+#: includes/class-mailpn-settings.php:507
+msgid "Exception emails"
+msgstr "Correos electrónicos escluyíos"
+
+#: includes/class-mailpn-settings.php:585
+#: includes/class-mailpn-settings.php:586
+msgid "Exception emails addresses"
+msgstr "Direcciones de corréu electrónicu escluyíes"
+
+#: includes/class-mailpn-settings.php:596
+#: includes/class-mailpn-settings.php:597
+msgid "Exception emails addresses list"
+msgstr "Llista de direcciones de corréu electrónicu escluyíes"
+
+#: includes/class-mailpn-settings.php:519
+#: includes/class-mailpn-settings.php:520
+msgid "Exception emails domains"
+msgstr "Dominios de correos electrónicos escluyíos"
+
+#: includes/class-mailpn-settings.php:530
+#: includes/class-mailpn-settings.php:531
+msgid "Exception emails domains list"
+msgstr "Llista de dominios de correos electrónicos escluyíos"
+
+#: includes/class-mailpn-post-type-mail.php:715
+#, php-format
+msgid "Expires: %s"
+msgstr "Caduca : %s"
+
+#: includes/class-mailpn-settings.php:1229
+msgid "Export settings"
+msgstr "Esportar configuración"
+
+#: includes/class-mailpn-common.php:289
+msgid "External Service Test"
+msgstr "Prueba de serviciu esternu"
+
+#: includes/class-mailpn-settings.php:842
+msgid "External Service Test (Optional)"
+msgstr "Prueba de serviciu esternu (opcional)"
+
+#: includes/class-mailpn-common.php:279
+msgid "Failed"
+msgstr "Fallíu"
+
+#: includes/class-mailpn-notifications-manager.php:170
+msgid "Failed to send"
+msgstr "Non pudo unviase"
+
+#: includes/class-mailpn-ajax.php:422 includes/class-mailpn-ajax.php:450
+#: includes/class-mailpn-ajax.php:591 includes/class-mailpn-ajax.php:625
+#: includes/class-mailpn-ajax.php:2150
+msgid "Failed to send test email"
+msgstr "Non pudo unviase el corréu electrónicu de prueba"
+
+#: includes/class-mailpn-ajax.php:339
+msgid "Features included:"
+msgstr "Característiques incluyíes:"
+
+#: includes/class-mailpn-ajax.php:2550 includes/class-mailpn-forms.php:642
+msgid "File"
+msgstr "Archivo"
+
+#: includes/class-mailpn-tutorial.php:238
+msgid "Finish Tutorial"
+msgstr "Rematar el tutorial"
+
+#: includes/class-mailpn-mailing.php:2527
+msgid "First of all, access the url below and use any of these credentials:"
+msgstr ""
+"De primeres, apuerte a la siguiente URL y utiliza cualesquier d'estes "
+"credenciales:"
+
+#: includes/class-mailpn-mailing.php:830
+msgid "Follow us to keep in touch."
+msgstr "Síguinos pa caltenenos en contactu ."
+
+#: includes/class-mailpn-settings.php:217
+#| msgid "Font size for H1 headings on mobile. Default: 26px"
+msgid "Font size for H1 headings. Default: 22px"
+msgstr "Tamañu de fonte pa encabezadures H1. Predeterminado: 22px"
+
+#: includes/class-mailpn-settings.php:230
+msgid "Font size for H2 headings. Default: 18px"
+msgstr "Tamañu de fonte pa encabezadures H2. Predeterminado: 18px"
+
+#: includes/class-mailpn-settings.php:243
+msgid "Font size for H3 headings. Default: 16px"
+msgstr "Tamañu de fonte pa encabezadures H3. Predeterminado: 16px"
+
+#: includes/class-mailpn-ajax.php:335
+msgid "fonts, sizes, colors"
+msgstr "fontes, tamaños, colories"
+
+#: includes/class-mailpn-settings.php:352
+msgid "Footer Background Color"
+msgstr "Color de fondu del pie de página"
+
+#: includes/class-mailpn-settings.php:362
+msgid "Footer Text Color"
+msgstr "Color del testu del pie de página"
+
+#: includes/class-mailpn-mailing.php:1347
+#: includes/class-mailpn-mailing.php:1488
+#: includes/class-mailpn-mailing.php:1543
+msgid "Force send now"
+msgstr "Unviar agora"
+
+#: includes/class-mailpn-settings.php:496
+msgid "Format all WooCommerce emails"
+msgstr "Formatear tolos correos electrónicos de WooCommerce"
+
+#: includes/class-mailpn-settings.php:486
+msgid "Format all WordPress emails"
+msgstr "Formatear tolos correos electrónicos de WordPress"
+
+#: includes/class-mailpn-common.php:281
+msgid "Found"
+msgstr "Atopó"
+
+#: includes/class-mailpn-ajax.php:2543 includes/class-mailpn-forms.php:635
+msgid "Found %d email send(s) through mailpn"
+msgstr "Atopáronse %d correos electrónicos unviaos al traviés de mailpn"
+
+#: includes/class-mailpn-settings.php:768
+msgid "From Email (SMTP)"
+msgstr "Dende corréu electrónicu (SMTP)"
+
+#: includes/class-mailpn-ajax.php:1384
+msgid "From email not configured or invalid"
+msgstr "El corréu electrónicu nun ta configuráu o ye inválidu ."
+
+#: includes/class-mailpn-settings.php:780
+msgid "From Name (SMTP)"
+msgstr "Nome del remitente (SMTP)"
+
+#: includes/class-mailpn-post-type-mail.php:147
+msgid "From time to time"
+msgstr "De xemes en cuando"
+
+#: includes/class-mailpn-ajax.php:1633
+msgid "From:"
+msgstr "De :"
+
+#: includes/class-mailpn-tutorial.php:97
+msgid "Full SMTP configuration and customization"
+msgstr "Configuración y personalización completes de SMTP"
+
+#: includes/class-mailpn-settings.php:878
+msgid "General plugin settings, slugs, and user roles."
+msgstr ""
+"Configuración xeneral del plugin, identificadores únicos y roles d'usuariu."
+
+#: includes/class-mailpn-tutorial.php:103
+msgid "Get Started"
+msgstr "Empieza"
+
+#: includes/class-mailpn-common.php:293
+msgid "Global Error Log"
+msgstr "Rexistru global d'erros"
+
+#: includes/class-mailpn-forms.php:575
+msgid "Go back to Mail-Tester and click \"Then check your score\" to see results"
+msgstr ""
+"Vuelve a Mail-Tester y fai clic en \"Comprueba la to puntuación\" pa ver les"
+" resultancies."
+
+#: includes/class-mailpn-common.php:292
+msgid ""
+"Go back to Mail-Tester and click \"Then check your score\" to see your "
+"deliverability report."
+msgstr ""
+"Vuelve a Mail-Tester y fai clic en \"Comprueba la to puntuación\" pa ver el "
+"to informe de entregabilidad."
+
+#: includes/class-mailpn-notifications.php:115
+msgid "Go to MailPN templates"
+msgstr "Dir a les plantiyes de MailPN"
+
+#: includes/class-mailpn-ajax.php:1284
+msgid "Go to Settings → Email contents and configure \"From Email\" field."
+msgstr ""
+"Ve a Configuración → Conteníu del corréu electrónicu y configura el campu "
+"\"Corréu electrónicu del remitente\"."
+
+#: includes/class-mailpn-ajax.php:1385
+msgid ""
+"Go to Settings → Email contents and configure a valid email address in "
+"\"From Email\" field."
+msgstr ""
+"Ve a Configuración → Conteníu del corréu electrónicu y configura una "
+"dirección de corréu electrónicu válida nel campu \"Corréu electrónicu del "
+"remitente\"."
+
+#: includes/class-mailpn-ajax.php:2585 includes/class-mailpn-forms.php:678
+msgid "Go to templates"
+msgstr "Dir a plantiyes"
+
+#: includes/class-mailpn-settings.php:216
+msgid "H1 Heading Size (px)"
+msgstr "Tamañu de la encabezadura H1 (px)"
+
+#: includes/class-mailpn-settings.php:229
+msgid "H2 Heading Size (px)"
+msgstr "Tamañu de la encabezadura H2 (px)"
+
+#: includes/class-mailpn-settings.php:242
+msgid "H3 Heading Size (px)"
+msgstr "Tamañu de la encabezadura H3 (px)"
+
+#: includes/class-mailpn-settings.php:335
+msgid "Header & Footer"
+msgstr "Encabezáu y pie de páxina"
+
+#: includes/class-mailpn-settings.php:342
+msgid "Header Background Color"
+msgstr "Color de fondu del encabezáu"
+
+#: includes/class-mailpn-common.php:268
+msgid "Headers"
+msgstr "Encabezaos"
+
+#: includes/class-mailpn-mailing.php:2489
+#: includes/class-mailpn-mailing.php:2524 includes/class-mailpn-ajax.php:333
+msgid "Hello"
+msgstr "Hola"
+
+#: includes/class-mailpn-settings.php:1114
+msgid "Hide image"
+msgstr "Despintar imaxe"
+
+#: includes/class-mailpn-mailing.php:1336
+#: includes/class-mailpn-mailing.php:1477
+#: includes/class-mailpn-mailing.php:1766
+msgid "History"
+msgstr "Historia"
+
+#: includes/class-mailpn-ajax.php:2314
+msgid "Host is empty"
+msgstr "El host ta vacíu"
+
+#: includes/class-mailpn-mailing.php:1304
+#: includes/class-mailpn-mailing.php:1426
+#: includes/class-mailpn-mailing.php:1522
+msgid "Hourly"
+msgstr "Cada hora"
+
+#: includes/class-mailpn-post-type-mail.php:110
+#: includes/class-mailpn-post-type-mail.php:203
+#: includes/class-mailpn-post-type-mail.php:233
+msgid "Hours"
+msgstr "Hores"
+
+#: includes/class-mailpn-settings.php:2136
+msgid "hours"
+msgstr "hores"
+
+#: includes/class-mailpn-forms.php:530
+msgid "How to get email headers:"
+msgstr "Cómo llograr les encabezadures de corréu electrónicu :"
+
+#: includes/class-mailpn-forms.php:569
+msgid "How to use Mail-Tester:"
+msgstr "Cómo usar Mail-Tester:"
+
+#. Author URI of the plugin
+msgid "https://padresenlanube.com/"
+msgstr "https://padresenlanube.com/"
+
+#. URI of the plugin
+msgid "https://padresenlanube.com/plugins/mailpn/"
+msgstr "https://padresenlanube.com/plugins/mailpn/"
+
+#: includes/class-mailpn-post-type-rec.php:123
+msgid "ID of the post/page where the email was sent from"
+msgstr "DÍI de la publicación/páxina dende onde s'unvió el corréu electrónicu"
+
+#: includes/class-mailpn-post-type-mail.php:89
+msgid ""
+"If enabled, the welcome email will be sent after a specified delay instead "
+"of immediately upon user registration."
+msgstr ""
+"Si ta habilitáu , el corréu electrónicu de bienvenida va unviase dempués "
+"d'un retrasu específicu en llugar de darréu dempués del rexistru del usuariu"
+" ."
+
+#: includes/class-mailpn-post-type-mail.php:271
+msgid ""
+"If multiple welcome emails target the same user through different roles, "
+"only the first priority email will be sent. This prevents users with "
+"multiple roles from receiving duplicate welcome sequences."
+msgstr ""
+"Si varios correos electrónicos de bienvenida van empobinaos al mesmu usuariu"
+" con distintos roles, solo va unviase el corréu prioritariu . Esto evita que"
+" los usuarios con múltiples roles reciban secuencies de bienvenida "
+"duplicaes."
+
+#: includes/class-mailpn-settings.php:897
+msgid ""
+"If you activate this option the plugin will remove all options on "
+"deactivation. Please, be careful. This process cannot be undone."
+msgstr ""
+"Si activa esta opción, el plugin va esaniciar toles demás opciones al "
+"desactivase . Ten curiáu , esti procesu ye irreversible."
+
+#: includes/class-mailpn-settings.php:451
+msgid ""
+"If you complete this field the contents after the password creation link of "
+"the email will be customized with your information."
+msgstr ""
+"Si completa esti campu , el conteníu dempués del enllaz de creación de "
+"contraseña del corréu electrónicu va personalizar cola to información."
+
+#: includes/class-mailpn-settings.php:479
+msgid ""
+"If you complete this field the contents after the reset password link of the"
+" email will be customized with your information."
+msgstr ""
+"Si completa esti campu , el conteníu dempués del enllaz de restablecimiento "
+"de contraseña del corréu electrónicu va personalizar cola to información."
+
+#: includes/class-mailpn-settings.php:442
+msgid ""
+"If you complete this field the contents before the password creation link of"
+" the email will be customized with your information."
+msgstr ""
+"Si completa esti campu , el conteníu antes del enllaz de creación de "
+"contraseña del corréu electrónicu va personalizar cola to información."
+
+#: includes/class-mailpn-settings.php:470
+msgid ""
+"If you complete this field the contents before the reset password link of "
+"the email will be customized with your information."
+msgstr ""
+"Si completa esti campu , el conteníu antes del enllaz de restablecimiento de"
+" contraseña del corréu electrónicu va personalizar cola to información."
+
+#: includes/class-mailpn-mailing.php:2501
+msgid "If you didn't make this request, ignore this email or"
+msgstr "Si nun realizó esta solicitú , ignore esti corréu electrónicu o"
+
+#: includes/class-mailpn-post-type-mail.php:293
+msgid ""
+"If you select this option, the email will be active only in the temporal "
+"frame selected, after the date and time start, and before the date and time "
+"end."
+msgstr ""
+"Si escueye esta opción, el corréu electrónicu va tar activu namá nel marcu "
+"temporal escoyíu , dempués de la fecha y hora d'entamu, y antes de la fecha "
+"y hora de finalización."
+
+#: includes/class-mailpn-settings.php:408
+msgid ""
+"If you turn on this options the system will activate users notifications "
+"automatically on new accounts creation. It implieas that contacts will "
+"receive platform communications from the their user creation. Please, take "
+"into account to add this feature in your policies pages."
+msgstr ""
+"Si activa esta opción, el sistema va activar automáticamente les "
+"notificaciones de los usuarios al crear nueves cuentes. Esto implica que los"
+" contactos van recibir comunicaciones de la plataforma dende la creación de "
+"la so cuenta . Ten en cuenta que tien d'añedir esta función nes tos páxines "
+"de polítiques."
+
+#: includes/class-mailpn-mailing.php:1670
+#: includes/class-mailpn-post-type-mail.php:1248
+msgid "Imminent"
+msgstr "Inminente"
+
+#: includes/class-mailpn-settings.php:1226
+msgid "Import settings"
+msgstr "Importar configuración"
+
+#: includes/class-mailpn-post-type-mail.php:147
+msgid "In a specific date"
+msgstr "Nuna fecha específica"
+
+#: includes/class-mailpn-post-type-mail.php:167
+msgid "In a specific day each month"
+msgstr "Nun día específicu cada mes"
+
+#: includes/class-mailpn-post-type-mail.php:167
+msgid "In a specific day each week"
+msgstr "Nun día específicu cada selmana"
+
+#: includes/class-mailpn-post-type-mail.php:167
+msgid "In a specific hour each day"
+msgstr "Nuna hora específica acaldía"
+
+#: includes/class-mailpn-post-type-mail.php:167
+msgid "In a specific minute each hour"
+msgstr "Nun minutu específicu cada hora"
+
+#: includes/class-mailpn-post-type-mail.php:167
+msgid "In a specific month each year"
+msgstr "Nun mes específicu cada añu"
+
+#: includes/class-mailpn-post-type-mail.php:167
+msgid "In a specific week each year"
+msgstr "Nuna selmana específica cada añu"
+
+#: includes/class-mailpn-post-type-mail.php:940
+msgid "In queue"
+msgstr "En cola"
+
+#: includes/class-mailpn-ajax.php:2527
+msgid "Inline HTML content"
+msgstr "Conteníu HTML en llínea"
+
+#: includes/class-mailpn-settings.php:1268
+msgid "Install"
+msgstr "Instalar"
+
+#: includes/class-mailpn-settings.php:1302
+msgid "Installing..."
+msgstr "Instalando ..."
+
+#: includes/class-mailpn-post-type-mail.php:1066
+msgid "Invalid email template."
+msgstr "Plantiya de corréu electrónicu non válida ."
+
+#: includes/class-mailpn-settings.php:1300
+msgid "Invalid JSON file."
+msgstr "Arquivu JSON non válidu ."
+
+#: includes/class-mailpn-ajax.php:1748
+msgid "Invalid parameters."
+msgstr "Parámetros non válidos."
+
+#: includes/class-mailpn-ajax.php:249
+msgid "Invalid record data"
+msgstr "Datos del rexistru inválidos"
+
+#: includes/class-mailpn-ajax.php:662
+msgid "Invalid role specified."
+msgstr "Rol especificáu non válidu ."
+
+#: includes/class-mailpn-mailing.php:990
+msgid "Invalid token."
+msgstr "Token non válidu ."
+
+#: includes/class-mailpn-ajax.php:1776
+msgid "Invalid user."
+msgstr "Usuariu non válidu ."
+
+#: includes/class-mailpn-post-type-rec.php:93
+msgid "IP address of originating server"
+msgstr "Dirección IP del servidor de origen"
+
+#: includes/class-mailpn-notifications.php:46
+msgid ""
+"It looks like the link followed has expired. Please, set your notification "
+"preferences."
+msgstr ""
+"Paez que l'enllaz que siguisti hai expirado. Por favor, configura les tos "
+"preferencies de notificaciones."
+
+#: includes/class-mailpn-notifications-manager.php:488
+msgid "Just now"
+msgstr "Nesti momentu"
+
+#: includes/class-mailpn-dashboard.php:38
+msgid "Last 24 hours"
+msgstr "Últimes 24 hores"
+
+#: includes/class-mailpn-dashboard.php:59
+msgid "Last 24 hours trend"
+msgstr "Enclín de les postreres 24 hores"
+
+#: includes/class-mailpn-dashboard.php:40
+msgid "Last 30 days"
+msgstr "Postreros 30 díes"
+
+#: includes/class-mailpn-dashboard.php:61
+msgid "Last 30 days trend"
+msgstr "Tendencia de los postreros 30 díes"
+
+#: includes/class-mailpn-dashboard.php:39
+msgid "Last 7 days"
+msgstr "Últimos 7 díes"
+
+#: includes/class-mailpn-dashboard.php:60
+msgid "Last 7 days trend"
+msgstr "Tendencia de los postreros 7 díes"
+
+#: includes/class-mailpn-ajax.php:2537 includes/class-mailpn-forms.php:629
+#, php-format
+msgid "Last scan: %s"
+msgstr "Postreru escanio : %s"
+
+#: includes/class-mailpn-post-type-mail.php:946
+msgid "Last sent"
+msgstr "Últimu unviáu"
+
+#: includes/class-mailpn-post-type-mail.php:1118
+#, php-format
+msgid "Last sent: %s"
+msgstr "Últimu unviada : %s"
+
+#: includes/class-mailpn-dashboard.php:41
+msgid "Last year"
+msgstr "L'añu pasáu"
+
+#: includes/class-mailpn-dashboard.php:62
+msgid "Last year trend"
+msgstr "Tendencia del añu pasáu"
+
+#: includes/class-mailpn-settings.php:57
+msgid "Legal name"
+msgstr "Nome llegal"
+
+#: includes/class-mailpn-tutorial.php:92
+msgid ""
+"Let us guide you through the main features of this powerful email management"
+" plugin."
+msgstr ""
+"Déxenos empone-y al traviés de les principales característiques d'esti "
+"potente plugin de xestión de corréu electrónicu ."
+
+#: includes/class-mailpn-ajax.php:2551 includes/class-mailpn-forms.php:643
+msgid "Line"
+msgstr "Línea"
+
+#: includes/class-mailpn-settings.php:255
+msgid "Line Height"
+msgstr "Altor de llínea"
+
+#: includes/class-mailpn-settings.php:256
+#| msgid ""
+#| "Line height for email content. Use decimals like 1.6 or percentages like "
+#| "160%. Default: 1.6"
+msgid ""
+"Line height for email content. Use decimals like 1.4 or percentages like "
+"140%. Default: 1.4"
+msgstr ""
+"Interlineado pal conteníu del corréu electrónicu . Utiliza decimales como "
+"1.4 o porcentaxes como 140 %. Valor predeterminado: 1.4"
+
+#: includes/class-mailpn-settings.php:292
+msgid "Link Color"
+msgstr "Color del enllace"
+
+#: includes/class-mailpn-ajax.php:1414
+msgid "List-Unsubscribe header configured for all emails"
+msgstr "Encabezáu List-Unsubscribe configuráu pa tolos correos electrónicos."
+
+#: includes/class-mailpn-settings.php:88
+msgid "Live Preview"
+msgstr "Vista previa en vivu"
+
+#: includes/class-mailpn-tutorial.php:157
+msgid "Live Preview:"
+msgstr "Vista previa en directu :"
+
+#: includes/class-mailpn-common.php:221
+msgid "Load all {count} errors"
+msgstr "Cargar tolos {count} error"
+
+#: includes/class-mailpn-common.php:245
+msgid "Load more"
+msgstr "Cargar más"
+
+#: includes/class-mailpn-common.php:295
+msgid "Loading"
+msgstr "Cargando"
+
+#: includes/class-mailpn-common.php:270
+msgid "Loading error details..."
+msgstr "Cargando detalles del erru ..."
+
+#: includes/class-mailpn-post-type-rec.php:947
+msgid "Loading statistics..."
+msgstr "Cargando estadístiques..."
+
+#: includes/class-mailpn-common.php:246
+#: includes/admin/class-mailpn-admin.php:143
+msgid "Loading..."
+msgstr "Cargando ..."
+
+#: includes/class-mailpn-notifications.php:55
+msgid "Login"
+msgstr "Accesu"
+
+#: includes/class-mailpn-forms.php:227
+msgid "Lowercase & Uppercase"
+msgstr "Minúscules y mayúscules"
+
+#: includes/class-mailpn-post-type-rec.php:131
+#: includes/class-mailpn-post-type-rec.php:132
+msgid "Mail addressee"
+msgstr "Destinatario del corréu"
+
+#: includes/class-mailpn-post-type-rec.php:141
+#: includes/class-mailpn-post-type-rec.php:142
+#: includes/class-mailpn-post-type-mail.php:341
+#: includes/class-mailpn-post-type-mail.php:342
+msgid "Mail attachments"
+msgstr "Arquivos axuntos de correo"
+
+#: includes/class-mailpn-taxonomies-mail.php:32
+msgid "Mail categories"
+msgstr "Categoríes de correo"
+
+#: includes/class-mailpn-post-type-rec.php:247
+msgid "Mail details"
+msgstr "Detalles del corréu"
+
+#: includes/class-mailpn-post-type-rec.php:149
+#: includes/class-mailpn-post-type-rec.php:150
+msgid "Mail HTML content"
+msgstr "Conteníu HTML del corréu"
+
+#: includes/class-mailpn-ajax.php:1644
+msgid "Mail Method:"
+msgstr "Métodu d'unviada postal:"
+
+#: includes/class-mailpn-post-type-rec.php:187
+msgid "Mail record"
+msgstr "Rexistru de corréu"
+
+#: includes/class-mailpn-taxonomies-rec.php:32
+msgid "Mail Record categories"
+msgstr "Categoríes de rexistros de correo"
+
+#: includes/class-mailpn-post-type-rec.php:188
+msgid "Mail record description"
+msgstr "Descripción del rexistru de correo"
+
+#: includes/class-mailpn-post-type-rec.php:171
+msgid "Mail records"
+msgstr "Rexistros de correo"
+
+#: includes/class-mailpn-settings.php:646
+msgid ""
+"Mail records older than this number of days will be permanently deleted. "
+"Minimum: 30 days."
+msgstr ""
+"Los rexistros de corréu con una antigüedá cimera a esti númberu de díes van "
+"esaniciase permanentemente. Mínimu : 30 díes."
+
+#: includes/class-mailpn-post-type-mail.php:322
+#: includes/class-mailpn-post-type-mail.php:323
+msgid "Mail sending end date"
+msgstr "Fecha de finalización de la unviada de corréu"
+
+#: includes/class-mailpn-post-type-mail.php:332
+#: includes/class-mailpn-post-type-mail.php:333
+msgid "Mail sending end time"
+msgstr "Hora de finalización de la unviada de correo"
+
+#: includes/class-mailpn-post-type-mail.php:302
+#: includes/class-mailpn-post-type-mail.php:303
+msgid "Mail sending start date"
+msgstr "Fecha d'entamu de la unviada de corréu"
+
+#: includes/class-mailpn-post-type-mail.php:312
+#: includes/class-mailpn-post-type-mail.php:313
+msgid "Mail sending start time"
+msgstr "Hora d'entamu de la unviada de correo"
+
+#: includes/class-mailpn-mailing.php:219 includes/class-mailpn-mailing.php:247
+msgid "Mail subject"
+msgstr "Asuntu del corréu"
+
+#: includes/class-mailpn-post-type-rec.php:444
+msgid "Mail Template"
+msgstr "Plantilla de correo"
+
+#: includes/class-mailpn-post-type-mail.php:388
+msgid "Mail template"
+msgstr "Plantilla de correo"
+
+#: includes/class-mailpn-post-type-mail.php:389
+msgid "Mail template description"
+msgstr "Descripción de la plantiya de correo"
+
+#: includes/class-mailpn-post-type-mail.php:449
+msgid "Mail template details"
+msgstr "Detalles de la plantiya de corréu"
+
+#: includes/class-mailpn-post-type-mail.php:372
+msgid "Mail templates"
+msgstr "Plantiyes de correo"
+
+#: includes/class-mailpn-post-type-mail.php:589
+msgid "Mail Type"
+msgstr "Tipu de corréu"
+
+#: includes/class-mailpn-settings.php:1102
+msgid "Mailing Manager"
+msgstr "Alministrador de corréu"
+
+#: includes/class-mailpn-settings.php:1122
+msgid "Mailing Manager - MAILPN Settings"
+msgstr "Alministrador de correo - Configuración de MAILPN"
+
+#. Name of the plugin
+#: includes/class-mailpn-activator.php:28
+#: includes/class-mailpn-settings.php:1044 includes/class-mailpn-ajax.php:659
+#: includes/class-mailpn-forms.php:451
+msgid "Mailing Manager - PN"
+msgstr "Xestor de correos electrónicos - PN"
+
+#: includes/class-mailpn-settings.php:1042
+msgid "Mailing Manager - PN Role"
+msgstr "Xestor de corréu - Rol PN"
+
+#: includes/class-mailpn-settings.php:953
+msgid "Main background color"
+msgstr "Color de fondu principal"
+
+#: includes/class-mailpn-settings.php:1003
+msgid "Main blue color"
+msgstr "Color azul principal"
+
+#: includes/class-mailpn-settings.php:963
+msgid "Main border color"
+msgstr "Color del cantu principal"
+
+#: includes/class-mailpn-settings.php:943
+msgid "Main color"
+msgstr "Color principal"
+
+#: includes/class-mailpn-settings.php:1013
+msgid "Main green color"
+msgstr "Color verde principal"
+
+#: includes/class-mailpn-mailing.php:873
+msgid "Manage subscription"
+msgstr "Alministrar suscripción"
+
+#: includes/class-mailpn-settings.php:858
+msgid ""
+"Manage users who have email notifications enabled. Search for users, enable "
+"or disable their notifications, and view their sending history."
+msgstr ""
+"Xestiona los usuarios que tienen activaes les notificaciones per corréu "
+"electrónicu . Busca usuarios, activa o desactiva les tos notificaciones y "
+"consulta el so historial d'unviaes."
+
+#: includes/class-mailpn-settings.php:1036
+msgid ""
+"Manage which users have the Mailing Manager role. Users with this role can "
+"manage email campaigns and settings."
+msgstr ""
+"Xestiona qué usuarios tienen el rol d'Alministrador de corréu . Los usuarios"
+" con esti rol pueden xestionar les campañes y la configuración de corréu "
+"electrónicu ."
+
+#: includes/class-mailpn-settings.php:955
+msgid "Maps to --mailpn-bg-color-main"
+msgstr "Asigna a --mailpn-bg-color-main"
+
+#: includes/class-mailpn-settings.php:985
+msgid "Maps to --mailpn-bg-color-main-alt"
+msgstr "Asignar a --mailpn-bg-color-main-alt"
+
+#: includes/class-mailpn-settings.php:965
+msgid "Maps to --mailpn-border-color-main"
+msgstr "Asignar a --mailpn-border-color-main"
+
+#: includes/class-mailpn-settings.php:995
+msgid "Maps to --mailpn-border-color-main-alt"
+msgstr "Asignar a --mailpn-border-color-main-alt"
+
+#: includes/class-mailpn-settings.php:945
+msgid "Maps to --mailpn-color-main"
+msgstr "Asignar a --mailpn-color-main"
+
+#: includes/class-mailpn-settings.php:975
+msgid "Maps to --mailpn-color-main-alt"
+msgstr "Asignar a --mailpn-color-main-alt"
+
+#: includes/class-mailpn-settings.php:1005
+msgid "Maps to --mailpn-color-main-blue"
+msgstr "Asignar a --mailpn-color-main-blue"
+
+#: includes/class-mailpn-settings.php:1015
+msgid "Maps to --mailpn-color-main-green"
+msgstr "Asignar a --mailpn-color-main-green"
+
+#: includes/class-mailpn-notifications-manager.php:593
+#: includes/class-mailpn-notifications-manager.php:596
+msgid "Mark all as read"
+msgstr "Marcar tou como lleíu"
+
+#: includes/class-mailpn-common.php:153
+#: includes/class-mailpn-notifications-manager.php:141
+#: includes/class-mailpn-notifications-manager.php:144
+msgid "Mark as read"
+msgstr "Marcar como lleíu"
+
+#: includes/class-mailpn-common.php:154
+#: includes/class-mailpn-notifications-manager.php:148
+#: includes/class-mailpn-notifications-manager.php:151
+msgid "Mark as unread"
+msgstr "Marcar como non lleíu"
+
+#: includes/class-mailpn-settings.php:398
+msgid "Maximum emails sent per day"
+msgstr "Máximu de correos electrónicos unviaos al día"
+
+#: includes/class-mailpn-settings.php:181
+msgid ""
+"Maximum width for the email on large screens. The email will be responsive "
+"and adapt to smaller screens. Default: 700"
+msgstr ""
+"Anchu máximu del corréu electrónicu en pantalles grandes. El corréu "
+"electrónicu va ser adaptable y va afaese a pantalles más pequenes. Valor "
+"predeterminado: 700"
+
+#: includes/class-mailpn-post-type-mail.php:202
+#: includes/class-mailpn-post-type-mail.php:232
+msgid "Minutes"
+msgstr "Minuto"
+
+#: includes/class-mailpn-ajax.php:310 includes/class-mailpn-ajax.php:711
+msgid "Missing email ID."
+msgstr "Falta la dirección de corréu electrónicu ."
+
+#: includes/class-mailpn-ajax.php:240
+msgid "Missing record ID"
+msgstr "Falta el DÍI del rexistru"
+
+#: includes/class-mailpn-ajax.php:474
+msgid "Missing required parameters"
+msgstr "Falten parámetros riquíos"
+
+#: includes/class-mailpn-ajax.php:2025
+msgid "Missing required parameters."
+msgstr "Falten parámetros obligatorios."
+
+#: includes/class-mailpn-settings.php:110
+msgid "Mobile"
+msgstr "Móvil"
+
+#: includes/class-mailpn-settings.php:203
+msgid "Mobile Font Size (px)"
+msgstr "Tamañu de fonte pa dispositivos móviles (px)"
+
+#: includes/class-mailpn-tutorial.php:220
+msgid "Monitor email activity in the Dashboard"
+msgstr "Supervise l'actividá del corréu electrónicu nel Panel de control"
+
+#: includes/class-mailpn-mailing.php:1307
+#: includes/class-mailpn-mailing.php:1429
+#: includes/class-mailpn-mailing.php:1525
+msgid "Monthly"
+msgstr "Mensual"
+
+#: includes/class-mailpn-post-type-mail.php:113
+msgid "Months"
+msgstr "Meses"
+
+#: includes/class-mailpn-ajax.php:1343
+msgid "MX records configured"
+msgstr "Rexistros MX configuraos"
+
+#: includes/class-mailpn-ajax.php:1343
+msgid "MX records not found"
+msgstr "Nun s'atoparon rexistros MX"
+
+#: includes/class-mailpn-tutorial.php:226
+msgid "Need help?"
+msgstr "¿Precises ayuda ?"
+
+#: includes/class-mailpn-common.php:300
+msgid "Network error"
+msgstr "Erru de red"
+
+#: includes/class-mailpn-taxonomies-mail.php:31
+msgid "New Mail category"
+msgstr "Categoría de corréu nuevu"
+
+#: includes/class-mailpn-taxonomies-rec.php:31
+msgid "New Mail Record category"
+msgstr "Nueva categoría de rexistru de corréu"
+
+#: includes/class-mailpn-mailing.php:2553
+#: includes/class-mailpn-mailing.php:2556
+msgid "New user"
+msgstr "Nuevu usuariu"
+
+#: includes/class-mailpn-settings.php:432
+msgid "New user creation welcome email"
+msgstr "Corréu electrónicu de bienvenida pa la creación de nuevos usuarios"
+
+#: includes/class-mailpn-settings.php:407
+msgid "New users active notifications"
+msgstr "Notificaciones actives de nuevos usuarios"
+
+#: includes/class-mailpn-notifications-manager.php:462
+msgid "Newsletter"
+msgstr "Boletín"
+
+#: includes/class-mailpn-ajax.php:2516 includes/class-mailpn-data.php:78
+msgid "Newsletter welcome email"
+msgstr "Corréu electrónicu de bienvenida al boletín informativu"
+
+#: includes/class-mailpn-tutorial.php:278
+msgid "Next"
+msgstr "Siguiente"
+
+#: includes/class-mailpn-common.php:253
+msgid "Next Batch"
+msgstr "Próximu llote"
+
+#: includes/class-mailpn-mailing.php:1312
+#: includes/class-mailpn-mailing.php:1435
+msgid "Next send:"
+msgstr "Siguiente unviada :"
+
+#: includes/class-mailpn-post-type-mail.php:753
+#, php-format
+msgid "Next: %s"
+msgstr "Siguiente : %s"
+
+#: includes/class-mailpn-forms.php:939
+msgid "No"
+msgstr "Non"
+
+#: includes/class-mailpn-notifications-manager.php:207
+msgid "No content available"
+msgstr "Nun hai conteníu disponible"
+
+#: includes/class-mailpn-dashboard.php:382
+#: includes/class-mailpn-dashboard.php:489
+msgid "No data for this period."
+msgstr "Nun hai datos pa esti períodu ."
+
+#: includes/class-mailpn-ajax.php:1283
+msgid "No email configured. Configure email in settings first."
+msgstr ""
+"Nun hai corréu electrónicu configuráu . Primero , configura el corréu "
+"electrónicu nos axustes."
+
+#: includes/class-mailpn-ajax.php:2541
+msgid "No email sends found through the mailpn system."
+msgstr ""
+"Nun s'atoparon unviaes de corréu electrónicu al traviés del sistema mailpn."
+
+#: includes/class-mailpn-common.php:236
+msgid "No emails pending in queue"
+msgstr "Nun hai correos electrónicos pindios na cola ."
+
+#: includes/class-mailpn-dashboard.php:749
+msgid "No emails sent in the last 7 days."
+msgstr "Nun s'unviaron correos electrónicos nos postreros 7 díes."
+
+#: includes/class-mailpn-common.php:264
+msgid "No error details available"
+msgstr "Nun hai detalles d'erru disponibles"
+
+#: includes/class-mailpn-common.php:298
+msgid "No errors in log"
+msgstr "Nun hai erros nel rexistru ."
+
+#: includes/class-mailpn-forms.php:131
+msgid "No file found"
+msgstr "Nun s'atopó nengún arquivu"
+
+#: includes/class-mailpn-forms.php:931
+msgid "No file uploaded"
+msgstr "Nun se xubió nengún arquivu"
+
+#: includes/class-mailpn-ajax.php:1449
+msgid "No headers provided"
+msgstr "Nun s'apurrieron encabezaos"
+
+#: includes/class-mailpn-forms.php:1021
+msgid "No images uploaded"
+msgstr "Nun hai imaxes cargaes"
+
+#: includes/class-mailpn-ajax.php:388
+msgid "No mail server configured (sendmail_path or mail() function)"
+msgstr ""
+"Nun hai nengún servidor de corréu configuráu (ruta d'unviada de corréu o "
+"función mail())."
+
+#: includes/class-mailpn-notifications.php:114
+msgid ""
+"No newsletter welcome emails configured in MailPN. Please, create one to "
+"make the newsletter work correctly."
+msgstr ""
+"Nun hai correos electrónicos de bienvenida pal boletín configuraos en "
+"MailPN. Por favor, crea unu por que'l boletín funcione correchamente ."
+
+#: includes/class-mailpn-notifications-manager.php:96
+msgid "No notifications found."
+msgstr "Nun s'atoparon notificaciones."
+
+#: includes/class-mailpn-dashboard.php:778
+msgid "No pending scheduled emails."
+msgstr "Nun hai correos electrónicos programaos pindios."
+
+#: includes/class-mailpn-forms.php:633
+msgid "No scan results yet. Click the button above to scan."
+msgstr ""
+"Entá nun hai resultancies del escanio . Fai clic nel botón de riba pa "
+"escaniar."
+
+#: includes/class-mailpn-post-type-mail.php:1340
+msgid ""
+"No scheduled sends at this time. Emails will be sent when new users "
+"register."
+msgstr ""
+"Enagora , nun hai unviaes programaes. van unviase correos electrónicos "
+"cuando se rexistren nuevos usuarios."
+
+#: includes/class-mailpn-forms.php:467
+#, php-format
+msgid "No users currently have the %s role."
+msgstr "Anguaño nengún usuariu tien el rol %s."
+
+#: includes/class-mailpn-ajax.php:667
+msgid "No users selected."
+msgstr "Nun s'escoyó nengún usuariu ."
+
+#: includes/class-mailpn-settings.php:716
+msgid "None"
+msgstr "Nengunu"
+
+#: includes/class-mailpn-common.php:283
+msgid "Not configured"
+msgstr "Non configuráu"
+
+#: includes/class-mailpn-common.php:280
+msgid "Not found"
+msgstr "Perdíu"
+
+#: includes/class-mailpn-post-type-rec.php:180
+msgid "Not Mail record found"
+msgstr "Nun s'atopó rexistru de corréu"
+
+#: includes/class-mailpn-post-type-rec.php:181
+msgid "Not Mail record found in Trash"
+msgstr "Nun s'atopó nengún rexistru de corréu na papelera"
+
+#: includes/class-mailpn-post-type-mail.php:381
+msgid "Not Mail template found"
+msgstr "Nun s'atopó la plantiya de corréu"
+
+#: includes/class-mailpn-post-type-mail.php:382
+msgid "Not Mail template found in Trash"
+msgstr "Plantiya de corréu ensin atopar na papelera"
+
+#: includes/class-mailpn-post-type-rec.php:639
+#: includes/class-mailpn-dashboard.php:431
+msgid "Not opened"
+msgstr "Non abiertu"
+
+#: includes/class-mailpn-ajax.php:1757
+msgid "Notification status updated successfully."
+msgstr "L'estáu de la notificación actualizóse correchamente ."
+
+#: includes/class-mailpn-notifications.php:49
+msgid "Notifications"
+msgstr "Notificaciones"
+
+#: includes/class-mailpn-forms.php:231
+msgid "Number (0-9)"
+msgstr "Númberu (0-9)"
+
+#: includes/class-mailpn-mailing.php:1396 includes/class-mailpn-common.php:248
+#: includes/class-mailpn-post-type-mail.php:732
+msgid "of"
+msgstr "de"
+
+#: includes/class-mailpn-data.php:74
+msgid "One time email"
+msgstr "Corréu electrónicu únicu"
+
+#: includes/class-mailpn-ajax.php:2511
+msgid "One-time email"
+msgstr "Corréu electrónicu únicu"
+
+#: includes/class-mailpn-post-type-mail.php:180
+msgid "Only send once"
+msgstr "Solo unviar una vegada"
+
+#: includes/class-mailpn-post-type-mail.php:247
+msgid "Only specific users will receive"
+msgstr "Namá usuarios específicos van recibir"
+
+#: includes/class-mailpn-post-type-mail.php:247
+msgid "Only users with specific role will receive"
+msgstr "Namá los usuarios con un rol específicu van recibir"
+
+#: includes/class-mailpn-forms.php:533
+msgid "Open email → Click three dots (⋮) → Show original"
+msgstr ""
+"Abrir corréu electrónicu → Faer clic nos trés puntos (⋮) → Amosar orixinal"
+
+#: includes/class-mailpn-forms.php:534
+msgid "Open email → File → Properties → Copy from \"Internet headers\""
+msgstr ""
+"Abrir corréu electrónicu → Archivo → Propiedaes → Copiar dende "
+"\"Encabezadures d'Internet\""
+
+#: includes/class-mailpn-forms.php:535
+msgid "Open email → More → View raw message"
+msgstr "Abrir corréu electrónicu → Más → Ver mensaxe orixinal"
+
+#: includes/class-mailpn-forms.php:582
+msgid "Open Mail-Tester"
+msgstr "Probador de corréu abiertu"
+
+#: includes/admin/class-mailpn-admin.php:215
+msgid "Open rate"
+msgstr "Tasa d'apertura"
+
+#: includes/class-mailpn-dashboard.php:664
+#: includes/admin/class-mailpn-admin.php:124
+#, php-format
+msgid "Open rate (%s)"
+msgstr "Tasa d'apertura (%s)"
+
+#: includes/class-mailpn-ajax.php:1396
+msgid "Open tracking disabled - no JavaScript in emails"
+msgstr ""
+"Siguimientu d'apertura desactiváu : nun se dexa JavaScript nos correos "
+"electrónicos."
+
+#: includes/class-mailpn-ajax.php:1403
+msgid ""
+"Open tracking enabled - uses inline JavaScript which may affect spam score"
+msgstr ""
+"Siguimientu d'apertura habilitáu : utiliza JavaScript en llínea , lo que "
+"puede afectar la puntuación de spam."
+
+#: includes/class-mailpn-post-type-rec.php:450
+#: includes/class-mailpn-post-type-rec.php:567
+#: includes/class-mailpn-dashboard.php:431
+#: includes/class-mailpn-notifications-manager.php:177
+#: includes/admin/class-mailpn-admin.php:141
+msgid "Opened"
+msgstr "Abiertu"
+
+#: includes/admin/class-mailpn-admin.php:214
+msgid "Opened emails"
+msgstr "Correos electrónicos abiertos"
+
+#: includes/class-mailpn-notifications.php:43
+msgid "Oppps! We are not able to unsubscribe your account."
+msgstr "¡Ups! Nun podemos atayar la to cuenta ."
+
+#: includes/class-mailpn-post-type-mail.php:67
+msgid ""
+"Optional subtitle that will be displayed below the title in the email body."
+msgstr ""
+"Subtítulu opcional que se va amosar debaxo del títulu nel cuerpu del corréu "
+"electrónicu ."
+
+#: includes/class-mailpn-notifications-manager.php:465
+msgid "Order Complete"
+msgstr "Pidíu completáu"
+
+#: includes/class-mailpn-notifications-manager.php:464
+msgid "Order Confirmation"
+msgstr "Confirmación del pidíu"
+
+#: includes/class-mailpn-forms.php:411 includes/class-mailpn-forms.php:427
+msgid "Order element"
+msgstr "Ordenar elementu"
+
+#: includes/class-mailpn-common.php:214
+msgid "Ordered element"
+msgstr "Elementu ordenáu"
+
+#. Author of the plugin
+msgid "Padres en la Nube"
+msgstr "Padres na Nube"
+
+#: includes/class-mailpn-taxonomies-mail.php:26
+#| msgid "Parent Recipe category"
+msgid "Parent Mail category"
+msgstr "Categoría cimera de correo"
+
+#: includes/class-mailpn-taxonomies-mail.php:27
+#| msgid "Parent Recipe category:"
+msgid "Parent Mail category:"
+msgstr "Categoría cimera de corréu:"
+
+#: includes/class-mailpn-post-type-rec.php:172
+msgid "Parent Mail record"
+msgstr "Rexistru de corréu cimeru"
+
+#: includes/class-mailpn-taxonomies-rec.php:26
+msgid "Parent Mail Record category"
+msgstr "Categoría cimera de rexistru de correo"
+
+#: includes/class-mailpn-taxonomies-rec.php:27
+msgid "Parent Mail Record category:"
+msgstr "Categoría cimera de rexistru de corréu:"
+
+#: includes/class-mailpn-post-type-mail.php:373
+msgid "Parent Mail template"
+msgstr "Plantilla de corréu cimera"
+
+#: includes/class-mailpn-common.php:277
+msgid "Passed"
+msgstr "Aprobáu"
+
+#: includes/class-mailpn-ajax.php:2318
+msgid "Password is empty"
+msgstr "La contraseña ta vacida ."
+
+#: includes/class-mailpn-notifications-manager.php:463
+msgid "Password Reset"
+msgstr "Restablecer contraseña"
+
+#: includes/class-mailpn-mailing.php:2509
+msgid "Password reset"
+msgstr "Restablecer contraseña"
+
+#: includes/class-mailpn-ajax.php:2508 includes/class-mailpn-data.php:81
+msgid "Password reset email"
+msgstr "Corréu electrónicu de restablecimiento de contraseña"
+
+#: includes/class-mailpn-forms.php:223
+msgid "Password strength checker"
+msgstr "Comprobador de la fortaleza de la contraseña"
+
+#: includes/class-mailpn-forms.php:541
+msgid "Paste complete email headers here:"
+msgstr "Pega equí les encabezadures completes del corréu electrónicu :"
+
+#: includes/class-mailpn-common.php:287
+msgid "Paste email headers"
+msgstr "Pegar encabezaos de corréu electrónicu"
+
+#: includes/class-mailpn-forms.php:574
+msgid "Paste it below and click \"Send Test Email\""
+msgstr "Pégalo de siguío y fai clic en \"Unviar corréu electrónicu de prueba\"."
+
+#: includes/class-mailpn-forms.php:588
+msgid "Paste the test email address:"
+msgstr "Pega la dirección de corréu electrónicu de prueba :"
+
+#: includes/class-mailpn-common.php:224
+#| msgid "PAUSED"
+msgid "Paused"
+msgstr "En posa"
+
+#: includes/class-mailpn-common.php:226
+msgid "Paused due to consecutive errors"
+msgstr "Posa  por cuenta d'erros consecutivos"
+
+#: includes/class-mailpn-common.php:227
+msgid "Paused due to daily limit"
+msgstr "Pausáu debíu a la llende diaria"
+
+#: includes/class-mailpn-common.php:233
+msgid "Pending Emails"
+msgstr "Correos electrónicos pindios"
+
+#: includes/class-mailpn-mailing.php:1729
+#: includes/class-mailpn-post-type-mail.php:1305
+msgid "Pending registrations (%d)"
+msgstr "Rexistros pindios (%d)"
+
+#: includes/class-mailpn-dashboard.php:680
+msgid "Pending scheduled"
+msgstr "Rimada de programación"
+
+#: includes/class-mailpn-dashboard.php:734
+msgid "Pending Scheduled Emails"
+msgstr "Correos electrónicos programaos pindios"
+
+#: includes/class-mailpn-settings.php:2135
+msgid "per hour"
+msgstr "per hora"
+
+#: includes/class-mailpn-dashboard.php:622
+msgid "Period:"
+msgstr "Períodu :"
+
+#: includes/class-mailpn-ajax.php:2512
+msgid "Periodic email"
+msgstr "Corréu electrónicu periódicu"
+
+#: includes/class-mailpn-data.php:75
+msgid "Periodic time email"
+msgstr "Corréu electrónicu periódicu"
+
+#: includes/class-mailpn-tutorial.php:153
+msgid ""
+"Personalize the appearance of your emails with fonts, colors, and styles. "
+"See changes in real-time with the live preview."
+msgstr ""
+"Personaliza l'aspeutu de los tos correos electrónicos con fontes, colores y "
+"estilos. Repara los cambeos en tiempu real cola vista previa en directu ."
+
+#: includes/class-mailpn-common.php:196
+msgid "Please create a new user or login to save the information."
+msgstr ""
+"Por favor crea un nuevu usuariu o empecipia sesión pa guardar la "
+"información."
+
+#: includes/class-mailpn-ajax.php:1687
+msgid "Please enter a search term."
+msgstr "Por favor, introduz un términu de busca ."
+
+#: includes/class-mailpn-ajax.php:1603
+msgid "Please provide a valid email address"
+msgstr "Por favor, apurra una dirección de corréu electrónicu válida ."
+
+#: includes/class-mailpn-mailing.php:2501
+msgid "please report it"
+msgstr "Por favor repórtalo"
+
+#: includes/class-mailpn-notifications.php:52
+msgid "Please, login to edit your preferences."
+msgstr "Por favor, empecipia sesión pa editar les tos preferencies."
+
+#: includes/class-mailpn-ajax.php:2547 includes/class-mailpn-forms.php:639
+msgid "Plugin"
+msgstr "Plugin"
+
+#: includes/class-mailpn-settings.php:651
+msgid "Plugin Email Scanner"
+msgstr "Escáner de corréu electrónicu (plugin)"
+
+#: includes/class-mailpn-settings.php:1113
+#: includes/class-mailpn-dashboard.php:614
+#: includes/class-mailpn-dashboard.php:614
+msgid "Plugin main Banner"
+msgstr "Banner principal del complementu"
+
+#: includes/class-mailpn-ajax.php:2315
+msgid "Port is empty"
+msgstr "El puertu ta vacíu"
+
+#: includes/class-mailpn-functions-post.php:140
+msgid "Post creation failed, could not find original post:"
+msgstr ""
+"Erru na creación de la publicación, non pudo atopase la publicación "
+"orixinal:"
+
+#: includes/class-mailpn-ajax.php:493
+msgid "Post not found"
+msgstr "Publicación non atopada"
+
+#: includes/class-mailpn-post-type-rec.php:169
+msgctxt "Post Type general name"
+msgid "Mail records"
+msgstr "Rexistros de correo"
+
+#: includes/class-mailpn-post-type-mail.php:370
+msgctxt "Post Type general name"
+msgid "Mail templates"
+msgstr "Plantiyes de correo"
+
+#: includes/class-mailpn-post-type-rec.php:170
+msgctxt "Post Type singular name"
+msgid "Mail record"
+msgstr "Rexistru de corréu"
+
+#: includes/class-mailpn-post-type-mail.php:371
+msgctxt "Post Type singular name"
+msgid "Mail template"
+msgstr "Plantilla de correo"
+
+#: includes/class-mailpn-post-type-mail.php:270
+msgid "Priority welcome email"
+msgstr "Corréu electrónicu de bienvenida prioritariu"
+
+#: includes/class-mailpn-common.php:242
+msgid "Processing queue"
+msgstr "Cola de procesamiento"
+
+#: includes/class-mailpn-common.php:155
+msgid "Processing..."
+msgstr "Tratamientu ..."
+
+#: includes/class-mailpn-ajax.php:2507
+msgid "Programmatic email (inline content)"
+msgstr "Corréu electrónicu programáticu (conteníu en llínea )"
+
+#: includes/class-mailpn-mailing.php:1515
+#: includes/class-mailpn-mailing.php:1615
+msgid "Publish or update to begin sending."
+msgstr "Publicar o actualizar pa empezar a unviar."
+
+#: includes/class-mailpn-ajax.php:2513 includes/class-mailpn-data.php:76
+msgid "Published content email"
+msgstr "Corréu electrónicu con conteníu publicáu"
+
+#: includes/class-mailpn-common.php:222
+msgid "Queue Details"
+msgstr "Detalles de la cola"
+
+#: includes/class-mailpn-mailing.php:1449
+msgid "Queue Paused"
+msgstr "Cola en posa"
+
+#: includes/class-mailpn-common.php:241
+msgid "Queue resumed successfully"
+msgstr "La cola volver a entamar correchamente ."
+
+#: includes/class-mailpn-common.php:223
+msgid "Queue Status"
+msgstr "Estáu de la cola"
+
+#: includes/class-mailpn-common.php:231
+msgid "Rate limit"
+msgstr "Llende de tasa"
+
+#: includes/class-mailpn-forms.php:622
+msgid "Re-scan"
+msgstr "Volver escaniar"
+
+#: includes/class-mailpn-post-type-mail.php:819
+msgid "Ready"
+msgstr "Llistu"
+
+#: includes/class-mailpn-ajax.php:337
+msgid "real-time"
+msgstr "en tiempu real"
+
+#: includes/class-mailpn-common.php:294
+msgid "Recent errors from all email sending attempts"
+msgstr "Erros recién en tolos intentos d'unviada de corréu electrónicu"
+
+#: includes/class-mailpn-common.php:260
+#: includes/class-mailpn-post-type-rec.php:445
+#: includes/class-mailpn-dashboard.php:394
+#: includes/class-mailpn-dashboard.php:756
+#: includes/class-mailpn-dashboard.php:785
+msgid "Recipient"
+msgstr "Beneficiariu"
+
+#: includes/class-mailpn-post-type-rec.php:112
+msgid "Recipient Email"
+msgstr "Correo electrónicu del destinatario"
+
+#: includes/class-mailpn-post-type-rec.php:113
+msgid "Recipient email address"
+msgstr "Dirección de corréu electrónicu del destinatario"
+
+#: includes/class-mailpn-common.php:284
+#: includes/class-mailpn-settings.php:1257
+msgid "Recommended"
+msgstr "Encamentáu"
+
+#: includes/class-mailpn-settings.php:1243
+msgid "Recommended Plugins"
+msgstr "Plugins encamentaos"
+
+#: includes/class-mailpn-settings.php:1219
+msgid "Recommended plugins"
+msgstr "Plugins encamentaos"
+
+#: includes/class-mailpn-common.php:269
+msgid "Record ID"
+msgstr "DÍI de rexistru"
+
+#: includes/class-mailpn-forms.php:480
+#, php-format
+msgid "Remove %s Role"
+msgstr "Esaniciar el rol %s"
+
+#: includes/class-mailpn-forms.php:415 includes/class-mailpn-forms.php:431
+msgid "Remove element"
+msgstr "Esaniciar elementu"
+
+#: includes/class-mailpn-common.php:244
+msgid "Remove from queue"
+msgstr "Esaniciar de la cola"
+
+#: includes/class-mailpn-settings.php:896
+msgid "Remove plugin options on deactivation"
+msgstr "Esaniciar opciones de complementos al desactivar."
+
+#: includes/class-mailpn-forms.php:789 includes/class-mailpn-forms.php:869
+msgid "Required field"
+msgstr "Riolo obligatorio"
+
+#: includes/class-mailpn-common.php:215
+msgid "Resend emails with errors"
+msgstr "Reenviar correos electrónicos con erros"
+
+#: includes/class-mailpn-mailing.php:1357
+msgid "Resend errors"
+msgstr "Erros de reenvío"
+
+#: includes/class-mailpn-mailing.php:1352
+msgid "Resend to all"
+msgstr "Reenviar a toos"
+
+#: includes/class-mailpn-mailing.php:2495
+msgid "Reset your password"
+msgstr "Restablecer la to contraseña"
+
+#: includes/class-mailpn-ajax.php:343
+msgid "Responsive design"
+msgstr "Diseñu adaptable"
+
+#: includes/class-mailpn-post-type-rec.php:446
+msgid "Result"
+msgstr "Resultancia"
+
+#: includes/class-mailpn-mailing.php:1468 includes/class-mailpn-common.php:240
+msgid "Resume Queue"
+msgstr "Volver a entamar la cola"
+
+#: includes/class-mailpn-common.php:239
+msgid "Resuming..."
+msgstr "Volviendo a entamar..."
+
+#: includes/class-mailpn-post-type-rec.php:551
+msgid "Retry"
+msgstr "Reintentar"
+
+#: includes/class-mailpn-ajax.php:1537
+#, php-format
+msgid "Return-Path configured: %s"
+msgstr "Ruta de torna configurada : %s"
+
+#: includes/class-mailpn-ajax.php:1544
+msgid "Return-Path not found"
+msgstr "Ruta de torna ensin atopar"
+
+#: includes/class-mailpn-post-type-mail.php:260
+#: includes/class-mailpn-post-type-mail.php:261
+msgid "Roles receiving the email"
+msgstr "Roles que reciben el corréu electrónicu"
+
+#: includes/class-mailpn-post-type-mail.php:621
+msgid "Roles receiving this email"
+msgstr "Roles que reciben esti corréu electrónicu"
+
+#: includes/class-mailpn-settings.php:1161
+#: includes/class-mailpn-settings.php:1233
+msgid "Save options"
+msgstr "Guardar opciones"
+
+#: includes/class-mailpn-common.php:197
+msgid "Saved successfully"
+msgstr "Guardáu con ésitu"
+
+#: includes/class-mailpn-settings.php:652
+msgid ""
+"Scan all active plugins for wp_mail() calls to identify which plugins send "
+"emails."
+msgstr ""
+"Analiza tolos plugins activos en busca de llamaes a wp_mail() pa identificar"
+" qué plugins unvien correos electrónicos."
+
+#: includes/class-mailpn-forms.php:622
+msgid "Scan Plugins for Emails"
+msgstr "Escanie los complementos en busca de correos electrónicos"
+
+#: includes/class-mailpn-ajax.php:2064
+#, php-format
+msgid "Scanner Test: %s (line %d)"
+msgstr "Prueba del escáner: %s (llínea %d)"
+
+#: includes/class-mailpn-tutorial.php:95
+msgid "Schedule and queue email delivery"
+msgstr "Programar y poner en cola la entrega de correos electrónicos"
+
+#: includes/class-mailpn-post-type-mail.php:782
+msgid "Scheduled"
+msgstr "Programáu"
+
+#: includes/class-mailpn-dashboard.php:784
+msgid "Scheduled Date"
+msgstr "Fecha programada"
+
+#: includes/class-mailpn-mailing.php:1660
+#: includes/class-mailpn-post-type-mail.php:983
+#: includes/class-mailpn-post-type-mail.php:1236
+#| msgid "Scheduled Time"
+msgid "Scheduled date"
+msgstr "Fecha programada"
+
+#: includes/class-mailpn-common.php:258
+msgid "Scheduled for"
+msgstr "Programáu pa"
+
+#: includes/class-mailpn-mailing.php:1654
+#: includes/class-mailpn-post-type-mail.php:1230
+msgid "Scheduled sends (%d)"
+msgstr "Unviaes programaes (%d)"
+
+#: includes/class-mailpn-mailing.php:1513
+msgid "Scheduled — will be sent on the next cron cycle."
+msgstr "Programáu : va unviar nel próximu ciclu de cron."
+
+#: includes/class-mailpn-post-type-mail.php:708
+#, php-format
+msgid "Scheduled: %s"
+msgstr "Programáu : %s"
+
+#: includes/class-mailpn-forms.php:725
+msgid "Search"
+msgstr "Buscar"
+
+#: includes/admin/class-mailpn-admin.php:107
+msgid "Search emails..."
+msgstr "Buscar correos electrónicos..."
+
+#: includes/class-mailpn-taxonomies-mail.php:24
+#| msgid "Search Recipe categories"
+msgid "Search Mail categories"
+msgstr "Buscar categoríes de corréu"
+
+#: includes/class-mailpn-taxonomies-rec.php:24
+msgid "Search Mail Record categories"
+msgstr "Buscar categoríes de rexistros de corréu"
+
+#: includes/class-mailpn-post-type-rec.php:179
+msgid "Search Mail records"
+msgstr "Buscar rexistros de corréu"
+
+#: includes/class-mailpn-post-type-mail.php:380
+msgid "Search Mail templates"
+msgstr "Buscar plantiyes de corréu"
+
+#: includes/class-mailpn-forms.php:717
+msgid "Search user by email or name:"
+msgstr "Buscar usuariu per corréu electrónicu o nome :"
+
+#: includes/class-mailpn-forms.php:733
+msgid "Searching users..."
+msgstr "Buscando usuarios..."
+
+#: includes/class-mailpn-ajax.php:330
+msgid "Secondary Subtitle (H2)"
+msgstr "Subtítulu secundariu (H2)"
+
+#: includes/class-mailpn-ajax.php:654
+msgid "Security check failed."
+msgstr "Falló la comprobación de seguridá ."
+
+#: includes/class-mailpn-settings.php:2025
+#: includes/class-mailpn-settings.php:2045
+msgid "Security check failed: invalid nonce"
+msgstr "Erru na comprobación de seguridá : nonce non válidu"
+
+#: includes/class-mailpn-ajax-nopriv.php:34 includes/class-mailpn-ajax.php:34
+msgid "Security check failed: Invalid nonce."
+msgstr "Erru na comprobación de seguridá : nonce non válidu ."
+
+#: includes/class-mailpn-ajax-nopriv.php:25 includes/class-mailpn-ajax.php:25
+msgid "Security check failed: Nonce is required."
+msgstr "Erru na comprobación de seguridá : ríquese Nonce."
+
+#: includes/class-mailpn-forms.php:276
+msgid "Select an option"
+msgstr "Escueye una opción"
+
+#: includes/class-mailpn-common.php:208
+msgid "Select audio"
+msgstr "Escoyer audiu"
+
+#: includes/class-mailpn-common.php:209
+msgid "Select audios"
+msgstr "Escoyer audios"
+
+#: includes/class-mailpn-common.php:212
+msgid "Select file"
+msgstr "Escueye arquivu"
+
+#: includes/class-mailpn-common.php:213
+msgid "Select files"
+msgstr "Escueye arquivos"
+
+#: includes/class-mailpn-common.php:200
+msgid "Select image"
+msgstr "Escoyer imaxe"
+
+#: includes/class-mailpn-common.php:201
+msgid "Select images"
+msgstr "Escoyer imaxes"
+
+#: includes/class-mailpn-settings.php:162
+msgid "Select the font family for email content."
+msgstr "Escueye la familia tipográfica pal conteníu del corréu electrónicu ."
+
+#: includes/class-mailpn-post-type-mail.php:119
+#: includes/class-mailpn-post-type-mail.php:209
+#: includes/class-mailpn-post-type-mail.php:239
+msgid "Select time unit"
+msgstr "Escoyer unidá de tiempu"
+
+#: includes/class-mailpn-forms.php:470
+msgid "Select Users"
+msgstr "Escoyer usuarios"
+
+#: includes/class-mailpn-common.php:204
+msgid "Select video"
+msgstr "Escoyer vídeu"
+
+#: includes/class-mailpn-common.php:205
+msgid "Select videos"
+msgstr "Escoyer vídeos"
+
+#: includes/class-mailpn-mailing.php:1343
+#: includes/class-mailpn-mailing.php:1485
+#: includes/class-mailpn-mailing.php:1540
+msgid "Send"
+msgstr "Unviar"
+
+#: includes/class-mailpn-settings.php:461
+msgid "Send a custom Password reset email instead of the WP template."
+msgstr ""
+"Unvia un corréu electrónicu de restablecimiento de contraseña personalizáu "
+"en llugar de la plantiya de WP."
+
+#: includes/class-mailpn-settings.php:433
+msgid "Send a New user creation welcome email instead of the WP template."
+msgstr ""
+"Unvia un corréu electrónicu de bienvenida pa la creación d'un nuevu usuariu "
+"en llugar de la plantiya de WP."
+
+#: includes/class-mailpn-settings.php:827
+msgid ""
+"Send a test email to yourself, then copy and paste the complete email "
+"headers here for deep analysis. This will check authentication results, DKIM"
+" signatures, SPF validation, and more."
+msgstr ""
+"Únviate un corréu electrónicu de prueba y depués copia y pega equí les "
+"encabezadures completes pa un analís refechu . Esto va verificar les "
+"resultancies de autenticación, les firmes DKIM, la validación SPF y más."
+
+#: includes/class-mailpn-settings.php:618
+msgid ""
+"Send an email to the administrator account whenever an error is produced on "
+"sending. It can reduce dramatically the number of emails sent to the users."
+msgstr ""
+"Unvia un corréu electrónicu a la cuenta d'alministrador cada vez que se "
+"produza un erru d'unviada. Esto puede amenorgar drásticamente la cantidá de "
+"correos electrónicos unviaos a los usuarios."
+
+#: includes/class-mailpn-settings.php:617
+msgid "Send errors to admin account"
+msgstr "Unviar erros a la cuenta d'alministrador"
+
+#: includes/class-mailpn-post-type-mail.php:1019
+#: includes/class-mailpn-post-type-mail.php:1181
+msgid "Send history"
+msgstr "Unviar historial"
+
+#: includes/class-mailpn-post-type-mail.php:930
+msgid "Send overview"
+msgstr "Unviar resume"
+
+#: includes/class-mailpn-ajax.php:2592 includes/class-mailpn-forms.php:685
+msgid "Send Test"
+msgstr "Unviar prueba"
+
+#: includes/class-mailpn-common.php:291 includes/class-mailpn-forms.php:597
+msgid "Send Test Email"
+msgstr "Unviar corréu electrónicu de prueba"
+
+#: includes/class-mailpn-mailing.php:1368
+#: includes/class-mailpn-mailing.php:1499
+#: includes/class-mailpn-mailing.php:1553
+#: includes/class-mailpn-mailing.php:1779
+#: includes/class-mailpn-mailing.php:2570
+msgid "Send test email"
+msgstr "Unviar corréu electrónicu de prueba"
+
+#: includes/class-mailpn-ajax.php:2334
+msgid "Sender email (From) is not configured in plugin settings"
+msgstr ""
+"El corréu electrónicu del remitente (From) nun ta configuráu na "
+"configuración del plugin."
+
+#: includes/class-mailpn-post-type-mail.php:666
+msgid "Sending delay"
+msgstr "Retrasu na unviada"
+
+#: includes/class-mailpn-common.php:229
+msgid "Sending Limits"
+msgstr "Llendes de envío"
+
+#: includes/class-mailpn-common.php:254
+msgid "Sending now"
+msgstr "Unviando agora"
+
+#: includes/class-mailpn-post-type-mail.php:130
+#: includes/class-mailpn-post-type-mail.php:131
+#: includes/class-mailpn-post-type-mail.php:160
+#: includes/class-mailpn-post-type-mail.php:161
+#: includes/class-mailpn-post-type-mail.php:170
+#: includes/class-mailpn-post-type-mail.php:171
+msgid "Sending period"
+msgstr "Periodu d'unviada"
+
+#: includes/class-mailpn-mailing.php:1454
+msgid ""
+"Sending stopped automatically due to %d consecutive errors (limit: %d)."
+msgstr ""
+"La unviada detúvose automáticamente por cuenta de %d erros consecutivos "
+"(llende : %d)."
+
+#: includes/class-mailpn-common.php:257
+msgid "Sending tomorrow"
+msgstr "Unviar mañana"
+
+#: includes/class-mailpn-mailing.php:1389 includes/class-mailpn-common.php:219
+#: includes/class-mailpn-post-type-mail.php:729
+#| msgid "Sending"
+msgid "Sending..."
+msgstr "Unviando ..."
+
+#: includes/class-mailpn-settings.php:1083
+#: includes/class-mailpn-settings.php:1084
+msgid "Sendings"
+msgstr "Envío"
+
+#: includes/class-mailpn-ajax.php:2328
+msgid ""
+"sendmail_path is not configured on this server — PHP mail() may not work"
+msgstr ""
+"sendmail_path nun ta configuráu nesti servidor; ye posible que la función "
+"mail() de PHP nun funcione ."
+
+#: includes/class-mailpn-mailing.php:1370
+#: includes/class-mailpn-mailing.php:1501
+#: includes/class-mailpn-mailing.php:1555
+#: includes/class-mailpn-mailing.php:1781
+msgid "Sends to your email, bypassing queue"
+msgstr ""
+"Unvia el corréu electrónicu directamente a la to bandexa d'entrada, ensin "
+"pasar pola cola ."
+
+#: includes/class-mailpn-mailing.php:1290
+#: includes/class-mailpn-post-type-mail.php:763
+#: includes/class-mailpn-post-type-mail.php:810
+#: includes/admin/class-mailpn-admin.php:140
+msgid "Sent"
+msgstr "Unviáu"
+
+#: includes/admin/class-mailpn-admin.php:222
+msgid "Sent emails"
+msgstr "Correos electrónicos unviaos"
+
+#: includes/class-mailpn-ajax.php:335
+msgid "sent from the MAILPN plugin. You can customize the"
+msgstr "unviáu dende el plugin MAILPN. Puedes personalizar el"
+
+#: includes/class-mailpn-post-type-rec.php:537
+msgid "Sent from:"
+msgstr "Unviáu dende :"
+
+#: includes/class-mailpn-notifications-manager.php:167
+msgid "Sent successfully"
+msgstr "Unviáu correchamente"
+
+#: includes/class-mailpn-common.php:230 includes/class-mailpn-common.php:251
+msgid "Sent today"
+msgstr "Unviáu güei"
+
+#: includes/admin/class-mailpn-admin.php:217
+msgid "Sent vs Opened"
+msgstr "Unviaos vs. Abiertos"
+
+#: includes/class-mailpn-common.php:267
+msgid "Server IP"
+msgstr "Dirección IP del servidor"
+
+#: includes/class-mailpn-post-type-rec.php:92
+msgid "Server IP Address"
+msgstr "Dirección IP del servidor"
+
+#: includes/class-mailpn-tutorial.php:187
+msgid "Set authentication credentials"
+msgstr "Establecer credenciales de autenticación"
+
+#: includes/class-mailpn-settings.php:598
+msgid ""
+"Set the addresses that will be excluded from the email sending. You can set "
+"the addresses separated by commas."
+msgstr ""
+"Define les direcciones que se van escluyir de la unviada de correos "
+"electrónicos. Puedes dixebrales por comes."
+
+#: includes/class-mailpn-settings.php:532
+msgid ""
+"Set the domains that will be excluded from the email sending. You can set "
+"the domains separated by commas."
+msgstr ""
+"Define los dominios que se van escluyir de la unviada de correos "
+"electrónicos. Puedes dixebralos por comes."
+
+#: includes/class-mailpn-settings.php:508
+msgid ""
+"Set the email addresses or domains that will be excluded from the email "
+"sending."
+msgstr ""
+"Establez les direcciones de corréu electrónicu o dominios que se van "
+"escluyir de la unviada de corréu electrónicu ."
+
+#: includes/class-mailpn-settings.php:565
+msgid ""
+"Set the email addresses that will be allowed to receive emails even if their"
+" domain is excluded."
+msgstr ""
+"Configura les direcciones de corréu electrónicu que van poder recibir "
+"correos inclusive si el to dominiu ta escluyíu ."
+
+#: includes/class-mailpn-settings.php:626
+msgid ""
+"Set the maximum number of consecutive errors allowed before stopping the "
+"sending process. When this limit is reached, the queue will be paused and an"
+" email will be sent to the administrator. Default: 10, Minimum: 1."
+msgstr ""
+"Establez el númberu máximu d'erros consecutivos dexaos antes de detener el "
+"procesu d'unviada. Cuando s'algame esta llende , la cola se pausará y va "
+"unviase un corréu electrónicu al alministrador. Valor predeterminado: 10. "
+"Valor mínimu : 1."
+
+#: includes/class-mailpn-settings.php:399
+msgid ""
+"Set the maximum number of emails that can be sent per day. Check your mail "
+"server settings and the system will automatically be adjusted to this "
+"number. Default is 500."
+msgstr ""
+"Establez el númberu máximu de correos electrónicos que pueden unviase per "
+"día . Verifica la configuración del to servidor de corréu y el sistema va "
+"afaese automáticamente a esti númberu . Por defectu ye 500."
+
+#: includes/class-mailpn-settings.php:385
+#| msgid ""
+#| "Set the number of emails that the system will send every 10 mimutes. Default"
+#| " emails sent will be 5."
+msgid ""
+"Set the number of emails that the system will send every 10 minutes. Default"
+" emails sent will be 5."
+msgstr ""
+"Establez la cantidá de correos electrónicos que'l sistema va unviar cada 10 "
+"minutos. El númberu predeterminado de correos electrónicos unviaos va ser 5."
+
+#: includes/class-mailpn-settings.php:377
+msgid "Set the way in which the emails will be sent."
+msgstr "Establez la forma en que se van unviar los correos electrónicos."
+
+#: includes/class-mailpn-tutorial.php:124
+msgid ""
+"Set up your email sender information, header and footer images, and legal "
+"details."
+msgstr ""
+"Configura la información del remitente del to corréu electrónicu , les "
+"imaxes de la encabezadura y pie de páxina , y los detalles llegales."
+
+#: includes/class-mailpn-settings.php:1065
+#: includes/class-mailpn-settings.php:1066
+#: includes/class-mailpn-settings.php:2098
+msgid "Settings"
+msgstr "Axustes"
+
+#: includes/class-mailpn-settings.php:1298
+msgid "Settings imported successfully. Reloading..."
+msgstr "Configuración importada correchamente . Recargando ..."
+
+#: includes/class-mailpn-post-type-mail.php:50
+msgid "Shortcodes"
+msgstr "Códigos curtios"
+
+#: includes/class-mailpn-ajax.php:2601 includes/class-mailpn-forms.php:694
+msgid "Show code context"
+msgstr "Amosar contestu del códigu"
+
+#: includes/class-mailpn-settings.php:886
+msgid "Show settings banner image"
+msgstr "Amosar imaxe de banner de configuración"
+
+#: includes/class-mailpn-settings.php:887
+msgid "Show the banner image at the top of the settings page."
+msgstr ""
+"Amosar la imaxe del banner na parte cimera de la páxina de configuración."
+
+#: includes/class-mailpn-common.php:247
+msgid "Showing"
+msgstr "Amosando"
+
+#: includes/class-mailpn-common.php:234
+msgid "Showing first 10 of {count}"
+msgstr "Amosando los primeres 10 de {count}"
+
+#: includes/class-mailpn-common.php:235
+msgid "Showing first 30 of {count}"
+msgstr "Amosando los primeres 30 de {count}"
+
+#: includes/class-mailpn-common.php:220
+msgid "Showing {showing} of {total} errors"
+msgstr "Amosando {showing} de {total} erros"
+
+#: includes/class-mailpn-ajax.php:1634
+msgid "Site:"
+msgstr "Sitiu :"
+
+#: includes/class-mailpn-tutorial.php:87
+#: includes/class-mailpn-tutorial.php:119
+#: includes/class-mailpn-tutorial.php:148
+#: includes/class-mailpn-tutorial.php:179
+msgid "Skip tutorial"
+msgstr "Saltar tutorial"
+
+#: includes/class-mailpn-settings.php:731
+msgid "SMTP Authentication"
+msgstr "Autenticación SMTP"
+
+#: includes/class-mailpn-common.php:276 includes/class-mailpn-tutorial.php:178
+#: includes/class-mailpn-settings.php:671
+msgid "SMTP Configuration"
+msgstr "Configuración SMTP"
+
+#: includes/class-mailpn-ajax.php:1359
+#, php-format
+msgid "SMTP enabled (%s:%s with %s)"
+msgstr "SMTP habilitáu (%s:%s con %s)"
+
+#: includes/class-mailpn-settings.php:692
+msgid "SMTP Host"
+msgstr "Host SMTP"
+
+#: includes/class-mailpn-ajax.php:372
+msgid "SMTP Host is empty"
+msgstr "El servidor SMTP ta vacíu ."
+
+#: includes/class-mailpn-ajax.php:2326
+msgid "SMTP is disabled, using server PHP mail()"
+msgstr "SMTP ta evacuáu , ta utilizándose el servidor PHP mail()."
+
+#: includes/class-mailpn-ajax.php:2323
+msgid ""
+"SMTP is enabled and configured. The server may have rejected the connection "
+"or the credentials may be incorrect"
+msgstr ""
+"SMTP ta habilitáu y configuráu . Ye posible que'l servidor refugara la "
+"conexón o que les credenciales sían incorrectes."
+
+#: includes/class-mailpn-ajax.php:2321
+msgid "SMTP is enabled but has configuration issues"
+msgstr "SMTP ta habilitáu pero tien problemes de configuración."
+
+#: includes/class-mailpn-ajax.php:1366
+msgid ""
+"SMTP not configured. Using PHP mail() function may have lower "
+"deliverability."
+msgstr ""
+"SMTP nun ta configuráu . L'usu de la función mail() de PHP puede tener una "
+"menor tasa d'entrega."
+
+#: includes/class-mailpn-settings.php:755
+msgid "SMTP Password"
+msgstr "Contraseña SMTP"
+
+#: includes/class-mailpn-ajax.php:382
+msgid "SMTP Password is empty"
+msgstr "La contraseña SMTP ta vacida ."
+
+#: includes/class-mailpn-settings.php:704
+msgid "SMTP Port"
+msgstr "Puertu SMTP"
+
+#: includes/class-mailpn-ajax.php:375
+msgid "SMTP Port is empty"
+msgstr "El puertu SMTP ta vacíu ."
+
+#: includes/class-mailpn-settings.php:720
+msgid "SMTP Security"
+msgstr "Seguridá SMTP"
+
+#: includes/class-mailpn-settings.php:742
+msgid "SMTP Username"
+msgstr "Nome d'usuariu SMTP"
+
+#: includes/class-mailpn-ajax.php:379
+msgid "SMTP Username is empty"
+msgstr "El nome d'usuariu SMTP ta vacíu ."
+
+#: includes/class-mailpn-ajax.php:1642
+msgid "SMTP:"
+msgstr "SMTP:"
+
+#: includes/class-mailpn-post-type-rec.php:231
+#: includes/class-mailpn-post-type-mail.php:433
+msgid "Sorry, you are not allowed to access this endpoint."
+msgstr "Sentir, nun tienes permisu p'aportar a esti puntu final."
+
+#: includes/class-mailpn-ajax.php:2035
+msgid "Source file not found."
+msgstr "Nun s'atopó l'arquivu fonte ."
+
+#: includes/class-mailpn-post-type-rec.php:122
+msgid "Source post/page ID"
+msgstr "DÍI de la publicación/páxina d'orixe"
+
+#: includes/class-mailpn-forms.php:235
+msgid "Special Character (!@#$%^&*)"
+msgstr "Calter especial (!@$%^&*)"
+
+#: includes/class-mailpn-post-type-mail.php:637
+msgid "Specific users"
+msgstr "Usuarios específicos"
+
+#: includes/class-mailpn-ajax.php:1275
+msgid "SPF record found and configured"
+msgstr "Atopóse y configuró el rexistru SPF."
+
+#: includes/class-mailpn-ajax.php:1275
+msgid "SPF record not found. Add an SPF record to authorize your server."
+msgstr ""
+"Nun s'atopó el rexistru SPF. Añede un rexistru SPF p'autorizar el to "
+"servidor."
+
+#: includes/class-mailpn-ajax.php:1472
+msgid "SPF result not found in headers"
+msgstr "Nun s'atopó la resultancia de SPF nes encabezadures."
+
+#: includes/class-mailpn-ajax.php:1464
+#, php-format
+msgid "SPF Result: %s"
+msgstr "Resultancia del FPS: %s"
+
+#: includes/class-mailpn-ajax.php:1465
+msgid ""
+"SPF validation failed. Check your SPF records and ensure your sending server"
+" is authorized."
+msgstr ""
+"Falló la validación SPF. Comprueba los tos rexistros SPF y asegúrate de "
+"qu'el to servidor d'unviada tea autorizáu ."
+
+#: includes/class-mailpn-settings.php:717
+msgid "SSL"
+msgstr "SSL"
+
+#: includes/class-mailpn-common.php:249
+#: includes/class-mailpn-settings.php:1091
+#: includes/class-mailpn-settings.php:1092
+#: includes/class-mailpn-dashboard.php:618
+msgid "Statistics"
+msgstr "Estadística"
+
+#: includes/class-mailpn-dashboard.php:396
+#: includes/class-mailpn-post-type-mail.php:590
+msgid "Status"
+msgstr "Tao"
+
+#: includes/class-mailpn-tutorial.php:258
+msgid "Step %d of %d"
+msgstr "Pasu %d de %d"
+
+#: includes/class-mailpn-common.php:262 includes/class-mailpn-ajax.php:2548
+#: includes/class-mailpn-dashboard.php:393 includes/class-mailpn-forms.php:640
+msgid "Subject"
+msgstr "Suxetu"
+
+#: includes/class-mailpn-notifications.php:37
+msgid "Subscribe again"
+msgstr "Suscríbite de nuevu"
+
+#: includes/class-mailpn-post-type-rec.php:532
+msgid "Successfully sent."
+msgstr "Unviáu exitosamente."
+
+#: includes/class-mailpn-common.php:285
+msgid "Suggestion"
+msgstr "Sugerencia"
+
+#: includes/class-mailpn-settings.php:877
+msgid "System"
+msgstr "Sistema"
+
+#: includes/class-mailpn-settings.php:1188
+msgid "Task and project management."
+msgstr "Xestión de xeres y proyectos."
+
+#: includes/class-mailpn-taxonomies-mail.php:22
+#| msgid "Recipe categories"
+msgctxt "Taxonomy general name"
+msgid "Mail categories"
+msgstr "Categoríes de correo"
+
+#: includes/class-mailpn-taxonomies-rec.php:22
+msgctxt "Taxonomy general name"
+msgid "Mail Record categories"
+msgstr "Categoríes de rexistros de correo"
+
+#: includes/class-mailpn-taxonomies-mail.php:23
+#| msgid "Recipe category"
+msgctxt "Taxonomy singular name"
+msgid "Mail category"
+msgstr "Categoría de correo"
+
+#: includes/class-mailpn-taxonomies-rec.php:23
+msgctxt "Taxonomy singular name"
+msgid "Mail Record category"
+msgstr "Categoría de rexistru de correo"
+
+#: includes/class-mailpn-common.php:265
+msgid "Technical Details"
+msgstr "Detalles técnicos"
+
+#: includes/class-mailpn-common.php:261
+msgid "Template"
+msgstr "Plantiya"
+
+#: includes/class-mailpn-settings.php:1075
+#: includes/class-mailpn-settings.php:1076
+msgid "Templates"
+msgstr "Plantiyes"
+
+#: includes/class-mailpn-common.php:252
+msgid "Templates in Queue"
+msgstr "Plantiyes en cola"
+
+#: includes/class-mailpn-ajax.php:331
+msgid "Tertiary Heading (H3)"
+msgstr "Encabezáu terciariu (H3)"
+
+#: includes/class-mailpn-activator.php:42
+msgid "Test email"
+msgstr "Correo electrónicu de prueba"
+
+#: includes/class-mailpn-ajax.php:335
+msgid "test email"
+msgstr "corréu electrónicu de prueba"
+
+#: includes/class-mailpn-ajax.php:329
+msgid "Test Email - Main Title (H1)"
+msgstr "Correo electrónicu de prueba - Título principal (H1)"
+
+#: includes/class-mailpn-activator.php:43
+msgid "Test email content"
+msgstr "Probar el conteníu del corréu electrónicu"
+
+#: includes/class-mailpn-ajax.php:325
+msgid "Test email from MAILPN"
+msgstr "Corréu electrónicu de prueba de MAILPN"
+
+#: includes/class-mailpn-ajax.php:419 includes/class-mailpn-ajax.php:2148
+msgid "Test email sent successfully"
+msgstr "Corréu electrónicu de prueba unviáu correchamente"
+
+#: includes/class-mailpn-ajax.php:588
+msgid "Test email sent successfully to"
+msgstr "Corréu electrónicu de prueba unviáu exitosamente a"
+
+#: includes/class-mailpn-ajax.php:1662
+#, php-format
+msgid "Test email sent successfully to %s. Check Mail-Tester for results."
+msgstr ""
+"Corréu electrónicu de prueba unviáu correchamente a %s. Consulta Mail-Tester"
+" pa ver les resultancies."
+
+#: includes/class-mailpn-common.php:290
+msgid "Test with Mail-Tester"
+msgstr "Prueba con Mail-Tester"
+
+#: includes/class-mailpn-mailing.php:1363
+#: includes/class-mailpn-mailing.php:1494
+#: includes/class-mailpn-mailing.php:1548
+#: includes/class-mailpn-mailing.php:1774
+msgid "Testing"
+msgstr "Pruebes"
+
+#: includes/class-mailpn-settings.php:282
+msgid "Text Color"
+msgstr "Color del testu"
+
+#: includes/class-mailpn-settings.php:313
+msgid "Text color for buttons in emails. Default: #ffffff (white)"
+msgstr ""
+"Color del testu pa los botones nos correos electrónicos. Predeterminado: "
+"ffffff (blancu )"
+
+#: includes/class-mailpn-settings.php:363
+msgid "Text color for email footer. Default: #6c757d"
+msgstr ""
+"Color del testu pal pie de páxina del corréu electrónicu . Predeterminado: "
+"6c757d"
+
+#: includes/class-mailpn-mailing.php:2503
+#: includes/class-mailpn-mailing.php:2542
+msgid "Thank you!"
+msgstr "¡Gracies!"
+
+#: includes/class-mailpn-settings.php:770
+msgid "The email address that will be used as the sender when using SMTP."
+msgstr ""
+"La dirección de corréu electrónicu que se va utilizar como remitente cuando "
+"s'utilice SMTP."
+
+#: includes/class-mailpn-mailing.php:2072
+#, php-format
+msgid ""
+"The email sending process has been automatically paused due to %d consecutive errors.\n"
+"\n"
+"This usually indicates a server capacity issue or SMTP configuration problem.\n"
+"\n"
+"Please check your email server settings and use the 'Resend errors' button to resume sending when the issue is resolved.\n"
+"\n"
+"Template ID: %s\n"
+"Template: %s\n"
+"\n"
+"Site: %s"
+msgstr ""
+"La unviada de corréu electrónicu haise pausáu automáticamente por cuenta de %d erros consecutivos.\n"
+"\n"
+"Esto suel indicar un problema de capacidá del servidor o de configuración SMTP.\n"
+"\n"
+"Por favor, revisa la configuración del to servidor de corréu electrónicu y utiliza el botón \"Reenviar erros\" pa volver a entamar la unviada una vegada resuelta el problema .\n"
+"\n"
+"DÍI de plantiya : %s\n"
+"Plantiya : %s\n"
+"Sitiu : %s"
+
+#: includes/class-mailpn-common.php:216
+msgid ""
+"The following %d email(s) had errors during sending. Click \"Accept\" to "
+"retry sending to these recipients."
+msgstr ""
+"Produciéronse erros al unviar los siguientes %d correos electrónicos. Fai "
+"clic en \"Aceptar\" pa intentar unvialos de nuevu a estos destinatarios."
+
+#: includes/class-mailpn-settings.php:694
+msgid "The hostname of your SMTP server."
+msgstr "El nome de host del to servidor SMTP."
+
+#: includes/class-mailpn-mailing.php:1460
+msgid ""
+"The mail queue is paused. This may be due to reaching the daily sending "
+"limit."
+msgstr ""
+"La cola de corréu ta en posa . Esto puede debese a que s'algamó la llende "
+"diaria d'unviaes."
+
+#: includes/class-mailpn-settings.php:782
+msgid "The name that will be used as the sender when using SMTP."
+msgstr "El nome que se va utilizar como remitente cuando s'utilice SMTP."
+
+#: includes/class-mailpn-post-type-mail.php:224
+msgid ""
+"The number of time units to wait before sending the abandoned cart email."
+msgstr ""
+"La cantidá d'unidaes de tiempu que se deben esperar antes d'unviar el corréu"
+" electrónicu de carrín abandonáu ."
+
+#: includes/class-mailpn-post-type-mail.php:194
+msgid ""
+"The number of time units to wait before sending the email after purchase."
+msgstr ""
+"El númberu d'unidaes de tiempu que se debe esperar antes d'unviar el corréu "
+"electrónicu dempués de la compra ."
+
+#: includes/class-mailpn-post-type-mail.php:102
+msgid "The number of time units to wait before sending the welcome email."
+msgstr ""
+"El númberu d'unidaes de tiempu a esperar antes d'unviar el corréu "
+"electrónicu de bienvenida ."
+
+#: includes/class-mailpn-ajax.php:2135
+msgid ""
+"The original email content is generated dynamically and could not be fully "
+"reconstructed for this test."
+msgstr ""
+"El conteníu orixinal del corréu electrónicu xenérase dinámicamente y non "
+"pudo reconstruyise por completu pa esta prueba ."
+
+#: includes/class-mailpn-settings.php:706
+msgid ""
+"The port number of your SMTP server. Common ports: 587 (TLS), 465 (SSL)."
+msgstr ""
+"El númberu de puertu del to servidor SMTP. Puertos comunes: 587 (TLS), 465 "
+"(SSL)."
+
+#: includes/class-mailpn-settings.php:721
+msgid "The security type for your SMTP connection."
+msgstr "El tipu de seguridá pa la to conexón SMTP."
+
+#: includes/class-mailpn-post-type-mail.php:120
+#: includes/class-mailpn-post-type-mail.php:210
+#: includes/class-mailpn-post-type-mail.php:240
+msgid "The time unit for the delay period."
+msgstr "La unidá de tiempu pal períodu de retrasu ."
+
+#: includes/class-mailpn-ajax.php:2097
+#, php-format
+msgid "This email content is loaded dynamically from post meta: %s"
+msgstr ""
+"El conteníu d'esti corréu electrónicu cárgase dinámicamente dende los "
+"metadatos de la publicación: %s"
+
+#: includes/class-mailpn-ajax.php:295
+msgid "This email is not a periodic email."
+msgstr "Esti corréu electrónicu nun ye un corréu electrónicu periódicu ."
+
+#: includes/class-mailpn-post-type-mail.php:1358
+msgid ""
+"This email is triggered automatically by events (new users, purchases, "
+"etc.)."
+msgstr ""
+"Esti corréu electrónicu actívase automáticamente en función de ciertos "
+"eventos (nuevos usuarios, compres, etc.)."
+
+#: includes/class-mailpn-ajax.php:1649
+msgid "This email was sent using MailPN plugin for WordPress."
+msgstr ""
+"Esti corréu electrónicu unvióse utilizando el plugin MailPN pa WordPress."
+
+#: includes/class-mailpn-ajax.php:335
+msgid "This is a"
+msgstr "Esto ye un"
+
+#: includes/class-mailpn-post-type-mail.php:1365
+msgid ""
+"This is a one-time email. Use \"Resend All\" from the tools to send it "
+"again."
+msgstr ""
+"Este ye un corréu electrónicu que s'unvia una sola vegada . Utiliza la "
+"opción \"Reenviar tou\" nes ferramientes pa unvialo de nuevu ."
+
+#: includes/class-mailpn-post-type-mail.php:1351
+msgid ""
+"This is a recurring email. It will be sent again automatically based on the "
+"configured period."
+msgstr ""
+"Este ye un corréu electrónicu recurrente . va unviase automáticamente de "
+"nuevu según el períodu configuráu ."
+
+#: includes/class-mailpn-ajax.php:1629
+#, php-format
+msgid "This is a test email sent from %s to verify email deliverability."
+msgstr ""
+"Este ye un corréu electrónicu de prueba unviáu dende %s pa verificar la "
+"capacidá d'entrega del corréu electrónicu ."
+
+#: includes/class-mailpn-ajax.php:2134
+#, php-format
+msgid "This is a test of the email found in %s at line %d."
+msgstr "Esta ye una prueba del corréu electrónicu atopáu en %s na llínea %d."
+
+#: includes/class-mailpn-ajax.php:352
+msgid "This is a test to verify all formatting styles are applied correctly."
+msgstr ""
+"Esta ye una prueba pa verificar que tolos estilos de formatu aplíquense "
+"correchamente ."
+
+#: includes/class-mailpn-settings.php:2141
+msgid ""
+"This is the theoretical maximum. The actual daily limit below may be lower "
+"based on your email server capacity."
+msgstr ""
+"Este ye el máximu teóricu . La llende diaria real de siguío puede ser menor "
+"según la capacidá del to servidor de corréu ."
+
+#. %1$s: Post type name
+#: includes/class-mailpn-settings.php:921
+#, php-format
+msgid "This option sets the slug of the %1$s pages."
+msgstr "Esta opción establez el slug de les páxines %1$s."
+
+#: includes/class-mailpn-settings.php:18
+msgid "This options section sets information that the email will be showing."
+msgstr ""
+"Esta sección d'opciones establez la información que se va amosar nel corréu "
+"electrónicu ."
+
+#: includes/class-mailpn-mailing.php:1458
+msgid ""
+"This usually indicates a server capacity issue or SMTP configuration "
+"problem."
+msgstr ""
+"Esto suel indicar un problema de capacidá del servidor o un problema de "
+"configuración SMTP."
+
+#: includes/class-mailpn-settings.php:1297
+msgid "This will overwrite your current settings. Continue?"
+msgstr "Esto sobrescribirá la to configuración actual. ¿Siguir?"
+
+#: includes/class-mailpn-post-type-mail.php:291
+#: includes/class-mailpn-post-type-mail.php:292
+msgid "Time email"
+msgstr "Corréu electrónicu temporizado"
+
+#: includes/class-mailpn-mailing.php:1661
+#: includes/class-mailpn-post-type-mail.php:984
+#: includes/class-mailpn-post-type-mail.php:1237
+msgid "Time remaining"
+msgstr "Tiempu restante"
+
+#: includes/class-mailpn-common.php:266
+msgid "Timestamp"
+msgstr "Marca de tiempu"
+
+#: includes/class-mailpn-tutorial.php:193
+msgid "Tip:"
+msgstr "Conseyu :"
+
+#: includes/class-mailpn-post-type-mail.php:588
+msgid "Title"
+msgstr "Títulu"
+
+#: includes/class-mailpn-settings.php:718
+msgid "TLS"
+msgstr "TLS"
+
+#: includes/admin/class-mailpn-admin.php:216
+msgid "Total clicks"
+msgstr "Total de clics"
+
+#: includes/class-mailpn-post-type-rec.php:609
+msgid "Total Clicks:"
+msgstr "Total de clics:"
+
+#: includes/admin/class-mailpn-admin.php:213
+msgid "Total emails"
+msgstr "Total de correos electrónicos"
+
+#: includes/class-mailpn-common.php:299
+msgid "Total errors"
+msgstr "Erros totales"
+
+#: includes/class-mailpn-common.php:250
+msgid "Total pending"
+msgstr "Total pindiu"
+
+#: includes/class-mailpn-post-type-mail.php:1103
+msgid "Total sent"
+msgstr "Total unviáu"
+
+#: includes/class-mailpn-settings.php:424
+msgid ""
+"Track clicks on links in emails to gather statistics about user engagement."
+msgstr ""
+"Realice un siguimientu de los clics nos enllaces de los correos electrónicos"
+" p'arrexuntar estadístiques sobre la participación del usuariu ."
+
+#: includes/class-mailpn-tutorial.php:96
+msgid "Track email opens and clicks"
+msgstr ""
+"Realizar un siguimientu de les apertures y los clics nos correos "
+"electrónicos."
+
+#: includes/class-mailpn-tutorial.php:221
+msgid "Track opens and clicks in email records"
+msgstr ""
+"Realizar un siguimientu de les apertures y los clics nos rexistros de corréu"
+" electrónicu ."
+
+#: includes/class-mailpn-settings.php:416
+msgid ""
+"Track when recipients open emails using a tracking pixel. Warning: Uses "
+"inline JavaScript which may affect spam score. Disable if you prioritize "
+"deliverability over tracking."
+msgstr ""
+"Rexistra cuándo los destinatarios abren los correos electrónicos por aciu un"
+" píxel de siguimientu . Alvertencia : Utiliza JavaScript integráu , lo que "
+"puede afectar la puntuación de spam. Desactivar si priorices la "
+"entregabilidad sobre el siguimientu ."
+
+#: includes/class-mailpn-ajax.php:2552 includes/class-mailpn-dashboard.php:758
+#: includes/class-mailpn-forms.php:644
+#: includes/class-mailpn-post-type-mail.php:1099
+msgid "Type"
+msgstr "Tipu"
+
+#: includes/class-mailpn-settings.php:155
+msgid "Typography"
+msgstr "Tipografía"
+
+#: includes/class-mailpn-ajax.php:341
+msgid "Typography customization"
+msgstr "Personalización tipográfica"
+
+#: includes/class-mailpn-ajax.php:233 includes/class-mailpn-ajax.php:289
+#: includes/class-mailpn-ajax.php:316 includes/class-mailpn-ajax.php:466
+#: includes/class-mailpn-ajax.php:1561 includes/class-mailpn-ajax.php:1579
+#: includes/class-mailpn-ajax.php:1893 includes/class-mailpn-ajax.php:2002
+#: includes/class-mailpn-ajax.php:2017
+msgid "Unauthorized access"
+msgstr "Accesu ensin autorizar"
+
+#: includes/class-mailpn-ajax.php:644
+msgid "Unauthorized access."
+msgstr "Accesu ensin autorizar."
+
+#: includes/class-mailpn-post-type-rec.php:610
+msgid "Unique URLs:"
+msgstr "URL úniques:"
+
+#: includes/class-mailpn-ajax.php:2162
+msgid "Unknown AJAX type"
+msgstr "Tipu de AJAX desconocíu"
+
+#: includes/class-mailpn-dashboard.php:127
+#: includes/class-mailpn-dashboard.php:149
+msgid "Unknown Email"
+msgstr "Corréu electrónicu desconocíu"
+
+#: includes/class-mailpn-dashboard.php:147
+#: includes/class-mailpn-dashboard.php:148
+msgid "Unknown User"
+msgstr "Usuariu desconocíu"
+
+#: includes/class-mailpn-ajax.php:107 includes/class-mailpn-ajax.php:174
+msgid "Unknown user"
+msgstr "Usuariu desconocíu"
+
+#: includes/class-mailpn-post-type-rec.php:474
+#: includes/class-mailpn-post-type-mail.php:682
+msgid "Unset email type."
+msgstr "Tipu de corréu electrónicu non establecíu ."
+
+#: includes/class-mailpn-mailing.php:1959
+msgid "Unsubscribe"
+msgstr "Dase de baxa"
+
+#: includes/class-mailpn-post-type-mail.php:976
+msgid "Upcoming scheduled sends"
+msgstr "Próximes unviaes programaes"
+
+#: includes/class-mailpn-post-type-mail.php:1146
+msgid "Upcoming sends"
+msgstr "Próximes unviaes"
+
+#: includes/class-mailpn-taxonomies-mail.php:29
+#| msgid "Update Recipe category"
+msgid "Update Mail category"
+msgstr "Actualizar categoría de corréu"
+
+#: includes/class-mailpn-post-type-rec.php:178
+msgid "Update Mail record"
+msgstr "Actualizar rexistru de corréu"
+
+#: includes/class-mailpn-taxonomies-rec.php:29
+msgid "Update Mail Record category"
+msgstr "Actualizar categoría de rexistru de corréu"
+
+#: includes/class-mailpn-post-type-mail.php:379
+msgid "Update Mail template"
+msgstr "Actualizar plantiya de corréu"
+
+#: includes/class-mailpn-tutorial.php:127
+msgid "Upload header and footer images for branding"
+msgstr "Xube imaxes d'encabezadura y pie de páxina pa la imaxe de marca ."
+
+#: includes/class-mailpn-post-type-rec.php:617
+#: includes/admin/class-mailpn-admin.php:220
+msgid "URL"
+msgstr "URL"
+
+#: includes/class-mailpn-settings.php:843
+msgid ""
+"Use external services like Mail-Tester to get a comprehensive spam score and"
+" detailed deliverability report."
+msgstr ""
+"Utiliza servicios esternos como Mail-Tester pa llograr una puntuación "
+"completa de spam y un informe detalláu sobre la capacidá d'entrega."
+
+#: includes/class-mailpn-settings.php:792
+msgid "Use SMTP for native WordPress emails"
+msgstr "Utiliza SMTP pa correos electrónicos nativos de WordPress"
+
+#: includes/class-mailpn-tutorial.php:194
+msgid ""
+"Use the test email feature to verify your SMTP configuration before sending "
+"to users."
+msgstr ""
+"Utiliza la función de corréu electrónicu de prueba pa verificar la to "
+"configuración SMTP antes d'unviar correos a los usuarios."
+
+#: includes/class-mailpn-mailing.php:1659
+#: includes/class-mailpn-post-type-mail.php:1235
+msgid "User"
+msgstr "Usuariu"
+
+#: includes/class-mailpn-mailing.php:1686
+#: includes/class-mailpn-post-type-mail.php:1264
+msgid "User #%d (deleted)"
+msgstr "Usuariu %d (esaniciáu )"
+
+#: includes/class-mailpn-settings.php:1181
+msgid "User management and registration forms."
+msgstr "Formularios de xestión y rexistru d'usuarios."
+
+#: includes/class-mailpn-ajax.php:481
+msgid "User not found"
+msgstr "Usuariu non atopáu"
+
+#: includes/class-mailpn-ajax.php:1785
+msgid "User not found."
+msgstr "Usuariu non atopáu ."
+
+#: includes/class-mailpn-settings.php:1035
+msgid "User Roles"
+msgstr "Roles d'usuariu"
+
+#: includes/class-mailpn-mailing.php:2531
+msgid "Username"
+msgstr "Nome d'usuariu"
+
+#: includes/class-mailpn-ajax.php:2317
+msgid "Username is empty"
+msgstr "El nome d'usuariu ta vacíu"
+
+#: includes/class-mailpn-settings.php:857
+msgid "Users Receiving Emails"
+msgstr "Usuarios que reciben correos electrónicos"
+
+#: includes/class-mailpn-post-type-mail.php:282
+#: includes/class-mailpn-post-type-mail.php:283
+msgid "Users receiving the email"
+msgstr "Usuarios que reciben el corréu electrónicu"
+
+#: includes/class-mailpn-forms.php:459
+#, php-format
+msgid "Users with %s Role"
+msgstr "Usuarios col rol %s"
+
+#: includes/class-mailpn-dashboard.php:473
+msgid "View"
+msgstr "Ver"
+
+#: includes/class-mailpn-notifications-manager.php:133
+#: includes/class-mailpn-notifications-manager.php:136
+msgid "View content"
+msgstr "Ver conteníu"
+
+#: includes/class-mailpn-post-type-rec.php:547
+msgid "View Details"
+msgstr "Ver detalles"
+
+#: includes/class-mailpn-common.php:296
+msgid "View Full Log"
+msgstr "Ver rexistru completu"
+
+#: includes/class-mailpn-mailing.php:891
+msgid "View in browser"
+msgstr "Ver nel navegador"
+
+#: includes/class-mailpn-post-type-rec.php:174
+msgid "View Mail record"
+msgstr "Ver rexistru de corréu"
+
+#: includes/class-mailpn-post-type-mail.php:375
+msgid "View Mail template"
+msgstr "Ver plantiya de corréu"
+
+#: includes/class-mailpn-mailing.php:1464
+msgid "View Queue Details"
+msgstr "Ver detalles de la cola"
+
+#: includes/class-mailpn-post-type-rec.php:934
+msgid "View Statistics"
+msgstr "Ver estadístiques"
+
+#: includes/class-mailpn-mailing.php:1339
+#: includes/class-mailpn-mailing.php:1480
+#: includes/class-mailpn-mailing.php:1769
+msgid "View submissions"
+msgstr "Ver unviaes"
+
+#: includes/class-mailpn-post-type-mail.php:788
+msgid "Waiting for first send"
+msgstr "Esperando el primera unvio"
+
+#: includes/class-mailpn-post-type-mail.php:802
+msgid "Waiting for trigger"
+msgstr "Esperando el disparador"
+
+#: includes/class-mailpn-common.php:278
+msgid "Warning"
+msgstr "Alvertencia"
+
+#: includes/class-mailpn-mailing.php:2491
+msgid ""
+"We have received a request to reset the password for your account. If you "
+"made this request, click the link below to change your password:"
+msgstr ""
+"Recibimos una solicitú pa restablecer la contraseña de la to cuenta . Si yá "
+"lu solicitó , fai clic nel enllaz de siguío pa camudala :"
+
+#: includes/class-mailpn-mailing.php:1306
+#: includes/class-mailpn-mailing.php:1428
+#: includes/class-mailpn-mailing.php:1524
+msgid "Weekly"
+msgstr "Semanalmente"
+
+#: includes/class-mailpn-post-type-mail.php:112
+msgid "Weeks"
+msgstr "Selmanes"
+
+#: includes/class-mailpn-notifications-manager.php:461
+msgid "Welcome Email"
+msgstr "Corréu electrónicu de bienvenida"
+
+#: includes/class-mailpn-ajax.php:2510 includes/class-mailpn-data.php:77
+msgid "Welcome email"
+msgstr "Corréu electrónicu de bienvenida"
+
+#: includes/class-mailpn-tutorial.php:86
+msgid "Welcome to Mailing Manager - PN"
+msgstr "Bienveníu al Alministrador de corréu - PN"
+
+#: includes/class-mailpn-settings.php:793
+msgid ""
+"When enabled, all native WordPress emails (password recovery, new user "
+"notification, comment notifications, admin notifications, etc.) will be sent"
+" via your SMTP server instead of the default PHP mail(). Requires SMTP to be"
+" enabled and configured above."
+msgstr ""
+"Al habilitar esta opción, tolos correos electrónicos nativos de WordPress "
+"(recuperación de contraseña , notificaciones de nuevos usuarios, "
+"notificaciones de comentarios, notificaciones d'alministrador, etc.) van "
+"unviase al traviés del to servidor SMTP en llugar del corréu predeterminado "
+"de PHP. Rique que SMTP tea habilitáu y configuráu como s'indica enriba ."
+
+#: includes/class-mailpn-post-type-mail.php:150
+#: includes/class-mailpn-post-type-mail.php:151
+msgid "When will it be sent?"
+msgstr "¿Cuando se va unviar?"
+
+#: includes/class-mailpn-post-type-mail.php:140
+#: includes/class-mailpn-post-type-mail.php:141
+msgid "Which content will be sent?"
+msgstr "¿Qué conteníu s'unviará?"
+
+#: includes/class-mailpn-ajax.php:337
+msgid "while you adjust the options."
+msgstr "mientres afaes les opciones."
+
+#: includes/class-mailpn-settings.php:552
+#: includes/class-mailpn-settings.php:553
+msgid "Whitelist addresses from excluded domains"
+msgstr "Inclúi na llista blanca les direcciones de dominios escluyíos."
+
+#: includes/class-mailpn-settings.php:563
+#: includes/class-mailpn-settings.php:564
+msgid "Whitelisted email addresses"
+msgstr "Direcciones de corréu electrónicu incluyíes na llista blanca"
+
+#: includes/class-mailpn-common.php:256
+msgid "Will resume at"
+msgstr "va volver a entamar en"
+
+#: includes/class-mailpn-ajax.php:2515
+msgid "WooCommerce abandoned cart email"
+msgstr "Corréu electrónicu de carrín abandonáu de WooCommerce"
+
+#: includes/class-mailpn-ajax.php:2514
+msgid "WooCommerce purchase email"
+msgstr "Corréu electrónicu de compra de WooCommerce"
+
+#: includes/class-mailpn-mailing.php:1308
+#: includes/class-mailpn-mailing.php:1430
+#: includes/class-mailpn-mailing.php:1526
+msgid "Yearly"
+msgstr "Añal"
+
+#: includes/class-mailpn-post-type-mail.php:114
+msgid "Years"
+msgstr "Años"
+
+#: includes/class-mailpn-forms.php:939
+msgid "Yes"
+msgstr "Sí"
+
+#: includes/class-mailpn-ajax-nopriv.php:107
+#: includes/class-mailpn-ajax-nopriv.php:144
+#: includes/class-mailpn-ajax-nopriv.php:149
+msgid "You are not authorized to perform this action."
+msgstr "Nun tienes permisu a realizar esta acción."
+
+#: includes/class-mailpn-post-type-mail.php:343
+msgid ""
+"You can include several files to be sent with this email as attachments. To "
+"see the files here, please upload them in the library and then refresh this "
+"page."
+msgstr ""
+"Puede axuntar dellos arquivos a esti corréu electrónicu . Pa velos, "
+"cárguelos na biblioteca y actualiza esta páxina ."
+
+#: includes/class-mailpn-settings.php:521
+msgid ""
+"You can set complete domains that will be excluded from the email sending."
+msgstr ""
+"Puede configurar dominios completos que se van escluyir de la unviada de "
+"corréu electrónicu ."
+
+#: includes/class-mailpn-settings.php:587
+msgid ""
+"You can set the addresses that will be excluded from the email sending."
+msgstr ""
+"Puede configurar les direcciones que se van escluyir de la unviada de corréu"
+" electrónicu ."
+
+#: includes/class-mailpn-forms.php:710
+msgid "You do not have permission to access this feature."
+msgstr "Nun tienes permisu p'aportar a esta función."
+
+#: includes/class-mailpn-forms.php:445
+msgid "You do not have permission to manage user roles."
+msgstr "Nun tienes permisu p'alministrar los roles d'usuariu."
+
+#: includes/class-mailpn-ajax.php:1677 includes/class-mailpn-ajax.php:1737
+#: includes/class-mailpn-ajax.php:1766
+msgid "You do not have permission to perform this action."
+msgstr "Nun tienes permisu pa realizar esta acción."
+
+#: includes/class-mailpn-ajax.php:697 includes/class-mailpn-ajax.php:706
+#: includes/class-mailpn-forms.php:489 includes/class-mailpn-forms.php:521
+#: includes/class-mailpn-forms.php:560 includes/class-mailpn-forms.php:611
+msgid "You do not have permission."
+msgstr "Nun tienes permisu ."
+
+#: includes/class-mailpn-notifications-manager.php:600
+msgid "You have %d unread email notification"
+msgid_plural "You have %d unread email notifications"
+msgstr[0] "Tienes %d notificaciones de corréu electrónicu ensin lleer"
+msgstr[1] "Tienes %d notificaciones de corréu electrónicu ensin lleer"
+
+#: includes/class-mailpn-mailing.php:2526
+msgid ""
+"You have a new user created on our platform. Please create a strong password"
+" to login."
+msgstr ""
+"Tienes un nuevu usuariu na nuesa plataforma . Crea una contraseña segura pa "
+"empecipiar sesión."
+
+#: includes/class-mailpn-notifications-manager.php:25
+msgid "You must be logged in to view notifications."
+msgstr "Tienes D'empecipiar sesión pa ver les notificaciones."
+
+#: includes/class-mailpn-tutorial.php:217
+msgid ""
+"You now know the basics of Mailing Manager - PN. Start by creating your "
+"first email template or configuring your SMTP settings."
+msgstr ""
+"Agora yá conoces los aspeutos básicos de Mailing Manager - PN. Empieza per "
+"crear la to primer plantiya de corréu electrónicu o configurar los tos "
+"axustes SMTP."
+
+#: includes/class-mailpn-mailing.php:866
+msgid "You receive this email for your relationship with the project."
+msgstr "Vas Recibir esti corréu electrónicu pa la to relación col proyectu ."
+
+#: includes/class-mailpn-tutorial.php:214
+msgid "You're All Set!"
+msgstr "¡Yá ta tou llistu !"
+
+#: includes/class-mailpn-ajax.php:1524
+msgid ""
+"Your email triggered spam filters. Review content for spam keywords, ensure "
+"proper authentication, and check blacklists."
+msgstr ""
+"El to corréu electrónicu activó los filtros de spam. Revisa el conteníu en "
+"busca de palabres clave de spam, asegúrate de tener la autenticación "
+"correcta y consulta les llistes negres."
+
+#: includes/class-mailpn-settings.php:757
+msgid ""
+"Your SMTP password or app password. For Gmail, you MUST use an App Password "
+"(not your regular password). To create an App Password: 1) Enable 2-Factor "
+"Authentication on your Google Account, 2) Go to Security → App passwords, 3)"
+" Generate a password for \"Mail\"."
+msgstr ""
+"La to contraseña SMTP o de l'aplicación. Pa Gmail, TIENES D'usar una "
+"contraseña de l'aplicación (non la to contraseña habitual). Pa crear una "
+"contraseña de l'aplicación: 1) Activa la autenticación de dos factores na to"
+" cuenta de Google . 2) Ve a Seguridad → Contraseñes de l'aplicación. 3) "
+"Xenera una contraseña pa \"Corréu\"."
+
+#: includes/class-mailpn-settings.php:744
+msgid "Your SMTP username or email address."
+msgstr "El to nome d'usuariu SMTP o dirección de corréu electrónicu ."
+
+#: includes/class-mailpn-settings.php:743
+#: includes/class-mailpn-settings.php:769
+msgid "your@email.com"
+msgstr "@tu\\@email.com"
+
+msgid "Customers Manager"
+msgstr "Xestor de veceros"
+
+msgid "Tasks Manager"
+msgstr "Xestor de xeres"
+
+msgid "Cookies Manager"
+msgstr "Xestor de cookies"
+
+msgid "Learning Manager"
+msgstr "Xestor de formación"
+
+msgid "Mail Manager"
+msgstr "Xestor de corréu"
+
+msgid "Mail Manager Settings"
+msgstr "Axustes del xestor de corréu"

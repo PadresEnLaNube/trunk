@@ -10,10 +10,10 @@
  * @package           MAILPN
  *
  * @wordpress-plugin
- * Plugin Name:       Mailing Manager - PN
+ * Plugin Name:       MailPN – Newsletter & Email Marketing
  * Plugin URI:        https://padresenlanube.com/plugins/mailpn/
- * Description:       Effortlessly manage your email campaigns. Schedule, send, and track emails directly from your dashboard. Import contacts and campaigns from ActiveCampaign, Mailchimp, MailPoet, Klaviyo, and Brevo. Organize subscribers with distribution lists. Monitor bounce rates and unsubscribes. Design branded emails with live preview.
- * Version:           1.0.120
+ * Description:       Newsletter and email marketing for WordPress: campaigns, automations, SMTP delivery and WooCommerce emails, all from your dashboard.
+ * Version:           1.0.140
  * Requires at least: 5.3
  * Requires PHP:      7.2
  * Author:            Padres en la Nube
@@ -34,7 +34,7 @@ if (!defined('WPINC')) {
  * Start at version 1.0.0 and use SemVer - https://semver.org
  * Rename this for your plugin and update it as you release new versions.
  */
-define('MAILPN_VERSION', '1.0.120');
+define('MAILPN_VERSION', '1.0.140');
 define('MAILPN_DIR', plugin_dir_path(__FILE__));
 define('MAILPN_URL', plugin_dir_url(__FILE__));
 
@@ -260,6 +260,42 @@ register_deactivation_hook(__FILE__, 'mailpn_deactivate');
  * The core plugin class that is used to define internationalization, admin-specific hooks, and public-facing site hooks.
  */
 require plugin_dir_path(__FILE__) . 'includes/class-mailpn.php';
+
+/**
+ * AI layer (abilities, REST discovery/OpenAPI, signed webhooks, llms.txt).
+ * Additive: registers its own hooks, does not modify existing handlers.
+ */
+require_once plugin_dir_path(__FILE__) . 'includes/class-mailpn-ai.php';
+MAILPN_AI::register();
+
+/**
+ * Campaign features (automatic UTM, WooCommerce revenue attribution,
+ * A/B subject testing). Additive: registers its own hooks.
+ */
+require_once plugin_dir_path(__FILE__) . 'includes/class-mailpn-features.php';
+MAILPN_Features::register();
+
+/**
+ * Phase 2 (dynamic segments, preference center, double opt-in,
+ * automation triggers). Additive: registers its own hooks.
+ */
+$mailpn_phase2_file = plugin_dir_path(__FILE__) . 'includes/class-mailpn-phase2.php';
+if (file_exists($mailpn_phase2_file)) {
+	require_once $mailpn_phase2_file;
+	MAILPN_Phase2::register();
+}
+
+/**
+ * Multichannel suite notifications (email, Telegram, WhatsApp, SMS):
+ * listens to the shared pn_notification_event action, queues per channel
+ * with WP-Cron retries and respects per-user preferences and consent.
+ * Additive: registers its own hooks.
+ */
+$mailpn_multichannel_file = plugin_dir_path(__FILE__) . 'includes/class-mailpn-multichannel.php';
+if (file_exists($mailpn_multichannel_file)) {
+	require_once $mailpn_multichannel_file;
+	MAILPN_Multichannel::register();
+}
 
 /**
  * Begins execution of the plugin.

@@ -1633,7 +1633,7 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
     border:0!important;
   }
   .mailpn-input-range:focus{
-    outline:none;
+    outline:2px solid currentColor;outline-offset:2px;
   }
   .mailpn-input-range::-webkit-slider-runnable-track{
     width:100%;
@@ -4371,7 +4371,7 @@ body.wp-admin .mailpn-popup-overlay {
 
 .mailpn-stat-sublabel {
   font-size: 11px;
-  color: #999;
+  color: #767676;
   margin-top: 3px;
 }
 
@@ -4518,4 +4518,69 @@ body.wp-admin .mailpn-popup-overlay {
   display: flex;
   align-items: center;
   justify-content: center;
+}
+
+/* PN responsive layer 2026-12-20 (360/768/1024) */
+/* Tablet and below: tabs scroll instead of squeezing/clipping, menus stay
+   inside the viewport, controls reach a 44px touch target. Desktop (>1024px)
+   is untouched. */
+@media (max-width: 1024px) {
+  .mailpn-tabs { display: flex; flex-wrap: nowrap; overflow-x: auto; overflow-y: hidden;
+    -webkit-overflow-scrolling: touch; scrollbar-width: thin; max-width: 100%; }
+  .mailpn-tabs > :is(button, .mailpn-tab-links) { float: none; flex: 1 0 auto; width: auto;
+    min-height: 44px; white-space: nowrap; box-sizing: border-box; }
+  .mailpn-tab-content { padding: 20px 16px 12px; box-sizing: border-box; max-width: 100%; }
+  .mailpn-menu-more { min-width: 0; width: max-content; max-width: calc(100vw - 24px);
+    max-height: min(70vh, 70dvh); }
+  .mailpn-menu-more :is(a, button) { display: flex; align-items: center; min-height: 44px; }
+  .mailpn-btn,.mailpn-btn-mini,.mailpn-btn-small,.mailpn-btn-icon,.mailpn-icon-btn,.mailpn-notification-icon-btn,.mailpn-queue-float-btn,.mailpn-preview-mode-btn,.basepn-table-pagination__btn { min-height: 44px; box-sizing: border-box; }
+  .mailpn-btn-icon, .mailpn-icon-btn { min-width: 44px; }
+  :is(div,section,form,article,aside,li,td)[class*="mailpn-"] :is(img, video, iframe) { max-width: 100%; }
+  :is(div,section,form,article,aside,li,td)[class*="mailpn-"] :is(img, video):not([class*="avatar"]):not([class*="icon"]) { height: auto; }
+  
+  .mailpn-history-table-container, .mailpn-user-notifications-list { overflow-x: auto;
+    -webkit-overflow-scrolling: touch; max-width: 100%; }
+  .mailpn-notifications-header { flex-wrap: wrap; gap: 8px; }
+  /* Brand teal (#86b3ac) on white is ~2.2:1; darken only the outline variant. */
+  .mailpn-btn-transparent { color: #3f6f68; border-color: #3f6f68; }
+  .mailpn-table-cell-muted, .mailpn-table-header-muted, .mailpn-table-cell-right,
+  .mailpn-table-cell-empty { color: #50575e; }
+  .mailpn-table-cell-pending-email { color: #50575e; font-size: 12px; }
+
+}
+/* Phone / small tablet (768px and 360px widths): 16px inputs stop iOS Safari
+   auto-zoom on focus; bare tables scroll inside themselves instead of
+   pushing the page sideways; long emails/URLs wrap. */
+@media (max-width: 782px) {
+  :is(div,section,form,article,aside,li,td)[class*="mailpn-"] :is(input, select, textarea):not([type="checkbox"]):not([type="radio"]):not([type="hidden"]):not([type="range"]):not([type="file"]),
+  input.mailpn-input, select.mailpn-input, textarea.mailpn-input { font-size: 16px; max-width: 100%; box-sizing: border-box; }
+  :is(div,section,form,article,aside,li,td)[class*="mailpn-"] :is(input[type="checkbox"], input[type="radio"]) { width: 20px; height: 20px; flex: none; }
+  .mailpn-switch input[type="checkbox"] { width: 0; height: 0; }
+  /* 44px tap area around the 24px switch without stretching the pill. */
+  .mailpn-switch { padding: 10px 0; }
+  .mailpn-switch .mailpn-slider { top: 10px; bottom: 10px; }
+  .mailpn-emails-table,.mailpn-table,.mailpn-scanner-table,.mailpn-error-tech-table { display: block; max-width: 100%; overflow-x: auto; overflow-y: hidden;
+    -webkit-overflow-scrolling: touch; }
+  .mailpn-emails-table :is(th, td),.mailpn-table :is(th, td),.mailpn-scanner-table :is(th, td),.mailpn-error-tech-table :is(th, td) { overflow-wrap: break-word; }
+  .mailpn-tab-content { padding: 16px 12px 10px; }
+  .mailpn-banner-hide-btn { min-width: 44px; min-height: 44px; display: inline-flex;
+    align-items: center; justify-content: center; }
+  
+}
+@media (max-width: 480px) {
+  .mailpn-tabs > :is(button, .mailpn-tab-links) { padding: 12px 14px; }
+  .mailpn-btn { max-width: 100%; white-space: normal; overflow-wrap: break-word; }
+  
+  .mailpn-history-table-container .mailpn-table :is(th, td),
+  .mailpn-user-notifications-list .mailpn-table :is(th, td) { padding: 10px 12px; }
+
+}
+/* Visible keyboard focus (several controls set outline:0 above). */
+.mailpn-tabs > :is(button, .mailpn-tab-links):focus-visible,
+.mailpn-btn:focus-visible, .mailpn-btn-icon:focus-visible, .mailpn-icon-btn:focus-visible,
+.mailpn-menu-more :is(a, button):focus-visible, .mailpn-banner-hide-btn:focus-visible {
+  outline: 2px solid #2271b1; outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .mailpn-btn:hover { transform: none; }
 }

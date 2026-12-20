@@ -19,13 +19,16 @@ class MAILPN_Activator {
 	 * @since    1.0.0
 	 */
 	public static function mailpn_activate() {
+    require_once MAILPN_DIR . 'includes/class-mailpn-suppression.php';
+    MAILPN_Suppression::maybe_create_table();
+
     require_once MAILPN_DIR . 'includes/class-mailpn-functions-post.php';
     require_once MAILPN_DIR . 'includes/class-mailpn-functions-attachment.php';
 
     $post_functions = new MAILPN_Functions_Post();
     $attachment_functions = new MAILPN_Functions_Attachment();
 
-    add_role('mailpn_role_manager', esc_html(__('Mailing Manager - PN', 'mailpn')));
+    add_role('mailpn_role_manager', esc_html(__('MailPN', 'mailpn')));
 
     $mailpn_role_admin = get_role('administrator');
     $mailpn_role_manager = get_role('mailpn_role_manager');

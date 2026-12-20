@@ -121,7 +121,8 @@ class MAILPN_WooCommerce {
             wp_die();
         }
 
-        if (!isset($_POST['nonce']) || !wp_verify_nonce(sanitize_text_field(wp_unslash($_POST['nonce'])), 'mailpn-nonce')) {
+        $mailpn_cart_nonce = isset($_POST['nonce']) ? sanitize_text_field(wp_unslash($_POST['nonce'])) : '';
+        if (!wp_verify_nonce($mailpn_cart_nonce, 'mailpn-user-nonce') && !wp_verify_nonce($mailpn_cart_nonce, 'mailpn-admin-nonce')) {
             wp_die();
         }
 

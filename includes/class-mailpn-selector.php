@@ -30,7 +30,16 @@ class MAILPN_Selector {
         add_action('admin_enqueue_scripts', array($this, 'enqueue_scripts'));
     }
 
-    public function enqueue_scripts() {
+    public function enqueue_scripts($hook_suffix = '') {
+        // Admin: only on MailPN screens. Front end: follow the
+        // conditional enqueue decision.
+        if (is_admin()) {
+            if (!class_exists('MAILPN_Common') || !MAILPN_Common::mailpn_is_own_admin_screen(is_string($hook_suffix) ? $hook_suffix : '')) {
+                return;
+            }
+        } elseif (class_exists('MAILPN_Common') && !MAILPN_Common::mailpn_front_assets_needed()) {
+            return;
+        }
         wp_enqueue_style(
             'mailpn-selector',
             plugin_dir_url(__FILE__) . 'assets/css/mailpn-selector.css',

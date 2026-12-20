@@ -28,7 +28,9 @@ class MAILPN_Ajax {
         exit();
       }
 
-      if (!wp_verify_nonce(sanitize_text_field(wp_unslash($_POST['mailpn_ajax_nonce'])), 'mailpn-nonce')) {
+      // Private dispatcher: admin-surface nonce only. The legacy shared
+      // 'mailpn-nonce' and the public/user nonces do not unlock it.
+      if (!wp_verify_nonce(sanitize_text_field(wp_unslash($_POST['mailpn_ajax_nonce'])), 'mailpn-admin-nonce')) {
         echo wp_json_encode([
           'error_key' => 'mailpn_ajax_nonce_error_invalid',
           'error_content' => esc_html(__('Security check failed: Invalid nonce.', 'mailpn')),
@@ -38,20 +40,56 @@ class MAILPN_Ajax {
       }
 
       $mailpn_ajax_type = MAILPN_Forms::mailpn_sanitizer(wp_unslash($_POST['mailpn_ajax_type']));
-      $mailpn_ajax_keys = !empty($_POST['mailpn_ajax_keys']) ? wp_unslash($_POST['mailpn_ajax_keys']) : [];
+
+      // Capability gate, deny by default: every action needs manage_options
+      // unless mapped to a narrower capability here. Per-case checks below
+      // remain as defense in depth.
+      $mailpn_cap_map = [
+        'mailpn_mail_check' => 'edit_mailpn_mails',
+        'mailpn_install_plugin' => 'install_plugins',
+        'mailpn_activate_plugin' => 'activate_plugins',
+      ];
+      $mailpn_required_cap = isset($mailpn_cap_map[$mailpn_ajax_type]) ? $mailpn_cap_map[$mailpn_ajax_type] : 'manage_options';
+      $mailpn_authorized = current_user_can($mailpn_required_cap);
+      if (!$mailpn_authorized && $mailpn_ajax_type === 'mailpn_mail_check') {
+        // edit_mailpn_mails is not granted to any role by default, so also
+        // accept administrators and editors of the mail CPT.
+        $mailpn_authorized = current_user_can('manage_options') || current_user_can('edit_mailpn_mail');
+      }
+      if (!$mailpn_authorized) {
+        status_header(403);
+        echo wp_json_encode([
+          'error_key' => 'unauthorized',
+          'error_content' => esc_html(__('You are not authorized to perform this action.', 'mailpn')),
+        ]);
+        exit();
+      }
+      $mailpn_ajax_keys = !empty($_POST['mailpn_ajax_keys']) && is_array($_POST['mailpn_ajax_keys']) ? wp_unslash($_POST['mailpn_ajax_keys']) : []; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Each key descriptor is validated and every value is sanitized below.
       $mailpn_mail_id = !empty($_POST['mailpn_mail_id']) ? MAILPN_Forms::mailpn_sanitizer(wp_unslash($_POST['mailpn_mail_id'])) : 0;
       $mailpn_key_value = [];
       $mailpn_form_data = [];
 
       if (!empty($mailpn_ajax_keys)) {
         foreach ($mailpn_ajax_keys as $mailpn_key) {
+          // Validate the client-supplied key descriptor before using it.
+          if (!is_array($mailpn_key) || empty($mailpn_key['id']) || !is_string($mailpn_key['id'])) {
+            continue;
+          }
+          $mailpn_key['node'] = isset($mailpn_key['node']) && is_string($mailpn_key['node']) ? sanitize_key($mailpn_key['node']) : '';
+          $mailpn_key['type'] = isset($mailpn_key['type']) && is_string($mailpn_key['type']) ? sanitize_key($mailpn_key['type']) : '';
+          // Never collect a user password into the generic values map: it
+          // must not be stored as meta/option, passed to hooks, logged or
+          // returned. It is read separately, only for user creation.
+          if (in_array(strtolower(str_replace('[]', '', $mailpn_key['id'])), ['user_password', 'user_pass', 'password', 'pass', 'pwd'], true)) {
+            continue;
+          }
           if (strpos($mailpn_key['id'], '[]') !== false) {
             $mailpn_clear_key = str_replace('[]', '', $mailpn_key['id']);
             $mailpn_form_data[$mailpn_clear_key] = $mailpn_key_value[$mailpn_clear_key] = [];
 
-            if (!empty($_POST[$mailpn_clear_key])) {
-              foreach (wp_unslash($_POST[$mailpn_clear_key]) as $multi_key => $multi_value) {
-                $final_value = !empty($_POST[$mailpn_clear_key][$multi_key]) ? MAILPN_Forms::mailpn_sanitizer(wp_unslash($_POST[$mailpn_clear_key][$multi_key]), $mailpn_key['node'], $mailpn_key['type']) : '';
+            if (!empty($_POST[$mailpn_clear_key]) && is_array($_POST[$mailpn_clear_key])) {
+              foreach (wp_unslash($_POST[$mailpn_clear_key]) as $multi_key => $multi_value) { // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Sanitized per value on the next line.
+                $final_value = MAILPN_Forms::mailpn_sanitizer($multi_value, $mailpn_key['node'], $mailpn_key['type']);
                 $mailpn_form_data[$mailpn_clear_key][$multi_key] = $mailpn_key_value[$mailpn_clear_key][$multi_key] = $final_value;
               }
             }else{
@@ -67,7 +105,7 @@ class MAILPN_Ajax {
 
       switch ($mailpn_ajax_type) {
         case 'mailpn_mail_check':
-          if (!current_user_can('edit_mailpn_mails')) {
+          if (!current_user_can('edit_mailpn_mails') && !current_user_can('manage_options') && !current_user_can('edit_mailpn_mail')) {
             wp_send_json_error('Unauthorized');
           }
           if (!empty($mailpn_mail_id)) {
@@ -93,7 +131,7 @@ class MAILPN_Ajax {
           }
           if (!empty($mailpn_mail_id)) {
             // Get limit parameter (default 20 for initial load, -1 for all)
-            $limit = !empty($_POST['limit']) ? intval($_POST['limit']) : 20;
+            $limit = !empty($_POST['limit']) ? intval(wp_unslash($_POST['limit'])) : 20;
             $error_list = [];
 
             // Get errors from mailpn_error option (pre-send validation errors)
@@ -247,7 +285,7 @@ class MAILPN_Ajax {
             exit();
           }
 
-          $rec_id = !empty($_POST['rec_id']) ? intval($_POST['rec_id']) : 0;
+          $rec_id = !empty($_POST['rec_id']) ? intval(wp_unslash($_POST['rec_id'])) : 0;
 
           if (empty($rec_id)) {
             echo wp_json_encode(['error_key' => 'missing_id', 'message' => esc_html__('Missing record ID', 'mailpn')]);
@@ -480,8 +518,8 @@ class MAILPN_Ajax {
             exit();
           }
           
-          $post_id = !empty($_POST['post_id']) ? intval($_POST['post_id']) : 0;
-          $user_id = !empty($_POST['user_id']) ? intval($_POST['user_id']) : 0;
+          $post_id = !empty($_POST['post_id']) ? intval(wp_unslash($_POST['post_id'])) : 0;
+          $user_id = !empty($_POST['user_id']) ? intval(wp_unslash($_POST['user_id'])) : 0;
           
           if (empty($post_id) || empty($user_id)) {
             echo wp_json_encode(['error_key' => 'mailpn_test_email_send_error', 'error_content' => esc_html__('Missing required parameters', 'mailpn')]);
@@ -507,7 +545,10 @@ class MAILPN_Ajax {
             exit();
           }
           
-          $subject = get_the_title($post_id);
+          $subject = trim((string) get_post_meta($post_id, 'mailpn_subject', true));
+          if ($subject === '') {
+            $subject = get_the_title($post_id);
+          }
           $content = $post->post_content;
           
           // Clear previous errors
@@ -669,7 +710,7 @@ class MAILPN_Ajax {
           }
 
           $plugin_roles = ['mailpn_role_manager'];
-          $role_labels = ['mailpn_role_manager' => __('Mailing Manager - PN', 'mailpn')];
+          $role_labels = ['mailpn_role_manager' => __('MailPN', 'mailpn')];
 
           if (!in_array($role, $plugin_roles)) {
             echo wp_json_encode(['error_key' => 'mailpn_role_invalid', 'error_content' => esc_html__('Invalid role specified.', 'mailpn')]);
@@ -721,7 +762,7 @@ class MAILPN_Ajax {
             echo wp_json_encode(['error_key' => 'no_permission', 'error_content' => esc_html__('You do not have permission.', 'mailpn')]);
             exit();
           }
-          $detail_post_id = !empty($_POST['post_id']) ? intval($_POST['post_id']) : 0;
+          $detail_post_id = !empty($_POST['post_id']) ? intval(wp_unslash($_POST['post_id'])) : 0;
           if (empty($detail_post_id)) {
             echo wp_json_encode(['error_key' => 'missing_id', 'error_content' => esc_html__('Missing email ID.', 'mailpn')]);
             exit();
@@ -744,6 +785,8 @@ class MAILPN_Ajax {
           $export    = [];
 
           foreach ($options as $key => $config) {
+            // Secrets never leave the site in an export file.
+            if (MAILPN_Secrets::is_secret_key($key)) continue;
             if (!isset($config['input']) || in_array($config['input'], ['html_multi'])) continue;
             if (isset($config['type']) && in_array($config['type'], ['nonce', 'submit'])) continue;
             if (isset($config['section'])) continue;
@@ -764,7 +807,7 @@ class MAILPN_Ajax {
             exit();
           }
 
-          $raw = isset($_POST['settings']) ? wp_unslash($_POST['settings']) : '';
+          $raw = isset($_POST['settings']) && is_string($_POST['settings']) ? wp_unslash($_POST['settings']) : ''; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- JSON payload; only allowlisted keys with scalar values are imported below.
           $import = json_decode($raw, true);
 
           if (!is_array($import) || empty($import)) {
@@ -776,15 +819,22 @@ class MAILPN_Ajax {
           $options   = $settings->mailpn_get_options();
           $allowed   = array_keys($options);
           $count     = 0;
+          $skipped_secrets = 0;
 
           foreach ($import as $key => $value) {
-            if (in_array($key, $allowed)) {
-              update_option($key, sanitize_text_field($value));
+            // Secrets are not imported (older exports may contain them):
+            // they must be re-entered manually on this site.
+            if (MAILPN_Secrets::is_secret_key($key)) {
+              $skipped_secrets++;
+              continue;
+            }
+            if (in_array($key, $allowed, true) && is_scalar($value)) {
+              update_option($key, sanitize_text_field((string) $value));
               $count++;
             }
           }
 
-          echo wp_json_encode(['error_key' => '', 'count' => $count]);
+          echo wp_json_encode(['error_key' => '', 'count' => $count, 'skipped_secrets' => $skipped_secrets]);
           exit();
           break;
 
@@ -794,8 +844,8 @@ class MAILPN_Ajax {
             exit;
           }
 
-          $slug = isset($_POST['slug']) ? sanitize_text_field($_POST['slug']) : '';
-          $allowed_slugs = ['pn-customers-manager', 'userspn', 'pn-tasks-manager', 'pn-cookies-manager'];
+          $slug = isset($_POST['slug']) ? sanitize_text_field(wp_unslash($_POST['slug'])) : '';
+          $allowed_slugs = ['pn-customers-manager', 'userspn', 'pn-tasks-manager', 'pn-cookies-manager', 'pn-learning-manager'];
 
           if (!in_array($slug, $allowed_slugs, true)) {
             echo wp_json_encode(['error_key' => 'invalid_slug']);
@@ -839,12 +889,13 @@ class MAILPN_Ajax {
             exit;
           }
 
-          $slug = isset($_POST['slug']) ? sanitize_text_field($_POST['slug']) : '';
+          $slug = isset($_POST['slug']) ? sanitize_text_field(wp_unslash($_POST['slug'])) : '';
           $plugin_files = [
             'pn-customers-manager' => 'pn-customers-manager/pn-customers-manager.php',
             'userspn'              => 'userspn/userspn.php',
             'pn-tasks-manager'     => 'pn-tasks-manager/pn-tasks-manager.php',
             'pn-cookies-manager'   => 'pn-cookies-manager/pn-cookies-manager.php',
+            'pn-learning-manager'  => 'pn-learning-manager/pn-learning-manager.php',
           ];
 
           if (!isset($plugin_files[$slug])) {
@@ -869,7 +920,7 @@ class MAILPN_Ajax {
             exit;
           }
 
-          $mail_id = !empty($_POST['mail_id']) ? intval($_POST['mail_id']) : 0;
+          $mail_id = !empty($_POST['mail_id']) ? intval(wp_unslash($_POST['mail_id'])) : 0;
 
           $queue_data = get_option('mailpn_queue', []);
           $queue_paused = get_option('mailpn_queue_paused');
@@ -977,7 +1028,7 @@ class MAILPN_Ajax {
             exit;
           }
 
-          $rec_id = !empty($_POST['rec_id']) ? intval($_POST['rec_id']) : 0;
+          $rec_id = !empty($_POST['rec_id']) ? intval(wp_unslash($_POST['rec_id'])) : 0;
           if (!$rec_id) {
             echo wp_json_encode(['error_key' => 'invalid_rec_id']);
             exit;
@@ -1096,7 +1147,7 @@ class MAILPN_Ajax {
           // Get next batch to send (up to 3x rate limit for preview by default)
           $next_batch = [];
           $batch_count = 0;
-          $preview_multiplier = isset($_POST['preview_multiplier']) ? intval($_POST['preview_multiplier']) : 3;
+          $preview_multiplier = isset($_POST['preview_multiplier']) ? intval(wp_unslash($_POST['preview_multiplier'])) : 3;
           $preview_limit = $rate_limit * $preview_multiplier; // Show up to N batches
           $current_time = current_time('timestamp');
 
@@ -1220,8 +1271,8 @@ class MAILPN_Ajax {
             exit;
           }
 
-          $mail_id = isset($_POST['mail_id']) ? intval($_POST['mail_id']) : 0;
-          $user_id = isset($_POST['user_id']) ? intval($_POST['user_id']) : 0;
+          $mail_id = isset($_POST['mail_id']) ? intval(wp_unslash($_POST['mail_id'])) : 0;
+          $user_id = isset($_POST['user_id']) ? intval(wp_unslash($_POST['user_id'])) : 0;
 
           if (!$mail_id || !$user_id) {
             echo wp_json_encode(['error_key' => 'invalid_params']);
@@ -1459,7 +1510,7 @@ class MAILPN_Ajax {
             exit;
           }
 
-          $headers = !empty($_POST['headers']) ? sanitize_textarea_field($_POST['headers']) : '';
+          $headers = !empty($_POST['headers']) ? sanitize_textarea_field(wp_unslash($_POST['headers'])) : '';
 
           if (empty($headers)) {
             echo wp_json_encode([
@@ -1584,7 +1635,7 @@ class MAILPN_Ajax {
             exit;
           }
 
-          $lines = !empty($_POST['lines']) ? intval($_POST['lines']) : 100;
+          $lines = !empty($_POST['lines']) ? intval(wp_unslash($_POST['lines'])) : 100;
           $log_content = MAILPN_Debug::get_email_error_log($lines);
           $stats = MAILPN_Debug::get_email_error_stats();
 
@@ -1617,7 +1668,7 @@ class MAILPN_Ajax {
             exit;
           }
 
-          $to_email = !empty($_POST['to_email']) ? sanitize_email($_POST['to_email']) : '';
+          $to_email = !empty($_POST['to_email']) ? sanitize_email(wp_unslash($_POST['to_email'])) : '';
 
           if (empty($to_email) || !is_email($to_email)) {
             echo wp_json_encode([
@@ -1764,7 +1815,7 @@ class MAILPN_Ajax {
             exit;
           }
 
-          $user_id = !empty($_POST['user_id']) ? intval($_POST['user_id']) : 0;
+          $user_id = !empty($_POST['user_id']) ? intval(wp_unslash($_POST['user_id'])) : 0;
           $new_status = !empty($_POST['new_status']) ? sanitize_text_field(wp_unslash($_POST['new_status'])) : '';
 
           if (empty($user_id) || !in_array($new_status, ['on', 'off'], true)) {
@@ -1793,7 +1844,7 @@ class MAILPN_Ajax {
             exit;
           }
 
-          $user_id = !empty($_POST['user_id']) ? intval($_POST['user_id']) : 0;
+          $user_id = !empty($_POST['user_id']) ? intval(wp_unslash($_POST['user_id'])) : 0;
 
           if (empty($user_id)) {
             echo wp_json_encode([
@@ -1897,7 +1948,11 @@ class MAILPN_Ajax {
           break;
 
         case 'mailpn_complete_tutorial':
-          $completed = !empty($_POST['completed']) ? intval($_POST['completed']) : 0;
+          if (!current_user_can('manage_options')) {
+            echo wp_json_encode(['error_key' => 'permission_denied']);
+            exit();
+          }
+          $completed = !empty($_POST['completed']) ? intval(wp_unslash($_POST['completed'])) : 0;
           MAILPN_Tutorial::mark_completed($completed ? true : false);
           update_option('mailpn_show_tutorial', '');
           echo wp_json_encode(['success' => true]);
@@ -2045,7 +2100,7 @@ class MAILPN_Ajax {
           }
 
           $scanner_file = !empty($_POST['scanner_file']) ? sanitize_text_field(wp_unslash($_POST['scanner_file'])) : '';
-          $scanner_line = !empty($_POST['scanner_line']) ? intval($_POST['scanner_line']) : 0;
+          $scanner_line = !empty($_POST['scanner_line']) ? intval(wp_unslash($_POST['scanner_line'])) : 0;
 
           if (empty($scanner_file) || empty($scanner_line)) {
             echo wp_json_encode(['error_key' => 'missing_params', 'error_content' => esc_html__('Missing required parameters.', 'mailpn')]);
@@ -2288,10 +2343,10 @@ class MAILPN_Ajax {
           $ac_api_url   = get_option('mailpn_ac_api_url', '');
           $ac_api_key   = get_option('mailpn_ac_api_key', '');
           $import_type  = isset($_POST['import_type']) ? sanitize_text_field(wp_unslash($_POST['import_type'])) : '';
-          $offset       = isset($_POST['offset']) ? absint($_POST['offset']) : 0;
-          $batch_size   = isset($_POST['batch_size']) ? absint($_POST['batch_size']) : 25;
+          $offset       = isset($_POST['offset']) ? absint(wp_unslash($_POST['offset'])) : 0;
+          $batch_size   = isset($_POST['batch_size']) ? absint(wp_unslash($_POST['batch_size'])) : 25;
           $list_mapping = isset($_POST['list_mapping']) ? json_decode(sanitize_text_field(wp_unslash($_POST['list_mapping'])), true) : [];
-          $enable_notifications = isset($_POST['enable_notifications']) && $_POST['enable_notifications'] === '1';
+          $enable_notifications = isset($_POST['enable_notifications']) && is_string($_POST['enable_notifications']) && sanitize_text_field(wp_unslash($_POST['enable_notifications'])) === '1';
 
           if (!is_array($list_mapping)) {
             $list_mapping = [];
@@ -2596,10 +2651,10 @@ class MAILPN_Ajax {
 
           $mc_api_key   = get_option('mailpn_mc_api_key', '');
           $import_type  = isset($_POST['import_type']) ? sanitize_text_field(wp_unslash($_POST['import_type'])) : '';
-          $offset       = isset($_POST['offset']) ? absint($_POST['offset']) : 0;
-          $batch_size   = isset($_POST['batch_size']) ? absint($_POST['batch_size']) : 25;
+          $offset       = isset($_POST['offset']) ? absint(wp_unslash($_POST['offset'])) : 0;
+          $batch_size   = isset($_POST['batch_size']) ? absint(wp_unslash($_POST['batch_size'])) : 25;
           $list_mapping = isset($_POST['list_mapping']) ? json_decode(sanitize_text_field(wp_unslash($_POST['list_mapping'])), true) : [];
-          $enable_notifications = isset($_POST['enable_notifications']) && $_POST['enable_notifications'] === '1';
+          $enable_notifications = isset($_POST['enable_notifications']) && is_string($_POST['enable_notifications']) && sanitize_text_field(wp_unslash($_POST['enable_notifications'])) === '1';
 
           if (!is_array($list_mapping)) {
             $list_mapping = [];
@@ -2874,10 +2929,10 @@ class MAILPN_Ajax {
           }
 
           $import_type  = isset($_POST['import_type']) ? sanitize_text_field(wp_unslash($_POST['import_type'])) : '';
-          $offset       = isset($_POST['offset']) ? absint($_POST['offset']) : 0;
-          $batch_size   = isset($_POST['batch_size']) ? absint($_POST['batch_size']) : 25;
+          $offset       = isset($_POST['offset']) ? absint(wp_unslash($_POST['offset'])) : 0;
+          $batch_size   = isset($_POST['batch_size']) ? absint(wp_unslash($_POST['batch_size'])) : 25;
           $list_mapping = isset($_POST['list_mapping']) ? json_decode(sanitize_text_field(wp_unslash($_POST['list_mapping'])), true) : [];
-          $enable_notifications = isset($_POST['enable_notifications']) && $_POST['enable_notifications'] === '1';
+          $enable_notifications = isset($_POST['enable_notifications']) && is_string($_POST['enable_notifications']) && sanitize_text_field(wp_unslash($_POST['enable_notifications'])) === '1';
 
           if (!is_array($list_mapping)) {
             $list_mapping = [];
@@ -3146,9 +3201,9 @@ class MAILPN_Ajax {
           $kl_api_key   = get_option('mailpn_kl_api_key', '');
           $import_type  = isset($_POST['import_type']) ? sanitize_text_field(wp_unslash($_POST['import_type'])) : '';
           $cursor       = isset($_POST['cursor']) ? sanitize_text_field(wp_unslash($_POST['cursor'])) : '';
-          $batch_size   = isset($_POST['batch_size']) ? absint($_POST['batch_size']) : 25;
+          $batch_size   = isset($_POST['batch_size']) ? absint(wp_unslash($_POST['batch_size'])) : 25;
           $list_mapping = isset($_POST['list_mapping']) ? json_decode(sanitize_text_field(wp_unslash($_POST['list_mapping'])), true) : [];
-          $enable_notifications = isset($_POST['enable_notifications']) && $_POST['enable_notifications'] === '1';
+          $enable_notifications = isset($_POST['enable_notifications']) && is_string($_POST['enable_notifications']) && sanitize_text_field(wp_unslash($_POST['enable_notifications'])) === '1';
 
           if (!is_array($list_mapping)) {
             $list_mapping = [];
@@ -3430,10 +3485,10 @@ class MAILPN_Ajax {
 
           $br_api_key   = get_option('mailpn_br_api_key', '');
           $import_type  = isset($_POST['import_type']) ? sanitize_text_field(wp_unslash($_POST['import_type'])) : '';
-          $offset       = isset($_POST['offset']) ? absint($_POST['offset']) : 0;
-          $batch_size   = isset($_POST['batch_size']) ? absint($_POST['batch_size']) : 25;
+          $offset       = isset($_POST['offset']) ? absint(wp_unslash($_POST['offset'])) : 0;
+          $batch_size   = isset($_POST['batch_size']) ? absint(wp_unslash($_POST['batch_size'])) : 25;
           $list_mapping = isset($_POST['list_mapping']) ? json_decode(sanitize_text_field(wp_unslash($_POST['list_mapping'])), true) : [];
-          $enable_notifications = isset($_POST['enable_notifications']) && $_POST['enable_notifications'] === '1';
+          $enable_notifications = isset($_POST['enable_notifications']) && is_string($_POST['enable_notifications']) && sanitize_text_field(wp_unslash($_POST['enable_notifications'])) === '1';
 
           if (!is_array($list_mapping)) {
             $list_mapping = [];
@@ -3616,6 +3671,93 @@ class MAILPN_Ajax {
           exit;
           break;
 
+        // ── Visual Flow AJAX ──
+
+        case 'mailpn_vf_save':
+          if (!current_user_can('manage_options')) {
+            wp_send_json_error('Unauthorized');
+          }
+
+          $post_id   = isset($_POST['post_id']) ? absint($_POST['post_id']) : 0;
+          $flow_data = isset($_POST['flow_data']) ? wp_unslash($_POST['flow_data']) : '';
+
+          if (!$post_id || get_post_type($post_id) !== 'mailpn_mail') {
+            echo wp_json_encode([
+              'error_key'     => 'mailpn_vf_error',
+              'error_content' => esc_html__('Invalid post.', 'mailpn'),
+            ]);
+            exit;
+          }
+
+          // Validate JSON.
+          $parsed = json_decode($flow_data, true);
+          if (json_last_error() !== JSON_ERROR_NONE) {
+            echo wp_json_encode([
+              'error_key'     => 'mailpn_vf_error',
+              'error_content' => esc_html__('Invalid flow data.', 'mailpn'),
+            ]);
+            exit;
+          }
+
+          update_post_meta($post_id, 'mailpn_visual_flow', $flow_data);
+          update_post_meta($post_id, 'mailpn_send_mode', 'visual');
+
+          // Sync flow to standard meta for the existing sending system.
+          MAILPN_Visual_Flow::sync_flow_to_meta($post_id, $parsed);
+
+          echo wp_json_encode([
+            'error_key' => '',
+          ]);
+          exit;
+          break;
+
+        case 'mailpn_vf_load':
+          if (!current_user_can('manage_options')) {
+            wp_send_json_error('Unauthorized');
+          }
+
+          $post_id = isset($_POST['post_id']) ? absint($_POST['post_id']) : 0;
+
+          if (!$post_id || get_post_type($post_id) !== 'mailpn_mail') {
+            echo wp_json_encode([
+              'error_key'     => 'mailpn_vf_error',
+              'error_content' => esc_html__('Invalid post.', 'mailpn'),
+            ]);
+            exit;
+          }
+
+          $flow_data = get_post_meta($post_id, 'mailpn_visual_flow', true);
+
+          echo wp_json_encode([
+            'error_key' => '',
+            'flow_data' => $flow_data ?: '',
+          ]);
+          exit;
+          break;
+
+        case 'mailpn_vf_load_properties':
+          if (!current_user_can('manage_options')) {
+            wp_send_json_error('Unauthorized');
+          }
+
+          $node_raw = isset($_POST['node']) ? wp_unslash($_POST['node']) : '';
+          $node     = json_decode($node_raw, true);
+
+          if (!$node || !isset($node['type'])) {
+            echo wp_json_encode([
+              'error_key'     => 'mailpn_vf_error',
+              'error_content' => esc_html__('Invalid node data.', 'mailpn'),
+            ]);
+            exit;
+          }
+
+          echo wp_json_encode([
+            'error_key' => '',
+            'html'      => MAILPN_Visual_Flow::render_node_properties($node),
+          ]);
+          exit;
+          break;
+
         // ── Distribution Lists AJAX ──
 
         case 'mailpn_dl_fetch_lists':
@@ -3623,39 +3765,82 @@ class MAILPN_Ajax {
             wp_send_json_error('Unauthorized');
           }
 
-          $list_posts = get_posts([
-            'post_type'   => 'mailpn_list',
-            'post_status' => 'publish',
-            'numberposts' => -1,
-            'orderby'     => 'title',
-            'order'       => 'ASC',
-          ]);
-
-          $lists = [];
-          foreach ($list_posts as $list_post) {
-            $source = get_post_meta($list_post->ID, 'mailpn_list_source', true);
-            $created = get_post_meta($list_post->ID, 'mailpn_list_created', true);
-
-            // Count members
-            $members = get_users([
-              'meta_key'   => 'mailpn_user_list',
-              'meta_value' => $list_post->ID,
-              'fields'     => 'ID',
-              'number'     => 0,
-            ]);
-
-            $lists[] = [
-              'id'           => $list_post->ID,
-              'name'         => $list_post->post_title,
-              'source'       => $source ?: 'manual',
-              'member_count' => count($members),
-              'created'      => $created ? gmdate('Y-m-d', intval($created)) : '',
-            ];
-          }
+          $lists = MAILPN_Settings::get_dl_lists_data();
 
           echo wp_json_encode([
             'error_key' => '',
-            'lists'     => $lists,
+            'html'      => MAILPN_Settings::render_dl_lists_table_body($lists),
+          ]);
+          exit;
+          break;
+
+        case 'mailpn_dl_fetch_table':
+          if (!current_user_can('manage_options')) {
+            wp_send_json_error('Unauthorized');
+          }
+
+          $sort_column    = isset($_POST['sort_column']) ? sanitize_key($_POST['sort_column']) : 'name';
+          $sort_direction = isset($_POST['sort_direction']) && $_POST['sort_direction'] === 'desc' ? 'desc' : 'asc';
+          $search_term    = isset($_POST['search']) ? sanitize_text_field(wp_unslash($_POST['search'])) : '';
+          $filter_source  = isset($_POST['filter_source']) ? sanitize_key($_POST['filter_source']) : '';
+          $page           = isset($_POST['page']) ? max(1, absint($_POST['page'])) : 1;
+          $per_page       = isset($_POST['per_page']) ? max(1, min(100, absint($_POST['per_page']))) : 20;
+
+          $result = MAILPN_Settings::get_dl_lists_data_paged([
+            'sort_column'    => $sort_column,
+            'sort_direction' => $sort_direction,
+            'search'         => $search_term,
+            'filter_source'  => $filter_source,
+            'page'           => $page,
+            'per_page'       => $per_page,
+          ]);
+
+          echo wp_json_encode([
+            'error_key'       => '',
+            'html'            => MAILPN_Settings::render_dl_lists_table_body($result['items']),
+            'pagination_html' => BASEPN_Tables::render_pagination($result['current_page'], $result['total_pages'], $result['total_items'], $per_page),
+            'total_items'     => $result['total_items'],
+            'total_pages'     => $result['total_pages'],
+            'current_page'    => $result['current_page'],
+          ]);
+          exit;
+          break;
+
+        case 'mailpn_dl_fetch_members_table':
+          if (!current_user_can('manage_options')) {
+            wp_send_json_error('Unauthorized');
+          }
+
+          $list_id        = isset($_POST['list_id']) ? absint($_POST['list_id']) : 0;
+          $sort_column    = isset($_POST['sort_column']) ? sanitize_key($_POST['sort_column']) : 'name';
+          $sort_direction = isset($_POST['sort_direction']) && $_POST['sort_direction'] === 'desc' ? 'desc' : 'asc';
+          $search_term    = isset($_POST['search']) ? sanitize_text_field(wp_unslash($_POST['search'])) : '';
+          $page           = isset($_POST['page']) ? max(1, absint($_POST['page'])) : 1;
+          $per_page       = isset($_POST['per_page']) ? max(1, min(100, absint($_POST['per_page']))) : 20;
+
+          if (!$list_id || get_post_type($list_id) !== 'mailpn_list') {
+            echo wp_json_encode([
+              'error_key'     => 'mailpn_dl_error',
+              'error_content' => esc_html__('Invalid list.', 'mailpn'),
+            ]);
+            exit;
+          }
+
+          $result = MAILPN_Settings::get_dl_members_data_paged($list_id, [
+            'sort_column'    => $sort_column,
+            'sort_direction' => $sort_direction,
+            'search'         => $search_term,
+            'page'           => $page,
+            'per_page'       => $per_page,
+          ]);
+
+          echo wp_json_encode([
+            'error_key'       => '',
+            'html'            => MAILPN_Settings::render_dl_members_table_body($result['items']),
+            'pagination_html' => BASEPN_Tables::render_pagination($result['current_page'], $result['total_pages'], $result['total_items'], $per_page),
+            'total_items'     => $result['total_items'],
+            'total_pages'     => $result['total_pages'],
+            'current_page'    => $result['current_page'],
           ]);
           exit;
           break;
@@ -3704,7 +3889,7 @@ class MAILPN_Ajax {
             wp_send_json_error('Unauthorized');
           }
 
-          $list_id = isset($_POST['list_id']) ? absint($_POST['list_id']) : 0;
+          $list_id = isset($_POST['list_id']) ? absint(wp_unslash($_POST['list_id'])) : 0;
 
           if (!$list_id || get_post_type($list_id) !== 'mailpn_list') {
             echo wp_json_encode([
@@ -3738,7 +3923,7 @@ class MAILPN_Ajax {
             wp_send_json_error('Unauthorized');
           }
 
-          $list_id = isset($_POST['list_id']) ? absint($_POST['list_id']) : 0;
+          $list_id = isset($_POST['list_id']) ? absint(wp_unslash($_POST['list_id'])) : 0;
 
           if (!$list_id || get_post_type($list_id) !== 'mailpn_list') {
             echo wp_json_encode([
@@ -3748,26 +3933,11 @@ class MAILPN_Ajax {
             exit;
           }
 
-          $users = get_users([
-            'meta_key'   => 'mailpn_user_list',
-            'meta_value' => $list_id,
-            'number'     => 0,
-          ]);
-
-          $members = [];
-          foreach ($users as $user) {
-            $tags = get_user_meta($user->ID, 'mailpn_user_tag');
-            $members[] = [
-              'user_id'      => $user->ID,
-              'display_name' => $user->display_name,
-              'email'        => $user->user_email,
-              'tags'         => is_array($tags) ? $tags : [],
-            ];
-          }
+          $members = MAILPN_Settings::get_dl_members_data($list_id);
 
           echo wp_json_encode([
             'error_key' => '',
-            'members'   => $members,
+            'html'      => MAILPN_Settings::render_dl_members_table($members),
           ]);
           exit;
           break;
@@ -3777,8 +3947,8 @@ class MAILPN_Ajax {
             wp_send_json_error('Unauthorized');
           }
 
-          $list_id = isset($_POST['list_id']) ? absint($_POST['list_id']) : 0;
-          $user_id = isset($_POST['user_id']) ? absint($_POST['user_id']) : 0;
+          $list_id = isset($_POST['list_id']) ? absint(wp_unslash($_POST['list_id'])) : 0;
+          $user_id = isset($_POST['user_id']) ? absint(wp_unslash($_POST['user_id'])) : 0;
 
           if (!$list_id || !$user_id) {
             echo wp_json_encode([
@@ -3825,13 +3995,14 @@ class MAILPN_Ajax {
       wp_die();
     }
     
-    // Verify nonce
-    if (!isset($_POST['nonce']) || !wp_verify_nonce(sanitize_text_field(wp_unslash($_POST['nonce'])), 'mailpn-nonce')) {
+    // Verify nonce (user surface; admin surface also accepted)
+    $mailpn_cart_nonce = isset($_POST['nonce']) ? sanitize_text_field(wp_unslash($_POST['nonce'])) : '';
+    if (!wp_verify_nonce($mailpn_cart_nonce, 'mailpn-user-nonce') && !wp_verify_nonce($mailpn_cart_nonce, 'mailpn-admin-nonce')) {
       wp_die();
     }
-    
+
     $user_id = get_current_user_id();
-    
+
     // Get current cart items
     if (class_exists('WooCommerce')) {
       $cart_items = WC()->cart->get_cart();
@@ -3865,7 +4036,7 @@ class MAILPN_Ajax {
       wp_send_json_error('Invalid nonce');
     }
 
-    $notification_id = intval($_POST['notification_id']);
+    $notification_id = intval(wp_unslash($_POST['notification_id']));
     $notifications_manager = new MAILPN_Notifications_Manager();
     
     $success = $notifications_manager->mark_notification_read($notification_id);
@@ -3893,7 +4064,7 @@ class MAILPN_Ajax {
       wp_send_json_error('Invalid nonce');
     }
 
-    $notification_id = intval($_POST['notification_id']);
+    $notification_id = intval(wp_unslash($_POST['notification_id']));
     $notifications_manager = new MAILPN_Notifications_Manager();
     
     $success = $notifications_manager->mark_notification_unread($notification_id);
@@ -3921,7 +4092,7 @@ class MAILPN_Ajax {
       wp_send_json_error('Invalid nonce');
     }
 
-    $user_id = intval($_POST['user_id']);
+    $user_id = intval(wp_unslash($_POST['user_id']));
     $current_user_id = get_current_user_id();
 
     // Verify the user is marking their own notifications
@@ -3994,14 +4165,14 @@ class MAILPN_Ajax {
       'server_info' => [
         'php_version' => PHP_VERSION,
         'wordpress_version' => get_bloginfo('version'),
-        'server_software' => $_SERVER['SERVER_SOFTWARE'] ?? 'Unknown',
-        'server_ip' => $_SERVER['SERVER_ADDR'] ?? 'Unknown',
+        'server_software' => isset($_SERVER['SERVER_SOFTWARE']) && is_string($_SERVER['SERVER_SOFTWARE']) ? sanitize_text_field(wp_unslash($_SERVER['SERVER_SOFTWARE'])) : 'Unknown',
+        'server_ip' => isset($_SERVER['SERVER_ADDR']) && is_string($_SERVER['SERVER_ADDR']) ? sanitize_text_field(wp_unslash($_SERVER['SERVER_ADDR'])) : 'Unknown',
       ],
       'additional_data' => $additional_data,
     ];
 
     // Log to WordPress error log
-    error_log('[MAILPN Email Error] ' . $context . ': ' . $error_message);
+    if (defined('WP_DEBUG') && WP_DEBUG) { error_log('[MAILPN Email Error] ' . $context . ': ' . $error_message); } // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log -- Debug-only logging behind WP_DEBUG.
 
     // Log to custom mailpn log file
     $upload_dir = wp_upload_dir();

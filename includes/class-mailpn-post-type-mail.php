@@ -49,12 +49,22 @@ class MAILPN_Post_Type_Mail
       'html_content' => '<div class="mailpn-sc-help mailpn-sc-collapsed">'
         . '<a href="#" class="mailpn-sc-toggle mailpn-sc-btn"><i class="material-icons-outlined">code</i> ' . esc_html__('Shortcodes', 'mailpn') . '</a>'
         . '<div class="mailpn-sc-list">'
-        . '<span class="mailpn-sc-item"><span id="mailpn-sc-user-name" class="mailpn-sc-code">&#91;user-name&#93;</span><a href="#" class="mailpn-btn-copy" data-mailpn-copy-content="#mailpn-sc-user-name"><i class="material-icons-outlined">content_copy</i></a></span>'
-        . '<span class="mailpn-sc-item"><span id="mailpn-sc-post-name" class="mailpn-sc-code">&#91;post-name&#93;</span><a href="#" class="mailpn-btn-copy" data-mailpn-copy-content="#mailpn-sc-post-name"><i class="material-icons-outlined">content_copy</i></a></span>'
-        . '<span class="mailpn-sc-item"><span id="mailpn-sc-new-contents" class="mailpn-sc-code">&#91;new-contents&#93;</span><a href="#" class="mailpn-btn-copy" data-mailpn-copy-content="#mailpn-sc-new-contents"><i class="material-icons-outlined">content_copy</i></a></span>'
+        . '<span class="mailpn-sc-item"><span id="mailpn-sc-user-name" class="mailpn-sc-code">&#91;user-name&#93;</span><a href="#" class="mailpn-btn-copy" data-mailpn-copy-content="#mailpn-sc-user-name" aria-label="' . esc_attr(sprintf(/* translators: %s: shortcode. */ __('Copy %s shortcode', 'mailpn'), '[user-name]')) . '"><i class="material-icons-outlined" aria-hidden="true">content_copy</i></a></span>'
+        . '<span class="mailpn-sc-item"><span id="mailpn-sc-post-name" class="mailpn-sc-code">&#91;post-name&#93;</span><a href="#" class="mailpn-btn-copy" data-mailpn-copy-content="#mailpn-sc-post-name" aria-label="' . esc_attr(sprintf(/* translators: %s: shortcode. */ __('Copy %s shortcode', 'mailpn'), '[post-name]')) . '"><i class="material-icons-outlined" aria-hidden="true">content_copy</i></a></span>'
+        . '<span class="mailpn-sc-item"><span id="mailpn-sc-new-contents" class="mailpn-sc-code">&#91;new-contents&#93;</span><a href="#" class="mailpn-btn-copy" data-mailpn-copy-content="#mailpn-sc-new-contents" aria-label="' . esc_attr(sprintf(/* translators: %s: shortcode. */ __('Copy %s shortcode', 'mailpn'), '[new-contents]')) . '"><i class="material-icons-outlined" aria-hidden="true">content_copy</i></a></span>'
         . apply_filters('mailpn_shortcode_ui_items', '')
         . '</div>'
         . '</div>',
+    ];
+    $mailpn_fields_meta['mailpn_subject'] = [
+      'id' => 'mailpn_subject',
+      'class' => 'mailpn-input mailpn-width-100-percent',
+      'input' => 'input',
+      'type' => 'text',
+      'parent' => 'this',
+      'label' => __('Email subject', 'mailpn'),
+      'placeholder' => __('Email subject', 'mailpn'),
+      'description' => __('Subject line recipients see. Leave empty to use the campaign title as the subject.', 'mailpn'),
     ];
     $mailpn_fields_meta['mailpn_subtitle'] = [
       'id' => 'mailpn_subtitle',
@@ -244,7 +254,7 @@ class MAILPN_Post_Type_Mail
       'class' => 'mailpn-select mailpn-width-100-percent',
       'input' => 'select',
       'options' => 'checkbox',
-      'options' => ['public' => __('Everybody will receive', 'mailpn'), 'private_role' => __('Only users with specific role will receive', 'mailpn'), 'private_user' => __('Only specific users will receive', 'mailpn'),],
+      'options' => ['public' => __('Everybody will receive', 'mailpn'), 'private_role' => __('Only users with specific role will receive', 'mailpn'), 'private_user' => __('Only specific users will receive', 'mailpn'), 'segment' => __('Only a dynamic segment will receive', 'mailpn'),],
       'parent' => 'this',
       'label' => __('Email distribution', 'mailpn'),
       'placeholder' => __('Email distribution', 'mailpn'),
@@ -281,6 +291,18 @@ class MAILPN_Post_Type_Mail
       'multiple' => 'true',
       'label' => __('Users receiving the email', 'mailpn'),
       'placeholder' => __('Users receiving the email', 'mailpn'),
+    ];
+    $mailpn_segment_options = class_exists('MAILPN_Phase2') ? MAILPN_Phase2::segments() : [];
+    $mailpn_fields_meta['mailpn_distribution_segment'] = [
+      'id' => 'mailpn_distribution_segment',
+      'class' => 'mailpn-select mailpn-width-100-percent',
+      'input' => 'select',
+      'options' => $mailpn_segment_options,
+      'parent' => 'mailpn_distribution',
+      'parent_option' => 'segment',
+      'label' => __('Dynamic segment receiving the email', 'mailpn'),
+      'placeholder' => __('Dynamic segment receiving the email', 'mailpn'),
+      'description' => __('Membership is recalculated when the campaign is sent. Create segments under MailPN > Segments & preferences.', 'mailpn'),
     ];
     $mailpn_fields_meta['mailpn_time'] = [
       'id' => 'mailpn_time',
@@ -366,28 +388,31 @@ class MAILPN_Post_Type_Mail
    */
   public function mailpn_register_post_type()
   {
+    // Campaigns in the admin (menu, list heading, editor), matching
+    // Campaign features / campaign statistics naming. The post type
+    // slug stays mailpn_mail, so URLs and stored data are unchanged.
     $labels = [
-      'name' => _x('Mail templates', 'Post Type general name', 'mailpn'),
-      'singular_name' => _x('Mail template', 'Post Type singular name', 'mailpn'),
-      'menu_name' => esc_html(__('Mail templates', 'mailpn')),
-      'parent_item_colon' => esc_html(__('Parent Mail template', 'mailpn')),
-      'all_items' => esc_html(__('All Mail templates', 'mailpn')),
-      'view_item' => esc_html(__('View Mail template', 'mailpn')),
-      'add_new_item' => esc_html(__('Add new Mail template', 'mailpn')),
-      'add_new' => esc_html(__('Add new Mail template', 'mailpn')),
-      'edit_item' => esc_html(__('Edit Mail template', 'mailpn')),
-      'update_item' => esc_html(__('Update Mail template', 'mailpn')),
-      'search_items' => esc_html(__('Search Mail templates', 'mailpn')),
-      'not_found' => esc_html(__('Not Mail template found', 'mailpn')),
-      'not_found_in_trash' => esc_html(__('Not Mail template found in Trash', 'mailpn')),
+      'name' => _x('Campaigns', 'Post Type general name', 'mailpn'),
+      'singular_name' => _x('Campaign', 'Post Type singular name', 'mailpn'),
+      'menu_name' => esc_html(__('Campaigns', 'mailpn')),
+      'parent_item_colon' => esc_html(__('Parent Campaign', 'mailpn')),
+      'all_items' => esc_html(__('All Campaigns', 'mailpn')),
+      'view_item' => esc_html(__('View Campaign', 'mailpn')),
+      'add_new_item' => esc_html(__('Add new Campaign', 'mailpn')),
+      'add_new' => esc_html(__('Add new Campaign', 'mailpn')),
+      'edit_item' => esc_html(__('Edit Campaign', 'mailpn')),
+      'update_item' => esc_html(__('Update Campaign', 'mailpn')),
+      'search_items' => esc_html(__('Search Campaigns', 'mailpn')),
+      'not_found' => esc_html(__('No Campaign found', 'mailpn')),
+      'not_found_in_trash' => esc_html(__('No Campaign found in Trash', 'mailpn')),
     ];
 
     $args = [
       'labels' => $labels,
       'rewrite' => ['slug' => (!empty(get_option('mailpn')) ? get_option('mailpn') : 'mailpn'), 'with_front' => false],
-      'label' => esc_html(__('Mail template', 'mailpn')),
-      'description' => esc_html(__('Mail template description', 'mailpn')),
-      'supports' => ['title', 'editor', 'excerpt', 'author', 'thumbnail', 'comments', 'revisions', 'page-attributes',],
+      'label' => esc_html(__('Campaign', 'mailpn')),
+      'description' => esc_html(__('MailPN campaign or automation', 'mailpn')),
+      'supports' => ['title', 'editor', 'excerpt', 'author', 'thumbnail', 'revisions', 'page-attributes',],
       'hierarchical' => false,
       'public' => false,
       'show_ui' => true,
@@ -422,7 +447,7 @@ class MAILPN_Post_Type_Mail
     // Check if this is a request to the mailpn_mail endpoint
     if (strpos($current_route, '/wp-json/wp/v2/mailpn_mail') !== false) {
       // Allow all POST/PUT/DELETE requests (needed for saving/updating posts)
-      if ($_SERVER['REQUEST_METHOD'] !== 'GET') {
+      if (!isset($_SERVER['REQUEST_METHOD']) || !is_string($_SERVER['REQUEST_METHOD']) || strtoupper(sanitize_text_field(wp_unslash($_SERVER['REQUEST_METHOD']))) !== 'GET') {
         return $errors;
       }
 
@@ -446,7 +471,7 @@ class MAILPN_Post_Type_Mail
    */
   public function mailpn_add_meta_box()
   {
-    add_meta_box('mailpn_meta_box', esc_html(__('Mail template details', 'mailpn')), [$this, 'mailpn_meta_box_function'], 'mailpn_mail', 'normal', 'high', ['__block_editor_compatible_meta_box' => true,]);
+    add_meta_box('mailpn_meta_box', esc_html(__('Campaign details', 'mailpn')), [$this, 'mailpn_meta_box_function'], 'mailpn_mail', 'normal', 'high', ['__block_editor_compatible_meta_box' => true,]);
   }
 
   /**
@@ -456,9 +481,57 @@ class MAILPN_Post_Type_Mail
    */
   public function mailpn_meta_box_function($post)
   {
-    foreach ($this->mailpn_get_fields_meta() as $mailpn_field) {
-      MAILPN_Forms::mailpn_input_wrapper_builder($mailpn_field, 'post', $post->ID);
+    $send_mode = get_post_meta($post->ID, 'mailpn_send_mode', true);
+    if (!$send_mode) {
+      $send_mode = 'normal';
     }
+    ?>
+    <!-- Mode Tabs -->
+    <div class="mailpn-vf-mode-tabs">
+      <button type="button" class="mailpn-vf-mode-tab <?php echo $send_mode === 'normal' ? 'mailpn-vf-mode-tab--active' : ''; ?>" data-mode="normal">
+        <span class="material-icons-outlined">tune</span>
+        <?php esc_html_e('Normal', 'mailpn'); ?>
+      </button>
+      <button type="button" class="mailpn-vf-mode-tab <?php echo $send_mode === 'visual' ? 'mailpn-vf-mode-tab--active' : ''; ?>" data-mode="visual">
+        <span class="material-icons-outlined">account_tree</span>
+        <?php esc_html_e('Visual Flow', 'mailpn'); ?>
+      </button>
+    </div>
+    <input type="hidden" name="mailpn_send_mode" id="mailpn-send-mode" value="<?php echo esc_attr($send_mode); ?>" />
+
+    <!-- Normal Mode Content -->
+    <div id="mailpn-mode-normal" class="mailpn-vf-mode-content <?php echo $send_mode === 'normal' ? 'mailpn-vf-mode-content--active' : ''; ?>">
+      <?php
+      foreach ($this->mailpn_get_fields_meta() as $mailpn_field) {
+        MAILPN_Forms::mailpn_input_wrapper_builder($mailpn_field, 'post', $post->ID);
+      }
+      ?>
+    </div>
+
+    <!-- Visual Flow Mode Content -->
+    <div id="mailpn-mode-visual" class="mailpn-vf-mode-content <?php echo $send_mode === 'visual' ? 'mailpn-vf-mode-content--active' : ''; ?>">
+      <?php MAILPN_Visual_Flow::render_canvas($post->ID); ?>
+    </div>
+
+    <script>
+    jQuery(function($) {
+      $('.mailpn-vf-mode-tab').on('click', function() {
+        var mode = $(this).data('mode');
+        $('.mailpn-vf-mode-tab').removeClass('mailpn-vf-mode-tab--active');
+        $(this).addClass('mailpn-vf-mode-tab--active');
+        $('.mailpn-vf-mode-content').removeClass('mailpn-vf-mode-content--active');
+        $('#mailpn-mode-' + mode).addClass('mailpn-vf-mode-content--active');
+        $('#mailpn-send-mode').val(mode);
+
+        // Initialize visual flow editor on first switch to visual mode.
+        if (mode === 'visual' && typeof MAILPN_VisualFlow !== 'undefined' && !$('#mailpn-vf-editor').data('initialized')) {
+          MAILPN_VisualFlow.init();
+          $('#mailpn-vf-editor').data('initialized', true);
+        }
+      });
+    });
+    </script>
+    <?php
   }
 
   public function mailpn_save_post($post_id)
@@ -488,8 +561,31 @@ class MAILPN_Post_Type_Mail
       return $post_id;
     }
 
-    if (!wp_verify_nonce(sanitize_text_field(wp_unslash($_POST['mailpn_ajax_nonce'])), 'mailpn-nonce')) {
+    if (!wp_verify_nonce(sanitize_text_field(wp_unslash($_POST['mailpn_ajax_nonce'])), 'mailpn-admin-nonce')) {
       return $post_id;
+    }
+
+    // Save send mode (normal / visual).
+    if (array_key_exists('mailpn_send_mode', $_POST)) {
+      $send_mode = sanitize_key($_POST['mailpn_send_mode']);
+      if (in_array($send_mode, ['normal', 'visual'], true)) {
+        update_post_meta($post_id, 'mailpn_send_mode', $send_mode);
+      }
+    }
+
+    // Save visual flow data.
+    if (array_key_exists('mailpn_visual_flow', $_POST)) {
+      $flow_raw = wp_unslash($_POST['mailpn_visual_flow']);
+      update_post_meta($post_id, 'mailpn_visual_flow', $flow_raw);
+
+      // Sync flow to standard meta if in visual mode.
+      $current_mode = get_post_meta($post_id, 'mailpn_send_mode', true);
+      if ($current_mode === 'visual' && !empty($flow_raw)) {
+        $parsed = json_decode($flow_raw, true);
+        if (is_array($parsed)) {
+          MAILPN_Visual_Flow::sync_flow_to_meta($post_id, $parsed);
+        }
+      }
     }
 
     // Don't process if this is a duplicate
@@ -498,7 +594,8 @@ class MAILPN_Post_Type_Mail
         $mailpn_input = array_key_exists('input', $mailpn_field) ? $mailpn_field['input'] : '';
 
         if (array_key_exists($mailpn_field['id'], $_POST) || $mailpn_input == 'html_multi') {
-          $mailpn_value = array_key_exists($mailpn_field['id'], $_POST) ? MAILPN_Forms::mailpn_sanitizer($_POST[$mailpn_field['id']], $mailpn_field['input'], (!empty($mailpn_field['type']) ? $mailpn_field['type'] : '')) : '';
+          // phpcs:ignoreNextLine WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Sanitized by MAILPN_Forms::mailpn_sanitizer() per field type; nonce verified above.
+          $mailpn_value = array_key_exists($mailpn_field['id'], $_POST) ? MAILPN_Forms::mailpn_sanitizer(wp_unslash($_POST[$mailpn_field['id']]), $mailpn_field['input'], (!empty($mailpn_field['type']) ? $mailpn_field['type'] : '')) : '';
 
           if (!empty($mailpn_input)) {
             switch ($mailpn_input) {
@@ -519,7 +616,7 @@ class MAILPN_Post_Type_Mail
                   $multi_array = [];
                   $empty = true;
 
-                  foreach ($_POST[$mailpn_field['id']] as $multi_value) {
+                  foreach ((isset($_POST[$mailpn_field['id']]) && is_array($_POST[$mailpn_field['id']]) ? wp_unslash($_POST[$mailpn_field['id']]) : []) as $multi_value) { // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Each value is sanitized in the loop.
                     $multi_array[] = MAILPN_Forms::mailpn_sanitizer($multi_value, $mailpn_field['input'], (!empty($mailpn_field['type']) ? $mailpn_field['type'] : ''));
                   }
 
@@ -535,7 +632,7 @@ class MAILPN_Post_Type_Mail
                     $multi_array = [];
                     $empty = true;
 
-                    foreach ($_POST[$mailpn_multi_field['id']] as $multi_value) {
+                    foreach ((isset($_POST[$mailpn_multi_field['id']]) && is_array($_POST[$mailpn_multi_field['id']]) ? wp_unslash($_POST[$mailpn_multi_field['id']]) : []) as $multi_value) { // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Each value is sanitized in the loop.
                       if (!empty($multi_value)) {
                         $empty = false;
                       }
@@ -586,6 +683,7 @@ class MAILPN_Post_Type_Mail
 
     $new_columns['cb']    = isset($columns['cb']) ? $columns['cb'] : '<input type="checkbox" />';
     $new_columns['title'] = isset($columns['title']) ? $columns['title'] : __('Title', 'mailpn');
+    $new_columns['mailpn_mail_subject'] = __('Subject', 'mailpn');
     $new_columns['mailpn_mail_type']   = __('Mail Type', 'mailpn');
     $new_columns['mailpn_mail_status'] = __('Status', 'mailpn');
 
@@ -599,6 +697,19 @@ class MAILPN_Post_Type_Mail
   public function mailpn_mail_posts_custom_column($column_slug, $post_id)
   {
     switch ($column_slug) {
+      case 'mailpn_mail_subject':
+        // Real subject line: the explicit Email subject field when set,
+        // otherwise the campaign title (which is what the sender uses
+        // as the subject in that case). Show subject B too when an A/B
+        // test is configured for this campaign.
+        $mailpn_subject = trim((string) get_post_meta($post_id, 'mailpn_subject', true));
+        echo esc_html($mailpn_subject !== '' ? $mailpn_subject : get_the_title($post_id));
+        $mailpn_subject_b = get_post_meta($post_id, 'mailpn_ab_subject_b', true);
+        if (!empty($mailpn_subject_b)) {
+          echo '<br><small>' . esc_html__('Subject B:', 'mailpn') . ' ' . esc_html($mailpn_subject_b) . '</small>';
+        }
+        break;
+
       case 'mailpn_mail_type':
         $mail_type = get_post_meta($post_id, 'mailpn_type', true);
         if ($mail_type) {

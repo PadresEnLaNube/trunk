@@ -183,7 +183,7 @@ class MAILPN_Click_Tracking {
      * @return string Client IP address
      */
     private static function get_client_ip() {
-        $ip = isset($_SERVER['REMOTE_ADDR']) ? $_SERVER['REMOTE_ADDR'] : '';
+        $ip = isset($_SERVER['REMOTE_ADDR']) && is_string($_SERVER['REMOTE_ADDR']) ? sanitize_text_field(wp_unslash($_SERVER['REMOTE_ADDR'])) : '';
         return filter_var($ip, FILTER_VALIDATE_IP) ? $ip : '';
     }
 } 

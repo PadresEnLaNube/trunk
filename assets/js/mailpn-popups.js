@@ -26,7 +26,7 @@
   
         // Add close button if not present
         if (!popupElement.find('.mailpn-popup-close, .mailpn-popup-close-wrapper').length) {
-          var closeButton = $('<button class="mailpn-popup-close-wrapper"><i class="material-icons-outlined">close</i></button>');
+          var closeButton = $('<button type="button" class="mailpn-popup-close-wrapper" aria-label="Close"><i class="material-icons-outlined" aria-hidden="true">close</i></button>');
           closeButton.on('click', function() {
             MAILPN_Popups.close();
           });

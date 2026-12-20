@@ -47,16 +47,19 @@ class MAILPN_Admin {
 	 *
 	 * @since    1.0.0
 	 */
-	public function mailpn_enqueue_styles() {
+	public function mailpn_enqueue_styles($hook_suffix = '') {
+		if (!MAILPN_Common::mailpn_is_own_admin_screen(is_string($hook_suffix) ? $hook_suffix : '')) {
+			return;
+		}
 		wp_enqueue_style($this->plugin_name . '-admin', MAILPN_URL . 'assets/css/admin/mailpn-admin.css', [], $this->version, 'all');
 
 		// Load tutorial styles on settings page
-		if (isset($_GET['page']) && $_GET['page'] === 'mailpn_options') {
+		if (isset($_GET['page']) && is_string($_GET['page']) && sanitize_key(wp_unslash($_GET['page'])) === 'mailpn_options') { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only admin page routing flag.
 			MAILPN_Tutorial::enqueue_assets();
 		}
 
 		// Load dashboard styles if on dashboard page
-		if (isset($_GET['page']) && $_GET['page'] === 'mailpn_dashboard') {
+		if (isset($_GET['page']) && is_string($_GET['page']) && sanitize_key(wp_unslash($_GET['page'])) === 'mailpn_dashboard') { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only admin page routing flag.
 			wp_enqueue_style($this->plugin_name . '-popups', MAILPN_URL . 'assets/css/mailpn-popups.css', [], $this->version, 'all');
 			wp_enqueue_style($this->plugin_name . '-dashboard', MAILPN_URL . 'assets/css/admin/mailpn-dashboard.css', [], $this->version, 'all');
 		}
@@ -71,6 +74,7 @@ class MAILPN_Admin {
 		// Load popup styles on mail template listing page
 		if ($typenow === 'mailpn_mail') {
 			wp_enqueue_style($this->plugin_name . '-popups', MAILPN_URL . 'assets/css/mailpn-popups.css', [], $this->version, 'all');
+			wp_enqueue_style($this->plugin_name . '-visual-flow', MAILPN_URL . 'assets/css/admin/mailpn-visual-flow.css', [], $this->version, 'all');
 		}
 	}
 
@@ -79,7 +83,10 @@ class MAILPN_Admin {
 	 *
 	 * @since    1.0.0
 	 */
-	public function mailpn_enqueue_scripts() {
+	public function mailpn_enqueue_scripts($hook_suffix = '') {
+		if (!MAILPN_Common::mailpn_is_own_admin_screen(is_string($hook_suffix) ? $hook_suffix : '')) {
+			return;
+		}
 		wp_enqueue_media();
 		
 		// Load admin script on admin pages
@@ -88,11 +95,11 @@ class MAILPN_Admin {
 		// Localize script for AJAX functionality
 		wp_localize_script($this->plugin_name . '-admin', 'mailpn_ajax', array(
 			'ajax_url' => admin_url('admin-ajax.php'),
-			'mailpn_ajax_nonce' => wp_create_nonce('mailpn-nonce'),
+			'mailpn_ajax_nonce' => wp_create_nonce('mailpn-admin-nonce'),
 		));
 		
 		// Load dashboard scripts if on dashboard page
-		if (isset($_GET['page']) && $_GET['page'] === 'mailpn_dashboard') {
+		if (isset($_GET['page']) && is_string($_GET['page']) && sanitize_key(wp_unslash($_GET['page'])) === 'mailpn_dashboard') { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only admin page routing flag.
 			// Load Chart.js for dashboard charts
 			wp_enqueue_script('chartjs', MAILPN_URL . 'assets/js/vendor/chart-4.min.js', [], '4.4.7', true);
 
@@ -141,7 +148,7 @@ class MAILPN_Admin {
 
 			wp_localize_script($this->plugin_name . '-dashboard', 'mailpnDashboardStats', array(
 				'ajaxUrl'      => admin_url('admin-ajax.php'),
-				'nonce'        => wp_create_nonce('mailpn-nonce'),
+				'nonce'        => wp_create_nonce('mailpn-admin-nonce'),
 				'chartsData'   => $charts_data,
 				'period'       => $period,
 				'widgetLabels' => $widget_labels,
@@ -203,6 +210,19 @@ class MAILPN_Admin {
 				});
 			";
 			wp_add_inline_script($this->plugin_name . '-popups', $status_popup_js);
+
+			// Visual flow editor assets
+			wp_enqueue_script(
+				$this->plugin_name . '-visual-flow',
+				MAILPN_URL . 'assets/js/admin/mailpn-visual-flow.js',
+				['jquery'],
+				$this->version,
+				true
+			);
+			wp_localize_script($this->plugin_name . '-visual-flow', 'mailpnVF', [
+				'ajaxUrl' => admin_url('admin-ajax.php'),
+				'nonce'   => wp_create_nonce('mailpn-nonce'),
+			]);
 		}
 
 		// Load statistics scripts if on mail records page

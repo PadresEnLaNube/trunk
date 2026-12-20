@@ -10,7 +10,7 @@
       var ajax_url = mailpn_ajax.ajax_url;
       var data = {
         action: 'mailpn_ajax_nopriv',
-        mailpn_ajax_nopriv_nonce: mailpn_ajax.mailpn_ajax_nonce,
+        mailpn_ajax_nopriv_nonce: mailpn_ajax.mailpn_public_nonce || mailpn_ajax.mailpn_ajax_nonce,
         mailpn_ajax_nopriv_type: 'mailpn_form_save',
         mailpn_form_id: mailpn_form.attr('id'),
         mailpn_form_type: mailpn_btn.attr('data-mailpn-type'),

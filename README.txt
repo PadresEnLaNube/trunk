@@ -1,13 +1,13 @@
-=== Mailing Manager - PN ===
+=== MailPN – Newsletter & Email Marketing ===
 Contributors: felixmartinez, hamlet237
 Donate link: https://padresenlanube.com/
-Tags: email, mailing, notifications, sender, mail address
+Tags: newsletter, email marketing, smtp, woocommerce emails, abandoned cart
 Requires at least: 5.3
-Tested up to: 7.1
-Stable tag: 1.0.120
+Tested up to: 7.2
+Stable tag: 1.0.140
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
-Effortlessly manage your email campaigns. Schedule, send, and track emails directly from your dashboard to engage your audience like never before.
+Newsletter and email marketing for WordPress: campaigns, automations, SMTP delivery and WooCommerce emails, all from your dashboard.
 
 == Description ==
 
@@ -27,6 +27,22 @@ Transform your WordPress site into a powerful email management hub with our intu
   - **Open Tracking**: Optional tracking of email opens using invisible tracking pixels. Monitor when recipients open your emails with timestamps. Can be disabled to prioritize deliverability over tracking.
   - **Click Tracking**: Track all link clicks in emails. See which links are clicked most, track unique clicks per user, and analyze click patterns.
   - **Detailed Statistics**: View click statistics by URL, total clicks, unique users who clicked, and detailed click history with timestamps and IP addresses.
+
+* **Campaign Features** (MailPN > Campaign features):
+  - **Automatic UTM Parameters**: utm_source, utm_medium and utm_campaign (campaign title slug, overridable per campaign) are added to campaign links when sending, to links to your own site or to all http(s) links. Existing utm_* values are kept, and unsubscribe/view-in-browser links are never decorated; with click tracking on, UTM parameters travel inside the signed destination URL.
+  - **WooCommerce Revenue Attribution**: a campaign click stores a signed first-party cookie (mailpn_attr, campaign id only, no personal data, last click wins, 30 days by default) and checkout copies the campaign to the order, with a Revenue by campaign report (orders and revenue). If PN Cookies Manager is active, the cookie is only set after the visitor grants analytics or advertising consent (configurable; disclose the cookie in your cookie policy). Without WooCommerce the feature stays inactive.
+  - **A/B Subject Testing**: per one-time campaign, set subject B, test sample percentage, winning metric (open or click rate) and wait window. The sample (split evenly between subject A, the campaign title, and subject B) is sent first through the normal queue, then the rest automatically receives the winning subject. Suppression, unsubscribe and sending limits apply as in a normal send, and a winner can also be decided manually from the campaign editor.
+
+* **Segments, Preferences & Double Opt-in** (MailPN > Segments & preferences):
+  - **Dynamic Segments**: multi-condition segments (distribution list, tag, role, opened/clicked within X days, WooCommerce purchase by product/category/total spent, MailPN or PN Cookies Manager consent) combined with AND/OR. Only the definition is stored; membership is recalculated at send time, with a live subscriber count in the editor. Pick a segment as the campaign destination (Email distribution = Dynamic segment); suppressed, unsubscribed and pending addresses are always excluded.
+  - **Preference Center**: every email footer carries a signed Manage email preferences link. Subscribers choose lists/topics and frequency (every campaign, at most weekly or monthly) without logging in, on a page with the [mailpn-preferences] shortcode or the built-in signed page. Changes are audited on the user record and shown under Segments & preferences.
+  - **Double Opt-in**: optional (off by default) for the [mailpn-subscribe] form shortcode, with configurable confirmation-link expiry. Pending subscribers receive no campaigns or welcome emails until they confirm; confirmation links are signed and scanner-safe (GET shows a form, POST confirms).
+  - **Automation Hooks**: pn_automation_trigger fires for mailpn.campaign_opened, mailpn.campaign_clicked and mailpn.subscriber_confirmed with IDs and timestamps only (no personal data), for the PN suite automation engine.
+
+* **Multichannel Suite Notifications** (MailPN > Notification channels):
+  - **One event, every channel**: PN suite plugins fire `pn_notification_event` and MailPN delivers by email (existing sender/template/SMTP flow), Telegram, WhatsApp or SMS according to each user's per-channel, per-event preferences as managed centrally in UsersPN (popup/settings in sync), with consent and unsubscribe checks before sending.
+  - **Providers**: Telegram Bot API, WhatsApp Cloud API with an approved template (configurable parameters) and Twilio-compatible SMS with a configurable endpoint. Credentials come from the existing UsersPN suite integrations; the pn_suite_integrations fallback tokens are encrypted at rest, masked in the admin and never exported.
+  - **Queue, retries and test mode**: WP-Cron delivery queue with backoff, a privacy-light send log (hashed destinations, error codes only) and a test mode that records would-be sends without contacting any provider.
 
 * **Email Deliverability Enhancements**: Advanced features to ensure your emails reach the inbox:
   - **Optional Open Tracking**: Disable JavaScript-based open tracking to improve spam scores and deliverability ratings
@@ -176,12 +192,21 @@ Transform your WordPress site into a powerful email management hub with our intu
   - Uses WordPress i18n standards
   - Easy to translate with Loco Translate or similar tools
 
+* **Suppression List**: Hard bounces, complaints, unsubscribes and manual entries are stored in a dedicated database table and checked both when queueing and before sending. Soft bounces suppress after 3 occurrences. Suppressed addresses never receive campaigns again unless manually removed, and imports never reactivate them.
+
+* **Encrypted Credentials**: API keys (ActiveCampaign, Mailchimp, Klaviyo, Brevo) and the SMTP password are encrypted at rest using sodium_crypto_secretbox when available, with safe plaintext fallback. Encrypted values are excluded from settings export/import and masked in the admin.
+
 * **Security Features**:
-  - Nonce verification for all AJAX requests
-  - Input sanitization and validation
-  - KSES filtering for HTML content
-  - Secure SMTP password storage
-  - Permission checks throughout
+  - Three context-specific nonces (public, user, admin) instead of a single shared nonce
+  - HMAC-signed click tracking links preventing open redirect attacks
+  - Signed open-tracking pixels with 30-day compatibility window for pre-update emails
+  - View-in-browser links expire 90 days after sending with constant-time token validation
+  - IP address validation using only REMOTE_ADDR (no spoofable X-Forwarded-For)
+  - Capability gate on the private AJAX dispatcher (manage_options by default)
+  - User meta allowlist restricting update_user_meta() to permitted keys
+  - Path traversal prevention in the plugin scanner file reader
+  - ActiveCampaign API URL host validated before sending the API key
+  - Input sanitization, KSES filtering and permission checks throughout
 
 * **Cron Job Management**: Automated background processing:
   - Daily cleanup tasks (removed users, old logs)
@@ -247,6 +272,20 @@ Transform your WordPress site into a powerful email management hub with our intu
 Perfect for bloggers, small businesses, e-commerce stores, and marketers who need a comprehensive email management solution without the complexity of external services. The plugin integrates seamlessly with WordPress and provides all the tools you need to create, send, track, and manage your email campaigns effectively.
 
 
+= AI & automation =
+
+MailPN is part of the PN Suite AI layer, so AI search engines and user agents can discover, understand and safely operate it inside automated workflows. Everything is controlled from MailPN > AI integrations, and agents authenticate with WordPress Application Passwords (Users > Profile > Application Passwords) sent as HTTP Basic auth. No personal data is exposed to anonymous callers: the only public surfaces are the discovery index and OpenAPI document (schemas only) and /llms.txt.
+
+* **WordPress Abilities** (WordPress 6.9+, category `pn-suite`): `pn/campaign-stats` (read aggregate sending statistics, optionally for one campaign; requires manage_options or edit_mailpn_mail), `pn/subscriber-add` (administrator only; explicit consent is mandatory - `consent` must be boolean true and `source` must say where consent was captured - and suppressed addresses are refused, never reactivated) and `pn/suppression-check` (administrator only; check whether an address is on the suppression list and why).
+* **REST + OpenAPI**: the same operations under the shared `pn/v1` namespace - `GET /wp-json/pn/v1/campaign-stats`, `POST /wp-json/pn/v1/subscriber-add`, `POST /wp-json/pn/v1/suppression-check` - plus a suite-wide discovery index at `GET /wp-json/pn/v1/abilities` and an OpenAPI 3.0 document at `GET /wp-json/pn/v1/openapi.json`. When several PN plugins are active, the discovery endpoints list every plugin's abilities exactly once.
+* **Signed outgoing webhooks**: `subscriber.unsubscribed` and `email.bounced` events are POSTed as versioned JSON (`{version, event, site, timestamp, data}`) to the URL configured in MailPN > AI integrations, signed with HMAC SHA-256 in the `X-PN-Signature: sha256=<hex>` header. The secret is stored encrypted, masked in the admin, and excluded from settings export/import. Both URL and secret are required; unsigned deliveries are never sent.
+* **AI search / GEO**: a virtual `/llms.txt` summarizes the site, key links and PN Suite capabilities for AI search engines. It can be disabled in MailPN > AI integrations. AI crawlers are not blocked by default; to opt out, block them in robots.txt (for example `User-agent: GPTBot` / `Disallow: /`).
+* **Master switch**: the "AI integrations" setting turns the whole layer on or off per plugin. Public read (discovery, OpenAPI, llms.txt) is on by default; write abilities always require an authenticated user with the right capability.
+
+= PN Suite Pro (optional add-on) =
+
+PN Suite Pro is a separate, optional add-on for the PN suite, available from https://padresenlanube.com/ (pricing placeholder). Across the suite it adds conditional CRM automations (conditions and trigger-wide gates), branded agency reports (printable HTML, Print to PDF), white-label branding, generic OIDC single sign-on and priority support. There is no MailPN-specific module in 1.0.1; MailPN keeps sending through your own provider. This free plugin is complete on its own: no feature is locked, time-limited or quota-limited, and Pro is installed by you, never by this plugin.
+
 == Installation ==
 
 1. Upload `mailpn.php` to the `/wp-content/plugins/` directory
@@ -270,58 +309,33 @@ https://github.com/Alex-D/Trumbowyg/blob/develop/src/trumbowyg.js
 
 == Frequently Asked Questions ==
 
-= How do I install the Mailing Manager - PN plugin? =
+= How do I send my first newsletter with MailPN? =
 
-To install the Mailing Manager - PN plugin, you can either upload the plugin files to the /wp-content/plugins/mailpn directory, or install the plugin through the WordPress plugins screen directly. After uploading, activate the plugin through the 'Plugins' screen in WordPress.
+Go to MailPN > Campaigns > Add new, design your campaign with the live preview, choose the recipients (all users, specific roles or a distribution list) and schedule or send it. Opens, clicks, bounces and unsubscribes are tracked under MailPN > Statistics and MailPN > Sendings.
 
-= Can I customize the look and feel of my recipe listings? =
+= Does MailPN include SMTP delivery? =
 
-Yes, you can customize the appearance of your recipe listings by modifying the CSS styles provided in the plugin. Additionally, you can enqueue your own custom styles to override the default plugin styles.
+Yes. Configure any SMTP server (Gmail, Outlook or your own) under MailPN > Settings, set sending rates and daily limits, and verify the setup with the built-in test email and deliverability checker (SPF, DKIM, DMARC and MX records with a 0-100 score).
 
-= Where can I find the uncompressed source code for the plugin's JavaScript and CSS files? =
+= Can I import subscribers from Mailchimp or another platform? =
 
-You can find the uncompressed source code for the JavaScript and CSS files in the src directory of the plugin. You can also visit our GitHub repository for the complete source code.
+Yes. MailPN > Imports migrates contacts, campaigns, lists and tags from ActiveCampaign, Mailchimp, MailPoet, Klaviyo and Brevo with a guided wizard, and organizes subscribers into distribution lists.
 
-= How do I add a new recipe to my site? =
+= Does MailPN work with WooCommerce? =
 
-To add a new recipe, go to the 'Mail' section in the WordPress dashboard and click on 'Add New'. Fill in the required details for your recipe, including the title, ingredients, steps, and any other custom fields provided by the plugin. Once you're done, click 'Publish' to make the recipe live on your site.
+Yes. It sends purchase and abandoned-cart recovery emails and can wrap all WooCommerce transactional emails in your branded MailPN template.
 
-= Can I use this plugin with any WordPress theme? =
+= How do unsubscribes work? =
 
-Yes, the Mailing Manager - PN plugin is designed to be compatible with any WordPress theme. However, some themes may require additional customization to ensure the plugin's styles integrate seamlessly.
+Every campaign includes RFC 8058 one-click unsubscribe headers and a signed unsubscribe link. Unsubscribed, bounced and complaining addresses go to a suppression list that is checked before every send and is never reactivated by imports.
 
-= Is the plugin translation-ready? =
+= Is MailPN translation-ready? =
 
-Yes, the Mailing Manager - PN plugin is fully translation-ready. You can use translation plugins such as Loco Translate to translate the plugin into your desired language.
+Yes. MailPN ships with translations and a .pot file, so you can adapt every string with a translation plugin such as Loco Translate.
 
-= How do I update the plugin? =
+= How do I get support for MailPN? =
 
-You can update the plugin through the WordPress plugins screen just like any other plugin. When a new version is available, you will see an update notification, and you can click 'Update Now' to install the latest version.
-
-= How do I backup my recipes before updating the plugin? =
-
-To backup your recipes, you can export your posts and custom post types from the WordPress Tools > Export menu. Choose the 'Mail' post type and download the export file. You can import this file later if needed.
-
-= How do I add ratings and reviews to my recipes? =
-
-The plugin don't include a built-in ratings and reviews system yet. You can integrate third-party plugins that offer these features or customize the plugin to include them.
-
-= How do I optimize my recipes for SEO? =
-
-To optimize your recipes for SEO, ensure that you use relevant keywords in your recipe titles, descriptions, and content. You can also use SEO plugins like Yoast SEO to further enhance your recipe posts' search engine visibility.
-
-= How do I get support for the Mailing Manager - PN plugin? =
-
-For support, you can visit the plugin's support forum on the WordPress.org website or contact the plugin author directly through our contact information info@padresenlanube.com.
-
-= Is the plugin compatible with the latest version of WordPress? =
-
-The Mailing Manager - PN plugin is tested with the latest version of WordPress. However, it is always a good practice to check for any compatibility issues before updating WordPress or the plugin.
-
-= How do I uninstall the plugin? =
-
-To uninstall the plugin, go to the 'Plugins' screen in WordPress, find the Mailing Manager - PN plugin, and click 'Deactivate'. After deactivating, you can click 'Delete' to remove the plugin and its files from your site. Note that this will not delete your recipes, but you should back up your data before uninstalling any plugin.
-
+Use the support forum on WordPress.org or contact us at info@padresenlanube.com. Documentation is available at https://padresenlanube.com/plugins/mailpn/
 
 = Developers =
 
@@ -330,9 +344,9 @@ This section provides comprehensive documentation for developers who want to int
 === Plugin Structure ===
 
 * **Main File**: `mailpn.php`
-* **Version**: 1.0.111
+* **Version**: 1.0.140
 * **Constants**: `MAILPN_VERSION`, `MAILPN_DIR`, `MAILPN_URL`, `MAILPN_CPTS`
-* **Custom Post Types**: `mailpn_mail` (emails), `mailpn_rec` (records)
+* **Custom Post Types**: `mailpn_mail` (campaigns), `mailpn_rec` (sendings/records), `mailpn_list` (distribution lists), `mailpn_segment` (dynamic segments)
 
 === Sending Emails Programmatically ===
 
@@ -550,6 +564,25 @@ MAILPN_Dashboard::get_charts_data_for_enqueue($period); // returns array with se
 
 // Ensure protected log directory exists
 MAILPN_Debug::ensure_log_directory(); // creates /mailpn-logs/ with .htaccess protection
+
+// Suppression list (hard bounce, complaint, unsubscribe, manual)
+MAILPN_Suppression::is_suppressed('user@example.com'); // returns bool
+MAILPN_Suppression::add('user@example.com', 'manual', 'Requested removal'); // adds to suppression list
+MAILPN_Suppression::remove('user@example.com'); // removes from suppression list
+
+// Encrypted secrets (API keys, SMTP password)
+MAILPN_Secrets::secret_keys(); // returns array of option keys that are encrypted at rest
+
+// Campaign features
+MAILPN_Features::subject_for($mail_id, $variant); // returns A/B subject variant
+MAILPN_Features::decorate_content($content, $mail_id); // adds automatic UTM parameters
+
+// Phase 2 features
+MAILPN_Phase2::segments(); // returns available dynamic segments
+MAILPN_Phase2::can_send_to($mail_id, $user_id); // checks frequency, subscription status and suppression
+
+// AI layer
+MAILPN_AI::enabled(); // returns bool (master switch)
 ```
 
 === WooCommerce Integration ===
@@ -612,6 +645,13 @@ do_shortcode('[mailpn-sender
 * `includes/class-mailpn-import-mailpoet.php` - MailPoet import
 * `includes/class-mailpn-import-klaviyo.php` - Klaviyo import
 * `includes/class-mailpn-import-brevo.php` - Brevo import
+* `includes/class-mailpn-ai.php` - AI layer (abilities, REST, OpenAPI, webhooks, llms.txt)
+* `includes/class-mailpn-features.php` - Campaign features (UTM, attribution, A/B testing)
+* `includes/class-mailpn-phase2.php` - Dynamic segments, preference center, double opt-in, automation
+* `includes/class-mailpn-multichannel.php` - Multichannel suite notifications
+* `includes/class-mailpn-suppression.php` - Suppression list management
+* `includes/class-mailpn-secrets.php` - Encrypted at-rest credential storage
+* `includes/class-mailpn-visual-flow.php` - Visual flow campaign editor
 
 === Requirements ===
 
@@ -624,7 +664,114 @@ do_shortcode('[mailpn-sender
 For developer support, visit the plugin's support forum or contact: info@padresenlanube.com
 
 
+== Screenshots ==
+
+1. Design and send newsletters without leaving WordPress.
+2. Track opens, clicks, bounces and unsubscribes for every campaign.
+3. Organize subscribers into distribution lists with source tracking.
+4. Recover abandoned WooCommerce carts with automated emails.
+5. Configure SMTP delivery and verify it with a test email.
+
 == Changelog ==
+
+= 1.0.140 =
+* Mobile/tablet usability (360/768/1024px, desktop unchanged): tab bars scroll horizontally instead of squeezing tabs, dropdown menus stay inside the viewport, buttons/icon buttons (were 32px), popup close, banner and settings-footer controls reach 44px touch targets, form fields use 16px on phones so iOS Safari does not auto-zoom, email/history/stats tables scroll inside their containers instead of pushing the page sideways, popups keep a tablet margin and go full-screen with dynamic viewport height and safe-area padding on phones, the fixed 800px popup player and 50px recipe padding no longer overflow small screens, muted table text and the outline button variant meet contrast on small screens, and keyboard focus is visible on tabs/buttons. No new strings, no JS or markup changes.
+
+= 1.0.139 =
+* New: multichannel suite notifications (MailPN > Notification channels). PN plugins fire the shared pn_notification_event action and MailPN delivers per user preference. Preferences are per channel and per concrete event and are managed in one place only, the UsersPN profile popup/settings (pn_notification_preferences, event defaults from the pn_notification_catalog filter, destinations and consent timestamps in pn_notification_destinations, master switch userspn_notifications); MailPN respects that single source, defers to userspn_notification_allowed() when UsersPN is active and never duplicates its UI. Consent and per-channel unsubscribes are checked again before sending. Channels: email through the existing MailPN sender/template/SMTP flow, Telegram Bot API (bot token + optional default chat ID, per-user chat ID wins), WhatsApp Cloud API (access token, phone number ID, approved template with configurable language and {title}/{body}/{url}/{site_name}/{user_name} parameters, free-form text fallback inside the 24-hour window) and Twilio-compatible SMS (account SID, auth token, from number or Messaging Service SID, configurable endpoint). Provider credentials are read from the existing suite integrations managed in UsersPN settings (userspn_suite_* options, including its channel switches and per-plugin matrix) and are not duplicated in MailPN; the shared pn_suite_integrations option is only the fallback without UsersPN (tokens encrypted enc:v1:, masked, never exported or imported) plus MailPN sending extras (WhatsApp template, SMS endpoint, Telegram default chat, test mode). Delivery uses a WP-Cron queue with up to 5 attempts and backoff (1m/5m/15m/1h, Retry-After honoured); the send log stores destinations only as hashes and provider errors only as codes, and message content is dropped once a row reaches a final status. Test mode logs would-be sends without contacting any provider, email included. Users manage destinations and per-channel consent in the UsersPN profile popup.
+
+= 1.0.138 =
+* Performance: the UsersPN profile popup shortcodes only trigger the MailPN front-end bundle for logged-in users (the notifications tab that contains MailPN markup does not exist for anonymous visitors), so anonymous pages no longer download the MailPN CSS/JS.
+
+= 1.0.137 =
+* Security: unsigned open-tracking pixels are no longer accepted when no compatibility window is configured (fail closed). Signed pixels and the 30-day window for pre-1.0.121 emails are unchanged.
+
+= 1.0.136 =
+* Fix: WordPress Abilities API registration now happens only on the dedicated wp_abilities_api_categories_init / wp_abilities_api_init hooks. The previous 'init' fallback ran before wp_abilities_api_init and triggered "registered too early" notices that could dirty REST JSON responses and, in some setups, prevent the abilities from registering at all. The shared pn-suite category is registered only on wp_abilities_api_categories_init (deduplicated across PN plugins), and registration flags are only set after successful registration. The pn/v1 REST discovery, OpenAPI and llms.txt endpoints are unchanged and keep working without the Abilities API.
+
+= 1.0.135 =
+* Performance: MailPN assets (common bundle, admin styles/scripts including wp_enqueue_media, and the selector) now load in wp-admin only on MailPN screens (menu pages, campaign/sending/list/segment post types and the widgets screen) instead of every wp-admin screen. Sites that need them elsewhere can force loading with the mailpn_force_admin_assets filter. The pn/campaign-stats ability/REST response is cached in a transient for 2 minutes by default (filter mailpn_campaign_stats_cache_ttl, 0 disables), so repeated agent polls no longer rerun the totals queries; opens/clicks/sendings can be up to that TTL behind.
+* Accessibility/UX: visible keyboard focus on MailPN admin screens, aria-labels on icon-only buttons/links (queue status, copy-shortcode, remove element, popup close, notification mark read/unread), and call-to-action links on the empty Segments and Revenue by campaign states.
+
+= 1.0.134 =
+* Translations: complete Italian (it_IT), Portuguese (pt_PT), Catalan (ca), Galician (gl_ES), Asturian (ast) and Basque (eu) translations added, in friendly informal address throughout. Machine-assisted from the Spanish translation; human review recommended, especially for Asturian and Basque.
+
+= 1.0.133 =
+* Performance: the common admin/form assets (popups, selector, tooltips, Trumbowyg, Owl Carousel, forms/ajax scripts and the main stylesheet) and the public assets no longer load for every front-end visitor. They now load only on pages containing a MailPN shortcode, block or form (including widgets and page-builder content), on plugin action/notice URLs, and in the Customizer preview; a shortcode/block rendered from a theme or FSE template enqueues them late at render time so existing forms keep working. wp-admin is unchanged. Sites that hardcode a MailPN form in the theme and need the assets in the head can force them with add_filter( 'mailpn_force_front_assets', '__return_true' )
+
+= 1.0.132 =
+* Admin menu title harmonised with the PN suite (no PN prefix in the sidebar).
+* Spanish (es_ES) translation revised to informal "tú" address throughout.
+
+
+= 1.0.131 =
+- New: "Suite Pro" section at the bottom of the Settings screen (administrators only) describing the optional PN Suite Pro add-on and linking to padresenlanube.com (pricing placeholder); it shows "Pro active" instead when PN Suite Pro is detected. No locked features, no tracking, and this plugin never installs or updates Pro
+
+= 1.0.130 =
+- New: dynamic multi-condition segments (MailPN > Segments & preferences) - list/tag/role, opened or clicked within X days, WooCommerce purchase (any/product/category/total spent, optional day window) and MailPN/PN Cookies Manager consent, combined AND/OR with a live subscriber count; only the definition is stored and membership is recalculated at send time; usable as campaign destination via Email distribution = Dynamic segment, always excluding suppressed, unsubscribed and pending addresses; last open/click stamps are backfilled once from existing sending records
+- New: preference center - signed Manage email preferences link in every email footer (no login needed, like the one-click unsubscribe), [mailpn-preferences] shortcode or built-in page, optional configured page; subscribers pick lists/topics and frequency (every campaign/weekly/monthly, enforced when queueing), unsubscribe from everything, and every change is audited on the user record with a recent-changes view in admin
+- New: double opt-in (off by default, configurable link expiry) for the new [mailpn-subscribe] form shortcode (optional list IDs and name field, nonce + honeypot + rate limits); pending subscribers receive no campaigns or welcome emails, confirmation tokens are signed and expiring and only confirm on POST, and a fresh confirmed opt-in lifts an unsubscribe suppression (never bounce/complaint blocks)
+- New: pn_automation_trigger action for mailpn.campaign_opened, mailpn.campaign_clicked and mailpn.subscriber_confirmed (IDs/timestamps only, click URL host+path without query string) for the PN automation engine
+
+= 1.0.129 =
+- Compatibility: AI campaign statistics and suppression queries no longer use %i identifier placeholders (WordPress 6.2+); table names come only from $wpdb properties or the validated suppression table name, keeping WordPress 5.3 support with all values still prepared
+
+= 1.0.128 =
+- Fix: Distribution Lists no longer fatals with "Class BASEPN_Tables not found" on standalone installs without BasePN; a compatible fallback table component is loaded lazily only when the real BasePN class is missing
+- Plugin Check: direct file access guard added to the campaign features (and AI) layer; AI campaign statistics and suppression queries are single prepared statements (%i table names, %s/%d values, nothing interpolated) and the AI settings footer link is escaped with wp_kses
+- UX: new Email subject field in the campaign editor (empty keeps using the campaign title); the Campaigns list Subject column shows that real subject (plus subject B when an A/B test is configured), the sender and A/B subject A use it, and Brevo/Mailchimp/MailPoet imports keep the imported subject
+- UX: admin naming unified as Campaigns (MailPN > Campaigns, campaign list/editor labels) for mailpn_mail and Sendings for the per-recipient records (mailpn_rec), matching Campaign features and campaign statistics; post type and menu slugs are unchanged
+
+= 1.0.127 =
+- PN suite menu block: the plugin menu now sits at position 80.2 so all PN plugins stay consecutive in wp-admin (80.1 Customers Manager, 80.2 MailPN, 80.3 UsersPN, 80.4 Tasks Manager, 80.5 Cookies Manager, 80.6 Learning Manager)
+- No external font request: the Material Symbols Outlined icon font is bundled locally (assets/fonts/, Apache License 2.0) instead of loaded from Google Fonts
+
+= 1.0.126 =
+
+- Security / Plugin Check: public form dispatcher no longer starts a PHP session (Site Health) and never stores, logs or returns the submitted user password; password is only unslashed and passed to user creation, and password fields are excluded from the generic form-values map
+- Security / Plugin Check: request input is consistently unslashed before sanitization (admin AJAX, public AJAX, record filters/statistics, settings actions, campaign features and AI settings), server variables are sanitized, and form-key descriptors are validated before use
+- Security / Plugin Check: debug error_log output is only written when WP_DEBUG is enabled; the development-only devtools loader is removed from the package (.distignore) and the manual load_plugin_textdomain call is dropped in favour of WordPress translation loading
+- UX: Subject column added to the Sendings list (record subject, falling back to the record title) and to the Templates list (template title, which is used as the subject, plus subject B when an A/B test is configured); the unused Comments support is removed from mail templates
+
+= 1.0.125 =
+
+- New: automatic UTM parameters on campaign links (MailPN > Campaign features) - configurable utm_source/utm_medium, utm_campaign from the campaign title slug with per-campaign override, own-site links only or all http(s) links, existing utm_* values preserved, unsubscribe/view-in-browser links untouched and UTM inside the signed click-tracking destination
+- New: WooCommerce revenue attribution - campaign clicks set a signed first-party mailpn_attr cookie (campaign id only, last click wins, configurable window, 30 days by default), checkout stores the campaign on the order (HPOS-safe, classic and block checkout), Revenue by campaign report and campaign note on the order screen; respects PN Cookies Manager analytics/advertising consent when available (auto/always/never setting plus mailpn_attribution_consent filter) and stays inactive without WooCommerce
+- New: A/B subject testing for one-time campaigns - subject B, sample percentage, open/click winning metric and wait window in the campaign editor; the sample is split evenly and sent through the normal queue (suppression, unsubscribe and rate limits unchanged), then cron sends the rest with the winning subject, with manual decide/reset and per-variant stats in the editor and a test overview under MailPN > Campaign features
+
+= 1.0.124 =
+
+- New: AI layer (MailPN > AI integrations) - WordPress Abilities pn/campaign-stats, pn/subscriber-add (explicit consent required, suppressed addresses never reactivated) and pn/suppression-check, registered when the Abilities API is available
+- New: REST endpoints under the shared pn/v1 namespace reusing the ability callbacks, with suite-wide discovery at /wp-json/pn/v1/abilities and an OpenAPI 3.0 document at /wp-json/pn/v1/openapi.json; authenticate agents with WordPress Application Passwords
+- New: signed outgoing webhooks (subscriber.unsubscribed, email.bounced) with HMAC SHA-256 X-PN-Signature header and versioned payload; webhook secret stored encrypted, masked in admin and excluded from settings export/import
+- New: virtual /llms.txt for AI search engines (disableable), master "AI integrations" switch, and readme "AI & automation" section
+
+= 1.0.123 =
+
+- Fix: the "Create Distribution List" modal no longer opens by itself when the Distribution Lists page loads and no longer blocks the members "View" button; it can now be closed with Cancel, the new close (X) button, the Escape key or a click on the overlay
+
+= 1.0.122 =
+
+- Rebrand: plugin renamed to "MailPN – Newsletter & Email Marketing" (same slug), admin menu unified in English as MailPN (Settings, Templates, Sendings, Statistics, Imports, Distribution Lists)
+- Onboarding: "Replay tutorial" button in the settings footer, labeled footer buttons (Recommended plugins, Import, Export), final tutorial step links to creating your first campaign plus documentation and support, and the tour highlight now stays in sync with the section each step describes (including SMTP)
+- Recommended plugins modal now lists the full PN suite (MailPN, PN Customers Manager, UsersPN, PN Tasks Manager, PN Cookies Manager and PN Learning Manager) with correct install/activate/active state
+- Empty states now include a call to action (create your first campaign / create a distribution list)
+- Sender identity: From name and From email are pre-filled from your site name and admin email when left empty
+- Removed the duplicated summary cards above the settings accordion
+- Fixed leftover Spanish strings in the design preview and notifications; rewrote the FAQ (it still talked about recipes)
+- WordPress.org listing: new title, tags and short description, tested up to WordPress 7.2, screenshot captions added
+
+= 1.0.121 =
+
+- Security: separate nonces per surface (public, user, admin); the legacy shared nonce is only accepted on the public form dispatcher during this transition release
+- Security: capability gate on the private AJAX dispatcher (deny by default, manage_options unless an action maps to a narrower capability); capability checks added to the tutorial completion and statistics endpoints
+- Security: signed open-tracking pixel; unsigned or wrongly signed pixels no longer mark emails as opened (30-day compatibility window for emails sent before the update)
+- Security: view-in-browser links expire 90 days after sending
+- Deliverability: RFC 8058 one-click unsubscribe with signed tokens that work logged out; GET shows a confirmation page, POST unsubscribes immediately
+- Deliverability: suppression list (hard bounce, complaint, unsubscribe, manual) checked when queueing and before sending; imports no longer reactivate suppressed addresses
+- Security: API keys and the SMTP password are excluded from settings export, ignored on import, and encrypted at rest
+- Security: ActiveCampaign API URL host is validated before the API key is sent
+- Fix: click tracking no longer redirects external campaign links to the homepage
 
 = 1.0.100 =
 

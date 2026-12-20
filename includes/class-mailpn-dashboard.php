@@ -469,7 +469,7 @@ class MAILPN_Dashboard {
 
 	private static function build_emails_table($rows, $type = 'sent') {
 		if (empty($rows)) {
-			return '<p class="mailpn-no-data">' . esc_html__('No data for this period.', 'mailpn') . '</p>';
+			return '<p class="mailpn-no-data">' . esc_html__('No data for this period yet.', 'mailpn') . ' <a href="' . esc_url(admin_url('post-new.php?post_type=mailpn_mail')) . '">' . esc_html__('Create your first campaign', 'mailpn') . '</a></p>';
 		}
 
 		$icons = [
@@ -581,7 +581,7 @@ class MAILPN_Dashboard {
 
 	private static function build_clicks_table($rows) {
 		if (empty($rows)) {
-			return '<p class="mailpn-no-data">' . esc_html__('No data for this period.', 'mailpn') . '</p>';
+			return '<p class="mailpn-no-data">' . esc_html__('No data for this period yet.', 'mailpn') . ' <a href="' . esc_url(admin_url('post-new.php?post_type=mailpn_mail')) . '">' . esc_html__('Create your first campaign', 'mailpn') . '</a></p>';
 		}
 
 		ob_start();
@@ -635,7 +635,15 @@ class MAILPN_Dashboard {
 	}
 
 	public static function ajax_dashboard_stats_period() {
-		check_ajax_referer('mailpn-nonce', 'nonce');
+		$mailpn_dash_nonce = '';
+		if (isset($_POST['nonce'])) {
+			$mailpn_dash_nonce = sanitize_text_field(wp_unslash($_POST['nonce']));
+		} elseif (isset($_POST['mailpn_ajax_nonce'])) {
+			$mailpn_dash_nonce = sanitize_text_field(wp_unslash($_POST['mailpn_ajax_nonce']));
+		}
+		if (!wp_verify_nonce($mailpn_dash_nonce, 'mailpn-admin-nonce')) {
+			wp_send_json_error('Unauthorized', 403);
+		}
 		if (!current_user_can('manage_options')) {
 			wp_send_json_error('Unauthorized');
 		}
@@ -761,6 +769,43 @@ class MAILPN_Dashboard {
 						<?php endforeach; ?>
 					</select>
 				</div>
+			</div>
+
+			<!-- Quick links -->
+			<?php
+			$draft_count = (int) wp_count_posts('mailpn_mail')->draft;
+			$templates_url = admin_url('edit.php?post_type=mailpn_mail');
+			$drafts_url    = admin_url('edit.php?post_type=mailpn_mail&post_status=draft');
+			$imports_url   = admin_url('admin.php?page=mailpn_imports');
+			$lists_url     = admin_url('admin.php?page=mailpn_distribution_lists');
+			$settings_url  = admin_url('admin.php?page=mailpn_options');
+			?>
+			<div class="mailpn-stats-quick-links">
+				<a href="<?php echo esc_url($templates_url); ?>" class="mailpn-stats-quick-link">
+					<span class="material-icons-outlined">campaign</span>
+					<?php esc_html_e('Campaigns', 'mailpn'); ?>
+				</a>
+				<?php if ($draft_count > 0) : ?>
+				<a href="<?php echo esc_url($drafts_url); ?>" class="mailpn-stats-quick-link mailpn-stats-quick-link-highlight">
+					<span class="material-icons-outlined">edit_note</span>
+					<?php
+					/* translators: %d: number of draft campaigns */
+					printf(esc_html__('%d Drafts', 'mailpn'), $draft_count);
+					?>
+				</a>
+				<?php endif; ?>
+				<a href="<?php echo esc_url($imports_url); ?>" class="mailpn-stats-quick-link">
+					<span class="material-icons-outlined">cloud_download</span>
+					<?php esc_html_e('Imports', 'mailpn'); ?>
+				</a>
+				<a href="<?php echo esc_url($lists_url); ?>" class="mailpn-stats-quick-link">
+					<span class="material-icons-outlined">groups</span>
+					<?php esc_html_e('Distribution Lists', 'mailpn'); ?>
+				</a>
+				<a href="<?php echo esc_url($settings_url); ?>" class="mailpn-stats-quick-link">
+					<span class="material-icons-outlined">settings</span>
+					<?php esc_html_e('Settings', 'mailpn'); ?>
+				</a>
 			</div>
 
 			<!-- Analytics stat widgets -->
@@ -926,7 +971,7 @@ class MAILPN_Dashboard {
 	private function render_recent_sent_emails_list() {
 		$emails = $this->get_recent_sent_emails_details();
 		if (empty($emails)) {
-			return '<p class="mailpn-no-data">' . esc_html__('No emails sent in the last 7 days.', 'mailpn') . '</p>';
+			return '<p class="mailpn-no-data">' . esc_html__('No emails sent in the last 7 days.', 'mailpn') . ' <a href="' . esc_url(admin_url('post-new.php?post_type=mailpn_mail')) . '">' . esc_html__('Create your first campaign', 'mailpn') . '</a></p>';
 		}
 		ob_start();
 		?>

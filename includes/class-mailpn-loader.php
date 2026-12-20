@@ -6,7 +6,7 @@
  * 
  * Usage:
  * - $this->loader = new MAILPN_Loader();
- * - $this->loader->add_action('init', $plugin_i18n, 'load_plugin_textdomain');
+ * - $this->loader->add_action('init', $plugin_i18n, 'some_method');
  * 
  * @link       padresenlanube.com/
  * @package    MAILPN

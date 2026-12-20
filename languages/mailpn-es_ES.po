@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: Filkers WooCommerce Marketing\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-07-31 14:12+0000\n"
-"PO-Revision-Date: 2026-10-09 13:49+0000\n"
+"PO-Revision-Date: 2026-12-19 18:46+0100\n"
 "Last-Translator: \n"
 "Language-Team: Español\n"
 "Language: es_ES\n"
@@ -234,9 +234,7 @@ msgstr "Activo: se activa automáticamente por eventos."
 msgid ""
 "Add a TXT record to your DNS: \"v=spf1 mx a ~all\" or contact your hosting "
 "provider to configure SPF."
-msgstr ""
-"Agregue un registro TXT a su DNS: \"v=spf1 mx a ~all\" o póngase en contacto "
-"con su proveedor de alojamiento para configurar SPF."
+msgstr "Añade un registro TXT a tu DNS: \"v=spf1 mx a ~all\" o ponte en contacto con tu proveedor de alojamiento para configurar SPF."
 
 #: includes/class-mailpn-forms.php:346
 msgid "Add audio"
@@ -248,9 +246,7 @@ msgstr "Agregar audios"
 
 #: includes/class-mailpn-settings.php:1024
 msgid "Add custom CSS rules for the plugin front-end elements."
-msgstr ""
-"Agregue reglas CSS personalizadas para los elementos de la interfaz del "
-"plugin."
+msgstr "Añade reglas CSS personalizadas para los elementos de la interfaz del plugin."
 
 #: includes/class-mailpn-forms.php:437
 msgid "Add element"
@@ -274,7 +270,7 @@ msgstr "Añadir imágenes"
 
 #: includes/class-mailpn-tutorial.php:128
 msgid "Add legal information and company details"
-msgstr "Agregue información legal y detalles de la empresa."
+msgstr "Añade información legal y detalles de la empresa."
 
 #: includes/class-mailpn-taxonomies-mail.php:30
 #| msgid "Add New Recipe category"
@@ -358,7 +354,7 @@ msgstr "Reservados todos los derechos"
 #: includes/class-mailpn-dashboard.php:32
 #: includes/class-mailpn-dashboard.php:42
 msgid "All time"
-msgstr "Todos los tiempos"
+msgstr "Todo el tiempo"
 
 #: includes/class-mailpn-post-type-rec.php:735
 #: includes/class-mailpn-post-type-mail.php:642
@@ -374,9 +370,7 @@ msgstr "Tendencia histórica"
 msgid ""
 "Allow specific email addresses to receive emails even if their domain is "
 "excluded."
-msgstr ""
-"Permitir que determinadas direcciones de correo electrónico reciban correos "
-"electrónicos aunque su dominio esté excluido."
+msgstr "Permitir que determinadas direcciones de correo electrónico reciban correos electrónicos aunque tu dominio esté excluido."
 
 #: includes/class-mailpn-mailing.php:1585
 msgid ""
@@ -439,7 +433,7 @@ msgstr "Analizando la configuración del correo electrónico..."
 
 #: includes/class-mailpn-ajax.php:335
 msgid "and spacing to match your brand."
-msgstr "y un espaciado que se adapte a su marca."
+msgstr "y un espaciado que se adapte a tu marca."
 
 #: includes/class-mailpn-mailing.php:1582
 msgid "Any content you publish in the post type selected will be sent."
@@ -449,7 +443,7 @@ msgstr ""
 
 #: includes/class-mailpn-common.php:301
 msgid "Are you sure you want to clear the error log?"
-msgstr "¿Está seguro de que desea borrar el registro de errores?"
+msgstr "¿Seguro que quieres borrar el registro de errores?"
 
 #: includes/class-mailpn-settings.php:1308
 msgid ""
@@ -461,7 +455,7 @@ msgstr ""
 
 #: includes/class-mailpn-common.php:243
 msgid "Are you sure you want to remove this email from the queue?"
-msgstr "¿Está seguro de que desea eliminar este correo electrónico de la cola?"
+msgstr "¿Seguro que quieres eliminar este correo electrónico de la cola?"
 
 #: includes/class-mailpn-common.php:238
 msgid ""
@@ -576,7 +570,7 @@ msgstr ""
 
 #: includes/class-mailpn-settings.php:2130
 msgid "Based on current rate limit:"
-msgstr "Basado en el límite de velocidad actual:"
+msgstr "Basado en el límite de frecuencia actual:"
 
 #: includes/class-mailpn-common.php:255
 msgid "Batch"
@@ -626,9 +620,7 @@ msgstr "Comprobar la capacidad de entrega"
 msgid ""
 "Check our documentation or use the tooltips throughout the interface for "
 "guidance."
-msgstr ""
-"Consulte nuestra documentación o utilice las sugerencias emergentes "
-"disponibles en toda la interfaz para obtener ayuda."
+msgstr "Consulta nuestra documentación o utiliza las sugerencias emergentes disponibles en toda la interfaz para obtener ayuda."
 
 #: includes/class-mailpn-common.php:297
 msgid "Clear Log"
@@ -636,7 +628,7 @@ msgstr "Borrar registro"
 
 #: includes/class-mailpn-common.php:302
 msgid "Clearing..."
-msgstr "Claro..."
+msgstr "Limpiando..."
 
 #: includes/class-mailpn-forms.php:572
 msgid "Click \"Open Mail-Tester\" to get a unique test email address"
@@ -716,7 +708,7 @@ msgstr "Configurar el contenido del correo electrónico"
 
 #: includes/class-mailpn-ajax.php:1545
 msgid "Configure Return-Path header for better bounce handling."
-msgstr "Configure el encabezado Return-Path para un mejor manejo de rebotes."
+msgstr "Configura el encabezado Return-Path para un mejor manejo de rebotes."
 
 #: includes/class-mailpn-tutorial.php:126
 msgid "Configure sender name and email address"
@@ -731,17 +723,13 @@ msgstr "Configurar el host, el puerto y la seguridad SMTP."
 msgid ""
 "Configure SMTP in Settings → SMTP Configuration. Use services like Gmail, "
 "SendGrid, or Mailgun for better deliverability."
-msgstr ""
-"Configure SMTP en Ajustes → Configuración de SMTP. Utilice servicios como "
-"Gmail, SendGrid o Mailgun para una mejor entrega de correos."
+msgstr "Configura SMTP en Ajustes → Configuración de SMTP. Utiliza servicios como Gmail, SendGrid o Mailgun para una mejor entrega de correos."
 
 #: includes/class-mailpn-tutorial.php:184
 msgid ""
 "Configure SMTP settings to ensure reliable email delivery. Connect to Gmail, "
 "Outlook, or any custom SMTP server."
-msgstr ""
-"Configure los ajustes SMTP para garantizar una entrega de correo electrónico "
-"fiable. Conéctese a Gmail, Outlook o cualquier servidor SMTP personalizado."
+msgstr "Configura los ajustes SMTP para garantizar una entrega de correo electrónico fiable. Conéctese a Gmail, Outlook o cualquier servidor SMTP personalizado."
 
 #: includes/class-mailpn-settings.php:935
 msgid "Configure the design of the plugin."
@@ -750,9 +738,7 @@ msgstr "Configura el diseño del plugin."
 #: includes/class-mailpn-settings.php:904
 msgid ""
 "Configure the URL slugs for the custom post types registered by this plugin."
-msgstr ""
-"Configure las URL amigables para los tipos de publicaciones personalizadas "
-"registradas por este plugin."
+msgstr "Configura las URL amigables para los tipos de publicaciones personalizadas registradas por este plugin."
 
 #: includes/class-mailpn-settings.php:672
 msgid ""
@@ -765,18 +751,7 @@ msgid ""
 "must use an App Password, not your regular password), 6) Optionally set the "
 "From Email and From Name that will appear as the sender. After configuration,"
 " test your settings by sending a test email."
-msgstr ""
-"Configure los ajustes de su servidor SMTP para enviar correos electrónicos. "
-"Para configurar SMTP: 1) Habilite SMTP marcando la casilla \"Habilitar "
-"SMTP\". 2) Ingrese su host SMTP (p. ej., smtp.gmail.com para Gmail, smtp."
-"mail.yahoo.com para Yahoo). 3) Configure el puerto SMTP (normalmente 587 "
-"para TLS o 465 para SSL). 4) Seleccione el tipo de seguridad (TLS, SSL o "
-"Ninguna). 5) Si su servidor requiere autenticación, habilite \"Autenticación "
-"SMTP\" e ingrese su nombre de usuario y contraseña (para Gmail, debe usar "
-"una contraseña de aplicación, no su contraseña habitual). 6) Opcionalmente, "
-"configure el correo electrónico y el nombre del remitente que aparecerán "
-"como remitente. Después de la configuración, pruebe la configuración "
-"enviando un correo electrónico de prueba."
+msgstr "Configura los ajustes de tu servidor SMTP para enviar correos electrónicos. Para configurar SMTP: 1) Habilita SMTP marcando la casilla \"Habilitar SMTP\". 2) Introduce tu host SMTP (p. ej., smtp.gmail.com para Gmail, smtp.mail.yahoo.com para Yahoo). 3) Configura el puerto SMTP (normalmente 587 para TLS o 465 para SSL). 4) Selecciona el tipo de seguridad (TLS, SSL o Ninguna). 5) Si tu servidor requiere autenticación, habilita \"Autenticación SMTP\" e ingrese tu nombre de usuario y contraseña (para Gmail, debes usar una contraseña de aplicación, no tu contraseña habitual). 6) Opcionalmente, configure el correo electrónico y el nombre del remitente que aparecerán como remitente. Después de la configuración, pruebe la configuración enviando un correo electrónico de prueba."
 
 #: includes/class-mailpn-common.php:282
 msgid "Configured"
@@ -851,9 +826,7 @@ msgstr "Consentimiento de cookies y cumplimiento del RGPD."
 
 #: includes/class-mailpn-forms.php:573
 msgid "Copy the email address (e.g., test-xxxxx@srv1.mail-tester.com)"
-msgstr ""
-"Copie la dirección de correo electrónico (por ejemplo, test-xxxxx@srv1.mail-"
-"tester.com)"
+msgstr "Copia la dirección de correo electrónico (por ejemplo, test-xxxxx@srv1.mail-tester.com)"
 
 #: includes/class-mailpn-ajax.php:1473
 msgid ""
@@ -1044,9 +1017,7 @@ msgstr ""
 msgid ""
 "DKIM signature verification failed. Ensure DKIM is properly configured on "
 "your email server."
-msgstr ""
-"La verificación de la firma DKIM falló. Asegúrese de que DKIM esté "
-"configurado correctamente en su servidor de correo electrónico."
+msgstr "La verificación de la firma DKIM falló. Asegúrate de que DKIM esté configurado correctamente en tu servidor de correo electrónico."
 
 #: includes/class-mailpn-ajax.php:1330
 msgid "DMARC not configured. Recommended for better deliverability."
@@ -1063,8 +1034,7 @@ msgstr "Resultado de DMARC: %s"
 
 #: includes/class-mailpn-ajax.php:1507
 msgid "DMARC validation failed. Review your DMARC policy and alignment."
-msgstr ""
-"La validación DMARC ha fallado. Revise su política DMARC y su alineación."
+msgstr "La validación DMARC ha fallado. Revisa su política DMARC y su alineación."
 
 #: includes/class-mailpn-common.php:274
 msgid "DNS Records"
@@ -1453,9 +1423,7 @@ msgstr "Habilitar SMTP"
 #: includes/class-mailpn-settings.php:682
 msgid ""
 "Enable SMTP for sending emails instead of using the default mail() function."
-msgstr ""
-"Habilite SMTP para enviar correos electrónicos en lugar de utilizar la "
-"función mail() predeterminada."
+msgstr "Habilita SMTP para enviar correos electrónicos en lugar de utilizar la función mail() predeterminada."
 
 #: includes/class-mailpn-settings.php:1244
 msgid "Enhance your workflow with these companion plugins."
@@ -1599,9 +1567,7 @@ msgstr "Finalizar el tutorial"
 
 #: includes/class-mailpn-mailing.php:2527
 msgid "First of all, access the url below and use any of these credentials:"
-msgstr ""
-"En primer lugar, acceda a la siguiente URL y utilice cualquiera de estas "
-"credenciales:"
+msgstr "En primer lugar, acceda a la siguiente URL y utiliza cualquiera de estas credenciales:"
 
 #: includes/class-mailpn-mailing.php:830
 msgid "Follow us to keep in touch."
@@ -1685,7 +1651,7 @@ msgstr ""
 
 #: includes/class-mailpn-tutorial.php:103
 msgid "Get Started"
-msgstr "Comience"
+msgstr "Comienza"
 
 #: includes/class-mailpn-common.php:293
 msgid "Global Error Log"
@@ -1831,41 +1797,31 @@ msgstr ""
 msgid ""
 "If you activate this option the plugin will remove all options on "
 "deactivation. Please, be careful. This process cannot be undone."
-msgstr ""
-"Si activa esta opción, el plugin eliminará todas las demás opciones al "
-"desactivarse. Tenga cuidado, este proceso es irreversible."
+msgstr "Si activa esta opción, el plugin eliminará todas las demás opciones al desactivarse. Ten cuidado, este proceso es irreversible."
 
 #: includes/class-mailpn-settings.php:451
 msgid ""
 "If you complete this field the contents after the password creation link of "
 "the email will be customized with your information."
-msgstr ""
-"Si completa este campo, el contenido después del enlace de creación de "
-"contraseña del correo electrónico se personalizará con su información."
+msgstr "Si completa este campo, el contenido después del enlace de creación de contraseña del correo electrónico se personalizará con tu información."
 
 #: includes/class-mailpn-settings.php:479
 msgid ""
 "If you complete this field the contents after the reset password link of the "
 "email will be customized with your information."
-msgstr ""
-"Si completa este campo, el contenido después del enlace de restablecimiento "
-"de contraseña del correo electrónico se personalizará con su información."
+msgstr "Si completa este campo, el contenido después del enlace de restablecimiento de contraseña del correo electrónico se personalizará con tu información."
 
 #: includes/class-mailpn-settings.php:442
 msgid ""
 "If you complete this field the contents before the password creation link of "
 "the email will be customized with your information."
-msgstr ""
-"Si completa este campo, el contenido antes del enlace de creación de "
-"contraseña del correo electrónico se personalizará con su información."
+msgstr "Si completa este campo, el contenido antes del enlace de creación de contraseña del correo electrónico se personalizará con tu información."
 
 #: includes/class-mailpn-settings.php:470
 msgid ""
 "If you complete this field the contents before the reset password link of "
 "the email will be customized with your information."
-msgstr ""
-"Si completa este campo, el contenido antes del enlace de restablecimiento de "
-"contraseña del correo electrónico se personalizará con su información."
+msgstr "Si completa este campo, el contenido antes del enlace de restablecimiento de contraseña del correo electrónico se personalizará con tu información."
 
 #: includes/class-mailpn-mailing.php:2501
 msgid "If you didn't make this request, ignore this email or"
@@ -1887,12 +1843,7 @@ msgid ""
 "automatically on new accounts creation. It implieas that contacts will "
 "receive platform communications from the their user creation. Please, take "
 "into account to add this feature in your policies pages."
-msgstr ""
-"Si activa esta opción, el sistema activará automáticamente las "
-"notificaciones de los usuarios al crear nuevas cuentas. Esto implica que los "
-"contactos recibirán comunicaciones de la plataforma desde la creación de su "
-"cuenta. Tenga en cuenta que debe añadir esta función en sus páginas de "
-"políticas."
+msgstr "Si activa esta opción, el sistema activará automáticamente las notificaciones de los usuarios al crear nuevas cuentas. Esto implica que los contactos recibirán comunicaciones de la plataforma desde la creación de su cuenta. Ten en cuenta que debe añadir esta función en tus páginas de políticas."
 
 #: includes/class-mailpn-mailing.php:1670
 #: includes/class-mailpn-post-type-mail.php:1248
@@ -2064,9 +2015,7 @@ msgstr "Altura de línea"
 msgid ""
 "Line height for email content. Use decimals like 1.4 or percentages like "
 "140%. Default: 1.4"
-msgstr ""
-"Interlineado para el contenido del correo electrónico. Utilice decimales "
-"como 1.4 o porcentajes como 140 %. Valor predeterminado: 1.4"
+msgstr "Interlineado para el contenido del correo electrónico. Utiliza decimales como 1.4 o porcentajes como 140 %. Valor predeterminado: 1.4"
 
 #: includes/class-mailpn-settings.php:292
 msgid "Link Color"
@@ -2236,7 +2185,7 @@ msgstr "Gestor de correos electrónicos - PN"
 
 #: includes/class-mailpn-settings.php:1042
 msgid "Mailing Manager - PN Role"
-msgstr "Gestor de correo - Puesto PN"
+msgstr "Gestor de correo - Rol PN"
 
 #: includes/class-mailpn-settings.php:953
 msgid "Main background color"
@@ -2266,10 +2215,7 @@ msgstr "Administrar suscripción"
 msgid ""
 "Manage users who have email notifications enabled. Search for users, enable "
 "or disable their notifications, and view their sending history."
-msgstr ""
-"Gestiona los usuarios que tienen activadas las notificaciones por correo "
-"electrónico. Busca usuarios, activa o desactiva sus notificaciones y "
-"consulta su historial de envíos."
+msgstr "Gestiona los usuarios que tienen activadas las notificaciones por correo electrónico. Busca usuarios, activa o desactiva tus notificaciones y consulta su historial de envíos."
 
 #: includes/class-mailpn-settings.php:1036
 msgid ""
@@ -2395,7 +2341,7 @@ msgstr "No se encontraron registros MX"
 
 #: includes/class-mailpn-tutorial.php:226
 msgid "Need help?"
-msgstr "¿Necesitar ayuda?"
+msgstr "¿Necesitas ayuda?"
 
 #: includes/class-mailpn-common.php:300
 msgid "Network error"
@@ -2424,7 +2370,7 @@ msgstr "Notificaciones activas de nuevos usuarios"
 
 #: includes/class-mailpn-notifications-manager.php:462
 msgid "Newsletter"
-msgstr "Hoja informativa"
+msgstr "Boletín"
 
 #: includes/class-mailpn-ajax.php:2516 includes/class-mailpn-data.php:78
 msgid "Newsletter welcome email"
@@ -2432,7 +2378,7 @@ msgstr "Correo electrónico de bienvenida al boletín informativo"
 
 #: includes/class-mailpn-tutorial.php:278
 msgid "Next"
-msgstr "Próximo"
+msgstr "Siguiente"
 
 #: includes/class-mailpn-common.php:253
 msgid "Next Batch"
@@ -2463,9 +2409,7 @@ msgstr "No hay datos para este período."
 
 #: includes/class-mailpn-ajax.php:1283
 msgid "No email configured. Configure email in settings first."
-msgstr ""
-"No hay correo electrónico configurado. Primero, configure el correo "
-"electrónico en los ajustes."
+msgstr "No hay correo electrónico configurado. Primero, configura el correo electrónico en los ajustes."
 
 #: includes/class-mailpn-ajax.php:2541
 msgid "No email sends found through the mailpn system."
@@ -2558,7 +2502,7 @@ msgstr "No configurado"
 
 #: includes/class-mailpn-common.php:280
 msgid "Not found"
-msgstr "Extraviado"
+msgstr "Perdido"
 
 #: includes/class-mailpn-post-type-rec.php:180
 msgid "Not Mail record found"
@@ -2694,7 +2638,7 @@ msgstr "Confirmación del pedido"
 
 #: includes/class-mailpn-forms.php:411 includes/class-mailpn-forms.php:427
 msgid "Order element"
-msgstr "Elemento de orden"
+msgstr "Ordenar elemento"
 
 #: includes/class-mailpn-common.php:214
 msgid "Ordered element"
@@ -2707,28 +2651,28 @@ msgstr "Padres en la Nube"
 #: includes/class-mailpn-taxonomies-mail.php:26
 #| msgid "Parent Recipe category"
 msgid "Parent Mail category"
-msgstr "Categoría de correo para padres"
+msgstr "Categoría superior de correo"
 
 #: includes/class-mailpn-taxonomies-mail.php:27
 #| msgid "Parent Recipe category:"
 msgid "Parent Mail category:"
-msgstr "Categoría de correo para padres:"
+msgstr "Categoría superior de correo:"
 
 #: includes/class-mailpn-post-type-rec.php:172
 msgid "Parent Mail record"
-msgstr "Registro de correo de los padres"
+msgstr "Registro de correo superior"
 
 #: includes/class-mailpn-taxonomies-rec.php:26
 msgid "Parent Mail Record category"
-msgstr "Categoría de registro de correo para padres"
+msgstr "Categoría superior de registro de correo"
 
 #: includes/class-mailpn-taxonomies-rec.php:27
 msgid "Parent Mail Record category:"
-msgstr "Categoría de registro de correo para padres:"
+msgstr "Categoría superior de registro de correo:"
 
 #: includes/class-mailpn-post-type-mail.php:373
 msgid "Parent Mail template"
-msgstr "Plantilla de correo para padres"
+msgstr "Plantilla de correo superior"
 
 #: includes/class-mailpn-common.php:277
 msgid "Passed"
@@ -2756,7 +2700,7 @@ msgstr "Comprobador de la fortaleza de la contraseña"
 
 #: includes/class-mailpn-forms.php:541
 msgid "Paste complete email headers here:"
-msgstr "Pegue aquí los encabezados completos del correo electrónico:"
+msgstr "Pega aquí los encabezados completos del correo electrónico:"
 
 #: includes/class-mailpn-common.php:287
 msgid "Paste email headers"
@@ -2769,7 +2713,7 @@ msgstr ""
 
 #: includes/class-mailpn-forms.php:588
 msgid "Paste the test email address:"
-msgstr "Pegue la dirección de correo electrónico de prueba:"
+msgstr "Pega la dirección de correo electrónico de prueba:"
 
 #: includes/class-mailpn-common.php:224
 #| msgid "PAUSED"
@@ -2832,7 +2776,7 @@ msgstr ""
 
 #: includes/class-mailpn-ajax.php:1687
 msgid "Please enter a search term."
-msgstr "Por favor, introduzca un término de búsqueda."
+msgstr "Por favor, introduce un término de búsqueda."
 
 #: includes/class-mailpn-ajax.php:1603
 msgid "Please provide a valid email address"
@@ -3065,8 +3009,7 @@ msgstr "Roles que reciben este correo electrónico"
 #: includes/class-mailpn-settings.php:1161
 #: includes/class-mailpn-settings.php:1233
 msgid "Save options"
-msgstr ""
-"Guardar opciones\n"
+msgstr "Guardar opciones"
 
 #: includes/class-mailpn-common.php:197
 msgid "Saved successfully"
@@ -3106,7 +3049,7 @@ msgstr "Fecha programada"
 #: includes/class-mailpn-post-type-mail.php:1236
 #| msgid "Scheduled Time"
 msgid "Scheduled date"
-msgstr "Hora programada"
+msgstr "Fecha programada"
 
 #: includes/class-mailpn-common.php:258
 msgid "Scheduled for"
@@ -3210,8 +3153,7 @@ msgstr "Seleccionar imágenes"
 
 #: includes/class-mailpn-settings.php:162
 msgid "Select the font family for email content."
-msgstr ""
-"Seleccione la familia tipográfica para el contenido del correo electrónico."
+msgstr "Selecciona la familia tipográfica para el contenido del correo electrónico."
 
 #: includes/class-mailpn-post-type-mail.php:119
 #: includes/class-mailpn-post-type-mail.php:209
@@ -3239,15 +3181,11 @@ msgstr "Enviar"
 
 #: includes/class-mailpn-settings.php:461
 msgid "Send a custom Password reset email instead of the WP template."
-msgstr ""
-"Envíe un correo electrónico de restablecimiento de contraseña personalizado "
-"en lugar de la plantilla de WP."
+msgstr "Envía un correo electrónico de restablecimiento de contraseña personalizado en lugar de la plantilla de WP."
 
 #: includes/class-mailpn-settings.php:433
 msgid "Send a New user creation welcome email instead of the WP template."
-msgstr ""
-"Envíe un correo electrónico de bienvenida para la creación de un nuevo "
-"usuario en lugar de la plantilla de WP."
+msgstr "Envía un correo electrónico de bienvenida para la creación de un nuevo usuario en lugar de la plantilla de WP."
 
 #: includes/class-mailpn-settings.php:827
 msgid ""
@@ -3263,10 +3201,7 @@ msgstr ""
 msgid ""
 "Send an email to the administrator account whenever an error is produced on "
 "sending. It can reduce dramatically the number of emails sent to the users."
-msgstr ""
-"Envíe un correo electrónico a la cuenta de administrador cada vez que se "
-"produzca un error de envío. Esto puede reducir drásticamente la cantidad de "
-"correos electrónicos enviados a los usuarios."
+msgstr "Envía un correo electrónico a la cuenta de administrador cada vez que se produzca un error de envío. Esto puede reducir drásticamente la cantidad de correos electrónicos enviados a los usuarios."
 
 #: includes/class-mailpn-settings.php:617
 msgid "Send errors to admin account"
@@ -3432,20 +3367,14 @@ msgstr ""
 msgid ""
 "Set the email addresses that will be allowed to receive emails even if their "
 "domain is excluded."
-msgstr ""
-"Configura las direcciones de correo electrónico que podrán recibir correos "
-"incluso si su dominio está excluido."
+msgstr "Configura las direcciones de correo electrónico que podrán recibir correos incluso si tu dominio está excluido."
 
 #: includes/class-mailpn-settings.php:626
 msgid ""
 "Set the maximum number of consecutive errors allowed before stopping the "
 "sending process. When this limit is reached, the queue will be paused and an "
 "email will be sent to the administrator. Default: 10, Minimum: 1."
-msgstr ""
-"Establezca el número máximo de errores consecutivos permitidos antes de "
-"detener el proceso de envío. Cuando se alcance este límite, la cola se "
-"pausará y se enviará un correo electrónico al administrador. Valor "
-"predeterminado: 10. Valor mínimo: 1."
+msgstr "Establece el número máximo de errores consecutivos permitidos antes de detener el proceso de envío. Cuando se alcance este límite, la cola se pausará y se enviará un correo electrónico al administrador. Valor predeterminado: 10. Valor mínimo: 1."
 
 #: includes/class-mailpn-settings.php:399
 msgid ""
@@ -3510,7 +3439,7 @@ msgstr ""
 
 #: includes/class-mailpn-common.php:247
 msgid "Showing"
-msgstr "Demostración"
+msgstr "Mostrando"
 
 #: includes/class-mailpn-common.php:234
 msgid "Showing first 10 of {count}"
@@ -3522,7 +3451,7 @@ msgstr "Mostrando los primeros 30 de {count}"
 
 #: includes/class-mailpn-common.php:220
 msgid "Showing {showing} of {total} errors"
-msgstr "Mostrando {mostrando} de {total} errores"
+msgstr "Mostrando {showing} de {total} errores"
 
 #: includes/class-mailpn-ajax.php:1634
 msgid "Site:"
@@ -3638,9 +3567,7 @@ msgstr "Se encontró y configuró el registro SPF."
 
 #: includes/class-mailpn-ajax.php:1275
 msgid "SPF record not found. Add an SPF record to authorize your server."
-msgstr ""
-"No se encontró el registro SPF. Agregue un registro SPF para autorizar su "
-"servidor."
+msgstr "No se encontró el registro SPF. Añade un registro SPF para autorizar tu servidor."
 
 #: includes/class-mailpn-ajax.php:1472
 msgid "SPF result not found in headers"
@@ -3655,9 +3582,7 @@ msgstr "Resultado del FPS: %s"
 msgid ""
 "SPF validation failed. Check your SPF records and ensure your sending server "
 "is authorized."
-msgstr ""
-"Falló la validación SPF. Compruebe sus registros SPF y asegúrese de que su "
-"servidor de envío esté autorizado."
+msgstr "Falló la validación SPF. Comprueba tus registros SPF y asegúrate de que tu servidor de envío esté autorizado."
 
 #: includes/class-mailpn-settings.php:717
 msgid "SSL"
@@ -3835,28 +3760,13 @@ msgid ""
 "Template: %s\n"
 "\n"
 "Site: %s"
-msgstr ""
-"El envío de correo electrónico se ha pausado automáticamente debido a %d "
-"errores consecutivos.\n"
-"\n"
-"Esto suele indicar un problema de capacidad del servidor o de configuración "
-"SMTP.\n"
-"\n"
-"Por favor, revise la configuración de su servidor de correo electrónico y "
-"utilice el botón \"Reenviar errores\" para reanudar el envío una vez "
-"resuelto el problema.\n"
-"\n"
-"ID de plantilla: %s\n"
-"Plantilla: %s\n"
-"Sitio: %s"
+msgstr "El envío de correo electrónico se ha pausado automáticamente debido a %d errores consecutivos.\n\nEsto suele indicar un problema de capacidad del servidor o de configuración SMTP.\n\nPor favor, revisa la configuración de tu servidor de correo electrónico y utiliza el botón \"Reenviar errores\" para reanudar el envío una vez resuelto el problema.\n\nID de plantilla: %s\nPlantilla: %s\nSitio: %s"
 
 #: includes/class-mailpn-common.php:216
 msgid ""
 "The following %d email(s) had errors during sending. Click \"Accept\" to "
 "retry sending to these recipients."
-msgstr ""
-"Se produjeron errores al enviar los siguientes %d correos electrónicos. Haga "
-"clic en \"Aceptar\" para intentar enviarlos de nuevo a estos destinatarios."
+msgstr "Se produjeron errores al enviar los siguientes %d correos electrónicos. Haz clic en \"Aceptar\" para intentar enviarlos de nuevo a estos destinatarios."
 
 #: includes/class-mailpn-settings.php:694
 msgid "The hostname of your SMTP server."
@@ -3949,9 +3859,7 @@ msgstr "Esto es un"
 #: includes/class-mailpn-post-type-mail.php:1365
 msgid ""
 "This is a one-time email. Use \"Resend All\" from the tools to send it again."
-msgstr ""
-"Este es un correo electrónico que se envía una sola vez. Utilice la opción "
-"\"Reenviar todo\" en las herramientas para enviarlo de nuevo."
+msgstr "Este es un correo electrónico que se envía una sola vez. Utiliza la opción \"Reenviar todo\" en las herramientas para enviarlo de nuevo."
 
 #: includes/class-mailpn-post-type-mail.php:1351
 msgid ""
@@ -4172,7 +4080,7 @@ msgstr "Actualizar categoría de registro de correo"
 
 #: includes/class-mailpn-post-type-mail.php:379
 msgid "Update Mail template"
-msgstr "Plantilla de correo de actualización"
+msgstr "Actualizar plantilla de correo"
 
 #: includes/class-mailpn-tutorial.php:127
 msgid "Upload header and footer images for branding"
@@ -4187,21 +4095,17 @@ msgstr "URL"
 msgid ""
 "Use external services like Mail-Tester to get a comprehensive spam score and "
 "detailed deliverability report."
-msgstr ""
-"Utilice servicios externos como Mail-Tester para obtener una puntuación "
-"completa de spam y un informe detallado sobre la capacidad de entrega."
+msgstr "Utiliza servicios externos como Mail-Tester para obtener una puntuación completa de spam y un informe detallado sobre la capacidad de entrega."
 
 #: includes/class-mailpn-settings.php:792
 msgid "Use SMTP for native WordPress emails"
-msgstr "Utilice SMTP para correos electrónicos nativos de WordPress"
+msgstr "Utiliza SMTP para correos electrónicos nativos de WordPress"
 
 #: includes/class-mailpn-tutorial.php:194
 msgid ""
 "Use the test email feature to verify your SMTP configuration before sending "
 "to users."
-msgstr ""
-"Utilice la función de correo electrónico de prueba para verificar su "
-"configuración SMTP antes de enviar correos a los usuarios."
+msgstr "Utiliza la función de correo electrónico de prueba para verificar tu configuración SMTP antes de enviar correos a los usuarios."
 
 #: includes/class-mailpn-mailing.php:1659
 #: includes/class-mailpn-post-type-mail.php:1235
@@ -4253,7 +4157,7 @@ msgstr "Usuarios con el rol %s"
 
 #: includes/class-mailpn-dashboard.php:473
 msgid "View"
-msgstr "Vista"
+msgstr "Ver"
 
 #: includes/class-mailpn-notifications-manager.php:133
 #: includes/class-mailpn-notifications-manager.php:136
@@ -4310,9 +4214,7 @@ msgstr "Advertencia"
 msgid ""
 "We have received a request to reset the password for your account. If you "
 "made this request, click the link below to change your password:"
-msgstr ""
-"Hemos recibido una solicitud para restablecer la contraseña de su cuenta. Si "
-"ya la solicitó, haga clic en el enlace a continuación para cambiarla:"
+msgstr "Hemos recibido una solicitud para restablecer la contraseña de tu cuenta. Si ya la solicitó, haz clic en el enlace a continuación para cambiarla:"
 
 #: includes/class-mailpn-mailing.php:1306
 #: includes/class-mailpn-mailing.php:1428
@@ -4366,7 +4268,7 @@ msgstr "mientras ajustas las opciones."
 #: includes/class-mailpn-settings.php:552
 #: includes/class-mailpn-settings.php:553
 msgid "Whitelist addresses from excluded domains"
-msgstr "Incluya en la lista blanca las direcciones de dominios excluidos."
+msgstr "Incluye en la lista blanca las direcciones de dominios excluidos."
 
 #: includes/class-mailpn-settings.php:563
 #: includes/class-mailpn-settings.php:564
@@ -4403,16 +4305,14 @@ msgstr "Sí"
 #: includes/class-mailpn-ajax-nopriv.php:144
 #: includes/class-mailpn-ajax-nopriv.php:149
 msgid "You are not authorized to perform this action."
-msgstr "Usted no está autorizado a realizar esta acción."
+msgstr "No tienes permiso a realizar esta acción."
 
 #: includes/class-mailpn-post-type-mail.php:343
 msgid ""
 "You can include several files to be sent with this email as attachments. To "
 "see the files here, please upload them in the library and then refresh this "
 "page."
-msgstr ""
-"Puede adjuntar varios archivos a este correo electrónico. Para verlos, "
-"cárguelos en la biblioteca y actualice esta página."
+msgstr "Puede adjuntar varios archivos a este correo electrónico. Para verlos, cárguelos en la biblioteca y actualiza esta página."
 
 #: includes/class-mailpn-settings.php:521
 msgid ""
@@ -4511,3 +4411,342 @@ msgstr "Tu nombre de usuario SMTP o dirección de correo electrónico."
 #: includes/class-mailpn-settings.php:769
 msgid "your@email.com"
 msgstr "tu@email.com"
+
+msgid "Customers Manager"
+msgstr "Gestor de clientes"
+
+msgid "Tasks Manager"
+msgstr "Gestor de tareas"
+
+msgid "Cookies Manager"
+msgstr "Gestor de cookies"
+
+msgid "Learning Manager"
+msgstr "Gestor de formación"
+
+msgid "Mail Manager"
+msgstr "Gestor de correo"
+
+msgid "Mail Manager Settings"
+msgstr "Ajustes del gestor de correo"
+
+#: includes/class-mailpn-multichannel.php
+msgid "Every 5 minutes (MailPN notifications)"
+msgstr "Cada 5 minutos (notificaciones de MailPN)"
+
+#: includes/class-mailpn-multichannel.php
+msgid "Notification channels"
+msgstr "Canales de notificación"
+
+#: includes/class-mailpn-multichannel.php
+msgid "•••••••• (saved, leave blank to keep)"
+msgstr "•••••••• (guardado; déjalo en blanco para conservarlo)"
+
+#: includes/class-mailpn-multichannel.php
+msgid "Enter the value"
+msgstr "Introduce el valor"
+
+#: includes/class-mailpn-multichannel.php
+msgid "Remove saved value"
+msgstr "Eliminar el valor guardado"
+
+#: includes/class-mailpn-multichannel.php
+msgid "You do not have permission to access this page."
+msgstr "No tienes permiso para acceder a esta página."
+
+#: includes/class-mailpn-multichannel.php
+msgid "Telegram"
+msgstr "Telegram"
+
+#: includes/class-mailpn-multichannel.php
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+#: includes/class-mailpn-multichannel.php
+msgid "SMS"
+msgstr "SMS"
+
+#: includes/class-mailpn-multichannel.php
+msgid "PN suite plugins fire the pn_notification_event action for transactional notifications. MailPN delivers each event through the channels every user opted into: email is on by default, Telegram, WhatsApp and SMS are off until the user enables them and records a destination. Preferences, consent and per-channel unsubscribes are checked when queueing and again before sending."
+msgstr "Los plugins de la suite PN lanzan la acción pn_notification_event para las notificaciones transaccionales. MailPN entrega cada evento por los canales que cada usuario ha activado: el correo está activo por defecto; Telegram, WhatsApp y SMS están desactivados hasta que el usuario los activa y registra un destino. Las preferencias, el consentimiento y las bajas por canal se comprueban al encolar y otra vez antes de enviar."
+
+#: includes/class-mailpn-multichannel.php
+msgid "Provider tokens are stored encrypted in the shared pn_suite_integrations option, masked here, and never included in settings export or import."
+msgstr "Los tokens de los proveedores se guardan cifrados en la opción compartida pn_suite_integrations, se muestran ocultos aquí y nunca se incluyen en la exportación ni en la importación de ajustes."
+
+#: includes/class-mailpn-multichannel.php
+msgid "Notification channel settings saved."
+msgstr "Ajustes de canales de notificación guardados."
+
+#: includes/class-mailpn-multichannel.php
+msgid "Test notifications queued for %d channel(s). Check the send log below; in test mode nothing leaves this site."
+msgstr "Notificaciones de prueba encoladas para %d canal(es). Revisa el registro de envíos de abajo; en modo prueba nada sale de este sitio."
+
+#: includes/class-mailpn-multichannel.php
+msgid "The SMS endpoint was not saved: it must be an https:// URL (http:// is only accepted for localhost)."
+msgstr "El endpoint de SMS no se ha guardado: debe ser una URL https:// (http:// solo se acepta para localhost)."
+
+#: includes/class-mailpn-multichannel.php
+msgid "General"
+msgstr "General"
+
+#: includes/class-mailpn-multichannel.php
+msgid "Test mode"
+msgstr "Modo prueba"
+
+#: includes/class-mailpn-multichannel.php
+msgid "Log notifications instead of sending them"
+msgstr "Registrar las notificaciones en vez de enviarlas"
+
+#: includes/class-mailpn-multichannel.php
+msgid "While test mode is on, no provider is contacted, email included. Every would-be send is recorded in the log below with status \"test\"."
+msgstr "Con el modo prueba activado no se contacta con ningún proveedor, correo incluido. Cada envío que se habría hecho queda registrado abajo con estado «test»."
+
+#: includes/class-mailpn-multichannel.php
+msgid "Enabled channels"
+msgstr "Canales activados"
+
+#: includes/class-mailpn-multichannel.php
+msgid "A disabled channel never sends, whatever the user preferences say. Email uses your existing MailPN sender, template and SMTP settings."
+msgstr "Un canal desactivado nunca envía, digan lo que digan las preferencias del usuario. El correo usa tu remitente, tu plantilla y tus ajustes SMTP actuales de MailPN."
+
+#: includes/class-mailpn-multichannel.php
+msgid "Bot token"
+msgstr "Token del bot"
+
+#: includes/class-mailpn-multichannel.php
+msgid "Create a bot with @BotFather and paste its token. Users must start a chat with the bot before it can message them."
+msgstr "Crea un bot con @BotFather y pega su token. Cada usuario debe iniciar un chat con el bot antes de que este pueda escribirle."
+
+#: includes/class-mailpn-multichannel.php
+msgid "Default chat ID"
+msgstr "ID de chat por defecto"
+
+#: includes/class-mailpn-multichannel.php
+msgid "Optional fallback chat (for example your admin chat or a group) used when a user has no Telegram destination of their own. A per-user chat ID always wins."
+msgstr "Chat de reserva opcional (por ejemplo tu chat de administración o un grupo) que se usa cuando un usuario no tiene destino propio de Telegram. El ID de chat de cada usuario siempre tiene prioridad."
+
+#: includes/class-mailpn-multichannel.php
+msgid "Access token"
+msgstr "Token de acceso"
+
+#: includes/class-mailpn-multichannel.php
+msgid "Permanent token of your Meta app / WhatsApp Business account (WhatsApp Cloud API)."
+msgstr "Token permanente de tu app de Meta / cuenta de WhatsApp Business (WhatsApp Cloud API)."
+
+#: includes/class-mailpn-multichannel.php
+msgid "Phone number ID"
+msgstr "ID del número de teléfono"
+
+#: includes/class-mailpn-multichannel.php
+msgid "The phone number ID from Meta WhatsApp Manager (not the phone number itself)."
+msgstr "El ID del número de teléfono de Meta WhatsApp Manager (no el número en sí)."
+
+#: includes/class-mailpn-multichannel.php
+msgid "Approved template name"
+msgstr "Nombre de la plantilla aprobada"
+
+#: includes/class-mailpn-multichannel.php
+msgid "Name of an approved message template. Required to start a conversation outside the 24-hour customer window; without it, free-form text is sent and only works inside that window."
+msgstr "Nombre de una plantilla de mensaje aprobada. Es necesaria para iniciar una conversación fuera de la ventana de 24 horas del cliente; sin ella se envía texto libre, que solo funciona dentro de esa ventana."
+
+#: includes/class-mailpn-multichannel.php
+msgid "Template language"
+msgstr "Idioma de la plantilla"
+
+#: includes/class-mailpn-multichannel.php
+msgid "Language code of the approved template, for example en_US or es_ES."
+msgstr "Código de idioma de la plantilla aprobada, por ejemplo en_US o es_ES."
+
+#: includes/class-mailpn-multichannel.php
+msgid "Template parameters"
+msgstr "Parámetros de la plantilla"
+
+#: includes/class-mailpn-multichannel.php
+msgid "Comma-separated body parameters of the template, in order. Placeholders: {title}, {body}, {url}, {site_name}, {user_name}. Match them to the variables of your approved template."
+msgstr "Parámetros del cuerpo de la plantilla, separados por comas y en orden. Marcadores: {title}, {body}, {url}, {site_name}, {user_name}. Hazlos coincidir con las variables de tu plantilla aprobada."
+
+#: includes/class-mailpn-multichannel.php
+msgid "Graph API version"
+msgstr "Versión de la Graph API"
+
+#: includes/class-mailpn-multichannel.php
+msgid "Meta Graph API version used for the Cloud API endpoint."
+msgstr "Versión de la Graph API de Meta que se usa para el endpoint de la Cloud API."
+
+#: includes/class-mailpn-multichannel.php
+msgid "Account SID"
+msgstr "SID de la cuenta"
+
+#: includes/class-mailpn-multichannel.php
+msgid "Twilio account SID (or the account id of your Twilio-compatible provider)."
+msgstr "SID de tu cuenta de Twilio (o el ID de cuenta de tu proveedor compatible con Twilio)."
+
+#: includes/class-mailpn-multichannel.php
+msgid "Auth token"
+msgstr "Token de autenticación"
+
+#: includes/class-mailpn-multichannel.php
+msgid "Twilio auth token (or compatible provider token). Sent as HTTP Basic auth together with the account SID."
+msgstr "Token de autenticación de Twilio (o del proveedor compatible). Se envía como autenticación HTTP Basic junto con el SID de la cuenta."
+
+#: includes/class-mailpn-multichannel.php
+msgid "From number or Messaging Service SID"
+msgstr "Número remitente o SID del Messaging Service"
+
+#: includes/class-mailpn-multichannel.php
+msgid "Sender phone number in E.164 format, an alphanumeric sender ID where supported, or a Messaging Service SID starting with MG."
+msgstr "Número remitente en formato E.164, un ID de remitente alfanumérico donde se admita, o un SID de Messaging Service que empiece por MG."
+
+#: includes/class-mailpn-multichannel.php
+msgid "Endpoint"
+msgstr "Endpoint"
+
+#: includes/class-mailpn-multichannel.php
+msgid "Leave blank for Twilio. For a Twilio-compatible provider, enter its Messages endpoint; {account_sid} is replaced with the account SID above."
+msgstr "Déjalo en blanco para Twilio. Para un proveedor compatible con Twilio, introduce su endpoint de mensajes; {account_sid} se sustituye por el SID de la cuenta de arriba."
+
+#: includes/class-mailpn-multichannel.php
+msgid "Save notification channel settings"
+msgstr "Guardar los ajustes de canales de notificación"
+
+#: includes/class-mailpn-multichannel.php
+msgid "Send a test to yourself"
+msgstr "Envía una prueba a tu cuenta"
+
+#: includes/class-mailpn-multichannel.php
+msgid "Queues a test notification for your own account on every enabled, configured channel, ignoring your per-event preferences but respecting unsubscribes and test mode. Set your destinations under Users > Profile > Notification destinations first."
+msgstr "Encola una notificación de prueba para tu cuenta en cada canal activado y configurado, sin tener en cuenta tus preferencias por evento pero respetando las bajas y el modo prueba. Define primero tus destinos en Usuarios > Perfil > Destinos de notificación."
+
+#: includes/class-mailpn-multichannel.php
+msgid "Send test notification to me"
+msgstr "Enviarme una notificación de prueba"
+
+#: includes/class-mailpn-multichannel.php
+msgid "Pending"
+msgstr "Pendiente"
+
+#: includes/class-mailpn-multichannel.php
+msgid "Sending"
+msgstr "Enviando"
+
+#: includes/class-mailpn-multichannel.php
+msgid "Skipped"
+msgstr "Omitido"
+
+#: includes/class-mailpn-multichannel.php
+msgid "Test (not sent)"
+msgstr "Prueba (no enviado)"
+
+#: includes/class-mailpn-multichannel.php
+msgid "Send log"
+msgstr "Registro de envíos"
+
+#: includes/class-mailpn-multichannel.php
+msgid "The log keeps no phone numbers, chat IDs or tokens: destinations are stored as hashes and provider errors as codes. Sent, skipped and test entries are deleted after 30 days."
+msgstr "El registro no guarda números de teléfono, ID de chat ni tokens: los destinos se guardan como hash y los errores del proveedor como códigos. Las entradas enviadas, omitidas y de prueba se borran a los 30 días."
+
+#: includes/class-mailpn-multichannel.php
+msgid "Plugin / event"
+msgstr "Plugin / evento"
+
+#: includes/class-mailpn-multichannel.php
+msgid "Channel"
+msgstr "Canal"
+
+#: includes/class-mailpn-multichannel.php
+msgid "Attempts"
+msgstr "Intentos"
+
+#: includes/class-mailpn-multichannel.php
+msgid "Error code"
+msgstr "Código de error"
+
+#: includes/class-mailpn-multichannel.php
+msgid "MailPN test notification"
+msgstr "Notificación de prueba de MailPN"
+
+#: includes/class-mailpn-multichannel.php
+msgid "This is a test notification from MailPN. If you can read it, this channel is configured correctly."
+msgstr "Esto es una notificación de prueba de MailPN. Si puedes leerla, este canal está bien configurado."
+
+#: includes/class-mailpn-multichannel.php
+msgid "Notification destinations"
+msgstr "Destinos de notificación"
+
+#: includes/class-mailpn-multichannel.php
+msgid "Where PN suite notifications can reach you besides email. A channel only sends when you also enable it for the event in your notification preferences; unchecking consent unsubscribes you from that channel immediately."
+msgstr "Dónde pueden llegarte las notificaciones de la suite PN además del correo. Un canal solo envía si también lo activas para el evento en tus preferencias de notificación; al desmarcar el consentimiento te das de baja de ese canal al instante."
+
+#: includes/class-mailpn-multichannel.php
+msgid "Telegram chat ID"
+msgstr "ID de chat de Telegram"
+
+#: includes/class-mailpn-multichannel.php
+msgid "I agree to receive notifications by Telegram"
+msgstr "Acepto recibir notificaciones por Telegram"
+
+#: includes/class-mailpn-multichannel.php
+msgid "Start a chat with the site bot first, then enter your numeric chat ID."
+msgstr "Inicia primero un chat con el bot del sitio y luego introduce tu ID de chat numérico."
+
+#: includes/class-mailpn-multichannel.php
+msgid "WhatsApp number"
+msgstr "Número de WhatsApp"
+
+#: includes/class-mailpn-multichannel.php
+msgid "I agree to receive notifications by WhatsApp"
+msgstr "Acepto recibir notificaciones por WhatsApp"
+
+#: includes/class-mailpn-multichannel.php
+msgid "International format with country code, for example +34600000000."
+msgstr "Formato internacional con prefijo de país, por ejemplo +34600000000."
+
+#: includes/class-mailpn-multichannel.php
+msgid "SMS number"
+msgstr "Número para SMS"
+
+#: includes/class-mailpn-multichannel.php
+msgid "I agree to receive notifications by SMS"
+msgstr "Acepto recibir notificaciones por SMS"
+
+#: includes/class-mailpn-multichannel.php
+msgid "International format with country code. Carrier charges may apply."
+msgstr "Formato internacional con prefijo de país. Tu operador puede aplicar cargos."
+
+#: includes/class-mailpn-multichannel.php
+msgid "Email notifications"
+msgstr "Notificaciones por correo"
+
+#: includes/class-mailpn-multichannel.php
+msgid "I agree to receive transactional notifications by email"
+msgstr "Acepto recibir notificaciones transaccionales por correo"
+
+#: includes/class-mailpn-multichannel.php
+msgid "Unchecking unsubscribes you from transactional suite notifications by email. Newsletter preferences are managed separately."
+msgstr "Al desmarcarlo te das de baja de las notificaciones transaccionales de la suite por correo. Las preferencias del boletín se gestionan por separado."
+
+#: includes/class-mailpn-multichannel.php
+msgid "PN suite plugins fire the pn_notification_event action for transactional notifications. Preferences are per channel and per event, and they live in one place only: the UsersPN profile popup and settings, kept in sync. MailPN respects that single source and only sends; preferences, consent and per-channel unsubscribes are checked when queueing and again before sending."
+msgstr "Los plugins de la suite PN lanzan la acción pn_notification_event para las notificaciones transaccionales. Las preferencias son por canal y por evento concreto, y viven en un único sitio: el popup de perfil y los ajustes de UsersPN, sincronizados. MailPN respeta esa única fuente y solo envía; las preferencias, el consentimiento y las bajas por canal se comprueban al encolar y otra vez antes de enviar."
+
+#: includes/class-mailpn-multichannel.php
+msgid "UsersPN is active, so channel credentials, channel switches and the per-plugin matrix are managed in UsersPN settings and are not duplicated here. This page only keeps the MailPN sending extras: test mode, Telegram default chat, WhatsApp template and SMS endpoint."
+msgstr "UsersPN está activo, así que las credenciales de canal, los interruptores de canal y la matriz por plugin se gestionan en los ajustes de UsersPN y no se duplican aquí. Esta página solo conserva los extras de envío de MailPN: modo prueba, chat de Telegram por defecto, plantilla de WhatsApp y endpoint de SMS."
+
+#: includes/class-mailpn-multichannel.php
+msgid "Open UsersPN settings"
+msgstr "Abrir los ajustes de UsersPN"
+
+#: includes/class-mailpn-multichannel.php
+msgid "UsersPN is not active, so the fallback credentials below are used. They are stored encrypted in the shared pn_suite_integrations option, masked here, and never included in settings export or import. When UsersPN is active, its suite integrations take precedence and these fields are hidden."
+msgstr "UsersPN no está activo, así que se usan las credenciales de reserva de abajo. Se guardan cifradas en la opción compartida pn_suite_integrations, se muestran ocultas aquí y nunca se incluyen en la exportación ni en la importación de ajustes. Cuando UsersPN está activo, sus integraciones de suite tienen prioridad y estos campos se ocultan."
+
+#: includes/class-mailpn-multichannel.php
+msgid "Leave blank for Twilio. For a Twilio-compatible provider, enter its Messages endpoint; {account_sid} is replaced with the configured account SID."
+msgstr "Déjalo en blanco para Twilio. Para un proveedor compatible con Twilio, introduce su endpoint de mensajes; {account_sid} se sustituye por el SID de cuenta configurado."
+
+#: includes/class-mailpn-multichannel.php
+msgid "Queues a test notification for your own account on every enabled, configured channel, ignoring your per-event preferences but respecting consent, unsubscribes and test mode. Set your destinations and consent in the UsersPN profile popup first."
+msgstr "Encola una notificación de prueba para tu cuenta en cada canal activado y configurado, sin tener en cuenta tus preferencias por evento pero respetando el consentimiento, las bajas y el modo prueba. Define primero tus destinos y tu consentimiento en el popup de perfil de UsersPN."
+
