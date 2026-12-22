@@ -17,6 +17,9 @@ class MAILPN_Templates {
 	 * @since    1.0.0
 	 */
 	public function load_plugin_templates() {
+		if (is_admin() && (!class_exists('MAILPN_Common') || !MAILPN_Common::mailpn_is_own_admin_screen(isset($GLOBALS['hook_suffix']) && is_string($GLOBALS['hook_suffix']) ? $GLOBALS['hook_suffix'] : ''))) {
+			return;
+		}
 		require_once MAILPN_DIR . 'templates/mailpn-footer.php';
 	}
 }

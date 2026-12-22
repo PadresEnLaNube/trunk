@@ -72,8 +72,17 @@ class MAILPN_Features {
     // WooCommerce hooks must wait until every plugin is loaded.
     add_action('plugins_loaded', [__CLASS__, 'register_woocommerce']);
 
-    // Admin: settings + revenue report page, per-campaign meta box.
-    add_action('admin_menu', [__CLASS__, 'register_page'], 21);
+    // Admin: since 1.0.166 the campaign features live in the
+    // MailPN settings page as one more section (no standalone
+    // page); the retired page URL redirects there. Per-campaign
+    // meta box below. The redirect hangs on two hooks: on
+    // WP >= 7.2 the menu is built (and unknown pages die with
+    // a 404) before admin_init fires, so the shim also runs on
+    // wp_admin_page_not_found; admin_init stays as the fallback
+    // for older WordPress versions.
+    add_action('admin_init', [__CLASS__, 'redirect_legacy_page']);
+    add_action('wp_admin_page_not_found', [__CLASS__, 'redirect_legacy_page']);
+    add_action('mailpn_form_save', [__CLASS__, 'handle_options_form_save'], 20, 5);
     add_action('admin_post_mailpn_features_save_settings', [__CLASS__, 'save_settings']);
     add_action('admin_post_mailpn_ab_action', [__CLASS__, 'handle_ab_action']);
     add_action('add_meta_boxes', [__CLASS__, 'add_meta_box']);
@@ -780,169 +789,72 @@ class MAILPN_Features {
   }
 
   /* ──────────────────────────────────
-     Admin: settings + revenue report
+     Admin: settings section (since 1.0.166 the campaign features
+     live in the MailPN settings page as one more section; the
+     standalone "Campaign features" page no longer exists)
      ────────────────────────────────── */
 
-  public static function register_page() {
-    add_submenu_page(
-      'mailpn_options',
-      esc_html__('Campaign features', 'mailpn'),
-      esc_html__('Campaign features', 'mailpn'),
-      'manage_options',
-      'mailpn_campaign_features',
-      [__CLASS__, 'render_page']
-    );
+  /**
+   * URL of the Campaign features section of the MailPN settings
+   * page. The section wrapper carries this id in the settings
+   * page markup, so the fragment lands the admin on the section.
+   */
+  public static function settings_url() {
+    return admin_url('admin.php?page=mailpn_options') . '#mailpn_section_features_start';
   }
 
-  public static function render_page() {
-    if (!current_user_can('manage_options')) {
-      wp_die(esc_html__('You do not have permission to access this page.', 'mailpn'));
+  /**
+   * Redirect shim for the retired standalone page: bookmarks and
+   * old links to admin.php?page=mailpn_campaign_features land on
+   * the Campaign features section of the settings page instead
+   * of an error screen. Runs on wp_admin_page_not_found (since
+   * WP 7.2 the menu resolution dies with a 404 for unknown
+   * pages before admin_init can run) and on admin_init as a
+   * fallback for older WordPress versions. The page check makes
+   * it a no-op for any other unknown admin page.
+   */
+  public static function redirect_legacy_page() {
+    global $pagenow;
+    if ($pagenow !== 'admin.php'
+      || !isset($_GET['page']) || !is_string($_GET['page']) // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only routing check.
+      || sanitize_key(wp_unslash($_GET['page'])) !== 'mailpn_campaign_features') { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only routing check.
+      return;
     }
-    $woo_active = class_exists('WooCommerce');
-    ?>
-    <div class="wrap">
-      <h1><?php esc_html_e('Campaign features', 'mailpn'); ?></h1>
-      <p><?php esc_html_e('Automatic UTM parameters on campaign links, WooCommerce revenue attribution per campaign, and A/B subject testing (configured per campaign in the campaign editor).', 'mailpn'); ?></p>
+    wp_safe_redirect(self::settings_url());
+    exit;
+  }
 
-      <?php if (isset($_GET['updated'])) : // phpcs:ignore WordPress.Security.NonceVerification.Recommended ?>
-        <div class="notice notice-success is-dismissible"><p><?php esc_html_e('Campaign feature settings saved.', 'mailpn'); ?></p></div>
-      <?php endif; ?>
-
-      <form method="post" action="<?php echo esc_url(admin_url('admin-post.php')); ?>">
-        <input type="hidden" name="action" value="mailpn_features_save_settings" />
-        <?php wp_nonce_field('mailpn_features_settings'); ?>
-        <h2><?php esc_html_e('UTM parameters', 'mailpn'); ?></h2>
-        <table class="form-table" role="presentation">
-          <tr>
-            <th scope="row"><?php esc_html_e('Automatic UTM', 'mailpn'); ?></th>
-            <td>
-              <label>
-                <input type="checkbox" name="mailpn_utm_enabled" value="on" <?php checked(self::utm_enabled()); ?> />
-                <?php esc_html_e('Add utm_source, utm_medium and utm_campaign to campaign links when sending', 'mailpn'); ?>
-              </label>
-              <p class="description"><?php esc_html_e('Links that already carry a utm_* parameter keep their own value for that parameter. Unsubscribe, view-in-browser and tracking links are never decorated; with click tracking on, the UTM parameters travel inside the signed destination URL.', 'mailpn'); ?></p>
-            </td>
-          </tr>
-          <tr>
-            <th scope="row"><label for="mailpn_utm_source"><?php esc_html_e('utm_source', 'mailpn'); ?></label></th>
-            <td><input type="text" class="regular-text" id="mailpn_utm_source" name="mailpn_utm_source" value="<?php echo esc_attr(get_option('mailpn_utm_source', 'mailpn')); ?>" /></td>
-          </tr>
-          <tr>
-            <th scope="row"><label for="mailpn_utm_medium"><?php esc_html_e('utm_medium', 'mailpn'); ?></label></th>
-            <td><input type="text" class="regular-text" id="mailpn_utm_medium" name="mailpn_utm_medium" value="<?php echo esc_attr(get_option('mailpn_utm_medium', 'email')); ?>" /></td>
-          </tr>
-          <tr>
-            <th scope="row"><label for="mailpn_utm_scope"><?php esc_html_e('Apply to', 'mailpn'); ?></label></th>
-            <td>
-              <select id="mailpn_utm_scope" name="mailpn_utm_scope">
-                <option value="site" <?php selected(get_option('mailpn_utm_scope', 'site'), 'site'); ?>><?php esc_html_e('Links to this site only', 'mailpn'); ?></option>
-                <option value="all" <?php selected(get_option('mailpn_utm_scope', 'site'), 'all'); ?>><?php esc_html_e('All http(s) links', 'mailpn'); ?></option>
-              </select>
-              <p class="description"><?php esc_html_e('utm_campaign is the campaign title slug, overridable per campaign in the campaign editor.', 'mailpn'); ?></p>
-            </td>
-          </tr>
-        </table>
-
-        <h2><?php esc_html_e('WooCommerce revenue attribution', 'mailpn'); ?></h2>
-        <?php if (!$woo_active) : ?>
-          <p class="description"><?php esc_html_e('WooCommerce is not active: attribution stays inactive and no order data is recorded. The settings below apply as soon as WooCommerce is activated.', 'mailpn'); ?></p>
-        <?php endif; ?>
-        <table class="form-table" role="presentation">
-          <tr>
-            <th scope="row"><?php esc_html_e('Attribution', 'mailpn'); ?></th>
-            <td>
-              <label>
-                <input type="checkbox" name="mailpn_attr_enabled" value="on" <?php checked(self::attribution_enabled()); ?> />
-                <?php esc_html_e('Attribute WooCommerce orders to the campaign that brought the buyer', 'mailpn'); ?>
-              </label>
-              <p class="description"><?php esc_html_e('A campaign click stores a signed first-party cookie (mailpn_attr, campaign id only, no personal data; last click wins). Checkout copies the campaign to the order. Disclose this cookie in your cookie policy.', 'mailpn'); ?></p>
-            </td>
-          </tr>
-          <tr>
-            <th scope="row"><label for="mailpn_attr_days"><?php esc_html_e('Attribution window (days)', 'mailpn'); ?></label></th>
-            <td><input type="number" min="1" max="365" id="mailpn_attr_days" name="mailpn_attr_days" value="<?php echo esc_attr(self::attribution_days()); ?>" /></td>
-          </tr>
-          <tr>
-            <th scope="row"><label for="mailpn_attr_consent_mode"><?php esc_html_e('Consent', 'mailpn'); ?></label></th>
-            <td>
-              <select id="mailpn_attr_consent_mode" name="mailpn_attr_consent_mode">
-                <option value="auto" <?php selected(get_option('mailpn_attr_consent_mode', 'auto'), 'auto'); ?>><?php esc_html_e('Auto: require PN Cookies Manager analytics/advertising consent when available', 'mailpn'); ?></option>
-                <option value="always" <?php selected(get_option('mailpn_attr_consent_mode', 'auto'), 'always'); ?>><?php esc_html_e('Always require PN Cookies Manager consent', 'mailpn'); ?></option>
-                <option value="never" <?php selected(get_option('mailpn_attr_consent_mode', 'auto'), 'never'); ?>><?php esc_html_e('Never require consent (first-party cookie)', 'mailpn'); ?></option>
-              </select>
-              <p class="description"><?php esc_html_e('With PN Cookies Manager active and consent not yet given, the cookie is set as soon as the visitor accepts analytics or advertising on the landing page. Developers can override with the mailpn_attribution_consent filter.', 'mailpn'); ?></p>
-            </td>
-          </tr>
-        </table>
-        <?php submit_button(__('Save campaign feature settings', 'mailpn')); ?>
-      </form>
-
-      <h2><?php esc_html_e('Revenue by campaign', 'mailpn'); ?></h2>
-      <?php if (!$woo_active) : ?>
-        <p><?php esc_html_e('Activate WooCommerce to see orders and revenue attributed to campaigns.', 'mailpn'); ?></p>
-      <?php else : ?>
-        <?php $report = self::revenue_report(); ?>
-        <?php if (empty($report)) : ?>
-          <p><?php esc_html_e('No attributed orders yet. Orders placed within the attribution window after a campaign click will appear here.', 'mailpn'); ?> <a href="<?php echo esc_url(admin_url('edit.php?post_type=mailpn_mail')); ?>"><?php esc_html_e('View campaigns', 'mailpn'); ?></a></p>
-        <?php else : ?>
-          <table class="widefat striped">
-            <thead><tr>
-              <th><?php esc_html_e('Campaign', 'mailpn'); ?></th>
-              <th><?php esc_html_e('Orders', 'mailpn'); ?></th>
-              <th><?php esc_html_e('Revenue', 'mailpn'); ?></th>
-            </tr></thead>
-            <tbody>
-            <?php foreach ($report as $row) : ?>
-              <tr>
-                <td><?php echo esc_html($row['title'] . ' (#' . $row['campaign_id'] . ')'); ?></td>
-                <td><?php echo esc_html(number_format_i18n($row['orders'])); ?></td>
-                <td><?php echo esc_html(function_exists('wc_price') ? wp_strip_all_tags(wc_price($row['revenue'], ['currency' => $row['currency']])) : number_format_i18n($row['revenue'], 2) . ' ' . $row['currency']); ?></td>
-              </tr>
-            <?php endforeach; ?>
-            </tbody>
-          </table>
-          <p class="description"><?php esc_html_e('Processing and completed orders, most recent 1000 attributed orders. Revenue is the order total at purchase time.', 'mailpn'); ?></p>
-        <?php endif; ?>
-      <?php endif; ?>
-
-      <h2><?php esc_html_e('A/B subject tests', 'mailpn'); ?></h2>
-      <?php
-      $tests = get_posts([
-        'numberposts' => 50,
-        'post_type' => 'mailpn_mail',
-        'post_status' => 'any',
-        'meta_key' => 'mailpn_ab_state', // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_key
-        'meta_compare' => 'EXISTS',
-        'orderby' => 'modified',
-        'order' => 'DESC',
-      ]);
-      if (empty($tests)) :
-        ?>
-        <p><?php esc_html_e('No A/B tests yet. Enable one in a one-time campaign editor: subject B, sample percentage, winning metric and wait window. The sample is sent first and the rest automatically receives the winning subject.', 'mailpn'); ?></p>
-      <?php else : ?>
-        <table class="widefat striped">
-          <thead><tr>
-            <th><?php esc_html_e('Campaign', 'mailpn'); ?></th>
-            <th><?php esc_html_e('State', 'mailpn'); ?></th>
-            <th><?php esc_html_e('Subject A', 'mailpn'); ?></th>
-            <th><?php esc_html_e('Subject B', 'mailpn'); ?></th>
-            <th><?php esc_html_e('Winner', 'mailpn'); ?></th>
-          </tr></thead>
-          <tbody>
-          <?php foreach ($tests as $test) : ?>
-            <tr>
-              <td><a href="<?php echo esc_url((string) get_edit_post_link($test->ID)); ?>"><?php echo esc_html(get_the_title($test->ID)); ?></a></td>
-              <td><?php echo esc_html(get_post_meta($test->ID, 'mailpn_ab_state', true)); ?></td>
-              <td><?php echo esc_html(get_the_title($test->ID)); ?></td>
-              <td><?php echo esc_html(get_post_meta($test->ID, 'mailpn_ab_subject_b', true)); ?></td>
-              <td><?php echo esc_html(get_post_meta($test->ID, 'mailpn_ab_winner', true)); ?></td>
-            </tr>
-          <?php endforeach; ?>
-          </tbody>
-        </table>
-      <?php endif; ?>
-    </div>
-    <?php
+  /**
+   * Store the campaign feature settings from a values map with
+   * the field names of the retired standalone page form.
+   *
+   * Single write path since 1.0.166, shared by the legacy
+   * admin-post handler (values from $_POST) and by the "Campaign
+   * features" section of the MailPN settings page
+   * (mailpn_form_save action, values from the options form), so
+   * both write exactly the same options with the same
+   * normalisation the standalone page applied: UTM source and
+   * medium slugified with their fallbacks, scope and consent
+   * mode allowlisted, the attribution window clamped to 1-365
+   * days and the two switches stored as 'on'/'off' strings.
+   *
+   * @param array $values Field name => unslashed string value.
+   */
+  public static function store_settings_from_values(array $values) {
+    update_option('mailpn_utm_enabled', !empty($values['mailpn_utm_enabled']) ? 'on' : 'off');
+    update_option('mailpn_attr_enabled', !empty($values['mailpn_attr_enabled']) ? 'on' : 'off');
+    $source = isset($values['mailpn_utm_source']) && is_string($values['mailpn_utm_source'])
+      ? sanitize_text_field($values['mailpn_utm_source']) : 'mailpn';
+    $medium = isset($values['mailpn_utm_medium']) && is_string($values['mailpn_utm_medium'])
+      ? sanitize_text_field($values['mailpn_utm_medium']) : 'email';
+    update_option('mailpn_utm_source', self::utm_value($source, 'mailpn'));
+    update_option('mailpn_utm_medium', self::utm_value($medium, 'email'));
+    $scope = isset($values['mailpn_utm_scope']) && is_string($values['mailpn_utm_scope']) ? sanitize_key($values['mailpn_utm_scope']) : 'site';
+    update_option('mailpn_utm_scope', $scope === 'all' ? 'all' : 'site');
+    $days = isset($values['mailpn_attr_days']) ? intval($values['mailpn_attr_days']) : 30;
+    update_option('mailpn_attr_days', max(1, min(365, $days > 0 ? $days : 30)));
+    $mode = isset($values['mailpn_attr_consent_mode']) && is_string($values['mailpn_attr_consent_mode']) ? sanitize_key($values['mailpn_attr_consent_mode']) : 'auto';
+    update_option('mailpn_attr_consent_mode', in_array($mode, ['auto', 'always', 'never'], true) ? $mode : 'auto');
   }
 
   public static function save_settings() {
@@ -951,23 +863,221 @@ class MAILPN_Features {
     }
     check_admin_referer('mailpn_features_settings');
 
-    update_option('mailpn_utm_enabled', isset($_POST['mailpn_utm_enabled']) ? 'on' : 'off');
-    update_option('mailpn_attr_enabled', isset($_POST['mailpn_attr_enabled']) ? 'on' : 'off');
-    $source = isset($_POST['mailpn_utm_source']) && is_string($_POST['mailpn_utm_source'])
-      ? sanitize_text_field(wp_unslash($_POST['mailpn_utm_source'])) : 'mailpn';
-    $medium = isset($_POST['mailpn_utm_medium']) && is_string($_POST['mailpn_utm_medium'])
-      ? sanitize_text_field(wp_unslash($_POST['mailpn_utm_medium'])) : 'email';
-    update_option('mailpn_utm_source', self::utm_value($source, 'mailpn'));
-    update_option('mailpn_utm_medium', self::utm_value($medium, 'email'));
-    $scope = isset($_POST['mailpn_utm_scope']) && is_string($_POST['mailpn_utm_scope']) ? sanitize_key(wp_unslash($_POST['mailpn_utm_scope'])) : 'site';
-    update_option('mailpn_utm_scope', $scope === 'all' ? 'all' : 'site');
-    $days = isset($_POST['mailpn_attr_days']) ? intval(wp_unslash($_POST['mailpn_attr_days'])) : 30;
-    update_option('mailpn_attr_days', max(1, min(365, $days > 0 ? $days : 30)));
-    $mode = isset($_POST['mailpn_attr_consent_mode']) && is_string($_POST['mailpn_attr_consent_mode']) ? sanitize_key(wp_unslash($_POST['mailpn_attr_consent_mode'])) : 'auto';
-    update_option('mailpn_attr_consent_mode', in_array($mode, ['auto', 'always', 'never'], true) ? $mode : 'auto');
+    $values = [];
+    foreach ($_POST as $field => $value) { // phpcs:ignore WordPress.Security.NonceVerification.Missing -- Verified by check_admin_referer() above.
+      if (is_string($value)) {
+        $values[$field] = wp_unslash($value); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Each value is sanitized inside store_settings_from_values().
+      }
+    }
+    self::store_settings_from_values($values);
 
-    wp_safe_redirect(admin_url('admin.php?page=mailpn_campaign_features&updated=1'));
+    wp_safe_redirect(self::settings_url());
     exit;
+  }
+
+  /**
+   * Store the "Campaign features" section of the MailPN settings
+   * page (1.0.166).
+   *
+   * The settings page saves through the generic options form
+   * (mailpn_form_save with form type "option"), whose own loop
+   * only writes allowlisted mailpn_* option keys: the campaign
+   * feature field names are not settings keys, so they never
+   * become parallel options. This handler, fired by the same
+   * action after that loop, feeds them to
+   * store_settings_from_values() when the section marker is
+   * present, so the section writes the same options with the
+   * exact same rules as the retired standalone page.
+   */
+  public static function handle_options_form_save($element_id, $key_value, $form_type, $form_subtype = '', $post_type = '') {
+    if ($form_type !== 'option' || !is_array($key_value)) {
+      return;
+    }
+    if (!current_user_can('manage_options')) {
+      return;
+    }
+    if (!array_key_exists('mailpn_features_section_present', $key_value)) {
+      return;
+    }
+    self::store_settings_from_values($key_value);
+  }
+
+  /**
+   * Fields and listings of the "Campaign features" section of
+   * the MailPN settings page (1.0.166), rendered through the
+   * Forms class as a custom field type.
+   *
+   * Same fields, names and storage as the retired standalone
+   * page: the UTM and attribution settings (written by
+   * store_settings_from_values() on save), plus its two
+   * read-only listings — revenue by campaign and the A/B
+   * subject tests — which stay visible here so nothing the old
+   * page showed is lost.
+   */
+  public static function render_settings_section_fields() {
+    $woo_active = class_exists('WooCommerce');
+    ?>
+    <input type="hidden" name="mailpn_features_section_present" value="1" />
+    <h3><?php esc_html_e('UTM parameters', 'mailpn'); ?></h3>
+    <?php
+    $mailpn_utm_fields = [
+      [
+        'id' => 'mailpn_utm_enabled',
+        'class' => 'mailpn-input mailpn-width-100-percent',
+        'input' => 'input',
+        'type' => 'checkbox',
+        'label' => __('Automatic UTM', 'mailpn'),
+        'value' => 'on',
+        'description' => __('Add utm_source, utm_medium and utm_campaign to campaign links when sending', 'mailpn') . '. ' . __('Links that already carry a utm_* parameter keep their own value for that parameter. Unsubscribe, view-in-browser and tracking links are never decorated; with click tracking on, the UTM parameters travel inside the signed destination URL.', 'mailpn'),
+      ],
+      [
+        'id' => 'mailpn_utm_source',
+        'class' => 'mailpn-input mailpn-width-100-percent',
+        'input' => 'input',
+        'type' => 'text',
+        'label' => __('utm_source', 'mailpn'),
+        'value' => 'mailpn',
+      ],
+      [
+        'id' => 'mailpn_utm_medium',
+        'class' => 'mailpn-input mailpn-width-100-percent',
+        'input' => 'input',
+        'type' => 'text',
+        'label' => __('utm_medium', 'mailpn'),
+        'value' => 'email',
+      ],
+      [
+        'id' => 'mailpn_utm_scope',
+        'class' => 'mailpn-select mailpn-width-100-percent',
+        'input' => 'select',
+        'options' => [
+          'site' => __('Links to this site only', 'mailpn'),
+          'all' => __('All http(s) links', 'mailpn'),
+        ],
+        'value' => 'site',
+        'label' => __('Apply to', 'mailpn'),
+        'description' => __('utm_campaign is the campaign title slug, overridable per campaign in the campaign editor.', 'mailpn'),
+      ],
+    ];
+    foreach ($mailpn_utm_fields as $mailpn_utm_field) {
+      MAILPN_Forms::mailpn_input_wrapper_builder($mailpn_utm_field, 'option', 0, 0, 'half');
+    }
+    ?>
+    <h3><?php esc_html_e('WooCommerce revenue attribution', 'mailpn'); ?></h3>
+    <?php if (!$woo_active) : ?>
+      <p class="description"><?php esc_html_e('WooCommerce is not active: attribution stays inactive and no order data is recorded. The settings below apply as soon as WooCommerce is activated.', 'mailpn'); ?></p>
+    <?php endif; ?>
+    <?php
+    $mailpn_attr_fields = [
+      [
+        'id' => 'mailpn_attr_enabled',
+        'class' => 'mailpn-input mailpn-width-100-percent',
+        'input' => 'input',
+        'type' => 'checkbox',
+        'label' => __('Attribution', 'mailpn'),
+        'value' => 'on',
+        'description' => __('Attribute WooCommerce orders to the campaign that brought the buyer', 'mailpn') . '. ' . __('A campaign click stores a signed first-party cookie (mailpn_attr, campaign id only, no personal data; last click wins). Checkout copies the campaign to the order. Disclose this cookie in your cookie policy.', 'mailpn'),
+      ],
+      [
+        'id' => 'mailpn_attr_days',
+        'class' => 'mailpn-input mailpn-width-100-percent',
+        'input' => 'input',
+        'type' => 'number',
+        'min' => '1',
+        'max' => '365',
+        'label' => __('Attribution window (days)', 'mailpn'),
+        'value' => self::attribution_days(),
+      ],
+      [
+        'id' => 'mailpn_attr_consent_mode',
+        'class' => 'mailpn-select mailpn-width-100-percent',
+        'input' => 'select',
+        'options' => [
+          'auto' => __('Auto: require PN Cookies Manager analytics/advertising consent when available', 'mailpn'),
+          'always' => __('Always require PN Cookies Manager consent', 'mailpn'),
+          'never' => __('Never require consent (first-party cookie)', 'mailpn'),
+        ],
+        'value' => 'auto',
+        'label' => __('Consent', 'mailpn'),
+        'description' => __('With PN Cookies Manager active and consent not yet given, the cookie is set as soon as the visitor accepts analytics or advertising on the landing page. Developers can override with the mailpn_attribution_consent filter.', 'mailpn'),
+      ],
+    ];
+    foreach ($mailpn_attr_fields as $mailpn_attr_field) {
+      MAILPN_Forms::mailpn_input_wrapper_builder($mailpn_attr_field, 'option', 0, 0, 'half');
+    }
+    self::render_revenue_listing($woo_active);
+    self::render_ab_tests_listing();
+  }
+
+  private static function render_revenue_listing($woo_active) {
+    ?>
+  <h3><?php esc_html_e('Revenue by campaign', 'mailpn'); ?></h3>
+  <?php if (!$woo_active) : ?>
+    <p><?php esc_html_e('Activate WooCommerce to see orders and revenue attributed to campaigns.', 'mailpn'); ?></p>
+  <?php else : ?>
+    <?php $report = self::revenue_report(); ?>
+    <?php if (empty($report)) : ?>
+      <p><?php esc_html_e('No attributed orders yet. Orders placed within the attribution window after a campaign click will appear here.', 'mailpn'); ?> <a href="<?php echo esc_url(admin_url('edit.php?post_type=mailpn_mail')); ?>"><?php esc_html_e('View campaigns', 'mailpn'); ?></a></p>
+    <?php else : ?>
+      <table class="widefat striped">
+        <thead><tr>
+          <th><?php esc_html_e('Campaign', 'mailpn'); ?></th>
+          <th><?php esc_html_e('Orders', 'mailpn'); ?></th>
+          <th><?php esc_html_e('Revenue', 'mailpn'); ?></th>
+        </tr></thead>
+        <tbody>
+        <?php foreach ($report as $row) : ?>
+          <tr>
+            <td><?php echo esc_html($row['title'] . ' (#' . $row['campaign_id'] . ')'); ?></td>
+            <td><?php echo esc_html(number_format_i18n($row['orders'])); ?></td>
+            <td><?php echo esc_html(function_exists('wc_price') ? wp_strip_all_tags(wc_price($row['revenue'], ['currency' => $row['currency']])) : number_format_i18n($row['revenue'], 2) . ' ' . $row['currency']); ?></td>
+          </tr>
+        <?php endforeach; ?>
+        </tbody>
+      </table>
+      <p class="description"><?php esc_html_e('Processing and completed orders, most recent 1000 attributed orders. Revenue is the order total at purchase time.', 'mailpn'); ?></p>
+    <?php endif; ?>
+  <?php endif; ?>
+    <?php
+  }
+
+  private static function render_ab_tests_listing() {
+  $tests = get_posts([
+    'numberposts' => 50,
+    'post_type' => 'mailpn_mail',
+    'post_status' => 'any',
+    'meta_key' => 'mailpn_ab_state', // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_key
+    'meta_compare' => 'EXISTS',
+    'orderby' => 'modified',
+    'order' => 'DESC',
+  ]);
+    ?>
+    <h3><?php esc_html_e('A/B subject tests', 'mailpn'); ?></h3>
+    <?php if (empty($tests)) : ?>
+    <p><?php esc_html_e('No A/B tests yet. Enable one in a one-time campaign editor: subject B, sample percentage, winning metric and wait window. The sample is sent first and the rest automatically receives the winning subject.', 'mailpn'); ?></p>
+  <?php else : ?>
+    <table class="widefat striped">
+      <thead><tr>
+        <th><?php esc_html_e('Campaign', 'mailpn'); ?></th>
+        <th><?php esc_html_e('State', 'mailpn'); ?></th>
+        <th><?php esc_html_e('Subject A', 'mailpn'); ?></th>
+        <th><?php esc_html_e('Subject B', 'mailpn'); ?></th>
+        <th><?php esc_html_e('Winner', 'mailpn'); ?></th>
+      </tr></thead>
+      <tbody>
+      <?php foreach ($tests as $test) : ?>
+        <tr>
+          <td><a href="<?php echo esc_url((string) get_edit_post_link($test->ID)); ?>"><?php echo esc_html(get_the_title($test->ID)); ?></a></td>
+          <td><?php echo esc_html(get_post_meta($test->ID, 'mailpn_ab_state', true)); ?></td>
+          <td><?php echo esc_html(get_the_title($test->ID)); ?></td>
+          <td><?php echo esc_html(get_post_meta($test->ID, 'mailpn_ab_subject_b', true)); ?></td>
+          <td><?php echo esc_html(get_post_meta($test->ID, 'mailpn_ab_winner', true)); ?></td>
+        </tr>
+      <?php endforeach; ?>
+      </tbody>
+    </table>
+  <?php endif; ?>
+    <?php
   }
 
   /* ──────────────────────────────────
@@ -989,43 +1099,95 @@ class MAILPN_Features {
   public static function render_meta_box($post) {
     $mail_id = $post->ID;
     $state = (string) get_post_meta($mail_id, 'mailpn_ab_state', true);
-    $percent = intval(get_post_meta($mail_id, 'mailpn_ab_sample_percent', true));
-    $wait = intval(get_post_meta($mail_id, 'mailpn_ab_wait_hours', true));
     wp_nonce_field('mailpn_features_meta_box', 'mailpn_features_nonce');
+
+    // Rendered with the MailPN Forms class, like every other field
+    // of the plugin (1.0.165); until 1.0.164 this box printed its
+    // own HTML. Field names, ids, metas and the save handler
+    // (save_meta_box(), which reads the same $_POST names) are
+    // unchanged. The defaults the hand-written inputs applied (20%
+    // sample, opens metric, 4 hours wait) live in the Forms 'value'
+    // fallbacks, which the builder only uses while the stored meta
+    // is empty.
+    $mailpn_utm_fields = [
+      [
+        'id' => 'mailpn_utm_campaign',
+        'class' => 'mailpn-input mailpn-width-100-percent',
+        'input' => 'input',
+        'type' => 'text',
+        'parent' => 'this',
+        'label' => __('utm_campaign (optional)', 'mailpn'),
+        'placeholder' => self::campaign_slug($mail_id),
+        'description' => __('Leave empty to use the campaign title slug. Global UTM and attribution settings live in the Campaign features section of MailPN Settings.', 'mailpn'),
+      ],
+    ];
+    foreach ($mailpn_utm_fields as $mailpn_utm_field) {
+      MAILPN_Forms::mailpn_input_wrapper_builder($mailpn_utm_field, 'post', $mail_id);
+    }
     ?>
     <p>
-      <label for="mailpn_utm_campaign"><strong><?php esc_html_e('utm_campaign (optional)', 'mailpn'); ?></strong></label><br />
-      <input type="text" class="widefat" id="mailpn_utm_campaign" name="mailpn_utm_campaign"
-             value="<?php echo esc_attr(get_post_meta($mail_id, 'mailpn_utm_campaign', true)); ?>"
-             placeholder="<?php echo esc_attr(self::campaign_slug($mail_id)); ?>" />
-      <span class="description"><?php esc_html_e('Leave empty to use the campaign title slug. Global UTM and attribution settings live under MailPN > Campaign features.', 'mailpn'); ?></span>
+      <a href="<?php echo esc_url(self::settings_url()); ?>"><?php esc_html_e('Global UTM and attribution settings', 'mailpn'); ?></a>
     </p>
-    <hr />
-    <p>
-      <label>
-        <input type="checkbox" name="mailpn_ab_enabled" value="on" <?php checked(get_post_meta($mail_id, 'mailpn_ab_enabled', true), 'on'); ?> />
-        <strong><?php esc_html_e('A/B test the subject line', 'mailpn'); ?></strong>
-      </label>
-      <span class="description"><?php esc_html_e('One-time campaigns only. Subject A is the campaign subject (or its title when no subject is set). A sample of recipients receives A or B first; after the wait window the rest automatically receives the winner. Suppression, unsubscribe and sending limits apply as in a normal send.', 'mailpn'); ?></span>
-    </p>
-    <p>
-      <label for="mailpn_ab_subject_b"><strong><?php esc_html_e('Subject B', 'mailpn'); ?></strong></label><br />
-      <input type="text" class="widefat" id="mailpn_ab_subject_b" name="mailpn_ab_subject_b"
-             value="<?php echo esc_attr(get_post_meta($mail_id, 'mailpn_ab_subject_b', true)); ?>" />
-    </p>
-    <p>
-      <label for="mailpn_ab_sample_percent"><strong><?php esc_html_e('Test sample (%)', 'mailpn'); ?></strong></label>
-      <input type="number" min="5" max="50" id="mailpn_ab_sample_percent" name="mailpn_ab_sample_percent"
-             value="<?php echo esc_attr($percent > 0 ? $percent : 20); ?>" />
-      <label for="mailpn_ab_metric"><strong><?php esc_html_e('Winning metric', 'mailpn'); ?></strong></label>
-      <select id="mailpn_ab_metric" name="mailpn_ab_metric">
-        <option value="opens" <?php selected(get_post_meta($mail_id, 'mailpn_ab_metric', true), 'opens'); ?>><?php esc_html_e('Open rate', 'mailpn'); ?></option>
-        <option value="clicks" <?php selected(get_post_meta($mail_id, 'mailpn_ab_metric', true), 'clicks'); ?>><?php esc_html_e('Click rate', 'mailpn'); ?></option>
-      </select>
-      <label for="mailpn_ab_wait_hours"><strong><?php esc_html_e('Wait (hours)', 'mailpn'); ?></strong></label>
-      <input type="number" min="1" max="72" id="mailpn_ab_wait_hours" name="mailpn_ab_wait_hours"
-             value="<?php echo esc_attr($wait > 0 ? $wait : 4); ?>" />
-    </p>
+    <?php
+    $mailpn_ab_fields = [
+      [
+        'id' => 'mailpn_ab_enabled',
+        'class' => 'mailpn-input mailpn-width-100-percent',
+        'input' => 'input',
+        'type' => 'checkbox',
+        'parent' => 'this',
+        'label' => __('A/B test the subject line', 'mailpn'),
+        'description' => __('One-time campaigns only. Subject A is the campaign subject (or its title when no subject is set). A sample of recipients receives A or B first; after the wait window the rest automatically receives the winner. Suppression, unsubscribe and sending limits apply as in a normal send.', 'mailpn'),
+      ],
+      [
+        'id' => 'mailpn_ab_subject_b',
+        'class' => 'mailpn-input mailpn-width-100-percent',
+        'input' => 'input',
+        'type' => 'text',
+        'parent' => 'this',
+        'label' => __('Subject B', 'mailpn'),
+        'placeholder' => __('Subject B', 'mailpn'),
+        'description' => __('Alternative subject for the A/B test. A sample of the recipients (the test sample percentage below) is split evenly between subject A — the campaign subject in Campaign details, or the campaign title when you leave it empty — and this subject B. After the wait, the subject with the better rate for the winning metric (opens or clicks) is automatically sent to the remaining recipients.', 'mailpn'),
+      ],
+      [
+        'id' => 'mailpn_ab_sample_percent',
+        'class' => 'mailpn-input mailpn-width-100-percent',
+        'input' => 'input',
+        'type' => 'number',
+        'min' => '5',
+        'max' => '50',
+        'value' => '20',
+        'parent' => 'this',
+        'label' => __('Test sample (%)', 'mailpn'),
+        'placeholder' => __('Test sample (%)', 'mailpn'),
+      ],
+      [
+        'id' => 'mailpn_ab_metric',
+        'class' => 'mailpn-select mailpn-width-100-percent',
+        'input' => 'select',
+        'options' => ['opens' => __('Open rate', 'mailpn'), 'clicks' => __('Click rate', 'mailpn')],
+        'value' => 'opens',
+        'parent' => 'this',
+        'label' => __('Winning metric', 'mailpn'),
+        'placeholder' => __('Winning metric', 'mailpn'),
+      ],
+      [
+        'id' => 'mailpn_ab_wait_hours',
+        'class' => 'mailpn-input mailpn-width-100-percent',
+        'input' => 'input',
+        'type' => 'number',
+        'min' => '1',
+        'max' => '72',
+        'value' => '4',
+        'parent' => 'this',
+        'label' => __('Wait (hours)', 'mailpn'),
+        'placeholder' => __('Wait (hours)', 'mailpn'),
+      ],
+    ];
+    foreach ($mailpn_ab_fields as $mailpn_ab_field) {
+      MAILPN_Forms::mailpn_input_wrapper_builder($mailpn_ab_field, 'post', $mail_id);
+    }
+    ?>
     <?php if ($state !== '') : ?>
       <?php $stats = self::ab_stats($mail_id); ?>
       <p>
@@ -1108,7 +1270,7 @@ class MAILPN_Features {
       }
     }
     $redirect = $mail_id > 0 ? get_edit_post_link($mail_id, 'raw') : '';
-    wp_safe_redirect($redirect ? $redirect : admin_url('admin.php?page=mailpn_campaign_features'));
+    wp_safe_redirect($redirect ? $redirect : self::settings_url());
     exit;
   }
 }

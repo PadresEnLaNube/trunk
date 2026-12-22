@@ -20,8 +20,7 @@
     currentOffset: 0,
     currentType: '',
     isImporting: false,
-    enableNotifications: false,
-    lastNonceError: false
+    enableNotifications: false
   };
 
   function init() {
@@ -41,23 +40,15 @@
     $(document).on('click', '#mailpn-mp-import-btn-action', onActionClick);
     $(document).on('click', '#mailpn-mp-import-btn-prev', prevStep);
     $(document).on('click', '#mailpn-mp-import-btn-retry', retryImport);
-    $(document).on('click', '#mailpn-mp-import-btn-stop', stopImport);
-    $(document).on('click', '#mailpn-mp-import-btn-stop-inline', stopImport);
     $(document).on('click', '#mailpn-mp-import-btn-cancel', cancelWizard);
-    $(document).on('click', '#mailpn-mp-import-btn-resume', resumeImport);
-    $(document).on('click', '#mailpn-mp-import-btn-finish', function(e) { e.preventDefault(); importComplete(); });
     $(document).on('change', '#mailpn-mp-import-contacts, #mailpn-mp-import-campaigns', updateActionButtonState);
-  }
-
-  function isNonceError(response) {
-    return response && response.error_key && response.error_key.indexOf('nonce') !== -1;
   }
 
   // ── Connection ──
 
   function autoTestConnection() {
     var $status = $('#mailpn-mp-connection-card-status');
-    $status.html('<div class="mailpn-waiting"><div class="mailpn-loader-circle-waiting"><div></div><div></div><div></div><div></div></div></div>');
+    $status.html('<span class=\"mailpn-import-loading\">' + '<span class="mailpn-loader-circle-waiting" style="display:inline-block;vertical-align:middle;width:16px;height:16px;margin-right:4px"><span></span><span></span><span></span><span></span></span>' + mailpn_esc_html(mailpnImportMP.i18n.testing) + '</span>');
 
     ajaxPost('mailpn_mp_test_connection', {}, function(response) {
       if (response.error_key === '' && response.success) {
@@ -77,7 +68,7 @@
     var $status = $('#mailpn-mp-connection-card-status');
 
     $btn.prop('disabled', true);
-    $status.html('<div class="mailpn-waiting"><div class="mailpn-loader-circle-waiting"><div></div><div></div><div></div><div></div></div></div>');
+    $status.html('<span class=\"mailpn-import-loading\">' + '<span class="mailpn-loader-circle-waiting" style="display:inline-block;vertical-align:middle;width:16px;height:16px;margin-right:4px"><span></span><span></span><span></span><span></span></span>' + mailpn_esc_html(mailpnImportMP.i18n.testing) + '</span>');
 
     ajaxPost('mailpn_mp_test_connection', {}, function(response) {
       $btn.prop('disabled', false);
@@ -97,7 +88,7 @@
 
   function fetchHistory() {
     var $container = $('#mailpn-mp-import-history-content');
-    $container.html('<div class="mailpn-waiting"><div class="mailpn-loader-circle-waiting"><div></div><div></div><div></div><div></div></div></div>');
+    $container.html('<span class=\"mailpn-import-loading\">' + '<span class="mailpn-loader-circle-waiting" style="display:inline-block;vertical-align:middle;width:16px;height:16px;margin-right:4px"><span></span><span></span><span></span><span></span></span>' + mailpn_esc_html(mailpnImportMP.i18n.loadingHistory) + '</span>');
 
     ajaxPost('mailpn_mp_fetch_history', {}, function(response) {
       if (response.error_key !== '') {
@@ -162,18 +153,12 @@
     var $action  = $('#mailpn-mp-import-btn-action');
     var $prev    = $('#mailpn-mp-import-btn-prev');
     var $retry   = $('#mailpn-mp-import-btn-retry');
-    var $stop    = $('#mailpn-mp-import-btn-stop');
-    var $stopInline = $('#mailpn-mp-import-btn-stop-inline');
     var $cancel  = $('#mailpn-mp-import-btn-cancel');
-    var $paused  = $('#mailpn-mp-import-paused-controls');
 
     $action.addClass(hiddenClass);
     $prev.addClass(hiddenClass);
     $retry.addClass(hiddenClass);
-    $stop.addClass(hiddenClass);
-    $stopInline.addClass(hiddenClass);
     $cancel.addClass(hiddenClass);
-    if ($paused.length) $paused.addClass(hiddenClass);
 
     switch (currentStep) {
       case 1:
@@ -194,9 +179,6 @@
         break;
 
       case 3:
-        $('#mailpn-mp-import-btn-stop').removeClass(hiddenClass);
-        $stopInline.removeClass(hiddenClass);
-        if ($paused.length) $paused.addClass(hiddenClass);
         break;
 
       case 4:
@@ -240,7 +222,7 @@
 
   function fetchSummary() {
     var $container = $('#mailpn-mp-import-summary-content');
-    $container.html('<div class="mailpn-waiting"><div class="mailpn-loader-circle-waiting"><div></div><div></div><div></div><div></div></div></div>');
+    $container.html('<span class=\"mailpn-import-loading\">' + '<span class="mailpn-loader-circle-waiting" style="display:inline-block;vertical-align:middle;width:16px;height:16px;margin-right:4px"><span></span><span></span><span></span><span></span></span>' + mailpn_esc_html(mailpnImportMP.i18n.loadingData) + '</span>');
 
     ajaxPost('mailpn_mp_fetch_summary', {}, function(response) {
       if (response.error_key !== '') {
@@ -273,7 +255,7 @@
 
   function fetchListsAndTags() {
     var $container = $('#mailpn-mp-import-mapping-content');
-    $container.html('<div class="mailpn-waiting"><div class="mailpn-loader-circle-waiting"><div></div><div></div><div></div><div></div></div></div>');
+    $container.html('<span class=\"mailpn-import-loading\">' + '<span class="mailpn-loader-circle-waiting" style="display:inline-block;vertical-align:middle;width:16px;height:16px;margin-right:4px"><span></span><span></span><span></span><span></span></span>' + mailpn_esc_html(mailpnImportMP.i18n.loadingMapping) + '</span>');
 
     ajaxPost('mailpn_mp_fetch_lists_tags', {}, function(response) {
       if (response.error_key !== '') {
@@ -356,7 +338,6 @@
     importState.campaignsErrors = 0;
     importState.currentOffset = 0;
     importState.isImporting = true;
-    importState.lastNonceError = false;
 
     showStep(3);
     updateProgressUI();
@@ -387,8 +368,7 @@
       enable_notifications: importState.enableNotifications ? '1' : '0'
     }, function(response) {
       if (response.error_key !== '') {
-        importState.lastNonceError = isNonceError(response);
-        showRetryButton(response.error_content, importState.lastNonceError);
+        showRetryButton(response.error_content);
         return;
       }
 
@@ -416,7 +396,7 @@
         importComplete();
       }
     }, function() {
-      showRetryButton(mailpnImportMP.i18n.networkError, false);
+      showRetryButton(mailpnImportMP.i18n.networkError);
     });
   }
 
@@ -455,85 +435,23 @@
     $('#mailpn-mp-import-current-type').text(typeLabel);
   }
 
-  function showRetryButton(message, isNonce) {
-    if (isNonce) {
-      $('#mailpn-mp-import-current-type').html(
-        '<span class="mailpn-import-error">' + mailpn_esc_html(message) + '</span>' +
-        '<br><button type="button" class="mailpn-import-btn mailpn-import-btn-primary" onclick="location.reload();">' +
-        '<span class="material-icons-outlined">refresh</span> ' + mailpn_esc_html(mailpnImportMP.i18n.reloadPage || 'Reload page') +
-        '</button>'
-      );
-    } else {
-      $('#mailpn-mp-import-current-type').html('<span class="mailpn-import-error">' + mailpn_esc_html(message) + '</span>');
-    }
-    $('#mailpn-mp-import-btn-stop').addClass(hiddenClass);
-    $('#mailpn-mp-import-btn-stop-inline').addClass(hiddenClass);
+  function showRetryButton(message) {
+    $('#mailpn-mp-import-current-type').html('<span class="mailpn-import-error">' + mailpn_esc_html(message) + '</span>');
     $('#mailpn-mp-import-btn-retry').removeClass(hiddenClass);
     $('#mailpn-mp-import-step-3 .mailpn-waiting').hide();
   }
 
-  function stopImport(e) {
-    e.preventDefault();
-    importState.isImporting = false;
-    $('#mailpn-mp-import-btn-stop').addClass(hiddenClass);
-    $('#mailpn-mp-import-btn-stop-inline').addClass(hiddenClass);
-    $('#mailpn-mp-import-step-3 .mailpn-waiting').hide();
-
-    var $paused = $('#mailpn-mp-import-paused-controls');
-    if ($paused.length) {
-      $paused.removeClass(hiddenClass);
-    }
-
-    var typeLabel = importState.currentType === 'contacts' ? mailpnImportMP.i18n.importingContacts : mailpnImportMP.i18n.importingCampaigns;
-    $('#mailpn-mp-import-current-type').html(
-      '<span class="mailpn-import-warning">' + mailpn_esc_html(mailpnImportMP.i18n.importPaused || 'Import paused') + ' — ' + mailpn_esc_html(typeLabel) + '</span>'
-    );
-  }
-
-  function resumeImport(e) {
-    e.preventDefault();
-    var $paused = $('#mailpn-mp-import-paused-controls');
-    if ($paused.length) {
-      $paused.addClass(hiddenClass);
-    }
-
-    importState.isImporting = true;
-    $('#mailpn-mp-import-btn-stop').removeClass(hiddenClass);
-    $('#mailpn-mp-import-btn-stop-inline').removeClass(hiddenClass);
-    $('#mailpn-mp-import-step-3 .mailpn-waiting').show();
-
-    var typeLabel = importState.currentType === 'contacts' ? mailpnImportMP.i18n.importingContacts : mailpnImportMP.i18n.importingCampaigns;
-    $('#mailpn-mp-import-current-type').text(typeLabel);
-
-    importBatch();
-  }
-
   function retryImport(e) {
     e.preventDefault();
-
-    if (importState.lastNonceError) {
-      location.reload();
-      return;
-    }
-
     $('#mailpn-mp-import-btn-retry').addClass(hiddenClass);
     $('#mailpn-mp-import-current-type').text('');
     $('#mailpn-mp-import-step-3 .mailpn-waiting').show();
-    $('#mailpn-mp-import-btn-stop').removeClass(hiddenClass);
-    $('#mailpn-mp-import-btn-stop-inline').removeClass(hiddenClass);
-    importState.isImporting = true;
     importBatch();
   }
 
   function importComplete() {
     importState.isImporting = false;
     $('#mailpn-mp-import-step-3 .mailpn-waiting').hide();
-
-    var $paused = $('#mailpn-mp-import-paused-controls');
-    if ($paused.length) {
-      $paused.addClass(hiddenClass);
-    }
-
     showStep(4);
     renderSummary();
     fetchHistory();
@@ -584,7 +502,6 @@
     importState.currentOffset = 0;
     importState.isImporting = false;
     importState.enableNotifications = false;
-    importState.lastNonceError = false;
     $('#mailpn-mp-import-progress-bar').css('width', '0%');
     $('#mailpn-mp-import-progress-text').text('0%');
   }

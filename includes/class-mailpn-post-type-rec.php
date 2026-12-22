@@ -487,8 +487,7 @@ class MAILPN_Post_Type_Rec
         ?>
         <?php if ($mail_type): ?>
           <p><a href="<?php echo esc_url(admin_url('post.php?post=' . $mail_id . '&action=edit')); ?>"
-              class="mailpn-color-main-0 mailpn-font-weight-bold mailpn-mr-10" target="_blank"><i
-                class="material-icons-outlined mailpn-vertical-align-middle mailpn-font-size-20 mailpn-mr-10">mark_email_read</i>
+              class="mailpn-color-main-0 mailpn-font-weight-bold mailpn-mr-10" target="_blank">
               #<?php echo esc_html($mail_id) ?>
               <?php echo isset(MAILPN_Data::mailpn_mail_types()[$mail_type]) ? esc_html(MAILPN_Data::mailpn_mail_types()[$mail_type]) : esc_html($mail_type); ?></a>
           </p>
@@ -508,8 +507,7 @@ class MAILPN_Post_Type_Rec
           $user_info = get_userdata($user_id);
           ?>
           <p><a href="<?php echo esc_url(admin_url('user-edit.php?user_id=' . $user_id)); ?>"
-              class="mailpn-color-main-0 mailpn-font-weight-bold mailpn-mr-10" target="_blank"><i
-                class="material-icons-outlined mailpn-vertical-align-middle mailpn-font-size-20 mailpn-color-main-0">person</i>
+              class="mailpn-color-main-0 mailpn-font-weight-bold mailpn-mr-10" target="_blank">
               #<?php echo esc_html($user_id); ?>
               <?php echo esc_html($user_info->first_name) . ' ' . esc_html($user_info->last_name); ?></a> (<a
               href="mailto:<?php echo esc_html($user_info->user_email); ?>"
@@ -567,11 +565,11 @@ class MAILPN_Post_Type_Rec
             <i class="material-icons-outlined mailpn-vertical-align-middle mailpn-font-size-20 mailpn-color-red mailpn-mr-10">block</i>
             <?php esc_html_e('Email not sent. Errors have been found.', 'mailpn'); ?>
             <a href="#" class="mailpn-view-error-details mailpn-ml-10" data-rec-id="<?php echo esc_attr($post_id); ?>">
-              <i class="material-icons-outlined mailpn-vertical-align-middle mailpn-font-size-16">info</i>
+              
               <?php esc_html_e('View Details', 'mailpn'); ?>
             </a>
             <a href="#" class="mailpn-retry-email mailpn-ml-10" data-rec-id="<?php echo esc_attr($post_id); ?>">
-              <i class="material-icons-outlined mailpn-vertical-align-middle mailpn-font-size-16">refresh</i>
+              
               <?php esc_html_e('Retry', 'mailpn'); ?>
             </a>
           </p>
@@ -600,7 +598,7 @@ class MAILPN_Post_Type_Rec
           <?php if (is_array($clicks) && !empty($clicks)): ?>
             <?php $mailpn_links_color = get_option('mailpn_links_color', '#86b3ac'); ?>
             <a href="#" class="mailpn-popup-open" data-mailpn-popup-id="mailpn-click-stats-<?php echo esc_attr($post_id); ?>" style="color:<?php echo esc_attr($mailpn_links_color); ?>;">
-              <i class="material-icons-outlined mailpn-vertical-align-middle mailpn-font-size-16 mailpn-mr-5">link</i>
+              
               <?php
               $total_clicks = count($clicks);
 
@@ -957,7 +955,7 @@ class MAILPN_Post_Type_Rec
       ?>
       <div class="mailpn-statistics-button-wrapper mailpn-display-inline-block mailpn-ml-10 mailpn-float-right">
         <button type="button" id="mailpn-statistics-button" class="button">
-          <i class="material-icons-outlined mailpn-vertical-align-middle mailpn-mr-10">analytics</i>
+          
           <?php esc_html_e('View Statistics', 'mailpn'); ?>
         </button>
       </div>
@@ -970,8 +968,7 @@ class MAILPN_Post_Type_Rec
 
             <div id="mailpn-statistics-content">
               <div class="mailpn-loading">
-                <i class="material-icons-outlined mailpn-spin">refresh</i>
-                <?php esc_html_e('Loading statistics...', 'mailpn'); ?>
+                <?php echo wp_kses_post(MAILPN_Data::mailpn_loader(true)); ?>
               </div>
             </div>
           </div>

@@ -12,8 +12,8 @@
  * @wordpress-plugin
  * Plugin Name:       MailPN – Newsletter & Email Marketing
  * Plugin URI:        https://padresenlanube.com/plugins/mailpn/
- * Description:       Newsletter and email marketing for WordPress: campaigns, automations, SMTP delivery and WooCommerce emails, all from your dashboard.
- * Version:           1.0.140
+ * Description:       Newsletter and email marketing for WordPress: campaigns, automations, SMTP delivery, WooCommerce emails, subscriber imports, dynamic segments, multichannel notifications and AI integrations, all from your dashboard.
+ * Version:           1.0.169
  * Requires at least: 5.3
  * Requires PHP:      7.2
  * Author:            Padres en la Nube
@@ -34,7 +34,7 @@ if (!defined('WPINC')) {
  * Start at version 1.0.0 and use SemVer - https://semver.org
  * Rename this for your plugin and update it as you release new versions.
  */
-define('MAILPN_VERSION', '1.0.140');
+define('MAILPN_VERSION', '1.0.169');
 define('MAILPN_DIR', plugin_dir_path(__FILE__));
 define('MAILPN_URL', plugin_dir_url(__FILE__));
 
@@ -279,11 +279,8 @@ MAILPN_Features::register();
  * Phase 2 (dynamic segments, preference center, double opt-in,
  * automation triggers). Additive: registers its own hooks.
  */
-$mailpn_phase2_file = plugin_dir_path(__FILE__) . 'includes/class-mailpn-phase2.php';
-if (file_exists($mailpn_phase2_file)) {
-	require_once $mailpn_phase2_file;
-	MAILPN_Phase2::register();
-}
+require_once plugin_dir_path(__FILE__) . 'includes/class-mailpn-phase2.php';
+MAILPN_Phase2::register();
 
 /**
  * Multichannel suite notifications (email, Telegram, WhatsApp, SMS):
@@ -291,11 +288,8 @@ if (file_exists($mailpn_phase2_file)) {
  * with WP-Cron retries and respects per-user preferences and consent.
  * Additive: registers its own hooks.
  */
-$mailpn_multichannel_file = plugin_dir_path(__FILE__) . 'includes/class-mailpn-multichannel.php';
-if (file_exists($mailpn_multichannel_file)) {
-	require_once $mailpn_multichannel_file;
-	MAILPN_Multichannel::register();
-}
+require_once plugin_dir_path(__FILE__) . 'includes/class-mailpn-multichannel.php';
+MAILPN_Multichannel::register();
 
 /**
  * Begins execution of the plugin.

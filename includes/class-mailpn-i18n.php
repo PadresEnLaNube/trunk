@@ -11,8 +11,19 @@
  * @author     Padres en la Nube <info@padresenlanube.com>
  */
 class MAILPN_i18n {
-	// No manual load_plugin_textdomain(): WordPress loads translations for
-	// the "mailpn" text domain automatically (Plugin Check recommendation).
+	/**
+	 * Load the plugin text domain for translation.
+	 *
+	 * @since    1.0.153
+	 */
+	public function mailpn_load_plugin_textdomain() {
+		// phpcs:ignore PluginCheck.CodeAnalysis.DiscouragedFunctions.load_plugin_textdomainFound -- Standard textdomain loading
+		load_plugin_textdomain(
+			'mailpn',
+			false,
+			dirname(dirname(plugin_basename(__FILE__))) . '/languages/'
+		);
+	}
 
 	/**
 	 * Register post types for Polylang translation.

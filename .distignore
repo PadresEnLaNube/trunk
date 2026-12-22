@@ -1,8 +1,0 @@
-/devtools
-/.git
-/.github
-/.wordpress-org
-*.bak
-*.patch
-*.zip
-.DS_Store

@@ -72,7 +72,7 @@ class MAILPN_Common
 	 */
 	public static function mailpn_is_own_admin_screen($hook_suffix = '')
 	{
-		$pages = ['mailpn_options', 'mailpn_dashboard', 'mailpn_imports', 'mailpn_distribution_lists', 'mailpn_ai_integrations', 'mailpn_campaign_features', 'mailpn_segments'];
+		$pages = ['mailpn_options', 'mailpn_dashboard', 'mailpn_imports', 'mailpn_distribution_lists', 'mailpn_ai_integrations', 'mailpn_segments'];
 		$needed = false;
 		if (is_string($hook_suffix) && '' !== $hook_suffix) {
 			foreach ($pages as $page) {
@@ -355,7 +355,7 @@ class MAILPN_Common
 		}
 
 		if (!wp_style_is($this->plugin_name . '-selector', 'enqueued')) {
-			wp_enqueue_style($this->plugin_name . '-selector', MAILPN_URL . 'assets/css/mailpn-selector.css', [], $this->version, 'all');
+			wp_enqueue_style($this->plugin_name . '-selector', MAILPN_URL . 'assets/css/mailpn-selector.css', [], ( defined( 'MAILPN_DIR' ) && file_exists( MAILPN_DIR . 'assets/css/mailpn-selector.css' ) ? filemtime( MAILPN_DIR . 'assets/css/mailpn-selector.css' ) : ( $this->version ) ), 'all');
 		}
 
 		if (!wp_style_is('wph-trumbowyg', 'enqueued')) {
@@ -375,7 +375,7 @@ class MAILPN_Common
 			wp_enqueue_style('wph-owl', MAILPN_URL . 'assets/css/owl.min.css', [], $this->version, 'all');
 		}
 
-		wp_enqueue_style($this->plugin_name, MAILPN_URL . 'assets/css/mailpn.css', [], $this->version, 'all');
+		wp_enqueue_style($this->plugin_name, MAILPN_URL . 'assets/css/mailpn.css', [], ( defined( 'MAILPN_DIR' ) && file_exists( MAILPN_DIR . 'assets/css/mailpn.css' ) ? filemtime( MAILPN_DIR . 'assets/css/mailpn.css' ) : ( $this->version ) ), 'all');
 
 		// Inject dynamic color variables from options into :root
 		$colors_map = [

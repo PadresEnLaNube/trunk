@@ -11,6 +11,83 @@
  * @author     Padres en la Nube <info@padresenlanube.com>
  */
 class MAILPN_Forms {
+  // -- Lazy settings sections (AJAX on first open) -------------------------
+  // Opt-in mode used only by settings pages: when enabled, the wrapper
+  // renders each top-level collapsible section as header + official loader
+  // and skips its fields; the fields are rendered later, per section, by
+  // mailpn_render_settings_section() in reply to the
+  // 'mailpn_settings_section_load' AJAX action. Default off, so every other
+  // form (frontend, popups) renders exactly as before.
+  public static $mailpn_deferred_sections = false;
+  public static $mailpn_deferred_depth = 0;
+  public static $mailpn_deferred_top = 0;
+  public static $mailpn_deferred_current = '';
+  public static $mailpn_deferred_autoload = false;
+
+  public static function mailpn_set_deferred_sections($on) {
+    self::$mailpn_deferred_sections = (bool) $on;
+    self::$mailpn_deferred_depth = 0;
+    self::$mailpn_deferred_top = 0;
+    self::$mailpn_deferred_current = '';
+    self::$mailpn_deferred_autoload = false;
+  }
+
+  /**
+   * Render only the fields of one top-level settings section (the slice
+   * between its 'start' marker and its matching 'end', nested sections
+   * included), with the normal wrapper machinery and saved values.
+   */
+  public static function mailpn_render_settings_section($options, $section_id) {
+    $previous = self::$mailpn_deferred_sections;
+    self::$mailpn_deferred_sections = false;
+    $html = '';
+    $depth = 0;
+    $inside = false;
+    $top = 0;
+    $found = false;
+    foreach ((array) $options as $option) {
+      if (!is_array($option)) {
+        continue;
+      }
+      $marker = isset($option['section']) ? $option['section'] : '';
+      if (!$inside) {
+        if ($marker === 'start') {
+          if ($depth === 0) {
+            $top++;
+            $effective_id = isset($option['id']) && $option['id'] !== '' ? $option['id'] : 'mailpn_auto_section_' . $top;
+            if ($effective_id === $section_id) {
+              $inside = true;
+              $found = true;
+              $depth = 1;
+              continue;
+            }
+          }
+          $depth++;
+        } elseif ($marker === 'end' && $depth > 0) {
+          $depth--;
+        }
+        continue;
+      }
+      if ($marker === 'start') {
+        $depth++;
+      } elseif ($marker === 'end') {
+        $depth--;
+        if ($depth === 0) {
+          break;
+        }
+      }
+      ob_start();
+      $returned = self::mailpn_input_wrapper_builder($option, 'option', 0, 0, 'half');
+      $captured = ob_get_clean();
+      $html .= $captured;
+      if (is_string($returned)) {
+        $html .= $returned;
+      }
+    }
+    self::$mailpn_deferred_sections = $previous;
+    return $found ? $html : null;
+  }
+
 	/**
 	 * Plaform forms.
 	 *
@@ -453,11 +530,29 @@ class MAILPN_Forms {
           <?php
           break;
         }
-        $users = get_users(['orderby' => 'display_name', 'order' => 'ASC']);
         $target_role = isset($mailpn_input['role']) ? $mailpn_input['role'] : 'mailpn_role_manager';
         $role_label = isset($mailpn_input['role_label']) ? $mailpn_input['role_label'] : __('MailPN', 'mailpn');
-        $users_with_role = array_filter($users, function ($user) use ($target_role) {
-          return in_array($target_role, (array) $user->roles);
+        // mailpn-settings-memory-20261222: this selector renders on the
+        // settings page. Loading every full WP_User (with all its meta)
+        // exhausted the 512MB memory limit on sites with tens of
+        // thousands of users and took the settings page down with a
+        // critical error. Resolve role membership with an IDs-only query
+        // filtered by role inside the query itself, and load every user
+        // with just the columns the markup below prints.
+        $user_ids_with_role = array_map('intval', get_users([
+          'fields' => 'ids',
+          'number' => -1,
+          'role' => $target_role,
+          'orderby' => 'ID',
+          'order' => 'ASC',
+        ]));
+        $users = get_users([
+          'fields' => ['ID', 'display_name', 'user_email'],
+          'orderby' => 'display_name',
+          'order' => 'ASC',
+        ]);
+        $users_with_role = array_filter($users, function ($user) use ($user_ids_with_role) {
+          return in_array((int) $user->ID, $user_ids_with_role, true);
         });
         ?>
         <div class="mailpn-user-role-selector-wrapper" <?php echo wp_kses_post($mailpn_parent_block); ?>>
@@ -478,7 +573,7 @@ class MAILPN_Forms {
           <div class="mailpn-mb-20">
             <label for="mailpn_user_select_<?php echo esc_attr($mailpn_input['id']); ?>" class="mailpn-mb-10 mailpn-display-block"><?php esc_html_e('Select Users', 'mailpn'); ?></label>
             <select id="mailpn_user_select_<?php echo esc_attr($mailpn_input['id']); ?>" class="mailpn-select mailpn-width-100-percent mailpn-user-role-select" multiple size="10" data-role="<?php echo esc_attr($target_role); ?>" data-role-label="<?php echo esc_attr($role_label); ?>">
-              <?php foreach ($users as $user): $has_role = in_array($target_role, (array) $user->roles); ?>
+              <?php foreach ($users as $user): $has_role = in_array((int) $user->ID, $user_ids_with_role, true); ?>
                 <option value="<?php echo esc_attr($user->ID); ?>" <?php echo $has_role ? 'data-has-role="true"' : ''; ?>><?php echo esc_html($user->display_name . ' (' . $user->user_email . ')'); ?><?php if ($has_role): ?> ✓<?php endif; ?></option>
               <?php endforeach; ?>
             </select>
@@ -486,9 +581,9 @@ class MAILPN_Forms {
           <div class="mailpn-role-actions mailpn-mb-20">
             <input type="hidden" class="mailpn-role-nonce" value="<?php echo esc_attr(wp_create_nonce('mailpn-role-assignment')); ?>">
             <?php /* translators: %s: User role name */ ?>
-            <div class="mailpn-display-inline-block mailpn-mr-10"><button type="button" class="mailpn-btn-transparent mailpn-assign-role-btn" data-input-id="<?php echo esc_attr($mailpn_input['id']); ?>"><i class="material-icons-outlined mailpn-vertical-align-middle">person_add</i> <?php echo esc_html(sprintf(__('Assign %s Role', 'mailpn'), $role_label)); ?></button></div>
+            <div class="mailpn-display-inline-block mailpn-mr-10"><button type="button" class="mailpn-btn-transparent mailpn-assign-role-btn" data-input-id="<?php echo esc_attr($mailpn_input['id']); ?>"> <?php echo esc_html(sprintf(__('Assign %s Role', 'mailpn'), $role_label)); ?></button></div>
             <?php /* translators: %s: User role name */ ?>
-            <div class="mailpn-display-inline-block"><button type="button" class="mailpn-btn-transparent mailpn-remove-role-btn" data-input-id="<?php echo esc_attr($mailpn_input['id']); ?>"><i class="material-icons-outlined mailpn-vertical-align-middle">person_remove</i> <?php echo esc_html(sprintf(__('Remove %s Role', 'mailpn'), $role_label)); ?></button></div>
+            <div class="mailpn-display-inline-block"><button type="button" class="mailpn-btn-transparent mailpn-remove-role-btn" data-input-id="<?php echo esc_attr($mailpn_input['id']); ?>"> <?php echo esc_html(sprintf(__('Remove %s Role', 'mailpn'), $role_label)); ?></button></div>
           </div>
           <div class="mailpn-role-message mailpn-mt-20 mailpn-display-none-soft"></div>
         </div>
@@ -505,7 +600,7 @@ class MAILPN_Forms {
         <div class="mailpn-deliverability-checker-wrapper" id="mailpn-deliverability-checker">
           <div class="mailpn-mb-20">
             <button type="button" class="mailpn-btn mailpn-btn-mini mailpn-btn-transparent" id="mailpn-check-deliverability-btn">
-              <i class="material-icons-outlined mailpn-vertical-align-middle">security</i>
+              
               <?php esc_html_e('Check Deliverability', 'mailpn'); ?>
             </button>
           </div>
@@ -556,7 +651,7 @@ class MAILPN_Forms {
 
           <div class="mailpn-mb-20">
             <button type="button" class="mailpn-btn mailpn-btn-mini mailpn-btn-transparent" id="mailpn-analyze-headers-btn">
-              <i class="material-icons-outlined mailpn-vertical-align-middle">find_in_page</i>
+              
               <?php esc_html_e('Analyze Headers', 'mailpn'); ?>
             </button>
           </div>
@@ -589,7 +684,7 @@ class MAILPN_Forms {
 
           <div class="mailpn-mb-20">
             <button type="button" class="mailpn-btn mailpn-btn-mini mailpn-btn-transparent" id="mailpn-mailtester-btn">
-              <i class="material-icons-outlined mailpn-vertical-align-middle">open_in_new</i>
+              
               <?php esc_html_e('Open Mail-Tester', 'mailpn'); ?>
             </button>
           </div>
@@ -604,7 +699,7 @@ class MAILPN_Forms {
               </div>
               <div class="mailpn-display-inline-table">
                 <button type="button" class="mailpn-btn mailpn-btn-mini mailpn-btn-transparent mailpn-width-100-percent" id="mailpn-send-test-email-btn">
-                  <i class="material-icons-outlined mailpn-vertical-align-middle">send</i>
+                  
                   <?php esc_html_e('Send Test Email', 'mailpn'); ?>
                 </button>
               </div>
@@ -614,6 +709,46 @@ class MAILPN_Forms {
           <div class="mailpn-test-email-result mailpn-display-none-soft mailpn-mt-20" id="mailpn-test-email-result"></div>
         </div>
         <?php
+        break;
+
+      case 'notification_channels':
+        // Notification channels settings section (1.0.164): the
+        // fields are the MAILPN_Multichannel ones (same names as
+        // its own settings page), rendered by that class because
+        // their values live in the shared pn_suite_integrations
+        // option, not in per-field options. The generic options
+        // save ignores their names (they are not settings keys)
+        // and MAILPN_Multichannel::handle_options_form_save()
+        // stores them on the mailpn_form_save action.
+        if (!current_user_can('manage_options')) {
+          ?>
+          <div class="mailpn-field"><p class="mailpn-color-error"><?php esc_html_e('You do not have permission.', 'mailpn'); ?></p></div>
+          <?php
+          break;
+        }
+        if (class_exists('MAILPN_Multichannel')) {
+          MAILPN_Multichannel::render_settings_section_fields();
+        }
+        break;
+
+      case 'campaign_features':
+        // Campaign features settings section (1.0.166): the UTM,
+        // attribution and A/B fields and listings of the retired
+        // standalone "Campaign features" page, rendered by
+        // MAILPN_Features because their values live in their own
+        // options, not in per-field settings keys. The generic
+        // options save ignores their names and
+        // MAILPN_Features::handle_options_form_save() stores
+        // them on the mailpn_form_save action.
+        if (!current_user_can('manage_options')) {
+          ?>
+          <div class="mailpn-field"><p class="mailpn-color-error"><?php esc_html_e('You do not have permission.', 'mailpn'); ?></p></div>
+          <?php
+          break;
+        }
+        if (class_exists('MAILPN_Features')) {
+          MAILPN_Features::render_settings_section_fields();
+        }
         break;
 
       case 'email_scanner':
@@ -629,7 +764,7 @@ class MAILPN_Forms {
         <div class="mailpn-email-scanner-wrapper">
           <div class="mailpn-mb-20">
             <a id="mailpn-email-scanner-btn" class="mailpn-btn mailpn-btn-mini">
-              <i class="material-icons-outlined mailpn-vertical-align-middle">search</i>
+              
               <?php echo empty($scanner_results) ? esc_html__('Scan Plugins for Emails', 'mailpn') : esc_html__('Re-scan', 'mailpn'); ?>
             </a>
             <?php echo wp_kses_post(MAILPN_Data::mailpn_loader()); ?>
@@ -754,6 +889,39 @@ class MAILPN_Forms {
   }
 
   public static function mailpn_input_wrapper_builder($input_array, $type, $mailpn_id = 0, $disabled = 0, $mailpn_format = 'half'){
+    // Lazy settings sections: skip everything inside a deferred section.
+    $mailpn_section_marker = (is_array($input_array) && isset($input_array['section'])) ? $input_array['section'] : '';
+    if (self::$mailpn_deferred_sections) {
+      if ($mailpn_section_marker === 'start') {
+        if (self::$mailpn_deferred_depth > 0) {
+          self::$mailpn_deferred_depth++;
+          return;
+        }
+        self::$mailpn_deferred_depth = 1;
+        self::$mailpn_deferred_top++;
+        self::$mailpn_deferred_current = isset($input_array['id']) && $input_array['id'] !== '' ? $input_array['id'] : 'mailpn_auto_section_' . self::$mailpn_deferred_top;
+        self::$mailpn_deferred_autoload = (self::$mailpn_deferred_top === 1);
+      } elseif ($mailpn_section_marker === 'end') {
+        if (self::$mailpn_deferred_depth > 1) {
+          self::$mailpn_deferred_depth--;
+          return;
+        }
+        if (self::$mailpn_deferred_depth === 1) {
+          self::$mailpn_deferred_depth = 0;
+          // The matching deferred 'start' already printed its closing
+          // markup decision: fall through and print the end markup, then
+          // clear the current-section flag below.
+        }
+      } elseif ($mailpn_section_marker === 'label') {
+        if (self::$mailpn_deferred_depth > 0) {
+          return;
+        }
+      } else {
+        if (self::$mailpn_deferred_depth > 0) {
+          return;
+        }
+      }
+    }
     // MAILPN_Forms::mailpn_input_wrapper_builder($input_array, $type, $mailpn_id = 0, $disabled = 0, $mailpn_format = 'half')
     ?>
       <?php if (array_key_exists('section', $input_array) && !empty($input_array['section'])): ?>
@@ -764,7 +932,8 @@ class MAILPN_Forms {
               </div>
         <?php elseif ($input_array['section'] == 'start'): ?>
           <?php $section_color = !empty($input_array['section_color']) ? $input_array['section_color'] : ''; ?>
-          <div class="mailpn-toggle-wrapper mailpn-section-wrapper mailpn-position-relative <?php echo $section_color ? 'mailpn-section-colored' : ''; ?> <?php echo array_key_exists('class', $input_array) ? esc_attr($input_array['class']) : ''; ?>" id="<?php echo array_key_exists('id', $input_array) ? esc_attr($input_array['id']) : ''; ?>" <?php echo $section_color ? 'style="--mailpn-section-color: ' . esc_attr($section_color) . ';"' : ''; ?>>
+          <div class="mailpn-toggle-wrapper mailpn-section-wrapper mailpn-position-relative <?php echo $section_color ? 'mailpn-section-colored' : ''; ?> <?php echo array_key_exists('class', $input_array) ? esc_attr($input_array['class']) : ''; ?>" id="<?php echo array_key_exists('id', $input_array) ? esc_attr($input_array['id']) : ''; ?>"
+            <?php echo (self::$mailpn_deferred_sections && self::$mailpn_deferred_current !== '') ? ' data-mailpn-section-lazy="' . esc_attr(self::$mailpn_deferred_current) . '"' . (self::$mailpn_deferred_autoload ? ' data-mailpn-section-autoload="1"' : '') : ''; ?> <?php echo $section_color ? 'style="--mailpn-section-color: ' . esc_attr($section_color) . ';"' : ''; ?>>
             <a href="#" class="mailpn-toggle mailpn-width-100-percent mailpn-text-decoration-none">
               <?php if ($section_color): ?>
                 <div class="mailpn-section-header">
@@ -784,6 +953,9 @@ class MAILPN_Forms {
             </a>
 
             <div class="mailpn-content mailpn-pl-10 mailpn-toggle-content mailpn-mb-20 mailpn-display-none-soft">
+              <?php if (self::$mailpn_deferred_sections && self::$mailpn_deferred_current !== ''): ?>
+                <div class="mailpn-section-lazy-placeholder" data-mailpn-section-lazy-placeholder="<?php echo esc_attr(self::$mailpn_deferred_current); ?>"><?php MAILPN_Data::mailpn_loader(true); ?></div>
+              <?php endif; ?>
               <?php if (array_key_exists('description', $input_array) && !empty($input_array['description'])): ?>
                 <div class="mailpn-section-info-block mailpn-mb-20">
                   <i class="material-icons-outlined mailpn-section-info-icon">info</i>
@@ -855,7 +1027,7 @@ class MAILPN_Forms {
                   <label class="mailpn-cursor-pointer mailpn-mb-20 mailpn-color-main-0"><?php echo wp_kses($input_array['label'], MAILPN_KSES); ?></label>
                 </div>
                 <div class="mailpn-display-inline-table mailpn-width-10-percent mailpn-text-align-right">
-                  <i class="material-icons-outlined mailpn-cursor-pointer mailpn-color-main-0">add</i>
+                  
                 </div>
               </div>
             <?php endif; ?>

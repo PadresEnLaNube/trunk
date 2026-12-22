@@ -85,6 +85,11 @@ class MAILPN_Data {
 		if (class_exists('WooCommerce')) {
 			$mail_types['email_woocommerce_purchase'] = __('Email after purchase', 'mailpn');
 			$mail_types['email_woocommerce_abandoned_cart'] = __('Abandoned cart email', 'mailpn');
+			// Since 1.0.164, WooCommerce buyers are a distribution
+			// (recipient) choice, not a mail type: the former
+			// 'woo_product_buyers' type was removed from this list.
+			// Campaigns that still store that type keep sending through
+			// the legacy branch in MAILPN_Mailing::mailpn_get_users_to().
 		}
 		
 		return apply_filters('mailpn_mail_types', $mail_types);

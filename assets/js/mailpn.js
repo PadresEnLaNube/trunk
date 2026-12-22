@@ -599,7 +599,7 @@
             popup_content += '<span class="mailpn-template-tag">' + mailpn_esc_html(item.template_title) + '</span>';
             popup_content += '</div>';
             popup_content += '<button class="mailpn-btn-remove-from-queue" data-mail-id="' + mailpn_esc_attr(item.template_id) + '" data-user-id="' + mailpn_esc_attr(item.user_id) + '">';
-            popup_content += '<i class="material-icons-outlined">delete</i>';
+            popup_content += '';
             popup_content += '</button>';
             popup_content += '</li>';
           });
@@ -635,7 +635,7 @@
             popup_content += '<span class="mailpn-template-tag">' + mailpn_esc_html(item.template_title) + '</span>';
             popup_content += '</div>';
             popup_content += '<button class="mailpn-btn-remove-from-queue" data-mail-id="' + mailpn_esc_attr(item.template_id) + '" data-user-id="' + mailpn_esc_attr(item.user_id) + '">';
-            popup_content += '<i class="material-icons-outlined">delete</i>';
+            popup_content += '';
             popup_content += '</button>';
             popup_content += '</li>';
           });
@@ -669,7 +669,7 @@
             popup_content += '<span class="mailpn-template-tag">' + mailpn_esc_html(item.template_title) + '</span>';
             popup_content += '</div>';
             popup_content += '<button class="mailpn-btn-remove-from-queue" data-mail-id="' + mailpn_esc_attr(item.template_id) + '" data-user-id="' + mailpn_esc_attr(item.user_id) + '">';
-            popup_content += '<i class="material-icons-outlined">delete</i>';
+            popup_content += '';
             popup_content += '</button>';
             popup_content += '</li>';
           });
@@ -698,12 +698,12 @@
     // Add pause/resume button
     if (result.is_paused) {
       popup_content += '<button class="mailpn-btn mailpn-btn-mini mailpn-btn-transparent mailpn-btn-resume-queue-popup" data-source="global-popup">';
-      popup_content += '<i class="material-icons-outlined">play_arrow</i> ';
+      popup_content += ' ';
       popup_content += (mailpn_i18n.resume_queue || 'Resume Queue');
       popup_content += '</button>';
     } else if (result.is_active) {
       popup_content += '<button class="mailpn-btn mailpn-btn-mini mailpn-btn-transparent mailpn-btn-pause-queue-popup" data-source="global-popup">';
-      popup_content += '<i class="material-icons-outlined">pause</i> ';
+      popup_content += ' ';
       popup_content += (mailpn_i18n.pause_queue || 'Pause Queue');
       popup_content += '</button>';
     }

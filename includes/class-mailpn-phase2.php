@@ -75,6 +75,7 @@ class MAILPN_Phase2 {
     add_action('admin_post_mailpn_segment_delete', [__CLASS__, 'handle_segment_delete']);
     add_action('admin_post_mailpn_phase2_save_settings', [__CLASS__, 'handle_save_settings']);
     add_action('wp_ajax_mailpn_segment_count', [__CLASS__, 'ajax_segment_count']);
+    add_action('wp_ajax_mailpn_segment_create', [__CLASS__, 'ajax_segment_create']);
   }
 
   /* ──────────────────────────────────
@@ -1637,7 +1638,10 @@ class MAILPN_Phase2 {
     <?php
   }
 
-  private static function render_condition_row($index, $condition) {
+  // Public since 1.0.164: the campaign editor's inline segment
+  // builder reuses this exact row markup so a segment created
+  // there is identical to one created on this page.
+  public static function render_condition_row($index, $condition) {
     $type = isset($condition['type']) ? $condition['type'] : 'list';
     $operator = isset($condition['operator']) ? $condition['operator'] : 'in';
     $prefix = 'definition[conditions][' . $index . ']';
@@ -1975,26 +1979,32 @@ class MAILPN_Phase2 {
     ]);
   }
 
-  public static function handle_segment_save() {
-    if (!current_user_can('manage_options')) {
-      wp_die(esc_html__('You do not have permission to access this page.', 'mailpn'));
-    }
-    check_admin_referer('mailpn_segment_save');
-    $segment_id = isset($_POST['segment_id']) ? absint(wp_unslash($_POST['segment_id'])) : 0;
-    $title = isset($_POST['segment_title']) && is_string($_POST['segment_title'])
-      ? sanitize_text_field(wp_unslash($_POST['segment_title'])) : '';
+  /**
+   * Store a segment (create or update) from a raw definition.
+   *
+   * Shared since 1.0.164 by the Segments page form handler and by
+   * the campaign editor's inline builder AJAX endpoint, so both
+   * paths save exactly the same post type, meta keys and sanitized
+   * definition.
+   *
+   * @param string $title         Segment title (sanitized here).
+   * @param array  $raw_definition Unsanitized definition array.
+   * @param int    $segment_id    Existing segment to update, or 0.
+   * @return array {id: int, error: string} error is '' on success,
+   *               'conditions' when the definition has no usable
+   *               condition, 'save' when the post could not be
+   *               stored.
+   */
+  public static function store_segment($title, $raw_definition, $segment_id = 0) {
+    $title = is_string($title) ? sanitize_text_field($title) : '';
     if ($title === '') {
       $title = __('Untitled segment', 'mailpn');
     }
-    $definition = isset($_POST['definition']) && is_array($_POST['definition'])
-      ? wp_unslash($_POST['definition']) : []; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Whitelisted in sanitize_definition().
-    $definition = self::sanitize_definition($definition);
+    $definition = self::sanitize_definition(is_array($raw_definition) ? $raw_definition : []);
     if (empty($definition['conditions'])) {
       // An empty definition would reach every reachable subscriber:
       // refuse it instead of saving a segment that broad by accident.
-      wp_safe_redirect(admin_url('admin.php?page=mailpn_segments&error=conditions'
-        . ($segment_id ? '&segment=' . $segment_id : '')));
-      exit;
+      return ['id' => 0, 'error' => 'conditions'];
     }
 
     if ($segment_id && get_post_type($segment_id) === 'mailpn_segment') {
@@ -2006,12 +2016,273 @@ class MAILPN_Phase2 {
         'post_title' => $title,
       ]);
     }
-    if ($segment_id && !is_wp_error($segment_id)) {
-      update_post_meta($segment_id, 'mailpn_segment_definition', $definition);
-      update_post_meta($segment_id, 'mailpn_segment_updated', time());
+    if (!$segment_id || is_wp_error($segment_id)) {
+      return ['id' => 0, 'error' => 'save'];
     }
-    wp_safe_redirect(admin_url('admin.php?page=mailpn_segments&updated=1&segment=' . intval($segment_id)));
+    update_post_meta($segment_id, 'mailpn_segment_definition', $definition);
+    update_post_meta($segment_id, 'mailpn_segment_updated', time());
+    return ['id' => intval($segment_id), 'error' => ''];
+  }
+
+  public static function handle_segment_save() {
+    if (!current_user_can('manage_options')) {
+      wp_die(esc_html__('You do not have permission to access this page.', 'mailpn'));
+    }
+    check_admin_referer('mailpn_segment_save');
+    $segment_id = isset($_POST['segment_id']) ? absint(wp_unslash($_POST['segment_id'])) : 0;
+    $title = isset($_POST['segment_title']) && is_string($_POST['segment_title'])
+      ? sanitize_text_field(wp_unslash($_POST['segment_title'])) : '';
+    $definition = isset($_POST['definition']) && is_array($_POST['definition'])
+      ? wp_unslash($_POST['definition']) : []; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Whitelisted in sanitize_definition().
+    $stored = self::store_segment($title, $definition, $segment_id);
+    if ($stored['error'] === 'conditions') {
+      wp_safe_redirect(admin_url('admin.php?page=mailpn_segments&error=conditions'
+        . ($segment_id ? '&segment=' . $segment_id : '')));
+      exit;
+    }
+    wp_safe_redirect(admin_url('admin.php?page=mailpn_segments&updated=1&segment=' . intval($stored['id'])));
     exit;
+  }
+
+  /**
+   * Create a segment from the campaign editor without leaving it
+   * (1.0.164). Same capability and storage as the Segments page:
+   * the segment is a regular mailpn_segment post written by
+   * store_segment(), and the response lets the editor add it to
+   * the distribution select and select it in place.
+   */
+  public static function ajax_segment_create() {
+    if (!current_user_can('manage_options')) {
+      wp_send_json_error(['message' => 'forbidden'], 403);
+    }
+    $nonce = isset($_POST['nonce']) && is_string($_POST['nonce'])
+      ? sanitize_text_field(wp_unslash($_POST['nonce'])) : '';
+    if (!wp_verify_nonce($nonce, 'mailpn_segment_create')) {
+      wp_send_json_error(['message' => 'invalid_nonce'], 403);
+    }
+    $title = isset($_POST['segment_title']) && is_string($_POST['segment_title'])
+      ? sanitize_text_field(wp_unslash($_POST['segment_title'])) : '';
+    $definition = isset($_POST['definition']) && is_array($_POST['definition'])
+      ? wp_unslash($_POST['definition']) : []; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Whitelisted in sanitize_definition().
+    $stored = self::store_segment($title, $definition, 0);
+    if ($stored['error'] === 'conditions') {
+      wp_send_json_error(['message' => 'conditions', 'error_content' => esc_html__('The segment was not saved: add at least one complete condition (for example a selected list, tag or product).', 'mailpn')]);
+    }
+    if ($stored['error'] !== '' || !$stored['id']) {
+      wp_send_json_error(['message' => 'save', 'error_content' => esc_html__('The segment could not be saved. Please try again.', 'mailpn')]);
+    }
+    wp_send_json_success([
+      'id' => $stored['id'],
+      'title' => get_the_title($stored['id']),
+      'count' => self::segment_count($stored['id']),
+    ]);
+  }
+
+  /**
+   * Inline segment builder for the campaign editor (1.0.164).
+   *
+   * Printed by MAILPN_Post_Type_Mail::mailpn_meta_box_function()
+   * inside the Campaign details box, wrapped in the same Forms
+   * parent structure as every conditional field, so it is only
+   * visible while the distribution is "segment". It reuses
+   * render_condition_row() verbatim and the same field names as
+   * the Segments page form, so the definition it posts to the
+   * count and create endpoints is identical to the page's. It is
+   * not a <form>: the campaign editor already is one, so the
+   * script below serializes the block's fields by hand.
+   *
+   * Only rendered for users who can manage segments
+   * (manage_options, the capability both endpoints require).
+   */
+  public static function render_inline_segment_builder() {
+    if (!current_user_can('manage_options')) {
+      return;
+    }
+    $definition = ['match' => 'all', 'conditions' => [['type' => 'list', 'operator' => 'in', 'list_ids' => []]]];
+    ?>
+    <div class="mailpn-input-wrapper">
+      <div class="mailpn-field" data-mailpn-parent="mailpn_distribution" data-mailpn-parent-option="segment">
+        <div id="mailpn-inline-segment">
+          <p>
+            <button type="button" class="mailpn-btn mailpn-btn-mini mailpn-btn-transparent" id="mailpn-inline-segment-toggle" aria-expanded="false"><?php esc_html_e('Create new segment', 'mailpn'); ?></button>
+          </p>
+          <div id="mailpn-inline-segment-body" style="display:none">
+            <p>
+              <label for="mailpn-inline-segment-name"><strong><?php esc_html_e('Segment name', 'mailpn'); ?></strong></label><br />
+              <input type="text" class="mailpn-input mailpn-width-100-percent" id="mailpn-inline-segment-name" name="segment_title" />
+            </p>
+            <p>
+              <label for="mailpn-inline-segment-match"><strong><?php esc_html_e('Match', 'mailpn'); ?></strong></label>
+              <select id="mailpn-inline-segment-match" name="definition[match]">
+                <option value="all"><?php esc_html_e('All conditions (AND)', 'mailpn'); ?></option>
+                <option value="any"><?php esc_html_e('Any condition (OR)', 'mailpn'); ?></option>
+              </select>
+            </p>
+            <div id="mailpn-inline-segment-conditions">
+              <?php foreach ($definition['conditions'] as $index => $condition) : ?>
+                <?php self::render_condition_row($index, $condition); ?>
+              <?php endforeach; ?>
+            </div>
+            <template id="mailpn-inline-segment-condition-template">
+              <?php self::render_condition_row('__INDEX__', ['type' => 'list', 'operator' => 'in', 'list_ids' => []]); ?>
+            </template>
+            <p>
+              <button type="button" class="mailpn-btn mailpn-btn-mini mailpn-btn-transparent" id="mailpn-inline-segment-add-condition"><?php esc_html_e('Add condition', 'mailpn'); ?></button>
+              <strong><?php esc_html_e('Subscribers now:', 'mailpn'); ?></strong>
+              <span id="mailpn-inline-segment-live-count">…</span>
+            </p>
+            <p>
+              <button type="button" class="mailpn-btn mailpn-btn-mini" id="mailpn-inline-segment-create"><?php esc_html_e('Create segment', 'mailpn'); ?></button>
+              <span id="mailpn-inline-segment-message" role="status"></span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <?php self::render_inline_segment_script(); ?>
+    <?php
+  }
+
+  /**
+   * Script of the inline builder: the Segments page script adapted
+   * to a block inside the campaign form (no own <form> element, so
+   * fields are serialized manually; disabled fields of hidden
+   * condition groups are skipped, exactly like FormData does).
+   */
+  private static function render_inline_segment_script() {
+    $config = wp_json_encode([
+      'ajaxUrl' => admin_url('admin-ajax.php'),
+      'countNonce' => wp_create_nonce('mailpn_segment_count'),
+      'createNonce' => wp_create_nonce('mailpn_segment_create'),
+      'createdText' => __('Segment created and selected.', 'mailpn'),
+      'errorText' => __('The segment could not be created. Please review the conditions and try again.', 'mailpn'),
+    ]);
+    ?>
+    <script>
+    (function () {
+      var cfg = <?php echo $config; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON encoded above. ?>;
+      var root = document.getElementById('mailpn-inline-segment');
+      if (!root) { return; }
+      var container = document.getElementById('mailpn-inline-segment-conditions');
+      var template = document.getElementById('mailpn-inline-segment-condition-template');
+      var countEl = document.getElementById('mailpn-inline-segment-live-count');
+      var messageEl = document.getElementById('mailpn-inline-segment-message');
+      var toggle = document.getElementById('mailpn-inline-segment-toggle');
+      var body = document.getElementById('mailpn-inline-segment-body');
+      if (!container || !template || !countEl) { return; }
+
+      toggle.addEventListener('click', function () {
+        var open = body.style.display !== 'none';
+        body.style.display = open ? 'none' : '';
+        toggle.setAttribute('aria-expanded', open ? 'false' : 'true');
+        if (!open) { liveCount(); }
+      });
+
+      function rows() {
+        return Array.prototype.slice.call(container.querySelectorAll('.mailpn-segment-condition'));
+      }
+      function refreshRow(row) {
+        var type = row.querySelector('.mailpn-segment-type').value;
+        Array.prototype.forEach.call(row.querySelectorAll('[data-group]'), function (group) {
+          var show = group.getAttribute('data-group').split(' ').indexOf(type) !== -1;
+          group.style.display = show ? '' : 'none';
+          Array.prototype.forEach.call(group.querySelectorAll('input, select'), function (field) {
+            field.disabled = !show;
+          });
+        });
+      }
+      function reindex() {
+        rows().forEach(function (row, i) {
+          Array.prototype.forEach.call(row.querySelectorAll('[name]'), function (field) {
+            field.name = field.name.replace(/\[conditions\]\[[^\]]+\]/, '[conditions][' + i + ']');
+          });
+          refreshRow(row);
+        });
+      }
+      function serialize() {
+        var data = new FormData();
+        Array.prototype.forEach.call(root.querySelectorAll('input, select, textarea'), function (field) {
+          if (!field.name || field.disabled) { return; }
+          if (field.type === 'checkbox' || field.type === 'radio') {
+            if (field.checked) { data.append(field.name, field.value); }
+            return;
+          }
+          if (field.tagName === 'SELECT' && field.multiple) {
+            Array.prototype.forEach.call(field.selectedOptions, function (option) {
+              data.append(field.name, option.value);
+            });
+            return;
+          }
+          data.append(field.name, field.value);
+        });
+        return data;
+      }
+      var timer = null;
+      function liveCount() {
+        clearTimeout(timer);
+        timer = setTimeout(function () {
+          reindex();
+          var data = serialize();
+          data.append('action', 'mailpn_segment_count');
+          data.append('nonce', cfg.countNonce);
+          fetch(cfg.ajaxUrl, { method: 'POST', credentials: 'same-origin', body: data })
+            .then(function (r) { return r.json(); })
+            .then(function (response) {
+              if (response && response.success) {
+                countEl.textContent = String(response.data.count);
+              }
+            })
+            .catch(function () {});
+        }, 400);
+      }
+      document.getElementById('mailpn-inline-segment-add-condition').addEventListener('click', function () {
+        var node = template.content.firstElementChild.cloneNode(true);
+        container.appendChild(node);
+        reindex();
+        liveCount();
+      });
+      container.addEventListener('click', function (event) {
+        if (event.target.classList.contains('mailpn-segment-remove')) {
+          var row = event.target.closest('.mailpn-segment-condition');
+          if (row && rows().length > 1) {
+            row.remove();
+            reindex();
+            liveCount();
+          }
+        }
+      });
+      root.addEventListener('change', liveCount);
+      root.addEventListener('input', liveCount);
+      document.getElementById('mailpn-inline-segment-create').addEventListener('click', function () {
+        reindex();
+        var data = serialize();
+        data.append('action', 'mailpn_segment_create');
+        data.append('nonce', cfg.createNonce);
+        messageEl.textContent = '';
+        fetch(cfg.ajaxUrl, { method: 'POST', credentials: 'same-origin', body: data })
+          .then(function (r) { return r.json(); })
+          .then(function (response) {
+            if (response && response.success) {
+              var select = document.getElementById('mailpn_distribution_segment');
+              if (select) {
+                var option = document.createElement('option');
+                option.value = String(response.data.id);
+                option.textContent = response.data.title;
+                select.appendChild(option);
+                select.value = String(response.data.id);
+                select.dispatchEvent(new Event('change', { bubbles: true }));
+              }
+              messageEl.textContent = cfg.createdText;
+            } else {
+              messageEl.textContent = (response && response.data && response.data.error_content) ? response.data.error_content : cfg.errorText;
+            }
+          })
+          .catch(function () { messageEl.textContent = cfg.errorText; });
+      });
+      reindex();
+    })();
+    </script>
+    <?php
   }
 
   public static function handle_segment_delete() {

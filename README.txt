@@ -4,10 +4,10 @@ Donate link: https://padresenlanube.com/
 Tags: newsletter, email marketing, smtp, woocommerce emails, abandoned cart
 Requires at least: 5.3
 Tested up to: 7.2
-Stable tag: 1.0.140
+Stable tag: 1.0.169
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
-Newsletter and email marketing for WordPress: campaigns, automations, SMTP delivery and WooCommerce emails, all from your dashboard.
+Newsletter and email marketing for WordPress: campaigns, automations, SMTP delivery, WooCommerce emails, subscriber imports, dynamic segments, multichannel notifications and AI integrations, all from your dashboard.
 
 == Description ==
 
@@ -192,21 +192,12 @@ Transform your WordPress site into a powerful email management hub with our intu
   - Uses WordPress i18n standards
   - Easy to translate with Loco Translate or similar tools
 
-* **Suppression List**: Hard bounces, complaints, unsubscribes and manual entries are stored in a dedicated database table and checked both when queueing and before sending. Soft bounces suppress after 3 occurrences. Suppressed addresses never receive campaigns again unless manually removed, and imports never reactivate them.
-
-* **Encrypted Credentials**: API keys (ActiveCampaign, Mailchimp, Klaviyo, Brevo) and the SMTP password are encrypted at rest using sodium_crypto_secretbox when available, with safe plaintext fallback. Encrypted values are excluded from settings export/import and masked in the admin.
-
 * **Security Features**:
-  - Three context-specific nonces (public, user, admin) instead of a single shared nonce
-  - HMAC-signed click tracking links preventing open redirect attacks
-  - Signed open-tracking pixels with 30-day compatibility window for pre-update emails
-  - View-in-browser links expire 90 days after sending with constant-time token validation
-  - IP address validation using only REMOTE_ADDR (no spoofable X-Forwarded-For)
-  - Capability gate on the private AJAX dispatcher (manage_options by default)
-  - User meta allowlist restricting update_user_meta() to permitted keys
-  - Path traversal prevention in the plugin scanner file reader
-  - ActiveCampaign API URL host validated before sending the API key
-  - Input sanitization, KSES filtering and permission checks throughout
+  - Nonce verification for all AJAX requests
+  - Input sanitization and validation
+  - KSES filtering for HTML content
+  - Secure SMTP password storage
+  - Permission checks throughout
 
 * **Cron Job Management**: Automated background processing:
   - Daily cleanup tasks (removed users, old logs)
@@ -261,6 +252,12 @@ Transform your WordPress site into a powerful email management hub with our intu
 * **Bounce & Unsubscribe Tracking**: Dashboard widgets showing bounce rate and unsubscribe rate with time-series charts. Bounced emails are detected from error records; unsubscribes are tracked automatically when users opt out. Detail popup tables show individual bounced and unsubscribed records.
 
 * **Settings Configuration Summary**: Collapsible summary blocks above the settings form showing current SMTP, Email Mechanics, and Email Contents configuration at a glance with active/inactive status indicators.
+
+* **Pre-Send Review**: Before any campaign is sent, a review popup shows the full recipient list, subject line, from address, reply-to, distribution type, email type and schedule. Nothing is sent until confirmed. A "Simulate send" button lets you preview the same summary without sending.
+
+* **Suppression List**: A dedicated database table tracks hard bounces, complaints, unsubscribes and manual entries. Every address is checked at both queue time and send time. Soft bounces are suppressed after 3 occurrences. Suppressed addresses are never reactivated by imports.
+
+* **Lazy-Loading Settings**: Settings sections load on demand via AJAX, reducing initial page weight.
 
 * **Developer-Friendly**:
   - Well-structured codebase following WordPress coding standards
@@ -344,9 +341,9 @@ This section provides comprehensive documentation for developers who want to int
 === Plugin Structure ===
 
 * **Main File**: `mailpn.php`
-* **Version**: 1.0.140
+* **Version**: 1.0.111
 * **Constants**: `MAILPN_VERSION`, `MAILPN_DIR`, `MAILPN_URL`, `MAILPN_CPTS`
-* **Custom Post Types**: `mailpn_mail` (campaigns), `mailpn_rec` (sendings/records), `mailpn_list` (distribution lists), `mailpn_segment` (dynamic segments)
+* **Custom Post Types**: `mailpn_mail` (emails), `mailpn_rec` (records)
 
 === Sending Emails Programmatically ===
 
@@ -565,24 +562,14 @@ MAILPN_Dashboard::get_charts_data_for_enqueue($period); // returns array with se
 // Ensure protected log directory exists
 MAILPN_Debug::ensure_log_directory(); // creates /mailpn-logs/ with .htaccess protection
 
-// Suppression list (hard bounce, complaint, unsubscribe, manual)
-MAILPN_Suppression::is_suppressed('user@example.com'); // returns bool
-MAILPN_Suppression::add('user@example.com', 'manual', 'Requested removal'); // adds to suppression list
-MAILPN_Suppression::remove('user@example.com'); // removes from suppression list
+// Create or update a dynamic segment programmatically
+MAILPN_Phase2::store_segment($segment_id, $name, $match, $conditions); // returns post_id
 
-// Encrypted secrets (API keys, SMTP password)
-MAILPN_Secrets::secret_keys(); // returns array of option keys that are encrypted at rest
+// Render a single segment condition row
+MAILPN_Phase2::render_condition_row($index, $condition); // outputs HTML
 
-// Campaign features
-MAILPN_Features::subject_for($mail_id, $variant); // returns A/B subject variant
-MAILPN_Features::decorate_content($content, $mail_id); // adds automatic UTM parameters
-
-// Phase 2 features
-MAILPN_Phase2::segments(); // returns available dynamic segments
-MAILPN_Phase2::can_send_to($mail_id, $user_id); // checks frequency, subscription status and suppression
-
-// AI layer
-MAILPN_AI::enabled(); // returns bool (master switch)
+// Render one settings section by ID for lazy AJAX loading
+MAILPN_Forms::mailpn_render_settings_section($section_id); // outputs HTML
 ```
 
 === WooCommerce Integration ===
@@ -645,13 +632,12 @@ do_shortcode('[mailpn-sender
 * `includes/class-mailpn-import-mailpoet.php` - MailPoet import
 * `includes/class-mailpn-import-klaviyo.php` - Klaviyo import
 * `includes/class-mailpn-import-brevo.php` - Brevo import
-* `includes/class-mailpn-ai.php` - AI layer (abilities, REST, OpenAPI, webhooks, llms.txt)
-* `includes/class-mailpn-features.php` - Campaign features (UTM, attribution, A/B testing)
-* `includes/class-mailpn-phase2.php` - Dynamic segments, preference center, double opt-in, automation
-* `includes/class-mailpn-multichannel.php` - Multichannel suite notifications
-* `includes/class-mailpn-suppression.php` - Suppression list management
-* `includes/class-mailpn-secrets.php` - Encrypted at-rest credential storage
-* `includes/class-mailpn-visual-flow.php` - Visual flow campaign editor
+* `includes/class-mailpn-ai.php` - AI integrations layer
+* `includes/class-mailpn-features.php` - Campaign features (UTM, attribution, A/B)
+* `includes/class-mailpn-phase2.php` - Segments, preferences, double opt-in
+* `includes/class-mailpn-multichannel.php` - Multichannel notifications
+* `includes/class-mailpn-suppression.php` - Suppression list
+* `includes/class-mailpn-secrets.php` - Encrypted secrets storage
 
 === Requirements ===
 
@@ -673,6 +659,90 @@ For developer support, visit the plugin's support forum or contact: info@padrese
 5. Configure SMTP delivery and verify it with a test email.
 
 == Changelog ==
+
+= 1.0.169 =
+* Fix: the "Distribution" row of the pre-send review now shows decoded characters (for example an en dash) in the product, category or segment name, instead of the literal HTML entity (such as "&#8211;").
+
+= 1.0.168 =
+* Fix: in the block editor, the pre-send review popup (and the "Simulate send" view) now opens above its overlay and centred, instead of dimmed underneath it over the meta boxes. The popup markup is printed inside the "Send" meta box, whose container trapped the fixed-position popup in a stacking context; the popup is now moved to the page body when the review opens, as the success and error popups already do.
+* Enhancement: the review summary is easier to read — the recipients list sits in a soft box with its own scroll, the detail rows are separated with aligned labels, and the loading row (spinner and text) is centred horizontally.
+
+= 1.0.167 =
+* Fix: the redirect from the retired "Campaign features" page URL to its section in MailPN Settings now also runs on the wp_admin_page_not_found action, so it works on WordPress 7.2 and later, where unknown admin pages die with a 404 before admin_init fires.
+
+= 1.0.166 =
+* Enhancement: "Campaign features" is now a section of MailPN Settings instead of a standalone dashboard page. It keeps the same content and storage: the global UTM and WooCommerce attribution settings (same options, same validation, now saved with the settings form), plus the revenue-by-campaign report and the A/B subject tests list as read-only listings in the same section. The retired page URL (admin.php?page=mailpn_campaign_features) redirects to the new section, and the "Global UTM and attribution settings" link in the campaign editor points to it.
+
+= 1.0.165 =
+* Fix: campaigns saved with the retired "WooCommerce product buyers" type (up to 1.0.163) now open in the editor with a valid type and their audience presented in the new form (distribution "Users who bought a product" with the stored product preselected), instead of an invalid type and an empty distribution that a save could have lost. Stored data is not rewritten by opening the editor, and sending keeps resolving the buyers exactly as before.
+* Fix: the "Send the email" rename of the publish action now also reaches the block editor (its publish button is rendered in JavaScript and is relabelled there) and the classic editor's context-translated button label.
+* Fix: the pre-send review popup prints the Reply-To as the bare sender address, without a possible stray angle bracket.
+* Enhancement: the "Campaign features: UTM & A/B subject test" box in the campaign editor is rendered with the MailPN Forms class like the rest of the plugin (same fields, metas and saving), with a short explanation of the A/B subject test next to Subject B and a direct link to the global UTM and attribution settings.
+* Enhancement: new "Simulate send" button next to "Send the email" in the Send box. It opens the same pre-send review with the current (unsaved) form values in simulation mode: no confirm button and a clear note that nothing will be sent, so the audience, timing and details can be checked at any time.
+* Fix: legacy "WooCommerce product buyers" campaigns showed the status and testing block of Campaign details twice. The type had been added to the first status block's list but not to the fallback block's exclusion list, so both rendered; the fallback no longer renders for that type.
+
+= 1.0.164 =
+* Enhancement: WooCommerce buyers are now a recipient (distribution) choice, not an email type. The campaign editor offers "Users who bought a product" and "Users who bought from a category" distributions while WooCommerce is active, resolved with the dynamic segment engine and the usual suppression rules. Only registered users are reached (guest checkouts without an account are not included). The "WooCommerce product buyers" email type is retired: it is no longer offered, and campaigns that still store it keep sending exactly as before through a legacy resolution branch.
+* Enhancement: segments can now be created without leaving the campaign editor. With the "Dynamic segment" distribution, a collapsible "Create new segment" block reuses the Segments page builder (name, match all/any, conditions, live subscriber count) and saves through a new AJAX endpoint with the same capability; the new segment is added to the dropdown and selected in place.
+* Enhancement: pre-send review. Publishing a campaign (or the new "Send the email" button at the end of the editor) first shows a summary popup with the recipients (count and list, first 100), the effective send moment for the campaign type and settings, and the send details (subject, from, reply to, type, distribution, channel, template). Nothing is sent until you confirm, and confirming runs the normal save + publish + send flow. In the classic editor the publish button itself is renamed to "Send the email" for campaigns.
+* Enhancement: new "Notification channels" section in MailPN Settings. It edits the same data the suite multichannel sender reads (the shared pn_suite_integrations option and the test-mode mirror): channel switches, test mode, the MailPN sending extras (Telegram default chat, WhatsApp template, SMS endpoint) and, while UsersPN is not active, the fallback credentials (encrypted, masked, never exported). While UsersPN manages the suite integrations, the section shows their status with a link instead of a second editor. Per-user preferences and destinations stay in UsersPN.
+
+= 1.0.163 =
+* Fix: the "Content shortcodes" box in the campaign editor rendered empty. The help block kept its own collapsed design inside the box, and its "Shortcodes" toggle link was not reliably clickable there, so the list stayed hidden even though it was in the page. The box now prints the expanded variant of the block (mailpn_shortcodes_help_html() accepts an $expanded parameter): the three shortcodes and their copy buttons are always visible, with no own toggle, and the WordPress meta box handle does the collapsing. Other uses of the block without arguments keep the collapsed design.
+
+= 1.0.162 =
+* Enhancement: new "WooCommerce product buyers" email type (only offered while WooCommerce is active). A product selector appears in the campaign editor while the type is chosen, and the campaign is sent once to everyone who bought that product: registered customers and guest checkouts, deduplicated by email, always excluding unsubscribed and suppressed addresses.
+* Enhancement: the content shortcodes help ([user-name], [post-name], [new-contents]) no longer sits inside the Campaign details settings box. Those shortcodes are only replaced inside the campaign content, so the help now has its own "Content shortcodes" box next to the content editor.
+
+= 1.0.161 =
+* Enhancement: the MailPN abilities now declare MCP metadata (meta.mcp.public, type tool), so the official WordPress MCP Adapter exposes them on its default server when AI integrations are enabled. Execution still requires the same capabilities as before.
+
+= 1.0.157 =
+* Fix: the settings page died with a critical error (memory exhausted) on sites with tens of thousands of users. The User Roles selector loaded every full user object, with all its meta, just to print names and emails and to filter by role in PHP. It now resolves role membership with an IDs-only query filtered by role, and loads users with only the columns it prints (ID, display name, email). The rendered selector is identical.
+
+= 1.0.156 =
+* Fix: on phone-width screens the settings switches rendered squashed (a 4px line with the knob sticking out). The mobile rule that gives switches a 44px tap area added 10px of vertical padding while the switch height stayed 24px with border-box sizing, so the slider track collapsed to 4px. The switch is now 44px tall in that rule, so the track stays 24px and centred, with the knob centred on it.
+
+= 1.0.155 =
+* Fix: Plugin Check fixes: the pagination counters of the fallback table are now passed through absint() before printing, as the checker requires for unescaped output. The printed text is identical.
+
+= 1.0.154 =
+* Improvement: the suite button classes (.mailpn-btn, .mailpn-btn-mini, .mailpn-btn-transparent) now pin their essential properties (background, color, font, padding, border, radius, height) with !important in the plugin stylesheet, so themes can no longer restyle them, and they never render a text shadow (text-shadow: none !important).
+
+= 1.0.153 =
+* Fix: the plugin text domain is now actually loaded, so the plugin interface is translated again.
+
+
+= 1.0.152 =
+* Improvement: Tutorial navigation buttons (Get Started, Next, Finish Tutorial) are now text-only, with no icons. Icon-only buttons with tooltips are unchanged.
+= 1.0.151 =
+* Improvement: all loading states now use the official MAILPN_Data::mailpn_loader() loader. The custom table spinner, the import wizard's CSS spinner, the QR scanner spinner, the spinning refresh icon in the statistics popup and every visible "Loading..." text (admin error log, import placeholders, busy buttons) were replaced with the official loader (mini loader on busy buttons); the orphaned spinner CSS was removed.
+
+= 1.0.150 =
+* Improvement: all popups are now generated only with the plugin popup class (mailpn-popup + shared mailpn-popup-overlay + MAILPN_Popups API). The Distribution Lists create/edit dialog no longer uses its own custom modal (mailpn-dl-modal overlay/content CSS and JS handlers removed) and opens through MAILPN_Popups like every other MailPN popup; the QR code script no longer builds its own error overlay or references the removed QR modal markup, and the duplicate custom positioning CSS of the resend errors popup was removed (it already used the popup class).
+
+= 1.0.148 =
+* Fix: the AI abilities existence check no longer calls wp_get_ability()/wp_get_ability_category() (they trigger a WP_Abilities_Registry::get_registered "Ability not found" _doing_it_wrong notice for abilities that are not registered yet). Only the notice-free wp_has_ability()/wp_has_ability_category() checks are used now.
+
+
+= 1.0.147 =
+* Fix: switch slider knobs are now vertically centred on the track in every variant and switches no longer shrink in flex rows; settings footer icons no longer show a link underline.
+
+= 1.0.146 =
+* Fix: notifications sent to Telegram, WhatsApp and SMS no longer show HTML entities literally (for example "&amp;" in the site name or "&euro;" in a price); entities are decoded before the message leaves WordPress.
+
+= 1.0.145 =
+* Fix: the welcome tutorial popup now scrolls internally: the step body scrolls inside the box while the header and footer stay fixed (sticky), so the last options and the Finish button are always reachable, also on mobile.
+
+= 1.0.144 =
+* Buttons carry text only (no decorative icons); the booking configuration popup is titled Configuration with a plain Save button.
+
+
+= 1.0.142 =
+* Fix: buttons can no longer stretch to giant heights in flex column layouts (landscape phones).
+
+= 1.0.141 =
+* Full i18n review (7 languages): fixed plural/context translation lookups, false friends, untranslated strings and informal address forms; regenerated .po/.mo/.l10n.php.
 
 = 1.0.140 =
 * Mobile/tablet usability (360/768/1024px, desktop unchanged): tab bars scroll horizontally instead of squeezing tabs, dropdown menus stay inside the viewport, buttons/icon buttons (were 32px), popup close, banner and settings-footer controls reach 44px touch targets, form fields use 16px on phones so iOS Safari does not auto-zoom, email/history/stats tables scroll inside their containers instead of pushing the page sideways, popups keep a tablet margin and go full-screen with dynamic viewport height and safe-area padding on phones, the fixed 800px popup player and 50px recipe padding no longer overflow small screens, muted table text and the outline button variant meet contrast on small screens, and keyboard focus is visible on tabs/buttons. No new strings, no JS or markup changes.

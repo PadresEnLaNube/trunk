@@ -117,17 +117,19 @@ class MAILPN_Tutorial
         <ul class="mailpn-tutorial-features">
           <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Create and manage unlimited email templates', 'mailpn'); ?></li>
           <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Schedule and queue email delivery', 'mailpn'); ?></li>
-          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Track email opens, clicks, bounces and unsubscribes', 'mailpn'); ?></li>
-          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Import contacts from ActiveCampaign, Mailchimp, MailPoet, Klaviyo and Brevo', 'mailpn'); ?></li>
-          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Organize subscribers with distribution lists', 'mailpn'); ?></li>
-          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Suppression list, A/B subject testing and dynamic segments', 'mailpn'); ?></li>
-          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Multichannel notifications via email, Telegram, WhatsApp and SMS', 'mailpn'); ?></li>
+          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Track email opens and clicks', 'mailpn'); ?></li>
+          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Full SMTP configuration and customization', 'mailpn'); ?></li>
+          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Import subscribers from Mailchimp, ActiveCampaign, MailPoet, Klaviyo or Brevo', 'mailpn'); ?></li>
+          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Target WooCommerce buyers by product or category', 'mailpn'); ?></li>
+          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Send multichannel notifications via Telegram, WhatsApp and SMS', 'mailpn'); ?></li>
+          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Dynamic segments that recalculate at send time', 'mailpn'); ?></li>
+          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Pre-send review: check recipients and settings before confirming', 'mailpn'); ?></li>
         </ul>
       </div>
       <div class="mailpn-tutorial-footer">
         <?php self::render_progress(1, 5); ?>
         <button type="button" class="mailpn-btn mailpn-btn-mini mailpn-tutorial-next">
-          <?php esc_html_e('Get Started', 'mailpn'); ?> <i class="material-icons-outlined">arrow_forward</i>
+          <?php esc_html_e('Get Started', 'mailpn'); ?> 
         </button>
       </div>
     </div>
@@ -246,6 +248,8 @@ class MAILPN_Tutorial
           <li><i class="material-icons-outlined">mail</i> <a href="<?php echo esc_url(admin_url('post-new.php?post_type=mailpn_mail')); ?>"><?php esc_html_e('Create your first campaign (MailPN > Campaigns > Add new)', 'mailpn'); ?></a></li>
           <li><i class="material-icons-outlined">dashboard</i> <?php esc_html_e('Monitor email activity under MailPN > Statistics', 'mailpn'); ?></li>
           <li><i class="material-icons-outlined">analytics</i> <?php esc_html_e('Track opens and clicks under MailPN > Sendings', 'mailpn'); ?></li>
+          <li><i class="material-icons-outlined">import_export</i> <a href="<?php echo esc_url(admin_url('admin.php?page=mailpn_imports')); ?>"><?php esc_html_e('Import subscribers from another platform (MailPN > Imports)', 'mailpn'); ?></a></li>
+          <li><i class="material-icons-outlined">list</i> <a href="<?php echo esc_url(admin_url('admin.php?page=mailpn_distribution_lists')); ?>"><?php esc_html_e('Organize subscribers into lists (MailPN > Distribution Lists)', 'mailpn'); ?></a></li>
         </ul>
         <p class="mailpn-tutorial-tip">
           <i class="material-icons-outlined">help_outline</i>
@@ -262,10 +266,10 @@ class MAILPN_Tutorial
         <?php self::render_progress(5, 5); ?>
         <div class="mailpn-tutorial-navigation">
           <button type="button" class="mailpn-btn mailpn-btn-mini mailpn-btn-transparent mailpn-tutorial-prev">
-            <i class="material-icons-outlined">arrow_back</i> <?php esc_html_e('Back', 'mailpn'); ?>
+             <?php esc_html_e('Back', 'mailpn'); ?>
           </button>
           <button type="button" class="mailpn-btn mailpn-btn-mini mailpn-tutorial-finish">
-            <?php esc_html_e('Finish Tutorial', 'mailpn'); ?> <i class="material-icons-outlined">done</i>
+            <?php esc_html_e('Finish Tutorial', 'mailpn'); ?> 
           </button>
         </div>
       </div>
@@ -303,10 +307,10 @@ class MAILPN_Tutorial
     ?>
     <div class="mailpn-tutorial-navigation">
       <button type="button" class="mailpn-btn mailpn-btn-mini mailpn-btn-transparent mailpn-tutorial-prev">
-        <i class="material-icons-outlined">arrow_back</i> <?php esc_html_e('Back', 'mailpn'); ?>
+         <?php esc_html_e('Back', 'mailpn'); ?>
       </button>
       <button type="button" class="mailpn-btn mailpn-btn-mini mailpn-tutorial-next">
-        <?php esc_html_e('Next', 'mailpn'); ?> <i class="material-icons-outlined">arrow_forward</i>
+        <?php esc_html_e('Next', 'mailpn'); ?> 
       </button>
     </div>
     <?php

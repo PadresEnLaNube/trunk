@@ -200,3 +200,30 @@
 @media (max-width: 480px) {
   .mailpn-gallery { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 8px; }
 }
+
+/* pn-suite-popup-zindex-20261220: suite popups above cookies button/banner (999900-999930) */
+.mailpn-popup-overlay{z-index:1000000!important}
+.mailpn-popup{z-index:1000010!important}
+.mailpn-popup-content{z-index:1000020!important}
+.mailpn-resend-popup{z-index:1000010!important}
+.mailpn-tooltip-box,.hostpn-tooltip-box{z-index:1000100!important}
+.mailpn-tutorial-overlay{z-index:1000200!important}
+.mailpn-tutorial-spotlight{z-index:1000210!important}
+.mailpn-tutorial-box{z-index:1000220!important}
+.mailpn-main-message{z-index:1000300!important}
+
+/* Pre-send review popup content (1.0.168): the summary was plain
+   stacked text. The recipients list becomes a soft box with its
+   own scroll, the detail rows get a clear separation with aligned
+   labels, and the loading row (spinner + text) is laid out
+   horizontally and centred. Scoped to this popup only. */
+#mailpn-send-review-loading{display:flex;align-items:center;justify-content:center;gap:10px;padding:24px 0}
+#mailpn-send-review-content .mailpn-send-review-recipients{list-style:none;margin:0 0 14px;padding:10px 14px;border:1px solid #e2e4e7;border-radius:6px;background-color:#f6f7f7;max-height:180px;overflow-y:auto}
+#mailpn-send-review-content .mailpn-send-review-recipients li{margin:0;padding:3px 0;word-break:break-word}
+#mailpn-send-review-content>div{display:flex;gap:10px;padding:7px 0;margin-bottom:0;border-bottom:1px solid #eee}
+#mailpn-send-review-content>div:last-child{border-bottom:none}
+#mailpn-send-review-content>div strong{flex:0 0 150px}
+#mailpn-send-review-content>div span{flex:1 1 auto;min-width:0;word-break:break-word}
+@media (max-width:480px){
+  #mailpn-send-review-content>div strong{flex-basis:110px}
+}

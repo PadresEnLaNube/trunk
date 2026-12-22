@@ -168,6 +168,10 @@
 .mailpn-sc-collapsed .mailpn-sc-list {
     display: none;
 }
+.mailpn-sc-expanded .mailpn-sc-list {
+    display: inline-flex;
+    position: static;
+}
 .mailpn-sc-item {
     display: inline-flex;
     align-items: center;
@@ -725,23 +729,6 @@ body.folded .mailpn-settings-footer{left:36px}
   color: #1d2327;
 }
 
-/* Make resend popup visible and centered */
-.mailpn-resend-popup {
-  display: none;
-  position: fixed;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  z-index: 999999;
-  max-height: 90vh;
-  overflow-y: auto;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
-}
-
-.mailpn-resend-popup.mailpn-popup-active {
-  display: block;
-}
-
 
 /* Errors count info */
 .mailpn-errors-count-info {
@@ -1143,3 +1130,96 @@ body.folded .mailpn-settings-footer{left:36px}
 .wrap :is(a, button, input, select, textarea, [tabindex]):focus-visible {
   outline: 2px solid #2271b1; outline-offset: 2px;
 }
+
+/* pn-suite-selector-overflow-fix: selectors/forms never exceed their container (mobile) */
+[class*="-input-wrapper"],[class*="-selector"],[class*="-selector__control"],[class*="-selector__menu"]{box-sizing:border-box;max-width:100%;min-width:0}
+[class*="-input-wrapper"] select,[class*="-input-wrapper"] textarea,[class*="-input-wrapper"] input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]){box-sizing:border-box;width:100%;max-width:100%;min-width:0}
+[class*="-input-wrapper"] select,select[class*="-field"]{box-sizing:border-box;max-width:100%;min-width:0;text-overflow:ellipsis;white-space:nowrap;overflow:hidden}
+[class*="-selector__value-container"]{box-sizing:border-box;min-width:0;max-width:100%}
+[class*="-selector__single-value"],[class*="-selector__placeholder"],[class*="-selector__multi-value__label"]{min-width:0;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+[class*="-selector__input"]{box-sizing:border-box;min-width:0!important;max-width:100%}
+[class*="-selector__menu"]{left:0;right:auto;width:100%;overflow-x:hidden}
+[class*="-selector__option"]{box-sizing:border-box;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+[class*="-selector__search"] input{box-sizing:border-box;width:100%;max-width:100%;min-width:0}
+@media (max-width:782px){[class*="-input-wrapper"] select,[class*="-input-wrapper"] textarea,[class*="-input-wrapper"] input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]){font-size:16px}}
+
+/* pn-suite-compact-settings-footer: icon-only footer actions + compact Save, one line */
+.mailpn-settings-footer{height:auto!important;min-height:52px;padding-bottom:env(safe-area-inset-bottom,0px)}
+.mailpn-settings-footer-inner,.mailpn-settings-footer-content{display:flex!important;align-items:center;flex-wrap:nowrap!important;gap:8px;width:100%;box-sizing:border-box;padding:6px 12px}
+.mailpn-settings-footer-left{display:flex;align-items:center;gap:6px;flex:0 1 auto;min-width:0;flex-wrap:nowrap!important}
+.mailpn-settings-footer-right{display:flex;align-items:center;gap:6px;flex-wrap:nowrap!important;margin-left:auto;flex:0 0 auto}
+.mailpn-settings-footer-version{white-space:nowrap}
+.mailpn-settings-footer .mailpn-settings-footer-icon-btn,.mailpn-settings-footer-left a.mailpn-settings-footer-icon-btn{width:36px!important;height:36px!important;min-width:36px!important;padding:0!important;gap:0!important;display:inline-flex;align-items:center;justify-content:center;position:relative;flex:0 0 auto;text-decoration:none}
+.mailpn-settings-footer .mailpn-settings-footer-icon-btn .material-icons-outlined,.mailpn-settings-footer .mailpn-settings-footer-icon-btn .material-symbols-outlined{font-size:20px;line-height:1}
+.mailpn-settings-footer .mailpn-settings-footer-icon-btn>span:not(.material-icons-outlined):not(.material-symbols-outlined):not([class*="badge"]){display:none!important}
+.mailpn-settings-footer [class*="rp-badge"]{position:absolute;top:-5px;right:-5px;min-width:16px;height:16px;padding:0 4px;border-radius:999px;font-size:10px;line-height:16px;text-align:center}
+.mailpn-settings-footer [id$="-save"],.mailpn-settings-footer [id$="-save-settings"]{height:38px;padding:0 14px!important;white-space:nowrap;flex:0 0 auto;margin:0}
+.mailpn-tooltip-box,.hostpn-tooltip-box{z-index:100002!important}
+@media (max-width:782px){
+.mailpn-settings-footer-inner,.mailpn-settings-footer-content{padding:6px 8px;gap:6px}
+.mailpn-settings-footer-plugin-name{display:none!important}
+.mailpn-settings-footer-version{font-size:11px}
+.mailpn-settings-footer-right{gap:5px}
+}
+
+/* pn-suite-settings-style-mailpn-reference */
+body.wp-admin .mailpn-options-fields{box-sizing:border-box;padding-left:20px;padding-right:20px}
+body.wp-admin .mailpn-section-wrapper{margin:0 0 6px}
+body.wp-admin .mailpn-section-wrapper>.mailpn-toggle{display:block;padding:14px 2px;text-decoration:none}
+body.wp-admin .mailpn-section-wrapper>.mailpn-toggle label{color:var(--mailpn-color-main);font-size:17px;font-weight:600;line-height:1.35;letter-spacing:0;background:transparent}
+body.wp-admin .mailpn-section-wrapper>.mailpn-toggle i.material-icons-outlined,body.wp-admin .mailpn-section-wrapper>.mailpn-toggle i.material-symbols-outlined{color:var(--mailpn-color-main);font-size:24px!important;width:24px;height:24px;line-height:24px;vertical-align:middle}
+body.wp-admin .mailpn-section-wrapper>.mailpn-toggle-content{border-left:2px solid var(--mailpn-color-main);padding-left:18px}
+body.wp-admin .mailpn-input-wrapper .mailpn-p-10{padding:10px}
+@media (max-width:782px){
+ body.wp-admin .mailpn-options-fields{padding-left:10px;padding-right:10px}
+ body.wp-admin .mailpn-section-wrapper{margin:0 0 4px;padding-left:0;padding-right:0}
+ body.wp-admin .mailpn-section-wrapper>.mailpn-toggle{padding:16px 0}
+ body.wp-admin .mailpn-section-wrapper>.mailpn-toggle label{font-size:17px}
+ body.wp-admin .mailpn-section-wrapper>.mailpn-toggle-content{padding-left:14px}
+ body.wp-admin .mailpn-input-wrapper .mailpn-p-10{padding:10px}
+}
+/* /pn-suite-settings-style-mailpn-reference */
+
+/* pn-suite-settings-density-20261220: borderless icons, half section spacing, wider content, slim footer */
+.mailpn-settings-footer{min-height:44px!important;padding-bottom:env(safe-area-inset-bottom,0px)}
+.mailpn-settings-footer-inner,.mailpn-settings-footer-content{padding:4px 10px!important;gap:6px}
+.mailpn-settings-footer .mailpn-settings-footer-icon-btn,.mailpn-settings-footer-left a.mailpn-settings-footer-icon-btn{border:none!important;box-shadow:none!important;background:transparent!important;width:32px!important;height:32px!important;min-width:32px!important}
+.mailpn-settings-footer [id$="-save"],.mailpn-settings-footer [id$="-save-settings"]{height:34px!important;padding:0 12px!important;line-height:1}
+body.wp-admin .mailpn-options-fields{padding-left:10px!important;padding-right:10px!important}
+body.wp-admin .mailpn-section-wrapper{margin:0 0 3px!important}
+body.wp-admin .mailpn-section-wrapper>.mailpn-toggle{padding:7px 2px!important}
+body.wp-admin .mailpn-section-wrapper>.mailpn-toggle-content{padding-left:12px}
+@media (max-width:782px){
+.mailpn-settings-footer-inner,.mailpn-settings-footer-content{padding:3px 6px!important;gap:4px}
+body.wp-admin .mailpn-options-fields{padding-left:4px!important;padding-right:4px!important}
+body.wp-admin .mailpn-section-wrapper{margin:0 0 2px!important}
+body.wp-admin .mailpn-section-wrapper>.mailpn-toggle{padding:8px 0!important}
+body.wp-admin .mailpn-section-wrapper>.mailpn-toggle-content{padding-left:10px}
+}
+
+/* pn-suite-settings-density-v2-20261220: compact buttons and sections */
+body.wp-admin .mailpn-options-fields .mailpn-btn,body.wp-admin .mailpn-options-fields .mailpn-btn-mini,body.wp-admin .mailpn-options-fields .mailpn-btn-small{min-height:36px!important;height:auto!important;padding:6px 16px!important;line-height:1.25!important}
+body.wp-admin .mailpn-options-fields .mailpn-btn-mini{padding:4px 14px!important}
+.mailpn-settings-footer{min-height:40px!important}
+.mailpn-settings-footer-inner,.mailpn-settings-footer-content{padding:2px 8px!important}
+.mailpn-settings-footer [id$="-save"],.mailpn-settings-footer [id$="-save-settings"]{height:32px!important;min-height:32px!important;padding:0 12px!important}
+body.wp-admin .mailpn-section-wrapper{margin:0!important}
+body.wp-admin .mailpn-section-wrapper>.mailpn-toggle{padding:4px 2px!important}
+body.wp-admin .mailpn-section-wrapper>.mailpn-toggle label{line-height:1.2!important}
+body.wp-admin .mailpn-input-wrapper .mailpn-p-10{padding:4px!important}
+@media (max-width:782px){
+body.wp-admin .mailpn-options-fields .mailpn-btn,body.wp-admin .mailpn-options-fields .mailpn-btn-mini,body.wp-admin .mailpn-options-fields .mailpn-btn-small{min-height:36px!important;padding:5px 14px!important}
+body.wp-admin .mailpn-section-wrapper{margin:0!important}
+body.wp-admin .mailpn-section-wrapper>.mailpn-toggle{padding:3px 0!important}
+body.wp-admin .mailpn-section-wrapper>.mailpn-toggle label{font-size:16px!important;line-height:1.2!important}
+body.wp-admin .mailpn-input-wrapper .mailpn-p-10{padding:3px!important}
+.mailpn-settings-footer-inner,.mailpn-settings-footer-content{padding:2px 6px!important}
+}
+/* pn-suite-footer-icons-no-underline-20261220: settings footer icons never show the link
+   underline (it leaked onto the Material icon ligature, e.g. the
+   dashboard icon). */
+.mailpn-settings-footer a, .mailpn-settings-footer a:hover, .mailpn-settings-footer a:focus,
+.mailpn-settings-footer-icon-btn, .mailpn-settings-footer-icon-btn:hover, .mailpn-settings-footer-icon-btn:focus,
+.mailpn-settings-footer-labelled-btn, .mailpn-settings-footer-labelled-btn:hover,
+.mailpn-settings-footer-labeled-btn, .mailpn-settings-footer-labeled-btn:hover { text-decoration: none !important; }
+.mailpn-settings-footer .material-icons-outlined { text-decoration: none !important; }

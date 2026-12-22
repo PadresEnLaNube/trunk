@@ -536,7 +536,7 @@ class MAILPN_Dashboard {
 							<?php if ($user): ?>
 								<?php if ($user_id > 0): ?>
 									<a href="<?php echo esc_url(admin_url('user-edit.php?user_id=' . $user_id)); ?>" class="mailpn-color-main-0 mailpn-font-weight-bold" target="_blank">
-										<i class="material-icons-outlined mailpn-vertical-align-middle mailpn-font-size-20 mailpn-color-main-0">person</i>
+										
 										#<?php echo esc_html($user_id); ?> <?php echo esc_html($user->first_name . ' ' . $user->last_name); ?>
 									</a>
 									(<a href="mailto:<?php echo esc_attr($user->user_email); ?>" target="_blank"><?php echo esc_html($user->user_email); ?></a>)
@@ -608,7 +608,7 @@ class MAILPN_Dashboard {
 					</td>
 					<td>
 						<a href="<?php echo esc_url($url); ?>" target="_blank" class="mailpn-stats-link" title="<?php echo esc_attr($url); ?>">
-							<span class="material-icons-outlined mailpn-stats-tbl-icon">link</span>
+							
 							<?php echo esc_html($display_url); ?>
 						</a>
 					</td>
@@ -769,43 +769,6 @@ class MAILPN_Dashboard {
 						<?php endforeach; ?>
 					</select>
 				</div>
-			</div>
-
-			<!-- Quick links -->
-			<?php
-			$draft_count = (int) wp_count_posts('mailpn_mail')->draft;
-			$templates_url = admin_url('edit.php?post_type=mailpn_mail');
-			$drafts_url    = admin_url('edit.php?post_type=mailpn_mail&post_status=draft');
-			$imports_url   = admin_url('admin.php?page=mailpn_imports');
-			$lists_url     = admin_url('admin.php?page=mailpn_distribution_lists');
-			$settings_url  = admin_url('admin.php?page=mailpn_options');
-			?>
-			<div class="mailpn-stats-quick-links">
-				<a href="<?php echo esc_url($templates_url); ?>" class="mailpn-stats-quick-link">
-					<span class="material-icons-outlined">campaign</span>
-					<?php esc_html_e('Campaigns', 'mailpn'); ?>
-				</a>
-				<?php if ($draft_count > 0) : ?>
-				<a href="<?php echo esc_url($drafts_url); ?>" class="mailpn-stats-quick-link mailpn-stats-quick-link-highlight">
-					<span class="material-icons-outlined">edit_note</span>
-					<?php
-					/* translators: %d: number of draft campaigns */
-					printf(esc_html__('%d Drafts', 'mailpn'), $draft_count);
-					?>
-				</a>
-				<?php endif; ?>
-				<a href="<?php echo esc_url($imports_url); ?>" class="mailpn-stats-quick-link">
-					<span class="material-icons-outlined">cloud_download</span>
-					<?php esc_html_e('Imports', 'mailpn'); ?>
-				</a>
-				<a href="<?php echo esc_url($lists_url); ?>" class="mailpn-stats-quick-link">
-					<span class="material-icons-outlined">groups</span>
-					<?php esc_html_e('Distribution Lists', 'mailpn'); ?>
-				</a>
-				<a href="<?php echo esc_url($settings_url); ?>" class="mailpn-stats-quick-link">
-					<span class="material-icons-outlined">settings</span>
-					<?php esc_html_e('Settings', 'mailpn'); ?>
-				</a>
 			</div>
 
 			<!-- Analytics stat widgets -->

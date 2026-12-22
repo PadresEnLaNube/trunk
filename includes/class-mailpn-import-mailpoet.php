@@ -363,89 +363,15 @@ class MAILPN_Import_MailPoet {
 		$first_name = isset( $subscriber['first_name'] ) ? sanitize_text_field( $subscriber['first_name'] ) : '';
 		$last_name  = isset( $subscriber['last_name'] ) ? sanitize_text_field( $subscriber['last_name'] ) : '';
 
-		// Extract external updated timestamp for fast skip comparison
-		$external_updated = isset( $subscriber['updated_at'] ) ? sanitize_text_field( $subscriber['updated_at'] ) : '';
-
 		$existing_user_id = email_exists( $email );
 
 		if ( $existing_user_id ) {
-			// Fast skip: compare external updated timestamp with stored value
-			if ( ! empty( $external_updated ) ) {
-				$stored_updated = get_user_meta( $existing_user_id, 'mailpn_import_external_updated', true );
-				if ( $stored_updated === $external_updated ) {
-					return [
-						'status'  => 'skipped',
-						'message' => sprintf(
-							/* translators: %s: user email address */
-							__( 'Skipped existing user (no changes): %s', 'mailpn' ),
-							$email
-						),
-					];
-				}
-			}
-
-			// Check if anything actually needs updating
-			$needs_update    = false;
-			$current_active  = get_user_meta( $existing_user_id, 'userspn_newsletter_active', true );
-			$current_source  = get_user_meta( $existing_user_id, 'mailpn_import_source', true );
-			$current_notif   = get_user_meta( $existing_user_id, 'userspn_notifications', true );
-
-			if ( ! $current_active ) {
-				$needs_update = true;
-			}
-			if ( $current_source !== 'mailpoet' ) {
-				$needs_update = true;
-			}
-			if ( $enable_notifications && $current_notif !== 'on' ) {
-				$needs_update = true;
-			}
-
-			if ( ! $needs_update ) {
-				$existing_lists = get_user_meta( $existing_user_id, 'mailpn_user_list' );
-				foreach ( $mp_lists as $mp_list_id ) {
-					$list_post_id = self::get_or_create_list_for_mp_id( absint( $mp_list_id ) );
-					if ( $list_post_id && ! in_array( $list_post_id, $existing_lists, false ) ) {
-						$needs_update = true;
-						break;
-					}
-				}
-			}
-
-			if ( ! $needs_update ) {
-				$existing_tags = get_user_meta( $existing_user_id, 'mailpn_user_tag' );
-				foreach ( $mp_tags as $tag ) {
-					$tag = sanitize_text_field( $tag );
-					if ( ! empty( $tag ) && ! in_array( $tag, $existing_tags, true ) ) {
-						$needs_update = true;
-						break;
-					}
-				}
-			}
-
-			if ( ! $needs_update ) {
-				// Store external timestamp so next import skips fast
-				if ( ! empty( $external_updated ) ) {
-					update_user_meta( $existing_user_id, 'mailpn_import_external_updated', $external_updated );
-				}
-				return [
-					'status'  => 'skipped',
-					'message' => sprintf(
-						/* translators: %s: user email address */
-						__( 'Skipped existing user (no changes): %s', 'mailpn' ),
-						$email
-					),
-				];
-			}
-
 			update_user_meta( $existing_user_id, 'userspn_newsletter_active', true );
 			if ( $enable_notifications ) {
 				update_user_meta( $existing_user_id, 'userspn_notifications', 'on' );
 			}
 			update_user_meta( $existing_user_id, 'mailpn_import_source', 'mailpoet' );
 			update_user_meta( $existing_user_id, 'mailpn_import_date', time() );
-			if ( ! empty( $external_updated ) ) {
-				update_user_meta( $existing_user_id, 'mailpn_import_external_updated', $external_updated );
-			}
 
 			self::assign_lists_and_tags( $existing_user_id, $mp_lists, $mp_tags );
 
@@ -502,9 +428,6 @@ class MAILPN_Import_MailPoet {
 		}
 		update_user_meta( $user_id, 'mailpn_import_source', 'mailpoet' );
 		update_user_meta( $user_id, 'mailpn_import_date', time() );
-		if ( ! empty( $external_updated ) ) {
-			update_user_meta( $user_id, 'mailpn_import_external_updated', $external_updated );
-		}
 
 		self::assign_lists_and_tags( $user_id, $mp_lists, $mp_tags );
 

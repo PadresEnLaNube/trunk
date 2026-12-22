@@ -182,7 +182,7 @@ if (!class_exists('BASEPN_Tables')) {
           <?php echo self::render_pagination(1, $total_pages, $total_items, $per_page); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- render_pagination() escapes its output. ?>
         </div>
         <div class="basepn-table-loading" style="display:none;">
-          <span class="basepn-table-loading__spinner"></span>
+          <?php echo wp_kses_post(MAILPN_Data::mailpn_loader(true)); ?>
         </div>
       </div>
       <?php
@@ -265,7 +265,7 @@ if (!class_exists('BASEPN_Tables')) {
         <span class="basepn-table-pagination__info">
           <?php
           /* translators: 1: start item number, 2: end item number, 3: total number of items */
-          printf(esc_html__('Showing %1$d–%2$d of %3$d', 'mailpn'), $start, $end, $total_items);
+          printf(esc_html__('Showing %1$d–%2$d of %3$d', 'mailpn'), absint($start), absint($end), absint($total_items));
           ?>
         </span>
         <div class="basepn-table-pagination__btns">

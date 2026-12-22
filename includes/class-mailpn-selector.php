@@ -42,16 +42,16 @@ class MAILPN_Selector {
         }
         wp_enqueue_style(
             'mailpn-selector',
-            plugin_dir_url(__FILE__) . 'assets/css/mailpn-selector.css',
+            ( defined( 'MAILPN_URL' ) ? MAILPN_URL : plugin_dir_url( __FILE__ ) ) . 'assets/css/mailpn-selector.css',
             array(),
-            '1.0.0'
+            ( defined( 'MAILPN_DIR' ) && file_exists( MAILPN_DIR . 'assets/css/mailpn-selector.css' ) ? filemtime( MAILPN_DIR . 'assets/css/mailpn-selector.css' ) : ( '1.0.0' ) )
         );
 
         wp_enqueue_script(
             'mailpn-selector',
-            plugin_dir_url(__FILE__) . 'assets/js/mailpn-selector.js',
+            ( defined( 'MAILPN_URL' ) ? MAILPN_URL : plugin_dir_url( __FILE__ ) ) . 'assets/js/mailpn-selector.js',
             array('jquery'),
-            '1.0.0',
+            ( defined( 'MAILPN_DIR' ) && file_exists( MAILPN_DIR . 'assets/js/mailpn-selector.js' ) ? filemtime( MAILPN_DIR . 'assets/js/mailpn-selector.js' ) : ( '1.0.0' ) ),
             true
         );
 

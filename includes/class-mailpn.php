@@ -215,6 +215,7 @@ class MAILPN
 		/**
 		 * The class defining mailing functions.
 		 */
+		require_once MAILPN_DIR . 'includes/class-mailpn-debug.php';
 		require_once MAILPN_DIR . 'includes/class-mailpn-mailing.php';
 
 		/**
@@ -282,11 +283,6 @@ class MAILPN
 		 */
 		require_once MAILPN_DIR . 'includes/class-mailpn-import-brevo.php';
 
-		/**
-		 * The class responsible for the visual flow editor.
-		 */
-		require_once MAILPN_DIR . 'includes/class-mailpn-visual-flow.php';
-
 		$this->mailpn_loader = new MAILPN_Loader();
 	}
 
@@ -300,8 +296,11 @@ class MAILPN
 	 */
 	private function mailpn_load_i18n()
 	{
-		// Translations are loaded by WordPress for the "mailpn" text domain;
-		// no manual load_plugin_textdomain() call (Plugin Check).
+		// Load the text domain directly at boot: the bundled
+		// translations must be registered explicitly or they never
+		// load on sites without wordpress.org language packs.
+		$plugin_i18n = new MAILPN_i18n();
+		$plugin_i18n->mailpn_load_plugin_textdomain();
 
 		// Initialize Polylang integration - use a single, consolidated approach
 		if (class_exists('Polylang')) {
@@ -549,6 +548,15 @@ class MAILPN
 		$this->mailpn_loader->mailpn_add_action('save_post', $plugin_post_type_mail, 'mailpn_save_post');
 		$this->mailpn_loader->mailpn_add_action('manage_mailpn_mail_posts_columns', $plugin_post_type_mail, 'mailpn_mail_posts_columns');
 		$this->mailpn_loader->mailpn_add_action('manage_mailpn_mail_posts_custom_column', $plugin_post_type_mail, 'mailpn_mail_posts_custom_column', 10, 2);
+
+		// Pre-send review (1.0.164): summary endpoint, its script and
+		// the "Send the email" wording of the publish action.
+		$this->mailpn_loader->mailpn_add_action('wp_ajax_mailpn_send_review', $plugin_post_type_mail, 'mailpn_ajax_send_review');
+		$this->mailpn_loader->mailpn_add_action('admin_enqueue_scripts', $plugin_post_type_mail, 'mailpn_enqueue_send_review');
+		$this->mailpn_loader->mailpn_add_filter('gettext', $plugin_post_type_mail, 'mailpn_filter_publish_button_text', 10, 3);
+		// The classic editor's publish button label is a context
+		// string, so it needs the context filter as well (1.0.165).
+		$this->mailpn_loader->mailpn_add_filter('gettext_with_context', $plugin_post_type_mail, 'mailpn_filter_publish_button_text_with_context', 10, 4);
 
 		// Add meta boxes and related hooks for rec post type
 		$this->mailpn_loader->mailpn_add_action('add_meta_boxes', $plugin_post_type_rec, 'mailpn_add_meta_box');

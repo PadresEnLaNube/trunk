@@ -7,7 +7,7 @@
 
     // Show loading if expanding
     if (load_all) {
-      $('.mailpn-errors-list-container').html('<p class="mailpn-loading-text">Loading all errors...</p>');
+      $('.mailpn-errors-list-container').html('<div class="mailpn-waiting mailpn-display-block"><div class="mailpn-loader-circle-waiting"><div></div><div></div><div></div><div></div></div></div>');
     }
 
     var data_get_errors = {
@@ -63,7 +63,7 @@
         if (!showing_all) {
           popup_content += '<div class="mailpn-load-all-errors">';
           popup_content += '<button class="mailpn-btn mailpn-btn-link mailpn-btn-load-all-errors" data-post-id="' + post_id + '">';
-          popup_content += '<i class="material-icons-outlined">expand_more</i> ';
+          popup_content += ' ';
           popup_content += (mailpn_i18n.load_all_errors || 'Load all {count} errors').replace('{count}', total_errors);
           popup_content += '</button>';
           popup_content += '</div>';
@@ -384,7 +384,7 @@
       // Add resume button if paused
       if (result.is_paused) {
         popup_content += '<button class="mailpn-btn mailpn-btn-mini mailpn-btn-transparent mailpn-btn-resume-queue">';
-        popup_content += '<i class="material-icons-outlined">play_arrow</i> ';
+        popup_content += ' ';
         popup_content += (mailpn_i18n.resume_queue || 'Resume Queue');
         popup_content += '</button>';
       }
@@ -545,7 +545,7 @@
       popup_content += '<h4>' + (mailpn_i18n.global_error_log || 'Global Error Log') + '</h4>';
       popup_content += '<p class="mailpn-mb-10"><small>' + (mailpn_i18n.global_error_log_desc || 'Recent errors from all email sending attempts') + '</small></p>';
       popup_content += '<div id="mailpn-global-error-log-content" class="mailpn-global-error-log-content">';
-      popup_content += '<div class="mailpn-loading mailpn-display-inline-block"><div class="mailpn-loader-circle-waiting"><div></div><div></div><div></div><div></div></div></div> ' + (mailpn_i18n.loading || 'Loading') + '...';
+      popup_content += '<div class="mailpn-loading mailpn-display-inline-block"><div class="mailpn-loader-circle-waiting"><div></div><div></div><div></div><div></div></div></div>';
       popup_content += '</div>';
       popup_content += '<div class="mailpn-popup-buttons mailpn-mt-10">';
       popup_content += '<button class="mailpn-btn mailpn-btn-mini mailpn-btn-transaparent mailpn-btn-view-full-error-log">' + (mailpn_i18n.view_full_log || 'View Full Log') + '</button>';
@@ -623,7 +623,7 @@
   $(document).on('click', '.mailpn-btn-view-full-error-log', function(e) {
     e.preventDefault();
     loadGlobalErrorLog(100);
-    $(this).prop('disabled', true).text(mailpn_i18n.loading || 'Loading...');
+    $(this).prop('disabled', true).html('<span class="mailpn-loader-circle-waiting" style="display:inline-block;vertical-align:middle;width:16px;height:16px;margin-right:4px"><span></span><span></span><span></span><span></span></span>');
     var btn = $(this);
     setTimeout(function() {
       btn.prop('disabled', false).text(mailpn_i18n.view_full_log || 'View Full Log');

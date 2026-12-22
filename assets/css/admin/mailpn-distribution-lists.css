@@ -1,7 +1,17 @@
 /* ── Distribution Lists Page ── */
-/* Table structure styles are now provided by basepn-tables.css / mailpn-tables.css */
 
-/* ── Lists Container ── */
+.mailpn-dl-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.mailpn-dl-header h1 {
+  margin: 0;
+}
+
+/* ── Lists Table ── */
 
 .mailpn-dl-lists-container {
   background: #fff;
@@ -11,20 +21,32 @@
   margin-bottom: 20px;
 }
 
-/* ── Checkbox Column ── */
-
-.mailpn-dl-th-check,
-.mailpn-dl-td-check {
-  width: 36px;
-  text-align: center !important;
+.mailpn-dl-table {
+  width: 100%;
+  border-collapse: collapse;
 }
 
-/* ── Row Actions ── */
+.mailpn-dl-table th,
+.mailpn-dl-table td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 13px;
+}
+
+.mailpn-dl-table th {
+  background: #f9f9f9;
+  font-weight: 600;
+  color: #555;
+}
+
+.mailpn-dl-table tr:last-child td {
+  border-bottom: none;
+}
 
 .mailpn-dl-actions {
   display: flex;
-  align-items: center;
-  gap: 2px;
+  gap: 6px;
 }
 
 /* ── Source Badges ── */
@@ -92,6 +114,29 @@
   font-weight: 600;
 }
 
+.mailpn-dl-members-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.mailpn-dl-members-table th,
+.mailpn-dl-members-table td {
+  padding: 8px 12px;
+  text-align: left;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 13px;
+}
+
+.mailpn-dl-members-table th {
+  background: #f9f9f9;
+  font-weight: 600;
+  color: #555;
+}
+
+.mailpn-dl-members-table tr:last-child td {
+  border-bottom: none;
+}
+
 /* ── Tag Pills ── */
 
 .mailpn-dl-tag-pill {
@@ -105,49 +150,66 @@
   margin: 1px 3px;
 }
 
-/* ── Popup Overrides ── */
-
-.mailpn-dl-popup-content {
-  padding: 24px;
-}
-
-.mailpn-dl-popup-label {
-  display: block;
-  margin-bottom: 6px;
-  font-size: 13px;
-  font-weight: 500;
-}
-
-.mailpn-dl-popup-error {
-  color: #c62828;
-  font-size: 12px;
-  margin: 6px 0 0;
-}
-
-.mailpn-dl-popup-footer {
-  display: flex;
-  justify-content: flex-end;
-  gap: 8px;
-  margin-top: 16px;
-}
-
-/* ── Toolbar button icon sizing ── */
-
-.basepn-table-toolbar__right .material-icons-outlined {
-  font-size: 16px;
-}
-
-/* The hidden utility class (.mailpn-display-none-soft, in mailpn.css) can have
-   the same specificity as component classes in this stylesheet, which is enqueued
-   late (inside the page callback).  The two-class selector below outranks it
+/* The hidden utility class (.mailpn-display-none-soft, in mailpn.css) has the
+   same specificity as the panel styles and this stylesheet is enqueued late
+   (inside the page callback), so the two-class selector below outranks it
    regardless of stylesheet order. */
 .mailpn-dl-members-panel.mailpn-display-none-soft {
   display: none;
 }
 
+/* ── Create/Edit popup content (popup shell: .mailpn-popup via MAILPN_Popups) ── */
+
+#mailpn-dl-modal .mailpn-popup-header h3 {
+  margin: 0 0 16px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+#mailpn-dl-modal .mailpn-popup-body {
+  margin-bottom: 20px;
+}
+
+#mailpn-dl-modal .mailpn-popup-body label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #333;
+}
+
+#mailpn-dl-modal .mailpn-popup-body input[type="text"] {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+#mailpn-dl-modal .mailpn-dl-popup-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
 /* ── Responsive ── */
 
 @media (max-width: 600px) {
+  .mailpn-dl-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .mailpn-dl-table th,
+  .mailpn-dl-table td,
+  .mailpn-dl-members-table th,
+  .mailpn-dl-members-table td {
+    padding: 6px 8px;
+    font-size: 12px;
+  }
+
   .mailpn-dl-actions {
     flex-direction: column;
     gap: 4px;

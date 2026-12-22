@@ -400,7 +400,7 @@ msgstr "Color alternatiu"
 
 #: includes/class-mailpn-common.php:195
 msgid "An error has occurred. Please try again in a few minutes."
-msgstr "S'ha produït un error. Torneu-ho a intentar en uns minuts."
+msgstr "S'ha produït un error. Torna-ho a intentar en uns minuts."
 
 #: includes/class-mailpn-ajax.php:80
 #| msgid "An error occurred while checking the BaseCPT."
@@ -469,8 +469,8 @@ msgid ""
 "Are you sure you want to resume the queue? Make sure you have fixed the "
 "issue that caused the errors."
 msgstr ""
-"Segur que vols reprendre la cua? Assegureu-vos d'haver solucionat el "
-"problema que va causar els errors."
+"Segur que vols reprendre la cua? Assegura't d'haver solucionat el problema "
+"que va causar els errors."
 
 #: includes/class-mailpn-forms.php:479
 #, php-format
@@ -492,10 +492,10 @@ msgid ""
 "deliverability score (0-100) and specific recommendations for improving "
 "email delivery and avoiding spam filters."
 msgstr ""
-"Comproveu automàticament la configuració del vostre correu electrònic, "
-"incloent els registres DNS (SPF, DKIM, DMARC, MX), la configuració SMTP i la"
-" configuració del remitent. Proporciona una puntuació de lliurament (0-100) "
-"i recomanacions específiques per millorar el lliurament de correus i evitar "
+"Comprova automàticament la configuració del teu correu electrònic, incloent "
+"els registres DNS (SPF, DKIM, DMARC, MX), la configuració SMTP i la "
+"configuració del remitent. Proporciona una puntuació de lliurament (0-100) i"
+" recomanacions específiques per millorar el lliurament de correus i evitar "
 "els filtres de correu brossa."
 
 #: includes/class-mailpn-settings.php:636
@@ -695,7 +695,7 @@ msgstr "Detalls de clics"
 
 #: includes/class-mailpn-common.php:237
 msgid "Close"
-msgstr "Tancar"
+msgstr "Tanca"
 
 #: includes/class-mailpn-settings.php:293
 msgid "Color for links in emails. Default: #2271b1"
@@ -707,7 +707,7 @@ msgstr "combinacions de colors"
 
 #: includes/class-mailpn-settings.php:265
 msgid "Colors"
-msgstr "Bandera"
+msgstr "Colors"
 
 #: includes/class-mailpn-tutorial.php:118
 msgid "Configure Email Contents"
@@ -739,7 +739,7 @@ msgid ""
 " Outlook, or any custom SMTP server."
 msgstr ""
 "Configura els paràmetres SMTP per garantir un lliurament de correu "
-"electrònic fiable. Connecteu-vos a Gmail, Outlook o qualsevol servidor SMTP "
+"electrònic fiable. Connecta't a Gmail, Outlook o qualsevol servidor SMTP "
 "personalitzat."
 
 #: includes/class-mailpn-settings.php:935
@@ -765,18 +765,17 @@ msgid ""
 "the From Email and From Name that will appear as the sender. After "
 "configuration, test your settings by sending a test email."
 msgstr ""
-"Configura els paràmetres del vostre servidor SMTP per enviar correus "
+"Configura els paràmetres del teu servidor SMTP per enviar correus "
 "electrònics. Per configurar SMTP: 1) Habilita SMTP marcant la casella "
 "\"Habilitar SMTP\". 2) Introdueix el teu host SMTP (p. ex., smtp.gmail.com "
 "per a Gmail, smtp.mail.yahoo.com per a Yahoo). 3) Configura el port SMTP "
 "(normalment 587 per a TLS o 465 per a SSL). 4) Selecciona el tipus de "
-"seguretat (TLS, SSL o Cap). 5) Si el vostre servidor requereix autenticació,"
-" habilita \"Autenticació SMTP\" i introduïu el vostre nom d'usuari i "
+"seguretat (TLS, SSL o Cap). 5) Si el teu servidor requereix autenticació, "
+"habilita \"Autenticació SMTP\" i introdueix el teu nom d'usuari i "
 "contrasenya (per a Gmail, has d'utilitzar una contrasenya d'aplicació, no la"
-" vostra contrasenya habitual). 6) Opcionalment, configureu el correu "
-"electrònic i el nom del remitent que apareixeran com a remitent. Després de "
-"la configuració, proveu la configuració enviant un correu electrònic de "
-"prova."
+" teva contrasenya habitual). 6) Opcionalment, configura el correu electrònic"
+" i el nom del remitent que apareixeran com a remitent. Després de la "
+"configuració, prova la configuració enviant un correu electrònic de prova."
 
 #: includes/class-mailpn-common.php:282
 msgid "Configured"
@@ -800,7 +799,7 @@ msgid ""
 "Consider adding a text/plain version alongside HTML for better compatibility"
 " and deliverability. Many spam filters prefer multipart emails."
 msgstr ""
-"Considereu afegir una versió de text pla juntament amb la versió HTML per a "
+"Considera afegir una versió de text pla juntament amb la versió HTML per a "
 "una millor compatibilitat i lliurament. Molts filtres dspam prefereixen els "
 "correus electrònics multipart."
 
@@ -809,7 +808,7 @@ msgid ""
 "Consider disabling \"Enable open tracking\" in Settings → Email mechanics to"
 " improve deliverability. Spam filters penalize JavaScript in emails."
 msgstr ""
-"Considereu desactivar l'opció \"Habilitar seguiment d'obertura\" a "
+"Considera desactivar l'opció \"Habilitar seguiment d'obertura\" a "
 "Configuració → Mecànica del correu electrònic per millorar l'entregabilitat."
 " Els filtres de correu brossa penalitzen l'ús de JavaScript als correus "
 "electrònics."
@@ -865,7 +864,7 @@ msgstr ""
 
 #: includes/class-mailpn-settings.php:903
 msgid "CPT Slugs"
-msgstr "CPT Slugs"
+msgstr "Slugs de CPT"
 
 #: includes/class-mailpn-tutorial.php:94
 msgid "Create and manage unlimited email templates"
@@ -1038,7 +1037,7 @@ msgid ""
 "DKIM signature not detected. Consider enabling DKIM signing for better email"
 " authentication."
 msgstr ""
-"No s'ha detectat la signatura DKIM. Considereu habilitar la signatura DKIM "
+"No s'ha detectat la signatura DKIM. Considera habilitar la signatura DKIM "
 "per a una millor autenticació del correu electrònic."
 
 #: includes/class-mailpn-ajax.php:1486
@@ -1046,8 +1045,8 @@ msgid ""
 "DKIM signature verification failed. Ensure DKIM is properly configured on "
 "your email server."
 msgstr ""
-"La verificació de la signatura DKIM va fallar. Assegureu-vos que el DKIM "
-"estigui configurat correctament al vostre servidor de correu electrònic."
+"La verificació de la signatura DKIM va fallar. Assegura't que el DKIM "
+"estigui configurat correctament al teu servidor de correu electrònic."
 
 #: includes/class-mailpn-ajax.php:1330
 msgid "DMARC not configured. Recommended for better deliverability."
@@ -1602,7 +1601,7 @@ msgstr "Finalitzar el tutorial"
 #: includes/class-mailpn-mailing.php:2527
 msgid "First of all, access the url below and use any of these credentials:"
 msgstr ""
-"En primer lloc, accediu a la següent URL i utilitzeu qualsevol d'aquestes "
+"En primer lloc, accedeix a la següent URL i utilitza qualsevol d'aquestes "
 "credencials:"
 
 #: includes/class-mailpn-mailing.php:830
@@ -1713,7 +1712,7 @@ msgstr "Anar a les plantilles de MailPN"
 #: includes/class-mailpn-ajax.php:1284
 msgid "Go to Settings → Email contents and configure \"From Email\" field."
 msgstr ""
-"Aneu a Configuració → Contingut del correu electrònic i configureu el camp "
+"Ves a Configuració → Contingut del correu electrònic i configura el camp "
 "\"Correu electrònic del remitent\"."
 
 #: includes/class-mailpn-ajax.php:1385
@@ -1721,9 +1720,8 @@ msgid ""
 "Go to Settings → Email contents and configure a valid email address in "
 "\"From Email\" field."
 msgstr ""
-"Aneu a Configuració → Contingut del correu electrònic i configureu una "
-"adreça de correu electrònic vàlida al camp \"Correu electrònic del "
-"remitent\"."
+"Ves a Configuració → Contingut del correu electrònic i configura una adreça "
+"de correu electrònic vàlida al camp \"Correu electrònic del remitent\"."
 
 #: includes/class-mailpn-ajax.php:2585 includes/class-mailpn-forms.php:678
 msgid "Go to templates"
@@ -1832,25 +1830,24 @@ msgid ""
 "If you activate this option the plugin will remove all options on "
 "deactivation. Please, be careful. This process cannot be undone."
 msgstr ""
-"Si activeu aquesta opció, el plugin eliminarà totes les altres opcions en "
-"desactivar-se. Aneu amb compte, aquest procés és irreversible."
+"Si actives aquesta opció, el plugin eliminarà totes les altres opcions en "
+"desactivar-se. Ves amb compte, aquest procés és irreversible."
 
 #: includes/class-mailpn-settings.php:451
 msgid ""
 "If you complete this field the contents after the password creation link of "
 "the email will be customized with your information."
 msgstr ""
-"Si completeu aquest camp, el contingut després de l'enllaç de creació de "
-"contrasenya del correu electrònic es personalitzarà amb la vostra "
-"informació."
+"Si completes aquest camp, el contingut després de l'enllaç de creació de "
+"contrasenya del correu electrònic es personalitzarà amb la teva informació."
 
 #: includes/class-mailpn-settings.php:479
 msgid ""
 "If you complete this field the contents after the reset password link of the"
 " email will be customized with your information."
 msgstr ""
-"Si completeu aquest camp, el contingut després de l'enllaç de restabliment "
-"de contrasenya del correu electrònic es personalitzarà amb la vostra "
+"Si completes aquest camp, el contingut després de l'enllaç de restabliment "
+"de contrasenya del correu electrònic es personalitzarà amb la teva "
 "informació."
 
 #: includes/class-mailpn-settings.php:442
@@ -1858,22 +1855,20 @@ msgid ""
 "If you complete this field the contents before the password creation link of"
 " the email will be customized with your information."
 msgstr ""
-"Si completeu aquest camp, el contingut abans de l'enllaç de creació de "
-"contrasenya del correu electrònic es personalitzarà amb la vostra "
-"informació."
+"Si completes aquest camp, el contingut abans de l'enllaç de creació de "
+"contrasenya del correu electrònic es personalitzarà amb la teva informació."
 
 #: includes/class-mailpn-settings.php:470
 msgid ""
 "If you complete this field the contents before the reset password link of "
 "the email will be customized with your information."
 msgstr ""
-"Si completeu aquest camp, el contingut abans de l'enllaç de restabliment de "
-"contrasenya del correu electrònic es personalitzarà amb la vostra "
-"informació."
+"Si completes aquest camp, el contingut abans de l'enllaç de restabliment de "
+"contrasenya del correu electrònic es personalitzarà amb la teva informació."
 
 #: includes/class-mailpn-mailing.php:2501
 msgid "If you didn't make this request, ignore this email or"
-msgstr "Si no has fet aquesta sol·licitud, ignoreu aquest correu electrònic o"
+msgstr "Si no has fet aquesta sol·licitud, ignora aquest correu electrònic o"
 
 #: includes/class-mailpn-post-type-mail.php:293
 msgid ""
@@ -1881,7 +1876,7 @@ msgid ""
 "frame selected, after the date and time start, and before the date and time "
 "end."
 msgstr ""
-"Si seleccioneu aquesta opció, el correu electrònic estarà actiu només en el "
+"Si selecciones aquesta opció, el correu electrònic estarà actiu només en el "
 "marc temporal seleccionat, després de la data i hora d'inici, i abans de la "
 "data i hora de finalització."
 
@@ -1892,11 +1887,11 @@ msgid ""
 "receive platform communications from the their user creation. Please, take "
 "into account to add this feature in your policies pages."
 msgstr ""
-"Si activeu aquesta opció, el sistema activarà automàticament les "
+"Si actives aquesta opció, el sistema activarà automàticament les "
 "notificacions dels usuaris en crear comptes nous. Això implica que els "
-"contactes rebran comunicacions de la plataforma des de la creació del vostre"
-" compte. Tingueu en compte que has d'afegir aquesta funció a les vostres "
-"pàgines de polítiques."
+"contactes rebran comunicacions de la plataforma des de la creació del teu "
+"compte. Té en compte que has d'afegir aquesta funció a les teves pàgines de "
+"polítiques."
 
 #: includes/class-mailpn-mailing.php:1670
 #: includes/class-mailpn-post-type-mail.php:1248
@@ -1988,8 +1983,8 @@ msgid ""
 "It looks like the link followed has expired. Please, set your notification "
 "preferences."
 msgstr ""
-"Sembla que l'enllaç que vas seguir ha expirat. Si us plau, configureu les "
-"vostres preferències de notificacions."
+"Sembla que l'enllaç que vas seguir ha expirat. Si us plau, configura les "
+"teves preferències de notificacions."
 
 #: includes/class-mailpn-notifications-manager.php:488
 msgid "Just now"
@@ -2050,7 +2045,7 @@ msgid ""
 "Let us guide you through the main features of this powerful email management"
 " plugin."
 msgstr ""
-"Permeteu-nos guiar-vos a través de les principals característiques d'aquest "
+"Permet-nos guiar-te a través de les principals característiques d'aquest "
 "potent plugin de gestió de correu electrònic."
 
 #: includes/class-mailpn-ajax.php:2551 includes/class-mailpn-forms.php:643
@@ -2116,7 +2111,7 @@ msgstr "Carregant..."
 
 #: includes/class-mailpn-notifications.php:55
 msgid "Login"
-msgstr "Accés"
+msgstr "Inicia sessió"
 
 #: includes/class-mailpn-forms.php:227
 msgid "Lowercase & Uppercase"
@@ -2377,7 +2372,7 @@ msgstr "Grandària de font per a dispositius mòbils (px)"
 
 #: includes/class-mailpn-tutorial.php:220
 msgid "Monitor email activity in the Dashboard"
-msgstr "Superviseu l'activitat del correu electrònic al Tauler de control"
+msgstr "Supervisa l'activitat del correu electrònic al Tauler de control"
 
 #: includes/class-mailpn-mailing.php:1307
 #: includes/class-mailpn-mailing.php:1429
@@ -2468,7 +2463,7 @@ msgstr "No hi ha dades per a aquest període."
 #: includes/class-mailpn-ajax.php:1283
 msgid "No email configured. Configure email in settings first."
 msgstr ""
-"No hi ha correu electrònic configurat. Primer, configureu el correu "
+"No hi ha correu electrònic configurat. Primer, configura el correu "
 "electrònic als paràmetres."
 
 #: includes/class-mailpn-ajax.php:2541
@@ -2831,15 +2826,15 @@ msgstr ""
 
 #: includes/class-mailpn-common.php:196
 msgid "Please create a new user or login to save the information."
-msgstr "Creeu un nou usuari o inicieu sessió per desar la informació."
+msgstr "Crea un nou usuari o inicia sessió per desar la informació."
 
 #: includes/class-mailpn-ajax.php:1687
 msgid "Please enter a search term."
-msgstr "Introduïu un terme de cerca."
+msgstr "Introdueix un terme de cerca."
 
 #: includes/class-mailpn-ajax.php:1603
 msgid "Please provide a valid email address"
-msgstr "Si us plau, proporcioneu una adreça de correu electrònic vàlida."
+msgstr "Si us plau, proporciona una adreça de correu electrònic vàlida."
 
 #: includes/class-mailpn-mailing.php:2501
 msgid "please report it"
@@ -2847,7 +2842,7 @@ msgstr "Si us plau reporta'l"
 
 #: includes/class-mailpn-notifications.php:52
 msgid "Please, login to edit your preferences."
-msgstr "Si us plau, inicieu sessió per editar les vostres preferències."
+msgstr "Si us plau, inicia sessió per editar les teves preferències."
 
 #: includes/class-mailpn-ajax.php:2547 includes/class-mailpn-forms.php:639
 msgid "Plugin"
@@ -2940,7 +2935,7 @@ msgstr "Estat de la cua"
 
 #: includes/class-mailpn-common.php:231
 msgid "Rate limit"
-msgstr "Límit de taxa"
+msgstr "Límit de freqüència"
 
 #: includes/class-mailpn-forms.php:622
 msgid "Re-scan"
@@ -3085,7 +3080,7 @@ msgstr ""
 
 #: includes/class-mailpn-forms.php:622
 msgid "Scan Plugins for Emails"
-msgstr "Escanegeu els complements a la recerca de correus electrònics"
+msgstr "Escanega els complements a la recerca de correus electrònics"
 
 #: includes/class-mailpn-ajax.php:2064
 #, php-format
@@ -3185,11 +3180,11 @@ msgstr "Error en la comprovació de seguretat: cal Nonce."
 
 #: includes/class-mailpn-forms.php:276
 msgid "Select an option"
-msgstr "Seleccioneu una opció"
+msgstr "Selecciona una opció"
 
 #: includes/class-mailpn-common.php:208
 msgid "Select audio"
-msgstr "Seleccionar àudio"
+msgstr "Selecciona un àudio"
 
 #: includes/class-mailpn-common.php:209
 msgid "Select audios"
@@ -3197,7 +3192,7 @@ msgstr "Seleccionar àudios"
 
 #: includes/class-mailpn-common.php:212
 msgid "Select file"
-msgstr "Selecciona fitxer"
+msgstr "Selecciona un fitxer"
 
 #: includes/class-mailpn-common.php:213
 msgid "Select files"
@@ -3214,7 +3209,7 @@ msgstr "Seleccionar imatges"
 #: includes/class-mailpn-settings.php:162
 msgid "Select the font family for email content."
 msgstr ""
-"Seleccioneu la família tipogràfica per al contingut del correu electrònic."
+"Selecciona la família tipogràfica per al contingut del correu electrònic."
 
 #: includes/class-mailpn-post-type-mail.php:119
 #: includes/class-mailpn-post-type-mail.php:209
@@ -3243,14 +3238,14 @@ msgstr "Enviar"
 #: includes/class-mailpn-settings.php:461
 msgid "Send a custom Password reset email instead of the WP template."
 msgstr ""
-"Envieu un correu electrònic de restabliment de contrasenya personalitzat en "
+"Envia un correu electrònic de restabliment de contrasenya personalitzat en "
 "lloc de la plantilla de WP."
 
 #: includes/class-mailpn-settings.php:433
 msgid "Send a New user creation welcome email instead of the WP template."
 msgstr ""
-"Envieu un correu electrònic de benvinguda per crear un nou usuari en lloc de"
-" la plantilla de WP."
+"Envia un correu electrònic de benvinguda per crear un nou usuari en lloc de "
+"la plantilla de WP."
 
 #: includes/class-mailpn-settings.php:827
 msgid ""
@@ -3267,7 +3262,7 @@ msgid ""
 "Send an email to the administrator account whenever an error is produced on "
 "sending. It can reduce dramatically the number of emails sent to the users."
 msgstr ""
-"Envieu un correu electrònic al compte d'administrador cada vegada que es "
+"Envia un correu electrònic al compte d'administrador cada vegada que es "
 "produeixi un error d'enviament. Això pot reduir dràsticament la quantitat de"
 " correus electrònics enviats als usuaris."
 
@@ -3362,7 +3357,7 @@ msgstr ""
 #: includes/class-mailpn-mailing.php:1781
 msgid "Sends to your email, bypassing queue"
 msgstr ""
-"Envieu el correu electrònic directament a la safata d'entrada, sense passar "
+"Envia el correu electrònic directament a la safata d'entrada, sense passar "
 "per la cua."
 
 #: includes/class-mailpn-mailing.php:1290
@@ -3446,7 +3441,7 @@ msgid ""
 "sending process. When this limit is reached, the queue will be paused and an"
 " email will be sent to the administrator. Default: 10, Minimum: 1."
 msgstr ""
-"Establiu el nombre màxim d'errors consecutius permesos abans d'aturar el "
+"Estableix el nombre màxim d'errors consecutius permesos abans d'aturar el "
 "procés d'enviament. Quan s'arribi a aquest límit, la cua es pausarà i "
 "s'enviarà un correu electrònic a l'administrador. Valor predeterminat: 10. "
 "Valor mínim: 1."
@@ -3458,7 +3453,7 @@ msgid ""
 "number. Default is 500."
 msgstr ""
 "Estableix el nombre màxim de correus electrònics que es poden enviar per "
-"dia. Verifica la configuració del vostre servidor de correu i el sistema "
+"dia. Verifica la configuració del teu servidor de correu i el sistema "
 "s'ajustarà automàticament a aquest número. Per defecte és 500."
 
 #: includes/class-mailpn-settings.php:385
@@ -3661,8 +3656,8 @@ msgid ""
 "SPF validation failed. Check your SPF records and ensure your sending server"
 " is authorized."
 msgstr ""
-"Va fallar la validació SPF. Comproveu els vostres registres SPF i assegureu-"
-"vos que el vostre servidor d'enviament estigui autoritzat."
+"Va fallar la validació SPF. Comprova els teus registres SPF i assegura't que"
+" el teu servidor d'enviament estigui autoritzat."
 
 #: includes/class-mailpn-settings.php:717
 msgid "SSL"
@@ -3687,7 +3682,7 @@ msgstr "Pas %d de %d"
 #: includes/class-mailpn-common.php:262 includes/class-mailpn-ajax.php:2548
 #: includes/class-mailpn-dashboard.php:393 includes/class-mailpn-forms.php:640
 msgid "Subject"
-msgstr "Subjecte"
+msgstr "Assumpte"
 
 #: includes/class-mailpn-notifications.php:37
 msgid "Subscribe again"
@@ -3822,7 +3817,7 @@ msgstr "Gràcies!"
 #: includes/class-mailpn-settings.php:770
 msgid "The email address that will be used as the sender when using SMTP."
 msgstr ""
-"L'adreça de correu electrònic que s'utilitzarà com a remitent quan utilitzeu"
+"L'adreça de correu electrònic que s'utilitzarà com a remitent quan utilitzes"
 " SMTP."
 
 #: includes/class-mailpn-mailing.php:2072
@@ -3843,7 +3838,7 @@ msgstr ""
 "\n"
 "Això sol indicar un problema de capacitat del servidor o de configuració SMTP.\n"
 "\n"
-"Reviseu la configuració del vostre servidor de correu electrònic i utilitzeu el botó \"Reenviar errors\" per reprendre l'enviament un cop resolt el problema.\n"
+"Revisa la configuració del teu servidor de correu electrònic i utilitza el botó \"Reenviar errors\" per reprendre l'enviament un cop resolt el problema.\n"
 "\n"
 "ID de plantilla: %s\n"
 "Plantilla: %s\n"
@@ -3859,7 +3854,7 @@ msgstr ""
 
 #: includes/class-mailpn-settings.php:694
 msgid "The hostname of your SMTP server."
-msgstr "El nom d'amfitrió del vostre servidor SMTP."
+msgstr "El nom d'amfitrió del teu servidor SMTP."
 
 #: includes/class-mailpn-mailing.php:1460
 msgid ""
@@ -3871,7 +3866,7 @@ msgstr ""
 
 #: includes/class-mailpn-settings.php:782
 msgid "The name that will be used as the sender when using SMTP."
-msgstr "El nom que s'utilitzarà com a remitent quan utilitzeu SMTP."
+msgstr "El nom que s'utilitzarà com a remitent quan utilitzes SMTP."
 
 #: includes/class-mailpn-post-type-mail.php:224
 msgid ""
@@ -3905,8 +3900,7 @@ msgstr ""
 msgid ""
 "The port number of your SMTP server. Common ports: 587 (TLS), 465 (SSL)."
 msgstr ""
-"El número de port del vostre servidor SMTP. Ports comuns: 587 (TLS), 465 "
-"(SSL)."
+"El número de port del teu servidor SMTP. Ports comuns: 587 (TLS), 465 (SSL)."
 
 #: includes/class-mailpn-settings.php:721
 msgid "The security type for your SMTP connection."
@@ -3987,7 +3981,7 @@ msgid ""
 "based on your email server capacity."
 msgstr ""
 "Aquest és el màxim teòric. El límit diari real a continuació pot ser menor "
-"segons la capacitat del vostre servidor de correu."
+"segons la capacitat del teu servidor de correu."
 
 #. %1$s: Post type name
 #: includes/class-mailpn-settings.php:921
@@ -4068,7 +4062,7 @@ msgstr "Total enviat"
 msgid ""
 "Track clicks on links in emails to gather statistics about user engagement."
 msgstr ""
-"Feu un seguiment dels clics als enllaços dels correus electrònics per "
+"Fes un seguiment dels clics als enllaços dels correus electrònics per "
 "recopilar estadístiques sobre la participació de l'usuari."
 
 #: includes/class-mailpn-tutorial.php:96
@@ -4201,7 +4195,7 @@ msgid ""
 "Use the test email feature to verify your SMTP configuration before sending "
 "to users."
 msgstr ""
-"Utilitzeu la funció de correu electrònic de prova per verificar la vostra "
+"Utilitza la funció de correu electrònic de prova per verificar la teva "
 "configuració SMTP abans d'enviar correus als usuaris."
 
 #: includes/class-mailpn-mailing.php:1659
@@ -4312,8 +4306,8 @@ msgid ""
 "We have received a request to reset the password for your account. If you "
 "made this request, click the link below to change your password:"
 msgstr ""
-"Hem rebut una sol·licitud per restablir la contrasenya del vostre compte. Si"
-" ja la vau sol·licitar, fes clic a l'enllaç a continuació per canviar-la:"
+"Hem rebut una sol·licitud per restablir la contrasenya del teu compte. Si ja"
+" la vau sol·licitar, fes clic a l'enllaç a continuació per canviar-la:"
 
 #: includes/class-mailpn-mailing.php:1306
 #: includes/class-mailpn-mailing.php:1428
@@ -4413,7 +4407,7 @@ msgid ""
 "page."
 msgstr ""
 "Pots adjuntar diversos fitxers a aquest correu electrònic. Per veure'ls, "
-"carregueu-los a la biblioteca i actualitzeu aquesta pàgina."
+"carregua-los a la biblioteca i actualitza aquesta pàgina."
 
 #: includes/class-mailpn-settings.php:521
 msgid ""
@@ -4459,7 +4453,7 @@ msgid ""
 "You have a new user created on our platform. Please create a strong password"
 " to login."
 msgstr ""
-"Tens un nou usuari a la nostra plataforma. Creeu una contrasenya segura per "
+"Tens un nou usuari a la nostra plataforma. Crea una contrasenya segura per "
 "iniciar sessió."
 
 #: includes/class-mailpn-notifications-manager.php:25
@@ -4500,15 +4494,15 @@ msgid ""
 "Authentication on your Google Account, 2) Go to Security → App passwords, 3)"
 " Generate a password for \"Mail\"."
 msgstr ""
-"La vostra contrasenya SMTP o de l'aplicació. Per Gmail, has d'utilitzar una "
-"contrasenya de l'aplicació (no la vostra contrasenya habitual). Per crear "
-"una contrasenya de l'aplicació: 1) Activa l'autenticació de dos factors al "
-"vostre compte de Google. 2) Aneu a Seguretat → Contrasenyes de l'aplicació. "
-"3) Genera una contrasenya per a \"Correu\"."
+"La teva contrasenya SMTP o de l'aplicació. Per Gmail, has d'utilitzar una "
+"contrasenya de l'aplicació (no la teva contrasenya habitual). Per crear una "
+"contrasenya de l'aplicació: 1) Activa l'autenticació de dos factors al teu "
+"compte de Google. 2) Ves a Seguretat → Contrasenyes de l'aplicació. 3) "
+"Genera una contrasenya per a \"Correu\"."
 
 #: includes/class-mailpn-settings.php:744
 msgid "Your SMTP username or email address."
-msgstr "El vostre nom d'usuari SMTP o adreça de correu electrònic."
+msgstr "El teu nom d'usuari SMTP o adreça de correu electrònic."
 
 #: includes/class-mailpn-settings.php:743
 #: includes/class-mailpn-settings.php:769
@@ -4532,3 +4526,2360 @@ msgstr "Gestor de correu"
 
 msgid "Mail Manager Settings"
 msgstr "Configuració del gestor de correu"
+
+msgid "Tags found in MailPoet"
+msgstr "Etiquetes trobades a MailPoet"
+
+msgid "More coming soon"
+msgstr "Aviat més"
+
+msgid "SMTP enabled (%1$s:%2$s with %3$s)"
+msgstr "SMTP habilitat (%1$s:%2$samb%3$s)"
+
+msgid "ask in the support forum"
+msgstr "preguntar al fòrum de suport"
+
+msgid "Email subject"
+msgstr "Assumpte del correu electrònic"
+
+msgid "Do you want to unsubscribe from our emails?"
+msgstr "Vols donar-te de baixa dels nostres correus electrònics?"
+
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+msgid "is not in / has not"
+msgstr "no està a / no té"
+
+msgid "Test Connection"
+msgstr "Provar connexió"
+
+msgid "Email preferences"
+msgstr "Preferències de correu electrònic"
+
+msgid "Loading data from ActiveCampaign..."
+msgstr "S'estan carregant dades d'ActiveCampaign..."
+
+msgid "PN Cookies Manager"
+msgstr "Gestor de Cookies PN"
+
+msgid "No distribution lists found. Create one to get started."
+msgstr "No s'han trobat llistes de distribució. Crea'n un per començar."
+
+msgid "Webhook secret"
+msgstr "Secret del webhook"
+
+msgid "Create segment"
+msgstr "Crea un segment"
+
+msgid "Never require consent (first-party cookie)"
+msgstr "No requereixi mai consentiment (galeta pròpia)"
+
+msgid ""
+"Abilities provided by the PN Suite plugins (MailPN, PN Customers Manager, "
+"UsersPN, PN Tasks Manager, PN Cookies Manager, PN Learning Manager)."
+msgstr ""
+"Habilitats proporcionades pels connectors de PN Suite (MailPN, PN Customers "
+"Manager, UsersPN, PN Tasks Manager, PN Cookies Manager, PN Learning "
+"Manager)."
+
+msgid "activity"
+msgstr "activitat"
+
+msgid "ActiveCampaign API URL"
+msgstr "URL de l'API d'ActiveCampaign"
+
+msgid ""
+"This is a test notification from MailPN. If you can read it, this channel is"
+" configured correctly."
+msgstr ""
+"Aquesta és una notificació de prova de MailPN. Si el pots llegir, aquest "
+"canal està configurat correctament."
+
+msgid "Check MailPN suppression list"
+msgstr "Comprova la llista de supressió de MailPN"
+
+msgid ""
+"Subject line recipients see. Leave empty to use the campaign title as the "
+"subject."
+msgstr ""
+"Els destinataris de la línia d'assumpte veuen. Deixa'l en blanc per "
+"utilitzar el títol de la campanya com a tema."
+
+msgid "Purchase"
+msgstr "Compra"
+
+msgid "Import contacts and campaigns from your ActiveCampaign account."
+msgstr "Importa contactes i campanyes del teu compte d'ActiveCampaign."
+
+msgid "Open UsersPN settings"
+msgstr "Obre la configuració de UsersPN"
+
+msgid "UTM parameters"
+msgstr "Paràmetres UTM"
+
+msgid ""
+"This confirmation link is invalid or has expired. Please subscribe again to "
+"get a new one."
+msgstr ""
+"Aquest enllaç de confirmació no és vàlid o ha caducat. Si us plau, torna a "
+"'t per obtenir-ne un de nou."
+
+msgid "Reset test (allow a new A/B test on next send)"
+msgstr "Restableix la prova (permet una nova prova A/B el proper enviament)"
+
+msgid "ActiveCampaign Connection"
+msgstr "Connexió ActiveCampaign"
+
+msgid "Enable Mailchimp integration to import contacts and campaigns."
+msgstr "Activa la integració de Mailchimp per importar contactes i campanyes."
+
+msgid "Contacts"
+msgstr "Contactes"
+
+msgid "Unsubscribed"
+msgstr "S'ha cancel·lat la subscripció"
+
+msgid "Your preferences have been saved."
+msgstr "Les teves preferències s'han desat."
+
+msgid ""
+"You can replay this tutorial anytime with the \"Replay tutorial\" button at "
+"the bottom of this page."
+msgstr ""
+"Pots reproduir aquest tutorial en qualsevol moment amb el botó \"Reprodueix "
+"el tutorial\" a la part inferior d'aquesta pàgina."
+
+msgid "Graph API version"
+msgstr "Versió de l'API Graph"
+
+msgid "Edit segment"
+msgstr "Edita el segment"
+
+msgid ""
+"Segment deleted. Campaigns pointing to it will reach nobody until you pick "
+"another destination."
+msgstr ""
+"Segment suprimit. Les campanyes que hi apunten no arribaran a ningú fins que"
+" no triïs una altra destinació."
+
+msgid "More import sources will be available in future updates."
+msgstr ""
+"Hi haurà més fonts d'importació disponibles en futures actualitzacions."
+
+msgid "Are you sure you want to delete this list? Members will be unlinked."
+msgstr ""
+"Estàs segur que vols suprimir aquesta llista? Els membres seran "
+"desenllaçats."
+
+msgid "Granted"
+msgstr "D'acord"
+
+msgid "Unsubscribe rate (%s)"
+msgstr "Percentatge de baixa (%s)"
+
+msgid "Subscribers now"
+msgstr "Subscriptors ara"
+
+msgid "List Name"
+msgstr "Nom de la llista"
+
+msgid "Edit Campaign"
+msgstr "Edita la campanya"
+
+msgid "Klaviyo Connection"
+msgstr "Connexió Klaviyo"
+
+msgid "MC List %s"
+msgstr "Llista MC%s"
+
+msgid "Bought from category"
+msgstr "Comprat a la categoria"
+
+msgid ""
+"Auto: require PN Cookies Manager analytics/advertising consent when "
+"available"
+msgstr ""
+"Automàtic: requereix el consentiment d'anàlisi/publicitat del Gestor de "
+"galetes de PN quan estigui disponible"
+
+msgid ""
+"Create a bot with @BotFather and paste its token. Users must start a chat "
+"with the bot before it can message them."
+msgstr ""
+"Crea un bot amb @BotFather i enganxa el seu testimoni. Els usuaris han "
+"d'iniciar un xat amb el bot abans que pugui enviar-los un missatge."
+
+msgid "Save campaign feature settings"
+msgstr "Desa la configuració de les funcions de la campanya"
+
+msgid "Step %1$d of %2$d"
+msgstr "Pas %1$d de %2$d"
+
+msgid "Operator"
+msgstr "Operador"
+
+msgid "Unsubscribe from all emails"
+msgstr "Cancel·la la subscripció de tots els correus electrònics"
+
+msgid "MailPoet plugin is not active."
+msgstr "El connector MailPoet no està actiu."
+
+msgid ""
+"Add a TXT record at \"_dmarc.%1$s\" with value: \"v=DMARC1; p=none; "
+"rua=mailto:%2$s\""
+msgstr ""
+"Afegeix un registre TXT a \"_dmarc.%1$s\" amb el valor: \"v=DMARC1; p=none; "
+"rua=mailto:%2$s\""
+
+msgid "Remove"
+msgstr "Eliminar"
+
+msgid "API Key: %s"
+msgstr "Clau API:%s"
+
+msgid "Create a new segment instead"
+msgstr "Crea un segment nou"
+
+msgid ""
+"Conditional automations for the CRM (field/operator/value conditions and "
+"trigger-wide gates) alongside your email journeys"
+msgstr ""
+"Automatitzacions condicionals per al CRM (condicions de camp/operador/valor "
+"i portes a tot el disparador) juntament amb els teus viatges de correu "
+"electrònic"
+
+msgid "Save segment"
+msgstr "Desa el segment"
+
+msgid "See PN Suite Pro at padresenlanube.com"
+msgstr "Mira PN Suite Pro a padresenlanube.com"
+
+msgid "Almost done: check your inbox and confirm your subscription."
+msgstr ""
+"Gairebé fet: comprova la teva safata d'entrada i confirma la teva "
+"subscripció."
+
+msgid "MailPoet is active and responding!"
+msgstr "MailPoet està actiu i respon!"
+
+msgid ""
+"Processing and completed orders, most recent 1000 attributed orders. Revenue"
+" is the order total at purchase time."
+msgstr ""
+"Processament i comandes completades, les 1000 comandes atribuïdes més "
+"recents. Els ingressos són el total de la comanda en el moment de la compra."
+
+msgid "Campaign features: UTM & A/B subject test"
+msgstr "Característiques de la campanya: UTM & A/B subject test"
+
+msgid "Enable abilities, REST endpoints, webhooks and llms.txt"
+msgstr ""
+"Habilita les habilitats, els punts finals REST, els webhooks i llms.txt"
+
+msgid "Save"
+msgstr "Desa"
+
+msgid "WooCommerce is not active: this condition matches nobody until it is."
+msgstr ""
+"WooCommerce no està actiu: aquesta condició no coincideix amb ningú fins que"
+" ho està."
+
+msgid ""
+"Pending subscribers receive no campaigns or welcome emails until they "
+"confirm. Confirmation links are signed, expire, and only confirm on POST so "
+"mail scanners cannot confirm by following the link."
+msgstr ""
+"Els subscriptors pendents no reben cap campanya ni correus electrònics de "
+"benvinguda fins que no confirmin. Els enllaços de confirmació es signen, "
+"caduquen i només es confirmen a la POST, de manera que els escàners de "
+"correu no poden confirmar seguint l'enllaç."
+
+msgid "Could not connect to MailPoet."
+msgstr "No s'ha pogut connectar a MailPoet."
+
+msgid "At most once a month"
+msgstr "Com a màxim un cop al mes"
+
+msgid "Add MailPN subscriber"
+msgstr "Afegeix un subscriptor de MailPN"
+
+msgid ""
+"Automation hooks for the PN suite: pn_automation_trigger fires with "
+"mailpn.campaign_opened, mailpn.campaign_clicked and "
+"mailpn.subscriber_confirmed (IDs and timestamps only, no personal data)."
+msgstr ""
+"Ganxos d'automatització per a la suite PN: pn_automation_trigger s'encén amb"
+" mailpn.campaign_opened, mailpn.campaign_clicked i "
+"mailpn.subscriber_confirmed (només identificadors i marques de temps, sense "
+"dades personals)."
+
+msgid "No imports have been performed yet."
+msgstr "Encara no s'ha realitzat cap importació."
+
+msgid "Map Klaviyo Lists to WordPress Roles"
+msgstr "Assigna llistes de Klaviyo a rols de WordPress"
+
+msgid "Phone number ID"
+msgstr "Identificador del número de telèfon"
+
+msgid "Revenue by campaign"
+msgstr "Ingressos per campanya"
+
+msgid "Remove saved secret"
+msgstr "Elimina el secret desat"
+
+msgid ""
+"Public read (discovery index, OpenAPI, llms.txt) is on by default and "
+"contains schemas only. Turning this off disables the whole AI layer for "
+"MailPN."
+msgstr ""
+"La lectura pública (índex de descoberta, OpenAPI, llms.txt) està activada de"
+" manera predeterminada i només conté esquemes. En desactivar-ho, es "
+"desactiva tota la capa d'IA per a MailPN."
+
+msgid "Could not parse ActiveCampaign API response."
+msgstr "No s'ha pogut analitzar la resposta de l'API d'ActiveCampaign."
+
+msgid ""
+"Receives subscriber.unsubscribed and email.bounced events as signed JSON "
+"POSTs. Both URL and secret are required; unsigned deliveries are never sent."
+msgstr ""
+"Rep esdeveniments subscriber.unsubscribed i email.bounced com a publicacions"
+" JSON signades. Tant l'URL com el secret són obligatoris; mai s'envien "
+"enviaments sense signar."
+
+msgid ""
+"Automatic UTM parameters on campaign links, WooCommerce revenue attribution "
+"per campaign, and A/B subject testing (configured per campaign in the "
+"campaign editor)."
+msgstr ""
+"Paràmetres UTM automàtics en enllaços de campanya, atribució d'ingressos de "
+"WooCommerce per campanya i proves de temes A/B (configurades per campanya a "
+"l'editor de campanyes)."
+
+msgid "Attribution"
+msgstr "Atribució"
+
+msgid "How often"
+msgstr "Amb quina freqüència"
+
+msgid "Your email address"
+msgstr "La teva adreça de correu electrònic"
+
+msgid "View campaigns"
+msgstr "Veure campanyes"
+
+msgid "Invalid ActiveCampaign API URL."
+msgstr "URL de l'API d'ActiveCampaign no vàlid."
+
+msgid "Configure Mapping"
+msgstr "Configura la cartografia"
+
+msgid "Brevo API Key"
+msgstr "Clau de l'API Brevo"
+
+msgid "Search Sendings"
+msgstr "Cerca enviaments"
+
+msgid "Loading data from MailPoet..."
+msgstr "S'estan carregant dades de MailPoet..."
+
+msgid "Button text"
+msgstr "Text del botó"
+
+msgid "Tags"
+msgstr "Etiquetes"
+
+msgid "Search…"
+msgstr "Cerca…"
+
+msgid ""
+"No attributed orders yet. Orders placed within the attribution window after "
+"a campaign click will appear here."
+msgstr ""
+"Encara no hi ha comandes atribuïdes. Les comandes realitzades dins de la "
+"finestra d'atribució després de fer clic a una campanya apareixeran aquí."
+
+msgid ""
+"One-time campaigns only. Subject A is the campaign subject (or its title "
+"when no subject is set). A sample of recipients receives A or B first; after"
+" the wait window the rest automatically receives the winner. Suppression, "
+"unsubscribe and sending limits apply as in a normal send."
+msgstr ""
+"Només campanyes puntuals. El tema A és el tema de la campanya (o el seu "
+"títol quan no hi ha cap tema definit). Una mostra de destinataris rep primer"
+" A o B; després del període d'espera, la resta rep automàticament el "
+"guanyador. Els límits de supressió, cancel·lació i enviament s'apliquen com "
+"en un enviament normal."
+
+msgid "Importing contacts..."
+msgstr "S'estan important contactes..."
+
+msgid "Save notification channel settings"
+msgstr "Desa la configuració del canal de notificacions"
+
+msgid "Pro active"
+msgstr "Pro actiu"
+
+msgid "Subscribers"
+msgstr "Subscriptors"
+
+msgid "Imported campaign: %s"
+msgstr "Campanya importada:%s"
+
+msgid "Copy %s shortcode"
+msgstr "Copia el codi curt%s"
+
+msgid ""
+"Show the interactive onboarding tutorial when loading the plugin settings "
+"page."
+msgstr ""
+"Mostra el tutorial interactiu d'incorporació en carregar la pàgina de "
+"configuració del connector."
+
+msgid "Send a test to yourself"
+msgstr "Envia't una prova"
+
+msgid "Loading data from Mailchimp..."
+msgstr "S'estan carregant dades de Mailchimp..."
+
+msgid "Subscribers now:"
+msgstr "Subscriptors ara:"
+
+msgid "WooCommerce purchase"
+msgstr "Compra WooCommerce"
+
+msgid "Klaviyo Private API Key"
+msgstr "Clavi de l'API privada de Klaviyo"
+
+msgid ""
+"Leave blank for Twilio. For a Twilio-compatible provider, enter its Messages"
+" endpoint; {account_sid} is replaced with the configured account SID."
+msgstr ""
+"Deixa en blanc per a Twilio. Per a un proveïdor compatible amb Twilio, "
+"introdueix el seu punt final de missatges;{account_sid}es substitueix pel "
+"SID del compte configurat."
+
+msgid "Subscription, double opt-in and preference center"
+msgstr "Subscripció, doble opt-in i centre de preferències"
+
+msgid "Name"
+msgstr "Nom"
+
+msgid "Category"
+msgstr "Categoria"
+
+msgid ""
+"WooCommerce is not active: attribution stays inactive and no order data is "
+"recorded. The settings below apply as soon as WooCommerce is activated."
+msgstr ""
+"WooCommerce no està actiu: l'atribució roman inactiva i no es registra cap "
+"dada de comanda. La configuració següent s'aplica tan bon punt s'activa "
+"WooCommerce."
+
+msgid "info@%s"
+msgstr "info@%s"
+
+msgid "Enable ActiveCampaign integration to import contacts and campaigns."
+msgstr ""
+"Activa la integració d'ActiveCampaign per importar contactes i campanyes."
+
+msgid "Imported contacts"
+msgstr "Contactes importats"
+
+msgid "Go to Imports page"
+msgstr "Ves a la pàgina Importacions"
+
+msgid "Opened or clicked"
+msgstr "Obert o clicat"
+
+msgid "MailPN"
+msgstr "MailPN"
+
+msgid ""
+"MailPN free stays complete: every current feature keeps working without Pro,"
+" with nothing locked, time-limited or quota-limited."
+msgstr ""
+"MailPN gratuït es manté completa: totes les funcions actuals segueixen "
+"funcionant sense Pro, sense res bloquejat, limitat en el temps o amb quota "
+"limitada."
+
+msgid "too few recipients for a split, sent with subject A."
+msgstr "massa pocs destinataris per a una divisió, enviats amb el tema A."
+
+msgid "list"
+msgstr "llista"
+
+msgid "Tags (comma separated)"
+msgstr "Etiquetes (separades per comes)"
+
+msgid "Import subscribers and newsletters from your MailPoet plugin."
+msgstr "Importa subscriptors i butlletins des del teu connector MailPoet."
+
+msgid "Your Mailchimp API key. Found in Account > Extras > API keys."
+msgstr ""
+"La teva clau de l'API de Mailchimp. Troba a Compte > Extres > Claus API."
+
+msgid ""
+"Permanent token of your Meta app / WhatsApp Business account (WhatsApp Cloud"
+" API)."
+msgstr ""
+"Fitxa permanent de la teva aplicació Meta/compte de WhatsApp Business (API "
+"de WhatsApp Cloud)."
+
+msgid "Notification channel settings saved."
+msgstr "S'ha desat la configuració del canal de notificacions."
+
+msgid "You do not have permission to access this page."
+msgstr "No tens permís per accedir a aquesta pàgina."
+
+msgid "Send log"
+msgstr "Envia registre"
+
+msgid ""
+"Test notifications queued for %d channel(s). Check the send log below; in "
+"test mode nothing leaves this site."
+msgstr ""
+"Notificacions de prova a la cua per als canals%d. Comprova el registre "
+"d'enviament a continuació; en mode de prova, res no surt d'aquest lloc."
+
+msgid "Consent source"
+msgstr "Font del consentiment"
+
+msgid ""
+"Twilio account SID (or the account id of your Twilio-compatible provider)."
+msgstr ""
+"SID del compte Twilio (o l'identificador del compte del teu proveïdor "
+"compatible amb Twilio)."
+
+msgid "Campaigns"
+msgstr "Campanyes"
+
+msgid "No segments yet. Create the first one below."
+msgstr "Encara no hi ha cap segment. Crea el primer a continuació."
+
+msgid "%1$d user(s) have been assigned the %2$s role."
+msgstr "Els usuaris de%1$dtenen assignat la funció%2$s."
+
+msgid "Preference center page"
+msgstr "Pàgina del centre de preferències"
+
+msgid "Within days (0 = all time)"
+msgstr "En uns dies (0 = tot el temps)"
+
+msgid "manage_options"
+msgstr "gestionar_opcions"
+
+msgid "Automatic UTM"
+msgstr "UTM automàtic"
+
+msgid ""
+"When unchecked, imported users will not receive emails until manually "
+"enabled."
+msgstr ""
+"Quan no estigui seleccionat, els usuaris importats no rebran correus "
+"electrònics fins que s'habiliten manualment."
+
+msgid ""
+"The log keeps no phone numbers, chat IDs or tokens: destinations are stored "
+"as hashes and provider errors as codes. Sent, skipped and test entries are "
+"deleted after 30 days."
+msgstr ""
+"El registre no conserva números de telèfon, identificadors de xat o fitxes: "
+"les destinacions s'emmagatzemen com a hash i els errors del proveïdor com a "
+"codis. Les entrades enviades, omeses i de prova se suprimeixen al cap de 30 "
+"dies."
+
+msgid "Email address is on the suppression list."
+msgstr "L'adreça de correu electrònic es troba a la llista de supressió."
+
+msgid "No lists or tags found. Contacts will be imported as subscribers."
+msgstr ""
+"No s'han trobat llistes ni etiquetes. Els contactes s'importaran com a "
+"subscriptors."
+
+msgid "Default content"
+msgstr "Contingut per defecte"
+
+msgid "has not"
+msgstr "no té"
+
+msgid "Connection successful."
+msgstr "Connexió amb èxit."
+
+msgid "Decide winner now and send the rest"
+msgstr "Decideix ara el guanyador i envia la resta"
+
+msgid "Delete this segment?"
+msgstr "Vols suprimir aquest segment?"
+
+msgid "Discovery index (public, schemas only)"
+msgstr "Índex de descoberta (públic, només esquemes)"
+
+msgid "Manage your email preferences"
+msgstr "Gestiona les teves preferències de correu electrònic"
+
+msgid "Bot token"
+msgstr "Token de bot"
+
+msgid "Has tag"
+msgstr "Té etiqueta"
+
+msgid "MailPN campaign or automation"
+msgstr "Campanya MailPN o automatització"
+
+msgid "Confirm that you want to receive our emails."
+msgstr "Confirma que vols rebre els nostres correus electrònics."
+
+msgid "Users > Profile > Application Passwords"
+msgstr "Usuaris > Perfil > Contrasenyes de l'aplicació"
+
+msgid "Your Brevo API key. Found in SMTP & API > API Keys."
+msgstr "La teva clau de l'API de Brevo. Es troba a SMTP i API > Claus API."
+
+msgid "Save subscription settings"
+msgstr "Desa la configuració de la subscripció"
+
+msgid "Loading history..."
+msgstr "S'està carregant l'historial..."
+
+msgid "utm_source"
+msgstr "utm_source"
+
+msgid "Abilities and endpoints"
+msgstr "Habilitats i punts finals"
+
+msgid ""
+"We could not process that subscription. Please check the email address and "
+"try again."
+msgstr ""
+"No hem pogut processar aquesta subscripció. Comprova l'adreça de correu "
+"electrònic i torna-ho a provar."
+
+msgid "No members in this list."
+msgstr "No hi ha membres en aquesta llista."
+
+msgid "Email preferences for %s"
+msgstr "Preferències de correu electrònic per a%s"
+
+msgid "Unexpected response from Klaviyo."
+msgstr "Resposta inesperada de Klaviyo."
+
+msgid "OpenAPI document (public, schemas only)"
+msgstr "Document OpenAPI (públic, només esquemes)"
+
+msgid "Sort"
+msgstr "Classificar"
+
+msgid "Revenue"
+msgstr "Guany"
+
+msgid "Your ActiveCampaign account API URL. Found in Settings > Developer."
+msgstr ""
+"URL de l'API del teu compte d'ActiveCampaign. Es troba a Configuració > "
+"Desenvolupador."
+
+msgid "Test (not sent)"
+msgstr "Prova (no enviada)"
+
+msgid "Create your first segment"
+msgstr "Crea el teu primer segment"
+
+msgid "Configure your Mailchimp API Key in %s first."
+msgstr "Configura primer la teva clau d'API de Mailchimp a%s."
+
+msgid ""
+"UsersPN is not active, so the fallback credentials below are used. They are "
+"stored encrypted in the shared pn_suite_integrations option, masked here, "
+"and never included in settings export or import. When UsersPN is active, its"
+" suite integrations take precedence and these fields are hidden."
+msgstr ""
+"UsersPN no està actiu, de manera que s'utilitzen les credencials "
+"alternatives a continuació. S'emmagatzemen xifrats a l'opció "
+"pn_suite_integrations compartida, aquí emmascarades i mai s'inclouen a la "
+"configuració d'exportació o importació. Quan UsersPN està actiu, les "
+"integracions de la seva suite tenen prioritat i aquests camps s'oculten."
+
+msgid ""
+"Enable MailPoet integration to import subscribers and newsletters. Requires "
+"the MailPoet plugin to be active."
+msgstr ""
+"Habilita la integració de MailPoet per importar subscriptors i butlletins. "
+"Requereix que el connector MailPoet estigui actiu."
+
+msgid "Too many attempts. Please try again later."
+msgstr "Massa intents. Torna-ho a provar més tard."
+
+msgid ""
+"PN Suite Pro is active on this site, so there is nothing to upgrade here."
+msgstr ""
+"PN Suite Pro està actiu en aquest lloc, així que no hi ha res per "
+"actualitzar aquí."
+
+msgid "MP List #%d"
+msgstr "Llista MP #%d"
+
+msgid ""
+"No distribution lists yet: create them under MailPN > Distribution Lists."
+msgstr ""
+"Encara no hi ha llistes de distribució: crea-les a MailPN > Llistes de "
+"distribució."
+
+msgid ""
+"Pricing placeholder: plans and pricing will be published at "
+"padresenlanube.com."
+msgstr ""
+"Marcador de posició de preus: els plans i els preus es publicaran a "
+"padresenlanube.com."
+
+msgid "Consent"
+msgstr "Consentiment"
+
+msgid "Map Mailchimp Audiences to WordPress Roles"
+msgstr "Assigna els públics de Mailchimp als rols de WordPress"
+
+msgid "MailPoet active"
+msgstr "MailPoet actiu"
+
+msgid "Clicked"
+msgstr "S'ha fet clic"
+
+msgid "Campaign has no ID."
+msgstr "La campanya no té identificació."
+
+msgid "Subscription confirmed"
+msgstr "Subscripció confirmada"
+
+msgid "All conditions (AND)"
+msgstr "Totes les condicions (AND)"
+
+msgid "Account SID"
+msgstr "SID del compte"
+
+msgid "Enter the value"
+msgstr "Introdueix el valor"
+
+msgid "Descending"
+msgstr "Baixant"
+
+msgid "Create your first campaign (MailPN > Campaigns > Add new)"
+msgstr "Crea la teva primera campanya (MailPN > Campanyes > Afegeix nova)"
+
+msgid "LMS with online courses, quizzes and certificates."
+msgstr "LMS amb cursos en línia, proves i certificats."
+
+msgid "Select category"
+msgstr "Selecciona categoria"
+
+msgid "Unexpected response from Mailchimp."
+msgstr "Resposta inesperada de Mailchimp."
+
+msgid ""
+"This option sets the sender name that will appear in the emails that the "
+"system sends. Defaults to your site name."
+msgstr ""
+"Aquesta opció estableix el nom del remitent que apareixerà als correus "
+"electrònics que envia el sistema. El nom del teu lloc és per defecte."
+
+msgid ""
+"Let AI search engines and user agents discover and safely operate MailPN: "
+"WordPress Abilities, REST endpoints with OpenAPI discovery, signed outgoing "
+"webhooks and a virtual llms.txt. Authenticate agents with WordPress "
+"Application Passwords; write abilities always require an authenticated user "
+"with the right capability, and no personal data is exposed anonymously."
+msgstr ""
+"Permet que els motors de cerca d'IA i els agents d'usuari descobreixin i "
+"operen de manera segura MailPN: habilitats de WordPress, punts finals REST "
+"amb descobriment d'OpenAPI, webhooks de sortida signats i un llms.txt "
+"virtual. Autentiqua els agents amb contrasenyes d'aplicacions de WordPress; "
+"Les habilitats d'escriptura requereixen sempre un usuari autenticat amb la "
+"capacitat adequada i cap dada personal s'exposa de manera anònima."
+
+msgid "Mailchimp API error %1$d: %2$s"
+msgstr "Error de l'API Mailchimp%1$d:%2$s"
+
+msgid "Amount"
+msgstr "Quantitat"
+
+msgid "Created new user: %s"
+msgstr "S'ha creat un nou usuari:%s"
+
+msgid "Public, disableable above"
+msgstr "Públic, desactivable a dalt"
+
+msgid "AI search summary"
+msgstr "Resum de cerca d'IA"
+
+msgid "MailPN Role"
+msgstr "Funció MailPN"
+
+msgid "Done"
+msgstr "Fet"
+
+msgid ""
+"Name of an approved message template. Required to start a conversation "
+"outside the 24-hour customer window; without it, free-form text is sent and "
+"only works inside that window."
+msgstr ""
+"Nom d'una plantilla de missatge aprovada. Necessari per iniciar una conversa"
+" fora de la finestra del client de 24 hores; sense ell, s'envia text en "
+"format lliure i només funciona dins d'aquesta finestra."
+
+msgid ""
+"Add utm_source, utm_medium and utm_campaign to campaign links when sending"
+msgstr ""
+"Afegeix utm_source, utm_medium i utm_campaign als enllaços de campanya quan "
+"envies"
+
+msgid "Endpoint"
+msgstr "Punt final"
+
+msgid "Plugin / event"
+msgstr "Connector/esdeveniment"
+
+msgid ""
+"AI crawlers are not blocked by default. To opt out, block them in "
+"robots.txt, for example:"
+msgstr ""
+"Els rastrejadors d'IA no estan bloquejats per defecte. Per desactivar-los, "
+"bloquega-los a robots.txt, per exemple:"
+
+msgid "Recent subscription changes (audit)"
+msgstr "Canvis de subscripció recents (auditoria)"
+
+msgid "Confirmation link expiry (hours)"
+msgstr "Caducitat de l'enllaç de confirmació (hores)"
+
+msgid ""
+"Cookie consent is recorded per user when a logged-in visitor has given it in"
+" the PN Cookies Manager banner; subscribers with no record count as not "
+"granted."
+msgstr ""
+"El consentiment de les galetes es registra per usuari quan un visitant que "
+"ha iniciat sessió l'ha donat al bàner del Gestor de galetes de PN; els "
+"subscriptors sense registre es compten com a no concedits."
+
+msgid "Conditions"
+msgstr "Condicions"
+
+msgid "Loading members..."
+msgstr "S'estan carregant els membres..."
+
+msgid ""
+"Activate WooCommerce to see orders and revenue attributed to campaigns."
+msgstr ""
+"Activa WooCommerce per veure les comandes i els ingressos atribuïts a les "
+"campanyes."
+
+msgid "Add condition"
+msgstr "Afegeix condició"
+
+msgid "View Campaign"
+msgstr "Veure campanya"
+
+msgid "All http(s) links"
+msgstr "Tots els enllaços http(s)."
+
+msgid "Links to this site only"
+msgstr "Només enllaços a aquest lloc"
+
+msgid "Add new Campaign"
+msgstr "Afegeix una campanya nova"
+
+msgid "ActiveCampaign API error %1$d: %2$s"
+msgstr "Error de l'API d'ActiveCampaign%1$d:%2$s"
+
+msgid "Your name"
+msgstr "El teu nom"
+
+msgid "Klaviyo List %s"
+msgstr "Klaviyo List%s"
+
+msgid "role"
+msgstr "paper"
+
+msgid ""
+"A: %1$d sent, %2$d opens, %3$d clicks. B: %4$d sent, %5$d opens, %6$d "
+"clicks."
+msgstr ""
+"R:%1$denviat,%2$ds'obre,%3$dfa clic. B:%4$denviat,%5$ds'obre,%6$dfa clic."
+
+msgid "%d items"
+msgstr "Elements%d"
+
+msgid "Checking connection..."
+msgstr "S'està comprovant la connexió..."
+
+msgid "Roles"
+msgstr "Rols"
+
+msgid "Loading data from Klaviyo..."
+msgstr "S'estan carregant dades de Klaviyo..."
+
+msgid "Send test notification to me"
+msgstr "Envia'm una notificació de prova"
+
+msgid "Access token"
+msgstr "Fitxa d'accés"
+
+msgid "Import contacts and campaigns from external email marketing platforms."
+msgstr ""
+"Importa contactes i campanyes des de plataformes externes de màrqueting per "
+"correu electrònic."
+
+msgid ""
+"Manage which users have the MailPN role. Users with this role can manage "
+"email campaigns and settings."
+msgstr ""
+"Gestiona quins usuaris tenen la funció MailPN. Els usuaris amb aquesta "
+"funció poden gestionar les campanyes i la configuració de correu electrònic."
+
+msgid "Winner"
+msgstr "Guanyador"
+
+msgid "is in / has"
+msgstr "està a / té"
+
+msgid "All Campaigns"
+msgstr "Totes les campanyes"
+
+msgid "Configure your Klaviyo API Key in %s first."
+msgstr "Primer, configura la teva clau API Klaviyo a%s."
+
+msgid "Thanks, your subscription is confirmed."
+msgstr "Gràcies, la teva subscripció està confirmada."
+
+msgid "Enabled channels"
+msgstr "Canals habilitats"
+
+msgid "or"
+msgstr "o"
+
+msgid "Add new Sending"
+msgstr "Afegeix un nou enviament"
+
+msgid "Always require PN Cookies Manager consent"
+msgstr "Cal sempre el consentiment del gestor de galetes de PN"
+
+msgid "Wait (hours)"
+msgstr "Espera (hores)"
+
+msgid "Unexpected response from Brevo."
+msgstr "Resposta inesperada de Brevo."
+
+msgid "API URL must use HTTPS."
+msgstr "L'URL de l'API ha d'utilitzar HTTPS."
+
+msgid "Send me the newsletter"
+msgstr "Envia'm el butlletí"
+
+msgid "WooCommerce revenue attribution"
+msgstr "Atribució d'ingressos de WooCommerce"
+
+msgid "Permission"
+msgstr "Permís"
+
+msgid "Filter"
+msgstr "Filtrar"
+
+msgid "Created"
+msgstr "Creat"
+
+msgid "Mailchimp Audience"
+msgstr "Audiència de Mailchimp"
+
+msgid "Map Brevo Lists to WordPress Roles"
+msgstr "Assigna llistes Brevo a rols de WordPress"
+
+msgid ""
+"utm_campaign is the campaign title slug, overridable per campaign in the "
+"campaign editor."
+msgstr ""
+"utm_campaign és el slug del títol de la campanya, que es pot substituir per "
+"campanya a l'editor de campanyes."
+
+msgid "No unread email notifications."
+msgstr "No hi ha notificacions per correu electrònic no llegides."
+
+msgid "WordPress Role"
+msgstr "Funció de WordPress"
+
+msgid "Test sample (%)"
+msgstr "Mostra de prova (%)"
+
+msgid "Email activity"
+msgstr "Activitat de correu electrònic"
+
+msgid "Auth token"
+msgstr "Token d'autenticació"
+
+msgid "Click rate"
+msgstr "Percentatge de clics"
+
+msgid ""
+"Queues a test notification for your own account on every enabled, configured"
+" channel, ignoring your per-event preferences but respecting consent, "
+"unsubscribes and test mode. Set your destinations and consent in the UsersPN"
+" profile popup first."
+msgstr ""
+"Posa a la cua una notificació de prova per al teu compte a cada canal "
+"activat i configurat, ignorant les teves preferències per esdeveniment però "
+"respectant el consentiment, les subscripcions i el mode de prova. Configura "
+"primer les teves destinacions i el teu consentiment a la finestra emergent "
+"del perfil UsersPN."
+
+msgid "Meta Graph API version used for the Cloud API endpoint."
+msgstr ""
+"Versió de l'API Meta Graph utilitzada per al punt final de l'API Cloud."
+
+msgid "Saved."
+msgstr "Desat."
+
+msgid "Imported Newsletter"
+msgstr "Butlletí importat"
+
+msgid "Domain (for example: @%s)"
+msgstr "Domini (per exemple: @%s)"
+
+msgid "Enter list name..."
+msgstr "Introdueix el nom de la llista..."
+
+msgid "Scanner Test: %1$s (line %2$d)"
+msgstr "Prova de l'escàner:%1$s(línia%2$d)"
+
+msgid "Default title"
+msgstr "Títol per defecte"
+
+msgid "Could not parse Klaviyo API response."
+msgstr "No s'ha pogut analitzar la resposta de l'API de Klaviyo."
+
+msgid "No lists or tags found. Subscribers will be imported as subscribers."
+msgstr ""
+"No s'han trobat llistes ni etiquetes. Els subscriptors s'importaran com a "
+"subscriptors."
+
+msgid "Imports"
+msgstr "Importacions"
+
+msgid "Bounce rate (%s)"
+msgstr "Percentatge de rebots (%s)"
+
+msgid "Remove saved value"
+msgstr "Elimina el valor desat"
+
+msgid "From name"
+msgstr "De nom"
+
+msgid "Create your first campaign"
+msgstr "Crea la teva primera campanya"
+
+msgid "Save AI integration settings"
+msgstr "Desa la configuració d'integració d'IA"
+
+msgid "This email view link has expired."
+msgstr "Aquest enllaç de visualització de correu electrònic ha caducat."
+
+msgid "Could not parse Mailchimp API response."
+msgstr "No s'ha pogut analitzar la resposta de l'API de Mailchimp."
+
+msgid "comercial@%s"
+msgstr "comercial@%s"
+
+msgid "Klaviyo API error %1$d: %2$s"
+msgstr "Error de l'API Klaviyo%1$d:%2$s"
+
+msgid "Loading lists..."
+msgstr "S'estan carregant les llistes..."
+
+msgid "winner: %s"
+msgstr "guanyador:%s"
+
+msgid "MailPN newsletter"
+msgstr "Butlletí MailPN"
+
+msgid "Save preferences"
+msgstr "Desar preferències"
+
+msgid "Pending"
+msgstr "Pendent"
+
+msgid "Suite Pro"
+msgstr "Suite Pro"
+
+msgid "Connection failed."
+msgstr "La connexió ha fallat."
+
+msgid "Webhook URL"
+msgstr "URL del webhook"
+
+msgid "Invalid import type."
+msgstr "Tipus d'importació no vàlid."
+
+msgid "Thanks for subscribing."
+msgstr "Gràcies per subscriure't."
+
+msgid "Updated"
+msgstr "Actualitzat"
+
+msgid "Manage email preferences"
+msgstr "Gestiona les preferències de correu electrònic"
+
+msgid "consent"
+msgstr "consentiment"
+
+msgid "Imported newsletter: %s"
+msgstr "Butlletí importat:%s"
+
+msgid "API credentials not configured."
+msgstr "Les credencials de l'API no estan configurades."
+
+msgid "Imported newsletters"
+msgstr "Butlletins importats"
+
+msgid ""
+"A disabled channel never sends, whatever the user preferences say. Email "
+"uses your existing MailPN sender, template and SMTP settings."
+msgstr ""
+"Un canal desactivat no envia mai, sigui el que diguin les preferències de "
+"l'usuari. El correu electrònic utilitza el teu remitent MailPN, la teva "
+"plantilla i la configuració SMTP."
+
+msgid "Tags found in ActiveCampaign"
+msgstr "S'han trobat etiquetes a ActiveCampaign"
+
+msgid "Update Sending"
+msgstr "Enviament d'actualització"
+
+msgid "Create Distribution List"
+msgstr "Crear llista de distribució"
+
+msgid "Errors"
+msgstr "Errors"
+
+msgid ""
+"The email sending process has been automatically paused due to %1$d consecutive errors.\n"
+"\n"
+"This usually indicates a server capacity issue or SMTP configuration problem.\n"
+"\n"
+"Please check your email server settings and use the Resend errors button to resume sending when the issue is resolved.\n"
+"\n"
+"Template ID: %2$s\n"
+"Template: %3$s\n"
+"\n"
+"Site: %4$s"
+msgstr ""
+"El procés d'enviament de correu electrònic s'ha aturat automàticament a causa d'errors consecutius de%1$d.\n"
+"\n"
+"Això normalment indica un problema de capacitat del servidor o un problema de configuració SMTP.\n"
+"\n"
+"Comprova la configuració del teu servidor de correu electrònic i utilitza el botó Torna a enviar els errors per reprendre l'enviament quan el problema s'hagi resolt.\n"
+"\n"
+"ID de plantilla:%2$sPlantilla:%3$sLloc:%4$s"
+
+msgid "Double opt-in"
+msgstr "Doble subscripció"
+
+msgid "Replay the onboarding tutorial"
+msgstr "Repeteix el tutorial d'incorporació"
+
+msgid "llms.txt"
+msgstr "llms.txt"
+
+msgid "Brevo"
+msgstr "Brevo"
+
+msgid "Import History"
+msgstr "Historial d'importació"
+
+msgid "Welcome to MailPN"
+msgstr "Benvingut a MailPN"
+
+msgid "Invalid email address."
+msgstr "Adreça de correu electrònic no vàlida."
+
+msgid "Could not parse Brevo API response."
+msgstr "No s'ha pogut analitzar la resposta de l'API de Brevo."
+
+msgid "Untitled segment"
+msgstr "Segment sense títol"
+
+msgid "Manual"
+msgstr "Manual"
+
+msgid "In distribution list"
+msgstr "A la llista de distribució"
+
+msgid "Winning metric"
+msgstr "Mètrica guanyadora"
+
+msgid "Importing campaigns..."
+msgstr "S'estan important campanyes..."
+
+msgid "MailPoet integration not enabled."
+msgstr "La integració de MailPoet no està habilitada."
+
+msgid "Search Campaigns"
+msgstr "Campanyes de cerca"
+
+msgid "Showing %1$d–%2$d of %3$d"
+msgstr "Mostrant%1$d–%2$dde%3$d"
+
+msgid "manage_options, explicit consent required"
+msgstr "manage_options, cal consentiment explícit"
+
+msgid "MailPN sending record"
+msgstr "Registre d'enviament de MailPN"
+
+msgid "Campaign"
+msgstr "Campanya"
+
+msgid "Subject B"
+msgstr "Tema B"
+
+msgid "Dynamic segment receiving the email"
+msgstr "Segment dinàmic que rep el correu electrònic"
+
+msgid "Start New Import"
+msgstr "Inicia una nova importació"
+
+msgid "When"
+msgstr "Quan"
+
+msgid "MailPN test notification"
+msgstr "Notificació de prova de MailPN"
+
+msgid "Testing connection..."
+msgstr "Provant la connexió..."
+
+msgid "Edit Sending"
+msgstr "Edita l'enviament"
+
+msgid "No Sending found in Trash"
+msgstr "No s'ha trobat cap enviament a la paperera"
+
+msgid "Distribution Lists"
+msgstr "Llistes de distribució"
+
+msgid "•••••••• (saved, leave blank to keep)"
+msgstr "•••••••• (desat, deixa en blanc per guardar)"
+
+msgid ""
+"Explicit consent is required: pass consent as boolean true only when the "
+"person consented to receive newsletters."
+msgstr ""
+"Es requereix consentiment explícit: només passa el consentiment com a booleà"
+" cert quan la persona va donar el seu consentiment per rebre butlletins."
+
+msgid "Track opens and clicks under MailPN > Sendings"
+msgstr "La pista s'obre i fa clic a MailPN > Enviaments"
+
+msgid "Please confirm that you want to receive our emails."
+msgstr "Si us plau, confirma que vols rebre els nostres correus electrònics."
+
+msgid "Ascending"
+msgstr "Ascendent"
+
+msgid "REST endpoint"
+msgstr "Punt final REST"
+
+msgid "text"
+msgstr "text"
+
+msgid "AC List #%d"
+msgstr "Llista AC #%d"
+
+msgid "Parent Sending"
+msgstr "Enviament dels pares"
+
+msgid "Any condition (OR)"
+msgstr "Qualsevol condició (OR)"
+
+msgid "Approved template name"
+msgstr "Nom de la plantilla aprovat"
+
+msgid "Mailchimp"
+msgstr "Mailchimp"
+
+msgid "List name is required."
+msgstr "El nom de la llista és obligatori."
+
+msgid "Delete"
+msgstr "Esborrar"
+
+msgid "Public"
+msgstr "Públic"
+
+msgid "Members"
+msgstr "Membres"
+
+msgid "Attempts"
+msgstr "Intents"
+
+msgid "Sort by"
+msgstr "Ordenar per"
+
+msgid ""
+"The SMS endpoint was not saved: it must be an https:// URL (http:// is only "
+"accepted for localhost)."
+msgstr ""
+"El punt final de l'SMS no s'ha desat: ha de ser un URL https:// (http:// "
+"només s'accepta per a localhost)."
+
+msgid "Subject A"
+msgstr "Tema A"
+
+msgid "Your Klaviyo private API key. Found in Account > Settings > API Keys."
+msgstr ""
+"La teva clau de l'API privada de Klaviyo. Troba a Compte > Configuració > "
+"Claus API."
+
+msgid "Total spent at least"
+msgstr "Total gastat almenys"
+
+msgid "Import Complete"
+msgstr "Importació completada"
+
+msgid "No lists found. Contacts will be imported as subscribers."
+msgstr ""
+"No s'han trobat llistes. Els contactes s'importaran com a subscriptors."
+
+msgid "Notification channels"
+msgstr "Canals de notificació"
+
+msgid "New Import"
+msgstr "Nova importació"
+
+msgid "Every 5 minutes (MailPN notifications)"
+msgstr "Cada 5 minuts (notificacions de MailPN)"
+
+msgid "Match"
+msgstr "Partit"
+
+msgid ""
+"Sender phone number in E.164 format, an alphanumeric sender ID where "
+"supported, or a Messaging Service SID starting with MG."
+msgstr ""
+"Número de telèfon del remitent en format E.164, un identificador de remitent"
+" alfanumèric quan s'admet, o un SID del servei de missatgeria que comenci "
+"per MG."
+
+msgid "Attributes found in Brevo"
+msgstr "Atributs trobats a Brevo"
+
+msgid "Invalid Mailchimp API key format."
+msgstr "El format de clau de l'API de Mailchimp no és vàlid."
+
+msgid "Subscribe"
+msgstr "Subscriu-te"
+
+msgid "Subscriber"
+msgstr "Subscriptor"
+
+msgid "manage_options or edit_mailpn_mail"
+msgstr "manage_options o edit_mailpn_mail"
+
+msgid "At most once a week"
+msgstr "Com a màxim un cop per setmana"
+
+msgid "utm_campaign (optional)"
+msgstr "utm_campaign (opcional)"
+
+msgid "Attribution window (days)"
+msgstr "Finestra d'atribució (dies)"
+
+msgid ""
+"Leave empty to use the campaign title slug. Global UTM and attribution "
+"settings live under MailPN > Campaign features."
+msgstr ""
+"Deixa'l en blanc per utilitzar el slug del títol de la campanya. La "
+"configuració global d'UTM i d'atribució està disponible a MailPN > Funcions "
+"de campanya."
+
+msgid "MailPN campaign statistics"
+msgstr "Estadístiques de campanya de MailPN"
+
+msgid "Import contacts and campaigns from your Klaviyo account."
+msgstr "Importa contactes i campanyes des del teu compte de Klaviyo."
+
+msgid "Brevo API error %1$d: %2$s"
+msgstr "Error de l'API Brevo%1$d:%2$s"
+
+msgid ""
+"Comma-separated body parameters of the template, in order. Placeholders: "
+"{title}, {body}, {url}, {site_name}, {user_name}. Match them to the "
+"variables of your approved template."
+msgstr ""
+"Paràmetres del cos separats per comes de la plantilla, en ordre. Marcadors "
+"de posició:{title},{body},{url},{site_name},{user_name}. Relaciona-los amb "
+"les variables de la teva plantilla aprovada."
+
+msgid "Segments & preferences"
+msgstr "Segments i preferències"
+
+msgid "MailPN campaign:"
+msgstr "Campanya MailPN:"
+
+msgid "Read the documentation"
+msgstr "Llegeix la documentació"
+
+msgid ""
+"This link expires in %d hours. If you did not request this, ignore this "
+"email and nothing will happen."
+msgstr ""
+"Aquest enllaç caduca en hores%d. Si no ho has sol·licitat, ignora aquest "
+"correu electrònic i no passarà res."
+
+msgid "No Sending found"
+msgstr "No s'ha trobat cap enviament"
+
+msgid "Invalid preferences link."
+msgstr "Enllaç de preferències no vàlid."
+
+msgid "Estimated completion: %1$s (%2$s)"
+msgstr "Finalització estimada:%1$s(%2$s)"
+
+msgid "Address (for example: comercial@%s)"
+msgstr "Adreça (per exemple: comercial@%s)"
+
+msgid "Confirm subscription"
+msgstr "Confirma la subscripció"
+
+msgid ""
+"Twilio auth token (or compatible provider token). Sent as HTTP Basic auth "
+"together with the account SID."
+msgstr ""
+"Token d'autenticació Twilio (o testimoni de proveïdor compatible). Enviat "
+"com a autenticació bàsica HTTP juntament amb el SID del compte."
+
+msgid "Skipped"
+msgstr "Saltat"
+
+msgid "Orders"
+msgstr "Comandes"
+
+msgid "Error code"
+msgstr "Codi d'error"
+
+msgid "Brevo Connection"
+msgstr "Connexió Brevo"
+
+msgid ""
+"UsersPN is active, so channel credentials, channel switches and the per-"
+"plugin matrix are managed in UsersPN settings and are not duplicated here. "
+"This page only keeps the MailPN sending extras: test mode, Telegram default "
+"chat, WhatsApp template and SMS endpoint."
+msgstr ""
+"UsersPN està actiu, de manera que les credencials de canal, els canvis de "
+"canal i la matriu per connector es gestionen a la configuració de UsersPN i "
+"no es dupliquen aquí. Aquesta pàgina només manté els extres d'enviament de "
+"MailPN: mode de prova, xat predeterminat de Telegram, plantilla de WhatsApp "
+"i punt final d'SMS."
+
+msgid "Default chat ID"
+msgstr "Identificador de xat predeterminat"
+
+msgid "Serve a virtual /llms.txt for AI search engines"
+msgstr "Dóna un /llms.txt virtual als motors de cerca d'IA"
+
+msgid "Loading lists and tags..."
+msgstr "S'estan carregant llistes i etiquetes..."
+
+msgid "Ability"
+msgstr "Capacitat"
+
+msgid "optionally with list IDs and a name field:"
+msgstr "opcionalment amb identificadors de llista i un camp de nom:"
+
+msgid "Not granted / unknown"
+msgstr "No concedit/desconegut"
+
+msgid ""
+"This option sets the sender email that will appear in the emails that the "
+"system sends. Defaults to your site admin email."
+msgstr ""
+"Aquesta opció estableix el correu electrònic del remitent que apareixerà als"
+" correus electrònics que envia el sistema. El correu electrònic de "
+"l'administrador del teu lloc és per defecte."
+
+msgid "Apply to"
+msgstr "Aplicar a"
+
+msgid "Configure your ActiveCampaign API URL and Key in %s first."
+msgstr "Configura primer l'URL i la clau de l'API d'ActiveCampaign%s."
+
+msgid "Importing..."
+msgstr "Importador..."
+
+msgid "Priority support"
+msgstr "Suport prioritari"
+
+msgid "From email address"
+msgstr "Des de l'adreça de correu electrònic"
+
+msgid ""
+"With PN Cookies Manager active and consent not yet given, the cookie is set "
+"as soon as the visitor accepts analytics or advertising on the landing page."
+" Developers can override with the mailpn_attribution_consent filter."
+msgstr ""
+"Amb PN Cookies Manager actiu i el consentiment encara no donat, la galeta "
+"s'estableix tan bon punt el visitant accepta l'anàlisi o la publicitat a la "
+"pàgina de destinació. Els desenvolupadors poden substituir amb el filtre "
+"mailpn_attribution_consent."
+
+msgid "A/B subject tests"
+msgstr "Proves de matèria A/B"
+
+msgid "not within the last"
+msgstr "no dins de l'últim"
+
+msgid "Channel"
+msgstr "Canal"
+
+msgid "Unsubscribed (%s)"
+msgstr "Cancel·la la subscripció (%s)"
+
+msgid "No MailPN campaign (mailpn_mail) exists with that ID."
+msgstr ""
+"No existeix cap campanya MailPN (mailpn_mail) amb aquest identificador."
+
+msgid "Last import"
+msgstr "Última importació"
+
+msgid "Test mode"
+msgstr "Mode de prova"
+
+msgid ""
+"This address is on the suppression list and was not subscribed. Suppressed "
+"addresses are never reactivated through this ability."
+msgstr ""
+"Aquesta adreça està a la llista de supressió i no s'ha subscrit. Les adreces"
+" suprimides mai es reactiven mitjançant aquesta capacitat."
+
+msgid ""
+"Agency reports: branded printable HTML (Print to PDF) with cookie-consent "
+"aggregates and the CRM pipeline"
+msgstr ""
+"Informes de l'agència: HTML imprimible de marca (Imprimeix a PDF) amb "
+"agregats de consentiment de galetes i canalització CRM"
+
+msgid "Template language"
+msgstr "Idioma de la plantilla"
+
+msgid ""
+"Processing and completed orders. Product/category/amount fields only apply "
+"to the matching purchase type."
+msgstr ""
+"Processament i comandes realitzades. Els camps de producte/categoria/import "
+"només s'apliquen al tipus de compra coincident."
+
+msgid "Connected"
+msgstr "Connectat"
+
+msgid "Map MailPoet Lists to WordPress Roles"
+msgstr "Assigna llistes de MailPoet a rols de WordPress"
+
+msgid ""
+"Settings imported. API keys and passwords are not imported for security: "
+"please re-enter them manually. Reloading..."
+msgstr ""
+"S'ha importat la configuració. Les claus i les contrasenyes de l'API no "
+"s'importen per seguretat: torna a introduir-les manualment. S'està tornant a"
+" carregar..."
+
+msgid "Test state:"
+msgstr "Estat de la prova:"
+
+msgid "This is a test of the email found in %1$s at line %2$d."
+msgstr ""
+"Aquesta és una prova del correu electrònic que es troba a%1$sa la línia%2$d."
+
+msgid "Klaviyo List"
+msgstr "Llista de Klaviyo"
+
+msgid "API key is not configured."
+msgstr "La clau API no està configurada."
+
+msgid "Bounced"
+msgstr "Rebotat"
+
+msgid "No data for this period yet."
+msgstr "Encara no hi ha dades d'aquest període."
+
+msgid "Newsletters"
+msgstr "Butlletins informatius"
+
+msgid "Condition"
+msgstr "Condició"
+
+msgid "Subscribe form shortcode:"
+msgstr "Formulari de subscripció codi curt:"
+
+msgid "Lists and topics"
+msgstr "Llistes i temes"
+
+msgid "Language code of the approved template, for example en_US or es_ES."
+msgstr "Codi d'idioma de la plantilla aprovada, per exemple en_US o es_ES."
+
+msgid "Updated existing user: %s"
+msgstr "Usuari actual actualitzat:%s"
+
+msgid "Brevo List"
+msgstr "Llista Brevo"
+
+msgid "AI integrations"
+msgstr "Integracions d'IA"
+
+msgid "PN Suite"
+msgstr "Suite PN"
+
+msgid ""
+"Create credentials for agents under %s and send them as HTTP Basic auth."
+msgstr ""
+"Crea credencials per als agents amb%si envia-les com a autenticació bàsica "
+"HTTP."
+
+msgid "Campaign feature settings saved."
+msgstr "S'ha desat la configuració de les funcions de la campanya."
+
+msgid "Import contacts and campaigns from your Mailchimp account."
+msgstr "Importa contactes i campanyes des del teu compte de Mailchimp."
+
+msgid ""
+"You now know the basics of MailPN. Create your first campaign from the "
+"MailPN > Campaigns menu, then check results under MailPN > Statistics."
+msgstr ""
+"Ara coneix els fonaments bàsics de MailPN. Crea la teva primera campanya des"
+" del menú MailPN > Campanyes i, a continuació, comprova els resultats a "
+"MailPN > Estadístiques."
+
+msgid "Select What to Import"
+msgstr "Selecciona Què importar"
+
+msgid "Segment name"
+msgstr "Nom del segment"
+
+msgid "Campaign features"
+msgstr "Característiques de la campanya"
+
+msgid ""
+"PN suite plugins fire the pn_notification_event action for transactional "
+"notifications. Preferences are per channel and per event, and they live in "
+"one place only: the UsersPN profile popup and settings, kept in sync. MailPN"
+" respects that single source and only sends; preferences, consent and per-"
+"channel unsubscribes are checked when queueing and again before sending."
+msgstr ""
+"Els connectors de la suite PN activen l'acció pn_notification_event per a "
+"les notificacions transaccionals. Les preferències són per canal i per "
+"esdeveniment, i només viuen en un sol lloc: la finestra emergent i la "
+"configuració del perfil UsersPN, que es mantenen sincronitzats. MailPN "
+"respecta aquesta única font i només envia; Les preferències, el consentiment"
+" i les cancel·lacions per canal es comproven en fer cua i de nou abans "
+"d'enviar."
+
+msgid "A/B test the subject line"
+msgstr "Prova A/B la línia de l'assumpte"
+
+msgid "From number or Messaging Service SID"
+msgstr "Des del número o del SID del servei de missatgeria"
+
+msgid "tag"
+msgstr "etiqueta"
+
+msgid ""
+"Sending stopped automatically due to %1$d consecutive errors (limit: %2$d)."
+msgstr ""
+"L'enviament es va aturar automàticament a causa d'errors consecutius "
+"de%1$d(límit:%2$d)."
+
+msgid "MailPoet Connection"
+msgstr "Connexió MailPoet"
+
+msgid "Using local MailPoet plugin data."
+msgstr "Ús de dades del connector local de MailPoet."
+
+msgid "Please enter a list name."
+msgstr "Introdueix un nom de llista."
+
+msgid "You have been unsubscribed."
+msgstr "Has cancel·lat la subscripció."
+
+msgid "No Campaign found in Trash"
+msgstr "No s'ha trobat cap campanya a la paperera"
+
+msgid "State"
+msgstr "Estat"
+
+msgid "ActiveCampaign"
+msgstr "ActiveCampaign"
+
+msgid "Brevo List %s"
+msgstr "Brevo Llista%s"
+
+msgid "Template parameters"
+msgstr "Paràmetres de la plantilla"
+
+msgid "You have been unsubscribed from all emails."
+msgstr "Has cancel·lat la subscripció a tots els correus electrònics."
+
+msgid ""
+"The segment was not saved: add at least one complete condition (for example "
+"a selected list, tag or product)."
+msgstr ""
+"El segment no s'ha desat: afegeix almenys una condició completa (per "
+"exemple, una llista, una etiqueta o un producte seleccionats)."
+
+msgid ""
+"Optional. Put the [mailpn-preferences] shortcode on that page; signed links "
+"from emails will land there. Without a page, the signed link renders the "
+"form by itself. Subscribers choose lists/topics and frequency (every "
+"campaign, weekly or monthly) without logging in; every change is audited on "
+"their user record."
+msgstr ""
+"Opcional. Posa el codi curt[mailpn-preferences]a aquesta pàgina; els "
+"enllaços signats dels correus electrònics arribaran allà. Sense una pàgina, "
+"l'enllaç signat representa el formulari per si mateix. Els subscriptors "
+"trien llistes/temes i freqüència (cada campanya, setmanal o mensual) sense "
+"iniciar sessió; cada canvi és auditat al seu registre d'usuari."
+
+msgid "All Sendings"
+msgstr "Tots els enviaments"
+
+msgid "Start Import"
+msgstr "Inicia la importació"
+
+msgid "Enter a secret"
+msgstr "Introdueix un secret"
+
+msgid "Campaign details"
+msgstr "Detalls de la campanya"
+
+msgid "Mailchimp Connection"
+msgstr "Connexió Mailchimp"
+
+msgid "Importing newsletters..."
+msgstr "S'estan important butlletins de notícies..."
+
+msgid "Bounced (%s)"
+msgstr "Rebot (%s)"
+
+msgid "ActiveCampaign API Key"
+msgstr "Clau de l'API d'ActiveCampaign"
+
+msgid "Attribute WooCommerce orders to the campaign that brought the buyer"
+msgstr ""
+"Atribueix les comandes de WooCommerce a la campanya que va portar el "
+"comprador"
+
+msgid ""
+"A consent source is required (where consent was captured, e.g. \"checkout-"
+"form\")."
+msgstr ""
+"Cal una font de consentiment (on es va capturar el consentiment, per "
+"exemple, \"formulari de pagament\")."
+
+msgid "Product ID"
+msgstr "ID del producte"
+
+msgid ""
+"Enable Brevo (formerly Sendinblue) integration to import contacts and "
+"campaigns."
+msgstr ""
+"Activa la integració de Brevo (abans Sendinblue) per importar contactes i "
+"campanyes."
+
+msgid "Newsletter has no ID."
+msgstr "El butlletí no té identificació."
+
+msgid "MailPoet List"
+msgstr "Llista MailPoet"
+
+msgid "Imported campaigns"
+msgstr "Campanyes importades"
+
+msgid "Network error. Please try again."
+msgstr "Error de xarxa. Si us plau, torna-ho a provar."
+
+msgid "Invalid unsubscribe link."
+msgstr "Enllaç de cancel·lació de subscripció no vàlid."
+
+msgid "Source"
+msgstr "Font"
+
+msgid "ActiveCampaign List"
+msgstr "Llista ActiveCampaign"
+
+msgid ""
+"Use the personal preferences link from one of our emails to manage your "
+"subscription."
+msgstr ""
+"Utilitza l'enllaç de preferències personals d'un dels nostres correus "
+"electrònics per gestionar la teva subscripció."
+
+msgid "Loading data from Brevo..."
+msgstr "S'estan carregant dades de Brevo..."
+
+msgid "Imported Campaign"
+msgstr "Campanya importada"
+
+msgid ""
+"PN Suite Pro is a separate add-on for the whole PN suite, sold and installed"
+" outside WordPress.org. For MailPN it adds:"
+msgstr ""
+"PN Suite Pro és un complement independent per a tota la suite PN, venut i "
+"instal·lat fora de WordPress.org. Per a MailPN afegeix:"
+
+msgid "Campaign already imported: %s"
+msgstr "Campanya ja importada:%s"
+
+msgid "Telegram"
+msgstr "Telegrama"
+
+msgid "Unsubscribe from all emails?"
+msgstr "Vols cancel·lar la subscripció a tots els correus electrònics?"
+
+msgid ""
+"One licence for the whole suite (1, 5 or unlimited sites), with signed "
+"updates from padresenlanube.com"
+msgstr ""
+"Una llicència per a tota la suite (1, 5 o llocs il·limitats), amb "
+"actualitzacions signades de padresenlanube.com"
+
+msgid ""
+"Links that already carry a utm_* parameter keep their own value for that "
+"parameter. Unsubscribe, view-in-browser and tracking links are never "
+"decorated; with click tracking on, the UTM parameters travel inside the "
+"signed destination URL."
+msgstr ""
+"Els enllaços que ja porten un paràmetre utm_* mantenen el seu propi valor "
+"per a aquest paràmetre. Els enllaços de cancel·lació, visualització al "
+"navegador i seguiment mai estan decorats; amb el seguiment de clics activat,"
+" els paràmetres UTM viatgen dins de l'URL de destinació signat."
+
+msgid "Log notifications instead of sending them"
+msgstr "Registra les notificacions en lloc d'enviar-les"
+
+msgid "MailPoet"
+msgstr "MailPoet"
+
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+msgid "Newsletter and email marketing with SMTP delivery."
+msgstr ""
+"Butlletí de notícies i màrqueting per correu electrònic amb lliurament SMTP."
+
+msgid "Confirm your subscription to %s"
+msgstr "Confirma la teva subscripció a%s"
+
+msgid "SMS"
+msgstr "SMS"
+
+msgid "No conditions (all reachable subscribers)"
+msgstr "Sense condicions (tots els subscriptors accessibles)"
+
+msgid "Tags found in Klaviyo"
+msgstr "Etiquetes trobades a Klaviyo"
+
+msgid "Segments"
+msgstr "Segments"
+
+msgid "Lists"
+msgstr "Llistes"
+
+msgid "Has role"
+msgstr "Té un paper"
+
+msgid "Enable the MailPoet integration in %s first."
+msgstr "Habilita primer la integració de MailPoet a%s."
+
+msgid "Remove this member from the list?"
+msgstr "Vols eliminar aquest membre de la llista?"
+
+msgid "within the last"
+msgstr "dins de l'últim"
+
+msgid "AI integration settings saved."
+msgstr "S'ha desat la configuració d'integració d'IA."
+
+msgid "Subject B:"
+msgstr "Tema B:"
+
+msgid "No Campaign found"
+msgstr "No s'ha trobat cap campanya"
+
+msgid "View Sending"
+msgstr "Veure enviant"
+
+msgid "Cookie category"
+msgstr "Categoria de galetes"
+
+msgid "Every campaign"
+msgstr "Cada campanya"
+
+msgid "Your ActiveCampaign account API key. Found in Settings > Developer."
+msgstr ""
+"La clau de l'API del teu compte d'ActiveCampaign. Es troba a Configuració > "
+"Desenvolupador."
+
+msgid "Update Campaign"
+msgstr "Campanya d'actualització"
+
+msgid ""
+"No A/B tests yet. Enable one in a one-time campaign editor: subject B, "
+"sample percentage, winning metric and wait window. The sample is sent first "
+"and the rest automatically receives the winning subject."
+msgstr ""
+"Encara no hi ha proves A/B. Activa'n un en un editor de campanyes únic: tema"
+" B, percentatge de mostra, mètrica guanyadora i finestra d'espera. La mostra"
+" s'envia primer i la resta rep automàticament l'assignatura guanyadora."
+
+msgid "Configure your Brevo API Key in %s first."
+msgstr "Configura primer la teva clau API Brevo a%s."
+
+msgid "Edit"
+msgstr "Edita"
+
+msgid "Klaviyo"
+msgstr "Klaviyo"
+
+msgid "Create List"
+msgstr "Crear llista"
+
+msgid "Only a dynamic segment will receive"
+msgstr "Només rebrà un segment dinàmic"
+
+msgid "Importing subscribers..."
+msgstr "S'estan important subscriptors..."
+
+msgid "days"
+msgstr "dies"
+
+msgid "No page: use the built-in signed link page"
+msgstr "Sense pàgina: utilitza la pàgina d'enllaç signada integrada"
+
+msgid "Map ActiveCampaign Lists to WordPress Roles"
+msgstr "Assigna llistes d'ActiveCampaign a rols de WordPress"
+
+msgid "Has bought anything"
+msgstr "Ha comprat qualsevol cosa"
+
+msgid "Newsletter already imported: %s"
+msgstr "Butlletí ja importat:%s"
+
+msgid ""
+"Optional fallback chat (for example your admin chat or a group) used when a "
+"user has no Telegram destination of their own. A per-user chat ID always "
+"wins."
+msgstr ""
+"El xat alternatiu opcional (per exemple, el teu xat d'administrador o un "
+"grup) s'utilitza quan un usuari no té una destinació pròpia de Telegram. Un "
+"identificador de xat per usuari sempre guanya."
+
+msgid "Imported subscribers"
+msgstr "Subscriptors importats"
+
+msgid ""
+"Membership is recalculated when the campaign is sent. Create segments under "
+"MailPN > Segments & preferences."
+msgstr ""
+"L'afiliació es torna a calcular quan s'envia la campanya. Crea segments a "
+"MailPN > Segments i preferències."
+
+msgid "%1$d user(s) have been removed from the %2$s role."
+msgstr "Els usuaris de%1$ds'han eliminat de la funció%2$s."
+
+msgid "Show tutorial on settings page load"
+msgstr "Mostra tutorial en carregar la pàgina de configuració"
+
+msgid "Enable Klaviyo integration to import contacts and campaigns."
+msgstr "Activa la integració de Klaviyo per importar contactes i campanyes."
+
+msgid "Invalid tracking link."
+msgstr "Enllaç de seguiment no vàlid."
+
+msgid ""
+"Stored encrypted, masked here, and excluded from settings export/import. "
+"Deliveries carry an X-PN-Signature: sha256=<hex> header (HMAC SHA-256 of the"
+" raw JSON body)."
+msgstr ""
+"S'emmagatzema encriptat, emmascarat aquí i exclòs de la configuració "
+"d'exportació/importació. Els lliuraments porten una signatura X-PN: sha256= "
+"capçalera<hex>(HMAC SHA-256 del cos JSON en brut)."
+
+msgid "Checking MailPoet..."
+msgstr "S'està comprovant MailPoet..."
+
+msgid ""
+"The webhook URL was not saved: it must be a valid http:// or https:// URL."
+msgstr ""
+"L'URL del webhook no s'ha desat: ha de ser un URL http:// o https:// vàlid."
+
+msgid "Address (for example: info@%s)"
+msgstr "Adreça (per exemple: info@%s)"
+
+msgid ""
+"Dynamic segments store only their conditions: membership is recalculated "
+"when a campaign is sent, so it always reflects current lists, tags, "
+"activity, purchases and consent. Suppressed addresses, pending double opt-in"
+" subscribers and users who turned notifications off are never included. Use "
+"a segment as a campaign destination with Email distribution = Dynamic "
+"segment in the campaign editor."
+msgstr ""
+"Els segments dinàmics només emmagatzemen les seves condicions: la pertinença"
+" es torna a calcular quan s'envia una campanya, de manera que sempre "
+"reflecteix les llistes, les etiquetes, l'activitat, les compres i el "
+"consentiment actuals. Les adreces suprimides, els subscriptors de doble opt-"
+"in pendents i els usuaris que han desactivat les notificacions mai "
+"s'inclouen. Utilitza un segment com a destinació de campanya amb Distribució"
+" de correu electrònic = Segment dinàmic a l'editor de campanyes."
+
+msgid "Event"
+msgstr "Esdeveniment"
+
+msgid "@%s"
+msgstr "@%s"
+
+msgid "Bought product"
+msgstr "Producte comprat"
+
+msgid "Invalid list."
+msgstr "Llista no vàlida."
+
+msgid "utm_medium"
+msgstr "utm_medium"
+
+msgid ""
+"While test mode is on, no provider is contacted, email included. Every "
+"would-be send is recorded in the log below with status \"test\"."
+msgstr ""
+"Mentre el mode de prova està activat, no es contacta amb cap proveïdor, "
+"inclòs el correu electrònic. Cada possible enviament es registra al registre"
+" següent amb l'estat \"prova\"."
+
+msgid "Connection successful!"
+msgstr "Connexió correcta!"
+
+msgid "Open email queue status, %d pending"
+msgstr "Obre l'estat de la cua de correu electrònic,%dpendent"
+
+msgid "General"
+msgstr "General"
+
+msgid "Monitor email activity under MailPN > Statistics"
+msgstr "Supervisa l'activitat del correu electrònic a MailPN > Estadístiques"
+
+msgid "MailPoet newsletters table not found."
+msgstr "No s'ha trobat la taula de butlletins de MailPoet."
+
+msgid "Require email confirmation for new subscribers from the subscribe form"
+msgstr ""
+"Sol·licita confirmació per correu electrònic per als nous subscriptors des "
+"del formulari de subscripció"
+
+msgid "Import contacts and campaigns from your Brevo account."
+msgstr "Importa contactes i campanyes des del teu compte de Brevo."
+
+msgid "A valid email address is required."
+msgstr "Cal una adreça de correu electrònic vàlida."
+
+msgid ""
+"Please install and activate the MailPoet plugin to use this import source."
+msgstr ""
+"Instal·la i activa el connector MailPoet per utilitzar aquesta font "
+"d'importació."
+
+msgid "Mailchimp API Key"
+msgstr "Clau de l'API Mailchimp"
+
+msgid "Parent Campaign"
+msgstr "Campanya de pares"
+
+msgid "has"
+msgstr "té"
+
+msgid "Sending"
+msgstr "Enviament"
+
+msgid "New segment"
+msgstr "Nou segment"
+
+msgid ""
+"The phone number ID from Meta WhatsApp Manager (not the phone number "
+"itself)."
+msgstr ""
+"L'identificador del número de telèfon de Meta WhatsApp Manager (no el número"
+" de telèfon en si)."
+
+msgid ""
+"A campaign click stores a signed first-party cookie (mailpn_attr, campaign "
+"id only, no personal data; last click wins). Checkout copies the campaign to"
+" the order. Disclose this cookie in your cookie policy."
+msgstr ""
+"Un clic a una campanya emmagatzema una galeta pròpia signada (mailpn_attr, "
+"només identificador de campanya, sense dades personals; l'últim clic "
+"guanya). Checkout copia la campanya a la comanda. Divulga aquesta galeta a "
+"la teva política de cookies."
+
+msgid "Tags found in Mailchimp"
+msgstr "Etiquetes trobades a Mailchimp"
+
+msgctxt "Post Type general name"
+msgid "Campaigns"
+msgstr "Campanyes"
+
+msgctxt "Post Type singular name"
+msgid "Campaign"
+msgstr "Campanya"
+
+msgctxt "Post Type general name"
+msgid "Sendings"
+msgstr "Enviaments"
+
+msgctxt "Post Type singular name"
+msgid "Sending"
+msgstr "Enviament"
+
+#: includes/class-mailpn-data.php
+msgid "WooCommerce product buyers"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php
+msgid "Content shortcodes"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php
+msgid "Product whose buyers will receive the email"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php
+msgid "The email is sent once to everyone who has bought this product, registered customers and guest checkouts alike. Unsubscribed and suppressed addresses are always excluded."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "Users who bought a product"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "Users who bought from a category"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "Category whose buyers will receive the email"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "Every registered user who has bought this product will receive the email. Guest checkouts without an account are not included. Unsubscribed and suppressed addresses are always excluded."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "Every registered user who has bought any product from this category will receive the email. Guest checkouts without an account are not included. Unsubscribed and suppressed addresses are always excluded."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "Membership is recalculated when the campaign is sent. Pick a saved segment or create a new one below without leaving this screen."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "When you are ready, send the email from here or with the publish button: you will first see a summary of who receives it, when and with what settings, and nothing is sent until you confirm."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "Send the email"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "Review before sending"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "Preparing the summary…"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "Confirm and send"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "The summary could not be prepared, so nothing has been sent. Please try again."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "Recipients"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "No recipients match this campaign right now."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "… and %d more"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "Reply to"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "Total recipients"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "From"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "Distribution"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "%d user selected"
+msgid_plural "%d users selected"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "Scheduled for %s."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "Only inside the campaign time window: from %1$s to %2$s."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "This campaign was already sent: publishing it again will not send it a second time."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "This campaign is already in the sending queue."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "Immediately, as soon as you confirm."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "Repeatedly: %s."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "Each time new content is published."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "From time to time: %s."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "On the specific date pattern chosen in the campaign settings."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "When new content is published, as configured in the campaign settings."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "When a new user registers, after a delay of %1$s %2$s."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "When a new user registers."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "When a visitor subscribes to the newsletter."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "After each purchase, with a delay of %1$s %2$s."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "After each purchase."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "After a cart is abandoned, with a delay of %1$s %2$s."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "After a cart is abandoned."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "When it is triggered from code, once per recipient."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "When it is triggered from code."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "When a user requests it."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "According to the campaign type settings."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "MailPN email template"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "Segment created and selected."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "The segment could not be created. Please review the conditions and try again."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "The segment could not be saved. Please try again."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "Create new segment"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "Enabled"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "Disabled"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "Managed in UsersPN settings"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "While test mode is on, no provider is contacted, email included. Every would-be send is recorded in the send log of the Notification channels page with status \"test\"."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid "Channels the PN suite uses for transactional notifications. Per-user preferences and destinations stay in UsersPN; this section holds the channel switches, the test mode, the MailPN sending extras and, while UsersPN is not active, the fallback credentials."
+msgstr ""
+
+#: includes/class-mailpn-features.php
+msgid "Global UTM and attribution settings"
+msgstr ""
+
+#: includes/class-mailpn-features.php
+msgid "Alternative subject for the A/B test. A sample of the recipients (the test sample percentage below) is split evenly between subject A — the campaign subject in Campaign details, or the campaign title when you leave it empty — and this subject B. After the wait, the subject with the better rate for the winning metric (opens or clicks) is automatically sent to the remaining recipients."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php
+msgid "Simulate send"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php
+msgid "This is a simulation: nothing will be sent."
+msgstr ""
+
+#: includes/class-mailpn-features.php
+msgid ""
+"Leave empty to use the campaign title slug. Global UTM and attribution "
+"settings live in the Campaign features section of MailPN Settings."
+msgstr ""

@@ -667,23 +667,23 @@
 
             // Edit user
             html += '<a href="' + mailpnSettingsFooter.adminUrl + 'user-edit.php?user_id=' + user.id + '" target="_blank" class="mailpn-icon-btn mailpn-tooltip" title="Edit user">';
-            html += '<i class="material-icons-outlined">edit</i>';
+            html += '';
             html += '</a>';
 
             // Toggle notifications
             html += '<button type="button" class="mailpn-icon-btn ' + toggleIconClass + ' mailpn-toggle-user-notifications mailpn-tooltip" title="' + toggleTooltip + '" data-user-id="' + user.id + '" data-new-status="' + toggleNewStatus + '">';
-            html += '<i class="material-icons-outlined">' + toggleIcon + '</i>';
+            html += '';
             html += '</button>';
 
             // History
             html += '<button type="button" class="mailpn-icon-btn mailpn-view-user-stats mailpn-tooltip" title="View history and statistics" data-user-id="' + user.id + '" data-user-name="' + user.display_name + '" data-user-email="' + user.email + '">';
-            html += '<i class="material-icons-outlined">bar_chart</i>';
+            html += '';
             html += '</button>';
 
             // Autologin (only if userspn is active)
             if (res.userspn_active && user.autologin_link) {
               html += '<a href="' + user.autologin_link + '" target="_blank" rel="noopener noreferrer" class="mailpn-icon-btn mailpn-icon-purple mailpn-tooltip" title="User autologin">';
-              html += '<i class="material-icons-outlined">login</i>';
+              html += '';
               html += '</a>';
             }
 
@@ -779,7 +779,6 @@
         popupHtml += '<button type="button" class="mailpn-popup-close-wrapper" aria-label="Close"><i class="material-icons-outlined" aria-hidden="true">close</i></button>';
         popupHtml += '<div class="mailpn-popup-body mailpn-popup-loading">';
         popupHtml += '<div class="mailpn-loader-circle-waiting"><div></div><div></div><div></div><div></div></div>';
-        popupHtml += '<p class="mailpn-popup-loading-text">Loading statistics...</p>';
         popupHtml += '</div>';
         popupHtml += '</div>';
         popupHtml += '</div>';

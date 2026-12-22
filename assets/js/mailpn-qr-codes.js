@@ -167,14 +167,14 @@
         },
 
         hideQRModal: function() {
-            $('.mailpn-qr-modal-overlay').remove();
+            // The QR popup is a standard MAILPN_Popups popup; close it via the API.
+            MAILPN_Popups.close();
         },
 
         showLoading: function() {
             var loadingHtml = '<div class="mailpn-qr-loading-overlay">' +
                 '<div class="mailpn-qr-loading">' +
-                    '<div class="mailpn-qr-loading-spinner"></div>' +
-                    '<p>' + mailpn_qr_ajax.strings.loading + '</p>' +
+                    '<div class="mailpn-waiting mailpn-display-block"><div class="mailpn-loader-circle-waiting"><div></div><div></div><div></div><div></div></div></div>' +
                 '</div>' +
             '</div>';
             $('body').append(loadingHtml);
@@ -254,7 +254,7 @@
                 </div>
             `;
 
-            $('.mailpn-qr-modal-body').prepend(resultHtml);
+            $('#mailpn-qr-popup .mailpn-popup-body').prepend(resultHtml);
         },
 
         initQRScanner: function() {
@@ -270,13 +270,13 @@
                     <div class="mailpn-qr-scanner-overlay"></div>
                 </div>
                 <div class="mailpn-qr-scanner-controls">
-                    <button type="button" class="mailpn-qr-modal-btn secondary" id="stop-scanner">
+                    <button type="button" class="mailpn-btn mailpn-btn-mini" id="stop-scanner">
                         Stop Scanner
                     </button>
                 </div>
             `;
 
-            $('.mailpn-qr-modal-body').html(scannerHtml);
+            $('#mailpn-qr-popup .mailpn-popup-body').html(scannerHtml);
 
             // Initialize camera
             navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment' } })
@@ -319,7 +319,7 @@
             }
             
             // Reset modal content
-            $('.mailpn-qr-modal-body').html('<div class="mailpn-qr-loading">Scanner stopped</div>');
+            $('#mailpn-qr-popup .mailpn-popup-body').html('<div class="mailpn-qr-loading">Scanner stopped</div>');
         },
 
         showSuccess: function(message) {
@@ -328,23 +328,17 @@
                     ${message}
                 </div>
             `;
-            $('.mailpn-qr-modal-body').prepend(successHtml);
+            $('#mailpn-qr-popup .mailpn-popup-body').prepend(successHtml);
         },
 
         showError: function(message) {
             this.hideLoading();
-            var errorHtml = '<div class="mailpn-qr-error-overlay">' +
-                '<div class="mailpn-qr-error">' +
-                    '<h3>' + mailpn_qr_ajax.strings.error + '</h3>' +
-                    '<p>' + message + '</p>' +
-                    '<button type="button" class="mailpn-qr-error-close">' + mailpn_qr_ajax.strings.close + '</button>' +
-                '</div>' +
-            '</div>';
-            $('body').append(errorHtml);
+            // Errors are shown with the standard MAILPN_Popups error popup.
+            MAILPN_Popups.showErrorPopup(message);
         },
 
         hideError: function() {
-            $('.mailpn-qr-error-overlay').remove();
+            MAILPN_Popups.close();
         },
 
         // API endpoint for external validation

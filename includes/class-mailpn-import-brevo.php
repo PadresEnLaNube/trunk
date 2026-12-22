@@ -147,11 +147,10 @@ class MAILPN_Import_Brevo {
 		foreach ( $raw_contacts as $contact ) {
 			$attrs = isset( $contact['attributes'] ) ? $contact['attributes'] : [];
 			$contacts[] = [
-				'email'       => isset( $contact['email'] ) ? $contact['email'] : '',
-				'first_name'  => isset( $attrs['FIRSTNAME'] ) ? $attrs['FIRSTNAME'] : ( isset( $attrs['PRENOM'] ) ? $attrs['PRENOM'] : '' ),
-				'last_name'   => isset( $attrs['LASTNAME'] ) ? $attrs['LASTNAME'] : ( isset( $attrs['NOM'] ) ? $attrs['NOM'] : '' ),
-				'list_ids'    => isset( $contact['listIds'] ) ? $contact['listIds'] : [],
-				'modified_at' => isset( $contact['modifiedAt'] ) ? $contact['modifiedAt'] : '',
+				'email'      => isset( $contact['email'] ) ? $contact['email'] : '',
+				'first_name' => isset( $attrs['FIRSTNAME'] ) ? $attrs['FIRSTNAME'] : ( isset( $attrs['PRENOM'] ) ? $attrs['PRENOM'] : '' ),
+				'last_name'  => isset( $attrs['LASTNAME'] ) ? $attrs['LASTNAME'] : ( isset( $attrs['NOM'] ) ? $attrs['NOM'] : '' ),
+				'list_ids'   => isset( $contact['listIds'] ) ? $contact['listIds'] : [],
 			];
 		}
 
@@ -279,89 +278,15 @@ class MAILPN_Import_Brevo {
 		$first_name = isset( $contact['first_name'] ) ? sanitize_text_field( $contact['first_name'] ) : '';
 		$last_name  = isset( $contact['last_name'] ) ? sanitize_text_field( $contact['last_name'] ) : '';
 
-		// Extract external updated timestamp for fast skip comparison
-		$external_updated = isset( $contact['modified_at'] ) ? sanitize_text_field( $contact['modified_at'] ) : '';
-
 		$existing_user_id = email_exists( $email );
 
 		if ( $existing_user_id ) {
-			// Fast skip: compare external updated timestamp with stored value
-			if ( ! empty( $external_updated ) ) {
-				$stored_updated = get_user_meta( $existing_user_id, 'mailpn_import_external_updated', true );
-				if ( $stored_updated === $external_updated ) {
-					return [
-						'status'  => 'skipped',
-						'message' => sprintf(
-							/* translators: %s: user email address */
-							__( 'Skipped existing user (no changes): %s', 'mailpn' ),
-							$email
-						),
-					];
-				}
-			}
-
-			// Check if anything actually needs updating
-			$needs_update    = false;
-			$current_active  = get_user_meta( $existing_user_id, 'userspn_newsletter_active', true );
-			$current_source  = get_user_meta( $existing_user_id, 'mailpn_import_source', true );
-			$current_notif   = get_user_meta( $existing_user_id, 'userspn_notifications', true );
-
-			if ( ! $current_active ) {
-				$needs_update = true;
-			}
-			if ( $current_source !== 'brevo' ) {
-				$needs_update = true;
-			}
-			if ( $enable_notifications && $current_notif !== 'on' ) {
-				$needs_update = true;
-			}
-
-			if ( ! $needs_update ) {
-				$existing_lists = get_user_meta( $existing_user_id, 'mailpn_user_list' );
-				foreach ( $br_lists as $br_list_id ) {
-					$list_post_id = self::get_or_create_list_for_br_id( sanitize_text_field( $br_list_id ) );
-					if ( $list_post_id && ! in_array( $list_post_id, $existing_lists, false ) ) {
-						$needs_update = true;
-						break;
-					}
-				}
-			}
-
-			if ( ! $needs_update ) {
-				$existing_tags = get_user_meta( $existing_user_id, 'mailpn_user_tag' );
-				foreach ( $br_tags as $tag ) {
-					$tag = sanitize_text_field( $tag );
-					if ( ! empty( $tag ) && ! in_array( $tag, $existing_tags, true ) ) {
-						$needs_update = true;
-						break;
-					}
-				}
-			}
-
-			if ( ! $needs_update ) {
-				// Store external timestamp so next import skips fast
-				if ( ! empty( $external_updated ) ) {
-					update_user_meta( $existing_user_id, 'mailpn_import_external_updated', $external_updated );
-				}
-				return [
-					'status'  => 'skipped',
-					'message' => sprintf(
-						/* translators: %s: user email address */
-						__( 'Skipped existing user (no changes): %s', 'mailpn' ),
-						$email
-					),
-				];
-			}
-
 			update_user_meta( $existing_user_id, 'userspn_newsletter_active', true );
 			if ( $enable_notifications ) {
 				update_user_meta( $existing_user_id, 'userspn_notifications', 'on' );
 			}
 			update_user_meta( $existing_user_id, 'mailpn_import_source', 'brevo' );
 			update_user_meta( $existing_user_id, 'mailpn_import_date', time() );
-			if ( ! empty( $external_updated ) ) {
-				update_user_meta( $existing_user_id, 'mailpn_import_external_updated', $external_updated );
-			}
 
 			self::assign_lists_and_tags( $existing_user_id, $br_lists, $br_tags );
 
@@ -418,9 +343,6 @@ class MAILPN_Import_Brevo {
 		}
 		update_user_meta( $user_id, 'mailpn_import_source', 'brevo' );
 		update_user_meta( $user_id, 'mailpn_import_date', time() );
-		if ( ! empty( $external_updated ) ) {
-			update_user_meta( $user_id, 'mailpn_import_external_updated', $external_updated );
-		}
 
 		self::assign_lists_and_tags( $user_id, $br_lists, $br_tags );
 

@@ -12,10 +12,69 @@
  */
 class MAILPN_Post_Type_Mail
 {
+  /**
+   * HTML of the content shortcodes help block.
+   *
+   * The [user-name], [post-name] and [new-contents] shortcodes are
+   * only replaced inside the campaign content when the email is
+   * sent (MAILPN_Mailing::mailpn_sender_run()), never in the
+   * subject or the other settings. Since 1.0.162 the help is
+   * therefore shown next to the content editor, in its own meta
+   * box, and no longer inside the Campaign details settings box.
+   *
+   * @since 1.0.162
+   * @since 1.0.163 Added the $expanded parameter.
+   *
+   * @param bool $expanded Optional. When true, the list is printed
+   *                       already expanded, with no own toggle link:
+   *                       the wrapper trades the mailpn-sc-collapsed
+   *                       class for mailpn-sc-expanded. Used by the
+   *                       "Content shortcodes" meta box since 1.0.163,
+   *                       where the WordPress box already has its own
+   *                       collapse handle and the list must simply be
+   *                       visible. Default false (collapsed, with the
+   *                       "Shortcodes" toggle link, as before).
+   * @return string
+   */
+  public static function mailpn_shortcodes_help_html($expanded = false)
+  {
+    $mailpn_shortcodes_help = '<div class="mailpn-sc-help' . ($expanded ? ' mailpn-sc-expanded' : ' mailpn-sc-collapsed') . '">'
+        . ($expanded ? '' : '<a href="#" class="mailpn-sc-toggle mailpn-sc-btn"> ' . esc_html__('Shortcodes', 'mailpn') . '</a>')
+        . '<div class="mailpn-sc-list">'
+        . '<span class="mailpn-sc-item"><span id="mailpn-sc-user-name" class="mailpn-sc-code">&#91;user-name&#93;</span><a href="#" class="mailpn-btn-copy" data-mailpn-copy-content="#mailpn-sc-user-name" aria-label="' . esc_attr(sprintf(/* translators: %s: shortcode. */ __('Copy %s shortcode', 'mailpn'), '[user-name]')) . '"><i class="material-icons-outlined" aria-hidden="true">content_copy</i></a></span>'
+        . '<span class="mailpn-sc-item"><span id="mailpn-sc-post-name" class="mailpn-sc-code">&#91;post-name&#93;</span><a href="#" class="mailpn-btn-copy" data-mailpn-copy-content="#mailpn-sc-post-name" aria-label="' . esc_attr(sprintf(/* translators: %s: shortcode. */ __('Copy %s shortcode', 'mailpn'), '[post-name]')) . '"><i class="material-icons-outlined" aria-hidden="true">content_copy</i></a></span>'
+        . '<span class="mailpn-sc-item"><span id="mailpn-sc-new-contents" class="mailpn-sc-code">&#91;new-contents&#93;</span><a href="#" class="mailpn-btn-copy" data-mailpn-copy-content="#mailpn-sc-new-contents" aria-label="' . esc_attr(sprintf(/* translators: %s: shortcode. */ __('Copy %s shortcode', 'mailpn'), '[new-contents]')) . '"><i class="material-icons-outlined" aria-hidden="true">content_copy</i></a></span>'
+        . apply_filters('mailpn_shortcode_ui_items', '')
+        . '</div>'
+        . '</div>';
+
+    return $mailpn_shortcodes_help;
+  }
+
   public function mailpn_get_fields_meta()
   {
     global $wp_roles, $post;
     $post_id = $post->ID;
+
+    // Legacy WooCommerce buyers campaigns (1.0.165): until 1.0.163
+    // the buyers audience was the mail type 'woo_product_buyers'
+    // with its product stored in mailpn_woo_product. The type was
+    // retired in 1.0.164, so the editor showed such a campaign with
+    // an invalid type, an empty distribution and no product, and a
+    // save from that screen could lose the audience. The stored
+    // meta is NOT rewritten here: below, the fields of a legacy
+    // campaign are only presented as their new-form equivalent (the
+    // retired type added back as a valid option of this editor, the
+    // distribution presented as 'woo_product' and the product
+    // preselected, both through the Forms 'value' fallbacks, which
+    // apply because the new metas are empty). Sending keeps
+    // resolving through the legacy branch of
+    // MAILPN_Mailing::mailpn_get_users_to(), which runs before the
+    // distribution branch, so the recipients never change; if the
+    // admin saves, the distribution and the product are also stored
+    // in the new form, ready for whenever the type itself changes.
+    $mailpn_is_legacy_woo = !empty($post_id) && get_post_meta($post_id, 'mailpn_type', true) === 'woo_product_buyers';
+    $mailpn_legacy_woo_product = $mailpn_is_legacy_woo ? intval(get_post_meta($post_id, 'mailpn_woo_product', true)) : 0;
 
     $cpt_options = [];
     foreach (get_post_types() as $post_type) {
@@ -37,25 +96,35 @@ class MAILPN_Post_Type_Mail
       $mailpn_attachments_options[$attachment_id] = get_the_title($attachment_id) . ' (ID#' . get_post($attachment_id)->ID . ')';
     }
 
+    // WooCommerce products and product categories for the buyer
+    // distributions (1.0.164: buyers are a recipient choice, not a
+    // mail type). Only built when WooCommerce is active. Same
+    // full-list select pattern as the users and attachments
+    // selectors above: the Forms class has no AJAX-search select.
+    $mailpn_woo_product_options = [];
+    $mailpn_woo_category_options = [];
+    if (class_exists('WooCommerce')) {
+      foreach (get_posts(['fields' => 'ids', 'numberposts' => -1, 'post_type' => 'product', 'post_status' => 'publish', 'orderby' => 'title', 'order' => 'ASC',]) as $mailpn_product_id) {
+        $mailpn_woo_product_options[$mailpn_product_id] = get_the_title($mailpn_product_id) . ' (ID#' . $mailpn_product_id . ')';
+      }
+      foreach ((array) get_terms(['taxonomy' => 'product_cat', 'hide_empty' => false, 'orderby' => 'name', 'order' => 'ASC',]) as $mailpn_product_cat) {
+        if ($mailpn_product_cat instanceof WP_Term) {
+          $mailpn_woo_category_options[$mailpn_product_cat->term_id] = $mailpn_product_cat->name . ' (ID#' . $mailpn_product_cat->term_id . ')';
+        }
+      }
+    }
+
     $mailpn_fields_meta = [];
     $mailpn_fields_meta['mailpn_tools'] = [
       'id' => 'mailpn_tools',
       'input' => 'html',
       'html_content' => '[mailpn-tools post_id="' . $post_id . '"]',
     ];
-    $mailpn_fields_meta['mailpn_shortcodes_help'] = [
-      'id' => 'mailpn_shortcodes_help',
-      'input' => 'html',
-      'html_content' => '<div class="mailpn-sc-help mailpn-sc-collapsed">'
-        . '<a href="#" class="mailpn-sc-toggle mailpn-sc-btn"><i class="material-icons-outlined">code</i> ' . esc_html__('Shortcodes', 'mailpn') . '</a>'
-        . '<div class="mailpn-sc-list">'
-        . '<span class="mailpn-sc-item"><span id="mailpn-sc-user-name" class="mailpn-sc-code">&#91;user-name&#93;</span><a href="#" class="mailpn-btn-copy" data-mailpn-copy-content="#mailpn-sc-user-name" aria-label="' . esc_attr(sprintf(/* translators: %s: shortcode. */ __('Copy %s shortcode', 'mailpn'), '[user-name]')) . '"><i class="material-icons-outlined" aria-hidden="true">content_copy</i></a></span>'
-        . '<span class="mailpn-sc-item"><span id="mailpn-sc-post-name" class="mailpn-sc-code">&#91;post-name&#93;</span><a href="#" class="mailpn-btn-copy" data-mailpn-copy-content="#mailpn-sc-post-name" aria-label="' . esc_attr(sprintf(/* translators: %s: shortcode. */ __('Copy %s shortcode', 'mailpn'), '[post-name]')) . '"><i class="material-icons-outlined" aria-hidden="true">content_copy</i></a></span>'
-        . '<span class="mailpn-sc-item"><span id="mailpn-sc-new-contents" class="mailpn-sc-code">&#91;new-contents&#93;</span><a href="#" class="mailpn-btn-copy" data-mailpn-copy-content="#mailpn-sc-new-contents" aria-label="' . esc_attr(sprintf(/* translators: %s: shortcode. */ __('Copy %s shortcode', 'mailpn'), '[new-contents]')) . '"><i class="material-icons-outlined" aria-hidden="true">content_copy</i></a></span>'
-        . apply_filters('mailpn_shortcode_ui_items', '')
-        . '</div>'
-        . '</div>',
-    ];
+    // Since 1.0.162 the content shortcodes help is not a field of
+    // this settings box: it is rendered next to the content editor
+    // by the mailpn_shortcodes_meta_box meta box (see
+    // mailpn_add_meta_box()), because those shortcodes are only
+    // replaced inside the campaign content.
     $mailpn_fields_meta['mailpn_subject'] = [
       'id' => 'mailpn_subject',
       'class' => 'mailpn-input mailpn-width-100-percent',
@@ -86,6 +155,12 @@ class MAILPN_Post_Type_Mail
       'label' => __('Email type', 'mailpn'),
       'placeholder' => __('Email type', 'mailpn'),
     ];
+    if ($mailpn_is_legacy_woo) {
+      // Retired type, offered only while editing a campaign that
+      // still stores it, so the required type field shows a valid
+      // selected value instead of the empty placeholder (1.0.165).
+      $mailpn_fields_meta['mailpn_type']['options']['woo_product_buyers'] = __('WooCommerce product buyers', 'mailpn');
+    }
 
     // Welcome email delay configuration
     $mailpn_fields_meta['mailpn_welcome_delay_enabled'] = [
@@ -249,16 +324,38 @@ class MAILPN_Post_Type_Mail
       'placeholder' => __('Select time unit', 'mailpn'),
       'description' => __('The time unit for the delay period.', 'mailpn'),
     ];
+
+    // Since 1.0.164 the former "WooCommerce product buyers" mail
+    // type is a distribution (recipient) choice below: the
+    // type-bound mailpn_woo_product field is gone, and buyers are
+    // picked with mailpn_distribution_woo_product /
+    // mailpn_distribution_woo_category instead. The stored
+    // mailpn_woo_product value of older campaigns is still read by
+    // the legacy branch in MAILPN_Mailing::mailpn_get_users_to(),
+    // and since 1.0.165 the editor presents those campaigns in the
+    // new form (see the legacy mapping at the top of this method).
+    $mailpn_distribution_options = ['public' => __('Everybody will receive', 'mailpn'), 'private_role' => __('Only users with specific role will receive', 'mailpn'), 'private_user' => __('Only specific users will receive', 'mailpn'), 'segment' => __('Only a dynamic segment will receive', 'mailpn'),];
+    if (class_exists('WooCommerce')) {
+      $mailpn_distribution_options['woo_product'] = __('Users who bought a product', 'mailpn');
+      $mailpn_distribution_options['woo_category'] = __('Users who bought from a category', 'mailpn');
+    }
     $mailpn_fields_meta['mailpn_distribution'] = [
       'id' => 'mailpn_distribution',
       'class' => 'mailpn-select mailpn-width-100-percent',
       'input' => 'select',
       'options' => 'checkbox',
-      'options' => ['public' => __('Everybody will receive', 'mailpn'), 'private_role' => __('Only users with specific role will receive', 'mailpn'), 'private_user' => __('Only specific users will receive', 'mailpn'), 'segment' => __('Only a dynamic segment will receive', 'mailpn'),],
+      'options' => $mailpn_distribution_options,
       'parent' => 'this',
       'label' => __('Email distribution', 'mailpn'),
       'placeholder' => __('Email distribution', 'mailpn'),
     ];
+    if ($mailpn_is_legacy_woo) {
+      // Presentation fallback only: the Forms builder uses 'value'
+      // when the stored meta is empty, as mailpn_distribution is
+      // for legacy campaigns, so the audience shows as its new-form
+      // equivalent (1.0.165). The stored meta is not changed here.
+      $mailpn_fields_meta['mailpn_distribution']['value'] = 'woo_product';
+    }
     $mailpn_fields_meta['mailpn_distribution_role'] = [
       'id' => 'mailpn_distribution_role',
       'class' => 'mailpn-select mailpn-width-100-percent',
@@ -302,8 +399,45 @@ class MAILPN_Post_Type_Mail
       'parent_option' => 'segment',
       'label' => __('Dynamic segment receiving the email', 'mailpn'),
       'placeholder' => __('Dynamic segment receiving the email', 'mailpn'),
-      'description' => __('Membership is recalculated when the campaign is sent. Create segments under MailPN > Segments & preferences.', 'mailpn'),
+      'description' => __('Membership is recalculated when the campaign is sent. Pick a saved segment or create a new one below without leaving this screen.', 'mailpn'),
     ];
+    // WooCommerce buyers as recipients (1.0.164). The fields only
+    // exist when WooCommerce is active, and the Forms parent
+    // mechanism only shows each one while its distribution is
+    // chosen. Resolution reuses the segment engine (a WooCommerce
+    // condition), so only registered users are reached: guest
+    // checkouts without an account are not included, unlike the
+    // retired 1.0.162 mail type.
+    if (class_exists('WooCommerce')) {
+      $mailpn_fields_meta['mailpn_distribution_woo_product'] = [
+        'id' => 'mailpn_distribution_woo_product',
+        'class' => 'mailpn-select mailpn-width-100-percent',
+        'input' => 'select',
+        'options' => $mailpn_woo_product_options,
+        'parent' => 'mailpn_distribution',
+        'parent_option' => 'woo_product',
+        'label' => __('Product whose buyers will receive the email', 'mailpn'),
+        'placeholder' => __('Product whose buyers will receive the email', 'mailpn'),
+        'description' => __('Every registered user who has bought this product will receive the email. Guest checkouts without an account are not included. Unsubscribed and suppressed addresses are always excluded.', 'mailpn'),
+      ];
+      if ($mailpn_legacy_woo_product > 0) {
+        // Legacy campaign (1.0.165): preselect the product stored
+        // in the retired mailpn_woo_product field through the same
+        // 'value' fallback (the new meta is empty).
+        $mailpn_fields_meta['mailpn_distribution_woo_product']['value'] = $mailpn_legacy_woo_product;
+      }
+      $mailpn_fields_meta['mailpn_distribution_woo_category'] = [
+        'id' => 'mailpn_distribution_woo_category',
+        'class' => 'mailpn-select mailpn-width-100-percent',
+        'input' => 'select',
+        'options' => $mailpn_woo_category_options,
+        'parent' => 'mailpn_distribution',
+        'parent_option' => 'woo_category',
+        'label' => __('Category whose buyers will receive the email', 'mailpn'),
+        'placeholder' => __('Category whose buyers will receive the email', 'mailpn'),
+        'description' => __('Every registered user who has bought any product from this category will receive the email. Guest checkouts without an account are not included. Unsubscribed and suppressed addresses are always excluded.', 'mailpn'),
+      ];
+    }
     $mailpn_fields_meta['mailpn_time'] = [
       'id' => 'mailpn_time',
       'class' => 'mailpn-input mailpn-width-100-percent',
@@ -471,7 +605,33 @@ class MAILPN_Post_Type_Mail
    */
   public function mailpn_add_meta_box()
   {
+    // Content shortcodes help first (1.0.162): it belongs to the
+    // content editor, so it gets its own box registered before the
+    // Campaign details settings box; in the editor it renders right
+    // after the content area, ahead of every setting.
+    add_meta_box('mailpn_shortcodes_meta_box', esc_html(__('Content shortcodes', 'mailpn')), [$this, 'mailpn_shortcodes_meta_box_function'], 'mailpn_mail', 'normal', 'high', ['__block_editor_compatible_meta_box' => true,]);
     add_meta_box('mailpn_meta_box', esc_html(__('Campaign details', 'mailpn')), [$this, 'mailpn_meta_box_function'], 'mailpn_mail', 'normal', 'high', ['__block_editor_compatible_meta_box' => true,]);
+    // Send box last (1.0.164): the replica of the publish action
+    // that opens the pre-send review, after every other box.
+    add_meta_box('mailpn_send_review_meta_box', esc_html(__('Send', 'mailpn')), [$this, 'mailpn_send_review_meta_box_function'], 'mailpn_mail', 'normal', 'low', ['__block_editor_compatible_meta_box' => true,]);
+  }
+
+  /**
+   * Defines the content shortcodes meta box contents.
+   *
+   * Prints the same block the Forms 'html' field printed inside the
+   * Campaign details box until 1.0.161, with the same escaping the
+   * Forms builder applies to 'html' fields. Since 1.0.163 it asks
+   * for the expanded variant: the list is always visible inside the
+   * box, because the WordPress meta box already provides the
+   * collapse handle and the block's own toggle link was not reliably
+   * clickable there.
+   *
+   * @since    1.0.162
+   */
+  public function mailpn_shortcodes_meta_box_function($post)
+  {
+    echo wp_kses(do_shortcode(self::mailpn_shortcodes_help_html(true)), MAILPN_KSES); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Escaped with wp_kses() using the plugin allowlist, as the Forms 'html' field does.
   }
 
   /**
@@ -481,57 +641,425 @@ class MAILPN_Post_Type_Mail
    */
   public function mailpn_meta_box_function($post)
   {
-    $send_mode = get_post_meta($post->ID, 'mailpn_send_mode', true);
-    if (!$send_mode) {
-      $send_mode = 'normal';
+    foreach ($this->mailpn_get_fields_meta() as $mailpn_field) {
+      MAILPN_Forms::mailpn_input_wrapper_builder($mailpn_field, 'post', $post->ID);
     }
+
+    // Inline segment builder (1.0.164): printed directly, not as a
+    // Forms 'html' field, because the Forms builder passes 'html'
+    // content through wp_kses() and would strip the builder's
+    // template, fieldset and script markup. It carries the same
+    // Forms parent attributes as the conditional fields, so it
+    // only shows while the distribution is "segment".
+    if (class_exists('MAILPN_Phase2')) {
+      MAILPN_Phase2::render_inline_segment_builder();
+    }
+  }
+
+  /**
+   * The "Send" box at the end of the campaign editor (1.0.164):
+   * a replica of the publish action that opens the pre-send
+   * review, plus the review popup itself (printed once, here).
+   * Since 1.0.165 it also carries a "Simulate send" button: the
+   * same popup and the same endpoint, in a read-only simulation
+   * mode (no confirm button, with a simulation note), so the
+   * summary can be checked at any time without sending.
+   * The button uses the MailPN button class and triggers exactly
+   * the same flow as the renamed publish button: review, then
+   * confirmation, then the normal save + publish + send of the
+   * post (see assets/js/mailpn-send-review.js).
+   */
+  public function mailpn_send_review_meta_box_function($post)
+  {
     ?>
-    <!-- Mode Tabs -->
-    <div class="mailpn-vf-mode-tabs">
-      <button type="button" class="mailpn-vf-mode-tab <?php echo $send_mode === 'normal' ? 'mailpn-vf-mode-tab--active' : ''; ?>" data-mode="normal">
-        <span class="material-icons-outlined">tune</span>
-        <?php esc_html_e('Normal', 'mailpn'); ?>
-      </button>
-      <button type="button" class="mailpn-vf-mode-tab <?php echo $send_mode === 'visual' ? 'mailpn-vf-mode-tab--active' : ''; ?>" data-mode="visual">
-        <span class="material-icons-outlined">account_tree</span>
-        <?php esc_html_e('Visual Flow', 'mailpn'); ?>
-      </button>
+    <p><?php esc_html_e('When you are ready, send the email from here or with the publish button: you will first see a summary of who receives it, when and with what settings, and nothing is sent until you confirm.', 'mailpn'); ?></p>
+    <p>
+      <button type="button" id="mailpn-send-review-open" class="mailpn-btn"><?php esc_html_e('Send the email', 'mailpn'); ?></button>
+      <button type="button" id="mailpn-send-review-simulate" class="mailpn-btn mailpn-btn-transparent"><?php esc_html_e('Simulate send', 'mailpn'); ?></button>
+    </p>
+    <div id="mailpn-send-review-popup" class="mailpn-popup mailpn-popup-size-medium mailpn-display-none-soft">
+      <div class="mailpn-popup-content mailpn-p-30">
+        <button type="button" class="mailpn-popup-close-wrapper" aria-label="<?php esc_attr_e('Close', 'mailpn'); ?>">
+          <span class="material-icons-outlined">close</span>
+        </button>
+        <div class="mailpn-popup-header">
+          <h3><?php esc_html_e('Review before sending', 'mailpn'); ?></h3>
+        </div>
+        <div class="mailpn-popup-body">
+          <p id="mailpn-send-review-simulation-note" class="mailpn-display-none-soft"><strong><?php esc_html_e('This is a simulation: nothing will be sent.', 'mailpn'); ?></strong></p>
+          <div id="mailpn-send-review-loading">
+            <?php echo wp_kses_post(MAILPN_Data::mailpn_loader(true)); ?>
+            <span><?php esc_html_e('Preparing the summary…', 'mailpn'); ?></span>
+          </div>
+          <div id="mailpn-send-review-content"></div>
+          <p id="mailpn-send-review-error" class="mailpn-display-none-soft"></p>
+        </div>
+        <div class="mailpn-popup-footer">
+          <button type="button" id="mailpn-send-review-cancel" class="mailpn-btn mailpn-btn-transparent"><?php esc_html_e('Cancel', 'mailpn'); ?></button>
+          <button type="button" id="mailpn-send-review-confirm" class="mailpn-btn"><?php esc_html_e('Confirm and send', 'mailpn'); ?></button>
+        </div>
+      </div>
     </div>
-    <input type="hidden" name="mailpn_send_mode" id="mailpn-send-mode" value="<?php echo esc_attr($send_mode); ?>" />
-
-    <!-- Normal Mode Content -->
-    <div id="mailpn-mode-normal" class="mailpn-vf-mode-content <?php echo $send_mode === 'normal' ? 'mailpn-vf-mode-content--active' : ''; ?>">
-      <?php
-      foreach ($this->mailpn_get_fields_meta() as $mailpn_field) {
-        MAILPN_Forms::mailpn_input_wrapper_builder($mailpn_field, 'post', $post->ID);
-      }
-      ?>
-    </div>
-
-    <!-- Visual Flow Mode Content -->
-    <div id="mailpn-mode-visual" class="mailpn-vf-mode-content <?php echo $send_mode === 'visual' ? 'mailpn-vf-mode-content--active' : ''; ?>">
-      <?php MAILPN_Visual_Flow::render_canvas($post->ID); ?>
-    </div>
-
-    <script>
-    jQuery(function($) {
-      $('.mailpn-vf-mode-tab').on('click', function() {
-        var mode = $(this).data('mode');
-        $('.mailpn-vf-mode-tab').removeClass('mailpn-vf-mode-tab--active');
-        $(this).addClass('mailpn-vf-mode-tab--active');
-        $('.mailpn-vf-mode-content').removeClass('mailpn-vf-mode-content--active');
-        $('#mailpn-mode-' + mode).addClass('mailpn-vf-mode-content--active');
-        $('#mailpn-send-mode').val(mode);
-
-        // Initialize visual flow editor on first switch to visual mode.
-        if (mode === 'visual' && typeof MAILPN_VisualFlow !== 'undefined' && !$('#mailpn-vf-editor').data('initialized')) {
-          MAILPN_VisualFlow.init();
-          $('#mailpn-vf-editor').data('initialized', true);
-        }
-      });
-    });
-    </script>
     <?php
+  }
+
+  /**
+   * Enqueue the pre-send review script on the campaign editor
+   * only (classic and block editor alike), with its own nonce.
+   */
+  public function mailpn_enqueue_send_review($hook)
+  {
+    if (!in_array($hook, ['post.php', 'post-new.php'], true)) {
+      return;
+    }
+    $screen = function_exists('get_current_screen') ? get_current_screen() : null;
+    if (!$screen || $screen->post_type !== 'mailpn_mail') {
+      return;
+    }
+    wp_enqueue_script('mailpn-send-review', MAILPN_URL . 'assets/js/mailpn-send-review.js', ['jquery'], MAILPN_VERSION, true);
+    wp_localize_script('mailpn-send-review', 'mailpn_send_review', [
+      'ajax_url' => admin_url('admin-ajax.php'),
+      'nonce' => wp_create_nonce('mailpn_send_review'),
+      // Label the block editor's own publish button is rewritten
+      // to by mailpn-send-review.js (1.0.165): that button is built
+      // in JavaScript, so no PHP gettext filter can rename it.
+      'publish_label' => __('Send the email', 'mailpn'),
+      'error_text' => __('The summary could not be prepared, so nothing has been sent. Please try again.', 'mailpn'),
+      'labels' => [
+        'recipients' => __('Recipients', 'mailpn'),
+        'no_recipients' => __('No recipients match this campaign right now.', 'mailpn'),
+        /* translators: %d: number of additional recipients not listed */
+        'and_more' => __('… and %d more', 'mailpn'),
+        'when' => __('When', 'mailpn'),
+        'subject' => __('Subject', 'mailpn'),
+        'from' => __('From', 'mailpn'),
+        'reply_to' => __('Reply to', 'mailpn'),
+        'type' => __('Email type', 'mailpn'),
+        'distribution' => __('Distribution', 'mailpn'),
+        'count' => __('Total recipients', 'mailpn'),
+        'channel' => __('Channel', 'mailpn'),
+        'template' => __('Template', 'mailpn'),
+      ],
+    ]);
+  }
+
+  /**
+   * Rename the publish action to "Send the email" for campaigns
+   * only (1.0.164, fixed in 1.0.165). The classic editor prints
+   * the core "Publish" string with the default text domain in the
+   * publish meta box; this gettext filter rewrites just that
+   * string, only on the mailpn_mail edit screens.
+   *
+   * Why the 1.0.164 rename did not show in production: mailpn_mail
+   * is registered with the editor support and show_in_rest, so the
+   * editor that opens for campaigns is the block editor, whose
+   * publish button is built in JavaScript and never passes through
+   * a PHP gettext filter; the label is rewritten there by
+   * mailpn-send-review.js instead (see mailpn_enqueue_send_review(),
+   * which passes it as publish_label). And even in the classic
+   * editor the core publish button label is translated with a
+   * context (_x('Publish', 'post action/button label') in
+   * post_submit_meta_box()), which the 'gettext' filter never
+   * sees: the companion mailpn_filter_publish_button_text_with_context()
+   * below covers that call through 'gettext_with_context'.
+   */
+  public function mailpn_filter_publish_button_text($translation, $text, $domain)
+  {
+    if ($domain !== 'default' || $text !== 'Publish' || !is_admin()) {
+      return $translation;
+    }
+    $screen = function_exists('get_current_screen') ? get_current_screen() : null;
+    if ($screen && $screen->post_type === 'mailpn_mail' && $screen->base === 'post') {
+      return __('Send the email', 'mailpn');
+    }
+    return $translation;
+  }
+
+  /**
+   * Context variant of the publish rename (1.0.165): the classic
+   * editor's publish button label is a context string, so it is
+   * translated through 'gettext_with_context', not 'gettext'.
+   * Same scoping as mailpn_filter_publish_button_text().
+   */
+  public function mailpn_filter_publish_button_text_with_context($translation, $text, $context, $domain)
+  {
+    if ($domain !== 'default' || $text !== 'Publish' || !is_admin()) {
+      return $translation;
+    }
+    $screen = function_exists('get_current_screen') ? get_current_screen() : null;
+    if ($screen && $screen->post_type === 'mailpn_mail' && $screen->base === 'post') {
+      return __('Send the email', 'mailpn');
+    }
+    return $translation;
+  }
+
+  /**
+   * Pre-send review endpoint (1.0.164).
+   *
+   * Receives the campaign form values exactly as they stand in
+   * the editor (saved or not) and answers with the summary the
+   * review popup shows: recipients resolved on the server with
+   * MAILPN_Mailing::mailpn_get_users_to() and those values as
+   * overrides, the effective send moment and the send details.
+   * Nothing is saved or sent here: confirming the review submits
+   * the editor's normal publish flow. If this endpoint fails,
+   * the script does not send anything (fail closed).
+   */
+  public function mailpn_ajax_send_review()
+  {
+    $mail_id = isset($_POST['mail_id']) ? absint(wp_unslash($_POST['mail_id'])) : 0;
+    if (!$mail_id || get_post_type($mail_id) !== 'mailpn_mail' || !current_user_can('edit_post', $mail_id)) {
+      wp_send_json_error(['message' => 'forbidden'], 403);
+    }
+    $nonce = isset($_POST['nonce']) && is_string($_POST['nonce']) ? sanitize_text_field(wp_unslash($_POST['nonce'])) : '';
+    if (!wp_verify_nonce($nonce, 'mailpn_send_review')) {
+      wp_send_json_error(['message' => 'invalid_nonce'], 403);
+    }
+
+    // Form values as they stand: posted value when the editor sent
+    // it (sanitized exactly like mailpn_save_post() does), stored
+    // meta otherwise. mailpn_get_fields_meta() reads the global
+    // $post, like on the edit screen.
+    $GLOBALS['post'] = get_post($mail_id); // phpcs:ignore WordPress.WP.GlobalVariablesOverride.Prohibited -- The field definitions read the global post, as on the edit screen; set to the campaign being reviewed.
+    $values = [];
+    foreach ($this->mailpn_get_fields_meta() as $mailpn_field) {
+      if (empty($mailpn_field['id']) || empty($mailpn_field['input']) || in_array($mailpn_field['input'], ['html', 'html_multi', 'nonce'], true)) {
+        continue;
+      }
+      $field_id = $mailpn_field['id'];
+      if (array_key_exists($field_id, $_POST)) {
+        $raw = wp_unslash($_POST[$field_id]); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Sanitized per field type on the next lines, as in mailpn_save_post().
+        if (!empty($mailpn_field['multiple'])) {
+          $values[$field_id] = [];
+          foreach ((array) $raw as $multi_value) {
+            $values[$field_id][] = MAILPN_Forms::mailpn_sanitizer($multi_value, $mailpn_field['input'], !empty($mailpn_field['type']) ? $mailpn_field['type'] : '');
+          }
+        } else {
+          $values[$field_id] = MAILPN_Forms::mailpn_sanitizer(is_scalar($raw) ? $raw : '', $mailpn_field['input'], !empty($mailpn_field['type']) ? $mailpn_field['type'] : '');
+        }
+      } else {
+        $values[$field_id] = get_post_meta($mail_id, $field_id, true);
+      }
+    }
+
+    $title = isset($_POST['review_title']) && is_string($_POST['review_title'])
+      ? sanitize_text_field(wp_unslash($_POST['review_title'])) : get_the_title($mail_id);
+
+    // The audience, resolved with the unsaved values as overrides.
+    $override_keys = ['mailpn_type', 'mailpn_woo_product', 'mailpn_distribution', 'mailpn_distribution_role', 'mailpn_distribution_user', 'mailpn_distribution_segment', 'mailpn_distribution_woo_product', 'mailpn_distribution_woo_category'];
+    $overrides = [];
+    foreach ($override_keys as $override_key) {
+      if (array_key_exists($override_key, $values)) {
+        $overrides[$override_key] = $values[$override_key];
+      }
+    }
+    $users_to = MAILPN_Mailing::mailpn_get_users_to($mail_id, $overrides);
+    if (!is_array($users_to)) {
+      $users_to = [];
+    }
+
+    $recipients = [];
+    foreach (array_slice($users_to, 0, 100) as $recipient) {
+      if (is_int($recipient) || (is_string($recipient) && ctype_digit($recipient))) {
+        $user = get_userdata(intval($recipient));
+        if ($user) {
+          $recipients[] = ['name' => $user->display_name, 'email' => $user->user_email];
+        }
+      } elseif (is_string($recipient) && is_email($recipient)) {
+        // Guest buyer of a legacy campaign: address only.
+        $recipients[] = ['name' => '', 'email' => $recipient];
+      }
+    }
+
+    $subject = isset($values['mailpn_subject']) && $values['mailpn_subject'] !== '' ? $values['mailpn_subject'] : $title;
+    $from_name = (string) get_option('mailpn_from_name', '');
+    $from_email = (string) get_option('mailpn_from_email', '');
+    if ($from_name === '') {
+      $from_name = (string) get_bloginfo('name');
+    }
+    if ($from_email === '') {
+      $from_email = (string) get_bloginfo('admin_email');
+    }
+
+    // Reply-To is the bare sender address (1.0.165): if the stored
+    // sender value ever carries a "Name <address>" format, extract
+    // the address, and sanitize the result, so the review never
+    // paints a stray angle bracket after the address.
+    $reply_to = $from_email;
+    if (preg_match('/<([^<>]+)>/', $reply_to, $mailpn_reply_to_matches)) {
+      $reply_to = trim($mailpn_reply_to_matches[1]);
+    }
+    $reply_to = sanitize_email($reply_to);
+
+    wp_send_json_success([
+      'count' => count($users_to),
+      'recipients' => $recipients,
+      'more' => max(0, count($users_to) - count($recipients)),
+      'when' => $this->mailpn_review_when_text($values, $mail_id),
+      'subject' => $subject,
+      'from' => $from_name . ' <' . $from_email . '>',
+      'reply_to' => $reply_to,
+      'type' => $this->mailpn_review_type_label(isset($values['mailpn_type']) ? $values['mailpn_type'] : ''),
+      'distribution' => $this->mailpn_review_distribution_text($values),
+      'channel' => __('Email', 'mailpn'),
+      'template' => __('MailPN email template', 'mailpn'),
+    ]);
+  }
+
+  /** Label of a mail type for the review, including the retired one. */
+  private function mailpn_review_type_label($type)
+  {
+    if ($type === 'woo_product_buyers') {
+      return __('WooCommerce product buyers', 'mailpn');
+    }
+    $types = MAILPN_Data::mailpn_mail_types();
+    return isset($types[$type]) ? $types[$type] : $type;
+  }
+
+  /** Human description of the chosen distribution for the review. */
+  private function mailpn_review_distribution_text($values)
+  {
+    $distribution = isset($values['mailpn_distribution']) ? $values['mailpn_distribution'] : '';
+    switch ($distribution) {
+      case 'private_role':
+        global $wp_roles;
+        $names = [];
+        foreach ((array) (isset($values['mailpn_distribution_role']) ? $values['mailpn_distribution_role'] : []) as $role) {
+          $names[] = isset($wp_roles->roles[$role]['name']) ? $wp_roles->roles[$role]['name'] : $role;
+        }
+        return __('Only users with specific role will receive', 'mailpn') . ($names ? ': ' . implode(', ', $names) : '');
+      case 'private_user':
+        $count = count((array) (isset($values['mailpn_distribution_user']) ? $values['mailpn_distribution_user'] : []));
+        /* translators: %d: number of selected users */
+        return __('Only specific users will receive', 'mailpn') . ($count ? ' (' . sprintf(_n('%d user selected', '%d users selected', $count, 'mailpn'), $count) . ')' : '');
+      case 'segment':
+        $segment_id = intval(isset($values['mailpn_distribution_segment']) ? $values['mailpn_distribution_segment'] : 0);
+        $segment_title = $segment_id ? html_entity_decode(get_the_title($segment_id), ENT_QUOTES, 'UTF-8') : '';
+        return __('Only a dynamic segment will receive', 'mailpn') . ($segment_title !== '' ? ': ' . $segment_title : '');
+      case 'woo_product':
+        $product_id = intval(isset($values['mailpn_distribution_woo_product']) ? $values['mailpn_distribution_woo_product'] : 0);
+        $product_title = $product_id ? html_entity_decode(get_the_title($product_id), ENT_QUOTES, 'UTF-8') : '';
+        return __('Users who bought a product', 'mailpn') . ($product_title !== '' ? ': ' . $product_title : '');
+      case 'woo_category':
+        $category_id = intval(isset($values['mailpn_distribution_woo_category']) ? $values['mailpn_distribution_woo_category'] : 0);
+        $term = $category_id ? get_term($category_id, 'product_cat') : null;
+        return __('Users who bought from a category', 'mailpn') . ($term instanceof WP_Term ? ': ' . html_entity_decode($term->name, ENT_QUOTES, 'UTF-8') : '');
+      case 'public':
+      default:
+        return __('Everybody will receive', 'mailpn');
+    }
+  }
+
+  /**
+   * The effective send moment for the review, from the form
+   * values: a future post date wins, then the campaign time
+   * window, then the rule of each mail type.
+   */
+  private function mailpn_review_when_text($values, $mail_id)
+  {
+    // Scheduled publication (classic editor date fields, posted
+    // by the review script when present).
+    $schedule = isset($_POST['review_schedule']) && is_string($_POST['review_schedule'])
+      ? sanitize_text_field(wp_unslash($_POST['review_schedule'])) : '';
+    if ($schedule !== '') {
+      $timestamp = strtotime($schedule);
+      if ($timestamp && $timestamp > time()) {
+        /* translators: %s: scheduled date and time */
+        return sprintf(__('Scheduled for %s.', 'mailpn'), date_i18n(get_option('date_format') . ' ' . get_option('time_format'), $timestamp));
+      }
+    }
+
+    $lines = [];
+    if (!empty($values['mailpn_time']) && $values['mailpn_time'] === 'on') {
+      $start = trim((isset($values['mailpn_date_start']) ? $values['mailpn_date_start'] : '') . ' ' . (isset($values['mailpn_time_start']) ? $values['mailpn_time_start'] : ''));
+      $end = trim((isset($values['mailpn_date_end']) ? $values['mailpn_date_end'] : '') . ' ' . (isset($values['mailpn_time_end']) ? $values['mailpn_time_end'] : ''));
+      if ($start !== '' || $end !== '') {
+        /* translators: 1: window start, 2: window end */
+        $lines[] = sprintf(__('Only inside the campaign time window: from %1$s to %2$s.', 'mailpn'), $start, $end);
+      }
+    }
+
+    $type = isset($values['mailpn_type']) ? $values['mailpn_type'] : '';
+    $period_labels = ['hourly' => __('Each hour', 'mailpn'), 'daily' => __('Each day', 'mailpn'), 'weekly' => __('Each week', 'mailpn'), 'monthly' => __('Each month', 'mailpn'), 'yearly' => __('Each year', 'mailpn')];
+    $unit_labels = ['minutes' => __('Minutes', 'mailpn'), 'hours' => __('Hours', 'mailpn'), 'days' => __('Days', 'mailpn'), 'weeks' => __('Weeks', 'mailpn'), 'months' => __('Months', 'mailpn'), 'years' => __('Years', 'mailpn')];
+    switch ($type) {
+      case 'email_one_time':
+      case 'woo_product_buyers':
+        $status = get_post_meta($mail_id, 'mailpn_status', true);
+        if ($status === 'sent') {
+          $lines[] = __('This campaign was already sent: publishing it again will not send it a second time.', 'mailpn');
+        } elseif ($status === 'queue') {
+          $lines[] = __('This campaign is already in the sending queue.', 'mailpn');
+        } else {
+          $lines[] = __('Immediately, as soon as you confirm.', 'mailpn');
+        }
+        break;
+      case 'email_periodic':
+        $period = isset($values['mailpn_periodic_period']) ? $values['mailpn_periodic_period'] : '';
+        /* translators: %s: sending period, for example "Each day" */
+        $lines[] = sprintf(__('Repeatedly: %s.', 'mailpn'), isset($period_labels[$period]) ? $period_labels[$period] : $period);
+        break;
+      case 'email_published_content':
+        $when = isset($values['mailpn_updated_content']) ? $values['mailpn_updated_content'] : '';
+        if ($when === 'email_published_content_new') {
+          $lines[] = __('Each time new content is published.', 'mailpn');
+        } elseif ($when === 'email_published_content_period') {
+          $period = isset($values['mailpn_updated_content_period']) ? $values['mailpn_updated_content_period'] : '';
+          /* translators: %s: sending period, for example "Each week" */
+          $lines[] = sprintf(__('From time to time: %s.', 'mailpn'), isset($period_labels[$period]) ? $period_labels[$period] : $period);
+        } elseif ($when === 'email_published_content_date') {
+          $lines[] = __('On the specific date pattern chosen in the campaign settings.', 'mailpn');
+        } else {
+          $lines[] = __('When new content is published, as configured in the campaign settings.', 'mailpn');
+        }
+        break;
+      case 'email_welcome':
+        if (!empty($values['mailpn_welcome_delay_enabled']) && $values['mailpn_welcome_delay_enabled'] === 'on') {
+          $delay_value = isset($values['mailpn_welcome_delay_value']) ? $values['mailpn_welcome_delay_value'] : '';
+          $delay_unit = isset($values['mailpn_welcome_delay_unit']) ? $values['mailpn_welcome_delay_unit'] : '';
+          /* translators: 1: delay value, 2: delay unit */
+          $lines[] = sprintf(__('When a new user registers, after a delay of %1$s %2$s.', 'mailpn'), $delay_value, isset($unit_labels[$delay_unit]) ? $unit_labels[$delay_unit] : $delay_unit);
+        } else {
+          $lines[] = __('When a new user registers.', 'mailpn');
+        }
+        break;
+      case 'newsletter_welcome':
+        $lines[] = __('When a visitor subscribes to the newsletter.', 'mailpn');
+        break;
+      case 'email_woocommerce_purchase':
+        $delay_value = intval(isset($values['mailpn_woocommerce_purchase_delay_value']) ? $values['mailpn_woocommerce_purchase_delay_value'] : 0);
+        $delay_unit = isset($values['mailpn_woocommerce_purchase_delay_unit']) ? $values['mailpn_woocommerce_purchase_delay_unit'] : '';
+        if ($delay_value > 0) {
+          /* translators: 1: delay value, 2: delay unit */
+          $lines[] = sprintf(__('After each purchase, with a delay of %1$s %2$s.', 'mailpn'), $delay_value, isset($unit_labels[$delay_unit]) ? $unit_labels[$delay_unit] : $delay_unit);
+        } else {
+          $lines[] = __('After each purchase.', 'mailpn');
+        }
+        break;
+      case 'email_woocommerce_abandoned_cart':
+        $delay_value = intval(isset($values['mailpn_woocommerce_abandoned_cart_delay_value']) ? $values['mailpn_woocommerce_abandoned_cart_delay_value'] : 0);
+        $delay_unit = isset($values['mailpn_woocommerce_abandoned_cart_delay_unit']) ? $values['mailpn_woocommerce_abandoned_cart_delay_unit'] : '';
+        if ($delay_value > 0) {
+          /* translators: 1: delay value, 2: delay unit */
+          $lines[] = sprintf(__('After a cart is abandoned, with a delay of %1$s %2$s.', 'mailpn'), $delay_value, isset($unit_labels[$delay_unit]) ? $unit_labels[$delay_unit] : $delay_unit);
+        } else {
+          $lines[] = __('After a cart is abandoned.', 'mailpn');
+        }
+        break;
+      case 'email_coded':
+        $lines[] = !empty($values['mailpn_email_coded_once']) && $values['mailpn_email_coded_once'] === 'on'
+          ? __('When it is triggered from code, once per recipient.', 'mailpn')
+          : __('When it is triggered from code.', 'mailpn');
+        break;
+      case 'email_verify_code':
+      case 'email_password_reset':
+        $lines[] = __('When a user requests it.', 'mailpn');
+        break;
+      default:
+        $lines[] = __('According to the campaign type settings.', 'mailpn');
+        break;
+    }
+    return implode(' ', $lines);
   }
 
   public function mailpn_save_post($post_id)
@@ -563,29 +1091,6 @@ class MAILPN_Post_Type_Mail
 
     if (!wp_verify_nonce(sanitize_text_field(wp_unslash($_POST['mailpn_ajax_nonce'])), 'mailpn-admin-nonce')) {
       return $post_id;
-    }
-
-    // Save send mode (normal / visual).
-    if (array_key_exists('mailpn_send_mode', $_POST)) {
-      $send_mode = sanitize_key($_POST['mailpn_send_mode']);
-      if (in_array($send_mode, ['normal', 'visual'], true)) {
-        update_post_meta($post_id, 'mailpn_send_mode', $send_mode);
-      }
-    }
-
-    // Save visual flow data.
-    if (array_key_exists('mailpn_visual_flow', $_POST)) {
-      $flow_raw = wp_unslash($_POST['mailpn_visual_flow']);
-      update_post_meta($post_id, 'mailpn_visual_flow', $flow_raw);
-
-      // Sync flow to standard meta if in visual mode.
-      $current_mode = get_post_meta($post_id, 'mailpn_send_mode', true);
-      if ($current_mode === 'visual' && !empty($flow_raw)) {
-        $parsed = json_decode($flow_raw, true);
-        if (is_array($parsed)) {
-          MAILPN_Visual_Flow::sync_flow_to_meta($post_id, $parsed);
-        }
-      }
     }
 
     // Don't process if this is a duplicate
@@ -660,8 +1165,11 @@ class MAILPN_Post_Type_Mail
       }
     }
 
-    // ONE TIME email processing
-    if (in_array(get_post_meta($post_id, 'mailpn_type', true), ['email_one_time']) && (empty(get_post_meta($post_id, 'mailpn_status', true)) || !in_array(get_post_meta($post_id, 'mailpn_status', true), ['queue', 'sent']))) {
+    // ONE TIME email processing (the WooCommerce product buyers
+    // type, added in 1.0.162, is also a send-once campaign: its
+    // audience is resolved by MAILPN_Mailing::mailpn_get_users_to()
+    // from the selected product instead of the distribution fields)
+    if (in_array(get_post_meta($post_id, 'mailpn_type', true), ['email_one_time', 'woo_product_buyers']) && (empty(get_post_meta($post_id, 'mailpn_status', true)) || !in_array(get_post_meta($post_id, 'mailpn_status', true), ['queue', 'sent']))) {
       $mailing_plugin = new MAILPN_Mailing();
 
       $users_to = $mailing_plugin->mailpn_get_users_to($post_id);
@@ -926,7 +1434,7 @@ class MAILPN_Post_Type_Mail
               <span class="mailpn-column-status-detail"><?php esc_html_e('Waiting for trigger', 'mailpn'); ?></span>
             <?php endif; ?>
             <?php
-          } elseif ($mail_type === 'email_one_time' && $sent_count > 0) {
+          } elseif (in_array($mail_type, ['email_one_time', 'woo_product_buyers'], true) && $sent_count > 0) {
             // One-time already sent (status meta may have been lost)
             ?>
             <span class="mailpn-column-status-badge mailpn-column-status-sent mailpn-status-clickable" data-post-id="<?php echo esc_attr($post_id); ?>">
@@ -937,7 +1445,7 @@ class MAILPN_Post_Type_Mail
             /* translators: %d: number of email recipients */
             echo esc_html(sprintf(__('%d recipients', 'mailpn'), $sent_count)); ?></span>
             <?php
-          } elseif ($mail_type === 'email_one_time') {
+          } elseif (in_array($mail_type, ['email_one_time', 'woo_product_buyers'], true)) {
             // One-time ready to send
             ?>
             <span class="mailpn-column-status-badge mailpn-column-status-ready mailpn-status-clickable" data-post-id="<?php echo esc_attr($post_id); ?>">

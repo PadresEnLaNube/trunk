@@ -1359,7 +1359,7 @@ class MAILPN_Mailing {
 
     ob_start();
     ?>
-      <?php if (in_array($mailpn_type, ['email_one_time', 'email_published_content', 'email_coded', 'email_periodic'])): ?>
+      <?php if (in_array($mailpn_type, ['email_one_time', 'email_published_content', 'email_coded', 'email_periodic', 'woo_product_buyers'])): ?>
         <?php $mailpn_status = get_post_meta($post_id, 'mailpn_status', true); ?>
         
         <?php if ($mailpn_status == 'sent'): ?>
@@ -1482,7 +1482,7 @@ class MAILPN_Mailing {
               <div class="mailpn-actions-group">
                 <span class="mailpn-actions-group-label"><?php esc_html_e('History', 'mailpn'); ?></span>
                 <a href="<?php echo esc_url(admin_url('edit.php?post_type=mailpn_rec&mailpn_type_filter=' . $mailpn_type)); ?>" target="_blank" class="mailpn-action-link">
-                  <i class="material-icons-outlined">visibility</i>
+                  
                   <?php esc_html_e('View submissions', 'mailpn'); ?>
                 </a>
               </div>
@@ -1490,17 +1490,17 @@ class MAILPN_Mailing {
                 <span class="mailpn-actions-group-label"><?php esc_html_e('Send', 'mailpn'); ?></span>
                 <?php if ($mailpn_type === 'email_periodic'): ?>
                   <a href="#" data-mailpn-post-id="<?php echo esc_attr($post_id); ?>" class="mailpn-action-link mailpn-btn-force-send-periodic">
-                    <i class="material-icons-outlined">send</i>
+                    
                     <?php esc_html_e('Force send now', 'mailpn'); ?>
                   </a>
                 <?php endif; ?>
                 <a href="#" data-mailpn-post-id="<?php echo esc_attr($post_id); ?>" class="mailpn-action-link mailpn-btn-resend-all">
-                  <i class="material-icons-outlined">replay</i>
+                  
                   <?php esc_html_e('Resend to all', 'mailpn'); ?>
                 </a>
                 <?php if ($has_errors): ?>
                   <a href="#" data-mailpn-post-id="<?php echo esc_attr($post_id); ?>" class="mailpn-action-link mailpn-btn-error-resend">
-                    <i class="material-icons-outlined">error_outline</i>
+                    
                     <?php esc_html_e('Resend errors', 'mailpn'); ?>
                   </a>
                 <?php endif; ?>
@@ -1511,7 +1511,7 @@ class MAILPN_Mailing {
                 <a href="#" class="mailpn-action-link mailpn-btn-test-email"
                   data-mailpn-post-id="<?php echo esc_attr($post_id); ?>"
                   data-mailpn-user-id="<?php echo esc_attr($current_user->ID); ?>">
-                  <i class="material-icons-outlined">science</i>
+                  
                   <?php esc_html_e('Send test email', 'mailpn'); ?>
                 </a>
                 <span class="mailpn-action-link-desc"><?php esc_html_e('Sends to your email, bypassing queue', 'mailpn'); ?></span>
@@ -1628,7 +1628,7 @@ class MAILPN_Mailing {
               <div class="mailpn-actions-group">
                 <span class="mailpn-actions-group-label"><?php esc_html_e('History', 'mailpn'); ?></span>
                 <a href="<?php echo esc_url(admin_url('edit.php?post_type=mailpn_rec&mailpn_type_filter=' . $mailpn_type)); ?>" target="_blank" class="mailpn-action-link">
-                  <i class="material-icons-outlined">visibility</i>
+                  
                   <?php esc_html_e('View submissions', 'mailpn'); ?>
                 </a>
               </div>
@@ -1636,7 +1636,7 @@ class MAILPN_Mailing {
               <div class="mailpn-actions-group">
                 <span class="mailpn-actions-group-label"><?php esc_html_e('Send', 'mailpn'); ?></span>
                 <a href="#" data-mailpn-post-id="<?php echo esc_attr($post_id); ?>" class="mailpn-action-link mailpn-btn-force-send-periodic">
-                  <i class="material-icons-outlined">send</i>
+                  
                   <?php esc_html_e('Force send now', 'mailpn'); ?>
                 </a>
               </div>
@@ -1647,7 +1647,7 @@ class MAILPN_Mailing {
                 <a href="#" class="mailpn-action-link mailpn-btn-test-email"
                   data-mailpn-post-id="<?php echo esc_attr($post_id); ?>"
                   data-mailpn-user-id="<?php echo esc_attr($current_user->ID); ?>">
-                  <i class="material-icons-outlined">science</i>
+                  
                   <?php esc_html_e('Send test email', 'mailpn'); ?>
                 </a>
                 <span class="mailpn-action-link-desc"><?php esc_html_e('Sends to your email, bypassing queue', 'mailpn'); ?></span>
@@ -1691,7 +1691,7 @@ class MAILPN_Mailing {
                 <div class="mailpn-actions-group">
                   <span class="mailpn-actions-group-label"><?php esc_html_e('Send', 'mailpn'); ?></span>
                   <a href="#" data-mailpn-post-id="<?php echo esc_attr($post_id); ?>" class="mailpn-action-link mailpn-btn-force-send-periodic">
-                    <i class="material-icons-outlined">send</i>
+                    
                     <?php esc_html_e('Force send now', 'mailpn'); ?>
                   </a>
                 </div>
@@ -1701,7 +1701,7 @@ class MAILPN_Mailing {
                   <a href="#" class="mailpn-action-link mailpn-btn-test-email"
                     data-mailpn-post-id="<?php echo esc_attr($post_id); ?>"
                     data-mailpn-user-id="<?php echo esc_attr($current_user->ID); ?>">
-                    <i class="material-icons-outlined">science</i>
+                    
                     <?php esc_html_e('Send test email', 'mailpn'); ?>
                   </a>
                   <span class="mailpn-action-link-desc"><?php esc_html_e('Sends to your email, bypassing queue', 'mailpn'); ?></span>
@@ -1749,7 +1749,13 @@ class MAILPN_Mailing {
         <?php endif ?>
       <?php endif ?>
 
-      <?php if (!in_array($mailpn_type, ['email_one_time', 'email_published_content', 'email_coded', 'email_periodic'])): ?>
+      <?php // The legacy 'woo_product_buyers' type belongs to the
+      // first block above (1.0.165): it was added to that block's
+      // list in 1.0.162 but never to this exclusion list, so legacy
+      // campaigns rendered both status cards — the "Publish or
+      // update" header and the Testing group twice. Excluding it
+      // here leaves the first block as its only render.
+      if (!in_array($mailpn_type, ['email_one_time', 'email_published_content', 'email_coded', 'email_periodic', 'woo_product_buyers'])): ?>
         <?php
           $fallback_status = get_post_meta($post_id, 'mailpn_status', true);
           $fallback_sent_count = count(get_posts(['fields' => 'ids', 'numberposts' => -1, 'post_type' => 'mailpn_rec', 'post_status' => ['any'], 'meta_key' => 'mailpn_rec_mail_id', 'meta_value' => $post_id]));
@@ -1921,7 +1927,7 @@ class MAILPN_Mailing {
               <div class="mailpn-actions-group">
                 <span class="mailpn-actions-group-label"><?php esc_html_e('History', 'mailpn'); ?></span>
                 <a href="<?php echo esc_url(admin_url('edit.php?post_type=mailpn_rec&mailpn_type_filter=' . $mailpn_type)); ?>" target="_blank" class="mailpn-action-link">
-                  <i class="material-icons-outlined">visibility</i>
+                  
                   <?php esc_html_e('View submissions', 'mailpn'); ?>
                 </a>
               </div>
@@ -1931,7 +1937,7 @@ class MAILPN_Mailing {
                 <a href="#" class="mailpn-action-link mailpn-btn-test-email"
                   data-mailpn-post-id="<?php echo esc_attr($post_id); ?>"
                   data-mailpn-user-id="<?php echo esc_attr($current_user->ID); ?>">
-                  <i class="material-icons-outlined">science</i>
+                  
                   <?php esc_html_e('Send test email', 'mailpn'); ?>
                 </a>
                 <span class="mailpn-action-link-desc"><?php esc_html_e('Sends to your email, bypassing queue', 'mailpn'); ?></span>
@@ -2492,7 +2498,7 @@ Site: %4$s', 'mailpn' ),
             return true;
           }
         }else{
-          if (((!empty($mail_id) && in_array(get_post_meta($mail_id, 'mailpn_type', true), ['email_one_time', 'email_welcome', 'newsletter_welcome'])) || (in_array(get_post_meta($mail_id, 'mailpn_type', true), ['email_coded']) && get_post_meta($mail_id, 'mailpn_email_coded_once', true) == 'on')) && get_posts(['fields' => 'ids', 'numberposts' => -1, 'post_type' => 'mailpn_rec', 'post_status' => 'publish', 'meta_query' => ['relation'  => 'AND', ['key' => 'mailpn_rec_mail_id', 'value' => $mail_id, ], ['key' => 'mailpn_rec_to', 'value' => $user_id, ], ], 'orderby' => 'ID', 'order' => 'ASC', ])) {
+          if (((!empty($mail_id) && in_array(get_post_meta($mail_id, 'mailpn_type', true), ['email_one_time', 'email_welcome', 'newsletter_welcome', 'woo_product_buyers'])) || (in_array(get_post_meta($mail_id, 'mailpn_type', true), ['email_coded']) && get_post_meta($mail_id, 'mailpn_email_coded_once', true) == 'on')) && get_posts(['fields' => 'ids', 'numberposts' => -1, 'post_type' => 'mailpn_rec', 'post_status' => 'publish', 'meta_query' => ['relation'  => 'AND', ['key' => 'mailpn_rec_mail_id', 'value' => $mail_id, ], ['key' => 'mailpn_rec_to', 'value' => $user_id, ], ], 'orderby' => 'ID', 'order' => 'ASC', ])) {
             return true;
           }
         }
@@ -2504,31 +2510,67 @@ Site: %4$s', 'mailpn' ),
     return false;
   }
 
-  public static function mailpn_get_users_to($mail_id) {
+  /**
+   * Read a campaign value, preferring an unsaved override.
+   *
+   * Used by mailpn_get_users_to() so the pre-send review (1.0.164)
+   * can resolve the audience of the campaign exactly as it is
+   * about to be sent, including form changes that are not saved
+   * yet. With no override for the key, the stored post meta is
+   * returned and behavior is unchanged.
+   */
+  private static function mailpn_meta_value($mail_id, $key, $overrides = []) {
+    if (is_array($overrides) && array_key_exists($key, $overrides)) {
+      return $overrides[$key];
+    }
+    return get_post_meta($mail_id, $key, true);
+  }
+
+  public static function mailpn_get_users_to($mail_id, $overrides = []) {
     if (get_post_type($mail_id) != 'mailpn_mail') {
       return false;
     }
 
-    // Only get users for published mail templates
-    if (get_post_status($mail_id) !== 'publish') {
+    // Only get users for published mail templates. The pre-send
+    // review passes overrides: it resolves the campaign as it will
+    // be once published by the confirmed send, so the published
+    // check does not apply to it.
+    if (empty($overrides) && get_post_status($mail_id) !== 'publish') {
       if (defined('WP_DEBUG') && WP_DEBUG) {
         error_log(sprintf('MAILPN: Attempted to get users for template ID %d but status is "%s" (not published)', $mail_id, get_post_status($mail_id))); // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log -- Debug-only logging behind WP_DEBUG.
       }
       return false;
     }
 
-    $mail_distribution = get_post_meta($mail_id, 'mailpn_distribution', true);
+    // Legacy branch (kept in 1.0.164): until 1.0.163 WooCommerce
+    // product buyers were a mail TYPE whose audience came from the
+    // mailpn_woo_product field, not from the distribution fields.
+    // The type is no longer offered or editable, but a campaign
+    // that still stores it keeps resolving exactly as before,
+    // guest checkouts included. New campaigns pick buyers as a
+    // distribution (woo_product / woo_category) below.
+    if (self::mailpn_meta_value($mail_id, 'mailpn_type', $overrides) === 'woo_product_buyers') {
+      $legacy_product_id = intval(self::mailpn_meta_value($mail_id, 'mailpn_woo_product', $overrides));
+      return self::mailpn_get_woo_product_buyers($mail_id, $legacy_product_id);
+    }
+
+    $mail_distribution = self::mailpn_meta_value($mail_id, 'mailpn_distribution', $overrides);
 
     if ($mail_distribution == 'segment') {
       // Dynamic segment (1.0.130): membership is recalculated now,
       // at send/queue time, never stored as a static list.
-      $segment_id = intval(get_post_meta($mail_id, 'mailpn_distribution_segment', true));
+      $segment_id = intval(self::mailpn_meta_value($mail_id, 'mailpn_distribution_segment', $overrides));
       $user_ids = ($segment_id && class_exists('MAILPN_Phase2'))
         ? MAILPN_Phase2::resolve_segment($segment_id) : [];
       return self::mailpn_filter_blocked_users($user_ids, $mail_id);
+    }elseif ($mail_distribution == 'woo_product' || $mail_distribution == 'woo_category') {
+      // WooCommerce buyers as recipients (1.0.164): resolved with
+      // the segment engine, see mailpn_resolve_woo_distribution().
+      $woo_target_id = intval(self::mailpn_meta_value($mail_id, $mail_distribution == 'woo_product' ? 'mailpn_distribution_woo_product' : 'mailpn_distribution_woo_category', $overrides));
+      return self::mailpn_resolve_woo_distribution($mail_id, $mail_distribution == 'woo_product' ? 'product' : 'category', $woo_target_id);
     }elseif ($mail_distribution == 'private_role') {
       $user_ids = [];
-      $mailpn_distribution_role = get_post_meta($mail_id, 'mailpn_distribution_role', true);
+      $mailpn_distribution_role = self::mailpn_meta_value($mail_id, 'mailpn_distribution_role', $overrides);
 
       if (!empty($mailpn_distribution_role)) {
         foreach ($mailpn_distribution_role as $role) {
@@ -2546,7 +2588,7 @@ Site: %4$s', 'mailpn' ),
       sort($user_ids, SORT_NUMERIC);
       return self::mailpn_filter_blocked_users($user_ids, $mail_id);
     }elseif ($mail_distribution == 'private_user') {
-      $user_ids = get_post_meta($mail_id, 'mailpn_distribution_user', true);
+      $user_ids = self::mailpn_meta_value($mail_id, 'mailpn_distribution_user', $overrides);
 
       // Sort user IDs if it's an array
       if (is_array($user_ids)) {
@@ -2558,6 +2600,176 @@ Site: %4$s', 'mailpn' ),
       $user_ids = get_users(['fields' => 'ids', 'number' => -1, 'orderby' => 'ID', 'order' => 'ASC']);
       return self::mailpn_filter_blocked_users($user_ids, $mail_id);
     }
+  }
+
+  /**
+   * Resolve a WooCommerce buyer distribution (1.0.164): users who
+   * bought a product, or any product from a category.
+   *
+   * The distribution is translated into the equivalent dynamic
+   * segment definition (one WooCommerce condition) and resolved
+   * with MAILPN_Phase2::resolve_definition(), so order matching
+   * lives in exactly one place (the segment engine) and is never
+   * duplicated here. As with every segment, only registered users
+   * can match: guest checkouts without an account are NOT reached
+   * by this distribution (the retired 1.0.162 mail type did reach
+   * them; see mailpn_get_woo_product_buyers()). The result passes
+   * through the same blocked-users filter as the other
+   * distributions.
+   *
+   * An empty or invalid target resolves to nobody on purpose:
+   * resolve_definition() with no conditions would return every
+   * eligible user, so the definition is never built without a
+   * valid product/category ID.
+   *
+   * @param int    $mail_id   The mail template post ID.
+   * @param string $kind      'product' or 'category'.
+   * @param int    $target_id Product ID or product_cat term ID.
+   * @return array User IDs.
+   */
+  private static function mailpn_resolve_woo_distribution($mail_id, $kind, $target_id) {
+    if ($target_id <= 0 || !class_exists('MAILPN_Phase2')) {
+      return [];
+    }
+
+    $condition = [
+      'type' => 'woocommerce',
+      'operator' => 'has',
+      'woo_kind' => $kind === 'category' ? 'category' : 'product',
+      'product_id' => $kind === 'product' ? $target_id : 0,
+      'category_id' => $kind === 'category' ? $target_id : 0,
+    ];
+    $definition = MAILPN_Phase2::sanitize_definition(['match' => 'all', 'conditions' => [$condition]]);
+
+    if (empty($definition['conditions'])) {
+      return [];
+    }
+
+    $user_ids = MAILPN_Phase2::resolve_definition($definition);
+    $filtered = self::mailpn_filter_blocked_users($user_ids, $mail_id);
+    return is_array($filtered) ? $filtered : [];
+  }
+
+  /**
+   * Resolve the audience of a "WooCommerce product buyers" campaign
+   * (1.0.162): everyone who bought the product selected in the
+   * campaign's mailpn_woo_product field.
+   *
+   * Orders are matched through the WooCommerce order items tables
+   * (shared by the legacy and HPOS order storage) and each order is
+   * then loaded with wc_get_order(), so only orders in a status
+   * MailPN already treats as a real purchase count: the statuses
+   * MAILPN_WooCommerce hooks its purchase automation on (completed,
+   * processing) plus on-hold, which its user_order_still_exists()
+   * accepts as a still valid purchase. The list is filterable with
+   * mailpn_woo_product_buyers_order_statuses.
+   *
+   * Registered buyers are returned as user IDs (a guest checkout
+   * whose billing email matches an account is resolved to that
+   * account) and pass through the same blocked-users filter as
+   * every other campaign type: Phase 2 opt-in/opt-out, UsersPN
+   * notification preferences and the exception lists. Guest buyers
+   * without an account are returned as email addresses, which the
+   * queue and the sender already support, and are dropped here when
+   * their address is on the suppression list (the queue and the
+   * sender check suppression again before sending).
+   *
+   * @param int $mail_id    The mail template post ID.
+   * @param int $product_id Optional product ID override (pre-send
+   *                        review of an unsaved campaign); 0 reads
+   *                        the stored mailpn_woo_product meta.
+   * @return array User IDs (int) and guest email addresses (string),
+   *               deduplicated by email address.
+   */
+  private static function mailpn_get_woo_product_buyers($mail_id, $product_id = 0) {
+    if (!class_exists('WooCommerce')) {
+      return [];
+    }
+
+    $product_id = $product_id > 0 ? $product_id : intval(get_post_meta($mail_id, 'mailpn_woo_product', true));
+
+    if ($product_id <= 0) {
+      return [];
+    }
+
+    $mailpn_order_statuses = apply_filters('mailpn_woo_product_buyers_order_statuses', ['completed', 'processing', 'on-hold']);
+
+    if (!is_array($mailpn_order_statuses) || empty($mailpn_order_statuses)) {
+      return [];
+    }
+
+    global $wpdb;
+
+    // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- Order items are the only index of orders by product; read-only lookup, result is consumed immediately.
+    $mailpn_order_ids = $wpdb->get_col($wpdb->prepare(
+      "SELECT DISTINCT items.order_id
+       FROM {$wpdb->prefix}woocommerce_order_items AS items
+       INNER JOIN {$wpdb->prefix}woocommerce_order_itemmeta AS itemmeta ON items.order_item_id = itemmeta.order_item_id
+       WHERE items.order_item_type = 'line_item'
+       AND itemmeta.meta_key IN ('_product_id', '_variation_id')
+       AND itemmeta.meta_value = %d", // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- Table names come from $wpdb->prefix; the product ID is prepared with %d.
+      $product_id
+    ));
+
+    if (empty($mailpn_order_ids)) {
+      return [];
+    }
+
+    $mailpn_buyers_by_email = [];
+
+    foreach ($mailpn_order_ids as $mailpn_order_id) {
+      $mailpn_order = wc_get_order(intval($mailpn_order_id));
+
+      if (!$mailpn_order || !in_array($mailpn_order->get_status(), $mailpn_order_statuses, true)) {
+        continue;
+      }
+
+      $mailpn_email = strtolower(trim($mailpn_order->get_billing_email()));
+
+      if (empty($mailpn_email) || !is_email($mailpn_email) || isset($mailpn_buyers_by_email[$mailpn_email])) {
+        continue;
+      }
+
+      // Registered customer attached to the order, or a registered
+      // account matching the billing email (guest checkout with an
+      // existing account): send as that user so personalisation and
+      // preferences apply.
+      $mailpn_user_id = intval($mailpn_order->get_customer_id());
+
+      if ($mailpn_user_id <= 0) {
+        $mailpn_user = get_user_by('email', $mailpn_email);
+        $mailpn_user_id = $mailpn_user ? intval($mailpn_user->ID) : 0;
+      }
+
+      $mailpn_buyers_by_email[$mailpn_email] = $mailpn_user_id > 0 ? $mailpn_user_id : $mailpn_email;
+    }
+
+    $mailpn_user_ids = [];
+    $mailpn_guest_emails = [];
+
+    foreach ($mailpn_buyers_by_email as $mailpn_recipient) {
+      if (is_int($mailpn_recipient)) {
+        $mailpn_user_ids[] = $mailpn_recipient;
+      } else {
+        $mailpn_guest_emails[] = $mailpn_recipient;
+      }
+    }
+
+    // Registered buyers: the same blocking rules as every other
+    // campaign type (Phase 2 opt-out, UsersPN preferences, lists).
+    sort($mailpn_user_ids, SORT_NUMERIC);
+    $mailpn_user_ids = self::mailpn_filter_blocked_users($mailpn_user_ids, $mail_id);
+
+    if (!is_array($mailpn_user_ids)) {
+      $mailpn_user_ids = [];
+    }
+
+    // Guest buyers: suppression is the gate, as for every send.
+    $mailpn_guest_emails = array_filter($mailpn_guest_emails, function ($mailpn_email) {
+      return !MAILPN_Suppression::is_suppressed($mailpn_email);
+    });
+
+    return array_merge($mailpn_user_ids, array_values($mailpn_guest_emails));
   }
 
   /**
@@ -2638,6 +2850,26 @@ Site: %4$s', 'mailpn' ),
         $segment_id = intval(get_post_meta($email_id, 'mailpn_distribution_segment', true));
         return $segment_id && class_exists('MAILPN_Phase2')
           && MAILPN_Phase2::user_in_segment($segment_id, $user_id);
+      case 'woo_product':
+      case 'woo_category':
+        // Buyer distributions (1.0.164): the user matches when the
+        // segment engine resolves them for the equivalent
+        // WooCommerce condition, same as mailpn_get_users_to().
+        $woo_target_id = intval(get_post_meta($email_id, $distribution === 'woo_product' ? 'mailpn_distribution_woo_product' : 'mailpn_distribution_woo_category', true));
+        if ($woo_target_id <= 0 || !class_exists('MAILPN_Phase2')) {
+          return false;
+        }
+        $woo_definition = MAILPN_Phase2::sanitize_definition(['match' => 'all', 'conditions' => [[
+          'type' => 'woocommerce',
+          'operator' => 'has',
+          'woo_kind' => $distribution === 'woo_product' ? 'product' : 'category',
+          'product_id' => $distribution === 'woo_product' ? $woo_target_id : 0,
+          'category_id' => $distribution === 'woo_category' ? $woo_target_id : 0,
+        ]]]);
+        if (empty($woo_definition['conditions'])) {
+          return false;
+        }
+        return in_array($user_id, MAILPN_Phase2::resolve_definition($woo_definition), true);
       default:
         return false;
     }

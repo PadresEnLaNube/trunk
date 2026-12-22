@@ -839,40 +839,41 @@ input:checked + .mailpn-slider:before{
   color: #ffffff !important;
 }
 .mailpn-btn{
-  background-color:var(--mailpn-color-main);
-  color:#fff;
+  background-color:var(--mailpn-color-main) !important;
+  color:#fff !important;
   display:inline-block;
   margin:auto;
-  font-family:var(--wp--preset--font-family--manrope);
-  font-weight:var(--wp--preset--font-weight--normal);
-  font-size:var(--wp--preset--font-size--normal);
-  border-radius:4px;
-  height:auto;
+  font-family:var(--wp--preset--font-family--manrope) !important;
+  font-weight:var(--wp--preset--font-weight--normal) !important;
+  font-size:var(--wp--preset--font-size--normal) !important;
+  border-radius:4px !important;
+  height:auto !important;
   text-align:center;
   box-shadow:none;
-  line-height:20px;
-  border:none;
-  padding:15px 35px;
+  line-height:20px !important;
+  border:none !important;
+  padding:15px 35px !important;
   -webkit-transition:all 0.5s ease-in-out;
   -moz-transition:all 0.5s ease-in-out;
   -ms-transition:all 0.5s ease-in-out;
   -o-transition:all 0.5s ease-in-out;
   transition:all 0.5s ease-in-out;
-  cursor:pointer;
-  text-decoration:none;
+  cursor:pointer !important;
+  text-decoration:none !important;
+  text-shadow: none !important;
 }
 .mailpn-btn:hover{
   background-color:var(--mailpn-bg-color-main-alt);
   transform:translateY(-2px);
 }
 .mailpn-btn-mini{
-  line-height:20px;
-  padding:5px 30px;
+  line-height:20px !important;
+  padding:5px 30px !important;
 }
 .mailpn-btn-transparent{
-  color: var(--mailpn-color-main);
-  background-color: transparent;
-  border: 1px solid var(--mailpn-color-main);
+  color: var(--mailpn-color-main) !important;
+  background-color: transparent !important;
+  border: 1px solid var(--mailpn-color-main) !important;
 }
 .mailpn-btn-transparent:hover{
   color: #ffffff;
@@ -2338,15 +2339,6 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
   text-align: center;
   padding: 20px;
   color: #666;
-}
-
-.mailpn-spin {
-  animation: mailpn-spin 1s linear infinite;
-}
-
-@keyframes mailpn-spin {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
 }
 
 /* END MAILPN NOTIFICATIONS STYLES */
@@ -4557,7 +4549,7 @@ body.wp-admin .mailpn-popup-overlay {
   :is(div,section,form,article,aside,li,td)[class*="mailpn-"] :is(input[type="checkbox"], input[type="radio"]) { width: 20px; height: 20px; flex: none; }
   .mailpn-switch input[type="checkbox"] { width: 0; height: 0; }
   /* 44px tap area around the 24px switch without stretching the pill. */
-  .mailpn-switch { padding: 10px 0; }
+  .mailpn-switch { height: 44px; padding: 10px 0; }
   .mailpn-switch .mailpn-slider { top: 10px; bottom: 10px; }
   .mailpn-emails-table,.mailpn-table,.mailpn-scanner-table,.mailpn-error-tech-table { display: block; max-width: 100%; overflow-x: auto; overflow-y: hidden;
     -webkit-overflow-scrolling: touch; }
@@ -4584,3 +4576,45 @@ body.wp-admin .mailpn-popup-overlay {
 @media (prefers-reduced-motion: reduce) {
   .mailpn-btn:hover { transform: none; }
 }
+
+/* pn-suite-selector-overflow-fix: selectors/forms never exceed their container (mobile) */
+[class*="-input-wrapper"],[class*="-selector"],[class*="-selector__control"],[class*="-selector__menu"]{box-sizing:border-box;max-width:100%;min-width:0}
+[class*="-input-wrapper"] select,[class*="-input-wrapper"] textarea,[class*="-input-wrapper"] input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]){box-sizing:border-box;width:100%;max-width:100%;min-width:0}
+[class*="-input-wrapper"] select,select[class*="-field"]{box-sizing:border-box;max-width:100%;min-width:0;text-overflow:ellipsis;white-space:nowrap;overflow:hidden}
+[class*="-selector__value-container"]{box-sizing:border-box;min-width:0;max-width:100%}
+[class*="-selector__single-value"],[class*="-selector__placeholder"],[class*="-selector__multi-value__label"]{min-width:0;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+[class*="-selector__input"]{box-sizing:border-box;min-width:0!important;max-width:100%}
+[class*="-selector__menu"]{left:0;right:auto;width:100%;overflow-x:hidden}
+[class*="-selector__option"]{box-sizing:border-box;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+[class*="-selector__search"] input{box-sizing:border-box;width:100%;max-width:100%;min-width:0}
+@media (max-width:782px){[class*="-input-wrapper"] select,[class*="-input-wrapper"] textarea,[class*="-input-wrapper"] input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]){font-size:16px}}
+
+/* pn-suite-popup-zindex-20261220: suite popups above cookies button/banner (999900-999930) */
+.mailpn-popup-overlay{z-index:1000000!important}
+.mailpn-popup{z-index:1000010!important}
+.mailpn-popup-content{z-index:1000020!important}
+.mailpn-resend-popup{z-index:1000010!important}
+.mailpn-tooltip-box,.hostpn-tooltip-box{z-index:1000100!important}
+.mailpn-tutorial-overlay{z-index:1000200!important}
+.mailpn-tutorial-spotlight{z-index:1000210!important}
+.mailpn-tutorial-box{z-index:1000220!important}
+.mailpn-main-message{z-index:1000300!important}
+
+/* pn-suite-button-flex-stretch-guard-20261220: action buttons can never be inflated by a flex column
+   (flex-basis becomes height) or by theme button rules. */
+.mailpn-btn, .mailpn-btn-small, .mailpn-preview-mode-btn { height: auto !important; max-height: 72px; box-sizing: border-box;text-shadow:none !important;}
+
+/* pn-suite-no-icons-in-text-buttons-20261220: buttons carry text only; decorative icons inside text
+   buttons are hidden. Icon-only buttons (aria-label/title) keep theirs. */
+button:not([aria-label]):not([title]) > .material-icons-outlined:not(:only-child),
+button:not([aria-label]):not([title]) > .material-symbols-outlined:not(:only-child),
+button:not([aria-label]):not([title]) > .material-icons:not(:only-child),
+a[class*="-btn"]:not([aria-label]):not([title]) > .material-icons-outlined:not(:only-child),
+a[class*="-btn"]:not([aria-label]):not([title]) > .material-symbols-outlined:not(:only-child),
+a[class*="-btn"]:not([aria-label]):not([title]) > .material-icons:not(:only-child) { display: none !important; }
+/* pn-suite-slider-align-fix-20261220: knob centred on the track in every switch variant.
+   The knob uses top:50% and a negative margin-top of half its height
+   instead of bottom offsets, so it stays centred whatever the track
+   height; switches never shrink inside flex rows. */
+.mailpn-switch { box-sizing: border-box; flex-shrink: 0; }
+.mailpn-slider:before { top: 50%; bottom: auto; margin-top: -9px; }
