@@ -257,6 +257,7 @@ class MAILPN
 		 * The class responsible for selector functionality.
 		 */
 		require_once MAILPN_DIR . 'includes/class-mailpn-selector.php';
+		require_once MAILPN_DIR . 'includes/class-mailpn-seasonal.php';
 
 		/**
 		 * The class responsible for ActiveCampaign import functionality.
@@ -567,6 +568,8 @@ class MAILPN
 		// Add filter hooks for rec post type
 		$this->mailpn_loader->mailpn_add_action('restrict_manage_posts', $plugin_post_type_rec, 'mailpn_rec_filter_dropdown');
 		$this->mailpn_loader->mailpn_add_action('pre_get_posts', $plugin_post_type_rec, 'mailpn_rec_filter_query');
+		// One-time source attribution for pre-1.0.189 records
+		$this->mailpn_loader->mailpn_add_action('admin_init', $plugin_post_type_rec, 'mailpn_rec_source_backfill');
 
 		// Register distribution list CPT
 		add_action('init', function() {

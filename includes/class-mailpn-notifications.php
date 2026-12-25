@@ -21,9 +21,9 @@ class MAILPN_Notifications {
           <?php wp_enqueue_script('mailpn-notifications', MAILPN_URL . 'assets/js/mailpn-notifications.js', ['jquery'], MAILPN_VERSION, false, ['in_footer' => true, 'strategy' => 'defer']); ?>
         <?php endif ?>
 
-        <div id="mailpn-popup-notice" class="mailpn-popup mailpn-popup-size-small mailpn-display-none-soft">
+        <div id="mailpn-popup-notice" class="mailpn-popup mailpn-popup-size-small mailpn-display-none-soft" role="dialog" aria-modal="true">
           <div class="mailpn-popup-content mailpn-text-align-center">
-            <button class="mailpn-popup-close-wrapper">
+            <button class="mailpn-popup-close-wrapper" aria-label="<?php esc_attr_e( 'Close', 'mailpn' ); ?>">
               <i class="material-icons-outlined">close</i>
             </button>
             <div class="mailpn-p-30">

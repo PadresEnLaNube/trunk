@@ -4572,244 +4572,388 @@ msgid "Product whose buyers will receive the email"
 msgstr ""
 
 #: includes/class-mailpn-post-type-mail.php
-msgid "The email is sent once to everyone who has bought this product, registered customers and guest checkouts alike. Unsubscribed and suppressed addresses are always excluded."
+msgid ""
+"The email is sent once to everyone who has bought this product, registered "
+"customers and guest checkouts alike. Unsubscribed and suppressed addresses "
+"are always excluded."
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Users who bought a product"
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Users who bought from a category"
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Category whose buyers will receive the email"
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
-msgid "Every registered user who has bought this product will receive the email. Guest checkouts without an account are not included. Unsubscribed and suppressed addresses are always excluded."
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid ""
+"Every registered user who has bought this product will receive the email. "
+"Guest checkouts without an account are not included. Unsubscribed and "
+"suppressed addresses are always excluded."
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
-msgid "Every registered user who has bought any product from this category will receive the email. Guest checkouts without an account are not included. Unsubscribed and suppressed addresses are always excluded."
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid ""
+"Every registered user who has bought any product from this category will "
+"receive the email. Guest checkouts without an account are not included. "
+"Unsubscribed and suppressed addresses are always excluded."
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
-msgid "Membership is recalculated when the campaign is sent. Pick a saved segment or create a new one below without leaving this screen."
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid ""
+"Membership is recalculated when the campaign is sent. Pick a saved segment "
+"or create a new one below without leaving this screen."
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
-msgid "When you are ready, send the email from here or with the publish button: you will first see a summary of who receives it, when and with what settings, and nothing is sent until you confirm."
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid ""
+"When you are ready, send the email from here or with the publish button: you"
+" will first see a summary of who receives it, when and with what settings, "
+"and nothing is sent until you confirm."
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Send the email"
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Review before sending"
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Preparing the summary…"
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Confirm and send"
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
-msgid "The summary could not be prepared, so nothing has been sent. Please try again."
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid ""
+"The summary could not be prepared, so nothing has been sent. Please try "
+"again."
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Recipients"
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "No recipients match this campaign right now."
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "… and %d more"
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Reply to"
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Total recipients"
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "From"
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Distribution"
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "%d user selected"
 msgid_plural "%d users selected"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Scheduled for %s."
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Only inside the campaign time window: from %1$s to %2$s."
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
-msgid "This campaign was already sent: publishing it again will not send it a second time."
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid ""
+"This campaign was already sent: publishing it again will not send it a "
+"second time."
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "This campaign is already in the sending queue."
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Immediately, as soon as you confirm."
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php
+msgid "It joins the sending queue as soon as you confirm."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php
+msgid "It joins the sending queue at the scheduled time, %s."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php
+msgid ""
+"The sending queue is currently paused; it is projected to resume on %s."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php
+msgid "Projected sending: all emails in the first queue run, at %s."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php
+msgid "Projected sending: first email (%1$s), last email (%2$s)."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php
+msgid "%d email is already waiting in the queue ahead of this campaign."
+msgid_plural ""
+"%d emails are already waiting in the queue ahead of this campaign."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-mailpn-post-type-mail.php
+msgid ""
+"Sending limits applied: at most %1$d emails every 10 minutes and %2$d per "
+"day."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php
+msgid ""
+"A/B test: a sample of %1$d recipients is sent first; the remaining %2$d "
+"recipients are queued after a %3$d-hour wait once the sample has been sent."
+msgid_plural ""
+"A/B test: a sample of %1$d recipients is sent first; the remaining %2$d "
+"recipients are queued after a %3$d-hour wait once the sample has been sent."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-mailpn-post-type-mail.php
+msgid ""
+"%d recipient falls outside the campaign time window and would not receive "
+"the email."
+msgid_plural ""
+"%d recipients fall outside the campaign time window and would not receive "
+"the email."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-mailpn-post-type-mail.php
+msgid "Outside the time window"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Repeatedly: %s."
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Each time new content is published."
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "From time to time: %s."
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "On the specific date pattern chosen in the campaign settings."
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "When new content is published, as configured in the campaign settings."
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "When a new user registers, after a delay of %1$s %2$s."
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "When a new user registers."
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "When a visitor subscribes to the newsletter."
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "After each purchase, with a delay of %1$s %2$s."
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "After each purchase."
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "After a cart is abandoned, with a delay of %1$s %2$s."
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "After a cart is abandoned."
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "When it is triggered from code, once per recipient."
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "When it is triggered from code."
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "When a user requests it."
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "According to the campaign type settings."
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "MailPN email template"
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Segment created and selected."
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
-msgid "The segment could not be created. Please review the conditions and try again."
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid ""
+"The segment could not be created. Please review the conditions and try "
+"again."
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "The segment could not be saved. Please try again."
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Create new segment"
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Enabled"
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Disabled"
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Managed in UsersPN settings"
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
-msgid "While test mode is on, no provider is contacted, email included. Every would-be send is recorded in the send log of the Notification channels page with status \"test\"."
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid ""
+"While test mode is on, no provider is contacted, email included. Every "
+"would-be send is recorded in the send log of the Notification channels page "
+"with status \"test\"."
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
-msgid "Channels the PN suite uses for transactional notifications. Per-user preferences and destinations stay in UsersPN; this section holds the channel switches, the test mode, the MailPN sending extras and, while UsersPN is not active, the fallback credentials."
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid ""
+"Channels the PN suite uses for transactional notifications. Per-user "
+"preferences and destinations stay in UsersPN; this section holds the channel"
+" switches, the test mode, the MailPN sending extras and, while UsersPN is "
+"not active, the fallback credentials."
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Create segment"
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Add condition"
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Subscribers now:"
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "All conditions (AND)"
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Any condition (OR)"
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Match"
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Segment name"
 msgstr ""
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "When"
 msgstr ""
 
@@ -4818,7 +4962,9 @@ msgid "utm_campaign (optional)"
 msgstr ""
 
 #: includes/class-mailpn-features.php
-msgid "Leave empty to use the campaign title slug. Global UTM and attribution settings live under MailPN > Campaign features."
+msgid ""
+"Leave empty to use the campaign title slug. Global UTM and attribution "
+"settings live under MailPN > Campaign features."
 msgstr ""
 
 #: includes/class-mailpn-features.php
@@ -4826,7 +4972,11 @@ msgid "A/B test the subject line"
 msgstr ""
 
 #: includes/class-mailpn-features.php
-msgid "One-time campaigns only. Subject A is the campaign subject (or its title when no subject is set). A sample of recipients receives A or B first; after the wait window the rest automatically receives the winner. Suppression, unsubscribe and sending limits apply as in a normal send."
+msgid ""
+"One-time campaigns only. Subject A is the campaign subject (or its title "
+"when no subject is set). A sample of recipients receives A or B first; after"
+" the wait window the rest automatically receives the winner. Suppression, "
+"unsubscribe and sending limits apply as in a normal send."
 msgstr ""
 
 #: includes/class-mailpn-features.php
@@ -4862,7 +5012,9 @@ msgid "winner: %s"
 msgstr ""
 
 #: includes/class-mailpn-features.php
-msgid "A: %1$d sent, %2$d opens, %3$d clicks. B: %4$d sent, %5$d opens, %6$d clicks."
+msgid ""
+"A: %1$d sent, %2$d opens, %3$d clicks. B: %4$d sent, %5$d opens, %6$d "
+"clicks."
 msgstr ""
 
 #: includes/class-mailpn-features.php
@@ -4878,7 +5030,13 @@ msgid "Global UTM and attribution settings"
 msgstr ""
 
 #: includes/class-mailpn-features.php
-msgid "Alternative subject for the A/B test. A sample of the recipients (the test sample percentage below) is split evenly between subject A — the campaign subject in Campaign details, or the campaign title when you leave it empty — and this subject B. After the wait, the subject with the better rate for the winning metric (opens or clicks) is automatically sent to the remaining recipients."
+msgid ""
+"Alternative subject for the A/B test. A sample of the recipients (the test "
+"sample percentage below) is split evenly between subject A — the campaign "
+"subject in Campaign details, or the campaign title when you leave it empty —"
+" and this subject B. After the wait, the subject with the better rate for "
+"the winning metric (opens or clicks) is automatically sent to the remaining "
+"recipients."
 msgstr ""
 
 #: includes/class-mailpn-post-type-mail.php
@@ -4893,4 +5051,2337 @@ msgstr ""
 msgid ""
 "Leave empty to use the campaign title slug. Global UTM and attribution "
 "settings live in the Campaign features section of MailPN Settings."
+msgstr ""
+
+#: includes/class-mailpn-ajax.php:760
+msgid "%1$d user(s) have been assigned the %2$s role."
+msgstr ""
+
+#: includes/class-mailpn-ajax.php:763
+msgid "%1$d user(s) have been removed from the %2$s role."
+msgstr ""
+
+#: includes/class-mailpn-tables-fallback.php:254
+msgid "%d items"
+msgstr ""
+
+#: includes/class-mailpn-seasonal.php:138
+msgid "%s decoration"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:562
+msgid "@%s"
+msgstr ""
+
+#: includes/class-mailpn-features.php:979
+msgid ""
+"A campaign click stores a signed first-party cookie (mailpn_attr, campaign "
+"id only, no personal data; last click wins). Checkout copies the campaign to"
+" the order. Disclose this cookie in your cookie policy."
+msgstr ""
+
+#: includes/class-mailpn-ai.php:554
+msgid ""
+"A consent source is required (where consent was captured, e.g. \"checkout-"
+"form\")."
+msgstr ""
+
+#: includes/class-mailpn-ai.php:541 includes/class-mailpn-ai.php:644
+msgid "A valid email address is required."
+msgstr ""
+
+#: includes/class-mailpn-features.php:1055
+msgid "A/B subject tests"
+msgstr ""
+
+#: includes/class-mailpn-import-activecampaign.php:444
+msgid "AC List #%d"
+msgstr ""
+
+#: includes/class-mailpn-ai.php:1232
+msgid ""
+"AI crawlers are not blocked by default. To opt out, block them in "
+"robots.txt, for example:"
+msgstr ""
+
+#: includes/class-mailpn-ai.php:1204
+msgid "AI integration settings saved."
+msgstr ""
+
+#: includes/class-mailpn-ai.php:1181 includes/class-mailpn-ai.php:1182
+#: includes/class-mailpn-ai.php:1200
+msgid "AI integrations"
+msgstr ""
+
+#: includes/class-mailpn-ai.php:1300
+msgid "AI search summary"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1863
+#: includes/class-mailpn-settings.php:2138
+#: includes/class-mailpn-settings.php:2273
+msgid "API Key: %s"
+msgstr ""
+
+#: includes/class-mailpn-ajax.php:2274
+msgid "API URL must use HTTPS."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1734
+#: includes/class-mailpn-settings.php:1869
+#: includes/class-mailpn-settings.php:2144
+msgid "API credentials not configured."
+msgstr ""
+
+#: includes/class-mailpn-ajax.php:2579 includes/class-mailpn-ajax.php:3137
+#: includes/class-mailpn-ajax.php:3417
+msgid "API key is not configured."
+msgstr ""
+
+#: includes/class-mailpn-ai.php:1264
+msgid "Abilities and endpoints"
+msgstr ""
+
+#: includes/class-mailpn-ai.php:317
+msgid ""
+"Abilities provided by the PN Suite plugins (MailPN, PN Customers Manager, "
+"UsersPN, PN Tasks Manager, PN Cookies Manager, PN Learning Manager)."
+msgstr ""
+
+#: includes/class-mailpn-ai.php:1268
+msgid "Ability"
+msgstr ""
+
+#: includes/class-mailpn-features.php:1016
+msgid ""
+"Activate WooCommerce to see orders and revenue attributed to campaigns."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:913
+#: includes/class-mailpn-settings.php:2730
+msgid "ActiveCampaign"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:934
+msgid "ActiveCampaign API Key"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:922
+msgid "ActiveCampaign API URL"
+msgstr ""
+
+#: includes/class-mailpn-import-activecampaign.php:65
+msgid "ActiveCampaign API error %1$d: %2$s"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1722
+msgid "ActiveCampaign Connection"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2423
+msgid "ActiveCampaign List"
+msgstr ""
+
+#: includes/class-mailpn-ai.php:202
+msgid "Add MailPN subscriber"
+msgstr ""
+
+#: includes/class-mailpn-ajax.php:1416
+msgid ""
+"Add a TXT record at \"_dmarc.%1$s\" with value: \"v=DMARC1; p=none; "
+"rua=mailto:%2$s\""
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php:535
+#: includes/class-mailpn-post-type-mail.php:536
+msgid "Add new Campaign"
+msgstr ""
+
+#: includes/class-mailpn-post-type-rec.php:190
+#: includes/class-mailpn-post-type-rec.php:191
+msgid "Add new Sending"
+msgstr ""
+
+#: includes/class-mailpn-features.php:931
+msgid ""
+"Add utm_source, utm_medium and utm_campaign to campaign links when sending"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:595
+msgid "Address (for example: comercial@%s)"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:631
+msgid "Address (for example: info@%s)"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1417
+msgid ""
+"Agency reports: branded printable HTML (Print to PDF) with cookie-consent "
+"aggregates and the CRM pipeline"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php:533
+msgid "All Campaigns"
+msgstr ""
+
+#: includes/class-mailpn-post-type-rec.php:188
+msgid "All Sendings"
+msgstr ""
+
+#: includes/class-mailpn-features.php:955
+msgid "All http(s) links"
+msgstr ""
+
+#: includes/class-mailpn-post-type-rec.php:817
+msgid "All source plugins"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1123
+msgid "Almost done: check your inbox and confirm your subscription."
+msgstr ""
+
+#: includes/class-mailpn-seasonal.php:143
+msgid "Always on"
+msgstr ""
+
+#: includes/class-mailpn-features.php:997
+msgid "Always require PN Cookies Manager consent"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1809
+msgid "Amount"
+msgstr ""
+
+#: includes/class-mailpn-features.php:958
+msgid "Apply to"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2737
+msgid "Are you sure you want to delete this list? Members will be unlinked."
+msgstr ""
+
+#: includes/class-mailpn-tables-fallback.php:144
+msgid "Ascending"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:964
+msgid "At most once a month"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:963
+msgid "At most once a week"
+msgstr ""
+
+#: includes/class-mailpn-features.php:979
+msgid "Attribute WooCommerce orders to the campaign that brought the buyer"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2611
+msgid "Attributes found in Brevo"
+msgstr ""
+
+#: includes/class-mailpn-features.php:977
+msgid "Attribution"
+msgstr ""
+
+#: includes/class-mailpn-features.php:988
+msgid "Attribution window (days)"
+msgstr ""
+
+#: includes/class-mailpn-features.php:996
+msgid ""
+"Auto: require PN Cookies Manager analytics/advertising consent when "
+"available"
+msgstr ""
+
+#: includes/class-mailpn-seasonal.php:142
+msgid "Automatic (in season)"
+msgstr ""
+
+#: includes/class-mailpn-features.php:929
+msgid "Automatic UTM"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1103
+msgid ""
+"Automatic UTM parameters on campaign links, WooCommerce revenue attribution "
+"per campaign, and A/B subject testing (configured per campaign in the "
+"campaign editor)."
+msgstr ""
+
+#: includes/class-mailpn-seasonal.php:140
+msgid ""
+"Automatic shows it from %1$s to %2$s. Always on shows it all year. Off never"
+" shows it."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1650
+msgid ""
+"Automation hooks for the PN suite: pn_automation_trigger fires with "
+"mailpn.campaign_opened, mailpn.campaign_clicked and "
+"mailpn.subscriber_confirmed (IDs and timestamps only, no personal data)."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1768
+msgid "Bought from category"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1767
+msgid "Bought product"
+msgstr ""
+
+#: includes/class-mailpn-dashboard.php:832
+#: includes/admin/class-mailpn-admin.php:138
+msgid "Bounce rate (%s)"
+msgstr ""
+
+#: includes/class-mailpn-dashboard.php:878
+#: includes/admin/class-mailpn-admin.php:158
+msgid "Bounced"
+msgstr ""
+
+#: includes/class-mailpn-dashboard.php:695
+#: includes/class-mailpn-dashboard.php:746
+msgid "Bounced (%s)"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1037
+#: includes/class-mailpn-settings.php:2734
+msgid "Brevo"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1046
+msgid "Brevo API Key"
+msgstr ""
+
+#: includes/class-mailpn-import-brevo.php:52
+msgid "Brevo API error %1$d: %2$s"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2264
+msgid "Brevo Connection"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2608
+msgid "Brevo List"
+msgstr ""
+
+#: includes/class-mailpn-import-brevo.php:421
+msgid "Brevo List %s"
+msgstr ""
+
+#: includes/class-mailpn-shortcodes.php:20
+msgid "Button text"
+msgstr ""
+
+#: includes/class-mailpn-features.php:1024
+#: includes/class-mailpn-features.php:1061
+#: includes/class-mailpn-post-type-mail.php:547
+msgid "Campaign"
+msgstr ""
+
+#: includes/class-mailpn-import-activecampaign.php:500
+#: includes/class-mailpn-import-brevo.php:483
+#: includes/class-mailpn-import-klaviyo.php:656
+msgid "Campaign already imported: %s"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php:613
+msgid "Campaign details"
+msgstr ""
+
+msgid "Campaign feature settings saved."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1102
+msgid "Campaign features"
+msgstr ""
+
+#: includes/class-mailpn-features.php:1090
+msgid "Campaign features: UTM & A/B subject test"
+msgstr ""
+
+#: includes/class-mailpn-import-activecampaign.php:480
+#: includes/class-mailpn-import-brevo.php:463
+#: includes/class-mailpn-import-klaviyo.php:636
+msgid "Campaign has no ID."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php:531
+#: includes/class-mailpn-settings.php:1345
+#: includes/class-mailpn-settings.php:1346
+msgid "Campaigns"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1791
+msgid "Category"
+msgstr ""
+
+#: includes/class-mailpn-ai.php:249
+msgid "Check MailPN suppression list"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2506
+msgid "Checking MailPoet..."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1727
+#: includes/class-mailpn-settings.php:1859
+#: includes/class-mailpn-settings.php:1994
+msgid "Checking connection..."
+msgstr ""
+
+#: includes/class-mailpn-seasonal.php:80
+msgid "Christmas"
+msgstr ""
+
+#: includes/class-mailpn-forms.php:181 includes/class-mailpn-forms.php:309
+msgid "Click to choose or drag and drop the file here"
+msgstr ""
+
+#: includes/class-mailpn-forms.php:181
+msgid "Click to choose or drag and drop the files here"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1741
+msgid "Clicked"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1671
+msgid "Condition"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1416
+msgid ""
+"Conditional automations for the CRM (field/operator/value conditions and "
+"trigger-wide gates) alongside your email journeys"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1546
+msgid "Conditions"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1798
+#: includes/class-mailpn-settings.php:1933
+#: includes/class-mailpn-settings.php:2073
+msgid "Configure Mapping"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1741
+msgid "Configure your ActiveCampaign API URL and Key in %s first."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2286
+msgid "Configure your Brevo API Key in %s first."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2151
+msgid "Configure your Klaviyo API Key in %s first."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1876
+msgid "Configure your Mailchimp API Key in %s first."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1319 includes/class-mailpn-phase2.php:1370
+#: includes/class-mailpn-phase2.php:1385
+msgid "Confirm subscription"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1379
+msgid "Confirm that you want to receive our emails."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1315
+msgid "Confirm your subscription to %s"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1622
+msgid "Confirmation link expiry (hours)"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2439
+#: includes/class-mailpn-settings.php:2485
+#: includes/class-mailpn-settings.php:2578
+msgid "Connected"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2416
+#: includes/class-mailpn-settings.php:2462
+#: includes/class-mailpn-settings.php:2555
+msgid "Connection failed."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2415
+#: includes/class-mailpn-settings.php:2461
+#: includes/class-mailpn-settings.php:2554
+msgid "Connection successful!"
+msgstr ""
+
+#: includes/class-mailpn-import-activecampaign.php:95
+#: includes/class-mailpn-import-brevo.php:82
+#: includes/class-mailpn-import-klaviyo.php:100
+msgid "Connection successful."
+msgstr ""
+
+#: includes/class-mailpn-features.php:1001
+#: includes/class-mailpn-phase2.php:1680
+msgid "Consent"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1822
+msgid "Consent source"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1813
+#: includes/class-mailpn-settings.php:1948
+#: includes/class-mailpn-settings.php:2223
+msgid "Contacts"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1828
+msgid "Cookie category"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1844
+msgid ""
+"Cookie consent is recorded per user when a logged-in visitor has given it in"
+" the PN Cookies Manager banner; subscribers with no record count as not "
+"granted."
+msgstr ""
+
+msgid "Cookies Manager"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php:44
+#: includes/class-mailpn-post-type-mail.php:45
+#: includes/class-mailpn-post-type-mail.php:46
+msgid "Copy %s shortcode"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2508
+msgid "Could not connect to MailPoet."
+msgstr ""
+
+#: includes/class-mailpn-import-activecampaign.php:70
+msgid "Could not parse ActiveCampaign API response."
+msgstr ""
+
+#: includes/class-mailpn-import-brevo.php:57
+msgid "Could not parse Brevo API response."
+msgstr ""
+
+#: includes/class-mailpn-import-klaviyo.php:75
+msgid "Could not parse Klaviyo API response."
+msgstr ""
+
+#: includes/class-mailpn-import-mailchimp.php:80
+msgid "Could not parse Mailchimp API response."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2680
+#: includes/class-mailpn-settings.php:2746
+msgid "Create Distribution List"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2651
+msgid "Create List"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1600
+msgid "Create a new segment instead"
+msgstr ""
+
+#: includes/class-mailpn-ai.php:1311
+msgid ""
+"Create credentials for agents under %s and send them as HTTP Basic auth."
+msgstr ""
+
+#: includes/class-mailpn-dashboard.php:472
+#: includes/class-mailpn-dashboard.php:584
+#: includes/class-mailpn-dashboard.php:937
+msgid "Create your first campaign"
+msgstr ""
+
+#: includes/class-mailpn-tutorial.php:243
+msgid "Create your first campaign (MailPN > Campaigns > Add new)"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1541
+msgid "Create your first segment"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2430
+#: includes/class-mailpn-settings.php:2476
+#: includes/class-mailpn-settings.php:2523
+msgid "Created"
+msgstr ""
+
+#: includes/class-mailpn-import-activecampaign.php:385
+#: includes/class-mailpn-import-brevo.php:363
+#: includes/class-mailpn-import-klaviyo.php:540
+msgid "Created new user: %s"
+msgstr ""
+
+msgid "Customers Manager"
+msgstr ""
+
+#: includes/class-mailpn-seasonal.php:120
+msgid "Decoration scope"
+msgstr ""
+
+#: includes/class-mailpn-shortcodes.php:20
+msgid "Default content"
+msgstr ""
+
+#: includes/class-mailpn-shortcodes.php:20
+msgid "Default title"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1560
+#: includes/class-mailpn-settings.php:2736
+msgid "Delete"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1560
+msgid "Delete this segment?"
+msgstr ""
+
+#: includes/class-mailpn-tables-fallback.php:145
+msgid "Descending"
+msgstr ""
+
+#: includes/class-mailpn-ai.php:1290
+msgid "Discovery index (public, schemas only)"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1379
+#: includes/class-mailpn-settings.php:1380
+#: includes/class-mailpn-settings.php:2648
+msgid "Distribution Lists"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:3528
+msgid "Do you want to unsubscribe from our emails?"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:560
+msgid "Domain (for example: @%s)"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2443
+#: includes/class-mailpn-settings.php:2489
+#: includes/class-mailpn-settings.php:2536
+msgid "Done"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1611
+msgid "Double opt-in"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php:400
+#: includes/class-mailpn-post-type-mail.php:401
+msgid "Dynamic segment receiving the email"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1527
+msgid ""
+"Dynamic segments store only their conditions: membership is recalculated "
+"when a campaign is sent, so it always reflects current lists, tags, "
+"activity, purchases and consent. Suppressed addresses, pending double opt-in"
+" subscribers and users who turned notifications off are never included. Use "
+"a segment as a campaign destination with Email distribution = Dynamic "
+"segment in the campaign editor."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1557
+msgid "Edit"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php:537
+msgid "Edit Campaign"
+msgstr ""
+
+#: includes/class-mailpn-post-type-rec.php:192
+msgid "Edit Sending"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1568
+msgid "Edit segment"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1678
+msgid "Email activity"
+msgstr ""
+
+#: includes/class-mailpn-import-activecampaign.php:288
+#: includes/class-mailpn-import-brevo.php:274
+#: includes/class-mailpn-import-klaviyo.php:451
+msgid "Email address is on the suppression list."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1017
+msgid "Email preferences"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:931
+msgid "Email preferences for %s"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php:134
+#: includes/class-mailpn-post-type-mail.php:135
+msgid "Email subject"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:914
+msgid "Enable ActiveCampaign integration to import contacts and campaigns."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1038
+msgid ""
+"Enable Brevo (formerly Sendinblue) integration to import contacts and "
+"campaigns."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1007
+msgid "Enable Klaviyo integration to import contacts and campaigns."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:988
+msgid ""
+"Enable MailPoet integration to import subscribers and newsletters. Requires "
+"the MailPoet plugin to be active."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:957
+msgid "Enable Mailchimp integration to import contacts and campaigns."
+msgstr ""
+
+#: includes/class-mailpn-ai.php:1219
+msgid "Enable abilities, REST endpoints, webhooks and llms.txt"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2016
+msgid "Enable the MailPoet integration in %s first."
+msgstr ""
+
+#: includes/class-mailpn-ai.php:1250
+msgid "Enter a secret"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2684
+msgid "Enter list name..."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2433
+#: includes/class-mailpn-settings.php:2479
+#: includes/class-mailpn-settings.php:2526
+msgid "Errors"
+msgstr ""
+
+#: includes/class-mailpn-mailing.php:1702
+msgid "Estimated completion: %1$s (%2$s)"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1738 includes/class-mailpn-phase2.php:1886
+msgid "Event"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:962
+msgid "Every campaign"
+msgstr ""
+
+#: includes/class-mailpn-ai.php:546
+msgid ""
+"Explicit consent is required: pass consent as boolean true only when the "
+"person consented to receive newsletters."
+msgstr ""
+
+#: includes/class-mailpn-tables-fallback.php:112
+msgid "Filter"
+msgstr ""
+
+#: includes/class-mailpn-post-type-rec.php:770
+msgid "Filter by recipient"
+msgstr ""
+
+#: includes/class-mailpn-post-type-rec.php:816
+msgid "Filter by source plugin"
+msgstr ""
+
+#: includes/class-mailpn-post-type-rec.php:717
+msgid "Filter by template"
+msgstr ""
+
+#: includes/class-mailpn-post-type-rec.php:689
+msgid "Filter by type"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:51
+msgid "From email address"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:41
+msgid "From name"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:945
+#: includes/class-mailpn-settings.php:976
+#: includes/class-mailpn-settings.php:995
+msgid "Go to Imports page"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1840
+msgid "Granted"
+msgstr ""
+
+#: includes/class-mailpn-seasonal.php:86
+msgid "Halloween"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1766
+msgid "Has bought anything"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1677
+msgid "Has role"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1676
+msgid "Has tag"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:959
+msgid "How often"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1829
+#: includes/class-mailpn-settings.php:1964
+#: includes/class-mailpn-settings.php:2104
+msgid "Import Complete"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1756
+#: includes/class-mailpn-settings.php:1891
+#: includes/class-mailpn-settings.php:2031
+msgid "Import History"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:904
+msgid "Import contacts and campaigns from external email marketing platforms."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1765
+msgid "Import contacts and campaigns from your ActiveCampaign account."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2310
+msgid "Import contacts and campaigns from your Brevo account."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2175
+msgid "Import contacts and campaigns from your Klaviyo account."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1900
+msgid "Import contacts and campaigns from your Mailchimp account."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1570
+msgid "Import settings file"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2040
+msgid "Import subscribers and newsletters from your MailPoet plugin."
+msgstr ""
+
+#: includes/class-mailpn-import-activecampaign.php:475
+#: includes/class-mailpn-import-brevo.php:457
+#: includes/class-mailpn-import-klaviyo.php:630
+msgid "Imported Campaign"
+msgstr ""
+
+#: includes/class-mailpn-import-mailpoet.php:538
+msgid "Imported Newsletter"
+msgstr ""
+
+#: includes/class-mailpn-import-activecampaign.php:535
+#: includes/class-mailpn-import-brevo.php:521
+#: includes/class-mailpn-import-klaviyo.php:691
+msgid "Imported campaign: %s"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2436
+#: includes/class-mailpn-settings.php:2482
+#: includes/class-mailpn-settings.php:2575
+msgid "Imported campaigns"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2435
+#: includes/class-mailpn-settings.php:2481
+#: includes/class-mailpn-settings.php:2574
+msgid "Imported contacts"
+msgstr ""
+
+#: includes/class-mailpn-import-mailpoet.php:602
+msgid "Imported newsletter: %s"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2529
+msgid "Imported newsletters"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2528
+msgid "Imported subscribers"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2429
+#: includes/class-mailpn-settings.php:2475
+#: includes/class-mailpn-settings.php:2568
+msgid "Importing campaigns..."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2428
+#: includes/class-mailpn-settings.php:2474
+#: includes/class-mailpn-settings.php:2567
+msgid "Importing contacts..."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2522
+msgid "Importing newsletters..."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2521
+msgid "Importing subscribers..."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1803
+#: includes/class-mailpn-settings.php:1938
+#: includes/class-mailpn-settings.php:2078
+msgid "Importing..."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:903
+#: includes/class-mailpn-settings.php:1370
+#: includes/class-mailpn-settings.php:1371
+msgid "Imports"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1675
+msgid "In distribution list"
+msgstr ""
+
+#: includes/class-mailpn-import-activecampaign.php:39
+msgid "Invalid ActiveCampaign API URL."
+msgstr ""
+
+#: includes/class-mailpn-import-mailchimp.php:48
+msgid "Invalid Mailchimp API key format."
+msgstr ""
+
+#: includes/class-mailpn-import-activecampaign.php:281
+#: includes/class-mailpn-import-brevo.php:267
+#: includes/class-mailpn-import-klaviyo.php:444
+msgid "Invalid email address."
+msgstr ""
+
+#: includes/class-mailpn-ajax.php:2482 includes/class-mailpn-ajax.php:2782
+#: includes/class-mailpn-ajax.php:3040
+msgid "Invalid import type."
+msgstr ""
+
+#: includes/class-mailpn-ajax.php:3785 includes/class-mailpn-ajax.php:3819
+msgid "Invalid list."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:915 includes/class-mailpn-phase2.php:1002
+msgid "Invalid preferences link."
+msgstr ""
+
+#: includes/class-mailpn.php:471 includes/class-mailpn.php:480
+msgid "Invalid tracking link."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:3504
+msgid "Invalid unsubscribe link."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1006
+#: includes/class-mailpn-settings.php:2733
+msgid "Klaviyo"
+msgstr ""
+
+#: includes/class-mailpn-import-klaviyo.php:70
+msgid "Klaviyo API error %1$d: %2$s"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2129
+msgid "Klaviyo Connection"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2562
+msgid "Klaviyo List"
+msgstr ""
+
+#: includes/class-mailpn-import-klaviyo.php:598
+msgid "Klaviyo List %s"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1015
+msgid "Klaviyo Private API Key"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1536
+msgid "LMS with online courses, quizzes and certificates."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2437
+#: includes/class-mailpn-settings.php:2483
+#: includes/class-mailpn-settings.php:2530
+msgid "Last import"
+msgstr ""
+
+msgid "Learning Manager"
+msgstr ""
+
+#: includes/class-mailpn-ai.php:1201
+msgid ""
+"Let AI search engines and user agents discover and safely operate MailPN: "
+"WordPress Abilities, REST endpoints with OpenAPI discovery, signed outgoing "
+"webhooks and a virtual llms.txt. Authenticate agents with WordPress "
+"Application Passwords; write abilities always require an authenticated user "
+"with the right capability, and no personal data is exposed anonymously."
+msgstr ""
+
+#: includes/class-mailpn-features.php:931
+msgid ""
+"Links that already carry a utm_* parameter keep their own value for that "
+"parameter. Unsubscribe, view-in-browser and tracking links are never "
+"decorated; with click tracking on, the UTM parameters travel inside the "
+"signed destination URL."
+msgstr ""
+
+#: includes/class-mailpn-features.php:954
+msgid "Links to this site only"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2683
+msgid "List Name"
+msgstr ""
+
+#: includes/class-mailpn-ajax.php:3746
+msgid "List name is required."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1702
+msgid "Lists"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:946
+msgid "Lists and topics"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1787
+#: includes/class-mailpn-settings.php:2418
+msgid "Loading data from ActiveCampaign..."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2332
+#: includes/class-mailpn-settings.php:2603
+msgid "Loading data from Brevo..."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2197
+#: includes/class-mailpn-settings.php:2557
+msgid "Loading data from Klaviyo..."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2062
+#: includes/class-mailpn-settings.php:2510
+msgid "Loading data from MailPoet..."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1922
+#: includes/class-mailpn-settings.php:2464
+msgid "Loading data from Mailchimp..."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1758
+#: includes/class-mailpn-settings.php:1893
+#: includes/class-mailpn-settings.php:2033
+msgid "Loading history..."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2419
+#: includes/class-mailpn-settings.php:2465
+#: includes/class-mailpn-settings.php:2511
+msgid "Loading lists and tags..."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2657
+msgid "Loading lists..."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2669
+msgid "Loading members..."
+msgstr ""
+
+#: includes/class-mailpn-import-mailchimp.php:512
+msgid "MC List %s"
+msgstr ""
+
+#: includes/class-mailpn-import-mailpoet.php:506
+msgid "MP List #%d"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1323
+msgid "Mail Manager"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1322
+#: includes/class-mailpn-settings.php:1443
+msgid "Mail Manager Settings"
+msgstr ""
+
+#: includes/class-mailpn-activator.php:31 includes/class-mailpn-ajax.php:731
+#: includes/class-mailpn-data.php:113
+msgid "MailPN"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1293
+msgid "MailPN Role"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php:548
+msgid "MailPN campaign or automation"
+msgstr ""
+
+#: includes/class-mailpn-ai.php:141
+msgid "MailPN campaign statistics"
+msgstr ""
+
+#: includes/class-mailpn-features.php:454
+msgid "MailPN campaign:"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1424
+msgid ""
+"MailPN free stays complete: every current feature keeps working without Pro,"
+" with nothing locked, time-limited or quota-limited."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1824
+msgid "MailPN newsletter"
+msgstr ""
+
+#: includes/class-mailpn-post-type-rec.php:203
+msgid "MailPN sending record"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:987
+#: includes/class-mailpn-settings.php:2732
+msgid "MailPoet"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1989
+msgid "MailPoet Connection"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2516
+msgid "MailPoet List"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2532
+msgid "MailPoet active"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2009
+msgid "MailPoet integration not enabled."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2507
+msgid "MailPoet is active and responding!"
+msgstr ""
+
+#: includes/class-mailpn-import-mailpoet.php:226
+msgid "MailPoet newsletters table not found."
+msgstr ""
+
+#: includes/class-mailpn-import-mailpoet.php:41
+#: includes/class-mailpn-import-mailpoet.php:212
+#: includes/class-mailpn-settings.php:2001
+msgid "MailPoet plugin is not active."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:956
+#: includes/class-mailpn-settings.php:2731
+msgid "Mailchimp"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:965
+msgid "Mailchimp API Key"
+msgstr ""
+
+#: includes/class-mailpn-import-mailchimp.php:75
+msgid "Mailchimp API error %1$d: %2$s"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2469
+msgid "Mailchimp Audience"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1854
+msgid "Mailchimp Connection"
+msgstr ""
+
+#: includes/class-mailpn-mailing.php:1098
+msgid "Manage email preferences"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1287
+msgid ""
+"Manage which users have the MailPN role. Users with this role can manage "
+"email campaigns and settings."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1402
+msgid "Manage your email preferences"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2729
+msgid "Manual"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2422
+msgid "Map ActiveCampaign Lists to WordPress Roles"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2607
+msgid "Map Brevo Lists to WordPress Roles"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2561
+msgid "Map Klaviyo Lists to WordPress Roles"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2515
+msgid "Map MailPoet Lists to WordPress Roles"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2468
+msgid "Map Mailchimp Audiences to WordPress Roles"
+msgstr ""
+
+#: includes/class-mailpn-seasonal.php:113
+msgid ""
+"Master switch for this plugin's seasonal decorations. When it is on, the "
+"decoration of the current period is applied automatically on its dates. "
+"Below you can also force one decoration all year or turn a period off."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2727
+msgid "Members"
+msgstr ""
+
+msgid ""
+"Membership is recalculated when the campaign is sent. Create segments under "
+"MailPN > Segments & preferences."
+msgstr ""
+
+#: includes/class-mailpn-tutorial.php:244
+msgid "Monitor email activity under MailPN > Statistics"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1712
+msgid "More coming soon"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2394
+msgid "More import sources will be available in future updates."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1545
+#: includes/class-mailpn-settings.php:2725
+msgid "Name"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2417
+#: includes/class-mailpn-settings.php:2463
+#: includes/class-mailpn-settings.php:2509
+msgid "Network error. Please try again."
+msgstr ""
+
+#: includes/class-mailpn-features.php:998
+msgid "Never require consent (first-party cookie)"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1764
+#: includes/class-mailpn-settings.php:1899
+#: includes/class-mailpn-settings.php:2039
+msgid "New Import"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1568
+msgid "New segment"
+msgstr ""
+
+#: includes/class-mailpn-import-mailpoet.php:564
+msgid "Newsletter already imported: %s"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1501
+msgid "Newsletter and email marketing with SMTP delivery."
+msgstr ""
+
+#: includes/class-mailpn-import-mailpoet.php:544
+msgid "Newsletter has no ID."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2095
+#: includes/class-mailpn-settings.php:2513
+#: includes/class-mailpn-settings.php:2514
+msgid "Newsletters"
+msgstr ""
+
+#: includes/class-mailpn-features.php:1057
+msgid ""
+"No A/B tests yet. Enable one in a one-time campaign editor: subject B, "
+"sample percentage, winning metric and wait window. The sample is sent first "
+"and the rest automatically receives the winning subject."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php:540
+msgid "No Campaign found"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php:541
+msgid "No Campaign found in Trash"
+msgstr ""
+
+#: includes/class-mailpn-ai.php:412
+msgid "No MailPN campaign (mailpn_mail) exists with that ID."
+msgstr ""
+
+#: includes/class-mailpn-post-type-rec.php:195
+msgid "No Sending found"
+msgstr ""
+
+#: includes/class-mailpn-post-type-rec.php:196
+msgid "No Sending found in Trash"
+msgstr ""
+
+#: includes/class-mailpn-features.php:1020
+msgid ""
+"No attributed orders yet. Orders placed within the attribution window after "
+"a campaign click will appear here."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1503
+msgid "No conditions (all reachable subscribers)"
+msgstr ""
+
+#: includes/class-mailpn-dashboard.php:472
+#: includes/class-mailpn-dashboard.php:584
+msgid "No data for this period yet."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2724
+msgid "No distribution lists found. Create one to get started."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1713
+msgid ""
+"No distribution lists yet: create them under MailPN > Distribution Lists."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2434
+#: includes/class-mailpn-settings.php:2480
+#: includes/class-mailpn-settings.php:2527
+msgid "No imports have been performed yet."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2612
+msgid "No lists found. Contacts will be imported as subscribers."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2427
+#: includes/class-mailpn-settings.php:2473
+#: includes/class-mailpn-settings.php:2566
+msgid "No lists or tags found. Contacts will be imported as subscribers."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2520
+msgid "No lists or tags found. Subscribers will be imported as subscribers."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2738
+msgid "No members in this list."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1630
+msgid "No page: use the built-in signed link page"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1541
+msgid "No segments yet. Create the first one below."
+msgstr ""
+
+#: includes/class-mailpn-notifications-manager.php:756
+msgid "No unread email notifications."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1841
+msgid "Not granted / unknown"
+msgstr ""
+
+#: includes/class-mailpn-seasonal.php:144
+msgid "Off"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1418
+msgid ""
+"One licence for the whole suite (1, 5 or unlimited sites), with signed "
+"updates from padresenlanube.com"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php:337
+#: includes/class-mailpn-post-type-mail.php:986
+msgid "Only a dynamic segment will receive"
+msgstr ""
+
+#: includes/class-mailpn-mailing.php:2235
+msgid "Open email queue status, %d pending"
+msgstr ""
+
+#: includes/class-mailpn-ai.php:1295
+msgid "OpenAPI document (public, schemas only)"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1742
+msgid "Opened or clicked"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1693 includes/class-mailpn-phase2.php:1780
+msgid "Operator"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1638
+msgid ""
+"Optional. Put the [mailpn-preferences] shortcode on that page; signed links "
+"from emails will land there. Without a page, the signed link renders the "
+"form by itself. Subscribers choose lists/topics and frequency (every "
+"campaign, weekly or monthly) without logging in; every change is audited on "
+"their user record."
+msgstr ""
+
+#: includes/class-mailpn-features.php:1025
+msgid "Orders"
+msgstr ""
+
+#: includes/class-mailpn-data.php:119
+msgid "PN Analytics"
+msgstr ""
+
+#: includes/class-mailpn-data.php:122
+msgid "PN Code Bridge"
+msgstr ""
+
+#: includes/class-mailpn-data.php:118 includes/class-mailpn-phase2.php:1825
+msgid "PN Cookies Manager"
+msgstr ""
+
+#: includes/class-mailpn-data.php:115
+msgid "PN Customers Manager"
+msgstr ""
+
+#: includes/class-mailpn-data.php:116
+msgid "PN Learning Manager"
+msgstr ""
+
+#: includes/class-mailpn-data.php:120
+msgid "PN Plugins Manager"
+msgstr ""
+
+#: includes/class-mailpn-ai.php:316
+msgid "PN Suite"
+msgstr ""
+
+#: includes/class-mailpn-data.php:121
+msgid "PN Suite Pro"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1414
+msgid ""
+"PN Suite Pro is a separate add-on for the whole PN suite, sold and installed"
+" outside WordPress.org. For MailPN it adds:"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1412
+msgid ""
+"PN Suite Pro is active on this site, so there is nothing to upgrade here."
+msgstr ""
+
+#: includes/class-mailpn-data.php:117
+msgid "PN Tasks Manager"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php:532
+msgid "Parent Campaign"
+msgstr ""
+
+#: includes/class-mailpn-post-type-rec.php:187
+msgid "Parent Sending"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1618
+msgid ""
+"Pending subscribers receive no campaigns or welcome emails until they "
+"confirm. Confirmation links are signed, expire, and only confirm on POST so "
+"mail scanners cannot confirm by following the link."
+msgstr ""
+
+#: includes/class-mailpn-ai.php:1270
+msgid "Permission"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1318
+msgid "Please confirm that you want to receive our emails."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2745
+msgid "Please enter a list name."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2004
+msgid ""
+"Please install and activate the MailPoet plugin to use this import source."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1627
+msgid "Preference center page"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1422
+msgid ""
+"Pricing placeholder: plans and pricing will be published at "
+"padresenlanube.com."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1419
+msgid "Priority support"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1411
+msgid "Pro active"
+msgstr ""
+
+#: includes/class-mailpn-features.php:1038
+msgid ""
+"Processing and completed orders, most recent 1000 attributed orders. Revenue"
+" is the order total at purchase time."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1818
+msgid ""
+"Processing and completed orders. Product/category/amount fields only apply "
+"to the matching purchase type."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1787
+msgid "Product ID"
+msgstr ""
+
+#: includes/class-mailpn-ai.php:1292 includes/class-mailpn-ai.php:1297
+msgid "Public"
+msgstr ""
+
+#: includes/class-mailpn-ai.php:1221
+msgid ""
+"Public read (discovery index, OpenAPI, llms.txt) is on by default and "
+"contains schemas only. Turning this off disables the whole AI layer for "
+"MailPN."
+msgstr ""
+
+#: includes/class-mailpn-ai.php:1302
+msgid "Public, disableable above"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1762
+msgid "Purchase"
+msgstr ""
+
+#: includes/class-mailpn-ai.php:1269
+msgid "REST endpoint"
+msgstr ""
+
+#: includes/class-mailpn-tutorial.php:251
+msgid "Read the documentation"
+msgstr ""
+
+#: includes/class-mailpn-ai.php:1242
+msgid ""
+"Receives subscriber.unsubscribed and email.bounced events as signed JSON "
+"POSTs. Both URL and secret are required; unsigned deliveries are never sent."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1881
+msgid "Recent subscription changes (audit)"
+msgstr ""
+
+#: includes/class-mailpn-common.php:532 includes/class-mailpn-phase2.php:1688
+#: includes/class-mailpn-settings.php:2741
+msgid "Remove"
+msgstr ""
+
+#: includes/class-mailpn-forms.php:132
+msgid "Remove %s"
+msgstr ""
+
+#: includes/class-mailpn-ai.php:1254
+msgid "Remove saved secret"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2742
+msgid "Remove this member from the list?"
+msgstr ""
+
+#: includes/class-mailpn-forms.php:306
+msgid "Replace file"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1560
+#: includes/class-mailpn-settings.php:1560
+msgid "Replay the onboarding tutorial"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1616
+msgid "Require email confirmation for new subscribers from the subscribe form"
+msgstr ""
+
+#: includes/class-mailpn-features.php:1026
+msgid "Revenue"
+msgstr ""
+
+#: includes/class-mailpn-features.php:1014
+msgid "Revenue by campaign"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1725
+msgid "Roles"
+msgstr ""
+
+#: includes/class-mailpn-ajax.php:1445
+msgid "SMTP enabled (%1$s:%2$s with %3$s)"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1579
+#: includes/class-mailpn-settings.php:2691
+msgid "Save"
+msgstr ""
+
+#: includes/class-mailpn-ai.php:1261
+msgid "Save AI integration settings"
+msgstr ""
+
+msgid "Save campaign feature settings"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:978
+msgid "Save preferences"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1598
+msgid "Save segment"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1642
+msgid "Save subscription settings"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1530
+msgid "Saved."
+msgstr ""
+
+#: includes/class-mailpn-ajax.php:2164
+msgid "Scanner Test: %1$s (line %2$d)"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php:539
+msgid "Search Campaigns"
+msgstr ""
+
+#: includes/class-mailpn-post-type-rec.php:194
+msgid "Search Sendings"
+msgstr ""
+
+#: includes/class-mailpn-tables-fallback.php:84
+msgid "Search…"
+msgstr ""
+
+#: includes/class-mailpn-seasonal.php:112
+msgid "Seasonal decorations"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1421
+msgid "See PN Suite Pro at padresenlanube.com"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1536
+msgid ""
+"Segment deleted. Campaigns pointing to it will reach nobody until you pick "
+"another destination."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1539
+msgid "Segments"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1481 includes/class-mailpn-phase2.php:1482
+#: includes/class-mailpn-phase2.php:1526
+msgid "Segments & preferences"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1785
+#: includes/class-mailpn-settings.php:1920
+#: includes/class-mailpn-settings.php:2060
+msgid "Select What to Import"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1793
+msgid "Select category"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:941
+msgid "Send me the newsletter"
+msgstr ""
+
+#: includes/class-mailpn-mailing.php:1740
+msgid ""
+"Sending stopped automatically due to %1$d consecutive errors (limit: %2$d)."
+msgstr ""
+
+#: includes/class-mailpn-ai.php:1229
+msgid "Serve a virtual /llms.txt for AI search engines"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1645
+msgid ""
+"Settings imported. API keys and passwords are not imported for security: "
+"please re-enter them manually. Reloading..."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1128
+msgid ""
+"Show the interactive onboarding tutorial when loading the plugin settings "
+"page."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1127
+msgid "Show tutorial on settings page load"
+msgstr ""
+
+#: includes/class-mailpn-tables-fallback.php:268
+msgid "Showing %1$d–%2$d of %3$d"
+msgstr ""
+
+#: includes/class-mailpn-tables-fallback.php:107
+msgid "Sort"
+msgstr ""
+
+#: includes/class-mailpn-tables-fallback.php:133
+#: includes/class-mailpn-tables-fallback.php:134
+msgid "Sort by"
+msgstr ""
+
+#: includes/class-mailpn-tables-fallback.php:143
+msgid "Sort direction"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2726
+msgid "Source"
+msgstr ""
+
+#: includes/class-mailpn-post-type-rec.php:48
+#: includes/class-mailpn-post-type-rec.php:49
+msgid "Source plugin"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2442
+#: includes/class-mailpn-settings.php:2488
+#: includes/class-mailpn-settings.php:2535
+msgid "Start Import"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1768
+#: includes/class-mailpn-settings.php:1903
+#: includes/class-mailpn-settings.php:2043
+msgid "Start New Import"
+msgstr ""
+
+#: includes/class-mailpn-features.php:1062
+#: includes/class-mailpn-phase2.php:1838
+msgid "State"
+msgstr ""
+
+#: includes/class-mailpn-tutorial.php:286
+msgid "Step %1$d of %2$d"
+msgstr ""
+
+#: includes/class-mailpn-ai.php:1257
+msgid ""
+"Stored encrypted, masked here, and excluded from settings export/import. "
+"Deliveries carry an X-PN-Signature: sha256=<hex> header (HMAC SHA-256 of the"
+" raw JSON body)."
+msgstr ""
+
+#: includes/class-mailpn-features.php:1063
+msgid "Subject A"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php:1732
+msgid "Subject B:"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php:136
+msgid ""
+"Subject line recipients see. Leave empty to use the campaign title as the "
+"subject."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1114
+msgid "Subscribe"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1645
+msgid "Subscribe form shortcode:"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2425
+#: includes/class-mailpn-settings.php:2471
+#: includes/class-mailpn-settings.php:2518
+msgid "Subscriber"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2088
+#: includes/class-mailpn-settings.php:2512
+msgid "Subscribers"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1547
+msgid "Subscribers now"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1403
+msgid "Subscription confirmed"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1605
+msgid "Subscription, double opt-in and preference center"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1409
+msgid "Suite Pro"
+msgstr ""
+
+#: includes/class-mailpn-seasonal.php:123
+msgid "Suite pages only"
+msgstr ""
+
+#: includes/class-mailpn-seasonal.php:121
+msgid ""
+"Suite pages only applies the decorations where this suite shows its own "
+"interface. Whole platform applies them on every front-end and administration"
+" page of the site, theme buttons included. Turning it on in any one suite "
+"plugin turns it on for the whole platform."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2740
+msgid "Tags"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1718
+msgid "Tags (comma separated)"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2426
+msgid "Tags found in ActiveCampaign"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2565
+msgid "Tags found in Klaviyo"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2519
+msgid "Tags found in MailPoet"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2472
+msgid "Tags found in Mailchimp"
+msgstr ""
+
+msgid "Tasks Manager"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1749
+#: includes/class-mailpn-settings.php:1884
+#: includes/class-mailpn-settings.php:2024
+msgid "Test Connection"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2414
+#: includes/class-mailpn-settings.php:2460
+#: includes/class-mailpn-settings.php:2553
+msgid "Testing connection..."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1124
+msgid "Thanks for subscribing."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1400
+msgid "Thanks, your subscription is confirmed."
+msgstr ""
+
+#: includes/class-mailpn-mailing.php:2370
+msgid ""
+"The email sending process has been automatically paused due to %1$d consecutive errors.\n"
+"\n"
+"This usually indicates a server capacity issue or SMTP configuration problem.\n"
+"\n"
+"Please check your email server settings and use the Resend errors button to resume sending when the issue is resolved.\n"
+"\n"
+"Template ID: %2$s\n"
+"Template: %3$s\n"
+"\n"
+"Site: %4$s"
+msgstr ""
+
+#: includes/class-mailpn-ajax.php:117
+msgid "The requested settings section could not be found."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1533 includes/class-mailpn-phase2.php:2086
+msgid ""
+"The segment was not saved: add at least one complete condition (for example "
+"a selected list, tag or product)."
+msgstr ""
+
+#: includes/class-mailpn-ai.php:1207
+msgid ""
+"The webhook URL was not saved: it must be a valid http:// or https:// URL."
+msgstr ""
+
+#: includes/class-mailpn-ai.php:566
+msgid ""
+"This address is on the suppression list and was not subscribed. Suppressed "
+"addresses are never reactivated through this ability."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1369
+msgid ""
+"This confirmation link is invalid or has expired. Please subscribe again to "
+"get a new one."
+msgstr ""
+
+#: includes/class-mailpn-mailing.php:1268
+msgid "This email view link has expired."
+msgstr ""
+
+#: includes/class-mailpn-ajax.php:2236
+msgid "This is a test of the email found in %1$s at line %2$d."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1322
+msgid ""
+"This link expires in %d hours. If you did not request this, ignore this "
+"email and nothing will happen."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:54
+msgid ""
+"This option sets the sender email that will appear in the emails that the "
+"system sends. Defaults to your site admin email."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:44
+msgid ""
+"This option sets the sender name that will appear in the emails that the "
+"system sends. Defaults to your site name."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1000 includes/class-mailpn-phase2.php:1023
+#: includes/class-mailpn-phase2.php:1366
+msgid "Too many attempts. Please try again later."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1769
+msgid "Total spent at least"
+msgstr ""
+
+#: includes/class-mailpn-tutorial.php:245
+msgid "Track opens and clicks under MailPN > Sendings"
+msgstr ""
+
+#: includes/class-mailpn-features.php:921
+msgid "UTM parameters"
+msgstr ""
+
+#: includes/class-mailpn-post-type-rec.php:825
+msgid "Unattributed"
+msgstr ""
+
+#: includes/class-mailpn-import-brevo.php:88
+msgid "Unexpected response from Brevo."
+msgstr ""
+
+#: includes/class-mailpn-import-klaviyo.php:106
+msgid "Unexpected response from Klaviyo."
+msgstr ""
+
+#: includes/class-mailpn-import-mailchimp.php:111
+msgid "Unexpected response from Mailchimp."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:981
+msgid "Unsubscribe from all emails"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:980
+msgid "Unsubscribe from all emails?"
+msgstr ""
+
+#: includes/class-mailpn-dashboard.php:842
+#: includes/admin/class-mailpn-admin.php:140
+msgid "Unsubscribe rate (%s)"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1040
+#: includes/admin/class-mailpn-admin.php:159
+msgid "Unsubscribed"
+msgstr ""
+
+#: includes/class-mailpn-dashboard.php:700
+#: includes/class-mailpn-dashboard.php:748
+msgid "Unsubscribed (%s)"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:2018
+msgid "Untitled segment"
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php:538
+msgid "Update Campaign"
+msgstr ""
+
+#: includes/class-mailpn-post-type-rec.php:193
+msgid "Update Sending"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2431
+#: includes/class-mailpn-settings.php:2477
+#: includes/class-mailpn-settings.php:2524
+msgid "Updated"
+msgstr ""
+
+#: includes/class-mailpn-import-activecampaign.php:313
+#: includes/class-mailpn-import-brevo.php:297
+#: includes/class-mailpn-import-klaviyo.php:474
+msgid "Updated existing user: %s"
+msgstr ""
+
+#: includes/class-mailpn-forms.php:163 includes/class-mailpn-forms.php:291
+msgid "Upload a file"
+msgstr ""
+
+#: includes/class-mailpn-forms.php:161 includes/class-mailpn-forms.php:294
+msgid "Upload a video"
+msgstr ""
+
+#: includes/class-mailpn-forms.php:162 includes/class-mailpn-forms.php:297
+msgid "Upload an audio file"
+msgstr ""
+
+#: includes/class-mailpn-forms.php:160 includes/class-mailpn-forms.php:300
+msgid "Upload an image"
+msgstr ""
+
+#: includes/class-mailpn-forms.php:162
+msgid "Upload audio files"
+msgstr ""
+
+#: includes/class-mailpn-forms.php:163
+msgid "Upload files"
+msgstr ""
+
+#: includes/class-mailpn-forms.php:160
+msgid "Upload images"
+msgstr ""
+
+#: includes/class-mailpn-forms.php:161
+msgid "Upload videos"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:905
+msgid ""
+"Use the personal preferences link from one of our emails to manage your "
+"subscription."
+msgstr ""
+
+#: includes/class-mailpn-ai.php:1312
+msgid "Users > Profile > Application Passwords"
+msgstr ""
+
+#: includes/class-mailpn-data.php:114
+msgid "UsersPN"
+msgstr ""
+
+#: includes/class-mailpn-multichannel.php:1435
+msgid ""
+"UsersPN is active, so channel credentials, channel switches and the per-"
+"plugin matrix are managed in UsersPN settings and are not duplicated here. "
+"This section only keeps the MailPN sending extras: test mode, Telegram "
+"default chat, WhatsApp template and SMS endpoint."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1996
+msgid "Using local MailPoet plugin data."
+msgstr ""
+
+#: includes/class-mailpn-post-type-mail.php:534
+msgid "View Campaign"
+msgstr ""
+
+#: includes/class-mailpn-post-type-rec.php:189
+msgid "View Sending"
+msgstr ""
+
+#: includes/class-mailpn-features.php:1020
+msgid "View campaigns"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1125
+msgid ""
+"We could not process that subscription. Please check the email address and "
+"try again."
+msgstr ""
+
+#: includes/class-mailpn-ai.php:1238
+msgid "Webhook URL"
+msgstr ""
+
+#: includes/class-mailpn-ai.php:1246
+msgid "Webhook secret"
+msgstr ""
+
+#: includes/class-mailpn-tutorial.php:110
+msgid "Welcome to MailPN"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1793
+#: includes/class-mailpn-settings.php:1928
+#: includes/class-mailpn-settings.php:2068
+msgid ""
+"When unchecked, imported users will not receive emails until manually "
+"enabled."
+msgstr ""
+
+#: includes/class-mailpn-seasonal.php:124
+msgid "Whole platform"
+msgstr ""
+
+#: includes/class-mailpn-features.php:1065
+msgid "Winner"
+msgstr ""
+
+#: includes/class-mailpn-features.php:1002
+msgid ""
+"With PN Cookies Manager active and consent not yet given, the cookie is set "
+"as soon as the visitor accepts analytics or advertising on the landing page."
+" Developers can override with the mailpn_attribution_consent filter."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1813
+msgid "Within days (0 = all time)"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1495
+msgid "WooCommerce"
+msgstr ""
+
+#: includes/class-mailpn-features.php:968
+msgid ""
+"WooCommerce is not active: attribution stays inactive and no order data is "
+"recorded. The settings below apply as soon as WooCommerce is activated."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1760
+msgid "WooCommerce is not active: this condition matches nobody until it is."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1679
+msgid "WooCommerce purchase"
+msgstr ""
+
+#: includes/class-mailpn-features.php:966
+msgid "WooCommerce revenue attribution"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:2424
+#: includes/class-mailpn-settings.php:2470
+#: includes/class-mailpn-settings.php:2517
+msgid "WordPress Role"
+msgstr ""
+
+#: includes/class-mailpn-tutorial.php:254
+msgid ""
+"You can replay this tutorial anytime with the \"Replay tutorial\" button at "
+"the bottom of this page."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1039
+msgid "You have been unsubscribed from all emails."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:3576
+msgid "You have been unsubscribed."
+msgstr ""
+
+#: includes/class-mailpn-tutorial.php:241
+msgid ""
+"You now know the basics of MailPN. Create your first campaign from the "
+"MailPN > Campaigns menu, then check results under MailPN > Statistics."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:924
+msgid "Your ActiveCampaign account API URL. Found in Settings > Developer."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:936
+msgid "Your ActiveCampaign account API key. Found in Settings > Developer."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1048
+msgid "Your Brevo API key. Found in SMTP & API > API Keys."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:1017
+msgid "Your Klaviyo private API key. Found in Account > Settings > API Keys."
+msgstr ""
+
+#: includes/class-mailpn-settings.php:967
+msgid "Your Mailchimp API key. Found in Account > Extras > API keys."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1115
+msgid "Your email address"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1139 includes/class-mailpn-phase2.php:1140
+msgid "Your name"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:927
+msgid "Your preferences have been saved."
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1494
+msgid "activity"
+msgstr ""
+
+#: includes/class-mailpn-tutorial.php:253
+msgid "ask in the support forum"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:597
+msgid "comercial@%s"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1496
+msgid "consent"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1754
+msgid "days"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1782
+msgid "has"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1783
+msgid "has not"
+msgstr ""
+
+#: includes/class-mailpn-settings.php:633
+msgid "info@%s"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1695
+msgid "is in / has"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1696
+msgid "is not in / has not"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1491
+msgid "list"
+msgstr ""
+
+#: includes/class-mailpn-ai.php:1225
+msgid "llms.txt"
+msgstr ""
+
+#: includes/class-mailpn-ai.php:1287
+msgid "manage_options"
+msgstr ""
+
+#: includes/class-mailpn-ai.php:1277
+msgid "manage_options or edit_mailpn_mail"
+msgstr ""
+
+#: includes/class-mailpn-ai.php:1282
+msgid "manage_options, explicit consent required"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1748
+msgid "not within the last"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1647
+msgid "optionally with list IDs and a name field:"
+msgstr ""
+
+#: includes/class-mailpn-tutorial.php:252
+msgid "or"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1493
+msgid "role"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1492
+msgid "tag"
+msgstr ""
+
+msgid "text"
+msgstr ""
+
+#: includes/class-mailpn-features.php:959
+msgid ""
+"utm_campaign is the campaign title slug, overridable per campaign in the "
+"campaign editor."
+msgstr ""
+
+#: includes/class-mailpn-features.php:946
+msgid "utm_medium"
+msgstr ""
+
+#: includes/class-mailpn-features.php:938
+msgid "utm_source"
+msgstr ""
+
+#: includes/class-mailpn-phase2.php:1747
+msgid "within the last"
 msgstr ""

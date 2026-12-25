@@ -771,10 +771,10 @@ msgstr ""
 "smtp.mail.yahoo.com pa Yahoo). 3) Configura el puertu SMTP (de normal 587 pa"
 " TLS o 465 pa SSL). 4) Escueye el tipu de seguridá (TLS, SSL o Nenguna). 5) "
 "Si el to servidor rique autenticación, habilita \"Autenticación SMTP\" ya "
-"ingrese el to nome d'usuariu y contraseña (pa Gmail, tienes d'usar una "
+"ingresa el to nome d'usuariu y contraseña (pa Gmail, tienes d'usar una "
 "contraseña d'aplicación, non la to contraseña habitual). 6) Opcionalmente, "
 "configura el corréu electrónicu y el nome del remitente que van apaecer como"
-" remitente. Dempués de la configuración, pruebe la configuración unviando un"
+" remitente. Dempués de la configuración, prueba la configuración unviando un"
 " corréu electrónicu de prueba."
 
 #: includes/class-mailpn-common.php:282
@@ -5540,7 +5540,7 @@ msgid "Domain (for example: @%s)"
 msgstr "Dominiu (por casu: @ %s)"
 
 msgid "Enter list name..."
-msgstr "Introduza el nome de la llista ..."
+msgstr "Introduz el nome de la llista ..."
 
 msgid "Scanner Test: %1$s (line %2$d)"
 msgstr "Prueba d'escáner: %1$s(llínea %2$d)"
@@ -5774,7 +5774,7 @@ msgstr "Siguimientu d'apertures y clics en MailPN > Unvíu"
 
 msgid "Please confirm that you want to receive our emails."
 msgstr ""
-"Por favor confirme que deseya recibir los nuesos correos electrónicos."
+"Por favor confirma que deseyes recibir los nuesos correos electrónicos."
 
 msgid "Ascending"
 msgstr "Ascendente"
@@ -6578,7 +6578,7 @@ msgstr "Ríquese una dirección de corréu electrónicu válida ."
 msgid ""
 "Please install and activate the MailPoet plugin to use this import source."
 msgstr ""
-"Instale y activa el complementu MailPoet pa utilizar esta fonte "
+"Instala y activa el complementu MailPoet pa utilizar esta fonte "
 "d'importación."
 
 msgid "Mailchimp API Key"
@@ -6634,244 +6634,758 @@ msgstr "Unvíu"
 
 #: includes/class-mailpn-data.php
 msgid "WooCommerce product buyers"
-msgstr ""
+msgstr "Compradores d'un productu de WooCommerce"
 
 #: includes/class-mailpn-post-type-mail.php
 msgid "Content shortcodes"
-msgstr ""
+msgstr "Códigos curtios del conteníu"
 
 #: includes/class-mailpn-post-type-mail.php
 msgid "Product whose buyers will receive the email"
-msgstr ""
+msgstr "Productu que los sos compradores van recibir el corréu"
 
 #: includes/class-mailpn-post-type-mail.php
-msgid "The email is sent once to everyone who has bought this product, registered customers and guest checkouts alike. Unsubscribed and suppressed addresses are always excluded."
+msgid ""
+"The email is sent once to everyone who has bought this product, registered "
+"customers and guest checkouts alike. Unsubscribed and suppressed addresses "
+"are always excluded."
 msgstr ""
+"El corréu unvíase una sola vegada a toles persones que mercaron esti "
+"productu, tanto si son veceros rexistraos como si mercaron como convidaes. "
+"Les direiciones daes de baxa o suprimíes queden siempre escluyíes."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Users who bought a product"
-msgstr ""
+msgstr "Usuarios que mercaron un productu"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Users who bought from a category"
-msgstr ""
+msgstr "Usuarios que mercaron nuna categoría"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Category whose buyers will receive the email"
-msgstr ""
+msgstr "Categoría que los sos compradores van recibir el corréu"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
-msgid "Every registered user who has bought this product will receive the email. Guest checkouts without an account are not included. Unsubscribed and suppressed addresses are always excluded."
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid ""
+"Every registered user who has bought this product will receive the email. "
+"Guest checkouts without an account are not included. Unsubscribed and "
+"suppressed addresses are always excluded."
 msgstr ""
+"Tolos usuarios rexistraos que mercaren esti productu van recibir el corréu. "
+"Les compres como convidáu ensin cuenta nun s'inclúin. Les direiciones daes "
+"de baxa o suprimíes esclúyense siempre."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
-msgid "Every registered user who has bought any product from this category will receive the email. Guest checkouts without an account are not included. Unsubscribed and suppressed addresses are always excluded."
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid ""
+"Every registered user who has bought any product from this category will "
+"receive the email. Guest checkouts without an account are not included. "
+"Unsubscribed and suppressed addresses are always excluded."
 msgstr ""
+"Tolos usuarios rexistraos que mercaren cualquier productu d'esta categoría "
+"van recibir el corréu. Les compres como convidáu ensin cuenta nun s'inclúin."
+" Les direiciones daes de baxa o suprimíes esclúyense siempre."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
-msgid "Membership is recalculated when the campaign is sent. Pick a saved segment or create a new one below without leaving this screen."
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid ""
+"Membership is recalculated when the campaign is sent. Pick a saved segment "
+"or create a new one below without leaving this screen."
 msgstr ""
+"La pertenencia recalcúlase cuando s'unvia la campaña. Escueye un segmentu "
+"guardáu o crea unu nuevu equí abaxo ensin salir d'esta pantalla."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
-msgid "When you are ready, send the email from here or with the publish button: you will first see a summary of who receives it, when and with what settings, and nothing is sent until you confirm."
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid ""
+"When you are ready, send the email from here or with the publish button: you"
+" will first see a summary of who receives it, when and with what settings, "
+"and nothing is sent until you confirm."
 msgstr ""
+"Cuando lo tengas llistu, unvia'l corréu dende equí o col botón de publicar: "
+"primero vas ver un resume de quién lo recibe, cuando y con qué axustes, y "
+"nun se va unviar nada hasta que lo confirmes."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Send the email"
-msgstr ""
+msgstr "Unviar el corréu electrónicu"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Review before sending"
-msgstr ""
+msgstr "Revisa enantes d'unviar"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Preparing the summary…"
-msgstr ""
+msgstr "Preparando'l resume…"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Confirm and send"
-msgstr ""
+msgstr "Confirmar y unviar"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
-msgid "The summary could not be prepared, so nothing has been sent. Please try again."
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid ""
+"The summary could not be prepared, so nothing has been sent. Please try "
+"again."
 msgstr ""
+"Nun se pudo preparar el resume, asina que nun s'unvió nada. Inténtalo de "
+"nuevu."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Recipients"
-msgstr ""
+msgstr "Destinatarios"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "No recipients match this campaign right now."
-msgstr ""
+msgstr "Nengún destinatariu coincide con esta campaña nesti momentu."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "… and %d more"
-msgstr ""
+msgstr "… y %d más"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Reply to"
-msgstr ""
+msgstr "Responder a"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Total recipients"
-msgstr ""
+msgstr "Destinatarios en total"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "From"
-msgstr ""
+msgstr "De"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Distribution"
-msgstr ""
+msgstr "Distribución"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "%d user selected"
 msgid_plural "%d users selected"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d usuariu escoyíu"
+msgstr[1] "%d usuarios escoyíos"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Scheduled for %s."
-msgstr ""
+msgstr "Programáu pal %s."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Only inside the campaign time window: from %1$s to %2$s."
-msgstr ""
+msgstr "Solo dientro de la ventana temporal de la campaña: del %1$s al %2$s."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
-msgid "This campaign was already sent: publishing it again will not send it a second time."
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid ""
+"This campaign was already sent: publishing it again will not send it a "
+"second time."
 msgstr ""
+"Esta campaña yá s'unvió: volver a publicala nun la va unviar una segunda "
+"vegada."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "This campaign is already in the sending queue."
-msgstr ""
+msgstr "Esta campaña yá ta na cola d'unviu."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Immediately, as soon as you confirm."
-msgstr ""
+msgstr "Darréu, en cuanto lo confirmes."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Repeatedly: %s."
-msgstr ""
+msgstr "De forma repetida: %s."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Each time new content is published."
-msgstr ""
+msgstr "Cada vegada que se publique conteníu nuevu."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "From time to time: %s."
-msgstr ""
+msgstr "De vez en cuando: %s."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "On the specific date pattern chosen in the campaign settings."
-msgstr ""
+msgstr "Según el patrón de feches concretu escoyíu nos axustes de la campaña."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "When new content is published, as configured in the campaign settings."
 msgstr ""
+"Cuando se publique conteníu nuevu, según lo configurado nos axustes de la "
+"campaña."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "When a new user registers, after a delay of %1$s %2$s."
-msgstr ""
+msgstr "Cuando se rexistre un usuariu nuevu, tres un retrasu de %1$s %2$s."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "When a new user registers."
-msgstr ""
+msgstr "Cuando se rexistre un usuariu nuevu."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "When a visitor subscribes to the newsletter."
-msgstr ""
+msgstr "Cuando un visitante se suscriba al boletín."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "After each purchase, with a delay of %1$s %2$s."
-msgstr ""
+msgstr "Tres cada compra, con un retrasu de %1$s %2$s."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "After each purchase."
-msgstr ""
+msgstr "Tres cada compra."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "After a cart is abandoned, with a delay of %1$s %2$s."
-msgstr ""
+msgstr "Tres abandonase un carru, con un retrasu de %1$s %2$s."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "After a cart is abandoned."
-msgstr ""
+msgstr "Tres abandonase un carru."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "When it is triggered from code, once per recipient."
-msgstr ""
+msgstr "Cuando s'active dende'l códigu, una vegada por destinatariu."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "When it is triggered from code."
-msgstr ""
+msgstr "Cuando s'active dende'l códigu."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "When a user requests it."
-msgstr ""
+msgstr "Cuando un usuariu lo solicite."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "According to the campaign type settings."
-msgstr ""
+msgstr "Según los axustes del tipu de campaña."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "MailPN email template"
-msgstr ""
+msgstr "Plantía de corréu de MailPN"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Segment created and selected."
-msgstr ""
+msgstr "Segmentu creáu y escoyíu."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
-msgid "The segment could not be created. Please review the conditions and try again."
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid ""
+"The segment could not be created. Please review the conditions and try "
+"again."
 msgstr ""
+"Nun se pudo crear el segmentu. Revisa les condiciones y inténtalo de nuevu."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "The segment could not be saved. Please try again."
-msgstr ""
+msgstr "Nun se pudo guardar el segmentu. Inténtalo de nuevu."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Create new segment"
-msgstr ""
+msgstr "Crear un segmentu nuevu"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Enabled"
-msgstr ""
+msgstr "Activáu"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Disabled"
-msgstr ""
+msgstr "Desactiváu"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Managed in UsersPN settings"
-msgstr ""
+msgstr "Xestionáu nos axustes d'UsersPN"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
-msgid "While test mode is on, no provider is contacted, email included. Every would-be send is recorded in the send log of the Notification channels page with status \"test\"."
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid ""
+"While test mode is on, no provider is contacted, email included. Every "
+"would-be send is recorded in the send log of the Notification channels page "
+"with status \"test\"."
 msgstr ""
+"Mientres el mou de prueba tea activu, nun se contauta con nengún provedor, "
+"tampoco'l corréu. Cada unviu que se diba facer queda rexistráu nel rexistru "
+"d'unvios de la páxina Canales de notificación col estáu «test»."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
-msgid "Channels the PN suite uses for transactional notifications. Per-user preferences and destinations stay in UsersPN; this section holds the channel switches, the test mode, the MailPN sending extras and, while UsersPN is not active, the fallback credentials."
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid ""
+"Channels the PN suite uses for transactional notifications. Per-user "
+"preferences and destinations stay in UsersPN; this section holds the channel"
+" switches, the test mode, the MailPN sending extras and, while UsersPN is "
+"not active, the fallback credentials."
 msgstr ""
+"Canales que la suite PN usa pa les notificaciones transaccionales. Les "
+"preferencies y los destinos por usuariu quédense n'UsersPN; esta seición "
+"guarda los interruptores de canal, el mou de prueba, los extras d'unviu de "
+"MailPN y, mientres UsersPN nun tea activu, les credenciales de respaldu."
 
 #: includes/class-mailpn-features.php
 msgid "Global UTM and attribution settings"
-msgstr ""
+msgstr "Configuración global d'UTM y atribución"
 
 #: includes/class-mailpn-features.php
-msgid "Alternative subject for the A/B test. A sample of the recipients (the test sample percentage below) is split evenly between subject A — the campaign subject in Campaign details, or the campaign title when you leave it empty — and this subject B. After the wait, the subject with the better rate for the winning metric (opens or clicks) is automatically sent to the remaining recipients."
+msgid ""
+"Alternative subject for the A/B test. A sample of the recipients (the test "
+"sample percentage below) is split evenly between subject A — the campaign "
+"subject in Campaign details, or the campaign title when you leave it empty —"
+" and this subject B. After the wait, the subject with the better rate for "
+"the winning metric (opens or clicks) is automatically sent to the remaining "
+"recipients."
 msgstr ""
+"Asuntu alternativu pa la prueba A/B. Una muestra de los destinatarios (el "
+"porcentaxe de muestra d'equí abaxo) repártese a partes iguales ente l'asuntu"
+" A —l'asuntu de la campaña de Detalles de la campaña, o'l so títulu si lo "
+"dexes vacíu— y esti asuntu B. Pasada la espera, l'asuntu cola meyor tasa "
+"según la métrica ganadora (apertures o clics) unvíase automáticamente al "
+"restu de destinatarios."
 
 #: includes/class-mailpn-post-type-mail.php
 msgid "Simulate send"
-msgstr ""
+msgstr "Simular unviu"
 
 #: includes/class-mailpn-post-type-mail.php
 msgid "This is a simulation: nothing will be sent."
-msgstr ""
+msgstr "Esto ye una simulación: nun se va unviar nada."
 
 #: includes/class-mailpn-features.php
 msgid ""
 "Leave empty to use the campaign title slug. Global UTM and attribution "
 "settings live in the Campaign features section of MailPN Settings."
 msgstr ""
+"Déxalo vacíu pa usar el slug del títulu de la campaña. La configuración "
+"global d'UTM y atribución ta na seición Funciones de campaña de los Axustes "
+"de MailPN."
+
+#: includes/class-mailpn-post-type-mail.php
+msgid "%d email is already waiting in the queue ahead of this campaign."
+msgid_plural ""
+"%d emails are already waiting in the queue ahead of this campaign."
+msgstr[0] "%d corréu yá ta esperando na cola per delantre d'esta campaña."
+msgstr[1] "%d correos yá tán esperando na cola per delantre d'esta campaña."
+
+#: includes/class-mailpn-post-type-mail.php
+msgid ""
+"%d recipient falls outside the campaign time window and would not receive "
+"the email."
+msgid_plural ""
+"%d recipients fall outside the campaign time window and would not receive "
+"the email."
+msgstr[0] ""
+"%d destinatariu queda fuera de la ventana de tiempu de la campaña y nun "
+"recibiría'l corréu."
+msgstr[1] ""
+"%d destinatarios queden fuera de la ventana de tiempu de la campaña y nun "
+"recibiríen el corréu."
+
+#: includes/class-mailpn-seasonal.php:138
+msgid "%s decoration"
+msgstr "Decoración de %s"
+
+#: includes/class-mailpn-post-type-mail.php
+msgid ""
+"A/B test: a sample of %1$d recipients is sent first; the remaining %2$d "
+"recipients are queued after a %3$d-hour wait once the sample has been sent."
+msgid_plural ""
+"A/B test: a sample of %1$d recipients is sent first; the remaining %2$d "
+"recipients are queued after a %3$d-hour wait once the sample has been sent."
+msgstr[0] ""
+"Prueba A/B: primero unvíase una muestra de %1$d destinatarios; los %2$d "
+"destinatarios restantes pónense na cola tres una espera de %3$d hores una "
+"vegada unviada la muestra."
+msgstr[1] ""
+"Prueba A/B: primero unvíase una muestra de %1$d destinatarios; los %2$d "
+"destinatarios restantes pónense na cola tres una espera de %3$d hores una "
+"vegada unviada la muestra."
+
+#: includes/class-mailpn-post-type-rec.php:817
+msgid "All source plugins"
+msgstr "Tolos plugins d'orixe"
+
+#: includes/class-mailpn-seasonal.php:143
+msgid "Always on"
+msgstr "Siempre activáu"
+
+#: includes/class-mailpn-seasonal.php:142
+msgid "Automatic (in season)"
+msgstr "Automáticu (en temporada)"
+
+#: includes/class-mailpn-seasonal.php:140
+msgid ""
+"Automatic shows it from %1$s to %2$s. Always on shows it all year. Off never"
+" shows it."
+msgstr ""
+"Automáticu amuesa dende %1$s hasta %2$s. Siempre activáu amuesa tol añu. "
+"Desactiváu nun lu amuesa nunca."
+
+#: includes/class-mailpn-seasonal.php:80
+msgid "Christmas"
+msgstr "Navidá"
+
+#: includes/class-mailpn-forms.php:181 includes/class-mailpn-forms.php:309
+msgid "Click to choose or drag and drop the file here"
+msgstr "Fai clic pa escoyer o abasna y suelta l'archivu equí"
+
+#: includes/class-mailpn-forms.php:181
+msgid "Click to choose or drag and drop the files here"
+msgstr "Fai clic pa escoyer o abasna y suelta los archivos equí"
+
+#: includes/class-mailpn-seasonal.php:120
+msgid "Decoration scope"
+msgstr "Alcance de la decoración"
+
+#: includes/class-mailpn-multichannel.php
+msgid "Email notifications"
+msgstr "Notificaciones per corréu"
+
+#: includes/class-mailpn-post-type-rec.php:770
+msgid "Filter by recipient"
+msgstr "Penerar por destinatariu"
+
+#: includes/class-mailpn-post-type-rec.php:816
+msgid "Filter by source plugin"
+msgstr "Penerar por plugin d'orixe"
+
+#: includes/class-mailpn-post-type-rec.php:717
+msgid "Filter by template"
+msgstr "Penerar por plantiya"
+
+#: includes/class-mailpn-post-type-rec.php:689
+msgid "Filter by type"
+msgstr "Penerar por tipu"
+
+#: includes/class-mailpn-seasonal.php:86
+msgid "Halloween"
+msgstr "Halloween"
+
+#: includes/class-mailpn-multichannel.php
+msgid "I agree to receive notifications by SMS"
+msgstr "Aceuto recibir notificaciones per SMS"
+
+#: includes/class-mailpn-multichannel.php
+msgid "I agree to receive notifications by Telegram"
+msgstr "Aceuto recibir notificaciones per Telegram"
+
+#: includes/class-mailpn-multichannel.php
+msgid "I agree to receive notifications by WhatsApp"
+msgstr "Aceuto recibir notificaciones per WhatsApp"
+
+#: includes/class-mailpn-multichannel.php
+msgid "I agree to receive transactional notifications by email"
+msgstr "Aceuto recibir notificaciones tresaccionales per corréu electrónicu"
+
+#: includes/class-mailpn-settings.php:1570
+msgid "Import settings file"
+msgstr "Importar archivu d'axustes"
+
+#: includes/class-mailpn-multichannel.php
+msgid "International format with country code, for example +34600000000."
+msgstr "Formatu internacional con códigu de país, por exemplu +34600000000."
+
+#: includes/class-mailpn-multichannel.php
+msgid "International format with country code. Carrier charges may apply."
+msgstr ""
+"Formatu internacional con códigu de país. Pueden aplicase cargos de la "
+"operadora."
+
+#: includes/class-mailpn-post-type-mail.php
+msgid "It joins the sending queue as soon as you confirm."
+msgstr "Xúnese a la cola d'unvíu en cuanto confirmes."
+
+#: includes/class-mailpn-post-type-mail.php
+msgid "It joins the sending queue at the scheduled time, %s."
+msgstr "Xúnese a la cola d'unvíu a la hora programada, %s."
+
+#: includes/class-mailpn-multichannel.php
+msgid ""
+"Leave blank for Twilio. For a Twilio-compatible provider, enter its Messages"
+" endpoint; {account_sid} is replaced with the account SID above."
+msgstr ""
+"Déxalo en blancu pa Twilio. Pa un provisor compatible con Twilio, introduz "
+"el so puntu de conexón de Messages; {account_sid} sustitúyese pol SID de la "
+"cuenta de riba."
+
+#: includes/class-mailpn-seasonal.php:113
+msgid ""
+"Master switch for this plugin's seasonal decorations. When it is on, the "
+"decoration of the current period is applied automatically on its dates. "
+"Below you can also force one decoration all year or turn a period off."
+msgstr ""
+"Interruptor principal de les decoraciones de temporada d'esti plugin. Cuando"
+" ta activáu, la decoración del periodu actual aplícase automáticamente nes "
+"sos feches. Más abaxo tamién pues forzar una decoración tol añu o desactivar"
+" un periodu."
+
+#: includes/class-mailpn-multichannel.php
+msgid "Notification destinations"
+msgstr "Destinos de notificación"
+
+#: includes/class-mailpn-seasonal.php:144
+msgid "Off"
+msgstr "Desactiváu"
+
+#: includes/class-mailpn-post-type-mail.php
+msgid "Outside the time window"
+msgstr "Fuera de la ventana de tiempu"
+
+#: includes/class-mailpn-data.php:119
+msgid "PN Analytics"
+msgstr "PN Analytics"
+
+#: includes/class-mailpn-data.php:122
+msgid "PN Code Bridge"
+msgstr "PN Code Bridge"
+
+#: includes/class-mailpn-data.php:115
+msgid "PN Customers Manager"
+msgstr "Xestor de Veceros"
+
+#: includes/class-mailpn-data.php:116
+msgid "PN Learning Manager"
+msgstr "Xerente d'aprendizaxe de PN"
+
+#: includes/class-mailpn-data.php:120
+msgid "PN Plugins Manager"
+msgstr "PN Plugins Manager"
+
+#: includes/class-mailpn-data.php:121
+msgid "PN Suite Pro"
+msgstr "PN Suite Pro"
+
+#: includes/class-mailpn-data.php:117
+msgid "PN Tasks Manager"
+msgstr "Alministrador de xeres PN"
+
+#: includes/class-mailpn-multichannel.php
+msgid ""
+"PN suite plugins fire the pn_notification_event action for transactional "
+"notifications. MailPN delivers each event through the channels every user "
+"opted into: email is on by default, Telegram, WhatsApp and SMS are off until"
+" the user enables them and records a destination. Preferences, consent and "
+"per-channel unsubscribes are checked when queueing and again before sending."
+msgstr ""
+"Los plugins de la suite PN llancen la remane pn_notification_event pa les "
+"notificaciones tresaccionales. MailPN entrega cada eventu poles canales "
+"qu'escueyi cada usuariu: el corréu electrónicu ta activáu por defectu, y "
+"Telegram, WhatsApp y SMS tán desactivaos hasta que l'usuariu los activa y "
+"rexistra un destín. Les preferencies, el consentimientu y les baxes por "
+"canal compruébense al poner na cola y otra vegada enantes d'unviar."
+
+#: includes/class-mailpn-post-type-mail.php
+msgid "Projected sending: all emails in the first queue run, at %s."
+msgstr "Unvíu previstu: tolos correos na primer pasada de la cola, a les %s."
+
+#: includes/class-mailpn-post-type-mail.php
+msgid "Projected sending: first email (%1$s), last email (%2$s)."
+msgstr "Unvíu previstu: primer corréu (%1$s), últimu corréu (%2$s)."
+
+#: includes/class-mailpn-multichannel.php
+msgid ""
+"Provider tokens are stored encrypted in the shared pn_suite_integrations "
+"option, masked here, and never included in settings export or import."
+msgstr ""
+"Los tokens de los provisores guardar cifraos na opción compartida "
+"pn_suite_integrations, amuesen equí amazcaraos y nunca s'inclúin na "
+"esportación nin na importación d'axustes."
+
+#: includes/class-mailpn-multichannel.php
+msgid ""
+"Queues a test notification for your own account on every enabled, configured"
+" channel, ignoring your per-event preferences but respecting unsubscribes "
+"and test mode. Set your destinations under Users > Profile > Notification "
+"destinations first."
+msgstr ""
+"Pon na cola una notificación de prueba pa la to propia cuenta en cada canal "
+"activáu y configuráu, inorando les tos preferencies por eventu pero "
+"respetando les baxes y el mou de prueba. Configura primero los tos destinos "
+"en Usuarios > Perfil > Destinos de notificación."
+
+#: includes/class-mailpn-forms.php:132
+msgid "Remove %s"
+msgstr "Quitar %s"
+
+#: includes/class-mailpn-forms.php:306
+msgid "Replace file"
+msgstr "Sustituyir l'archivu"
+
+#: includes/class-mailpn-multichannel.php
+msgid "SMS number"
+msgstr "Númberu d'SMS"
+
+#: includes/class-mailpn-seasonal.php:112
+msgid "Seasonal decorations"
+msgstr "Decoraciones de temporada"
+
+#: includes/class-mailpn-post-type-mail.php
+msgid ""
+"Sending limits applied: at most %1$d emails every 10 minutes and %2$d per "
+"day."
+msgstr ""
+"Llímites d'unvíu aplicaos: como máximo %1$d correos cada 10 minutos y %2$d "
+"al día."
+
+#: includes/class-mailpn-tables-fallback.php:143
+msgid "Sort direction"
+msgstr "Dirección d'ordenación"
+
+#: includes/class-mailpn-post-type-rec.php:48
+#: includes/class-mailpn-post-type-rec.php:49
+msgid "Source plugin"
+msgstr "Plugin d'orixe"
+
+#: includes/class-mailpn-multichannel.php
+msgid "Start a chat with the site bot first, then enter your numeric chat ID."
+msgstr ""
+"Entama primero un chat col bot del sitiu y dempués introduz el to ID de chat"
+" numbéricu."
+
+#: includes/class-mailpn-seasonal.php:123
+msgid "Suite pages only"
+msgstr "Solo páxines de la suite"
+
+#: includes/class-mailpn-seasonal.php:121
+msgid ""
+"Suite pages only applies the decorations where this suite shows its own "
+"interface. Whole platform applies them on every front-end and administration"
+" page of the site, theme buttons included. Turning it on in any one suite "
+"plugin turns it on for the whole platform."
+msgstr ""
+"«Solo páxines de la suite» aplica les decoraciones onde esta suite amuesa la"
+" so propia interfaz. «Tola plataforma» aplícalas en cada páxina pública y "
+"d'alministración del sitiu, botones del tema incluyíos. Activalo en "
+"cualquier plugin de la suite actívalu pa tola plataforma."
+
+#: includes/class-mailpn-multichannel.php
+msgid "Telegram chat ID"
+msgstr "ID de chat de Telegram"
+
+#: includes/class-mailpn-ajax.php:117
+msgid "The requested settings section could not be found."
+msgstr "La sección d'axustes solicitada nun pudo atopase."
+
+#: includes/class-mailpn-post-type-mail.php
+msgid ""
+"The sending queue is currently paused; it is projected to resume on %s."
+msgstr "La cola d'unvíu ta en pausa anguaño; ta previstu que se reanude'l %s."
+
+#: includes/class-mailpn-post-type-rec.php:825
+msgid "Unattributed"
+msgstr "Ensin atribuyir"
+
+#: includes/class-mailpn-multichannel.php
+msgid ""
+"Unchecking unsubscribes you from transactional suite notifications by email."
+" Newsletter preferences are managed separately."
+msgstr ""
+"Desmarcar fai que dejes de tar suscritu a les notificaciones tresaccionales "
+"de la suite per corréu electrónicu. Les preferencies del boletín xestiónense"
+" aparte."
+
+#: includes/class-mailpn-forms.php:163 includes/class-mailpn-forms.php:291
+msgid "Upload a file"
+msgstr "Xubir un archivu"
+
+#: includes/class-mailpn-forms.php:161 includes/class-mailpn-forms.php:294
+msgid "Upload a video"
+msgstr "Xubir un vídeu"
+
+#: includes/class-mailpn-forms.php:162 includes/class-mailpn-forms.php:297
+msgid "Upload an audio file"
+msgstr "Xubir un archivu d'audiu"
+
+#: includes/class-mailpn-forms.php:160 includes/class-mailpn-forms.php:300
+msgid "Upload an image"
+msgstr "Xubir una imaxe"
+
+#: includes/class-mailpn-forms.php:162
+msgid "Upload audio files"
+msgstr "Xubir archivos d'audiu"
+
+#: includes/class-mailpn-forms.php:163
+msgid "Upload files"
+msgstr "Xubir arquivos"
+
+#: includes/class-mailpn-forms.php:160
+msgid "Upload images"
+msgstr "Xubir imáxenes"
+
+#: includes/class-mailpn-forms.php:161
+msgid "Upload videos"
+msgstr "Xubir vídeos"
+
+#: includes/class-mailpn-data.php:114
+msgid "UsersPN"
+msgstr "UsersPN"
+
+#: includes/class-mailpn-multichannel.php:1435
+msgid ""
+"UsersPN is active, so channel credentials, channel switches and the per-"
+"plugin matrix are managed in UsersPN settings and are not duplicated here. "
+"This section only keeps the MailPN sending extras: test mode, Telegram "
+"default chat, WhatsApp template and SMS endpoint."
+msgstr ""
+"UsersPN ta activu, polo que les credenciales de les canales, los "
+"interruptores de canales y la matriz por plugin xestiónense nos axustes de "
+"UsersPN y nun se dupliquen equí. Esta sección solo caltién los extras "
+"d'unviu de MailPN: el mou de prueba, el chat predetermináu de Telegram, la "
+"plantiya de WhatsApp y el puntu final de SMS."
+
+#: includes/class-mailpn-multichannel.php
+msgid "WhatsApp number"
+msgstr "Númberu de WhatsApp"
+
+#: includes/class-mailpn-multichannel.php
+msgid ""
+"Where PN suite notifications can reach you besides email. A channel only "
+"sends when you also enable it for the event in your notification "
+"preferences; unchecking consent unsubscribes you from that channel "
+"immediately."
+msgstr ""
+"Ónde puen llegar a ti les notificaciones de la suite PN amás de pol corréu "
+"electrónicu. Una canal solo unvia cuando tamién la actives pal eventu nes "
+"tos preferencies de notificación; desmarcar el consentimientu anula la to "
+"suscripción a esa canal darréu."
+
+#: includes/class-mailpn-seasonal.php:124
+msgid "Whole platform"
+msgstr "Tola plataforma"

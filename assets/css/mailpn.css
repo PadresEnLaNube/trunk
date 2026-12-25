@@ -1,5 +1,5 @@
 :root {
-  --mailpn-color-main:#86b3ac;
+  --mailpn-color-main:#4b7670;
   --mailpn-bg-color-main:#86b3ac;
   --mailpn-border-color-main:#86b3ac;
   --mailpn-color-main-alt:#6a9a94;
@@ -892,7 +892,7 @@ input:checked + .mailpn-slider:before{
   transition:color .15s, background .15s;
 }
 .mailpn-btn-icon:hover{
-  color:#2271b1;
+  color:#1f68a3;
   background:#f0f0f1;
   transform:none;
 }
@@ -904,7 +904,7 @@ input:checked + .mailpn-slider:before{
 }
 .mailpn-btn-danger:hover{
   background:#fcf0f1;
-  color:#d63638;
+  color:#cd2a2c;
 }
 .mailpn-cursor-pointer{
   cursor:pointer;
@@ -1192,7 +1192,7 @@ textarea{
   padding:10px 40px;
   border:none;
   border-radius:5px;
-  background-color:#699801;
+  background-color:#587f01;
   color:#ffffff;
   margin:30px auto;
 }
@@ -1200,7 +1200,7 @@ textarea{
   padding:10px 40px;
   border:none;
   border-radius:5px;
-  background-color:#b6821d;
+  background-color:#8d6517;
   color:#ffffff;
   margin:30px auto;
 }
@@ -1623,6 +1623,148 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
   .mailpn-files embed{
     width:100%;
     height:100px;
+  }
+  .mailpn-upload{
+    position:relative;
+    text-align:left;
+  }
+  .mailpn-upload-list{
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+    margin-bottom:10px;
+  }
+  .mailpn-upload-list:empty{
+    margin-bottom:0;
+  }
+  .mailpn-upload-item{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    border:1px solid #dcdcde;
+    border-radius:8px;
+    padding:8px 10px;
+    background:#ffffff;
+  }
+  .mailpn-upload-item-icon{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:40px;
+    height:40px;
+    flex:0 0 40px;
+    border-radius:6px;
+    background:#f0f0f1;
+    color:color-mix(in srgb, var(--mailpn-color-main) 55%, #000000);
+    overflow:hidden;
+  }
+  .mailpn-upload-item-icon i{
+    font-size:24px;
+  }
+  .mailpn-upload-item-thumb{
+    width:40px;
+    height:40px;
+    object-fit:cover;
+    display:block;
+  }
+  .mailpn-upload-item-meta{
+    display:flex;
+    flex-direction:column;
+    flex:1;
+    min-width:0;
+  }
+  .mailpn-upload-item-name{
+    font-weight:600;
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+  }
+  .mailpn-upload-item-size{
+    font-size:12px;
+    opacity:0.7;
+  }
+  .mailpn-upload-remove{
+    background:transparent;
+    border:0;
+    cursor:pointer;
+    padding:6px;
+    margin:0;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:inherit;
+    flex:0 0 auto;
+  }
+  .mailpn-upload-remove:hover{
+    background:rgba(0,0,0,0.06);
+  }
+  .mailpn-upload-remove i{
+    font-size:20px;
+  }
+  .mailpn-upload-zone{
+    border:2px dashed #c3c4c7;
+    border-radius:8px;
+    padding:18px 12px;
+    text-align:center;
+    cursor:pointer;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:4px;
+    background:#fafafa;
+    transition:border-color 0.15s ease, background-color 0.15s ease;
+  }
+  .mailpn-upload-zone:hover{
+    border-color:var(--mailpn-color-main);
+  }
+  .mailpn-upload-zone.mailpn-upload-dragover{
+    border-color:var(--mailpn-color-main);
+    background:rgba(0,0,0,0.04);
+  }
+  .mailpn-upload-zone-icon{
+    font-size:38px;
+    color:var(--mailpn-color-main);
+  }
+  .mailpn-upload-zone-label{
+    font-weight:600;
+  }
+  .mailpn-upload-zone-hint{
+    font-size:12px;
+    opacity:0.7;
+  }
+  .mailpn-upload-remove:focus-visible,
+  .mailpn-upload-zone:focus-visible{
+    outline:2px solid var(--mailpn-color-main);
+    outline-offset:2px;
+  }
+  .mailpn-upload-disabled .mailpn-upload-zone{
+    opacity:0.5;
+    cursor:not-allowed;
+  }
+  .mailpn-upload-native{
+    position:absolute !important;
+    width:1px !important;
+    height:1px !important;
+    opacity:0;
+    overflow:hidden;
+    clip:rect(0 0 0 0);
+    clip-path:inset(50%);
+    white-space:nowrap;
+  }
+  .mailpn-upload .mailpn-waiting{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(255,255,255,0.75);
+    z-index:6;
+  }
+  .mailpn-upload .mailpn-waiting.mailpn-display-block{
+    display:flex;
+    align-items:center;
+    justify-content:center;
   }
   .mailpn-input-range{
     height:35px;
@@ -2222,6 +2364,15 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
   border: 1px solid #e0e0e0;
   font-size: 14px;
   line-height: 1.5;
+}
+
+/* Notification body as plain text: only the message that was sent,
+   with its paragraph breaks, never the email template around it. */
+.mailpn-notification-content-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  text-align: left;
 }
 
 .mailpn-notification-content-preview p {
@@ -3147,7 +3298,7 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
   border-radius: 12px;
   font-size: 12px;
   font-weight: 600;
-  color: #2271b1;
+  color: #1f68a3;
 }
 
 .mailpn-template-tag {
@@ -3787,7 +3938,9 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
 
 /* Status popup inner */
 .mailpn-status-popup-inner {
-  min-width: 420px;
+  min-width: min(420px, 100%);
+  max-width: 100%;
+  box-sizing: border-box;
   padding: 24px;
 }
 
@@ -3993,7 +4146,7 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
   margin: 10px 0;
   border-radius: 5px;
   text-align: center;
-  color: #6c757d;
+  color: #636c73;
 }
 
 /* Cursor utilities */
@@ -4205,7 +4358,7 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
 }
 
 .mailpn-btn-green {
-  background: #28a745;
+  background: #1f8235;
   color: #fff;
 }
 
@@ -4214,7 +4367,7 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
 }
 
 .mailpn-btn-red {
-  background: #dc3545;
+  background: #d72536;
   color: #fff;
 }
 
@@ -4543,7 +4696,7 @@ body.wp-admin .mailpn-popup-overlay {
 /* Phone / small tablet (768px and 360px widths): 16px inputs stop iOS Safari
    auto-zoom on focus; bare tables scroll inside themselves instead of
    pushing the page sideways; long emails/URLs wrap. */
-@media (max-width: 782px) {
+@media (max-width: 768px) {
   :is(div,section,form,article,aside,li,td)[class*="mailpn-"] :is(input, select, textarea):not([type="checkbox"]):not([type="radio"]):not([type="hidden"]):not([type="range"]):not([type="file"]),
   input.mailpn-input, select.mailpn-input, textarea.mailpn-input { font-size: 16px; max-width: 100%; box-sizing: border-box; }
   :is(div,section,form,article,aside,li,td)[class*="mailpn-"] :is(input[type="checkbox"], input[type="radio"]) { width: 20px; height: 20px; flex: none; }
@@ -4587,7 +4740,7 @@ body.wp-admin .mailpn-popup-overlay {
 [class*="-selector__menu"]{left:0;right:auto;width:100%;overflow-x:hidden}
 [class*="-selector__option"]{box-sizing:border-box;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 [class*="-selector__search"] input{box-sizing:border-box;width:100%;max-width:100%;min-width:0}
-@media (max-width:782px){[class*="-input-wrapper"] select,[class*="-input-wrapper"] textarea,[class*="-input-wrapper"] input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]){font-size:16px}}
+@media (max-width: 768px){[class*="-input-wrapper"] select,[class*="-input-wrapper"] textarea,[class*="-input-wrapper"] input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]){font-size:16px}}
 
 /* pn-suite-popup-zindex-20261220: suite popups above cookies button/banner (999900-999930) */
 .mailpn-popup-overlay{z-index:1000000!important}
@@ -4618,3 +4771,16 @@ a[class*="-btn"]:not([aria-label]):not([title]) > .material-icons:not(:only-chil
    height; switches never shrink inside flex rows. */
 .mailpn-switch { box-sizing: border-box; flex-shrink: 0; }
 .mailpn-slider:before { top: 50%; bottom: auto; margin-top: -9px; }
+
+/* a11y-focus-net: Accessibility remediation 2026-12-24 (WCAG 2.4.7 / 2.3.3):
+   visible-focus safety net and reduced-motion coverage for every
+   mailpn control, including rules that remove the outline. */
+[class*="mailpn-"]:focus-visible { outline: 2px solid var(--mailpn-color-main, #2271b1) !important; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  [class*="mailpn-"], [class*="mailpn-"]::before, [class*="mailpn-"]::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -104,7 +104,7 @@
 .mailpn-stats-button .mailpn-stats-count {
     margin-left: 4px;
     padding: 2px 6px;
-    background: #86b3ac;
+    background: #4b7670;
     color: #fff;
     border-radius: 10px;
     font-size: 11px;
@@ -468,7 +468,7 @@
 }
 .mailpn-column-status-draft {
     background: #f0f0f1;
-    color: #787c82;
+    color: #66696f;
 }
 .mailpn-column-status-active {
     background: #e8f5e9;
@@ -480,7 +480,7 @@
 }
 .mailpn-column-status-ready {
     background: #fff3e0;
-    color: #e65100;
+    color: #c34500;
 }
 .mailpn-status-clickable {
     cursor: pointer;
@@ -589,7 +589,7 @@
 .mailpn-settings-footer{position:fixed;bottom:0;left:160px;right:0;height:50px;background:#fff;z-index:99999;box-shadow:0 -2px 8px rgba(0,0,0,.08);border-top:1px solid #dcdcde;display:flex;align-items:center}
 body.folded .mailpn-settings-footer{left:36px}
 @media screen and (max-width:960px){body.auto-fold .mailpn-settings-footer{left:36px}}
-@media screen and (max-width:782px){.mailpn-settings-footer{left:0;z-index:9989}.mailpn-settings-footer-plugin-name{display:none}}
+@media screen and (max-width: 768px){.mailpn-settings-footer{left:0;z-index:9989}.mailpn-settings-footer-plugin-name{display:none}}
 .mailpn-settings-footer-inner{display:flex;align-items:center;justify-content:space-between;width:100%;max-width:1000px;margin:0 auto;padding:0 20px}
 .mailpn-settings-footer-left{display:flex;align-items:center;gap:10px}
 .mailpn-settings-footer-plugin-name{color:#1d2327;font-size:12px;font-weight:600}
@@ -733,7 +733,7 @@ body.folded .mailpn-settings-footer{left:36px}
 /* Errors count info */
 .mailpn-errors-count-info {
   font-size: 13px;
-  color: #787c82;
+  color: #66696f;
   margin: 12px 0;
   padding: 8px 12px;
   background: #f0f0f1;
@@ -1118,7 +1118,7 @@ body.folded .mailpn-settings-footer{left:36px}
   .mailpn-config-block-value-muted { color: #646970; }
 
 }
-@media screen and (max-width: 782px) {
+@media screen and (max-width: 768px) {
   .wrap :is(input, select, textarea):not([type="checkbox"]):not([type="radio"]):not([type="hidden"]):not([type="range"]):not([type="file"]) { font-size: 16px; }
   .mailpn-settings-footer { height: auto; min-height: 56px;
     padding-bottom: env(safe-area-inset-bottom, 0px); }
@@ -1141,7 +1141,7 @@ body.folded .mailpn-settings-footer{left:36px}
 [class*="-selector__menu"]{left:0;right:auto;width:100%;overflow-x:hidden}
 [class*="-selector__option"]{box-sizing:border-box;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 [class*="-selector__search"] input{box-sizing:border-box;width:100%;max-width:100%;min-width:0}
-@media (max-width:782px){[class*="-input-wrapper"] select,[class*="-input-wrapper"] textarea,[class*="-input-wrapper"] input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]){font-size:16px}}
+@media (max-width: 768px){[class*="-input-wrapper"] select,[class*="-input-wrapper"] textarea,[class*="-input-wrapper"] input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]){font-size:16px}}
 
 /* pn-suite-compact-settings-footer: icon-only footer actions + compact Save, one line */
 .mailpn-settings-footer{height:auto!important;min-height:52px;padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -1155,7 +1155,7 @@ body.folded .mailpn-settings-footer{left:36px}
 .mailpn-settings-footer [class*="rp-badge"]{position:absolute;top:-5px;right:-5px;min-width:16px;height:16px;padding:0 4px;border-radius:999px;font-size:10px;line-height:16px;text-align:center}
 .mailpn-settings-footer [id$="-save"],.mailpn-settings-footer [id$="-save-settings"]{height:38px;padding:0 14px!important;white-space:nowrap;flex:0 0 auto;margin:0}
 .mailpn-tooltip-box,.hostpn-tooltip-box{z-index:100002!important}
-@media (max-width:782px){
+@media (max-width: 768px){
 .mailpn-settings-footer-inner,.mailpn-settings-footer-content{padding:6px 8px;gap:6px}
 .mailpn-settings-footer-plugin-name{display:none!important}
 .mailpn-settings-footer-version{font-size:11px}
@@ -1170,7 +1170,7 @@ body.wp-admin .mailpn-section-wrapper>.mailpn-toggle label{color:var(--mailpn-co
 body.wp-admin .mailpn-section-wrapper>.mailpn-toggle i.material-icons-outlined,body.wp-admin .mailpn-section-wrapper>.mailpn-toggle i.material-symbols-outlined{color:var(--mailpn-color-main);font-size:24px!important;width:24px;height:24px;line-height:24px;vertical-align:middle}
 body.wp-admin .mailpn-section-wrapper>.mailpn-toggle-content{border-left:2px solid var(--mailpn-color-main);padding-left:18px}
 body.wp-admin .mailpn-input-wrapper .mailpn-p-10{padding:10px}
-@media (max-width:782px){
+@media (max-width: 768px){
  body.wp-admin .mailpn-options-fields{padding-left:10px;padding-right:10px}
  body.wp-admin .mailpn-section-wrapper{margin:0 0 4px;padding-left:0;padding-right:0}
  body.wp-admin .mailpn-section-wrapper>.mailpn-toggle{padding:16px 0}
@@ -1189,7 +1189,7 @@ body.wp-admin .mailpn-options-fields{padding-left:10px!important;padding-right:1
 body.wp-admin .mailpn-section-wrapper{margin:0 0 3px!important}
 body.wp-admin .mailpn-section-wrapper>.mailpn-toggle{padding:7px 2px!important}
 body.wp-admin .mailpn-section-wrapper>.mailpn-toggle-content{padding-left:12px}
-@media (max-width:782px){
+@media (max-width: 768px){
 .mailpn-settings-footer-inner,.mailpn-settings-footer-content{padding:3px 6px!important;gap:4px}
 body.wp-admin .mailpn-options-fields{padding-left:4px!important;padding-right:4px!important}
 body.wp-admin .mailpn-section-wrapper{margin:0 0 2px!important}
@@ -1207,7 +1207,7 @@ body.wp-admin .mailpn-section-wrapper{margin:0!important}
 body.wp-admin .mailpn-section-wrapper>.mailpn-toggle{padding:4px 2px!important}
 body.wp-admin .mailpn-section-wrapper>.mailpn-toggle label{line-height:1.2!important}
 body.wp-admin .mailpn-input-wrapper .mailpn-p-10{padding:4px!important}
-@media (max-width:782px){
+@media (max-width: 768px){
 body.wp-admin .mailpn-options-fields .mailpn-btn,body.wp-admin .mailpn-options-fields .mailpn-btn-mini,body.wp-admin .mailpn-options-fields .mailpn-btn-small{min-height:36px!important;padding:5px 14px!important}
 body.wp-admin .mailpn-section-wrapper{margin:0!important}
 body.wp-admin .mailpn-section-wrapper>.mailpn-toggle{padding:3px 0!important}

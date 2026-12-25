@@ -31,7 +31,7 @@
             const wrapper = $('<div class="mailpn-selector"></div>');
             const control = $('<div class="mailpn-selector__control"></div>');
             const valueContainer = $('<div class="mailpn-selector__value-container"></div>');
-            const input = $('<input type="text" class="mailpn-selector__input" />');
+            const input = $('<input type="text" class="mailpn-selector__input" aria-label="Search" />');
             const indicator = $('<span class="mailpn-selector__indicator"><i class="material-icons-outlined mailpn-selector__indicator-icon">keyboard_arrow_down</i></span>');
             
             valueContainer.append(input);
@@ -42,7 +42,7 @@
             
             if (this.options.searchable) {
                 const searchContainer = $('<div class="mailpn-selector__search"></div>');
-                const searchInput = $('<input type="text" placeholder="Search..." />');
+                const searchInput = $('<input type="text" placeholder="Search..." aria-label="Search" />');
                 searchContainer.append(searchInput);
                 this.menu.append(searchContainer);
                 this.searchInput = searchInput;

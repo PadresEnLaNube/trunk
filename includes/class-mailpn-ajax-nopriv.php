@@ -32,12 +32,6 @@ class MAILPN_Ajax_Nopriv {
       $mailpn_nopriv_valid = wp_verify_nonce($mailpn_nopriv_nonce, 'mailpn-public-nonce')
         || wp_verify_nonce($mailpn_nopriv_nonce, 'mailpn-user-nonce')
         || wp_verify_nonce($mailpn_nopriv_nonce, 'mailpn-admin-nonce');
-      if (!$mailpn_nopriv_valid && wp_verify_nonce($mailpn_nopriv_nonce, 'mailpn-nonce')) {
-        // Transition release: legacy shared nonce, public dispatcher only.
-        // Remove this branch in the next release.
-        if (defined('WP_DEBUG') && WP_DEBUG) { error_log('MAILPN: legacy mailpn-nonce used on public AJAX dispatcher'); } // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log -- Debug-only logging behind WP_DEBUG.
-        $mailpn_nopriv_valid = true;
-      }
       if (!$mailpn_nopriv_valid) {
         echo wp_json_encode([
           'error_key' => 'mailpn_ajax_nopriv_nonce_error_invalid',
@@ -61,6 +55,13 @@ class MAILPN_Ajax_Nopriv {
           }
           $mailpn_key['node'] = isset($mailpn_key['node']) && is_string($mailpn_key['node']) ? sanitize_key($mailpn_key['node']) : '';
           $mailpn_key['type'] = isset($mailpn_key['type']) && is_string($mailpn_key['type']) ? sanitize_key($mailpn_key['type']) : '';
+          // Never allow the password-type sanitizer passthrough on the
+          // public dispatcher: it returns the value unsanitized. Its only
+          // legitimate consumer is the admin settings form (SMTP/API
+          // keys), which goes through the private dispatcher.
+          if ($mailpn_key['node'] === 'input' && $mailpn_key['type'] === 'password') {
+            $mailpn_key['type'] = 'text';
+          }
           // Never collect a user password into the generic values map: it
           // must not be stored as meta/option, passed to hooks, logged or
           // returned. It is read separately, only for user creation.
@@ -181,6 +182,32 @@ class MAILPN_Ajax_Nopriv {
                         exit;
                       }
 
+                      // Allowlist of the post meta keys a front-end form
+                      // may write: the mail editor's own field set,
+                      // taken from the field definitions themselves
+                      // (MAILPN_Post_Type_Mail::mailpn_get_fields_meta())
+                      // so the list can never drift from the form.
+                      // Server-side state in the same namespace (send
+                      // records, A/B state, mail status, sent markers)
+                      // is not a form field and can no longer be
+                      // written from a form submission. Other post
+                      // types get no meta writes from this branch;
+                      // sites with custom front-end post forms can
+                      // extend the list deliberately, in code, via
+                      // the mailpn_allowed_post_meta_keys filter.
+                      $mailpn_allowed_post_meta_keys = [];
+                      if ($post_type === 'mailpn_mail' && class_exists('MAILPN_Post_Type_Mail')) {
+                        global $post;
+                        $post = get_post($post_id);
+                        $mailpn_mail_fields = new MAILPN_Post_Type_Mail();
+                        foreach ($mailpn_mail_fields->mailpn_get_fields_meta() as $mailpn_field) {
+                          if (!empty($mailpn_field['id'])) {
+                            $mailpn_allowed_post_meta_keys[] = $mailpn_field['id'];
+                          }
+                        }
+                      }
+                      $mailpn_allowed_post_meta_keys = apply_filters('mailpn_allowed_post_meta_keys', $mailpn_allowed_post_meta_keys, $post_type);
+
                       foreach ($mailpn_key_value as $mailpn_key => $mailpn_value) {
                         if (in_array(strtolower((string) $mailpn_key), ['user_password', 'user_pass', 'password', 'pass', 'pwd'], true)) {
                           continue;
@@ -208,6 +235,10 @@ class MAILPN_Ajax_Nopriv {
                         // Ensure option name is prefixed with mailpn_
                         if (strpos($mailpn_key, 'mailpn_') !== 0) {
                           $mailpn_key = 'mailpn_' . $mailpn_key;
+                        }
+
+                        if (!in_array($mailpn_key, $mailpn_allowed_post_meta_keys, true)) {
+                          continue;
                         }
 
                         update_post_meta($post_id, $mailpn_key, $mailpn_value);
@@ -260,8 +291,16 @@ class MAILPN_Ajax_Nopriv {
               if ($update_list && !empty($post_type)) {
                 switch ($post_type) {
                   case 'mailpn_mail':
-                    $plugin_post_type_mail = new MAILPN_Post_Type_Mail();
-                    $update_html = $plugin_post_type_mail->mailpn_mail_list();
+                    // MailPN has no AJAX-refreshed list for mails:
+                    // campaigns are managed in the standard WordPress
+                    // list table and no screen renders a
+                    // .mailpn-mailpn_mail-list container, so there is
+                    // no list HTML to return. The save response itself
+                    // (empty error_key, popup_close) is the confirmation
+                    // the client acts on. (This branch previously called
+                    // a list method that does not exist, which killed
+                    // the response after the save had completed.)
+                    $update_html = '';
                     break;
                 }
               }else{

@@ -274,7 +274,7 @@
 }
 
 /* Small screens (mobile) */
-@media screen and (max-width: 782px) {
+@media screen and (max-width: 768px) {
   .mailpn-tutorial-box {
     max-width: calc(100% - 32px);
     max-height: 75vh;
@@ -348,4 +348,4 @@
 .mailpn-tutorial-header { position: sticky; top: 0; z-index: 3; background: #ffffff; flex-shrink: 0; }
 .mailpn-tutorial-footer { position: sticky; bottom: 0; z-index: 3; background: #ffffff; flex-shrink: 0; }
 .mailpn-tutorial-content { overflow: visible; flex: none; min-height: 0; }
-@media screen and (max-width: 782px) { .mailpn-tutorial-box { max-height: calc(100dvh - 24px); } }
+@media screen and (max-width: 768px) { .mailpn-tutorial-box { max-height: calc(100dvh - 24px); } }

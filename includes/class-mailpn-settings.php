@@ -1299,6 +1299,9 @@ class MAILPN_Settings {
         'section' => 'end',
       ];
 
+    // Seasonal decorations (shared component): master switch and per-period modes.
+    $mailpn_options = array_merge($mailpn_options, MAILPN_Seasonal::settings_fields());
+
     $mailpn_options['mailpn_section_system_end'] = [
       'section' => 'end',
     ];
@@ -1558,18 +1561,20 @@ class MAILPN_Settings {
               <span class="material-icons-outlined">school</span>
             </a>
             <button type="button" id="mailpn-settings-recommended" class="mailpn-settings-footer-icon-btn mailpn-settings-footer-labeled-btn pn-cm-rp-btn mailpn-tooltip" title="<?php esc_attr_e('Recommended plugins', 'mailpn'); ?>" aria-label="<?php esc_attr_e('Recommended plugins', 'mailpn'); ?>">
+              <span class="material-icons-outlined">extension</span>
               
               <?php if ($pn_rp_badge > 0) : ?>
                 <span class="pn-cm-rp-badge"><?php echo (int) $pn_rp_badge; ?></span>
               <?php endif; ?>
             </button>
-            <input type="file" id="mailpn-settings-import-file" class="mailpn-settings-hidden-input" accept=".json">
+            <input type="file" id="mailpn-settings-import-file" class="mailpn-settings-hidden-input" accept=".json" aria-label="<?php esc_attr_e( 'Import settings file', 'mailpn' ); ?>">
             <button type="button" id="mailpn-settings-import" class="mailpn-settings-footer-icon-btn mailpn-settings-footer-labeled-btn mailpn-tooltip" title="<?php esc_attr_e('Import settings', 'mailpn'); ?>" aria-label="<?php esc_attr_e('Import settings', 'mailpn'); ?>">
               <span class="material-icons-outlined">file_upload</span>
             </button>
             <button type="button" id="mailpn-settings-export" class="mailpn-settings-footer-icon-btn mailpn-settings-footer-labeled-btn mailpn-tooltip" title="<?php esc_attr_e('Export settings', 'mailpn'); ?>" aria-label="<?php esc_attr_e('Export settings', 'mailpn'); ?>">
               <span class="material-icons-outlined">file_download</span>
             </button>
+            <?php echo MAILPN_Data::mailpn_loader(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Loader markup is built internally by the Data class. ?>
             <button type="button" id="mailpn-settings-save" class="mailpn-btn mailpn-btn-mini">
               <?php esc_html_e('Save', 'mailpn'); ?>
             </button>
@@ -1579,9 +1584,9 @@ class MAILPN_Settings {
 
       <!-- Recommended plugins popup -->
       <div class="mailpn-popup-overlay mailpn-display-none-soft mailpn-z-index-1000000"></div>
-      <div id="mailpn-recommended-plugins" class="mailpn-popup mailpn-popup-size-medium mailpn-display-none-soft mailpn-z-index-1000001">
+      <div id="mailpn-recommended-plugins" class="mailpn-popup mailpn-popup-size-medium mailpn-display-none-soft mailpn-z-index-1000001" role="dialog" aria-modal="true" aria-labelledby="mailpn-recommended-plugins-title">
         <div class="mailpn-popup-content mailpn-p-30">
-          <h3 class="mailpn-m-0-0-8"><?php esc_html_e('Recommended Plugins', 'mailpn'); ?></h3>
+          <h3 id="mailpn-recommended-plugins-title" class="mailpn-m-0-0-8"><?php esc_html_e('Recommended Plugins', 'mailpn'); ?></h3>
           <p class="mailpn-color-muted mailpn-m-0-0-20"><?php esc_html_e('Enhance your workflow with these companion plugins.', 'mailpn'); ?></p>
           <div class="pn-cm-rp-list">
             <?php foreach ($pn_family as $pn_slug => $pn_pl) :
@@ -2666,7 +2671,7 @@ class MAILPN_Settings {
 			</div>
 
 			<!-- Create/Edit popup (MAILPN_Popups) -->
-			<div id="mailpn-dl-modal" class="mailpn-popup mailpn-popup-size-medium mailpn-display-none-soft">
+			<div id="mailpn-dl-modal" class="mailpn-popup mailpn-popup-size-medium mailpn-display-none-soft" role="dialog" aria-modal="true" aria-labelledby="mailpn-dl-modal-title">
 				<div class="mailpn-popup-content mailpn-p-30">
 					<button type="button" id="mailpn-dl-modal-close" class="mailpn-popup-close-wrapper" aria-label="<?php esc_attr_e('Close', 'mailpn'); ?>">
 						<span class="material-icons-outlined">close</span>

@@ -117,7 +117,7 @@ if (!class_exists('BASEPN_Tables')) {
               <button type="button" class="basepn-table-toolbar__icon basepn-table-toolbar__icon--search" title="<?php esc_attr_e('Search', 'mailpn'); ?>">
                 <span class="material-icons-outlined">search</span>
               </button>
-              <input type="text" class="basepn-table-toolbar__search" placeholder="<?php echo esc_attr($search_ph); ?>" style="display:none;" />
+              <input type="text" class="basepn-table-toolbar__search" aria-label="<?php echo esc_attr($search_ph); ?>" placeholder="<?php echo esc_attr($search_ph); ?>" style="display:none;" />
             <?php endif; ?>
           </div>
           <div class="basepn-table-toolbar__right">
@@ -131,7 +131,7 @@ if (!class_exists('BASEPN_Tables')) {
           <div class="basepn-table-drawer basepn-table-drawer--sort">
             <div class="basepn-table-drawer__sort">
               <label class="basepn-table-drawer__label"><?php esc_html_e('Sort by', 'mailpn'); ?></label>
-              <select class="basepn-table-drawer__sort-field">
+              <select class="basepn-table-drawer__sort-field" aria-label="<?php esc_attr_e( 'Sort by', 'mailpn' ); ?>">
                 <?php foreach ($columns as $col) : ?>
                   <?php if (!empty($col['sortable'])) : ?>
                     <option value="<?php echo esc_attr(isset($col['key']) ? $col['key'] : ''); ?>" <?php selected($sort_col, isset($col['key']) ? $col['key'] : ''); ?>>
@@ -140,7 +140,7 @@ if (!class_exists('BASEPN_Tables')) {
                   <?php endif; ?>
                 <?php endforeach; ?>
               </select>
-              <select class="basepn-table-drawer__sort-dir">
+              <select class="basepn-table-drawer__sort-dir" aria-label="<?php esc_attr_e( 'Sort direction', 'mailpn' ); ?>">
                 <option value="asc" <?php selected($sort_dir, 'asc'); ?>><?php esc_html_e('Ascending', 'mailpn'); ?></option>
                 <option value="desc" <?php selected($sort_dir, 'desc'); ?>><?php esc_html_e('Descending', 'mailpn'); ?></option>
               </select>
@@ -152,7 +152,7 @@ if (!class_exists('BASEPN_Tables')) {
             <?php foreach ($filters as $filter) : ?>
               <div class="basepn-table-drawer__filter">
                 <label class="basepn-table-drawer__label"><?php echo esc_html(isset($filter['label']) ? $filter['label'] : ''); ?></label>
-                <select class="basepn-table-drawer__filter-select" data-filter-key="<?php echo esc_attr(isset($filter['key']) ? $filter['key'] : ''); ?>">
+                <select class="basepn-table-drawer__filter-select" aria-label="<?php echo esc_attr(isset($filter['label']) ? $filter['label'] : ''); ?>" data-filter-key="<?php echo esc_attr(isset($filter['key']) ? $filter['key'] : ''); ?>">
                   <?php foreach ((isset($filter['options']) && is_array($filter['options']) ? $filter['options'] : []) as $opt_val => $opt_label) : ?>
                     <option value="<?php echo esc_attr($opt_val); ?>"><?php echo esc_html($opt_label); ?></option>
                   <?php endforeach; ?>

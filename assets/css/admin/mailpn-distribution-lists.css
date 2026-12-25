@@ -63,12 +63,12 @@
 
 .mailpn-dl-badge-manual {
   background: #e3ecfc;
-  color: #356AE6;
+  color: #225ce4;
 }
 
 .mailpn-dl-badge-ac {
   background: #fff3e0;
-  color: #e65100;
+  color: #c34500;
 }
 
 .mailpn-dl-badge-mc {
@@ -143,7 +143,7 @@
   display: inline-block;
   padding: 2px 8px;
   background: #e3ecfc;
-  color: #356AE6;
+  color: #225ce4;
   border-radius: 10px;
   font-size: 11px;
   font-weight: 500;

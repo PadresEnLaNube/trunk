@@ -677,13 +677,13 @@ class MAILPN_Post_Type_Mail
       <button type="button" id="mailpn-send-review-open" class="mailpn-btn"><?php esc_html_e('Send the email', 'mailpn'); ?></button>
       <button type="button" id="mailpn-send-review-simulate" class="mailpn-btn mailpn-btn-transparent"><?php esc_html_e('Simulate send', 'mailpn'); ?></button>
     </p>
-    <div id="mailpn-send-review-popup" class="mailpn-popup mailpn-popup-size-medium mailpn-display-none-soft">
+    <div id="mailpn-send-review-popup" class="mailpn-popup mailpn-popup-size-medium mailpn-display-none-soft" role="dialog" aria-modal="true" aria-labelledby="mailpn-send-review-popup-title">
       <div class="mailpn-popup-content mailpn-p-30">
         <button type="button" class="mailpn-popup-close-wrapper" aria-label="<?php esc_attr_e('Close', 'mailpn'); ?>">
           <span class="material-icons-outlined">close</span>
         </button>
         <div class="mailpn-popup-header">
-          <h3><?php esc_html_e('Review before sending', 'mailpn'); ?></h3>
+          <h3 id="mailpn-send-review-popup-title"><?php esc_html_e('Review before sending', 'mailpn'); ?></h3>
         </div>
         <div class="mailpn-popup-body">
           <p id="mailpn-send-review-simulation-note" class="mailpn-display-none-soft"><strong><?php esc_html_e('This is a simulation: nothing will be sent.', 'mailpn'); ?></strong></p>
@@ -730,6 +730,7 @@ class MAILPN_Post_Type_Mail
         'no_recipients' => __('No recipients match this campaign right now.', 'mailpn'),
         /* translators: %d: number of additional recipients not listed */
         'and_more' => __('… and %d more', 'mailpn'),
+        'eta_expired' => __('Outside the time window', 'mailpn'),
         'when' => __('When', 'mailpn'),
         'subject' => __('Subject', 'mailpn'),
         'from' => __('From', 'mailpn'),
@@ -858,16 +859,54 @@ class MAILPN_Post_Type_Mail
       $users_to = [];
     }
 
+    // Queue projection (1.0.170): for one-time sends that are
+    // neither sent nor already queued, simulate how the real
+    // sending queue would drain if this campaign joined it at
+    // the start moment (now, or the scheduled publication time
+    // when it is in the future), so the review can show each
+    // recipient's projected sending time instead of claiming
+    // the send is immediate. Read-only: nothing is queued,
+    // saved or sent here, in simulation mode or in the review
+    // that precedes a real send — the projection is the same.
+    $mail_type = isset($values['mailpn_type']) ? $values['mailpn_type'] : '';
+    $sim_start = time();
+    $sim_schedule = isset($_POST['review_schedule']) && is_string($_POST['review_schedule'])
+      ? sanitize_text_field(wp_unslash($_POST['review_schedule'])) : '';
+    if ($sim_schedule !== '') {
+      $sim_schedule_ts = strtotime($sim_schedule);
+      if ($sim_schedule_ts && $sim_schedule_ts > $sim_start) {
+        $sim_start = $sim_schedule_ts;
+      }
+    }
+    $simulation = null;
+    if (in_array($mail_type, ['email_one_time', 'woo_product_buyers'], true) && !empty($users_to)) {
+      $status_now = get_post_meta($mail_id, 'mailpn_status', true);
+      $queue_now = get_option('mailpn_queue');
+      $already_queued = is_array($queue_now) && !empty($queue_now[$mail_id]);
+      if ($status_now !== 'sent' && $status_now !== 'queue' && !$already_queued) {
+        $simulation = $this->mailpn_review_simulate_sending($values, $mail_id, $users_to, $sim_start);
+      }
+    }
+
     $recipients = [];
-    foreach (array_slice($users_to, 0, 100) as $recipient) {
+    foreach (array_slice($users_to, 0, 100, true) as $position => $recipient) {
+      $eta = '';
+      $eta_expired = false;
+      if ($simulation !== null) {
+        if (isset($simulation['times'][$position])) {
+          $eta = $this->mailpn_review_format_eta($simulation['times'][$position]);
+        } elseif (isset($simulation['expired'][$position])) {
+          $eta_expired = true;
+        }
+      }
       if (is_int($recipient) || (is_string($recipient) && ctype_digit($recipient))) {
         $user = get_userdata(intval($recipient));
         if ($user) {
-          $recipients[] = ['name' => $user->display_name, 'email' => $user->user_email];
+          $recipients[] = ['name' => $user->display_name, 'email' => $user->user_email, 'eta' => $eta, 'eta_expired' => $eta_expired];
         }
       } elseif (is_string($recipient) && is_email($recipient)) {
         // Guest buyer of a legacy campaign: address only.
-        $recipients[] = ['name' => '', 'email' => $recipient];
+        $recipients[] = ['name' => '', 'email' => $recipient, 'eta' => $eta, 'eta_expired' => $eta_expired];
       }
     }
 
@@ -895,7 +934,16 @@ class MAILPN_Post_Type_Mail
       'count' => count($users_to),
       'recipients' => $recipients,
       'more' => max(0, count($users_to) - count($recipients)),
-      'when' => $this->mailpn_review_when_text($values, $mail_id),
+      'when' => $this->mailpn_review_when_text($values, $mail_id, $simulation, $sim_start),
+      'projection' => $simulation === null ? null : [
+        'first' => $simulation['first'] !== null ? $this->mailpn_review_format_eta($simulation['first']) : '',
+        'last' => $simulation['last'] !== null ? $this->mailpn_review_format_eta($simulation['last']) : '',
+        'ahead' => $simulation['ahead'],
+        'per_ten' => $simulation['per_ten'],
+        'per_day' => $simulation['per_day'],
+        'paused' => $simulation['paused'],
+        'expired' => $simulation['expired_count'],
+      ],
       'subject' => $subject,
       'from' => $from_name . ' <' . $from_email . '>',
       'reply_to' => $reply_to,
@@ -953,20 +1001,24 @@ class MAILPN_Post_Type_Mail
   /**
    * The effective send moment for the review, from the form
    * values: a future post date wins, then the campaign time
-   * window, then the rule of each mail type.
+   * window, then the rule of each mail type. Since 1.0.170,
+   * one-time sends with a queue projection ($simulation, built
+   * by mailpn_review_simulate_sending()) describe the projected
+   * queue times instead of claiming an immediate send; the
+   * scheduled-publication shortcut only applies when there is
+   * no projection, because the projection already starts at
+   * the scheduled moment.
    */
-  private function mailpn_review_when_text($values, $mail_id)
+  private function mailpn_review_when_text($values, $mail_id, $simulation = null, $sim_start = 0)
   {
     // Scheduled publication (classic editor date fields, posted
     // by the review script when present).
     $schedule = isset($_POST['review_schedule']) && is_string($_POST['review_schedule'])
       ? sanitize_text_field(wp_unslash($_POST['review_schedule'])) : '';
-    if ($schedule !== '') {
-      $timestamp = strtotime($schedule);
-      if ($timestamp && $timestamp > time()) {
-        /* translators: %s: scheduled date and time */
-        return sprintf(__('Scheduled for %s.', 'mailpn'), date_i18n(get_option('date_format') . ' ' . get_option('time_format'), $timestamp));
-      }
+    $schedule_ts = $schedule !== '' ? strtotime($schedule) : false;
+    if ($simulation === null && $schedule_ts && $schedule_ts > time()) {
+      /* translators: %s: scheduled date and time */
+      return sprintf(__('Scheduled for %s.', 'mailpn'), date_i18n(get_option('date_format') . ' ' . get_option('time_format'), $schedule_ts));
     }
 
     $lines = [];
@@ -990,6 +1042,8 @@ class MAILPN_Post_Type_Mail
           $lines[] = __('This campaign was already sent: publishing it again will not send it a second time.', 'mailpn');
         } elseif ($status === 'queue') {
           $lines[] = __('This campaign is already in the sending queue.', 'mailpn');
+        } elseif ($simulation !== null) {
+          $lines[] = $this->mailpn_review_when_text_projection($simulation, $schedule_ts);
         } else {
           $lines[] = __('Immediately, as soon as you confirm.', 'mailpn');
         }
@@ -1060,6 +1114,467 @@ class MAILPN_Post_Type_Mail
         break;
     }
     return implode(' ', $lines);
+  }
+
+  /**
+   * The "when" text for one-time sends, built from the queue
+   * projection (1.0.170) instead of claiming the send is
+   * immediate: the emails join the queue on confirmation and
+   * leave it at the queue's pace, so the text says when the
+   * first and last are projected to go out, what is waiting
+   * ahead of them, which limits apply and whether the queue
+   * is paused.
+   */
+  private function mailpn_review_when_text_projection($simulation, $schedule_ts)
+  {
+    $lines = [];
+    if ($schedule_ts && $schedule_ts > time()) {
+      /* translators: %s: scheduled date and time */
+      $lines[] = sprintf(__('It joins the sending queue at the scheduled time, %s.', 'mailpn'), date_i18n(get_option('date_format') . ' ' . get_option('time_format'), $schedule_ts));
+    } else {
+      $lines[] = __('It joins the sending queue as soon as you confirm.', 'mailpn');
+    }
+    if ($simulation['paused'] && $simulation['paused_until']) {
+      /* translators: %s: date and time the queue is projected to resume */
+      $lines[] = sprintf(__('The sending queue is currently paused; it is projected to resume on %s.', 'mailpn'), date_i18n(get_option('date_format') . ' ' . get_option('time_format'), $simulation['paused_until']));
+    }
+    if ($simulation['first'] !== null) {
+      if ($simulation['ahead'] === 0 && !$simulation['paused'] && $simulation['first'] === $simulation['last']) {
+        /* translators: %s: projected sending time of the whole campaign */
+        $lines[] = sprintf(__('Projected sending: all emails in the first queue run, at %s.', 'mailpn'), $this->mailpn_review_format_eta($simulation['first']));
+      } else {
+        /* translators: 1: projected sending time of the first email, 2: projected sending time of the last email */
+        $lines[] = sprintf(__('Projected sending: first email (%1$s), last email (%2$s).', 'mailpn'), $this->mailpn_review_format_eta($simulation['first']), $this->mailpn_review_format_eta($simulation['last']));
+      }
+    }
+    if ($simulation['ahead'] > 0) {
+      /* translators: %d: emails already waiting in the queue */
+      $lines[] = sprintf(_n('%d email is already waiting in the queue ahead of this campaign.', '%d emails are already waiting in the queue ahead of this campaign.', $simulation['ahead'], 'mailpn'), $simulation['ahead']);
+    }
+    /* translators: 1: maximum emails sent every 10 minutes, 2: maximum emails sent per day */
+    $lines[] = sprintf(__('Sending limits applied: at most %1$d emails every 10 minutes and %2$d per day.', 'mailpn'), $simulation['per_ten'], $simulation['per_day']);
+    if ($simulation['ab'] !== null) {
+      $lines[] = sprintf(
+        /* translators: 1: sample recipients, 2: remaining recipients, 3: wait in hours */
+        _n('A/B test: a sample of %1$d recipients is sent first; the remaining %2$d recipients are queued after a %3$d-hour wait once the sample has been sent.', 'A/B test: a sample of %1$d recipients is sent first; the remaining %2$d recipients are queued after a %3$d-hour wait once the sample has been sent.', $simulation['ab']['wait_hours'], 'mailpn'),
+        $simulation['ab']['sample'],
+        $simulation['ab']['rest'],
+        $simulation['ab']['wait_hours']
+      );
+    }
+    if ($simulation['expired_count'] > 0) {
+      /* translators: %d: recipients outside the campaign time window */
+      $lines[] = sprintf(_n('%d recipient falls outside the campaign time window and would not receive the email.', '%d recipients fall outside the campaign time window and would not receive the email.', $simulation['expired_count'], 'mailpn'), $simulation['expired_count']);
+    }
+    return implode(' ', $lines);
+  }
+
+  /**
+   * Format a projected sending time for the review (1.0.170):
+   * the time alone when it falls today, date and time
+   * otherwise, always in the site's formats and timezone.
+   */
+  private function mailpn_review_format_eta($timestamp)
+  {
+    $time = date_i18n(get_option('time_format'), $timestamp);
+    if (date_i18n('Y-m-d', $timestamp) === date_i18n('Y-m-d', time())) {
+      return $time;
+    }
+    return date_i18n(get_option('date_format'), $timestamp) . ' ' . $time;
+  }
+
+  /**
+   * Parse a campaign time window into timestamps (1.0.170),
+   * exactly as MAILPN_Mailing::mailpn_queue_process() does:
+   * the start defaults to 00:00 and the end to 23:59 when
+   * only a date is set. Returns ['start' => ts|null,
+   * 'end' => ts|null]; a null side means no limit on it.
+   */
+  private function mailpn_review_window_timestamps($date_start, $time_start, $date_end, $time_end)
+  {
+    $window = ['start' => null, 'end' => null];
+    $date_start = is_string($date_start) ? trim($date_start) : '';
+    $time_start = is_string($time_start) ? trim($time_start) : '';
+    $date_end = is_string($date_end) ? trim($date_end) : '';
+    $time_end = is_string($time_end) ? trim($time_end) : '';
+    if ($date_start !== '') {
+      $start_ts = strtotime($date_start . ' ' . ($time_start !== '' ? $time_start : '00:00'));
+      if ($start_ts) {
+        $window['start'] = $start_ts;
+      }
+    }
+    if ($date_end !== '') {
+      $end_ts = strtotime($date_end . ' ' . ($time_end !== '' ? $time_end : '23:59'));
+      if ($end_ts) {
+        $window['end'] = $end_ts;
+      }
+    }
+    return $window;
+  }
+
+  /**
+   * A/B split for the queue projection (1.0.170). Mirrors
+   * MAILPN_Features::ab_configured() and ::maybe_start_tests()
+   * — same activation conditions, same sample size, same
+   * deterministic shuffle — but computed over the review's
+   * recipient list and with the review's effective subject A
+   * (the form value), so unsaved subject edits count. Returns
+   * null when no test applies, otherwise the recipient
+   * positions of the sample and of the held remainder (each in
+   * the order they would be sent) plus the wait in hours.
+   */
+  private function mailpn_review_ab_split($values, $mail_id, $users_to)
+  {
+    if (!isset($values['mailpn_type']) || $values['mailpn_type'] !== 'email_one_time') {
+      return null;
+    }
+    if (get_post_meta($mail_id, 'mailpn_ab_enabled', true) !== 'on') {
+      return null;
+    }
+    $subject_b = trim((string) get_post_meta($mail_id, 'mailpn_ab_subject_b', true));
+    $subject_a = trim((string) (isset($values['mailpn_subject']) ? $values['mailpn_subject'] : ''));
+    if ($subject_a === '') {
+      $subject_a = trim((string) get_the_title($mail_id));
+    }
+    if ($subject_b === '' || $subject_b === $subject_a) {
+      return null;
+    }
+    $total = count($users_to);
+    $percent = intval(get_post_meta($mail_id, 'mailpn_ab_sample_percent', true));
+    $percent = $percent > 0 ? max(5, min(50, $percent)) : 20;
+    $sample_size = (int) round($total * $percent / 100);
+    if ($total < 4 || $sample_size < 2 || $sample_size >= $total) {
+      // Too few recipients for a meaningful split: the real
+      // flow sends normally, and so does the projection.
+      return null;
+    }
+    $wait_hours = intval(get_post_meta($mail_id, 'mailpn_ab_wait_hours', true));
+    $wait_hours = $wait_hours > 0 ? max(1, min(72, $wait_hours)) : 4;
+
+    $positions_by_value = [];
+    foreach ($users_to as $position => $user_to) {
+      $positions_by_value[(string) $user_to][] = $position;
+    }
+    $unique = array_keys($positions_by_value);
+    usort($unique, function ($a, $b) use ($mail_id) {
+      return strcmp(wp_hash($mail_id . '|' . $a), wp_hash($mail_id . '|' . $b));
+    });
+    $sample_positions = [];
+    foreach (array_slice($unique, 0, $sample_size) as $value) {
+      foreach ($positions_by_value[$value] as $position) {
+        $sample_positions[] = $position;
+      }
+    }
+    $rest_positions = [];
+    foreach (array_slice($unique, $sample_size) as $value) {
+      foreach ($positions_by_value[$value] as $position) {
+        $rest_positions[] = $position;
+      }
+    }
+    return ['sample_positions' => $sample_positions, 'rest_positions' => $rest_positions, 'wait_hours' => $wait_hours];
+  }
+
+  /**
+   * Queue projection for the pre-send review (1.0.170): the
+   * projected sending time of every recipient of this campaign
+   * if it joined the sending queue at $start_ts, replicating
+   * MAILPN_Mailing::mailpn_queue_process() without sending,
+   * writing or resolving anything per user — counts and
+   * timestamps only:
+   *
+   * - The virtual queue is what mailpn_queue holds today, in
+   *   the processor's order (campaigns without a time window
+   *   first, in insertion order, then the timed ones), with
+   *   this campaign appended at the end of its own group.
+   * - Runs happen every 10 minutes from $start_ts. Each run
+   *   sends at most mailpn_sent_every_ten_minutes emails in
+   *   total, and only from campaigns whose time window
+   *   contains the run's moment; a timed campaign reached
+   *   after its window end is dropped, so its remaining
+   *   recipients never send.
+   * - The daily budget (mailpn_sent_every_day) is shared per
+   *   GMT day and starts from today's real counter, with the
+   *   processor's reset rule; a day whose budget is spent
+   *   sends nothing more.
+   * - While mailpn_queue_paused is set, nothing sends before
+   *   the pause timestamp plus one day.
+   * - With an A/B test, the sample goes through the queue
+   *   first; the remainder joins the end of its group once
+   *   the configured wait has elapsed since the sample
+   *   finished, carrying the simulation state over.
+   *
+   * Returns the per-recipient times keyed by position in
+   * $users_to, the recipients that would fall outside the
+   * campaign window, and the summary figures the review
+   * shows.
+   */
+  private function mailpn_review_simulate_sending($values, $mail_id, $users_to, $start_ts)
+  {
+    $per_ten = intval(get_option('mailpn_sent_every_ten_minutes', 5));
+    if ($per_ten < 1) {
+      $per_ten = 5;
+    }
+    $per_day = intval(get_option('mailpn_sent_every_day', 500));
+    if ($per_day < 1) {
+      $per_day = 500;
+    }
+
+    $paused_raw = get_option('mailpn_queue_paused');
+    $paused_until = !empty($paused_raw) ? intval($paused_raw) + DAY_IN_SECONDS : 0;
+
+    // Daily budget already spent today (GMT), with the same
+    // reset rule as the processor: the stored counter only
+    // counts when its reset date is today's GMT date.
+    $daily_used = [];
+    $today_gmt = gmdate('Y-m-d');
+    if (get_option('mailpn_mails_sent_today_last_reset') === $today_gmt) {
+      $daily_used[$today_gmt] = intval(get_option('mailpn_mails_sent_today', 0));
+    }
+
+    // Campaigns already waiting, in the processor's order.
+    // Only their counts and windows matter here.
+    $blocks = [];
+    $ahead_total = 0;
+    $queue = get_option('mailpn_queue');
+    if (is_array($queue)) {
+      foreach ($queue as $queued_mail_id => $queued_users) {
+        if (intval($queued_mail_id) === $mail_id || !is_array($queued_users) || empty($queued_users)) {
+          continue;
+        }
+        $block = ['remaining' => count($queued_users), 'start' => null, 'end' => null, 'positions' => null, 'next' => 0, 'own' => 0];
+        $ahead_total += $block['remaining'];
+        if (get_post_meta($queued_mail_id, 'mailpn_time', true) === 'on') {
+          $window = $this->mailpn_review_window_timestamps(
+            get_post_meta($queued_mail_id, 'mailpn_date_start', true),
+            get_post_meta($queued_mail_id, 'mailpn_time_start', true),
+            get_post_meta($queued_mail_id, 'mailpn_date_end', true),
+            get_post_meta($queued_mail_id, 'mailpn_time_end', true)
+          );
+          $block['start'] = $window['start'];
+          $block['end'] = $window['end'];
+          $block['group'] = 'timed';
+        } else {
+          $block['group'] = 'immediate';
+        }
+        $blocks[] = $block;
+      }
+    }
+
+    // This campaign's own window comes from the form values,
+    // as everywhere else in the review.
+    $own_timed = isset($values['mailpn_time']) && $values['mailpn_time'] === 'on';
+    $own_window = ['start' => null, 'end' => null];
+    if ($own_timed) {
+      $own_window = $this->mailpn_review_window_timestamps(
+        isset($values['mailpn_date_start']) ? $values['mailpn_date_start'] : '',
+        isset($values['mailpn_time_start']) ? $values['mailpn_time_start'] : '',
+        isset($values['mailpn_date_end']) ? $values['mailpn_date_end'] : '',
+        isset($values['mailpn_time_end']) ? $values['mailpn_time_end'] : ''
+      );
+    }
+
+    $ab = $this->mailpn_review_ab_split($values, $mail_id, $users_to);
+    if ($ab !== null) {
+      $first_positions = $ab['sample_positions'];
+      $rest_positions = $ab['rest_positions'];
+    } else {
+      $first_positions = array_keys($users_to);
+      $rest_positions = [];
+    }
+    $make_own_block = function ($positions, $own_marker) use ($own_window, $own_timed) {
+      return [
+        'remaining' => count($positions),
+        'start' => $own_window['start'],
+        'end' => $own_window['end'],
+        'positions' => array_values($positions),
+        'next' => 0,
+        'own' => $own_marker,
+        'group' => $own_timed ? 'timed' : 'immediate',
+      ];
+    };
+    $own_block = $make_own_block($first_positions, 1);
+    $rest_block = $ab !== null ? $make_own_block($rest_positions, 2) : null;
+
+    // Append this campaign at the end of its own group:
+    // immediate blocks all come before timed ones.
+    $insert_at_index = count($blocks);
+    if (!$own_timed) {
+      foreach ($blocks as $block_index => $block) {
+        if ($block['group'] === 'timed') {
+          $insert_at_index = $block_index;
+          break;
+        }
+      }
+    }
+    array_splice($blocks, $insert_at_index, 0, [$own_block]);
+
+    $times = [];
+    $expired = [];
+    $t = $start_ts;
+    $rest_insert_at = null;
+    $rest_inserted = $rest_block === null;
+    $guard = 0;
+
+    while (true) {
+      if (++$guard > 100000) {
+        break;
+      }
+
+      // The A/B remainder joins the end of its group once the
+      // wait since the sample finished has elapsed.
+      if (!$rest_inserted && $rest_insert_at !== null && $t >= $rest_insert_at) {
+        $insert_at_index = count($blocks);
+        if (!$own_timed) {
+          foreach ($blocks as $block_index => $block) {
+            if ($block['group'] === 'timed') {
+              $insert_at_index = $block_index;
+              break;
+            }
+          }
+        }
+        array_splice($blocks, $insert_at_index, 0, [$rest_block]);
+        $rest_inserted = true;
+      }
+
+      $day = gmdate('Y-m-d', $t);
+      $budget = $per_ten;
+      if (isset($daily_used[$day])) {
+        $budget = min($budget, max(0, $per_day - $daily_used[$day]));
+      }
+      $can_send = $t >= $paused_until && $budget > 0;
+      $sent = 0;
+      $block_count = count($blocks);
+      for ($bi = 0; $bi < $block_count; $bi++) {
+        if ($blocks[$bi]['remaining'] <= 0) {
+          continue;
+        }
+        // Window ended: the processor drops the campaign, its
+        // remaining recipients never send.
+        if ($blocks[$bi]['end'] !== null && $t > $blocks[$bi]['end']) {
+          if ($blocks[$bi]['positions'] !== null) {
+            $position_count = count($blocks[$bi]['positions']);
+            for ($k = $blocks[$bi]['next']; $k < $position_count; $k++) {
+              $expired[$blocks[$bi]['positions'][$k]] = true;
+            }
+            if ($blocks[$bi]['own'] === 1 && $rest_block !== null && $rest_insert_at === null) {
+              $rest_insert_at = $t + $ab['wait_hours'] * HOUR_IN_SECONDS;
+            }
+          }
+          $blocks[$bi]['remaining'] = 0;
+          continue;
+        }
+        if (!$can_send) {
+          continue;
+        }
+        if ($budget <= 0) {
+          // The processor returns as soon as the per-run
+          // budget is spent; later campaigns are not even
+          // window-checked in that run.
+          break;
+        }
+        if ($blocks[$bi]['start'] !== null && $t < $blocks[$bi]['start']) {
+          continue;
+        }
+        $n = min($budget, $blocks[$bi]['remaining']);
+        if ($blocks[$bi]['positions'] !== null) {
+          for ($k = 0; $k < $n; $k++) {
+            $times[$blocks[$bi]['positions'][$blocks[$bi]['next'] + $k]] = $t;
+          }
+          $blocks[$bi]['next'] += $n;
+          if ($blocks[$bi]['own'] === 1 && $rest_block !== null && $rest_insert_at === null && $blocks[$bi]['remaining'] - $n <= 0) {
+            $rest_insert_at = $t + $ab['wait_hours'] * HOUR_IN_SECONDS;
+          }
+        }
+        $blocks[$bi]['remaining'] -= $n;
+        $budget -= $n;
+        $sent += $n;
+        if (!isset($daily_used[$day])) {
+          $daily_used[$day] = 0;
+        }
+        $daily_used[$day] += $n;
+      }
+
+      // This campaign is fully projected when both its blocks
+      // (or its single block) are drained or dropped.
+      $own_done = $rest_inserted;
+      foreach ($blocks as $block) {
+        if ($block['own'] > 0 && $block['remaining'] > 0) {
+          $own_done = false;
+          break;
+        }
+      }
+      if ($own_done) {
+        break;
+      }
+
+      if ($sent > 0) {
+        $t += 600;
+        continue;
+      }
+
+      // Nothing could send in this run: jump to the next
+      // moment something can change, on the 10-minute grid
+      // anchored at the start.
+      $candidates = [];
+      if ($paused_until > $t) {
+        $candidates[] = $paused_until;
+      }
+      if (!$rest_inserted && $rest_insert_at !== null && $rest_insert_at > $t) {
+        $candidates[] = $rest_insert_at;
+      }
+      foreach ($blocks as $block) {
+        if ($block['remaining'] > 0 && $block['start'] !== null && $block['start'] > $t) {
+          $candidates[] = $block['start'];
+        }
+      }
+      if (isset($daily_used[$day]) && $daily_used[$day] >= $per_day) {
+        $candidates[] = gmmktime(0, 0, 0, intval(gmdate('n', $t)), intval(gmdate('j', $t)) + 1, intval(gmdate('Y', $t)));
+      }
+      if (empty($candidates)) {
+        break;
+      }
+      $next = min($candidates);
+      $steps = (int) ceil(($next - $start_ts) / 600);
+      $new_t = $start_ts + $steps * 600;
+      $t = $new_t > $t ? $new_t : $t + 600;
+    }
+
+    // Anything of this campaign left unresolved (only the
+    // safety guard or a dead end can leave some) never sends.
+    foreach ($blocks as $block) {
+      if ($block['own'] > 0 && $block['remaining'] > 0 && $block['positions'] !== null) {
+        $position_count = count($block['positions']);
+        for ($k = $block['next']; $k < $position_count; $k++) {
+          $expired[$block['positions'][$k]] = true;
+        }
+      }
+    }
+    if (!$rest_inserted && $rest_block !== null) {
+      foreach ($rest_positions as $position) {
+        $expired[$position] = true;
+      }
+    }
+
+    $all_times = array_values($times);
+    return [
+      'times' => $times,
+      'expired' => $expired,
+      'expired_count' => count($expired),
+      'first' => $all_times ? min($all_times) : null,
+      'last' => $all_times ? max($all_times) : null,
+      'ahead' => $ahead_total,
+      'per_ten' => $per_ten,
+      'per_day' => $per_day,
+      'paused' => $paused_until > $start_ts,
+      'paused_until' => $paused_until ? $paused_until : null,
+      'window_start' => $own_window['start'],
+      'window_end' => $own_window['end'],
+      'ab' => $ab === null ? null : [
+        'sample' => count($ab['sample_positions']),
+        'rest' => count($ab['rest_positions']),
+        'wait_hours' => $ab['wait_hours'],
+      ],
+    ];
   }
 
   public function mailpn_save_post($post_id)
@@ -1500,6 +2015,7 @@ class MAILPN_Post_Type_Mail
         case 'post':
           switch ($mailpn_form_subtype) {
             case 'post_new':
+            case 'post_edit':
               $mailpn_form_data = array();
               if (!empty($key_value)) {
                 foreach ($key_value as $key => $value) {
@@ -1509,14 +2025,30 @@ class MAILPN_Post_Type_Mail
                   }
                 }
               }
-              break;
-            case 'post_edit':
-              $mailpn_form_data = array();
-              if (!empty($key_value)) {
-                foreach ($key_value as $key => $value) {
-                  if (strpos($key, 'mailpn_') !== false) {
-                    $mailpn_form_data[$key] = $value;
-                    delete_post_meta($element_id, $key);
+
+              // Complete the save the collector above starts: write the
+              // collected values back, restricted to the mail editor's
+              // own field set (the same allowlist source the form
+              // dispatcher uses, so server-side state keys stay
+              // unwritable from a form submission). This second half of
+              // the pattern — present in full in
+              // MAILPN_Post_Type_Rec::mailpn_form_save() — was missing
+              // here, so the collector deleted every value the
+              // dispatcher had just stored and a post_new/post_edit
+              // save of a mail silently lost all its fields. Title and
+              // description need no handling here: the dispatcher
+              // already applies them to the post itself.
+              if (!empty($mailpn_form_data)) {
+                $mailpn_allowed_keys = array();
+                foreach ($this->mailpn_get_fields_meta() as $mailpn_field) {
+                  if (!empty($mailpn_field['id'])) {
+                    $mailpn_allowed_keys[] = $mailpn_field['id'];
+                  }
+                }
+                $mailpn_allowed_keys = apply_filters('mailpn_allowed_post_meta_keys', $mailpn_allowed_keys, $post_type);
+                foreach ($mailpn_form_data as $key => $value) {
+                  if (in_array($key, $mailpn_allowed_keys, true)) {
+                    update_post_meta($element_id, $key, $value);
                   }
                 }
               }

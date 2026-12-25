@@ -529,6 +529,7 @@ class MAILPN_Common
 			'edit_files' => esc_html(__('Edit files', 'mailpn')),
 			'select_file' => esc_html(__('Select file', 'mailpn')),
 			'select_files' => esc_html(__('Select files', 'mailpn')),
+			'upload_remove' => esc_html(__('Remove', 'mailpn')),
 			'ordered_element' => esc_html(__('Ordered element', 'mailpn')),
 			'resend_errors_title' => esc_html(__('Resend emails with errors', 'mailpn')),
 			/* translators: %d: Number of emails with errors */
@@ -627,6 +628,11 @@ class MAILPN_Common
 
 		// Initialize selectors
 		MAILPN_Selector::instance();
+		// Seasonal is instantiated while the enqueue hook is already
+		// running, so the callback it registers for that hook would
+		// never fire in this request; enqueue its stylesheet
+		// directly, the same way Common attaches the selector assets.
+		MAILPN_Seasonal::instance()->enqueue_scripts(is_string($force) ? $force : '');
 	}
 
 	public function mailpn_body_classes($classes)

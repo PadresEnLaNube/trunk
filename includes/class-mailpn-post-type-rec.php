@@ -36,6 +36,19 @@ class MAILPN_Post_Type_Rec
       'placeholder' => __('Email type', 'mailpn'),
     ];
 
+    // Origin plugin of the send (1.0.189), stamped when the record
+    // is created; records without it predate the attribution or
+    // could not be attributed.
+    $mailpn_fields_meta['mailpn_rec_source'] = [
+      'id' => 'mailpn_rec_source',
+      'class' => 'mailpn-select mailpn-width-100-percent',
+      'disabled' => 'true',
+      'input' => 'select',
+      'options' => MAILPN_Data::mailpn_source_plugins(),
+      'label' => __('Source plugin', 'mailpn'),
+      'placeholder' => __('Source plugin', 'mailpn'),
+    ];
+
     // New fields for additional email information
     $mailpn_fields_meta['mailpn_rec_subject'] = [
       'id' => 'mailpn_rec_subject',
@@ -610,10 +623,10 @@ class MAILPN_Post_Type_Rec
               ?>
             </a>
 
-            <div class="mailpn-popup mailpn-popup-size-medium" id="mailpn-click-stats-<?php echo esc_attr($post_id); ?>">
+            <div class="mailpn-popup mailpn-popup-size-medium" id="mailpn-click-stats-<?php echo esc_attr($post_id); ?>" role="dialog" aria-modal="true" aria-labelledby="mailpn-click-stats-<?php echo esc_attr($post_id); ?>-title">
               <div class="mailpn-popup-content">
                 <div class="mailpn-p-30">
-                  <h3><?php esc_html_e('Click Statistics', 'mailpn'); ?></h3>
+                  <h3 id="mailpn-click-stats-<?php echo esc_attr($post_id); ?>-title"><?php esc_html_e('Click Statistics', 'mailpn'); ?></h3>
 
                   <div class="mailpn-click-stats-data">
                     <?php
@@ -673,7 +686,7 @@ class MAILPN_Post_Type_Rec
       // Mail Type Filter
       $selected_type = isset($_GET['mailpn_type_filter']) && is_string($_GET['mailpn_type_filter']) ? sanitize_text_field(wp_unslash($_GET['mailpn_type_filter'])) : ''; // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only list-table filter; core list form/pagination carry no plugin nonce.
       ?>
-      <select name="mailpn_type_filter">
+      <select name="mailpn_type_filter" aria-label="<?php esc_attr_e( 'Filter by type', 'mailpn' ); ?>">
         <option value=""><?php echo esc_html__('All mail types', 'mailpn'); ?></option>
         <?php foreach (MAILPN_Data::mailpn_mail_types() as $type_key => $type_label): ?>
           <option value="<?php echo esc_attr($type_key); ?>" <?php echo selected((string) $selected_type, (string) $type_key, false); ?>>
@@ -701,7 +714,7 @@ class MAILPN_Post_Type_Rec
 
       $templates = get_posts($args);
       ?>
-      <select name="mailpn_template_filter">
+      <select name="mailpn_template_filter" aria-label="<?php esc_attr_e( 'Filter by template', 'mailpn' ); ?>">
         <option value=""><?php echo esc_html__('All mail templates', 'mailpn'); ?></option>
 
         <?php if (!empty($templates)) { ?>
@@ -754,7 +767,7 @@ class MAILPN_Post_Type_Rec
         ]);
       }
       ?>
-      <select name="mailpn_recipient_filter">
+      <select name="mailpn_recipient_filter" aria-label="<?php esc_attr_e( 'Filter by recipient', 'mailpn' ); ?>">
         <option value=""><?php echo esc_html__('All users', 'mailpn'); ?></option>
 
         <?php foreach ($recipients as $recipient):
@@ -766,6 +779,52 @@ class MAILPN_Post_Type_Rec
             (<?php echo esc_html($recipient->user_email); ?>)
           </option>
         <?php endforeach; ?>
+      </select>
+
+      <?php
+      // Source Plugin Filter (1.0.189) - Only suite plugins that
+      // actually appear in the records, plus the unattributed group
+      // while records without a recorded origin exist.
+      $selected_source = isset($_GET['mailpn_source_filter']) && is_string($_GET['mailpn_source_filter']) ? sanitize_key(wp_unslash($_GET['mailpn_source_filter'])) : ''; // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only list-table filter; core list form/pagination carry no plugin nonce.
+
+      global $wpdb;
+      $recorded_sources = $wpdb->get_col(
+        "SELECT DISTINCT pm.meta_value FROM {$wpdb->postmeta} pm
+        INNER JOIN {$wpdb->posts} p ON p.ID = pm.post_id
+        WHERE p.post_type = 'mailpn_rec' AND pm.meta_key = 'mailpn_rec_source' AND pm.meta_value != ''
+        ORDER BY pm.meta_value ASC"
+      );
+      $unattributed_count = (int) $wpdb->get_var(
+        "SELECT COUNT(*) FROM {$wpdb->posts} p
+        WHERE p.post_type = 'mailpn_rec' AND p.post_status NOT IN ('trash', 'auto-draft')
+        AND NOT EXISTS (SELECT 1 FROM {$wpdb->postmeta} pm WHERE pm.post_id = p.ID AND pm.meta_key = 'mailpn_rec_source')"
+      );
+
+      // Registry order first, then any other recorded source.
+      $source_options = [];
+      foreach (array_keys(MAILPN_Data::mailpn_source_plugins()) as $source_key) {
+        if (in_array($source_key, (array) $recorded_sources, true)) {
+          $source_options[] = $source_key;
+        }
+      }
+      foreach ((array) $recorded_sources as $recorded_source) {
+        if (!in_array($recorded_source, $source_options, true)) {
+          $source_options[] = $recorded_source;
+        }
+      }
+      ?>
+      <select name="mailpn_source_filter" aria-label="<?php esc_attr_e('Filter by source plugin', 'mailpn'); ?>">
+        <option value=""><?php echo esc_html__('All source plugins', 'mailpn'); ?></option>
+        <?php foreach ($source_options as $source_key): ?>
+          <option value="<?php echo esc_attr($source_key); ?>" <?php echo selected((string) $selected_source, (string) $source_key, false); ?>>
+            <?php echo esc_html(MAILPN_Data::mailpn_source_label($source_key)); ?>
+          </option>
+        <?php endforeach; ?>
+        <?php if ($unattributed_count > 0): ?>
+          <option value="__unattributed" <?php echo selected((string) $selected_source, '__unattributed', false); ?>>
+            <?php echo esc_html__('Unattributed', 'mailpn'); ?>
+          </option>
+        <?php endif; ?>
       </select>
       <?php
     }
@@ -803,6 +862,24 @@ class MAILPN_Post_Type_Rec
         ];
       }
 
+      // Filter by source plugin if set and not empty (1.0.189).
+      // "__unattributed" selects the records with no recorded origin.
+      if (isset($_GET['mailpn_source_filter']) && is_string($_GET['mailpn_source_filter']) && $_GET['mailpn_source_filter'] !== '') { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only list-table filter; core list form/pagination carry no plugin nonce.
+        $mailpn_source_filter = sanitize_key(wp_unslash($_GET['mailpn_source_filter']));
+        if ($mailpn_source_filter === '__unattributed') {
+          $meta_query[] = [
+            'key' => 'mailpn_rec_source',
+            'compare' => 'NOT EXISTS'
+          ];
+        } elseif ($mailpn_source_filter !== '') {
+          $meta_query[] = [
+            'key' => 'mailpn_rec_source',
+            'value' => $mailpn_source_filter,
+            'compare' => '='
+          ];
+        }
+      }
+
       // Apply meta query if we have any filters
       if (!empty($meta_query)) {
         $meta_query['relation'] = 'AND';
@@ -811,6 +888,61 @@ class MAILPN_Post_Type_Rec
 
       // Debug output removed
     }
+  }
+
+  /**
+   * One-time attribution of records created before 1.0.189.
+   *
+   * Runs in batches of 500 records per admin load, walking the
+   * records by ID so every record is visited exactly once. The
+   * origin is derived only from the mail type the record already
+   * carries (suite notification types are "{plugin}_{event}"), so
+   * the attribution comes from recorded data, never from a guess:
+   * records whose type names no suite plugin keep no source meta
+   * and stay in the "Unattributed" group of the Sendings filter.
+   */
+  public function mailpn_rec_source_backfill()
+  {
+    // When the type resolver learns a new prefix, the backfill runs
+    // once more over the records that still carry no source meta;
+    // records already attributed are never visited again.
+    $backfill_version = 2;
+    if ((int) get_option('mailpn_rec_source_backfill_v', 1) < $backfill_version) {
+      // Stamp the new version in the same pass that resets the
+      // cursor, so later calls continue the walk instead of
+      // resetting it again.
+      update_option('mailpn_rec_source_backfill_v', $backfill_version);
+      delete_option('mailpn_rec_source_backfill_done');
+      delete_option('mailpn_rec_source_backfill_after');
+    }
+    if (get_option('mailpn_rec_source_backfill_done')) {
+      return;
+    }
+
+    global $wpdb;
+    $after_id = (int) get_option('mailpn_rec_source_backfill_after', 0);
+    $record_ids = $wpdb->get_col($wpdb->prepare(
+      "SELECT p.ID FROM {$wpdb->posts} p
+      WHERE p.post_type = 'mailpn_rec' AND p.ID > %d
+      AND NOT EXISTS (SELECT 1 FROM {$wpdb->postmeta} pm WHERE pm.post_id = p.ID AND pm.meta_key = 'mailpn_rec_source')
+      ORDER BY p.ID ASC LIMIT 500",
+      $after_id
+    ));
+
+    if (empty($record_ids)) {
+      update_option('mailpn_rec_source_backfill_done', 1);
+      delete_option('mailpn_rec_source_backfill_after');
+      return;
+    }
+
+    foreach ($record_ids as $record_id) {
+      $source = MAILPN_Data::mailpn_source_from_type(get_post_meta($record_id, 'mailpn_rec_type', true));
+      if ($source !== '') {
+        update_post_meta($record_id, 'mailpn_rec_source', $source);
+      }
+    }
+
+    update_option('mailpn_rec_source_backfill_after', (int) end($record_ids));
   }
 
   /**
@@ -961,10 +1093,10 @@ class MAILPN_Post_Type_Rec
       </div>
 
       <!-- Statistics Popup -->
-      <div id="mailpn-statistics-popup" class="mailpn-popup mailpn-popup-size-large">
+      <div id="mailpn-statistics-popup" class="mailpn-popup mailpn-popup-size-large" role="dialog" aria-modal="true" aria-labelledby="mailpn-statistics-popup-title">
         <div class="mailpn-popup-content">
           <div class="mailpn-p-30">
-            <h3><?php esc_html_e('Email Statistics', 'mailpn'); ?></h3>
+            <h3 id="mailpn-statistics-popup-title"><?php esc_html_e('Email Statistics', 'mailpn'); ?></h3>
 
             <div id="mailpn-statistics-content">
               <div class="mailpn-loading">

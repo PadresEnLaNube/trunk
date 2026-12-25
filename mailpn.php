@@ -12,8 +12,8 @@
  * @wordpress-plugin
  * Plugin Name:       MailPN – Newsletter & Email Marketing
  * Plugin URI:        https://padresenlanube.com/plugins/mailpn/
- * Description:       Newsletter and email marketing for WordPress: campaigns, automations, SMTP delivery, WooCommerce emails, subscriber imports, dynamic segments, multichannel notifications and AI integrations, all from your dashboard.
- * Version:           1.0.169
+ * Description:       Newsletter and email marketing for WordPress: campaigns, automations, SMTP delivery and WooCommerce emails, all from your dashboard.
+ * Version:           1.0.198
  * Requires at least: 5.3
  * Requires PHP:      7.2
  * Author:            Padres en la Nube
@@ -34,7 +34,7 @@ if (!defined('WPINC')) {
  * Start at version 1.0.0 and use SemVer - https://semver.org
  * Rename this for your plugin and update it as you release new versions.
  */
-define('MAILPN_VERSION', '1.0.169');
+define('MAILPN_VERSION', '1.0.198');
 define('MAILPN_DIR', plugin_dir_path(__FILE__));
 define('MAILPN_URL', plugin_dir_url(__FILE__));
 

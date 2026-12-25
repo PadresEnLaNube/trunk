@@ -300,7 +300,7 @@
           var list = response.lists[i];
           html += '<tr>';
           html += '<td>' + mailpn_esc_html(list.name) + '</td>';
-          html += '<td><select class="mailpn-import-list-role" data-list-id="' + mailpn_esc_attr(String(list.id)) + '">';
+          html += '<td><select aria-label="Role for imported list" class="mailpn-import-list-role" data-list-id="' + mailpn_esc_attr(String(list.id)) + '">';
           html += '<option value="subscriber">' + mailpn_esc_html(mailpnImport.i18n.subscriber) + '</option>';
           if (response.roles) {
             for (var roleKey in response.roles) {

@@ -6601,244 +6601,767 @@ msgstr "Bidalketa"
 
 #: includes/class-mailpn-data.php
 msgid "WooCommerce product buyers"
-msgstr ""
+msgstr "WooCommerce produktu baten erosleak"
 
 #: includes/class-mailpn-post-type-mail.php
 msgid "Content shortcodes"
-msgstr ""
+msgstr "Edukiaren kode laburrak"
 
 #: includes/class-mailpn-post-type-mail.php
 msgid "Product whose buyers will receive the email"
-msgstr ""
+msgstr "Erosleek mezu elektronikoa jasoko duten produktua"
 
 #: includes/class-mailpn-post-type-mail.php
-msgid "The email is sent once to everyone who has bought this product, registered customers and guest checkouts alike. Unsubscribed and suppressed addresses are always excluded."
+msgid ""
+"The email is sent once to everyone who has bought this product, registered "
+"customers and guest checkouts alike. Unsubscribed and suppressed addresses "
+"are always excluded."
 msgstr ""
+"Mezua behin bakarrik bidaltzen zaie produktu hau erosi duten guztiei, bezero"
+" erregistratuak izan edo gonbidatu gisa erosi izan. Baja emandako edo "
+"kendutako helbideak beti geratzen dira kanpoan."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Users who bought a product"
-msgstr ""
+msgstr "Produktu bat erosi duten erabiltzaileak"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Users who bought from a category"
-msgstr ""
+msgstr "Kategoria batean erosi duten erabiltzaileak"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Category whose buyers will receive the email"
-msgstr ""
+msgstr "Erosleek mezu elektronikoa jasoko duten kategoria"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
-msgid "Every registered user who has bought this product will receive the email. Guest checkouts without an account are not included. Unsubscribed and suppressed addresses are always excluded."
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid ""
+"Every registered user who has bought this product will receive the email. "
+"Guest checkouts without an account are not included. Unsubscribed and "
+"suppressed addresses are always excluded."
 msgstr ""
+"Produktu hau erosi duten erabiltzaile erregistratu guztiek jasoko dute "
+"mezua. Konturik gabeko gonbidatu gisa egindako erosketak ez dira sartzen. "
+"Baja emandako edo kendutako helbideak beti baztertzen dira."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
-msgid "Every registered user who has bought any product from this category will receive the email. Guest checkouts without an account are not included. Unsubscribed and suppressed addresses are always excluded."
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid ""
+"Every registered user who has bought any product from this category will "
+"receive the email. Guest checkouts without an account are not included. "
+"Unsubscribed and suppressed addresses are always excluded."
 msgstr ""
+"Kategoria honetako edozein produktu erosi duten erabiltzaile erregistratu "
+"guztiek jasoko dute mezua. Konturik gabeko gonbidatu gisa egindako erosketak"
+" ez dira sartzen. Baja emandako edo kendutako helbideak beti baztertzen "
+"dira."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
-msgid "Membership is recalculated when the campaign is sent. Pick a saved segment or create a new one below without leaving this screen."
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid ""
+"Membership is recalculated when the campaign is sent. Pick a saved segment "
+"or create a new one below without leaving this screen."
 msgstr ""
+"Kidetasuna kanpaina bidaltzean birkalkulatzen da. Aukeratu gordetako "
+"segmentu bat edo sortu berri bat hemen behean pantaila honetatik irten gabe."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
-msgid "When you are ready, send the email from here or with the publish button: you will first see a summary of who receives it, when and with what settings, and nothing is sent until you confirm."
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid ""
+"When you are ready, send the email from here or with the publish button: you"
+" will first see a summary of who receives it, when and with what settings, "
+"and nothing is sent until you confirm."
 msgstr ""
+"Prest duzunean, bidali mezua hemendik edo argitaratzeko botoiarekin: lehenik"
+" laburpen bat ikusiko duzu, nork jasotzen duen, noiz eta zein ezarpenekin, "
+"eta ez da ezer bidaliko zuk baieztatu arte."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Send the email"
-msgstr ""
+msgstr "Bidali mezu elektronikoa"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Review before sending"
-msgstr ""
+msgstr "Berrikusi bidali aurretik"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Preparing the summary…"
-msgstr ""
+msgstr "Laburpena prestatzen…"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Confirm and send"
-msgstr ""
+msgstr "Berretsi eta bidali"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
-msgid "The summary could not be prepared, so nothing has been sent. Please try again."
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid ""
+"The summary could not be prepared, so nothing has been sent. Please try "
+"again."
 msgstr ""
+"Ezin izan da laburpena prestatu, beraz ez da ezer bidali. Saiatu berriro."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Recipients"
-msgstr ""
+msgstr "Hartzaileak"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "No recipients match this campaign right now."
-msgstr ""
+msgstr "Ez dago kanpaina honekin bat datorren hartzailerik une honetan."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "… and %d more"
-msgstr ""
+msgstr "… eta beste %d"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Reply to"
-msgstr ""
+msgstr "Erantzun honi"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Total recipients"
-msgstr ""
+msgstr "Hartzaileak guztira"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "From"
-msgstr ""
+msgstr "Nork"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Distribution"
-msgstr ""
+msgstr "Banaketa"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "%d user selected"
 msgid_plural "%d users selected"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d erabiltzaile hautatuta"
+msgstr[1] "%d erabiltzaile hautatuta"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Scheduled for %s."
-msgstr ""
+msgstr "%s(e)rako programatuta."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Only inside the campaign time window: from %1$s to %2$s."
 msgstr ""
+"Kanpainaren denbora-leihoaren barruan bakarrik: %1$s-(e)tik %2$s-(e)ra."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
-msgid "This campaign was already sent: publishing it again will not send it a second time."
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid ""
+"This campaign was already sent: publishing it again will not send it a "
+"second time."
 msgstr ""
+"Kanpaina hau jada bidali zen: berriro argitaratzeak ez du bigarren aldiz "
+"bidaliko."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "This campaign is already in the sending queue."
-msgstr ""
+msgstr "Kanpaina hau jada bidalketa-ilaran dago."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Immediately, as soon as you confirm."
-msgstr ""
+msgstr "Berehala, zuk baieztatu bezain laster."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Repeatedly: %s."
-msgstr ""
+msgstr "Behin eta berriro: %s."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Each time new content is published."
-msgstr ""
+msgstr "Eduki berria argitaratzen den bakoitzean."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "From time to time: %s."
-msgstr ""
+msgstr "Noizean behin: %s."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "On the specific date pattern chosen in the campaign settings."
-msgstr ""
+msgstr "Kanpainaren ezarpenetan aukeratutako data-eredu zehatzaren arabera."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "When new content is published, as configured in the campaign settings."
 msgstr ""
+"Eduki berria argitaratzen denean, kanpainaren ezarpenetan "
+"konfiguratutakoaren arabera."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "When a new user registers, after a delay of %1$s %2$s."
 msgstr ""
+"Erabiltzaile berri bat erregistratzen denean, %1$s %2$s-ko atzerapenaren "
+"ondoren."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "When a new user registers."
-msgstr ""
+msgstr "Erabiltzaile berri bat erregistratzen denean."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "When a visitor subscribes to the newsletter."
-msgstr ""
+msgstr "Bisitari bat buletinera harpidetzen denean."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "After each purchase, with a delay of %1$s %2$s."
-msgstr ""
+msgstr "Erosketa bakoitzaren ondoren, %1$s %2$s-ko atzerapenarekin."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "After each purchase."
-msgstr ""
+msgstr "Erosketa bakoitzaren ondoren."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "After a cart is abandoned, with a delay of %1$s %2$s."
-msgstr ""
+msgstr "Saskia abandonatu ondoren, %1$s %2$s-ko atzerapenarekin."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "After a cart is abandoned."
-msgstr ""
+msgstr "Saskia abandonatu ondoren."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "When it is triggered from code, once per recipient."
-msgstr ""
+msgstr "Kodetik aktibatzen denean, hartzaile bakoitzeko behin."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "When it is triggered from code."
-msgstr ""
+msgstr "Kodetik aktibatzen denean."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "When a user requests it."
-msgstr ""
+msgstr "Erabiltzaile batek eskatzen duenean."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "According to the campaign type settings."
-msgstr ""
+msgstr "Kanpaina motaren ezarpenen arabera."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "MailPN email template"
-msgstr ""
+msgstr "MailPN mezu-txantiloia"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Segment created and selected."
-msgstr ""
+msgstr "Segmentua sortuta eta hautatuta."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
-msgid "The segment could not be created. Please review the conditions and try again."
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid ""
+"The segment could not be created. Please review the conditions and try "
+"again."
 msgstr ""
+"Ezin izan da segmentua sortu. Berrikusi baldintzak eta saiatu berriro."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "The segment could not be saved. Please try again."
-msgstr ""
+msgstr "Ezin izan da segmentua gorde. Saiatu berriro."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Create new segment"
-msgstr ""
+msgstr "Sortu segmentu berria"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Enabled"
-msgstr ""
+msgstr "Gaituta"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Disabled"
-msgstr ""
+msgstr "Desgaituta"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
 msgid "Managed in UsersPN settings"
-msgstr ""
+msgstr "UsersPN-ren ezarpenetan kudeatuta"
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
-msgid "While test mode is on, no provider is contacted, email included. Every would-be send is recorded in the send log of the Notification channels page with status \"test\"."
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid ""
+"While test mode is on, no provider is contacted, email included. Every "
+"would-be send is recorded in the send log of the Notification channels page "
+"with status \"test\"."
 msgstr ""
+"Proba modua aktibo dagoen bitartean, ez da hornitzailerik kontaktatzen, "
+"posta elektronikoa barne. Egingo litzatekeen bidalketa bakoitza "
+"Jakinarazpen-kanalak orriaren bidalketa-erregistroan geratzen da «test» "
+"egoerarekin."
 
-#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
-msgid "Channels the PN suite uses for transactional notifications. Per-user preferences and destinations stay in UsersPN; this section holds the channel switches, the test mode, the MailPN sending extras and, while UsersPN is not active, the fallback credentials."
+#: includes/class-mailpn-post-type-mail.php includes/class-mailpn-phase2.php
+#: includes/class-mailpn-multichannel.php includes/class-mailpn-settings.php
+msgid ""
+"Channels the PN suite uses for transactional notifications. Per-user "
+"preferences and destinations stay in UsersPN; this section holds the channel"
+" switches, the test mode, the MailPN sending extras and, while UsersPN is "
+"not active, the fallback credentials."
 msgstr ""
+"PN suiteak transakzio-jakinarazpenetarako erabiltzen dituen kanalak. "
+"Erabiltzaile bakoitzaren hobespenak eta helbideak UsersPN-en geratzen dira; "
+"atal honek kanalen etengailuak, proba modua, MailPN-ren bidalketa-"
+"gehigarriak eta, UsersPN aktibo ez dagoen bitartean, ordezko kredentzialak "
+"gordetzen ditu."
 
 #: includes/class-mailpn-features.php
 msgid "Global UTM and attribution settings"
-msgstr ""
+msgstr "UTM eta esleipenaren konfigurazio globala"
 
 #: includes/class-mailpn-features.php
-msgid "Alternative subject for the A/B test. A sample of the recipients (the test sample percentage below) is split evenly between subject A — the campaign subject in Campaign details, or the campaign title when you leave it empty — and this subject B. After the wait, the subject with the better rate for the winning metric (opens or clicks) is automatically sent to the remaining recipients."
+msgid ""
+"Alternative subject for the A/B test. A sample of the recipients (the test "
+"sample percentage below) is split evenly between subject A — the campaign "
+"subject in Campaign details, or the campaign title when you leave it empty —"
+" and this subject B. After the wait, the subject with the better rate for "
+"the winning metric (opens or clicks) is automatically sent to the remaining "
+"recipients."
 msgstr ""
+"A/B probarako gai alternatiboa. Hartzaileen lagin bat (beheko lagin-"
+"ehunekoa) erdiz erdi banatzen da A gaiaren —kanpainaren gaia Kanpainaren "
+"xehetasunetan, edo bere izenburua hutsik uzten baduzu— eta B gai honen "
+"artean. Itxaronaldiaren ondoren, irabazle den metrikan (irekierak edo "
+"klikak) tasarik onena duen gaia automatikoki bidaltzen zaie gainerako "
+"hartzaileei."
 
 #: includes/class-mailpn-post-type-mail.php
 msgid "Simulate send"
-msgstr ""
+msgstr "Simulatu bidalketa"
 
 #: includes/class-mailpn-post-type-mail.php
 msgid "This is a simulation: nothing will be sent."
-msgstr ""
+msgstr "Hau simulazio bat da: ez da ezer bidaliko."
 
 #: includes/class-mailpn-features.php
 msgid ""
 "Leave empty to use the campaign title slug. Global UTM and attribution "
 "settings live in the Campaign features section of MailPN Settings."
 msgstr ""
+"Utzi hutsik kanpainaren izenburuaren slug-a erabiltzeko. UTM eta "
+"esleipenaren konfigurazio globala MailPN Ezarpenen Kanpainaren funtzioak "
+"atalean dago."
+
+#: includes/class-mailpn-post-type-mail.php
+msgid "%d email is already waiting in the queue ahead of this campaign."
+msgid_plural ""
+"%d emails are already waiting in the queue ahead of this campaign."
+msgstr[0] "%d mezu elektroniko dago jada ilaran zain kanpaina honen aurretik."
+msgstr[1] ""
+"%d mezu elektroniko daude jada ilaran zain kanpaina honen aurretik."
+
+#: includes/class-mailpn-post-type-mail.php
+msgid ""
+"%d recipient falls outside the campaign time window and would not receive "
+"the email."
+msgid_plural ""
+"%d recipients fall outside the campaign time window and would not receive "
+"the email."
+msgstr[0] ""
+"%d hartzaile kanpainaren denbora-leihotik kanpo geratzen da eta ez luke "
+"mezua jasoko."
+msgstr[1] ""
+"%d hartzaile kanpainaren denbora-leihotik kanpo geratzen dira eta ez lukete "
+"mezua jasoko."
+
+#: includes/class-mailpn-seasonal.php:138
+msgid "%s decoration"
+msgstr "%s dekorazioa"
+
+#: includes/class-mailpn-post-type-mail.php
+msgid ""
+"A/B test: a sample of %1$d recipients is sent first; the remaining %2$d "
+"recipients are queued after a %3$d-hour wait once the sample has been sent."
+msgid_plural ""
+"A/B test: a sample of %1$d recipients is sent first; the remaining %2$d "
+"recipients are queued after a %3$d-hour wait once the sample has been sent."
+msgstr[0] ""
+"A/B proba: lehenik %1$d hartzaileren lagin bat bidaltzen da; gainerako %2$d "
+"hartzaileak ilaran jartzen dira %3$d orduko itxaronaldiaren ondoren, lagina "
+"bidali denean."
+msgstr[1] ""
+"A/B proba: lehenik %1$d hartzaileren lagin bat bidaltzen da; gainerako %2$d "
+"hartzaileak ilaran jartzen dira %3$d orduko itxaronaldiaren ondoren, lagina "
+"bidali denean."
+
+#: includes/class-mailpn-post-type-rec.php:817
+msgid "All source plugins"
+msgstr "Jatorrizko plugin guztiak"
+
+#: includes/class-mailpn-seasonal.php:143
+msgid "Always on"
+msgstr "Beti aktibatuta"
+
+#: includes/class-mailpn-seasonal.php:142
+msgid "Automatic (in season)"
+msgstr "Automatikoa (denboraldian)"
+
+#: includes/class-mailpn-seasonal.php:140
+msgid ""
+"Automatic shows it from %1$s to %2$s. Always on shows it all year. Off never"
+" shows it."
+msgstr ""
+"Automatikoak %1$s-tik %2$s-ra erakusten du. Beti aktibatuta aukerak urte "
+"osoan erakusten du. Desaktibatuta aukerak ez du inoiz erakusten."
+
+#: includes/class-mailpn-seasonal.php:80
+msgid "Christmas"
+msgstr "Gabonak"
+
+#: includes/class-mailpn-forms.php:181 includes/class-mailpn-forms.php:309
+msgid "Click to choose or drag and drop the file here"
+msgstr "Egin klik aukeratzeko edo arrastatu eta jaregin fitxategia hemen"
+
+#: includes/class-mailpn-forms.php:181
+msgid "Click to choose or drag and drop the files here"
+msgstr "Egin klik aukeratzeko edo arrastatu eta jaregin fitxategiak hemen"
+
+#: includes/class-mailpn-seasonal.php:120
+msgid "Decoration scope"
+msgstr "Dekorazioaren esparrua"
+
+#: includes/class-mailpn-multichannel.php
+msgid "Email notifications"
+msgstr "Posta elektroniko bidezko jakinarazpenak"
+
+#: includes/class-mailpn-post-type-rec.php:770
+msgid "Filter by recipient"
+msgstr "Iragazi hartzailearen arabera"
+
+#: includes/class-mailpn-post-type-rec.php:816
+msgid "Filter by source plugin"
+msgstr "Iragazi jatorrizko pluginaren arabera"
+
+#: includes/class-mailpn-post-type-rec.php:717
+msgid "Filter by template"
+msgstr "Iragazi txantiloiaren arabera"
+
+#: includes/class-mailpn-post-type-rec.php:689
+msgid "Filter by type"
+msgstr "Iragazi motaren arabera"
+
+#: includes/class-mailpn-seasonal.php:86
+msgid "Halloween"
+msgstr "Halloween"
+
+#: includes/class-mailpn-multichannel.php
+msgid "I agree to receive notifications by SMS"
+msgstr "SMS bidez jakinarazpenak jasotzea onartzen dut"
+
+#: includes/class-mailpn-multichannel.php
+msgid "I agree to receive notifications by Telegram"
+msgstr "Telegram bidez jakinarazpenak jasotzea onartzen dut"
+
+#: includes/class-mailpn-multichannel.php
+msgid "I agree to receive notifications by WhatsApp"
+msgstr "WhatsApp bidez jakinarazpenak jasotzea onartzen dut"
+
+#: includes/class-mailpn-multichannel.php
+msgid "I agree to receive transactional notifications by email"
+msgstr "Posta elektronikoz transakzio-jakinarazpenak jasotzea onartzen dut"
+
+#: includes/class-mailpn-settings.php:1570
+msgid "Import settings file"
+msgstr "Inportatu ezarpenen fitxategia"
+
+#: includes/class-mailpn-multichannel.php
+msgid "International format with country code, for example +34600000000."
+msgstr "Nazioarteko formatua herrialde-kodearekin, adibidez +34600000000."
+
+#: includes/class-mailpn-multichannel.php
+msgid "International format with country code. Carrier charges may apply."
+msgstr ""
+"Nazioarteko formatua herrialde-kodearekin. Operadorearen tarifak aplika "
+"daitezke."
+
+#: includes/class-mailpn-post-type-mail.php
+msgid "It joins the sending queue as soon as you confirm."
+msgstr "Bidalketa-ilara sartzen da berresten duzun bezain laster."
+
+#: includes/class-mailpn-post-type-mail.php
+msgid "It joins the sending queue at the scheduled time, %s."
+msgstr "Bidalketa-ilara sartzen da programatutako orduan, %s."
+
+#: includes/class-mailpn-multichannel.php
+msgid ""
+"Leave blank for Twilio. For a Twilio-compatible provider, enter its Messages"
+" endpoint; {account_sid} is replaced with the account SID above."
+msgstr ""
+"Utzi hutsik Twiliorako. Twiliorekin bateragarria den hornitzaile baterako, "
+"sartu bere Messages amaiera-puntua; {account_sid} goiko kontuaren SIDarekin "
+"ordezkatzen da."
+
+#: includes/class-mailpn-seasonal.php:113
+msgid ""
+"Master switch for this plugin's seasonal decorations. When it is on, the "
+"decoration of the current period is applied automatically on its dates. "
+"Below you can also force one decoration all year or turn a period off."
+msgstr ""
+"Plugin honen sasoiko dekorazioetarako etengailu nagusia. Aktibatuta "
+"dagoenean, uneko aldiaren dekorazioa automatikoki aplikatzen da bere "
+"datetan. Behean dekorazio bat urte osoan behartu edo aldi bat itzali ere "
+"egin dezakezu."
+
+#: includes/class-mailpn-multichannel.php
+msgid "Notification destinations"
+msgstr "Jakinarazpen-helmugak"
+
+#: includes/class-mailpn-seasonal.php:144
+msgid "Off"
+msgstr "Desaktibatuta"
+
+#: includes/class-mailpn-post-type-mail.php
+msgid "Outside the time window"
+msgstr "Denbora-leihotik kanpo"
+
+#: includes/class-mailpn-data.php:119
+msgid "PN Analytics"
+msgstr "PN Analytics"
+
+#: includes/class-mailpn-data.php:122
+msgid "PN Code Bridge"
+msgstr "PN Code Bridge"
+
+#: includes/class-mailpn-data.php:115
+msgid "PN Customers Manager"
+msgstr "Bezeroen kudeatzailea"
+
+#: includes/class-mailpn-data.php:116
+msgid "PN Learning Manager"
+msgstr "PN Ikaskuntza-kudeatzailea"
+
+#: includes/class-mailpn-data.php:120
+msgid "PN Plugins Manager"
+msgstr "PN Plugins Manager"
+
+#: includes/class-mailpn-data.php:121
+msgid "PN Suite Pro"
+msgstr "PN Suite Pro"
+
+#: includes/class-mailpn-data.php:117
+msgid "PN Tasks Manager"
+msgstr "PN Zereginen arduraduna"
+
+#: includes/class-mailpn-multichannel.php
+msgid ""
+"PN suite plugins fire the pn_notification_event action for transactional "
+"notifications. MailPN delivers each event through the channels every user "
+"opted into: email is on by default, Telegram, WhatsApp and SMS are off until"
+" the user enables them and records a destination. Preferences, consent and "
+"per-channel unsubscribes are checked when queueing and again before sending."
+msgstr ""
+"PN suiteko pluginek pn_notification_event ekintza abiarazten dute "
+"transakzio-jakinarazpenetarako. MailPNek gertaera bakoitza erabiltzaile "
+"bakoitzak aukeratutako kanalen bidez entregatzen du: posta elektronikoa "
+"lehenespenez aktibatuta dago, Telegram, WhatsApp eta SMS desaktibatuta daude"
+" erabiltzaileak gaitu eta helmuga bat erregistratu arte. Hobespenak, "
+"adostasuna eta kanal bakoitzeko harpidetza-ezeztapenak ilaran jartzean "
+"egiaztatzen dira eta berriro bidali aurretik."
+
+#: includes/class-mailpn-post-type-mail.php
+msgid "Projected sending: all emails in the first queue run, at %s."
+msgstr ""
+"Aurreikusitako bidalketa: lehen ilara-exekuzioko mezu guztiak, %s orduan."
+
+#: includes/class-mailpn-post-type-mail.php
+msgid "Projected sending: first email (%1$s), last email (%2$s)."
+msgstr "Aurreikusitako bidalketa: lehen mezua (%1$s), azken mezua (%2$s)."
+
+#: includes/class-mailpn-multichannel.php
+msgid ""
+"Provider tokens are stored encrypted in the shared pn_suite_integrations "
+"option, masked here, and never included in settings export or import."
+msgstr ""
+"Hornitzaileen tokenak zifratuta gordetzen dira pn_suite_integrations aukera "
+"partekatuan, hemen maskaratuta, eta ez dira inoiz ezarpenen esportazioan edo"
+" inportazioan sartzen."
+
+#: includes/class-mailpn-multichannel.php
+msgid ""
+"Queues a test notification for your own account on every enabled, configured"
+" channel, ignoring your per-event preferences but respecting unsubscribes "
+"and test mode. Set your destinations under Users > Profile > Notification "
+"destinations first."
+msgstr ""
+"Zure konturako proba-jakinarazpen bat ilaran jartzen du gaitutako eta "
+"konfiguratutako kanal guztietan, zure gertaera bakoitzeko hobespenak alde "
+"batera utziz baina harpidetza-ezeztapenak eta proba-modua errespetatuz. "
+"Ezarri zure helmugak lehenik Erabiltzaileak > Profila > Jakinarazpen-"
+"helmugak atalean."
+
+#: includes/class-mailpn-forms.php:132
+msgid "Remove %s"
+msgstr "Kendu %s"
+
+#: includes/class-mailpn-forms.php:306
+msgid "Replace file"
+msgstr "Ordeztu fitxategia"
+
+#: includes/class-mailpn-multichannel.php
+msgid "SMS number"
+msgstr "SMS zenbakia"
+
+#: includes/class-mailpn-seasonal.php:112
+msgid "Seasonal decorations"
+msgstr "Sasoiko dekorazioak"
+
+#: includes/class-mailpn-post-type-mail.php
+msgid ""
+"Sending limits applied: at most %1$d emails every 10 minutes and %2$d per "
+"day."
+msgstr ""
+"Bidalketa-mugak aplikatuta: gehienez %1$d mezu 10 minuturo eta %2$d egunean."
+
+#: includes/class-mailpn-tables-fallback.php:143
+msgid "Sort direction"
+msgstr "Ordenatzeko norabidea"
+
+#: includes/class-mailpn-post-type-rec.php:48
+#: includes/class-mailpn-post-type-rec.php:49
+msgid "Source plugin"
+msgstr "Jatorrizko plugina"
+
+#: includes/class-mailpn-multichannel.php
+msgid "Start a chat with the site bot first, then enter your numeric chat ID."
+msgstr ""
+"Hasi txat bat guneko botarekin lehenik, eta sartu gero zure zenbakizko txat "
+"IDa."
+
+#: includes/class-mailpn-seasonal.php:123
+msgid "Suite pages only"
+msgstr "Suiteko orriak soilik"
+
+#: includes/class-mailpn-seasonal.php:121
+msgid ""
+"Suite pages only applies the decorations where this suite shows its own "
+"interface. Whole platform applies them on every front-end and administration"
+" page of the site, theme buttons included. Turning it on in any one suite "
+"plugin turns it on for the whole platform."
+msgstr ""
+"Suiteko orriak soilik aukerak dekorazioak aplikatzen ditu suite honek bere "
+"interfazea erakusten duen lekuetan. Plataforma osoa aukerak guneko front-end"
+" eta administrazio-orri guztietan aplikatzen ditu, gaiaren botoiak barne. "
+"Suiteko edozein pluginetan aktibatzeak plataforma osorako aktibatzen du."
+
+#: includes/class-mailpn-multichannel.php
+msgid "Telegram chat ID"
+msgstr "Telegram txataren IDa"
+
+#: includes/class-mailpn-ajax.php:117
+msgid "The requested settings section could not be found."
+msgstr "Eskatutako ezarpen-atala ezin izan da aurkitu."
+
+#: includes/class-mailpn-post-type-mail.php
+msgid ""
+"The sending queue is currently paused; it is projected to resume on %s."
+msgstr ""
+"Bidalketa-ilarak pausatuta dago une honetan; %s orduan berrabiaraztea "
+"aurreikusten da."
+
+#: includes/class-mailpn-post-type-rec.php:825
+msgid "Unattributed"
+msgstr "Esleitu gabea"
+
+#: includes/class-mailpn-multichannel.php
+msgid ""
+"Unchecking unsubscribes you from transactional suite notifications by email."
+" Newsletter preferences are managed separately."
+msgstr ""
+"Marka kentzeak posta elektronikoz transakzio-jakinarazpenen harpidetza "
+"kentzen dizu. Buletinaren hobespenak bereiz kudeatzen dira."
+
+#: includes/class-mailpn-forms.php:163 includes/class-mailpn-forms.php:291
+msgid "Upload a file"
+msgstr "Kargatu fitxategi bat"
+
+#: includes/class-mailpn-forms.php:161 includes/class-mailpn-forms.php:294
+msgid "Upload a video"
+msgstr "Kargatu bideo bat"
+
+#: includes/class-mailpn-forms.php:162 includes/class-mailpn-forms.php:297
+msgid "Upload an audio file"
+msgstr "Kargatu audio-fitxategi bat"
+
+#: includes/class-mailpn-forms.php:160 includes/class-mailpn-forms.php:300
+msgid "Upload an image"
+msgstr "Kargatu irudi bat"
+
+#: includes/class-mailpn-forms.php:162
+msgid "Upload audio files"
+msgstr "Kargatu audio-fitxategiak"
+
+#: includes/class-mailpn-forms.php:163
+msgid "Upload files"
+msgstr "Kargatu fitxategiak"
+
+#: includes/class-mailpn-forms.php:160
+msgid "Upload images"
+msgstr "Kargatu irudiak"
+
+#: includes/class-mailpn-forms.php:161
+msgid "Upload videos"
+msgstr "Kargatu bideoak"
+
+#: includes/class-mailpn-data.php:114
+msgid "UsersPN"
+msgstr "ErabiltzaileakPN"
+
+#: includes/class-mailpn-multichannel.php:1435
+msgid ""
+"UsersPN is active, so channel credentials, channel switches and the per-"
+"plugin matrix are managed in UsersPN settings and are not duplicated here. "
+"This section only keeps the MailPN sending extras: test mode, Telegram "
+"default chat, WhatsApp template and SMS endpoint."
+msgstr ""
+"UsersPN aktibo dago, beraz, kanalen kredentzialak, kanalen etengailuak eta "
+"plugin bakoitzeko matrizea UsersPN ezarpenetan kudeatzen dira eta ez dira "
+"hemen bikoizten. Atal honek MailPNren bidalketa-gehigarriak baino ez ditu "
+"gordetzen: proba-modua, Telegramen txat lehenetsia, WhatsApp txantiloia eta "
+"SMS amaiera-puntua."
+
+#: includes/class-mailpn-multichannel.php
+msgid "WhatsApp number"
+msgstr "WhatsApp zenbakia"
+
+#: includes/class-mailpn-multichannel.php
+msgid ""
+"Where PN suite notifications can reach you besides email. A channel only "
+"sends when you also enable it for the event in your notification "
+"preferences; unchecking consent unsubscribes you from that channel "
+"immediately."
+msgstr ""
+"PN suitearen jakinarazpenak posta elektronikoz gain nora irits daitezkeen "
+"zuri. Kanal batek orduan baino ez du bidaltzen, jakinarazpen-hobespenetan "
+"gertaerarako ere gaitzen baduzu; adostasuna desmarkatzeak kanal horren "
+"harpidetza berehala bertan behera uzten dizu."
+
+#: includes/class-mailpn-seasonal.php:124
+msgid "Whole platform"
+msgstr "Plataforma osoa"

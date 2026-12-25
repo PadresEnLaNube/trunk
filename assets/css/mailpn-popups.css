@@ -75,8 +75,9 @@
   position: absolute;
   top: 10px;
   right: 10px;
-  background: none;
-  border: none;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
   font-size: 24px;
   cursor: pointer;
   color: #666;
@@ -88,6 +89,7 @@
 
 .mailpn-popup-close-wrapper:hover {
   color: #000;
+  background: rgba(0, 0, 0, 0.06) !important;
 }
 
 /* Gallery styles */
@@ -192,7 +194,7 @@
     display: inline-flex; align-items: center; justify-content: center; padding: 0; }
   .mailpn-popup-close-wrapper:focus-visible { outline: 2px solid #2271b1; outline-offset: 2px; }
 }
-@media (max-width: 782px) {
+@media (max-width: 768px) {
   .mailpn-popup { max-width: 100%; height: 100dvh; max-height: 100dvh; }
   .mailpn-popup-content { padding-top: 52px;
     padding-bottom: calc(20px + env(safe-area-inset-bottom, 0px)); overflow-wrap: break-word; }
@@ -220,6 +222,7 @@
 #mailpn-send-review-loading{display:flex;align-items:center;justify-content:center;gap:10px;padding:24px 0}
 #mailpn-send-review-content .mailpn-send-review-recipients{list-style:none;margin:0 0 14px;padding:10px 14px;border:1px solid #e2e4e7;border-radius:6px;background-color:#f6f7f7;max-height:180px;overflow-y:auto}
 #mailpn-send-review-content .mailpn-send-review-recipients li{margin:0;padding:3px 0;word-break:break-word}
+#mailpn-send-review-content .mailpn-send-review-eta{color:#646970;white-space:nowrap}
 #mailpn-send-review-content>div{display:flex;gap:10px;padding:7px 0;margin-bottom:0;border-bottom:1px solid #eee}
 #mailpn-send-review-content>div:last-child{border-bottom:none}
 #mailpn-send-review-content>div strong{flex:0 0 150px}

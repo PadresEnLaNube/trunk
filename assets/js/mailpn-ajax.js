@@ -96,6 +96,11 @@
         }
 
         mailpn_btn.removeClass('mailpn-link-disabled').siblings('.mailpn-waiting').addClass('mailpn-display-none')
+      }).fail(function() {
+        // Transport-level failure: recover the button and its loader
+        // exactly as on success, and tell the admin it did not save.
+        mailpn_btn.removeClass('mailpn-link-disabled').siblings('.mailpn-waiting').addClass('mailpn-display-none');
+        mailpn_get_main_message(mailpn_i18n.an_error_has_occurred);
       });
 
       delete window['mailpn_window_vars'];

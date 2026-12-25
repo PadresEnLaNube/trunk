@@ -850,7 +850,14 @@ class MAILPN_Phase2 {
      ────────────────────────────────── */
 
   public static function preferences_token($user_id) {
-    return wp_hash('prefs|' . intval($user_id));
+    // Expiring token (1.0.185): "<expiry>.<hash of prefs2|user|expiry>".
+    // The previous scheme (a bare wp_hash of the user ID, no expiry)
+    // is no longer accepted anywhere: preference links sent before
+    // this version stop working and recipients get a fresh link in
+    // the next email they receive.
+    $ttl = (int) apply_filters('mailpn_preferences_token_ttl', 180 * DAY_IN_SECONDS, intval($user_id));
+    $expires = time() + max(DAY_IN_SECONDS, $ttl);
+    return $expires . '.' . wp_hash('prefs2|' . intval($user_id) . '|' . $expires);
   }
 
   public static function preferences_url($user_id) {
@@ -872,9 +879,19 @@ class MAILPN_Phase2 {
   }
 
   private static function verify_preferences_token($user_id, $token) {
-    return $user_id > 0 && is_string($token) && $token !== ''
-      && hash_equals(self::preferences_token($user_id), $token)
-      && (bool) get_userdata($user_id);
+    if ($user_id <= 0 || !is_string($token) || $token === '' || !get_userdata($user_id)) {
+      return false;
+    }
+    $parts = explode('.', $token, 2);
+    if (count($parts) !== 2 || !ctype_digit($parts[0])) {
+      return false;
+    }
+    $expires = (int) $parts[0];
+    if ($expires < time()) {
+      return false;
+    }
+    $expected = wp_hash('prefs2|' . intval($user_id) . '|' . $expires);
+    return hash_equals($expected, $parts[1]);
   }
 
   public static function shortcode_preferences($atts) {
@@ -1119,15 +1136,15 @@ class MAILPN_Phase2 {
           <input type="hidden" name="mailpn_subscribe_lists[]" value="<?php echo esc_attr($list_id); ?>" />
         <?php endforeach; ?>
         <?php if ($atts['name'] === '1') : ?>
-          <p><input type="text" name="mailpn_subscribe_name" autocomplete="name"
+          <p><input type="text" name="mailpn_subscribe_name" autocomplete="name" aria-label="<?php esc_attr_e( 'Your name', 'mailpn' ); ?>"
             placeholder="<?php esc_attr_e('Your name', 'mailpn'); ?>" /></p>
         <?php endif; ?>
         <p>
-          <input type="email" name="mailpn_subscribe_email" required="required" autocomplete="email"
+          <input type="email" name="mailpn_subscribe_email" required="required" autocomplete="email" aria-label="<?php esc_attr_e( 'Email address', 'mailpn' ); ?>"
             placeholder="<?php echo esc_attr($atts['placeholder']); ?>" />
         </p>
         <p style="display:none;" aria-hidden="true">
-          <input type="text" name="mailpn_website" tabindex="-1" autocomplete="off" />
+          <input type="text" name="mailpn_website" tabindex="-1" autocomplete="off" aria-hidden="true" />
         </p>
         <p><button type="submit"><?php echo esc_html($atts['button']); ?></button></p>
       </form>

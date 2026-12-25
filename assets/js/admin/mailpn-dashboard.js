@@ -52,7 +52,7 @@ jQuery(document).ready(function ($) {
       var table = container.find('.mailpn-emails-table');
       if (table.length) {
         var searchInput = $(
-          '<input type="text" class="mailpn-search-input" placeholder="' +
+          '<input type="text" class="mailpn-search-input" aria-label="Search emails" placeholder="' +
             (typeof mailpn_dashboard !== 'undefined'
               ? mailpn_dashboard.search_placeholder || 'Search emails...'
               : 'Search emails...') +

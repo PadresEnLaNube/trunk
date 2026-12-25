@@ -25,6 +25,13 @@
  * Since 1.0.168 the popup element is moved to <body> when the
  * review opens: printed inside the "Send" meta box, the block
  * editor trapped it in a stacking context under the overlay.
+ *
+ * Since 1.0.170 the endpoint also projects the sending queue
+ * for one-time campaigns: every listed recipient carries the
+ * estimated time the queue would send to them (or the note
+ * that they fall outside the campaign time window), and the
+ * "when" text is built from that projection. Same data in the
+ * review and in simulation mode.
  */
 (function ($) {
   'use strict';
@@ -142,7 +149,16 @@
     }
     summary.recipients.forEach(function (recipient) {
       var text = recipient.name ? recipient.name + ' <' + recipient.email + '>' : recipient.email;
-      list.append($('<li></li>').text(text));
+      var item = $('<li></li>').text(text);
+      // Queue projection (1.0.170): the recipient's estimated
+      // sending time, or the outside-the-window note when the
+      // projection says they would not be sent to.
+      if (recipient.eta) {
+        item.append($('<span class="mailpn-send-review-eta"></span>').text(' · ' + recipient.eta));
+      } else if (recipient.eta_expired) {
+        item.append($('<span class="mailpn-send-review-eta"></span>').text(' · ' + label('eta_expired')));
+      }
+      list.append(item);
     });
     if (summary.more > 0) {
       list.append($('<li></li>').text(label('and_more').replace('%d', summary.more)));

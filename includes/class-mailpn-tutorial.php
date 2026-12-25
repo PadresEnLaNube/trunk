@@ -119,11 +119,6 @@ class MAILPN_Tutorial
           <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Schedule and queue email delivery', 'mailpn'); ?></li>
           <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Track email opens and clicks', 'mailpn'); ?></li>
           <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Full SMTP configuration and customization', 'mailpn'); ?></li>
-          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Import subscribers from Mailchimp, ActiveCampaign, MailPoet, Klaviyo or Brevo', 'mailpn'); ?></li>
-          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Target WooCommerce buyers by product or category', 'mailpn'); ?></li>
-          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Send multichannel notifications via Telegram, WhatsApp and SMS', 'mailpn'); ?></li>
-          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Dynamic segments that recalculate at send time', 'mailpn'); ?></li>
-          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Pre-send review: check recipients and settings before confirming', 'mailpn'); ?></li>
         </ul>
       </div>
       <div class="mailpn-tutorial-footer">
@@ -248,8 +243,6 @@ class MAILPN_Tutorial
           <li><i class="material-icons-outlined">mail</i> <a href="<?php echo esc_url(admin_url('post-new.php?post_type=mailpn_mail')); ?>"><?php esc_html_e('Create your first campaign (MailPN > Campaigns > Add new)', 'mailpn'); ?></a></li>
           <li><i class="material-icons-outlined">dashboard</i> <?php esc_html_e('Monitor email activity under MailPN > Statistics', 'mailpn'); ?></li>
           <li><i class="material-icons-outlined">analytics</i> <?php esc_html_e('Track opens and clicks under MailPN > Sendings', 'mailpn'); ?></li>
-          <li><i class="material-icons-outlined">import_export</i> <a href="<?php echo esc_url(admin_url('admin.php?page=mailpn_imports')); ?>"><?php esc_html_e('Import subscribers from another platform (MailPN > Imports)', 'mailpn'); ?></a></li>
-          <li><i class="material-icons-outlined">list</i> <a href="<?php echo esc_url(admin_url('admin.php?page=mailpn_distribution_lists')); ?>"><?php esc_html_e('Organize subscribers into lists (MailPN > Distribution Lists)', 'mailpn'); ?></a></li>
         </ul>
         <p class="mailpn-tutorial-tip">
           <i class="material-icons-outlined">help_outline</i>

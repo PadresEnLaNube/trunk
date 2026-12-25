@@ -13,6 +13,61 @@
 class MAILPN_Mailing {
   private $wrapped_email_data = null;
 
+  /**
+   * Internal mail context mark (MP-5/MP-6 design).
+   *
+   * The sending engine opens this mark around its own composition
+   * and sending work. Two surfaces key off it:
+   *
+   * - The personalisation shortcodes ([mailpn-text], [user-name])
+   *   only disclose a user's name/email while an email is being
+   *   composed (or to that same user, or to a user manager
+   *   previewing). Rendered in ordinary page content they disclose
+   *   nothing.
+   * - The [mailpn-sender] shortcode only fires from code (the
+   *   documented do_shortcode() use, any request context: AJAX,
+   *   cron, checkout hooks, REST) or inside this mark. Rendered
+   *   from stored content it additionally requires an author who
+   *   could send mail themselves (edit_others_posts), so an author
+   *   who can merely contribute content can no longer trigger
+   *   sends by publishing a post.
+   *
+   * The mark is deliberately NOT a request-context check (cron vs
+   * AJAX vs front-end): legitimate sends are triggered from all of
+   * those, and a context allowlist silently loses transactional
+   * mail. Trusted code in other plugins may open the mark around
+   * its own do_shortcode() sends via these public helpers.
+   */
+  private static $mailpn_mail_context_depth = 0;
+
+  public static function mailpn_begin_mail_context() {
+    self::$mailpn_mail_context_depth++;
+  }
+
+  public static function mailpn_end_mail_context() {
+    if (self::$mailpn_mail_context_depth > 0) {
+      self::$mailpn_mail_context_depth--;
+    }
+  }
+
+  public static function mailpn_in_mail_context() {
+    return self::$mailpn_mail_context_depth > 0;
+  }
+
+  /**
+   * Whether personal data of $user_id may be disclosed to the
+   * current viewer outside an email composition.
+   */
+  private static function mailpn_may_disclose_user($user_id) {
+    if (self::mailpn_in_mail_context()) {
+      return true;
+    }
+    if (is_numeric($user_id) && (int) $user_id > 0 && (int) $user_id === get_current_user_id()) {
+      return true;
+    }
+    return current_user_can('edit_users');
+  }
+
   public function mailpn_text($atts) {
     /* echo do_shortcode('[mailpn-text query="addressee_name"]'); */
     $atts = shortcode_atts([
@@ -22,6 +77,14 @@ class MAILPN_Mailing {
     
     $user_id = $atts['user_id'];
     $query = $atts['query'];
+
+    // MP-6: names and email addresses are personalisation data for
+    // email composition, not page content. Outside the internal
+    // mail context (and outside the self / user-manager cases) this
+    // shortcode discloses nothing.
+    if (!self::mailpn_may_disclose_user($user_id)) {
+      return '';
+    }
 
     $user_info = is_numeric($user_id) ? get_userdata(intval($user_id)) : false;
 
@@ -96,6 +159,26 @@ class MAILPN_Mailing {
   public function mailpn_sender($atts, $mailpn_content = null) {
     /* echo do_shortcode('[mailpn-sender mailpn_type="email_welcome" mailpn_user_to="1" mailpn_subject="Mail Subject"]<h2 class="mailpn_h2_styles">Title</h2><p class="mailpn_p_styles">Paragraph</p>[/mailpn-sender]'); */
 
+    // MP-5: sending is a code-level operation, not a content
+    // feature. The documented use is do_shortcode() from PHP (any
+    // request context), which is what every legitimate caller in
+    // the suite does. When the shortcode is instead being rendered
+    // from stored content (a post, excerpt, widget or comment
+    // being displayed), the content's author must be someone who
+    // could send mail themselves (edit_others_posts); a
+    // contributing author can no longer trigger sends by
+    // publishing content. Inside the internal mail context the
+    // send is always allowed (nested composition).
+    if (!self::mailpn_in_mail_context()
+        && (doing_filter('the_content') || doing_filter('the_excerpt') || doing_filter('widget_text_content') || doing_filter('comment_text'))) {
+      global $post;
+      $mailpn_author_id = (isset($post) && $post instanceof WP_Post) ? (int) $post->post_author : 0;
+      if (!$mailpn_author_id || !user_can($mailpn_author_id, 'edit_others_posts')) {
+        do_action('mailpn_sender_blocked', $atts);
+        return false;
+      }
+    }
+
     // Recursion guard: prevent nested [mailpn-sender] shortcodes embedded
     // inside email content from firing during do_shortcode() processing.
     // Without this, an inner shortcode without mailpn_id/mailpn_type would
@@ -114,6 +197,19 @@ class MAILPN_Mailing {
   }
 
   private function mailpn_sender_run($atts, $mailpn_content = null) {
+    // The whole send runs inside the internal mail context, so the
+    // personalisation shortcodes composed along the way disclose
+    // the recipient's data to the email being built — and only
+    // there (MP-6).
+    self::mailpn_begin_mail_context();
+    try {
+      return $this->mailpn_sender_run_context($atts, $mailpn_content);
+    } finally {
+      self::mailpn_end_mail_context();
+    }
+  }
+
+  private function mailpn_sender_run_context($atts, $mailpn_content = null) {
     // Repair attributes potentially broken by square brackets in values
     // WordPress shortcode parser uses ] to close tags, so values like
     // mailpn_subject="New guest - [Sea Suite Spain]" break parsing
@@ -128,6 +224,7 @@ class MAILPN_Mailing {
       'mailpn_type' => '',
       'mailpn_subject' => '',
       'mailpn_attachments_paths' => '',
+      'mailpn_source' => '',
     ], $atts);
     
     // Configure PHPMailer for SMTP if enabled
@@ -289,18 +386,35 @@ class MAILPN_Mailing {
       }
     }
 
-    // Allow external plugins to pass attachment file paths directly
+    // Allow external plugins to pass attachment file paths directly.
+    // Paths are restricted to files inside the WordPress uploads
+    // directory, so a shortcode attribute cannot attach arbitrary
+    // server-readable files (e.g. wp-config.php). Serialized values are
+    // no longer accepted here: pass an array or a comma-separated list.
     if (!empty($atts['mailpn_attachments_paths'])) {
       $external_paths = is_array($atts['mailpn_attachments_paths'])
         ? $atts['mailpn_attachments_paths']
-        : (is_serialized($atts['mailpn_attachments_paths'])
-          ? maybe_unserialize($atts['mailpn_attachments_paths'])
-          : explode(',', $atts['mailpn_attachments_paths']));
+        : explode(',', $atts['mailpn_attachments_paths']);
 
-      foreach ($external_paths as $path) {
-        $path = trim($path);
-        if (!empty($path) && file_exists($path)) {
-          $mailpn_attachments[] = $path;
+      $upload_dir = wp_get_upload_dir();
+      $allowed_base = !empty($upload_dir['basedir']) ? realpath($upload_dir['basedir']) : false;
+
+      if ($allowed_base) {
+        foreach ($external_paths as $path) {
+          if (!is_string($path)) {
+            continue;
+          }
+          $path = trim($path);
+          if (empty($path)) {
+            continue;
+          }
+          $real = realpath($path);
+          if ($real === false) {
+            continue;
+          }
+          if (strpos($real, $allowed_base . DIRECTORY_SEPARATOR) === 0 && file_exists($real)) {
+            $mailpn_attachments[] = $real;
+          }
         }
       }
     }
@@ -393,12 +507,19 @@ class MAILPN_Mailing {
       return false;
     }
     
+    // Origin plugin of this send (1.0.189), recorded on the sending
+    // record so the Sendings list can be filtered by it. Empty when
+    // no origin can be established; the record then stays
+    // unattributed (the insert helper skips empty meta values).
+    $mailpn_source = MAILPN_Data::mailpn_detect_source($atts, $mailpn_type, $headers);
+
     $post_functions = new MAILPN_Functions_Post();
 
     if ($mailpn_result) {
       $post_functions->mailpn_insert_post($mailpn_subject, wp_strip_all_tags($mailpn_message), '', esc_url($mailpn_subject), 'mailpn_rec', 'publish', 1, 0, [], [], [
         'mailpn_rec_content' => $mailpn_message,
         'mailpn_rec_type' => $mailpn_type,
+        'mailpn_rec_source' => $mailpn_source,
         'mailpn_rec_to' => $mailpn_user_to,
         'mailpn_rec_to_email' => $user_email,
         'mailpn_rec_attachments' => $mailpn_attachments,
@@ -485,6 +606,7 @@ class MAILPN_Mailing {
       $post_functions->mailpn_insert_post($mailpn_subject, wp_strip_all_tags($mailpn_message), '', esc_url($mailpn_subject), 'mailpn_rec', 'publish', 1, 0, [], [], [
         'mailpn_rec_content' => $mailpn_message,
         'mailpn_rec_type' => $mailpn_type,
+        'mailpn_rec_source' => $mailpn_source,
         'mailpn_rec_to' => $mailpn_user_to,
         'mailpn_rec_to_email' => $user_email,
         'mailpn_rec_attachments' => $mailpn_attachments,
@@ -906,7 +1028,7 @@ class MAILPN_Mailing {
 
               <tr style="text-align:left;">
                 <td class="mailpn-content" style="font-family:<?php echo esc_attr($font_family); ?>;font-size:<?php echo esc_attr($font_size_desktop); ?>px;color:<?php echo esc_attr($text_color); ?>;line-height:<?php echo esc_attr($line_height); ?>;padding:20px;">
-                  <?php echo do_shortcode($mailpn_content); ?>
+                  <?php self::mailpn_begin_mail_context(); echo do_shortcode($mailpn_content); self::mailpn_end_mail_context(); ?>
                 </td>
               </tr>
 
@@ -1167,6 +1289,11 @@ class MAILPN_Mailing {
 
     header('Content-Type: text/html; charset=UTF-8');
     header('Cache-Control: no-cache, no-store, must-revalidate');
+    // The stored email HTML is served from the site origin: keep it
+    // rendering (inline styles, remote images and fonts) but block
+    // scripts, forms, plugins and any navigation it may carry.
+    header('X-Content-Type-Options: nosniff');
+    header("Content-Security-Policy: default-src 'none'; img-src https: http: data:; media-src https: http:; style-src 'unsafe-inline' https: http:; font-src https: http: data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'");
     echo $html; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Full HTML email template
     exit;
   }
@@ -1176,6 +1303,13 @@ class MAILPN_Mailing {
       'user_id' => 0,
     ], $atts);
     $user_id = $atts['user_id'];
+
+    // MP-6: same disclosure rule as mailpn_text() — this fallback
+    // chain ends in the user's email address, so it is personal
+    // data outside an email composition.
+    if (!self::mailpn_may_disclose_user($user_id)) {
+      return '';
+    }
 
     if (!empty($user_id)) {
       $user_info = get_userdata($user_id);
@@ -3087,13 +3221,15 @@ Site: %4$s', 'mailpn' ),
     });
     $new_headers[] = 'Content-Type: text/html; charset=UTF-8';
 
-    // Store data for logging
+    // Store data for logging (headers are the original ones, kept so
+    // the record can be attributed to its origin plugin, 1.0.189)
     $this->wrapped_email_data = [
       'to' => $args['to'],
       'subject' => $clean_subject,
       'message_html' => $wrapped_message,
       'message_text' => $message,
       'view_token' => $mailpn_view_token,
+      'headers' => $header_str,
     ];
 
     $args['subject'] = $clean_subject;
@@ -3204,10 +3340,15 @@ Site: %4$s', 'mailpn' ),
     $user = get_user_by('email', $to);
     $user_id = $user ? $user->ID : 0;
 
+    // Origin plugin when the send carries the notification header
+    // (suite notification emails); empty otherwise (1.0.189).
+    $mailpn_source = MAILPN_Data::mailpn_source_from_headers(isset($data['headers']) ? $data['headers'] : '');
+
     $post_functions = new MAILPN_Functions_Post();
     $post_functions->mailpn_insert_post($data['subject'], wp_strip_all_tags($data['message_html']), '', sanitize_title($data['subject']), 'mailpn_rec', 'publish', 1, 0, [], [], [
       'mailpn_rec_content' => $data['message_html'],
       'mailpn_rec_type' => 'wp_core_email',
+      'mailpn_rec_source' => $mailpn_source,
       'mailpn_rec_to' => $user_id,
       'mailpn_rec_to_email' => $to,
       'mailpn_rec_attachments' => [],

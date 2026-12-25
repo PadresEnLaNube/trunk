@@ -177,7 +177,7 @@
   height: 36px;
   border-radius: 50%;
   background: #ddd;
-  color: #666;
+  color: #5e5e5e;
   font-weight: 600;
   font-size: 14px;
   transition: background 0.3s, color 0.3s;
@@ -190,7 +190,7 @@
 }
 
 .mailpn-import-step-indicator.completed {
-  background: #4caf50;
+  background: #367d3a;
   color: #fff;
 }
 
@@ -318,7 +318,7 @@
   display: inline-block;
   padding: 4px 10px;
   background: #e3ecfc;
-  color: #356AE6;
+  color: #225ce4;
   border-radius: 12px;
   font-size: 12px;
   font-weight: 500;
@@ -471,12 +471,12 @@
 }
 
 .mailpn-import-btn-success {
-  background: #4caf50;
+  background: #367d3a;
   color: #fff;
 }
 
 .mailpn-import-btn-warning {
-  background: #ff9800;
+  background: #a96400;
   color: #fff;
 }
 

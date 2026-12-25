@@ -111,6 +111,14 @@ class MAILPN_Notifications_Manager {
                     $mail_result = get_post_meta($post_id, 'mailpn_rec_mail_result', true);
                     $opened = get_post_meta($post_id, 'mailpn_rec_opened', true);
                     
+                    // If the recipient already opened this email, MailPN
+                    // open tracking recorded it on this same record
+                    // (mailpn_rec_opened): the notification counts as
+                    // read. Persist it so the state survives and every
+                    // view (list, counter) agrees.
+                    if (!$is_read && !empty($opened) && $this->mark_notification_read($post_id, $current_user_id)) {
+                        $is_read = '1';
+                    }
                     $notification_class = 'mailpn-notification';
                     if ($is_read) {
                         $notification_class .= ' mailpn-notification-read';
@@ -181,30 +189,16 @@ class MAILPN_Notifications_Manager {
                             </div>
                             
                             <div class="mailpn-notification-expanded-content" id="expanded-content-<?php echo esc_attr($post_id); ?>">
-                                <div class="mailpn-notification-content-preview">
-                                    <?php 
-                                    $mail_content = get_post_meta($post_id, 'mailpn_rec_content_html', true);
-                                    if (empty($mail_content)) {
-                                        $mail_content = get_post_meta($post_id, 'mailpn_rec_content', true);
-                                    }
-                                    if (empty($mail_content)) {
-                                        $mail_content = get_the_content();
-                                    }
-                                    
-                                    // Display content interpreted (HTML)
-                                    if (!empty($mail_content)) {
-                                        // If it's HTML content, process it and display
-                                        if (strpos($mail_content, '<') !== false) {
-                                            // Remove <style> blocks and external stylesheet links to avoid CSS leaking as text
-                                            $content_html = preg_replace('/<style[^>]*>[\s\S]*?<\\/style>/i', '', $mail_content);
-                                            $content_html = preg_replace('/<link[^>]*rel=["\']?stylesheet["\']?[^>]*>/i', '', $content_html);
-                                            echo wp_kses_post($content_html);
-                                        } else {
-                                            // If it's plain text, convert line breaks to HTML
-                                            echo wp_kses_post(nl2br(esc_html($mail_content)));
-                                        }
+                                <div class="mailpn-notification-content-preview mailpn-notification-content-text">
+                                    <?php
+                                    // Only the message that was sent, as plain
+                                    // text: no template header, footer, images
+                                    // or buttons (see mailpn_notification_body_text()).
+                                    $mail_body_text = $this->mailpn_notification_body_text($post_id);
+                                    if ($mail_body_text !== '') {
+                                        echo esc_html($mail_body_text);
                                     } else {
-                                        echo '<p><em>' . esc_html__('No content available', 'mailpn') . '</em></p>';
+                                        echo '<em>' . esc_html__('No content available', 'mailpn') . '</em>';
                                     }
                                     ?>
                                 </div>
@@ -219,6 +213,180 @@ class MAILPN_Notifications_Manager {
         
         wp_reset_postdata();
         return ob_get_clean();
+    }
+
+    /**
+     * Plain-text body of a sent email, for the notifications list.
+     *
+     * What is stored on a mailpn_rec record (mailpn_rec_content_html,
+     * mailpn_rec_content) is the complete email as sent: the MailPN
+     * template with its header image, subject heading, social row,
+     * legal footer and buttons wrapped around the actual message.
+     * Showing that inside the profile popup duplicates the whole email
+     * chrome and takes a lot of room, so the list shows only the
+     * message itself, as plain text.
+     *
+     * The message lives in the template's content cell
+     * (<td class="mailpn-content"> in MAILPN_Mailing::mailpn_template());
+     * that cell is extracted and converted to text with paragraph
+     * breaks preserved. Records that do not carry the MailPN template
+     * fall back to converting the whole stored HTML to plain text.
+     *
+     * @param int $post_id mailpn_rec record ID.
+     * @return string Plain-text message ('' when nothing is stored).
+     * @since    1.0.189
+     */
+    public function mailpn_notification_body_text($post_id) {
+        $mail_content = get_post_meta($post_id, 'mailpn_rec_content_html', true);
+        if (empty($mail_content)) {
+            $mail_content = get_post_meta($post_id, 'mailpn_rec_content', true);
+        }
+        if (empty($mail_content)) {
+            $record = get_post($post_id);
+            $mail_content = $record ? $record->post_content : '';
+        }
+        if (!is_string($mail_content) || trim($mail_content) === '') {
+            return '';
+        }
+        if (strpos($mail_content, '<') === false) {
+            return trim($mail_content);
+        }
+        $content_html = $this->mailpn_extract_template_content($mail_content);
+        if ($content_html === null) {
+            $content_html = $mail_content;
+        }
+        return $this->mailpn_html_to_plain_text($content_html);
+    }
+
+    /**
+     * Extract the inner HTML of the MailPN template's content cell
+     * (<td class="mailpn-content">) from a complete stored email.
+     * Nested tables inside the message are balanced by counting
+     * <td>/</td> pairs, so a message that contains its own table is
+     * not cut short. Returns null when the marker cell is not found.
+     *
+     * @param string $html Complete stored email HTML.
+     * @return string|null Content-cell HTML, or null when not found.
+     * @since    1.0.189
+     */
+    private function mailpn_extract_template_content($html) {
+        if (!preg_match('/<td\b[^>]*\bclass\s*=\s*(["\'])[^"\']*\bmailpn-content\b[^"\']*\1[^>]*>/i', $html, $matches, PREG_OFFSET_CAPTURE)) {
+            return null;
+        }
+        $start = $matches[0][1] + strlen($matches[0][0]);
+        $depth = 1;
+        $pos = $start;
+        $length = strlen($html);
+        while ($pos < $length && preg_match('/<\/?td\b[^>]*>/i', $html, $tag_match, PREG_OFFSET_CAPTURE, $pos)) {
+            $tag = $tag_match[0][0];
+            $tag_pos = $tag_match[0][1];
+            if (preg_match('/^<\/td/i', $tag)) {
+                $depth--;
+                if ($depth === 0) {
+                    return substr($html, $start, $tag_pos - $start);
+                }
+            } elseif (substr($tag, -2) !== '/>') {
+                $depth++;
+            }
+            $pos = $tag_pos + strlen($tag);
+        }
+        return null;
+    }
+
+    /**
+     * Convert HTML to plain text keeping paragraph breaks: block
+     * elements become blank lines, <br> and list/table row ends become
+     * single line breaks, table cells are space separated, images
+     * contribute their alt text, and everything else is stripped.
+     *
+     * @param string $html HTML fragment or document.
+     * @return string Plain text.
+     * @since    1.0.189
+     */
+    private function mailpn_html_to_plain_text($html) {
+        $text = (string) $html;
+        // Parts that are never message content.
+        $text = preg_replace('/<(head|style|script)\b[^>]*>.*?<\/\1>/is', '', $text);
+        // Images keep their alt text, if any; the tag itself goes.
+        $text = preg_replace('/<img\b[^>]*\balt\s*=\s*"([^"]*)"[^>]*>/i', ' $1 ', $text);
+        $text = preg_replace("/<img\b[^>]*\balt\s*=\s*'([^']*)'[^>]*>/i", ' $1 ', $text);
+        $text = preg_replace('/<img\b[^>]*>/i', '', $text);
+        // Breaks from the block structure.
+        $text = preg_replace('/<br\s*\/?>/i', "\n", $text);
+        $text = preg_replace('/<li\b[^>]*>/i', "\n- ", $text);
+        $text = preg_replace('/<\/(p|div|h[1-6]|blockquote|ul|ol|table|section|article)>/i', "\n\n", $text);
+        $text = preg_replace('/<\/(li|tr)>/i', "\n", $text);
+        $text = preg_replace('/<\/(td|th)>/i', ' ', $text);
+        $text = wp_strip_all_tags($text);
+        $text = html_entity_decode($text, ENT_QUOTES, 'UTF-8');
+        $text = str_replace(["\r\n", "\r"], "\n", $text);
+        $text = preg_replace('/[ \t]+/', ' ', $text);
+        $text = preg_replace('/^[ \t]+|[ \t]+$/m', '', $text);
+        $text = preg_replace('/\n{3,}/', "\n\n", $text);
+        return trim($text);
+    }
+
+    /**
+     * Mark as read every notification of $user_id whose email MailPN
+     * open tracking has already recorded as opened.
+     *
+     * The notification list and the send log are the same mailpn_rec
+     * records, and opens are recorded on the record itself
+     * (mailpn_rec_opened, set by the tracking pixel and by the
+     * "view in browser" endpoint), so the notification-to-send link is
+     * the record's own ID: no address or subject matching is involved
+     * and the reconciliation cannot pair a notification with the wrong
+     * email. Records whose open was logged against a different record
+     * (for example a duplicate send of the same campaign, where the
+     * pixel updates the latest one) are not guessed: they keep their
+     * manual read state.
+     *
+     * @param int $user_id User ID.
+     * @return int Number of notifications marked as read.
+     * @since    1.0.189
+     */
+    public function mailpn_reconcile_read_with_opens($user_id) {
+        $user_id = (int) $user_id;
+        if ($user_id <= 0) {
+            return 0;
+        }
+        $query = new WP_Query(array(
+            'post_type' => 'mailpn_rec',
+            'posts_per_page' => -1,
+            'fields' => 'ids',
+            'meta_query' => array(
+                'relation' => 'AND',
+                array(
+                    'key' => 'mailpn_rec_to',
+                    'value' => $user_id,
+                    'compare' => '='
+                ),
+                array(
+                    'key' => 'mailpn_rec_opened',
+                    'compare' => 'EXISTS'
+                ),
+                array(
+                    'relation' => 'OR',
+                    array(
+                        'key' => 'mailpn_rec_read',
+                        'compare' => 'NOT EXISTS'
+                    ),
+                    array(
+                        'key' => 'mailpn_rec_read',
+                        'value' => '1',
+                        'compare' => '!='
+                    )
+                )
+            )
+        ));
+        $reconciled = 0;
+        foreach ($query->posts as $post_id) {
+            if (!empty(get_post_meta($post_id, 'mailpn_rec_opened', true))
+                && $this->mark_notification_read($post_id, $user_id)) {
+                $reconciled++;
+            }
+        }
+        return $reconciled;
     }
 
     /**
@@ -340,7 +508,7 @@ class MAILPN_Notifications_Manager {
 
         // Verify the notification belongs to the user
         $notification_user_id = get_post_meta($notification_id, 'mailpn_rec_to', true);
-        if ($notification_user_id !== (int) $user_id) {
+        if ((int) $notification_user_id !== (int) $user_id) {
             return false;
         }
 
@@ -366,7 +534,7 @@ class MAILPN_Notifications_Manager {
 
         // Verify the notification belongs to the user
         $notification_user_id = get_post_meta($notification_id, 'mailpn_rec_to', true);
-        if ($notification_user_id !== (int) $user_id) {
+        if ((int) $notification_user_id !== (int) $user_id) {
             return false;
         }
 
@@ -574,6 +742,12 @@ class MAILPN_Notifications_Manager {
         // Get current user ID
         $current_user_id = get_current_user_id();
         
+        // Notifications whose email the recipient already opened (per
+        // MailPN open tracking, recorded on the send record itself)
+        // count as read: reconcile before counting and listing so the
+        // summary and the list agree.
+        $this->mailpn_reconcile_read_with_opens($current_user_id);
+
         // Get unread count
         $unread_count = $this->get_unread_notifications_count($current_user_id);
         

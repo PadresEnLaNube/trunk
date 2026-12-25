@@ -227,7 +227,9 @@ class MAILPN_Suppression {
       return '';
     }
     global $wpdb;
+    // phpcs:ignore WordPress.DB.PreparedSQL.NotPrepared -- The email value uses a %s placeholder; only the internal table name (self::table_name()) is concatenated, and the %i identifier placeholder needs WP 6.2+ while MailPN supports WP 5.3+.
     $row = $wpdb->get_row($wpdb->prepare(
+      // phpcs:ignore WordPress.DB.PreparedSQL.NotPrepared -- See the note above: value uses %s, only the internal table name is concatenated.
       "SELECT reason, soft_bounce_count FROM " . self::table_name() . " WHERE email_hash = %s",
       self::email_hash($email)
     ));

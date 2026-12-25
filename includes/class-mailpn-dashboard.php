@@ -882,44 +882,44 @@ class MAILPN_Dashboard {
 			</div>
 
 			<!-- Stats Popups -->
-			<div id="mailpn-stats-popup-sent" class="mailpn-popup mailpn-popup-size-large">
+			<div id="mailpn-stats-popup-sent" class="mailpn-popup mailpn-popup-size-large" role="dialog" aria-modal="true" aria-labelledby="mailpn-stats-popup-sent-title">
 				<div class="mailpn-popup-content mailpn-pt-0">
-					<div class="mailpn-popup-header"><h3><?php echo esc_html($popup_titles['sent']); ?></h3></div>
+					<div class="mailpn-popup-header"><h3 id="mailpn-stats-popup-sent-title"><?php echo esc_html($popup_titles['sent']); ?></h3></div>
 					<div class="mailpn-popup-body"><?php echo wp_kses_post($sent['html']); ?></div>
 				</div>
 			</div>
 
-			<div id="mailpn-stats-popup-opened" class="mailpn-popup mailpn-popup-size-large">
+			<div id="mailpn-stats-popup-opened" class="mailpn-popup mailpn-popup-size-large" role="dialog" aria-modal="true" aria-labelledby="mailpn-stats-popup-opened-title">
 				<div class="mailpn-popup-content mailpn-pt-0">
-					<div class="mailpn-popup-header"><h3><?php echo esc_html($popup_titles['opened']); ?></h3></div>
+					<div class="mailpn-popup-header"><h3 id="mailpn-stats-popup-opened-title"><?php echo esc_html($popup_titles['opened']); ?></h3></div>
 					<div class="mailpn-popup-body"><?php echo wp_kses_post($opened['html']); ?></div>
 				</div>
 			</div>
 
-			<div id="mailpn-stats-popup-clicked" class="mailpn-popup mailpn-popup-size-large">
+			<div id="mailpn-stats-popup-clicked" class="mailpn-popup mailpn-popup-size-large" role="dialog" aria-modal="true" aria-labelledby="mailpn-stats-popup-clicked-title">
 				<div class="mailpn-popup-content mailpn-pt-0">
-					<div class="mailpn-popup-header"><h3><?php echo esc_html($popup_titles['clicked']); ?></h3></div>
+					<div class="mailpn-popup-header"><h3 id="mailpn-stats-popup-clicked-title"><?php echo esc_html($popup_titles['clicked']); ?></h3></div>
 					<div class="mailpn-popup-body"><?php echo wp_kses_post($clicked['html']); ?></div>
 				</div>
 			</div>
 
-			<div id="mailpn-stats-popup-bounced" class="mailpn-popup mailpn-popup-size-large">
+			<div id="mailpn-stats-popup-bounced" class="mailpn-popup mailpn-popup-size-large" role="dialog" aria-modal="true" aria-labelledby="mailpn-stats-popup-bounced-title">
 				<div class="mailpn-popup-content mailpn-pt-0">
-					<div class="mailpn-popup-header"><h3><?php echo esc_html($popup_titles['bounced']); ?></h3></div>
+					<div class="mailpn-popup-header"><h3 id="mailpn-stats-popup-bounced-title"><?php echo esc_html($popup_titles['bounced']); ?></h3></div>
 					<div class="mailpn-popup-body"><?php echo wp_kses_post($bounced['html']); ?></div>
 				</div>
 			</div>
 
-			<div id="mailpn-stats-popup-unsubscribed" class="mailpn-popup mailpn-popup-size-large">
+			<div id="mailpn-stats-popup-unsubscribed" class="mailpn-popup mailpn-popup-size-large" role="dialog" aria-modal="true" aria-labelledby="mailpn-stats-popup-unsubscribed-title">
 				<div class="mailpn-popup-content mailpn-pt-0">
-					<div class="mailpn-popup-header"><h3><?php echo esc_html($popup_titles['unsubscribed']); ?></h3></div>
+					<div class="mailpn-popup-header"><h3 id="mailpn-stats-popup-unsubscribed-title"><?php echo esc_html($popup_titles['unsubscribed']); ?></h3></div>
 					<div class="mailpn-popup-body"><?php echo wp_kses_post($unsubscribed['html']); ?></div>
 				</div>
 			</div>
 
-			<div id="mailpn-stats-popup-pending" class="mailpn-popup mailpn-popup-size-large">
+			<div id="mailpn-stats-popup-pending" class="mailpn-popup mailpn-popup-size-large" role="dialog" aria-modal="true" aria-labelledby="mailpn-stats-popup-pending-title">
 				<div class="mailpn-popup-content mailpn-pt-0">
-					<div class="mailpn-popup-header"><h3><?php esc_html_e('Pending Scheduled Emails', 'mailpn'); ?></h3></div>
+					<div class="mailpn-popup-header"><h3 id="mailpn-stats-popup-pending-title"><?php esc_html_e('Pending Scheduled Emails', 'mailpn'); ?></h3></div>
 					<div class="mailpn-popup-body"><?php echo wp_kses_post($this->render_pending_scheduled_emails_list()); ?></div>
 				</div>
 			</div>

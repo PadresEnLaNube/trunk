@@ -94,6 +94,98 @@ class MAILPN_Forms {
 	 * @since    1.0.0
 	 */
 
+  private static function mailpn_upload_icon_for($mailpn_attachment_id) {
+    $mailpn_mime = (string) get_post_mime_type($mailpn_attachment_id);
+    if (strpos($mailpn_mime, 'video/') === 0) {
+      return 'movie';
+    }
+    if (strpos($mailpn_mime, 'audio/') === 0) {
+      return 'audiotrack';
+    }
+    if (strpos($mailpn_mime, 'image/') === 0) {
+      return 'image';
+    }
+    if ($mailpn_mime === 'application/pdf') {
+      return 'picture_as_pdf';
+    }
+    return 'insert_drive_file';
+  }
+
+  private static function mailpn_upload_item_html($mailpn_attachment_id, $mailpn_type) {
+    $mailpn_attachment_id = (int) $mailpn_attachment_id;
+    if (!$mailpn_attachment_id) {
+      return '';
+    }
+    $mailpn_name = get_the_title($mailpn_attachment_id);
+    $mailpn_file = get_attached_file($mailpn_attachment_id);
+    if ($mailpn_name === '' && $mailpn_file) {
+      $mailpn_name = basename($mailpn_file);
+    }
+    if ($mailpn_name === '') {
+      $mailpn_name = basename((string) wp_get_attachment_url($mailpn_attachment_id));
+    }
+    $mailpn_size = '';
+    if ($mailpn_file && file_exists($mailpn_file)) {
+      $mailpn_size = size_format(filesize($mailpn_file));
+    }
+    /* translators: %s: File name. */
+    $mailpn_remove_label = sprintf(__('Remove %s', 'mailpn'), $mailpn_name);
+    ob_start();
+    ?>
+      <div class="mailpn-upload-item" data-mailpn-upload-id="<?php echo esc_attr($mailpn_attachment_id); ?>">
+        <span class="mailpn-upload-item-icon">
+          <?php if ($mailpn_type === 'image'): ?>
+            <?php echo wp_get_attachment_image($mailpn_attachment_id, 'thumbnail', false, ['class' => 'mailpn-upload-item-thumb', 'alt' => '']); ?>
+          <?php else: ?>
+            <i class="material-icons-outlined" aria-hidden="true"><?php echo esc_html(self::mailpn_upload_icon_for($mailpn_attachment_id)); ?></i>
+          <?php endif ?>
+        </span>
+        <span class="mailpn-upload-item-meta">
+          <span class="mailpn-upload-item-name"><?php echo esc_html($mailpn_name); ?></span>
+          <?php if ($mailpn_size !== ''): ?>
+            <span class="mailpn-upload-item-size"><?php echo esc_html($mailpn_size); ?></span>
+          <?php endif ?>
+        </span>
+        <button type="button" class="mailpn-upload-remove mailpn-tooltip" data-mailpn-upload-remove title="<?php echo esc_attr($mailpn_remove_label); ?>" aria-label="<?php echo esc_attr($mailpn_remove_label); ?>"><i class="material-icons-outlined" aria-hidden="true">close</i></button>
+      </div>
+    <?php
+    return ob_get_clean();
+  }
+
+  private static function mailpn_upload_field($mailpn_input, $mailpn_value, $mailpn_type, $mailpn_parent_block, $disabled = 0) {
+    $mailpn_blocks = ['image' => 'images', 'video' => 'videos', 'audio' => 'audios', 'file' => 'files'];
+    $mailpn_block = $mailpn_blocks[$mailpn_type];
+    $mailpn_multiple = !empty($mailpn_input['multiple']);
+    $mailpn_labels = [
+      'image' => [__('Upload an image', 'mailpn'), __('Upload images', 'mailpn'), __('Edit image', 'mailpn'), __('Edit images', 'mailpn'), 'image'],
+      'video' => [__('Upload a video', 'mailpn'), __('Upload videos', 'mailpn'), __('Edit video', 'mailpn'), __('Edit videos', 'mailpn'), 'movie'],
+      'audio' => [__('Upload an audio file', 'mailpn'), __('Upload audio files', 'mailpn'), __('Edit audio', 'mailpn'), __('Edit audios', 'mailpn'), 'audiotrack'],
+      'file' => [__('Upload a file', 'mailpn'), __('Upload files', 'mailpn'), __('Edit file', 'mailpn'), __('Edit files', 'mailpn'), 'upload_file'],
+    ];
+    list($mailpn_add_label, $mailpn_add_label_multiple, $mailpn_edit_label, $mailpn_edit_label_multiple, $mailpn_zone_icon) = $mailpn_labels[$mailpn_type];
+    $mailpn_add_text = $mailpn_multiple ? $mailpn_add_label_multiple : $mailpn_add_label;
+    $mailpn_edit_text = $mailpn_multiple ? $mailpn_edit_label_multiple : $mailpn_edit_label;
+    $mailpn_has_value = !empty($mailpn_value);
+    ?>
+      <div class="mailpn-field mailpn-<?php echo esc_attr($mailpn_block); ?>-block mailpn-upload<?php echo $disabled ? ' mailpn-upload-disabled' : ''; ?>" data-mailpn-upload-type="<?php echo esc_attr($mailpn_type); ?>" data-mailpn-upload-multiple="<?php echo $mailpn_multiple ? 'true' : 'false'; ?>" <?php echo wp_kses_post($mailpn_parent_block); ?><?php echo $mailpn_type === 'image' ? ' data-mailpn-multiple="' . ($mailpn_multiple ? 'true' : 'false') . '"' : ''; ?>>
+        <div class="mailpn-upload-list mailpn-<?php echo esc_attr($mailpn_block); ?>">
+          <?php if ($mailpn_has_value): ?>
+            <?php foreach (explode(',', $mailpn_value) as $mailpn_attachment_id): ?>
+              <?php echo self::mailpn_upload_item_html($mailpn_attachment_id, $mailpn_type); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Item markup is built internally by the upload item renderer from escaped values. ?>
+            <?php endforeach ?>
+          <?php endif ?>
+        </div>
+        <div class="mailpn-upload-zone mailpn-<?php echo esc_attr($mailpn_type); ?>-btn" role="button" tabindex="0" aria-label="<?php echo esc_attr($mailpn_has_value ? $mailpn_edit_text : $mailpn_add_text); ?>" data-mailpn-upload-add="<?php echo esc_attr($mailpn_add_text); ?>" data-mailpn-upload-edit="<?php echo esc_attr($mailpn_edit_text); ?>">
+          <i class="material-icons-outlined mailpn-upload-zone-icon" aria-hidden="true"><?php echo esc_html($mailpn_zone_icon); ?></i>
+          <span class="mailpn-upload-zone-label"><?php echo esc_html($mailpn_has_value ? $mailpn_edit_text : $mailpn_add_text); ?></span>
+          <span class="mailpn-upload-zone-hint"><?php echo esc_html($mailpn_multiple ? __('Click to choose or drag and drop the files here', 'mailpn') : __('Click to choose or drag and drop the file here', 'mailpn')); ?></span>
+        </div>
+        <?php if (class_exists('MAILPN_Data')) { echo MAILPN_Data::mailpn_loader(); /* phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Loader markup is built internally by the Data class. */ } ?>
+        <input aria-label="<?php echo esc_attr((!empty($mailpn_input['label']) ? wp_strip_all_tags((string) $mailpn_input['label']) : (!empty($mailpn_input['placeholder']) ? (string) $mailpn_input['placeholder'] : (string) ($mailpn_input['id'] ?? '')))); ?>" id="<?php echo esc_attr($mailpn_input['id']); ?>" name="<?php echo esc_attr($mailpn_input['id']); ?>" class="mailpn-display-none mailpn-<?php echo esc_attr($mailpn_type); ?>-input mailpn-upload-value" type="text" value="<?php echo esc_attr($mailpn_value); ?>"/>
+      </div>
+    <?php
+  }
+
   public static function mailpn_input_builder($mailpn_input, $mailpn_type, $mailpn_id = 0, $disabled = 0, $mailpn_meta_array = 0, $mailpn_array_index = 0) {
     // MAILPN_Forms::mailpn_input_builder($mailpn_input, $mailpn_type, $mailpn_id = 0, $disabled = 0, $mailpn_meta_array = 0, $mailpn_array_index = 0)
     if ($mailpn_meta_array) {
@@ -194,16 +286,39 @@ class MAILPN_Forms {
         switch ($mailpn_input['type']) {
           case 'file':
             if (!empty($mailpn_input['upload'])) {
+              $mailpn_upload_accept = !empty($mailpn_input['accept']) ? $mailpn_input['accept'] : '';
+              $mailpn_upload_icon = 'cloud_upload';
+              $mailpn_upload_label = __('Upload a file', 'mailpn');
+              if (strpos($mailpn_upload_accept, 'video') !== false) {
+                $mailpn_upload_icon = 'movie';
+                $mailpn_upload_label = __('Upload a video', 'mailpn');
+              } elseif (strpos($mailpn_upload_accept, 'audio') !== false) {
+                $mailpn_upload_icon = 'audiotrack';
+                $mailpn_upload_label = __('Upload an audio file', 'mailpn');
+              } elseif (strpos($mailpn_upload_accept, 'image') !== false) {
+                $mailpn_upload_icon = 'image';
+                $mailpn_upload_label = __('Upload an image', 'mailpn');
+              }
+              $mailpn_upload_is_disabled = ((array_key_exists('disabled', $mailpn_input) && $mailpn_input['disabled'] == 'true') || $disabled);
               ?>
-                <input
-                  id="<?php echo esc_attr($mailpn_input['id']); ?>"
-                  name="<?php echo esc_attr($mailpn_input['id']); ?>"
-                  class="mailpn-field <?php echo array_key_exists('class', $mailpn_input) ? esc_attr($mailpn_input['class']) : ''; ?>"
-                  type="file"
-                  <?php echo (!empty($mailpn_input['accept']) ? 'accept="' . esc_attr($mailpn_input['accept']) . '"' : ''); ?>
-                  <?php echo ((array_key_exists('required', $mailpn_input) && $mailpn_input['required'] == true) ? 'required' : ''); ?>
-                  <?php echo (((array_key_exists('disabled', $mailpn_input) && $mailpn_input['disabled'] == 'true') || $disabled) ? 'disabled' : ''); ?>
-                />
+                <div class="mailpn-upload mailpn-upload-raw<?php echo $mailpn_upload_is_disabled ? ' mailpn-upload-disabled' : ''; ?>" data-mailpn-upload-type="raw">
+                  <div class="mailpn-upload-list mailpn-upload-raw-list"></div>
+                  <div class="mailpn-upload-zone mailpn-upload-raw-zone" role="button" tabindex="0" aria-label="<?php echo esc_attr($mailpn_upload_label); ?>" data-mailpn-upload-add="<?php echo esc_attr($mailpn_upload_label); ?>" data-mailpn-upload-edit="<?php esc_attr_e('Replace file', 'mailpn'); ?>">
+                    <i class="material-icons-outlined mailpn-upload-zone-icon" aria-hidden="true"><?php echo esc_html($mailpn_upload_icon); ?></i>
+                    <span class="mailpn-upload-zone-label"><?php echo esc_html($mailpn_upload_label); ?></span>
+                    <span class="mailpn-upload-zone-hint"><?php esc_html_e('Click to choose or drag and drop the file here', 'mailpn'); ?><?php echo $mailpn_upload_accept !== '' ? ' (' . esc_html($mailpn_upload_accept) . ')' : ''; ?></span>
+                  </div>
+                  <?php if (class_exists('MAILPN_Data')) { echo MAILPN_Data::mailpn_loader(); /* phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Loader markup is built internally by the Data class. */ } ?>
+                  <input <?php echo !empty($mailpn_input['label']) ? 'aria-label="' . esc_attr(wp_strip_all_tags($mailpn_input['label'])) . '"' : ''; ?>
+                    id="<?php echo esc_attr($mailpn_input['id']); ?>"
+                    name="<?php echo esc_attr($mailpn_input['id']); ?>"
+                    class="mailpn-field mailpn-upload-native <?php echo array_key_exists('class', $mailpn_input) ? esc_attr($mailpn_input['class']) : ''; ?>"
+                    type="file"
+                    <?php echo (!empty($mailpn_input['accept']) ? 'accept="' . esc_attr($mailpn_input['accept']) . '"' : ''); ?>
+                    <?php echo ((array_key_exists('required', $mailpn_input) && $mailpn_input['required'] == true) ? 'required' : ''); ?>
+                    <?php echo ($mailpn_upload_is_disabled ? 'disabled' : ''); ?>
+                  />
+                </div>
               <?php
             } else {
               ?>
@@ -260,7 +375,7 @@ class MAILPN_Forms {
 
                 <div class="mailpn-input-stars mailpn-text-align-center mailpn-pt-20">
                   <?php foreach (range(1, $mailpn_stars) as $index => $star): ?>
-                    <i class="material-icons-outlined mailpn-input-star">star_outlined</i>
+                    <i class="material-icons-outlined mailpn-input-star">star_border</i>
                   <?php endforeach ?>
                 </div>
 
@@ -372,88 +487,16 @@ class MAILPN_Forms {
         <?php
         break;
       case 'image':
-        ?>
-          <div class="mailpn-field mailpn-images-block" <?php echo wp_kses_post($mailpn_parent_block); ?> data-mailpn-multiple="<?php echo (array_key_exists('multiple', $mailpn_input) && $mailpn_input['multiple']) ? 'true' : 'false'; ?>">
-            <?php if (!empty($mailpn_value)): ?>
-              <div class="mailpn-images">
-                <?php foreach (explode(',', $mailpn_value) as $mailpn_image): ?>
-                  <?php echo wp_get_attachment_image($mailpn_image, 'medium'); ?>
-                <?php endforeach ?>
-              </div>
-
-              <div class="mailpn-text-align-center mailpn-position-relative"><a href="#" class="mailpn-btn mailpn-btn-mini mailpn-image-btn"><?php echo (array_key_exists('multiple', $mailpn_input) && $mailpn_input['multiple']) ? esc_html(__('Edit images', 'mailpn')) : esc_html(__('Edit image', 'mailpn')); ?></a></div>
-            <?php else: ?>
-              <div class="mailpn-images"></div>
-
-              <div class="mailpn-text-align-center mailpn-position-relative"><a href="#" class="mailpn-btn mailpn-btn-mini mailpn-image-btn"><?php echo (array_key_exists('multiple', $mailpn_input) && $mailpn_input['multiple']) ? esc_html(__('Add images', 'mailpn')) : esc_html(__('Add image', 'mailpn')); ?></a></div>
-            <?php endif ?>
-
-            <input name="<?php echo esc_attr($mailpn_input['id']); ?>" id="<?php echo esc_attr($mailpn_input['id']); ?>" class="mailpn-display-none mailpn-image-input" type="text" value="<?php echo esc_attr($mailpn_value); ?>"/>
-          </div>
-        <?php
+        self::mailpn_upload_field($mailpn_input, $mailpn_value, 'image', $mailpn_parent_block, $disabled);
         break;
       case 'video':
-        ?>
-        <div class="mailpn-field mailpn-videos-block" <?php echo wp_kses_post($mailpn_parent_block); ?>>
-            <?php if (!empty($mailpn_value)): ?>
-              <div class="mailpn-videos">
-                <?php foreach (explode(',', $mailpn_value) as $mailpn_video): ?>
-                  <div class="mailpn-video mailpn-tooltip" title="<?php echo esc_html(get_the_title($mailpn_video)); ?>"><i class="dashicons dashicons-media-video"></i></div>
-                <?php endforeach ?>
-              </div>
-
-              <div class="mailpn-text-align-center mailpn-position-relative"><a href="#" class="mailpn-btn mailpn-video-btn"><?php echo (array_key_exists('multiple', $mailpn_input) && $mailpn_input['multiple']) ? esc_html(__('Edit videos', 'mailpn')) : esc_html(__('Edit video', 'mailpn')); ?></a></div>
-            <?php else: ?>
-              <div class="mailpn-videos"></div>
-
-              <div class="mailpn-text-align-center mailpn-position-relative"><a href="#" class="mailpn-btn mailpn-video-btn"><?php echo (array_key_exists('multiple', $mailpn_input) && $mailpn_input['multiple']) ? esc_html(__('Add videos', 'mailpn')) : esc_html(__('Add video', 'mailpn')); ?></a></div>
-            <?php endif ?>
-
-            <input name="<?php echo esc_attr($mailpn_input['id']); ?>" id="<?php echo esc_attr($mailpn_input['id']); ?>" class="mailpn-display-none mailpn-video-input" type="text" value="<?php echo esc_attr($mailpn_value); ?>"/>
-          </div>
-        <?php
+        self::mailpn_upload_field($mailpn_input, $mailpn_value, 'video', $mailpn_parent_block, $disabled);
         break;
       case 'audio':
-        ?>
-          <div class="mailpn-field mailpn-audios-block" <?php echo wp_kses_post($mailpn_parent_block); ?>>
-            <?php if (!empty($mailpn_value)): ?>
-              <div class="mailpn-audios">
-                <?php foreach (explode(',', $mailpn_value) as $mailpn_audio): ?>
-                  <div class="mailpn-audio mailpn-tooltip" title="<?php echo esc_html(get_the_title($mailpn_audio)); ?>"><i class="dashicons dashicons-media-audio"></i></div>
-                <?php endforeach ?>
-              </div>
-
-              <div class="mailpn-text-align-center mailpn-position-relative"><a href="#" class="mailpn-btn mailpn-btn-mini mailpn-audio-btn"><?php echo (array_key_exists('multiple', $mailpn_input) && $mailpn_input['multiple']) ? esc_html(__('Edit audios', 'mailpn')) : esc_html(__('Edit audio', 'mailpn')); ?></a></div>
-            <?php else: ?>
-              <div class="mailpn-audios"></div>
-
-              <div class="mailpn-text-align-center mailpn-position-relative"><a href="#" class="mailpn-btn mailpn-btn-mini mailpn-audio-btn"><?php echo (array_key_exists('multiple', $mailpn_input) && $mailpn_input['multiple']) ? esc_html(__('Add audios', 'mailpn')) : esc_html(__('Add audio', 'mailpn')); ?></a></div>
-            <?php endif ?>
-
-            <input name="<?php echo esc_attr($mailpn_input['id']); ?>" id="<?php echo esc_attr($mailpn_input['id']); ?>" class="mailpn-display-none mailpn-audio-input" type="text" value="<?php echo esc_attr($mailpn_value); ?>"/>
-          </div>
-        <?php
+        self::mailpn_upload_field($mailpn_input, $mailpn_value, 'audio', $mailpn_parent_block, $disabled);
         break;
       case 'file':
-        ?>
-          <div class="mailpn-field mailpn-files-block" <?php echo wp_kses_post($mailpn_parent_block); ?>>
-            <?php if (!empty($mailpn_value)): ?>
-              <div class="mailpn-files mailpn-text-align-center">
-                <?php foreach (explode(',', $mailpn_value) as $mailpn_file): ?>
-                  <embed src="<?php echo esc_url(wp_get_attachment_url($mailpn_file)); ?>" type="application/pdf" class="mailpn-embed-file"/>
-                <?php endforeach ?>
-              </div>
-
-              <div class="mailpn-text-align-center mailpn-position-relative"><a href="#" class="mailpn-btn mailpn-btn-mini mailpn-file-btn"><?php echo (array_key_exists('multiple', $mailpn_input) && $mailpn_input['multiple']) ? esc_html(__('Edit files', 'mailpn')) : esc_html(__('Edit file', 'mailpn')); ?></a></div>
-            <?php else: ?>
-              <div class="mailpn-files"></div>
-
-              <div class="mailpn-text-align-center mailpn-position-relative"><a href="#" class="mailpn-btn mailpn-btn-mini mailpn-btn-mini mailpn-file-btn"><?php echo (array_key_exists('multiple', $mailpn_input) && $mailpn_input['multiple']) ? esc_html(__('Add files', 'mailpn')) : esc_html(__('Add file', 'mailpn')); ?></a></div>
-            <?php endif ?>
-
-            <input name="<?php echo esc_attr($mailpn_input['id']); ?>" id="<?php echo esc_attr($mailpn_input['id']); ?>" class="mailpn-display-none mailpn-file-input mailpn-btn-mini" type="text" value="<?php echo esc_attr($mailpn_value); ?>"/>
-          </div>
-        <?php
+        self::mailpn_upload_field($mailpn_input, $mailpn_value, 'file', $mailpn_parent_block, $disabled);
         break;
       case 'editor':
         ?>

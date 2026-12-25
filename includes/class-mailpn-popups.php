@@ -26,6 +26,7 @@ class MAILPN_Popups {
         $defaults = array(
             'id' => uniqid('mailpn-popup-'),
             'class' => '',
+            'title' => '',
             'closeButton' => true,
             'overlayClose' => true,
             'escClose' => true
@@ -35,11 +36,14 @@ class MAILPN_Popups {
 
         ob_start();
         ?>
-        <div id="<?php echo esc_attr($options['id']); ?>" class="mailpn-popup <?php echo esc_attr($options['class']); ?> mailpn-display-none-soft">
+        <div id="<?php echo esc_attr($options['id']); ?>" class="mailpn-popup <?php echo esc_attr($options['class']); ?> mailpn-display-none-soft" role="dialog" aria-modal="true"<?php echo !empty($options['title']) ? ' aria-labelledby="' . esc_attr($options['id'] . '-title') . '"' : ''; ?>>
             <div class="mailpn-popup-overlay"></div>
             <div class="mailpn-popup-content">
+                <?php if (!empty($options['title'])) : ?>
+                    <div class="mailpn-popup-title" id="<?php echo esc_attr($options['id'] . '-title'); ?>" role="heading" aria-level="2"><?php echo esc_html($options['title']); ?></div>
+                <?php endif; ?>
                 <?php if ($options['closeButton']) : ?>
-                    <button type="button" class="mailpn-popup-close-wrapper"><i class="material-icons-outlined">close</i></button>
+                    <button type="button" class="mailpn-popup-close-wrapper" aria-label="<?php esc_attr_e( 'Close', 'mailpn' ); ?>"><i class="material-icons-outlined">close</i></button>
                 <?php endif; ?>
                 <?php echo wp_kses_post($content); ?>
             </div>
