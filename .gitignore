@@ -1,0 +1,16 @@
+# Carpetas de control de versiones y configuración en nivel superior
+.git
+.claude
+.svn
+tags
+
+# SVN en cualquier nivel
+**/.svn/
+
+# Devtools (dev only)
+trunk/devtools/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

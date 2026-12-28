@@ -1,0 +1,428 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "MailPN Plugin API",
+    "description": "Internal API specification for the MailPN WordPress plugin. Documents AJAX endpoints, REST routes, shortcodes, hooks, and data structures.",
+    "version": "1.0.0",
+    "contact": {
+      "name": "Padres en la Nube",
+      "url": "https://padresenlanube.com/"
+    }
+  },
+  "servers": [
+    {
+      "url": "{site_url}/wp-admin/admin-ajax.php",
+      "description": "WordPress AJAX endpoint",
+      "variables": {
+        "site_url": {
+          "default": "https://example.com",
+          "description": "WordPress site URL"
+        }
+      }
+    }
+  ],
+  "paths": {
+    "/wp-admin/admin-ajax.php?action=mailpn_ajax": {
+      "post": {
+        "operationId": "mailpnAjax",
+        "summary": "Main authenticated AJAX handler",
+        "description": "Handles all authenticated AJAX requests. The specific operation is determined by the mailpn_ajax_type parameter.",
+        "tags": ["AJAX"],
+        "security": [
+          { "nonceAuth": [] }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "required": ["action", "mailpn_ajax_type", "mailpn_ajax_nonce"],
+                "properties": {
+                  "action": {
+                    "type": "string",
+                    "enum": ["mailpn_ajax"],
+                    "description": "WordPress AJAX action hook"
+                  },
+                  "mailpn_ajax_type": {
+                    "type": "string",
+                    "enum": [
+                      "mailpn_mail_check",
+                      "mailpn_get_errors_list",
+                      "mailpn_resend_errors",
+                      "mailpn_resend_all",
+                      "mailpn_retry_email",
+                      "mailpn_force_send_periodic",
+                      "mailpn_test_email_send",
+                      "mailpn_send_test_email_campaign",
+                      "mailpn_update_user_role",
+                      "mailpn_dashboard_stats_period",
+                      "mailpn_status_details",
+                      "mailpn_settings_export",
+                      "mailpn_settings_import",
+                      "mailpn_install_plugin",
+                      "mailpn_activate_plugin",
+                      "mailpn_get_queue_details",
+                      "mailpn_resume_queue",
+                      "mailpn_pause_queue",
+                      "mailpn_get_error_details",
+                      "mailpn_get_global_queue_status",
+                      "mailpn_remove_from_queue",
+                      "mailpn_check_deliverability",
+                      "mailpn_analyze_headers",
+                      "mailpn_view_email_error_log",
+                      "mailpn_clear_email_error_log",
+                      "mailpn_send_test_email_external",
+                      "mailpn_search_users_notifications",
+                      "mailpn_toggle_user_notifications",
+                      "mailpn_get_user_notification_stats",
+                      "mailpn_complete_tutorial",
+                      "mailpn_hide_banner",
+                      "mailpn_scan_plugin_emails",
+                      "mailpn_scanner_get_results",
+                      "mailpn_scan_send_test"
+                    ],
+                    "description": "The specific AJAX operation to perform"
+                  },
+                  "mailpn_ajax_nonce": {
+                    "type": "string",
+                    "description": "WordPress nonce for security verification (nonce action: mailpn-nonce)"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON response with operation result or error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "oneOf": [
+                    { "$ref": "#/components/schemas/SuccessResponse" },
+                    { "$ref": "#/components/schemas/ErrorResponse" }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/wp-admin/admin-ajax.php?action=mailpn_ajax_nopriv": {
+      "post": {
+        "operationId": "mailpnAjaxNopriv",
+        "summary": "Public (non-authenticated) AJAX handler",
+        "description": "Handles AJAX requests that don't require user authentication.",
+        "tags": ["AJAX"],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "required": ["action", "mailpn_ajax_type"],
+                "properties": {
+                  "action": {
+                    "type": "string",
+                    "enum": ["mailpn_ajax_nopriv"],
+                    "description": "WordPress AJAX action hook"
+                  },
+                  "mailpn_ajax_type": {
+                    "type": "string",
+                    "enum": ["mailpn_form_save"],
+                    "description": "The specific public AJAX operation to perform"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "oneOf": [
+                    { "$ref": "#/components/schemas/SuccessResponse" },
+                    { "$ref": "#/components/schemas/ErrorResponse" }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/wp-json/mailpn/v1/track/{user_id}/{mail_id}": {
+      "get": {
+        "operationId": "trackEmailOpen",
+        "summary": "Track email open",
+        "description": "Returns a 1x1 tracking pixel and records the email as opened for the given user and mail record.",
+        "tags": ["REST", "Tracking"],
+        "parameters": [
+          {
+            "name": "user_id",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "integer" },
+            "description": "The user ID of the recipient"
+          },
+          {
+            "name": "mail_id",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "integer" },
+            "description": "The mailpn_rec post ID"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "1x1 transparent GIF pixel",
+            "content": {
+              "image/gif": {}
+            }
+          }
+        }
+      }
+    },
+    "/wp-json/mailpn/v1/view/{token}": {
+      "get": {
+        "operationId": "viewEmailInBrowser",
+        "summary": "View email in browser",
+        "description": "Renders the stored HTML content of an email using its unique 32-character view token. Also marks the email as opened.",
+        "tags": ["REST"],
+        "parameters": [
+          {
+            "name": "token",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9]{32}$"
+            },
+            "description": "Unique 32-character view token (stored as mailpn_rec_view_token)"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Full HTML email content",
+            "content": {
+              "text/html": {}
+            }
+          },
+          "404": {
+            "description": "Token not found"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "nonceAuth": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "X-WP-Nonce",
+        "description": "WordPress nonce (action: mailpn-nonce). Can also be sent as POST parameter mailpn_ajax_nonce."
+      }
+    },
+    "schemas": {
+      "SuccessResponse": {
+        "type": "object",
+        "properties": {
+          "success": {
+            "type": "boolean",
+            "example": true
+          },
+          "data": {
+            "type": "object",
+            "description": "Response payload"
+          }
+        }
+      },
+      "ErrorResponse": {
+        "type": "object",
+        "properties": {
+          "error_key": {
+            "type": "string",
+            "description": "Machine-readable error identifier"
+          },
+          "error_content": {
+            "type": "string",
+            "description": "Human-readable error message"
+          }
+        }
+      },
+      "MailTemplate": {
+        "type": "object",
+        "description": "Email template (mailpn_mail custom post type)",
+        "properties": {
+          "ID": { "type": "integer", "description": "Post ID" },
+          "post_title": { "type": "string", "description": "Email subject line" },
+          "post_content": { "type": "string", "description": "Email body content (HTML)" },
+          "mailpn_type": { "type": "string", "description": "Email type meta field" },
+          "mailpn_to": { "type": "string", "description": "Recipient targeting" }
+        }
+      },
+      "MailRecord": {
+        "type": "object",
+        "description": "Sent email record (mailpn_rec custom post type)",
+        "properties": {
+          "ID": { "type": "integer", "description": "Post ID" },
+          "post_title": { "type": "string", "description": "Email subject as sent" },
+          "post_date": { "type": "string", "format": "date-time", "description": "Date sent" },
+          "mailpn_rec_to": { "type": "integer", "description": "Recipient user ID" },
+          "mailpn_rec_to_email": { "type": "string", "format": "email", "description": "Recipient email address" },
+          "mailpn_rec_mail": { "type": "integer", "description": "Source mail template ID" },
+          "mailpn_rec_error": { "type": "string", "description": "Error message if delivery failed (empty = success)" },
+          "mailpn_rec_opened": { "type": "string", "description": "'1' if email was opened" },
+          "mailpn_rec_opened_at": { "type": "string", "format": "date-time", "description": "Timestamp of first open" },
+          "mailpn_rec_view_token": { "type": "string", "description": "32-char token for 'View in browser' link" },
+          "_mailpn_opened": { "type": "string", "description": "'1' if opened (alternative meta key)" },
+          "_mailpn_unsubscribed": { "type": "string", "description": "'1' if user unsubscribed after this email" },
+          "_mailpn_unsubscribed_at": { "type": "string", "format": "date-time", "description": "Timestamp of unsubscribe action" }
+        }
+      },
+      "DashboardStatsResponse": {
+        "type": "object",
+        "description": "Response from mailpn_dashboard_stats_period AJAX action",
+        "properties": {
+          "error_key": { "type": "string" },
+          "widgets": {
+            "type": "object",
+            "properties": {
+              "sent": { "type": "object", "properties": { "count": { "type": "integer" } } },
+              "opened": { "type": "object", "properties": { "count": { "type": "integer" } } },
+              "clicked": { "type": "object", "properties": { "count": { "type": "integer" } } },
+              "open_rate": { "type": "object", "properties": { "count": { "type": "string" } } },
+              "click_rate": { "type": "object", "properties": { "count": { "type": "string" } } },
+              "bounce_rate": { "type": "object", "properties": { "count": { "type": "string" } } },
+              "unsubscribe_rate": { "type": "object", "properties": { "count": { "type": "string" } } }
+            }
+          },
+          "popups": { "type": "object", "description": "HTML content for popup detail views" },
+          "charts": {
+            "type": "object",
+            "properties": {
+              "labels": { "type": "array", "items": { "type": "string" } },
+              "sent": { "type": "array", "items": { "type": "integer" } },
+              "opened": { "type": "array", "items": { "type": "integer" } },
+              "clicked": { "type": "array", "items": { "type": "integer" } },
+              "bounced": { "type": "array", "items": { "type": "integer" } }
+            }
+          },
+          "labels": {
+            "type": "object",
+            "properties": {
+              "widget_period": { "type": "string" },
+              "chart_title": { "type": "string" }
+            }
+          }
+        }
+      }
+    }
+  },
+  "tags": [
+    { "name": "AJAX", "description": "WordPress AJAX endpoints" },
+    { "name": "REST", "description": "WordPress REST API endpoints" },
+    { "name": "Tracking", "description": "Email tracking endpoints" }
+  ],
+  "x-mailpn-shortcodes": {
+    "mailpn-mail": {
+      "description": "Display mail template",
+      "class": "MAILPN_Shortcodes",
+      "method": "mailpn_mail"
+    },
+    "mailpn-call-to-action": {
+      "description": "Call to action block",
+      "class": "MAILPN_Shortcodes",
+      "method": "mailpn_call_to_action"
+    },
+    "mailpn-sender": {
+      "description": "Define email sender (used inside mail templates to trigger sends)",
+      "class": "MAILPN_Shortcodes",
+      "method": "mailpn_sender"
+    },
+    "mailpn-text": {
+      "description": "Insert text into email",
+      "class": "MAILPN_Shortcodes",
+      "method": "mailpn_text"
+    },
+    "mailpn-contents": {
+      "description": "Insert post contents into email",
+      "class": "MAILPN_Shortcodes",
+      "method": "mailpn_contents"
+    },
+    "user-name": {
+      "description": "Insert recipient user name",
+      "class": "MAILPN_Shortcodes",
+      "method": "mailpn_user_name"
+    },
+    "post-name": {
+      "description": "Insert post name",
+      "class": "MAILPN_Shortcodes",
+      "method": "mailpn_post_name"
+    },
+    "new-contents": {
+      "description": "Insert new post contents",
+      "class": "MAILPN_Shortcodes",
+      "method": "mailpn_new_contents"
+    },
+    "mailpn-tools": {
+      "description": "Insert email tools (unsubscribe link, etc.)",
+      "class": "MAILPN_Shortcodes",
+      "method": "mailpn_tools"
+    },
+    "mailpn-notifications": {
+      "description": "Display notifications panel",
+      "class": "MAILPN_Shortcodes",
+      "method": "mailpn_notifications"
+    },
+    "mailpn-notifications-counter": {
+      "description": "Display notification counter badge",
+      "class": "MAILPN_Shortcodes",
+      "method": "mailpn_notifications_counter"
+    },
+    "mailpn-test-email-button": {
+      "description": "Display test email button",
+      "class": "MAILPN_Shortcodes",
+      "method": "mailpn_test_email_button"
+    },
+    "mailpn-test-cart-processing": {
+      "description": "Test cart processing shortcode",
+      "class": "MAILPN_Shortcodes",
+      "method": "mailpn_test_cart_processing"
+    }
+  },
+  "x-mailpn-custom-post-types": {
+    "mailpn_mail": {
+      "label": "Mail Templates",
+      "supports": ["title", "editor", "thumbnail"],
+      "has_archive": false,
+      "taxonomies": ["mailpn_mail_category"]
+    },
+    "mailpn_rec": {
+      "label": "Mail Records",
+      "supports": ["title"],
+      "has_archive": false,
+      "taxonomies": ["mailpn_rec_category"]
+    }
+  },
+  "x-mailpn-cron-schedules": {
+    "mailpn_cron_daily": {
+      "schedule": "daily",
+      "description": "Resets daily email counter, cleans up records for deleted users, removes old scheduled welcome email logs (>30 days), old pending registrations (>7 days), stuck registrations (>30 days), and auto-deletes old mail records if enabled."
+    },
+    "mailpn_cron_ten_minutes": {
+      "schedule": "mailpn_ten_minutes (600s)",
+      "description": "Processes queue emails, scheduled welcome emails, pending welcome registrations, WooCommerce automated emails, and periodic emails."
+    },
+    "mailpn_cron_weekly": {
+      "schedule": "weekly",
+      "description": "Cleans up processed pending registrations and scheduled emails with unknown users."
+    }
+  }
+}

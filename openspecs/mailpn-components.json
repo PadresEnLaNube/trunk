@@ -1,0 +1,201 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "MAILPN - UI Components Reference",
+    "description": "Reference specification for all reusable UI components in the MAILPN plugin. Use this as a guide when developing new features: popups, tooltips, forms, toggles, and tabs all have established patterns that MUST be followed.",
+    "version": "1.0.0",
+    "contact": {
+      "name": "Padres en la Nube",
+      "url": "https://padresenlanube.com/"
+    }
+  },
+  "paths": {},
+  "components": {},
+  "x-mailpn-components": {
+    "popups": {
+      "class": "MAILPN_Popups",
+      "file": "includes/class-mailpn-popups.php",
+      "js_object": "MAILPN_Popups",
+      "js_file": "assets/js/mailpn-popups.js",
+      "css_file": "assets/css/mailpn-popups.css",
+      "description": "Use MAILPN_Popups for ANY modal/dialog/overlay. Never create custom modals.",
+      "php_usage": {
+        "singleton": "MAILPN_Popups::instance()",
+        "open": {
+          "method": "open($content, $options)",
+          "params": {
+            "content": "string - HTML content for the popup body",
+            "options": {
+              "id": "string - Unique popup ID (auto-generated with uniqid('mailpn-popup-') if omitted)",
+              "class": "string - Additional CSS classes for the popup wrapper",
+              "closeButton": "bool - Show close button (default: true)",
+              "overlayClose": "bool - Close on overlay click (default: true)",
+              "escClose": "bool - Close on ESC key (default: true)"
+            }
+          }
+        },
+        "close": {
+          "method": "close($id = null)",
+          "description": "Closes popup by ID, or all popups if null"
+        }
+      },
+      "js_usage": {
+        "open": {
+          "method": "MAILPN_Popups.open(popup, options)",
+          "params": {
+            "popup": "string (ID) or jQuery element",
+            "options": {
+              "beforeShow": "function - Callback before popup shows",
+              "afterClose": "function - Callback after popup closes"
+            }
+          }
+        },
+        "close": {
+          "method": "MAILPN_Popups.close()",
+          "description": "Closes all active popups"
+        }
+      },
+      "html_structure": "<div id=\"mailpn-popup-{id}\" class=\"mailpn-popup mailpn-display-none-soft {custom-class}\">\n    <div class=\"mailpn-popup-overlay\"></div>\n    <div class=\"mailpn-popup-content\">\n        <button type=\"button\" class=\"mailpn-popup-close-wrapper\">\n            <i class=\"material-icons-outlined\">close</i>\n        </button>\n        {content}\n    </div>\n</div>",
+      "css_classes": [
+        ".mailpn-popup - Main popup container",
+        ".mailpn-popup-active - Popup is visible",
+        ".mailpn-popup-overlay - Semi-transparent background overlay",
+        ".mailpn-popup-content - Content wrapper inside popup",
+        ".mailpn-popup-close-wrapper - Close button container"
+      ],
+      "trigger_from_html": {
+        "description": "You can open a popup from HTML using the data attribute on an anchor:",
+        "example": "<a href=\"#\" data-mailpn-popup-id=\"mailpn-popup-my-id\">Open popup</a>"
+      }
+    },
+    "forms": {
+      "class": "MAILPN_Forms",
+      "file": "includes/class-mailpn-forms.php",
+      "description": "Use MAILPN_Forms for ALL form field rendering. Never create raw <input>/<select>/<textarea> manually.",
+      "main_methods": {
+        "mailpn_input_builder": {
+          "signature": "mailpn_input_builder($mailpn_input, $mailpn_type, $mailpn_id = 0, $disabled = 0, $mailpn_meta_array = 0, $mailpn_array_index = 0)",
+          "description": "Renders a single form field based on configuration array"
+        },
+        "mailpn_input_wrapper_builder": {
+          "signature": "mailpn_input_wrapper_builder($input_array, $type, $mailpn_id = 0, $disabled = 0, $mailpn_format = 'half')",
+          "description": "Wraps fields with labels, descriptions and section structure"
+        },
+        "mailpn_sanitizer": {
+          "signature": "mailpn_sanitizer($value)",
+          "description": "Static sanitization method for form values"
+        }
+      },
+      "conditional_fields": {
+        "description": "Fields can be shown/hidden based on another field's value using parent/parent_option",
+        "data_attributes": "data-mailpn-parent=\"parent_field_id\" data-mailpn-parent-option=\"value\""
+      }
+    },
+    "toggles": {
+      "description": "Collapsible/expandable sections. Used by MAILPN_Forms for section grouping.",
+      "file": "Built into class-mailpn-forms.php, JS in assets/js/mailpn-forms.js",
+      "css_classes": [
+        ".mailpn-toggle-wrapper - Outer container",
+        ".mailpn-toggle - Clickable trigger",
+        ".mailpn-toggle-indicator - Icon (toggles between 'add' and 'remove')",
+        ".mailpn-toggle-content - Content that shows/hides",
+        ".mailpn-display-none-soft - Hidden state class"
+      ]
+    },
+    "selector": {
+      "class": "MAILPN_Selector",
+      "file": "includes/class-mailpn-selector.php",
+      "js_file": "assets/js/mailpn-selector.js",
+      "css_file": "assets/css/mailpn-selector.css",
+      "description": "Custom dropdown/multi-select replacement. Auto-initialized on <select> elements rendered by MAILPN_Forms."
+    },
+    "buttons": {
+      "css_file": "assets/css/mailpn.css",
+      "description": "Reusable button system. NEVER use inline styles for buttons — always compose from these classes.",
+      "css_classes": {
+        ".mailpn-btn": "Base button (primary, colored background from --mailpn-color-main)",
+        ".mailpn-btn-mini": "Smaller padding variant (combine with any other btn class)",
+        ".mailpn-btn-transparent": "Transparent with colored border, fills on hover",
+        ".mailpn-btn-icon": "Icon-only button (no text, just an icon). Transparent background, subtle hover. Use with tooltip.",
+        ".mailpn-btn-danger": "Danger/destructive variant (red). Combine with -icon or -transparent."
+      },
+      "examples": {
+        "primary": "<button class=\"mailpn-btn\">Save</button>",
+        "icon_edit": "<button class=\"mailpn-btn-icon mailpn-tooltip\" title=\"Edit\"><i class=\"material-icons-outlined\">edit</i></button>",
+        "icon_delete": "<button class=\"mailpn-btn-icon mailpn-btn-danger mailpn-tooltip\" title=\"Delete\"><i class=\"material-icons-outlined\">delete</i></button>"
+      },
+      "rules": [
+        "Always combine -icon buttons with a tooltip (title or data attribute) for accessibility.",
+        "Use -danger for destructive actions (delete, remove).",
+        "NEVER use inline style attributes on buttons — use CSS classes only.",
+        "NEVER use inline styles anywhere in PHP templates — all visual styling MUST go in CSS files."
+      ]
+    },
+    "notifications": {
+      "class": "MAILPN_Notifications",
+      "manager_class": "MAILPN_Notifications_Manager",
+      "file": "includes/class-mailpn-notifications.php",
+      "manager_file": "includes/class-mailpn-notifications-manager.php",
+      "description": "In-app notification system for admin and front-end. Notifications are managed via the notifications manager and displayed with shortcodes [mailpn-notifications] and [mailpn-notifications-counter]."
+    },
+    "dashboard": {
+      "class": "MAILPN_Dashboard",
+      "file": "includes/class-mailpn-dashboard.php",
+      "js_file": "assets/js/admin/mailpn-dashboard.js",
+      "css_file": "assets/css/admin/mailpn-dashboard.css",
+      "description": "Statistics dashboard with 8 widgets (sent, opened, clicks, open rate, click rate, bounce rate, unsubscribe rate, pending scheduled), Chart.js charts, and period selector.",
+      "widgets": [
+        "sent - Total emails sent",
+        "opened - Emails opened (tracked via pixel/REST)",
+        "clicked - Total link clicks (from click tracking table)",
+        "open_rate - Percentage of opened vs sent",
+        "click_rate - Percentage of clicked vs sent",
+        "bounce_rate - Percentage of bounced/errored vs sent",
+        "unsubscribe_rate - Percentage of unsubscribed vs sent",
+        "pending - Pending scheduled welcome emails"
+      ],
+      "charts": [
+        "Combined line chart (sent, opened, clicked, bounced)",
+        "Individual bar charts for sent, opened, clicked, bounced"
+      ]
+    }
+  },
+  "x-mailpn-icons": {
+    "library": "Material Icons Outlined",
+    "usage": "<i class=\"material-icons-outlined\">icon_name</i>",
+    "common_icons": {
+      "close": "Close button / dismiss",
+      "add": "Add / expand toggle",
+      "remove": "Remove / collapse toggle",
+      "delete": "Delete action",
+      "edit": "Edit action",
+      "send": "Email sent",
+      "mark_email_read": "Email opened",
+      "ads_click": "Click tracking",
+      "error_outline": "Bounce / error",
+      "unsubscribe": "Unsubscribe",
+      "schedule_send": "Scheduled / pending",
+      "percent": "Rate / percentage",
+      "trending_up": "Trend / rate",
+      "show_chart": "Chart / graph",
+      "date_range": "Date / period selector",
+      "info": "Information hint",
+      "search": "Search action"
+    }
+  },
+  "x-mailpn-rules": {
+    "no_inline_styles": "NEVER use inline styles (style attribute) in PHP templates or JS-generated HTML. All visual styling MUST go in a dedicated CSS file. Use CSS classes instead.",
+    "no_inline_js": "NEVER include inline JavaScript (on* attributes) in PHP templates. All JavaScript MUST go in dedicated JS files.",
+    "no_nul_file": "NEVER create a file called 'nul' inside trunk/. It is a reserved device name on Windows and breaks git completely. Also avoid 'con', 'prn', 'aux', 'com1'-'com9', 'lpt1'-'lpt9'. If a 'nul' file is found in trunk/, delete it immediately with: rm -f trunk/nul (from Git Bash). If that fails, use the UNC escape: rm -f '\\\\?\\C:\\full\\path\\to\\trunk\\nul'.",
+    "server_side_rendering": "All UI HTML MUST be rendered server-side in PHP templates. NEVER generate HTML markup (tables, rows, lists, cards, etc.) from JavaScript. JS should only handle event binding, show/hide toggling, and replacing container content with server-rendered HTML returned by AJAX responses. When a page loads, its content MUST be fully rendered by PHP. After AJAX mutations (create, delete, update), the server MUST return pre-rendered HTML fragments that JS inserts via .html()."
+  },
+  "x-mailpn-utility-classes": {
+    "display": [".mailpn-display-none-soft", ".mailpn-display-table", ".mailpn-display-inline-table"],
+    "width": [".mailpn-width-100-percent", ".mailpn-width-90-percent", ".mailpn-width-50-percent"],
+    "text": [".mailpn-text-align-right", ".mailpn-text-align-center", ".mailpn-text-decoration-none"],
+    "cursor": [".mailpn-cursor-pointer"],
+    "position": [".mailpn-position-relative"],
+    "spacing": [".mailpn-mb-{size}", ".mailpn-mt-{size}", ".mailpn-p-{size}"],
+    "layout": [".mailpn-max-width-1000", ".mailpn-margin-auto", ".mailpn-border-radius-20"]
+  }
+}
