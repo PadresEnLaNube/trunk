@@ -2950,6 +2950,11 @@ msgstr "Límite de frecuencia"
 msgid "Re-scan"
 msgstr "Volver a escanear"
 
+#: includes/class-mailpn-common.php:457 includes/class-mailpn-common.php:458
+#: includes/class-mailpn-notifications-manager.php:132
+msgid "Read"
+msgstr "Leída"
+
 #: includes/class-mailpn-post-type-mail.php:819
 msgid "Ready"
 msgstr "Listo"
@@ -4148,6 +4153,11 @@ msgstr "Usuario desconocido"
 msgid "Unknown user"
 msgstr "Usuario desconocido"
 
+#: includes/class-mailpn-common.php:457 includes/class-mailpn-common.php:458
+#: includes/class-mailpn-notifications-manager.php:132
+msgid "Unread"
+msgstr "Sin leer"
+
 #: includes/class-mailpn-post-type-rec.php:474
 #: includes/class-mailpn-post-type-mail.php:682
 msgid "Unset email type."
@@ -5110,7 +5120,7 @@ msgstr ""
 "Restablecer prueba (permitir una nueva prueba A/B en el próximo envío)"
 
 msgid "ActiveCampaign Connection"
-msgstr "Conexión de campaña activa"
+msgstr "Conexión de ActiveCampaign"
 
 msgid "Enable Mailchimp integration to import contacts and campaigns."
 msgstr ""
@@ -5222,6 +5232,15 @@ msgstr ""
 
 msgid "Save segment"
 msgstr "Guardar segmento"
+
+#: includes/class-mailpn-common.php:460
+msgid "See less"
+msgstr "Ver menos"
+
+#: includes/class-mailpn-common.php:459
+#: includes/class-mailpn-notifications-manager.php:184
+msgid "See more"
+msgstr "Ver más"
 
 msgid "See PN Suite Pro at padresenlanube.com"
 msgstr "Ver PN Suite Pro en padresenlanube.com"
@@ -5339,7 +5358,7 @@ msgid "Configure Mapping"
 msgstr "Configurar mapeo"
 
 msgid "Brevo API Key"
-msgstr "Clave API breve"
+msgstr "Clave API de Brevo"
 
 msgid "Search Sendings"
 msgstr "Buscar envíos"
@@ -5851,7 +5870,7 @@ msgid "Created"
 msgstr "Creado"
 
 msgid "Mailchimp Audience"
-msgstr "Audiencia de MailChimp"
+msgstr "Audiencia de Mailchimp"
 
 msgid "Map Brevo Lists to WordPress Roles"
 msgstr "Asignar listas Brevo a roles de WordPress"
@@ -6122,7 +6141,7 @@ msgid "Any condition (OR)"
 msgstr "Cualquier condición (O)"
 
 msgid "Mailchimp"
-msgstr "correochimp"
+msgstr "Mailchimp"
 
 msgid "List name is required."
 msgstr "El nombre de la lista es obligatorio."
@@ -6374,7 +6393,7 @@ msgid "Updated existing user: %s"
 msgstr "Usuario existente actualizado:%s"
 
 msgid "Brevo List"
-msgstr "Lista Breve"
+msgstr "Lista de Brevo"
 
 msgid "AI integrations"
 msgstr "Integraciones de IA"
@@ -6442,10 +6461,10 @@ msgid "State"
 msgstr "Estado"
 
 msgid "ActiveCampaign"
-msgstr "Campaña Activa"
+msgstr "ActiveCampaign"
 
 msgid "Brevo List %s"
-msgstr "Lista breve%s"
+msgstr "Lista de Brevo %s"
 
 msgid "You have been unsubscribed from all emails."
 msgstr "Se te ha dado de baja de todos los correos electrónicos."
@@ -6483,7 +6502,7 @@ msgid "Campaign details"
 msgstr "Detalles de la campaña"
 
 msgid "Mailchimp Connection"
-msgstr "Conexión de MailChimp"
+msgstr "Conexión de Mailchimp"
 
 msgid "Importing newsletters..."
 msgstr "Importando boletines..."
@@ -6519,7 +6538,7 @@ msgid "Newsletter has no ID."
 msgstr "El boletín no tiene identificación."
 
 msgid "MailPoet List"
-msgstr "Lista de poetas de correo"
+msgstr "Lista de MailPoet"
 
 msgid "Imported campaigns"
 msgstr "Campañas importadas"
@@ -6534,7 +6553,7 @@ msgid "Source"
 msgstr "Fuente"
 
 msgid "ActiveCampaign List"
-msgstr "Lista de campaña activa"
+msgstr "Lista de ActiveCampaign"
 
 msgid ""
 "Use the personal preferences link from one of our emails to manage your "
@@ -6581,7 +6600,7 @@ msgstr ""
 "parámetros UTM viajan dentro de la URL de destino firmada."
 
 msgid "MailPoet"
-msgstr "CorreoPoeta"
+msgstr "MailPoet"
 
 msgid "Newsletter and email marketing with SMTP delivery."
 msgstr "Newsletter y marketing por correo electrónico con entrega SMTP."
@@ -6655,7 +6674,7 @@ msgid "Edit"
 msgstr "Editar"
 
 msgid "Klaviyo"
-msgstr "klaviyo"
+msgstr "Klaviyo"
 
 msgid "Create List"
 msgstr "Crear lista"
@@ -7474,3 +7493,68 @@ msgstr ""
 #: includes/class-mailpn-seasonal.php:124
 msgid "Whole platform"
 msgstr "Toda la plataforma"
+
+msgid "In grace period"
+msgstr "En periodo de gracia"
+
+msgid "Suspended"
+msgstr "Suspendida"
+
+msgid "Invalid licence"
+msgstr "Licencia no válida"
+
+msgid "Not activated"
+msgstr "Sin activar"
+
+msgid "Licence status: %s"
+msgstr "Estado de la licencia: %s"
+
+msgid "Plan: %s"
+msgstr "Plan: %s"
+
+msgid ""
+"No licence has been activated on this site yet, so there is no expiry date "
+"to count down."
+msgstr ""
+"Todavía no se ha activado ninguna licencia en este sitio, así que no hay "
+"ninguna fecha de caducidad que contar."
+
+msgid "The licence expired on %s."
+msgstr "La licencia caducó el %s."
+
+msgid "Grace period ends on %s."
+msgstr "El periodo de gracia termina el %s."
+
+msgid "Licence expires on %s."
+msgstr "La licencia caduca el %s."
+
+msgid "Licence expired on %s."
+msgstr "La licencia caducó el %s."
+
+msgid "Lifetime licence: it does not expire."
+msgstr "Licencia de por vida: no caduca."
+
+msgid "Sites in use: %1$d of %2$d"
+msgstr "Sitios en uso: %1$d de %2$d"
+
+msgid "Sites in use: %d (unlimited plan)"
+msgstr "Sitios en uso: %d (plan ilimitado)"
+
+msgid "Expired"
+msgstr "Caducada"
+
+msgid "Cancelled"
+msgstr "Cancelada"
+
+msgid "Revoked"
+msgstr "Revocada"
+
+msgid "day remaining"
+msgid_plural "days remaining"
+msgstr[0] "día restante"
+msgstr[1] "días restantes"
+
+msgid "day of grace remaining"
+msgid_plural "days of grace remaining"
+msgstr[0] "día de gracia restante"
+msgstr[1] "días de gracia restantes"

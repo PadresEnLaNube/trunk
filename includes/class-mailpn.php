@@ -418,6 +418,11 @@ class MAILPN
 		$this->mailpn_loader->mailpn_add_action('wp_enqueue_scripts', $plugin_common, 'mailpn_enqueue_scripts');
 		$this->mailpn_loader->mailpn_add_action('admin_enqueue_scripts', $plugin_common, 'mailpn_enqueue_styles');
 		$this->mailpn_loader->mailpn_add_action('admin_enqueue_scripts', $plugin_common, 'mailpn_enqueue_scripts');
+		// The floating queue button prints on every admin screen and
+		// on the front end, so its assets top up after the main bundle
+		// decision (priority 20) wherever the button will appear.
+		$this->mailpn_loader->mailpn_add_action('wp_enqueue_scripts', $plugin_common, 'mailpn_enqueue_queue_float_assets', 20);
+		$this->mailpn_loader->mailpn_add_action('admin_enqueue_scripts', $plugin_common, 'mailpn_enqueue_queue_float_assets', 20);
 		$this->mailpn_loader->mailpn_add_filter('body_class', $plugin_common, 'mailpn_body_classes');
 
 		$plugin_post_type_mail = new MAILPN_Post_Type_Mail();
@@ -568,6 +573,10 @@ class MAILPN
 		// Add filter hooks for rec post type
 		$this->mailpn_loader->mailpn_add_action('restrict_manage_posts', $plugin_post_type_rec, 'mailpn_rec_filter_dropdown');
 		$this->mailpn_loader->mailpn_add_action('pre_get_posts', $plugin_post_type_rec, 'mailpn_rec_filter_query');
+		// "View in browser" row action on the Sendings list and its
+		// authenticated admin endpoint (1.0.225)
+		$this->mailpn_loader->mailpn_add_filter('post_row_actions', $plugin_post_type_rec, 'mailpn_rec_row_actions', 10, 2);
+		$this->mailpn_loader->mailpn_add_action('admin_action_mailpn_view_sending', $plugin_post_type_rec, 'mailpn_view_sending');
 		// One-time source attribution for pre-1.0.189 records
 		$this->mailpn_loader->mailpn_add_action('admin_init', $plugin_post_type_rec, 'mailpn_rec_source_backfill');
 
@@ -740,6 +749,9 @@ class MAILPN
 		$this->mailpn_loader->mailpn_add_shortcode('mailpn-notifications-counter', $plugin_shortcodes, 'mailpn_notifications_counter');
 
 		$plugin_mailing = new MAILPN_Mailing();
+		// Every HTML email gets a generated plain-text part
+		// (multipart/alternative) unless one is already defined.
+		add_action('phpmailer_init', [$plugin_mailing, 'mailpn_add_plain_text_part'], 20);
 		// Use SMTP for native WordPress emails (password recovery, new user, comments, etc.) when both options are enabled.
 		if (get_option('mailpn_smtp_enabled') === 'on' && get_option('mailpn_smtp_wp_native_emails') === 'on') {
 			add_action('phpmailer_init', [$plugin_mailing, 'mailpn_configure_smtp']);

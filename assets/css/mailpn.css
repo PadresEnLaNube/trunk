@@ -1347,7 +1347,12 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
   right: calc(50% - 150px);
   margin-bottom: 0;
   z-index: 99999;
+  background: rgba(255,255,255,0.95);
+  padding: 10px 14px;
+  border-top: 1px solid #dcdcde;
+  box-shadow: 0 -2px 8px rgba(0,0,0,0.08);
 }
+.toplevel_page_mailpn_options #wpbody-content { padding-bottom: 90px; }
 
 @media all and (max-width:768px){
   .mailpn-text-2-columns{
@@ -1561,8 +1566,6 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
   a.mailpn-toggle:focus,
   a.mailpn-toggle:active,
   a.mailpn-toggle:focus-visible{
-    outline:none !important;
-    box-shadow:none !important;
     border:none !important;
   }
   .mailpn-toggle label{
@@ -1899,12 +1902,17 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
   .form-group{
     margin-bottom:10px;
   }
-  .mailpn-show-pass{
+  .mailpn-password-input .mailpn-show-pass{
     position:absolute;
-    top:50%;
-    transform:translateY(-50%);
-    right:15px;
-    width:15px;
+    top:0;
+    bottom:15px;
+    right:10px;
+    width:40px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#50575e;
+    text-decoration:none;
   }
   .mailpn-progress-bar-danger{
     border-radius:3px;
@@ -2038,13 +2046,14 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
 /* END MAILPN SWITCH */
 
 /* MAILPN NOTIFICATIONS STYLES */
+/* Flat list, full width: one row per notification with only what
+   matters — the read state at a glance, the subject and the message
+   itself, readable in place. No nested boxes, no indent guides, no
+   send date or delivery status. */
 .mailpn-notifications-container {
-  max-width: 800px;
-  margin: 0 auto;
-  background: #fff;
-  border-radius: 8px;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-  overflow: hidden;
+  width: 100%;
+  margin: 0;
+  background: transparent;
 }
 
 .mailpn-notifications-header {
@@ -2068,15 +2077,9 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
   gap: 5px;
 }
 
-.mailpn-notifications-list {
-  max-height: 600px;
-  overflow-y: auto;
-  overflow-x: hidden;
-}
-
 .mailpn-notification {
-  border-bottom: 1px solid #e0e0e0;
-  transition: all 0.3s ease;
+  border-bottom: 1px solid #e6e6e6;
+  padding: 14px 0;
   position: relative;
 }
 
@@ -2084,89 +2087,100 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
   border-bottom: none;
 }
 
-.mailpn-notification-unread {
-  background: #f8f9ff;
-  border-left: 4px solid var(--mailpn-color-main);
-}
-
-.mailpn-notification-read {
-  background: #fff;
-}
-
 .mailpn-notification-content {
-  padding: 20px;
+  padding: 0;
 }
 
 .mailpn-notification-header {
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  margin-bottom: 15px;
+  gap: 10px;
+  margin-bottom: 6px;
 }
 
-.mailpn-notification-title {
+/* Read state pill: no fill, just its icon and text — in the main
+   colour while unread, muted grey once read, so the state reads
+   at a glance without shouting. */
+.mailpn-notification-state {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex: none;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.mailpn-notification-state i {
+  font-size: 15px;
+  line-height: 1;
+}
+
+.mailpn-notification-state-unread {
+  background: transparent;
+  color: var(--mailpn-color-main);
+}
+
+.mailpn-notification-state-read {
+  background: transparent;
+  color: #78909c;
+}
+
+.mailpn-notification-subject {
   flex: 1;
-  margin-right: 15px;
-}
-
-.mailpn-notification-title h4 {
+  min-width: 0;
   margin: 0;
-  font-size: 16px;
-  font-weight: 600;
+  font-size: 15px;
+  font-weight: 500;
+  color: #555;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.mailpn-notification-unread .mailpn-notification-subject {
+  font-weight: 700;
   color: var(--mailpn-color-dark);
-  line-height: 1.3;
-}
-
-.mailpn-notification-title h4.expandable-title {
-  cursor: pointer;
-  transition: color 0.3s ease;
-}
-
-.mailpn-notification-title h4.expandable-title:hover {
-  color: var(--mailpn-color-main);
-}
-
-.mailpn-notification-type-label {
-  font-weight: 600;
-  color: var(--mailpn-color-main);
-  font-size: 0.9em;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
 }
 
 .mailpn-notification-actions {
   display: flex;
-  gap: 8px;
-}
-
-.mailpn-notification-body {
-  margin-left: 28px;
-}
-
-.mailpn-notification-subject {
-  margin: 0 0 10px 0;
-  font-size: 1.1em;
-  font-weight: 600;
-  color: #333;
-  line-height: 1.4;
-}
-
-.mailpn-notification-meta {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 15px;
-  font-size: 0.85em;
-  color: #666;
-}
-
-.mailpn-notification-meta span {
-  display: flex;
+  flex: none;
   align-items: center;
-  gap: 5px;
+  gap: 4px;
 }
 
-.mailpn-notification-meta i {
-  font-size: 16px;
+.mailpn-notification-text {
+  font-size: 14px;
+  line-height: 1.55;
+  color: #333;
+}
+
+/* Notification body as plain text: only the message that was sent,
+   with its paragraph breaks, never the email template around it. */
+.mailpn-notification-content-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  text-align: left;
+}
+
+/* Single text-only toggle for the rest of a long body. */
+.mailpn-notification-more-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--mailpn-color-main);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.mailpn-notification-more-btn:hover {
+  text-decoration: underline;
 }
 
 .mailpn-color-green {
@@ -2264,15 +2278,18 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
   background: none;
   border: none;
   cursor: pointer;
-  padding: 8px;
+  padding: 0;
   border-radius: 50%;
   transition: all 0.3s ease;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   margin: 0 2px;
-  min-width: 32px;
-  min-height: 32px;
+  /* An exact square, so the 50% radius paints a perfect circle on
+     hover instead of an ellipse. */
+  width: 32px;
+  height: 32px;
+  flex: none;
 }
 
 .mailpn-notification-icon-btn:hover {
@@ -2291,10 +2308,6 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
 
 .mailpn-notification-icon-btn.mark-unread {
   color: #ff9800;
-}
-
-.mailpn-notification-icon-btn.expand-content {
-  color: var(--mailpn-color-main);
 }
 
 .mailpn-notification-icon-btn.mark-all-read {
@@ -2341,145 +2354,24 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
   opacity: 1;
 }
 
-/* Expandable content styles */
-.mailpn-notification-expanded-content {
-  display: none;
-  margin-top: 15px;
-  padding: 15px;
-  background: #f8f9fa;
-  border-radius: 5px;
-  border-left: 3px solid var(--mailpn-color-main);
-}
-
-.mailpn-notification-expanded-content.show {
-  display: block;
-}
-
-.mailpn-notification-content-preview {
-  max-height: 300px;
-  overflow-y: auto;
-  padding: 15px;
-  background: #ffffff;
-  border-radius: 5px;
-  border: 1px solid #e0e0e0;
-  font-size: 14px;
-  line-height: 1.5;
-}
-
-/* Notification body as plain text: only the message that was sent,
-   with its paragraph breaks, never the email template around it. */
-.mailpn-notification-content-text {
-  white-space: pre-wrap;
-  overflow-wrap: anywhere;
-  word-break: break-word;
-  text-align: left;
-}
-
-.mailpn-notification-content-preview p {
-  margin: 0 0 10px 0;
-}
-
-.mailpn-notification-content-preview p:last-child {
-  margin-bottom: 0;
-}
-
-.mailpn-notification-content-preview h1,
-.mailpn-notification-content-preview h2,
-.mailpn-notification-content-preview h3,
-.mailpn-notification-content-preview h4,
-.mailpn-notification-content-preview h5,
-.mailpn-notification-content-preview h6 {
-  margin: 15px 0 10px 0;
-  font-weight: 600;
-}
-
-.mailpn-notification-content-preview ul,
-.mailpn-notification-content-preview ol {
-  margin: 10px 0;
-  padding-left: 20px;
-}
-
-.mailpn-notification-content-preview li {
-  margin: 5px 0;
-}
-
-.mailpn-notification-content-preview blockquote {
-  margin: 15px 0;
-  padding: 10px 15px;
-  border-left: 4px solid var(--mailpn-color-main);
-  background: #f8f9fa;
-  font-style: italic;
-}
-
-.mailpn-notification-content-preview img {
-  max-width: 100%;
-  height: auto;
-  border-radius: 4px;
-  margin: 10px 0;
-}
-
-.mailpn-notification-content-preview a {
-  color: var(--mailpn-color-main);
-  text-decoration: none;
-}
-
-.mailpn-notification-content-preview a:hover {
-  text-decoration: underline;
-}
-
-.mailpn-notification-content-preview h1,
-.mailpn-notification-content-preview h2,
-.mailpn-notification-content-preview h3,
-.mailpn-notification-content-preview h4,
-.mailpn-notification-content-preview h5,
-.mailpn-notification-content-preview h6 {
-  margin-top: 0;
-  font-size: 1.1em;
-}
-
-.mailpn-notification-content-preview p {
-  margin-bottom: 10px;
-}
-
 /* Responsive Design */
 @media (max-width: 768px) {
-  .mailpn-notifications-container {
-    margin: 10px;
-    border-radius: 0;
-  }
-  
   .mailpn-notifications-header {
     flex-direction: column;
     gap: 15px;
     text-align: center;
   }
-  
+
   .mailpn-notification-header {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 10px;
+    flex-wrap: wrap;
   }
-  
-  .mailpn-notification-body {
-    margin-left: 0;
-  }
-  
-  .mailpn-notification-meta {
-    flex-direction: column;
-    gap: 8px;
-  }
-  
-  .mailpn-notifications-actions {
-    justify-content: flex-start;
-    margin-top: 10px;
-  }
-  
+
   .mailpn-notification-icon-btn {
     margin: 0 3px;
-    min-width: 28px;
-    min-height: 28px;
+    width: 28px;
+    height: 28px;
   }
-  
+
   .mailpn-notification-icon-btn i {
     font-size: 16px;
   }
@@ -2495,12 +2387,10 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
 /* END MAILPN NOTIFICATIONS STYLES */
 
 /* MAILPN NOTIFICATIONS AFTER FORM STYLES */
+/* Inside the profile popup tab the list takes the tab's full width
+   with no box of its own: the tab is the container. */
 .mailpn-notifications-after-form {
   margin-top: 20px;
-  padding: 20px;
-  background: #f8f9fa;
-  border-radius: 8px;
-  border-left: 4px solid var(--mailpn-color-main);
 }
 
 .mailpn-notifications-summary-header {
@@ -2521,65 +2411,6 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
   margin: 0 0 15px 0;
   color: #666;
   font-size: var(--wp--preset--font-size--small);
-}
-
-.mailpn-notifications-after-form .mailpn-notifications-container {
-  max-width: 100%;
-  margin: 0;
-  box-shadow: none;
-  border-radius: 0;
-}
-
-.mailpn-notifications-after-form .mailpn-notifications-header {
-  background: transparent;
-  color: var(--mailpn-color-main);
-  padding: 0 0 15px 0;
-  border-bottom: 1px solid #e0e0e0;
-  margin-bottom: 15px;
-}
-
-.mailpn-notifications-after-form .mailpn-notifications-header h3 {
-  font-size: 1.1em;
-  margin: 0;
-}
-
-.mailpn-notifications-after-form .mailpn-notifications-list {
-  max-height: 400px;
-}
-
-.mailpn-notifications-after-form .mailpn-notification {
-  margin-bottom: 10px;
-  border-radius: 6px;
-}
-
-.mailpn-notifications-after-form .mailpn-notification-content {
-  padding: 15px;
-}
-
-.mailpn-notifications-after-form .mailpn-notification-subject {
-  font-size: 1em;
-  margin-bottom: 8px;
-}
-
-.mailpn-notifications-after-form .mailpn-notification-meta {
-  font-size: 0.8em;
-  gap: 10px;
-}
-
-/* Responsive adjustments for after-form notifications */
-@media (max-width: 768px) {
-  .mailpn-notifications-after-form {
-    margin-top: 15px;
-    padding: 15px;
-  }
-  
-  .mailpn-notifications-after-form .mailpn-notifications-list {
-    max-height: 300px;
-  }
-  
-  .mailpn-notifications-after-form .mailpn-notification-content {
-    padding: 12px;
-  }
 }
 
 /* END MAILPN NOTIFICATIONS AFTER FORM STYLES */
@@ -3120,11 +2951,10 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
   align-items: center;
   gap: 8px;
   padding: 12px 16px;
-  background: #2271b1;
+  background: var(--mailpn-float-bg, #2271b1);
   color: #fff;
   border: none;
   border-radius: 50px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
   cursor: pointer;
   font-size: 14px;
   font-weight: 500;
@@ -3132,8 +2962,7 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
 }
 
 .mailpn-queue-float-btn:hover {
-  background: #135e96;
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+  background: var(--mailpn-float-bg, #135e96);
   transform: translateY(-2px);
 }
 
@@ -3166,24 +2995,45 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
 
 @keyframes mailpn-pulse {
   0%, 100% {
-    transform: scale(1);
+    transform: translateX(-50%) scale(1);
   }
   50% {
-    transform: scale(1.05);
+    transform: translateX(-50%) scale(1.05);
   }
 }
 
-/* Global queue popup */
+/* Global queue popup: official popup structure (fixed header and
+   footer, scrolling body), like the rest of the suite popups. */
 .mailpn-global-queue-popup-wrapper .mailpn-popup-content {
-  padding: 32px;
   background: #fff;
   border-radius: 8px;
   max-width: 1200px;
   margin: 0 auto;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  max-height: 90vh;
 }
 
-.mailpn-global-queue-popup h3 {
-  margin: 0 0 24px 0;
+.mailpn-global-queue-popup-wrapper .mailpn-popup-header {
+  flex: 0 0 auto;
+  padding: 28px 32px 0;
+}
+
+.mailpn-global-queue-popup-wrapper .mailpn-popup-body {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: 0 32px;
+}
+
+.mailpn-global-queue-popup-wrapper .mailpn-popup-footer {
+  flex: 0 0 auto;
+  margin-top: 0;
+  padding: 20px 32px 24px;
+}
+
+.mailpn-global-queue-popup-wrapper .mailpn-popup-header h3 {
+  margin: 0 0 20px 0;
   font-size: 22px;
   font-weight: 600;
   color: #1d2327;
@@ -3459,7 +3309,63 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
 .mailpn-queue-showing-info {
   color: #50575e;
   font-size: 14px;
-  margin-bottom: 16px;
+  margin-bottom: 0;
+}
+
+/* "Load more" is a plain text link on the showing line */
+.mailpn-load-more-link {
+  color: var(--mailpn-color-main);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.mailpn-load-more-link:hover {
+  color: var(--mailpn-color-main-alt);
+}
+
+/* Queue popup footer: compact transport player (play / pause /
+   stop), like a small MP3 player. The button matching the
+   current queue state is faded and disabled. */
+.mailpn-global-queue-popup-wrapper .mailpn-popup-footer.mailpn-queue-player-footer {
+  justify-content: center;
+}
+
+.mailpn-queue-player {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #f6f7f7;
+  border: 1px solid #dcdcde;
+  border-radius: 999px;
+  padding: 6px 12px;
+}
+
+.mailpn-queue-player .mailpn-icon-btn {
+  width: 48px;
+  height: 48px;
+  margin: 0;
+  border-radius: 50%;
+  color: #1d2327;
+}
+
+.mailpn-queue-player .mailpn-icon-btn i {
+  font-size: 32px;
+}
+
+.mailpn-queue-player .mailpn-icon-btn:hover {
+  background: #e8e9ea;
+  color: #000;
+}
+
+.mailpn-queue-player .mailpn-icon-btn.mailpn-player-current,
+.mailpn-queue-player .mailpn-icon-btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+  background: transparent;
+  color: #1d2327;
 }
 
 /* Popup buttons */
@@ -3904,8 +3810,20 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
   }
 
   .mailpn-global-queue-popup-wrapper .mailpn-popup-content {
-    padding: 20px;
+    padding: 0;
     max-width: 95%;
+  }
+
+  .mailpn-global-queue-popup-wrapper .mailpn-popup-header {
+    padding: 20px 20px 0;
+  }
+
+  .mailpn-global-queue-popup-wrapper .mailpn-popup-body {
+    padding: 0 20px;
+  }
+
+  .mailpn-global-queue-popup-wrapper .mailpn-popup-footer {
+    padding: 16px 20px 20px;
   }
 
   .mailpn-queue-pending-list {
@@ -4679,6 +4597,9 @@ body.wp-admin .mailpn-popup-overlay {
     max-height: min(70vh, 70dvh); }
   .mailpn-menu-more :is(a, button) { display: flex; align-items: center; min-height: 44px; }
   .mailpn-btn,.mailpn-btn-mini,.mailpn-btn-small,.mailpn-btn-icon,.mailpn-icon-btn,.mailpn-notification-icon-btn,.mailpn-queue-float-btn,.mailpn-preview-mode-btn,.basepn-table-pagination__btn { min-height: 44px; box-sizing: border-box; }
+  /* The 44px touch height must not stretch the round icon button
+     into an ellipse: its width grows to the same 44px. */
+  .mailpn-notification-icon-btn { min-width: 44px; }
   .mailpn-btn-icon, .mailpn-icon-btn { min-width: 44px; }
   :is(div,section,form,article,aside,li,td)[class*="mailpn-"] :is(img, video, iframe) { max-width: 100%; }
   :is(div,section,form,article,aside,li,td)[class*="mailpn-"] :is(img, video):not([class*="avatar"]):not([class*="icon"]) { height: auto; }
@@ -4705,7 +4626,9 @@ body.wp-admin .mailpn-popup-overlay {
   .mailpn-switch { height: 44px; padding: 10px 0; }
   .mailpn-switch .mailpn-slider { top: 10px; bottom: 10px; }
   .mailpn-emails-table,.mailpn-table,.mailpn-scanner-table,.mailpn-error-tech-table { display: block; max-width: 100%; overflow-x: auto; overflow-y: hidden;
-    -webkit-overflow-scrolling: touch; }
+    -webkit-overflow-scrolling: touch;
+    /* Subtle right-edge shadow: signals the table scrolls sideways. */
+    box-shadow: inset -14px 0 14px -14px rgba(0,0,0,0.35); }
   .mailpn-emails-table :is(th, td),.mailpn-table :is(th, td),.mailpn-scanner-table :is(th, td),.mailpn-error-tech-table :is(th, td) { overflow-wrap: break-word; }
   .mailpn-tab-content { padding: 16px 12px 10px; }
   .mailpn-banner-hide-btn { min-width: 44px; min-height: 44px; display: inline-flex;
@@ -4753,6 +4676,14 @@ body.wp-admin .mailpn-popup-overlay {
 .mailpn-tutorial-box{z-index:1000220!important}
 .mailpn-main-message{z-index:1000300!important}
 
+/* pn-suite-media-modal-above-popups-20261226: the WordPress media selector
+   (core z-index 160000) must open in front of the suite popups (1000010),
+   or it renders behind them and is unreachable on mobile, where the popup
+   covers the whole screen. Above the popup, below the tooltips and the
+   main message. */
+.media-modal-backdrop{z-index:1000040!important}
+.media-modal{z-index:1000050!important}
+
 /* pn-suite-button-flex-stretch-guard-20261220: action buttons can never be inflated by a flex column
    (flex-basis becomes height) or by theme button rules. */
 .mailpn-btn, .mailpn-btn-small, .mailpn-preview-mode-btn { height: auto !important; max-height: 72px; box-sizing: border-box;text-shadow:none !important;}
@@ -4776,6 +4707,11 @@ a[class*="-btn"]:not([aria-label]):not([title]) > .material-icons:not(:only-chil
    visible-focus safety net and reduced-motion coverage for every
    mailpn control, including rules that remove the outline. */
 [class*="mailpn-"]:focus-visible { outline: 2px solid var(--mailpn-color-main, #2271b1) !important; outline-offset: 2px; }
+/* Same net for interactive elements inside a mailpn container or popup
+   that do not carry a mailpn- class themselves (bare buttons, links and
+   inputs rendered by wrappers, tables and third-party embeds). */
+:is(div, section, form, article, aside, li, td, span)[class*="mailpn-"] :is(a, button, input, select, textarea, [tabindex]):focus-visible,
+.mailpn-popup :is(a, button, input, select, textarea, [tabindex]):focus-visible { outline: 2px solid var(--mailpn-color-main, #2271b1) !important; outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) {
   [class*="mailpn-"], [class*="mailpn-"]::before, [class*="mailpn-"]::after {
     animation-duration: 0.01ms !important;
@@ -4783,4 +4719,24 @@ a[class*="-btn"]:not([aria-label]):not([title]) > .material-icons:not(:only-chil
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* Suite buttons never carry a box-shadow, in any state. */
+.mailpn-btn,
+.mailpn-btn:hover,
+.mailpn-btn:focus,
+.mailpn-btn:active {
+	box-shadow: none !important;
+}
+
+/* Password fields: keep the typed text clear of the always-visible show/hide eye. */
+.mailpn-password-input .mailpn-field {
+  padding-right: 48px;
+}
+
+/* Print: no popups, overlays, live message bar or fixed save bar on paper;
+   the fixed submit wrapper returns to the normal flow. */
+@media print {
+  .mailpn-popup, .mailpn-popup-overlay, .mailpn-main-message, .mailpn-settings-footer { display: none !important; }
+  .toplevel_page_mailpn_options .mailpn-input-wrapper.mailpn_submit { position: static; box-shadow: none; border-top: none; }
 }

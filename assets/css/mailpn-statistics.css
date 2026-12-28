@@ -54,7 +54,7 @@
 }
 
 .mailpn-stat-card-icon {
-    background: #0073aa;
+    background: var(--mailpn-color-main, #86b3ac);
     color: white;
     width: 50px;
     height: 50px;
@@ -76,7 +76,7 @@
 .mailpn-stat-card-number {
     font-size: 28px;
     font-weight: bold;
-    color: #0073aa;
+    color: var(--mailpn-color-main, #86b3ac);
     line-height: 1;
     margin-bottom: 5px;
 }
@@ -148,6 +148,11 @@
     color: #333;
 }
 
+/* Full click URLs wrap inside the panel instead of truncating. */
+.mailpn-clicks-table td.mailpn-click-url {
+    word-break: break-all;
+}
+
 .mailpn-clicks-table tr:hover {
     background: #f9f9f9;
 }
@@ -201,6 +206,34 @@
     
     .mailpn-stat-card-number {
         font-size: 24px;
+    }
+}
+
+/* Mobile (<= 782px): WordPress core hides .tablenav.top .actions at this
+   width (wp-admin/css/list-tables.css), and the View Statistics button is
+   printed inside that container on the mail records screen, so it vanished
+   on phones. Bring the filter actions row back on this screen only, with
+   the Statistics button reachable at the end of the row and a 44px touch
+   target. Desktop is untouched. */
+@media screen and (max-width: 782px) {
+    body.post-type-mailpn_rec .tablenav.top .actions:not(.bulkactions) {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 8px;
+        float: none;
+        width: 100%;
+        margin-bottom: 8px;
+    }
+
+    body.post-type-mailpn_rec .mailpn-statistics-button-wrapper {
+        float: none;
+        margin-left: auto;
+    }
+
+    body.post-type-mailpn_rec #mailpn-statistics-button {
+        min-height: 44px;
+        min-width: 44px;
     }
 }
 

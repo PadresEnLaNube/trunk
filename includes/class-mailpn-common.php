@@ -72,7 +72,7 @@ class MAILPN_Common
 	 */
 	public static function mailpn_is_own_admin_screen($hook_suffix = '')
 	{
-		$pages = ['mailpn_options', 'mailpn_dashboard', 'mailpn_imports', 'mailpn_distribution_lists', 'mailpn_ai_integrations', 'mailpn_segments'];
+		$pages = ['mailpn_options', 'mailpn_dashboard', 'mailpn_imports', 'mailpn_distribution_lists'];
 		$needed = false;
 		if (is_string($hook_suffix) && '' !== $hook_suffix) {
 			foreach ($pages as $page) {
@@ -454,6 +454,10 @@ class MAILPN_Common
 				'nonce' => is_user_logged_in() ? wp_create_nonce('mailpn_notification_nonce') : '',
 				'mark_read_text' => __('Mark as read', 'mailpn'),
 				'mark_unread_text' => __('Mark as unread', 'mailpn'),
+				'read_text' => __('Read', 'mailpn'),
+				'unread_text' => __('Unread', 'mailpn'),
+				'see_more_text' => __('See more', 'mailpn'),
+				'see_less_text' => __('See less', 'mailpn'),
 				'processing_text' => __('Processing...', 'mailpn'),
 			]);
 		}
@@ -541,6 +545,14 @@ class MAILPN_Common
 			'load_all_errors' => esc_html(__('Load all {count} errors', 'mailpn')),
 			'queue_details_title' => esc_html(__('Queue Details', 'mailpn')),
 			'queue_status' => esc_html(__('Queue Status', 'mailpn')),
+			'error' => esc_html(__('Error', 'mailpn')),
+			'retry' => esc_html(__('Retry', 'mailpn')),
+			'error_loading_queue_status' => esc_html(__('Error loading queue status', 'mailpn')),
+			'error_resuming_queue' => esc_html(__('Error resuming queue', 'mailpn')),
+			'error_pausing_queue' => esc_html(__('Error pausing queue', 'mailpn')),
+			'error_stopping_queue' => esc_html(__('Error stopping queue', 'mailpn')),
+			'error_loading_more' => esc_html(__('Error loading more items', 'mailpn')),
+			'error_removing_from_queue' => esc_html(__('Error removing from queue', 'mailpn')),
 			'paused' => esc_html(__('Paused', 'mailpn')),
 			'active' => esc_html(__('Active', 'mailpn')),
 			'paused_by_errors_msg' => esc_html(__('Paused due to consecutive errors', 'mailpn')),
@@ -559,6 +571,10 @@ class MAILPN_Common
 			'resuming' => esc_html(__('Resuming...', 'mailpn')),
 			'resume_queue' => esc_html(__('Resume Queue', 'mailpn')),
 			'queue_resumed' => esc_html(__('Queue resumed successfully', 'mailpn')),
+			'pause_queue' => esc_html(__('Pause Queue', 'mailpn')),
+			'confirm_pause_queue' => esc_html(__('Are you sure you want to pause the email sending queue?', 'mailpn')),
+			'stop_queue' => esc_html(__('Stop Queue', 'mailpn')),
+			'confirm_stop_queue' => esc_html(__('Are you sure you want to stop the queue? This cancels all pending emails and removes them from the queue. This action cannot be undone.', 'mailpn')),
 			'processing_queue' => esc_html(__('Processing queue', 'mailpn')),
 			'confirm_remove_from_queue' => esc_html(__('Are you sure you want to remove this email from the queue?', 'mailpn')),
 			'remove_from_queue' => esc_html(__('Remove from queue', 'mailpn')),
@@ -633,6 +649,144 @@ class MAILPN_Common
 		// never fire in this request; enqueue its stylesheet
 		// directly, the same way Common attaches the selector assets.
 		MAILPN_Seasonal::instance()->enqueue_scripts(is_string($force) ? $force : '');
+	}
+
+	/**
+	 * Enqueue exactly what the floating queue status button needs,
+	 * wherever the button is printed.
+	 *
+	 * MAILPN_Mailing::mailpn_queue_status_button() prints the button
+	 * in the footer of every wp-admin screen (and the front end for
+	 * administrators) whenever mail is pending, but the main bundle
+	 * above only loads on MailPN screens and on front pages that need
+	 * it. On any other admin screen the button rendered without its
+	 * stylesheet or its click handler. This runs after the main
+	 * enqueue callbacks (priority 20) and tops up only the missing
+	 * pieces: icon font, main stylesheet (button and queue popup
+	 * styles), popups assets, the esc_html helper and the dedicated
+	 * queue float script. When the main bundle is absent it also
+	 * localizes the mailpn_ajax / mailpn_i18n globals the float
+	 * script expects.
+	 */
+	public function mailpn_enqueue_queue_float_assets()
+	{
+		if (!current_user_can('manage_options')) {
+			return;
+		}
+
+		// Mirror the render condition of the button itself.
+		$queue = get_option('mailpn_queue', []);
+		$total_pending = 0;
+		if (is_array($queue)) {
+			foreach ($queue as $users) {
+				if (is_array($users)) {
+					$total_pending += count($users);
+				}
+			}
+		}
+		if ($total_pending === 0) {
+			return;
+		}
+
+		if (!wp_style_is('wph-material-icons-outlined', 'enqueued')) {
+			wp_enqueue_style('wph-material-icons-outlined', MAILPN_URL . 'assets/css/material-icons-outlined.min.css', [], $this->version, 'all');
+		}
+
+		if (!wp_style_is($this->plugin_name, 'enqueued')) {
+			wp_enqueue_style($this->plugin_name, MAILPN_URL . 'assets/css/mailpn.css', [], ( defined( 'MAILPN_DIR' ) && file_exists( MAILPN_DIR . 'assets/css/mailpn.css' ) ? filemtime( MAILPN_DIR . 'assets/css/mailpn.css' ) : ( $this->version ) ), 'all');
+		}
+
+		if (!wp_style_is($this->plugin_name . '-popups', 'enqueued')) {
+			wp_enqueue_style($this->plugin_name . '-popups', MAILPN_URL . 'assets/css/mailpn-popups.css', [], $this->version, 'all');
+		}
+
+		if (!wp_script_is($this->plugin_name . '-popups', 'enqueued')) {
+			wp_enqueue_script($this->plugin_name . '-popups', MAILPN_URL . 'assets/js/mailpn-popups.js', ['jquery'], $this->version, false, ['in_footer' => true, 'strategy' => 'defer']);
+		}
+
+		// Suite tooltips for the status popup footer icon buttons.
+		if (!wp_style_is('mailpn-tooltips', 'enqueued')) {
+			wp_enqueue_style('mailpn-tooltips', MAILPN_URL . 'assets/css/mailpn-tooltips.css', [], $this->version, 'all');
+		}
+
+		if (!wp_script_is('mailpn-tooltips', 'enqueued')) {
+			wp_enqueue_script('mailpn-tooltips', MAILPN_URL . 'assets/js/mailpn-tooltips.js', ['jquery'], $this->version, false, ['in_footer' => true, 'strategy' => 'defer']);
+		}
+
+		if (!wp_script_is($this->plugin_name . '-aux', 'enqueued')) {
+			wp_enqueue_script($this->plugin_name . '-aux', MAILPN_URL . 'assets/js/mailpn-aux.js', ['jquery'], $this->version, false, ['in_footer' => true, 'strategy' => 'defer']);
+		}
+
+		wp_enqueue_script($this->plugin_name . '-queue-float', MAILPN_URL . 'assets/js/mailpn-queue-float.js', ['jquery', $this->plugin_name . '-aux', $this->plugin_name . '-popups'], ( defined( 'MAILPN_DIR' ) && file_exists( MAILPN_DIR . 'assets/js/mailpn-queue-float.js' ) ? filemtime( MAILPN_DIR . 'assets/js/mailpn-queue-float.js' ) : ( $this->version ) ), false, ['in_footer' => true, 'strategy' => 'defer']);
+
+		// The float script talks to the private dispatcher through its
+		// OWN localized global, always attached to its own handle. The
+		// shared mailpn_ajax global cannot be trusted for this: sibling
+		// suite plugins publish their own mailpn_ajax compatibility
+		// object (UsersPN ships one carrying the legacy 'mailpn-nonce',
+		// for the old shared surface), and when their assignment prints
+		// after MailPN's, the browser ends up sending the legacy nonce,
+		// which the private dispatcher rejects.
+		wp_localize_script($this->plugin_name . '-queue-float', 'mailpn_queue_float', [
+			'ajax_url' => admin_url('admin-ajax.php'),
+			'mailpn_ajax_nonce' => wp_create_nonce('mailpn-admin-nonce'),
+		]);
+
+		// The main bundle localizes these globals on its own handle;
+		// only provide them here when that bundle is not on the page.
+		if (!wp_script_is($this->plugin_name, 'enqueued')) {
+			wp_localize_script($this->plugin_name . '-queue-float', 'mailpn_ajax', [
+				'ajax_url' => admin_url('admin-ajax.php'),
+				'mailpn_ajax_nonce' => wp_create_nonce('mailpn-admin-nonce'),
+			]);
+
+			wp_localize_script($this->plugin_name . '-queue-float', 'mailpn_i18n', [
+				'queue_status' => esc_html(__('Queue Status', 'mailpn')),
+				'error' => esc_html(__('Error', 'mailpn')),
+				'retry' => esc_html(__('Retry', 'mailpn')),
+				'error_loading_queue_status' => esc_html(__('Error loading queue status', 'mailpn')),
+				'error_resuming_queue' => esc_html(__('Error resuming queue', 'mailpn')),
+				'error_pausing_queue' => esc_html(__('Error pausing queue', 'mailpn')),
+				'error_stopping_queue' => esc_html(__('Error stopping queue', 'mailpn')),
+				'error_loading_more' => esc_html(__('Error loading more items', 'mailpn')),
+				'error_removing_from_queue' => esc_html(__('Error removing from queue', 'mailpn')),
+				'network_error' => esc_html(__('Network error', 'mailpn')),
+				'paused' => esc_html(__('Paused', 'mailpn')),
+				'paused_by_errors_msg' => esc_html(__('Paused due to consecutive errors', 'mailpn')),
+				'paused_daily_limit' => esc_html(__('Paused due to daily limit', 'mailpn')),
+				'resume_at' => esc_html(__('Will resume at', 'mailpn')),
+				'active' => esc_html(__('Active', 'mailpn')),
+				'processing_queue' => esc_html(__('Processing queue', 'mailpn')),
+				'statistics' => esc_html(__('Statistics', 'mailpn')),
+				'total_pending' => esc_html(__('Total pending', 'mailpn')),
+				'sent_today' => esc_html(__('Sent today', 'mailpn')),
+				'rate_limit' => esc_html(__('Rate limit', 'mailpn')),
+				'templates_in_queue' => esc_html(__('Templates in Queue', 'mailpn')),
+				'pending' => esc_html(__('pending', 'mailpn')),
+				'pending_emails' => esc_html(__('Pending Emails', 'mailpn')),
+				'scheduled_for' => esc_html(__('Scheduled for', 'mailpn')),
+				'close' => esc_html(__('Close', 'mailpn')),
+				'resume_queue' => esc_html(__('Resume Queue', 'mailpn')),
+				'confirm_resume_queue' => esc_html(__('Are you sure you want to resume the queue? Make sure you have fixed the issue that caused the errors.', 'mailpn')),
+				'resuming' => esc_html(__('Resuming...', 'mailpn')),
+				'queue_resumed' => esc_html(__('Queue resumed successfully', 'mailpn')),
+				'pause_queue' => esc_html(__('Pause Queue', 'mailpn')),
+				'confirm_pause_queue' => esc_html(__('Are you sure you want to pause the email sending queue?', 'mailpn')),
+				'stop_queue' => esc_html(__('Stop Queue', 'mailpn')),
+				'confirm_stop_queue' => esc_html(__('Are you sure you want to stop the queue? This cancels all pending emails and removes them from the queue. This action cannot be undone.', 'mailpn')),
+				'pausing' => esc_html(__('Pausing...', 'mailpn')),
+				'queue_paused' => esc_html(__('Queue paused', 'mailpn')),
+				'loading' => esc_html(__('Loading...', 'mailpn')),
+				'confirm_remove_from_queue' => esc_html(__('Are you sure you want to remove this email from the queue?', 'mailpn')),
+				'load_more' => esc_html(__('Load more', 'mailpn')),
+				'showing' => esc_html(__('Showing', 'mailpn')),
+				'of' => esc_html(__('of', 'mailpn')),
+				'next_batch' => esc_html(__('Next Batch', 'mailpn')),
+				'sending_now' => esc_html(__('Sending now', 'mailpn')),
+				'batch' => esc_html(__('Batch', 'mailpn')),
+				'sending_tomorrow' => esc_html(__('Sending tomorrow', 'mailpn')),
+			]);
+		}
 	}
 
 	public function mailpn_body_classes($classes)

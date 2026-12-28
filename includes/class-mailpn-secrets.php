@@ -24,6 +24,7 @@ class MAILPN_Secrets {
   public static function secret_keys() {
     return [
       'mailpn_smtp_password',
+      'mailpn_bounce_imap_password',
       'mailpn_ac_api_key',
       'mailpn_mc_api_key',
       'mailpn_kl_api_key',

@@ -67,15 +67,98 @@ class MAILPN_Click_Tracking {
         }
         
         // Add new click (sanitize all stored data)
-        $clicks[] = [
+        $click = [
             'url' => esc_url_raw($original_url),
             'clicked_at' => current_time('mysql'),
             'ip_address' => self::get_client_ip(),
             'user_agent' => isset($_SERVER['HTTP_USER_AGENT']) ? sanitize_text_field(wp_unslash($_SERVER['HTTP_USER_AGENT'])) : ''
         ];
-        
+        $clicks[] = $click;
+
+        // A click is proof the email was opened: nobody clicks a link in
+        // an email they never opened. When the open pixel never fired --
+        // open tracking off at send time, images blocked in the mail
+        // client, or the pixel request lost -- the click must still carry
+        // its open, otherwise the statistics show clicks with zero opens
+        // (seen live on PN campaign 19449: 3 clicks, 0 opens, because the
+        // sent HTML carried tracking links but no pixel). Mark the record
+        // opened at the click time and fire the same open hook the pixel
+        // path fires, so automations see the open exactly once.
+        if (!get_post_meta($record_id, 'mailpn_rec_opened', true)) {
+            update_post_meta($record_id, 'mailpn_rec_opened', true);
+            if (!get_post_meta($record_id, 'mailpn_rec_opened_at', true)) {
+                update_post_meta($record_id, 'mailpn_rec_opened_at', $click['clicked_at']);
+            }
+            update_post_meta($record_id, '_mailpn_opened_from_click', '1');
+            if (class_exists('MAILPN_Phase2')) {
+                MAILPN_Phase2::on_open(intval($user_id), intval($mail_id), $record_id);
+            }
+        }
+
         // Update meta
-        return update_post_meta($record_id, 'mailpn_rec_clicks', $clicks);
+        $result = update_post_meta($record_id, 'mailpn_rec_clicks', $clicks);
+
+        // Also write the click to the tracking table. The dashboard
+        // reads its click statistics from this table, and no code path
+        // populated it before 1.0.207, so the dashboard always showed
+        // zero clicks even though clicks were recorded in post meta.
+        self::record_click_row($mail_id, $user_id, $click);
+
+        return $result;
+    }
+
+    /**
+     * Create the click tracking table when it does not exist yet.
+     *
+     * The schema matches the table long present in production
+     * (mail_id / user_id / original_url), which the dashboard
+     * queries were aligned to in 1.0.207.
+     */
+    private static function ensure_click_table() {
+        global $wpdb;
+        static $ensured = false;
+        if ($ensured) {
+            return $wpdb->prefix . 'mailpn_click_tracking';
+        }
+        $ensured = true;
+        $table = $wpdb->prefix . 'mailpn_click_tracking';
+        if ($wpdb->get_var($wpdb->prepare('SHOW TABLES LIKE %s', $table)) !== $table) {
+            $charset = $wpdb->get_charset_collate();
+            require_once ABSPATH . 'wp-admin/includes/upgrade.php';
+            dbDelta("CREATE TABLE {$table} (
+                id bigint(20) NOT NULL AUTO_INCREMENT,
+                mail_id bigint(20) NOT NULL,
+                user_id bigint(20) NOT NULL,
+                original_url text NOT NULL,
+                clicked_at datetime NOT NULL,
+                ip_address varchar(45) NOT NULL DEFAULT '',
+                user_agent text,
+                PRIMARY KEY (id),
+                KEY mail_id (mail_id),
+                KEY clicked_at (clicked_at)
+            ) {$charset};");
+        }
+        return $table;
+    }
+
+    /**
+     * Insert one click row into the tracking table.
+     *
+     * @param int   $mail_id The ID of the email.
+     * @param int   $user_id The ID of the user who clicked.
+     * @param array $click   Click data (url, clicked_at, ip_address, user_agent).
+     */
+    private static function record_click_row($mail_id, $user_id, $click) {
+        global $wpdb;
+        $table = self::ensure_click_table();
+        $wpdb->insert($table, [
+            'mail_id' => intval($mail_id),
+            'user_id' => intval($user_id),
+            'original_url' => $click['url'],
+            'clicked_at' => $click['clicked_at'],
+            'ip_address' => $click['ip_address'],
+            'user_agent' => $click['user_agent'],
+        ]);
     }
 
     /**

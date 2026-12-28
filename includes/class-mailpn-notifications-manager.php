@@ -105,10 +105,7 @@ class MAILPN_Notifications_Manager {
                     <?php
                     $post_id = get_the_ID();
                     $is_read = get_post_meta($post_id, 'mailpn_rec_read', true);
-                    $mail_type = get_post_meta($post_id, 'mailpn_rec_type', true);
                     $mail_subject = get_post_meta($post_id, 'mailpn_rec_subject', true);
-                    $sent_datetime = get_post_meta($post_id, 'mailpn_rec_sent_datetime', true);
-                    $mail_result = get_post_meta($post_id, 'mailpn_rec_mail_result', true);
                     $opened = get_post_meta($post_id, 'mailpn_rec_opened', true);
                     
                     // If the recipient already opened this email, MailPN
@@ -130,20 +127,16 @@ class MAILPN_Notifications_Manager {
                     <div class="<?php echo esc_attr($notification_class); ?>" data-notification-id="<?php echo esc_attr($post_id); ?>">
                         <div class="mailpn-notification-content">
                             <div class="mailpn-notification-header">
-                                <div class="mailpn-notification-title">
-                                    <h4 class="mailpn-notification-subject expandable-title mailpn-cursor-pointer mailpn-m-0" data-notification-id="<?php echo esc_attr($post_id); ?>">
-                                        <?php echo esc_html($mail_subject ?: get_the_title()); ?>
-                                    </h4>
-                                </div>
-                                
+                                <span class="mailpn-notification-state <?php echo $is_read ? 'mailpn-notification-state-read' : 'mailpn-notification-state-unread'; ?>">
+                                    <i class="material-icons-outlined"><?php echo $is_read ? 'mark_email_read' : 'mark_email_unread'; ?></i>
+                                    <span class="mailpn-notification-state-text"><?php echo $is_read ? esc_html__('Read', 'mailpn') : esc_html__('Unread', 'mailpn'); ?></span>
+                                </span>
+
+                                <h4 class="mailpn-notification-subject mailpn-m-0">
+                                    <?php echo esc_html($mail_subject ?: get_the_title()); ?>
+                                </h4>
+
                                 <div class="mailpn-notification-actions">
-                                    <div class="mailpn-tooltip">
-                                        <button type="button" class="mailpn-notification-icon-btn expand-content" data-notification-id="<?php echo esc_attr($post_id); ?>" title="<?php echo esc_attr__('View content', 'mailpn'); ?>">
-                                            <i class="material-icons-outlined">expand_more</i>
-                                        </button>
-                                        <span class="mailpn-tooltiptext"><?php esc_html_e('View content', 'mailpn'); ?></span>
-                                    </div>
-                                    
                                     <?php if (!$is_read): ?>
                                         <div class="mailpn-tooltip">
                                             <button type="button" class="mailpn-notification-icon-btn mark-read" data-notification-id="<?php echo esc_attr($post_id); ?>" title="<?php echo esc_attr__('Mark as read', 'mailpn'); ?>">
@@ -161,47 +154,37 @@ class MAILPN_Notifications_Manager {
                                     <?php endif; ?>
                                 </div>
                             </div>
-                            
-                            <div class="mailpn-notification-body">
-                                <div class="mailpn-notification-meta">
-                                    <span class="mailpn-notification-date">
-                                        <i class="material-icons-outlined">schedule</i>
-                                        <?php echo esc_html($this->format_notification_date($sent_datetime ?: get_the_date())); ?>
-                                    </span>
-                                    
-                                    <span class="mailpn-notification-status">
-                                        <?php if ($mail_result): ?>
-                                            <i class="material-icons-outlined mailpn-color-green">check_circle</i>
-                                            <?php esc_html_e('Sent successfully', 'mailpn'); ?>
-                                        <?php else: ?>
-                                            <i class="material-icons-outlined mailpn-color-red">error</i>
-                                            <?php esc_html_e('Failed to send', 'mailpn'); ?>
-                                        <?php endif; ?>
-                                    </span>
-                                    
-                                    <?php if ($opened): ?>
-                                        <span class="mailpn-notification-opened">
-                                            <i class="material-icons-outlined mailpn-color-blue">visibility</i>
-                                            <?php esc_html_e('Opened', 'mailpn'); ?>
-                                        </span>
-                                    <?php endif; ?>
-                                </div>
-                            </div>
-                            
-                            <div class="mailpn-notification-expanded-content" id="expanded-content-<?php echo esc_attr($post_id); ?>">
-                                <div class="mailpn-notification-content-preview mailpn-notification-content-text">
-                                    <?php
-                                    // Only the message that was sent, as plain
-                                    // text: no template header, footer, images
-                                    // or buttons (see mailpn_notification_body_text()).
-                                    $mail_body_text = $this->mailpn_notification_body_text($post_id);
-                                    if ($mail_body_text !== '') {
-                                        echo esc_html($mail_body_text);
-                                    } else {
-                                        echo '<em>' . esc_html__('No content available', 'mailpn') . '</em>';
-                                    }
-                                    ?>
-                                </div>
+
+                            <?php
+                            // Only the message that was sent, as plain
+                            // text: no template header, footer, images
+                            // or buttons (see mailpn_notification_body_text()).
+                            // It reads in place, right under the subject:
+                            // no send date, no delivery status and no
+                            // expand step. Only a long body is shortened,
+                            // with a single "See more" toggle that
+                            // reveals the rest inline.
+                            $mail_body_text = $this->mailpn_notification_body_text($post_id);
+                            $mail_body_visible = $mail_body_text;
+                            $mail_body_rest = '';
+                            if (mb_strlen($mail_body_text) > 300) {
+                                $head = mb_substr($mail_body_text, 0, 300);
+                                $last_nl = mb_strrpos($head, "\n");
+                                $last_sp = mb_strrpos($head, ' ');
+                                $cut = max($last_nl === false ? 0 : $last_nl, $last_sp === false ? 0 : $last_sp);
+                                if ($cut < 150) {
+                                    $cut = 300;
+                                }
+                                $mail_body_visible = mb_substr($mail_body_text, 0, $cut);
+                                $mail_body_rest = mb_substr($mail_body_text, $cut);
+                            }
+                            ?>
+                            <div class="mailpn-notification-text mailpn-notification-content-text">
+                                <?php if ($mail_body_text !== ''): ?>
+                                    <?php echo esc_html($mail_body_visible); ?><?php if ($mail_body_rest !== ''): ?><span class="mailpn-notification-more-text" hidden><?php echo esc_html($mail_body_rest); ?></span> <button type="button" class="mailpn-notification-more-btn" data-notification-id="<?php echo esc_attr($post_id); ?>" aria-expanded="false"><?php esc_html_e('See more', 'mailpn'); ?></button><?php endif; ?>
+                                <?php else: ?>
+                                    <em><?php esc_html_e('No content available', 'mailpn'); ?></em>
+                                <?php endif; ?>
                             </div>
                         </div>
                     </div>

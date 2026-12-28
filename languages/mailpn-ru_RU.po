@@ -1,0 +1,6042 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Filkers WooCommerce Marketing\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-07-31 14:12+0000\n"
+"PO-Revision-Date: 2026-12-28 07:00+0100\n"
+"Last-Translator: \n"
+"Language-Team: Español\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Domain: filkers\n"
+"X-Generator: PN suite i18n batch (machine first pass) 2026-12-28\n"
+"X-Loco-Version: 2.8.9; wp-7.1.2; php-8.3.33\n"
+
+msgid "\""
+msgstr "\""
+
+msgid "%d click"
+msgid_plural "%d clicks"
+msgstr[0] "%d скачать"
+msgstr[1] "%d кликает"
+msgstr[2] "%d кликает"
+
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d день"
+msgstr[1] "%d-дневники"
+msgstr[2] "%d-дневники"
+
+msgid "%d day ago"
+msgid_plural "%d days ago"
+msgstr[0] "%d день назад"
+msgstr[1] "%d несколько дней назад"
+msgstr[2] "%d несколько дней назад"
+
+msgid "%d days"
+msgstr "%d-дневники"
+
+msgid "%d emails pending in queue"
+msgstr "%d Emails в очереди"
+
+msgid "%d error occurred during sending."
+msgid_plural "%d errors occurred during sending."
+msgstr[0] "Ошибка %d произошла во время отправки."
+msgstr[1] "Ошибки %d возникают при отправке."
+msgstr[2] "Ошибки %d возникают при отправке."
+
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d часов"
+msgstr[1] "%d часов"
+msgstr[2] "%d часов"
+
+msgid "%d hour ago"
+msgid_plural "%d hours ago"
+msgstr[0] "%d час назад"
+msgstr[1] "%d несколько часов назад"
+msgstr[2] "%d несколько часов назад"
+
+msgid "%d hours"
+msgstr "%d часов"
+
+msgid "%d min"
+msgstr "%d Минь"
+
+msgid "%d minute ago"
+msgid_plural "%d minutes ago"
+msgstr[0] "%d минута назад"
+msgstr[1] "%d минуты назад"
+msgstr[2] "%d минуты назад"
+
+msgid "%d month"
+msgid_plural "%d months"
+msgstr[0] "%d месяц"
+msgstr[1] "%d месяцев"
+msgstr[2] "%d месяцев"
+
+msgid "%d recipients"
+msgstr "Получатели %d"
+
+msgid "%d sent"
+msgstr "%d скачать"
+
+msgid "%d user"
+msgid_plural "%d users"
+msgstr[0] "Пользователь %d"
+msgstr[1] "Пользователи %d"
+msgstr[2] "Пользователи %d"
+
+msgid "%d user(s) have been assigned the %s role."
+msgstr "Пользователям %d (пользователям) была назначена роль %s."
+
+msgid "%d user(s) have been removed from the %s role."
+msgstr "Пользователь %d(ы) был удален из роли %s."
+
+msgid "%d week"
+msgid_plural "%d weeks"
+msgstr[0] "%d Неделя"
+msgstr[1] "%d Неделя"
+msgstr[2] "%d Неделя"
+
+msgid "%s hour"
+msgid_plural "%s hours"
+msgstr[0] "%s часов"
+msgstr[1] "%s часов"
+msgstr[2] "%s часов"
+
+msgid "%s minute"
+msgid_plural "%s minutes"
+msgstr[0] "%s минута"
+msgstr[1] "%s минуты"
+msgstr[2] "%s минуты"
+
+msgid "%s slug"
+msgstr "%s слизняк"
+
+msgid "(dynamic)"
+msgstr "(динамический)"
+
+msgid "(from mail template)"
+msgstr "(из почтового шаблона)"
+
+msgid "... and %d more"
+msgstr "... и %d больше"
+
+msgid "1 year"
+msgstr "1 год"
+
+msgid "24 h"
+msgstr "24 часа"
+
+msgid "30 days"
+msgstr "30 дней"
+
+msgid "7 days"
+msgstr "7 дней"
+
+msgid "[%s] Email sending stopped due to consecutive errors"
+msgstr ""
+"[%s] Отправка электронной почты прекратилась из-за последовательных ошибок"
+
+msgid "Abandoned Cart"
+msgstr "Заброшенная тележка"
+
+msgid "Abandoned cart email"
+msgstr "Заброшенная тележка email"
+
+msgid "Accept and resend"
+msgstr "Принимать и пересылать"
+
+msgid "Account verification code"
+msgstr "Код проверки аккаунта"
+
+msgid "Action"
+msgstr "Меры"
+
+msgid "Actions"
+msgstr "Меры"
+
+msgid "Activate"
+msgstr "активировать"
+
+msgid "Activating..."
+msgstr "Активировать..."
+
+msgid "Active"
+msgstr "Активный"
+
+msgid "Active — triggered automatically by events."
+msgstr "Активный — автоматически срабатывает в результате событий."
+
+msgid ""
+"Add a TXT record to your DNS: \"v=spf1 mx a ~all\" or contact your hosting "
+"provider to configure SPF."
+msgstr ""
+"Добавьте запись TXT в свой DNS: «v=spf1 mx a ~all» или свяжитесь с вашим "
+"хостинг-провайдером, чтобы настроить SPF."
+
+msgid "Add audio"
+msgstr "Добавить аудио"
+
+msgid "Add audios"
+msgstr "Добавить аудио"
+
+msgid "Add custom CSS rules for the plugin front-end elements."
+msgstr ""
+"Добавьте пользовательские правила CSS для элементов интерфейса плагина."
+
+msgid "Add element"
+msgstr "Добавить элемент"
+
+msgid "Add file"
+msgstr "Добавить файл"
+
+msgid "Add files"
+msgstr "Добавить файлы"
+
+msgid "Add image"
+msgstr "Добавить изображение"
+
+msgid "Add images"
+msgstr "Добавить изображения"
+
+msgid "Add legal information and company details"
+msgstr "Добавить юридическую информацию и детали компании"
+
+msgid "Add New Mail category"
+msgstr "Добавить новую категорию почты"
+
+msgid "Add new Mail record"
+msgstr "Добавить новый Mail Record"
+
+msgid "Add New Mail Record category"
+msgstr "Добавить новую категорию Mail Record"
+
+msgid "Add new Mail template"
+msgstr "Добавить новый шаблон Mail"
+
+msgid "Add video"
+msgstr "Добавить видео"
+
+msgid "Add videos"
+msgstr "Добавить видео"
+
+msgid "Advanced Header Analysis"
+msgstr "Продвинутый анализ заголовков"
+
+msgid "Advanced Header Analysis (Optional)"
+msgstr "Продвинутый анализ заголовка (опционально)"
+
+msgid "AJAX type not specified"
+msgstr "Тип AJAX не указан"
+
+msgid ""
+"All design changes are reflected instantly in both desktop and mobile views."
+msgstr ""
+"Все изменения дизайна мгновенно отражаются как на настольных, так и на "
+"мобильных устройствах."
+
+msgid "All done! You have been unsubscribed."
+msgstr "Все готово, ты не подписался."
+
+msgid "All Mail categories"
+msgstr "Все категории почты"
+
+msgid "All Mail Record categories"
+msgstr "Все категории Mail Record"
+
+msgid "All Mail records"
+msgstr "Все почтовые записи"
+
+msgid "All Mail templates"
+msgstr "Все шаблоны Mail"
+
+msgid "All mail templates"
+msgstr "Все шаблоны почты"
+
+msgid "All mail types"
+msgstr "Все типы почты"
+
+msgid "All rights reserved"
+msgstr "Все права защищены"
+
+msgid "All time"
+msgstr "Все время"
+
+msgid "All users"
+msgstr "Все пользователи"
+
+msgid "All-time trend"
+msgstr "Все временные тренды"
+
+msgid ""
+"Allow specific email addresses to receive emails even if their domain is "
+"excluded."
+msgstr ""
+"Разрешить конкретные адреса электронной почты для получения электронных "
+"писем, даже если их домен исключен."
+
+msgid ""
+"Also there are new contents to be published in the future and sent by email."
+msgstr ""
+"Также есть новые материалы, которые будут опубликованы в будущем и "
+"отправлены по электронной почте."
+
+msgid "Alternative background color"
+msgstr "Альтернативный цвет фона"
+
+msgid "Alternative border color"
+msgstr "Альтернативный пограничный цвет"
+
+msgid "Alternative color"
+msgstr "Альтернативный цвет"
+
+msgid "An error has occurred. Please try again in a few minutes."
+msgstr ""
+"Ошибка произошла, пожалуйста, попробуйте еще раз через несколько минут."
+
+msgid "An error occurred while checking the Mail."
+msgstr "Ошибка произошла при проверке почты."
+
+msgid "An error occurred while getting the errors list."
+msgstr "Ошибка произошла при получении списка ошибок."
+
+msgid "An error occurred while resending the errors."
+msgstr "Ошибка произошла при повторном отправке ошибок."
+
+msgid "An error occurred while resending the mail."
+msgstr "Ошибка произошла при пересылке почты."
+
+msgid "Analyze Headers"
+msgstr "Анализ заголовков"
+
+msgid ""
+"Analyze your email configuration to ensure maximum deliverability and avoid "
+"spam filters. This tool checks DNS records (SPF, DKIM, DMARC), blacklists, "
+"and email content."
+msgstr ""
+"Анализируйте конфигурацию электронной почты, чтобы обеспечить максимальную "
+"производительность и избежать спам-фильтров. Этот инструмент проверяет "
+"записи DNS (SPF, DKIM, DMARC), черные списки и содержимое электронной почты."
+
+msgid "Analyzing email configuration..."
+msgstr "Анализ конфигурации электронной почты..."
+
+msgid "and spacing to match your brand."
+msgstr "И скачок, чтобы соответствовать вашему бренду."
+
+msgid "Any content you publish in the post type selected will be sent."
+msgstr ""
+"Любой контент, который вы публикуете в выбранном типе сообщения, будет "
+"отправлен."
+
+msgid "Are you sure you want to clear the error log?"
+msgstr "Вы уверены, что хотите очистить журнал ошибок?"
+
+msgid ""
+"Are you sure you want to hide the banner image? You can re-enable it in "
+"System settings."
+msgstr ""
+"Вы уверены, что хотите скрыть изображение баннера? Вы можете повторно "
+"включить его в настройках Системы."
+
+msgid "Are you sure you want to remove this email from the queue?"
+msgstr "Вы уверены, что хотите удалить это письмо из очереди?"
+
+msgid ""
+"Are you sure you want to resume the queue? Make sure you have fixed the "
+"issue that caused the errors."
+msgstr ""
+"Вы уверены, что хотите возобновить очередь? Make уверен, что вы исправили "
+"проблему, которая вызвала ошибки."
+
+msgid "Assign %s Role"
+msgstr "Назначение %s"
+
+msgid "Atleast 8 Character"
+msgstr "Не менее 8 характеров"
+
+msgid "Auto-delete old mail records"
+msgstr "Автоматическое удаление старых почтовых записей"
+
+msgid ""
+"Automatically checks your email configuration including DNS records (SPF, "
+"DKIM, DMARC, MX), SMTP settings, and sender configuration. Provides a "
+"deliverability score (0-100) and specific recommendations for improving "
+"email delivery and avoiding spam filters."
+msgstr ""
+"Автоматически проверяет конфигурацию электронной почты, включая записи DNS "
+"(SPF, DKIM, DMARC, MX), настройки SMTP и конфигурацию отправителя. "
+"Предоставляет оценку доставки (0-100) и конкретные рекомендации по улучшению"
+" доставки электронной почты и предотвращению спам-фильтров."
+
+msgid ""
+"Automatically delete mail records older than the specified number of days to"
+" save database space."
+msgstr ""
+"Автоматически удалять почтовые записи старше указанного количества дней для "
+"сохранения места в базе данных."
+
+msgid ""
+"Automatically wrap all WooCommerce emails (order confirmations, shipping "
+"notifications, etc.) with the MailPN email template. Requires WooCommerce "
+"plugin to be active. Adds header/footer, applies custom styling, and logs "
+"all sends."
+msgstr ""
+"Автоматически оберните все электронные письма WooCommerce (подтверждения "
+"заказов, уведомления о доставке и т. Д.) шаблоном электронной почты MailPN. "
+"Требует активировать плагин WooCommerce. Добавляет заголовок / футер, "
+"применяет пользовательский стиль и регистрирует все отправки."
+
+msgid ""
+"Automatically wrap all WordPress core emails (password change, email change,"
+" admin notifications, etc.) with the MailPN email template. Adds "
+"header/footer, makes links clickable, removes [Site Name] from subjects, and"
+" logs all sends."
+msgstr ""
+"Автоматически оберните все основные электронные письма WordPress (изменение "
+"пароля, изменение электронной почты, уведомления администратора и т. Д.) "
+"шаблоном электронной почты MailPN. Добавляет заголовок / футер, делает "
+"ссылки кликабельными, удаляет [Site Name] из субъектов и регистрирует все "
+"отправки."
+
+msgid "Back"
+msgstr "Назад"
+
+msgid "Background color for buttons in emails. Default: #2271b1"
+msgstr "Цвет фона для кнопок в электронных письмах. По умолчанию: #2271b1"
+
+msgid "Background color for email footer section. Default: #ffffff (white)"
+msgstr ""
+"Фоновый цвет для раздела нижнего колонтитула электронной почты. По "
+"умолчанию: #ffffff (белый)"
+
+msgid "Background color for email header section. Default: #ffffff (white)"
+msgstr ""
+"Фоновый цвет для раздела заголовка электронной почты. По умолчанию: #ffffff "
+"(белый)"
+
+msgid "Background color for the email content. Default: #ffffff (white)"
+msgstr ""
+"Фоновый цвет для содержимого электронной почты. По умолчанию: #ffffff "
+"(белый)"
+
+msgid "Base font size for desktop email viewing. Default: 14px"
+msgstr ""
+"Размер базового шрифта для просмотра электронной почты на рабочем столе. По "
+"умолчанию: 14px"
+
+msgid ""
+"Base font size for mobile email viewing (screens under 600px). Default: 14px"
+msgstr ""
+"Размер базового шрифта для просмотра мобильной электронной почты (экраны под"
+" 600px). По умолчанию: 14px"
+
+msgid "Based on current rate limit:"
+msgstr "На основе текущего лимита ставок:"
+
+msgid "Batch"
+msgstr "Щелчок"
+
+msgid "Blacklist Check"
+msgstr "Blacklist Проверить"
+
+msgid ""
+"Border radius for buttons. 0 = square, higher values = more rounded. "
+"Default: 4px"
+msgstr ""
+"Пограничный радиус для кнопок. 0 = квадрат, более высокие значения = более "
+"округлая. По умолчанию: 4px"
+
+msgid "Button Background Color"
+msgstr "Ноутбук Background Color"
+
+msgid "Button Border Radius (px)"
+msgstr "Кнопка Граничный Радиус (px)"
+
+msgid "Button Example"
+msgstr "Пример кнопки"
+
+msgid "Button Text Color"
+msgstr "Цвет кнопки Text Color"
+
+msgid "Cancel"
+msgstr "отменять"
+
+msgid "Changes will be reflected in"
+msgstr "Изменения будут отражены в"
+
+msgid "Check Deliverability"
+msgstr "Проверить доставку"
+
+msgid ""
+"Check our documentation or use the tooltips throughout the interface for "
+"guidance."
+msgstr ""
+"Проверьте нашу документацию или используйте подсказки по всему интерфейсу "
+"для руководства."
+
+msgid "Clear Log"
+msgstr "Чистый лог"
+
+msgid "Clearing..."
+msgstr "Очистка..."
+
+msgid "Click \"Open Mail-Tester\" to get a unique test email address"
+msgstr ""
+"Нажмите «Открыть Mail-Tester», чтобы получить уникальный тестовый адрес "
+"электронной почты."
+
+msgid ""
+"Click \"Resend errors\" button below to retry sending to all failed "
+"recipients."
+msgstr ""
+"Нажмите кнопку «Отправить ошибки» ниже, чтобы повторно отправить всем "
+"неудавшимся получателям."
+
+msgid "Click rate (%s)"
+msgstr "Скорость кликов (%s)"
+
+msgid "Click Statistics"
+msgstr "Нажмите Статистика"
+
+msgid "Click tracking table not available."
+msgstr "Таблица отслеживания кликов недоступна."
+
+msgid "Clicked URL"
+msgstr "Нажмите URL"
+
+msgid "Clicks"
+msgstr "Кликнуть"
+
+msgid "Clicks (%s)"
+msgstr "Клики (%s)"
+
+msgid "Clicks by URL"
+msgstr "Клики по URL"
+
+msgid "Clicks Details"
+msgstr "Кликните детали"
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "Color for links in emails. Default: #2271b1"
+msgstr "Цвет для ссылок в электронной почте. По умолчанию: #2271b1"
+
+msgid "Color schemes"
+msgstr "Цветовые схемы"
+
+msgid "Colors"
+msgstr "Цвета"
+
+msgid "Configure Email Contents"
+msgstr "Настройка содержимого электронной почты"
+
+msgid "Configure Return-Path header for better bounce handling."
+msgstr "Настройка заголовка Return-Path для лучшей обработки отказов."
+
+msgid "Configure sender name and email address"
+msgstr "Настройка имени отправителя и адреса электронной почты"
+
+msgid "Configure SMTP host, port, and security"
+msgstr "Настройка SMTP-хоста, порта и безопасности"
+
+msgid ""
+"Configure SMTP in Settings → SMTP Configuration. Use services like Gmail, "
+"SendGrid, or Mailgun for better deliverability."
+msgstr ""
+"Настройка SMTP в настройках → Конфигурация SMTP. Используйте такие сервисы, "
+"как Gmail, SendGrid или Mailgun для лучшей доставки."
+
+msgid ""
+"Configure SMTP settings to ensure reliable email delivery. Connect to Gmail,"
+" Outlook, or any custom SMTP server."
+msgstr ""
+"Настройка настроек SMTP для обеспечения надежной доставки электронной "
+"почты.Подключитесь к Gmail, Outlook или любому пользовательскому серверу "
+"SMTP."
+
+msgid "Configure the design of the plugin."
+msgstr "Настройте дизайн плагина."
+
+msgid ""
+"Configure the URL slugs for the custom post types registered by this plugin."
+msgstr ""
+"Настройте URL-слаги для пользовательских типов сообщений, зарегистрированных"
+" этим плагином."
+
+msgid ""
+"Configure your SMTP server settings for sending emails. To set up SMTP: 1) "
+"Enable SMTP by checking the \"Enable SMTP\" checkbox, 2) Enter your SMTP "
+"Host (e.g., smtp.gmail.com for Gmail, smtp.mail.yahoo.com for Yahoo), 3) Set"
+" the SMTP Port (commonly 587 for TLS or 465 for SSL), 4) Select the Security"
+" type (TLS, SSL, or None), 5) If your server requires authentication, enable"
+" \"SMTP Authentication\" and enter your Username and Password (for Gmail, "
+"you must use an App Password, not your regular password), 6) Optionally set "
+"the From Email and From Name that will appear as the sender. After "
+"configuration, test your settings by sending a test email."
+msgstr ""
+"Настройте настройки SMTP-сервера для отправки электронных писем. Чтобы "
+"настроить SMTP: 1) Включить SMTP, проверив флажок «Включить SMTP», 2) "
+"Введите свой хостинг SMTP (например, smtp.gmail.yahoo.com для Gmail, "
+"smtp.mail.yahoo.com для Yahoo), 3) Установите порт SMTP (обычно 587 для TLS "
+"или 465 для SSL), 4) Выберите тип безопасности (TLS, SSL или None), 5) Если "
+"вашему серверу требуется аутентификация, включите «SMTP Authentication» и "
+"введите свое имя пользователя и пароль (для Gmail, вы должны использовать "
+"пароль приложения, а не обычный пароль), 6) Опционально установите От "
+"электронной почты и от имени, которое появится в качестве отправителя. После"
+" настройки проверьте свои настройки, отправив тестовое электронное письмо."
+
+msgid "Configured"
+msgstr "сконфигурированный"
+
+msgid "Configured: %s"
+msgstr "Настроенный: %s"
+
+msgid "Consecutive errors"
+msgstr "Последовательные ошибки"
+
+msgid "Consecutive errors limit"
+msgstr "Ограничение последовательных ошибок"
+
+msgid ""
+"Consider adding a text/plain version alongside HTML for better compatibility"
+" and deliverability. Many spam filters prefer multipart emails."
+msgstr ""
+"Подумайте о добавлении текстовой / простой версии вместе с HTML для лучшей "
+"совместимости и доставки. Многие спам-фильтры предпочитают многочастные "
+"электронные письма."
+
+msgid ""
+"Consider disabling \"Enable open tracking\" in Settings → Email mechanics to"
+" improve deliverability. Spam filters penalize JavaScript in emails."
+msgstr ""
+"Рассмотрите возможность отключения «Включить открытое отслеживание» в "
+"настройках → Механика электронной почты для улучшения доставки. Спам-фильтры"
+" наказывают JavaScript в электронных письмах."
+
+msgid ""
+"Contact your email provider or hosting to enable DKIM signing. They will "
+"provide DNS records to add to your domain."
+msgstr ""
+"Свяжитесь с вашим поставщиком электронной почты или хостингом, чтобы "
+"включить подпись DKIM. Они предоставят записи DNS для добавления в ваш "
+"домен."
+
+msgid "Contact your hosting provider to configure MX records for your domain."
+msgstr ""
+"Свяжитесь с вашим хостинг-провайдером, чтобы настроить записи MX для вашего "
+"домена."
+
+msgid "Content"
+msgstr "Контент"
+
+msgid "Content from mail template"
+msgstr "Содержание из почтового шаблона"
+
+msgid "Content from mail template (queued)"
+msgstr "Содержание из почтового шаблона (очередь)"
+
+msgid "Control sending rates and daily limits"
+msgstr "Контроль скорости отправки и ежедневных лимитов"
+
+msgid "Cookie consent and GDPR compliance."
+msgstr "Согласие на использование файлов cookie и соблюдение GDPR."
+
+msgid "Copy the email address (e.g., test-xxxxx@srv1.mail-tester.com)"
+msgstr ""
+"Копировать адрес электронной почты (например, test-xxxxx@srv1.mail-"
+"tester.com)"
+
+msgid ""
+"Could not detect SPF validation in headers. This might indicate the headers "
+"are incomplete."
+msgstr ""
+"Не удалось обнаружить валидацию SPF в заголовках. Это может указывать на то,"
+" что заголовки неполные."
+
+msgid "CPT Slugs"
+msgstr "Слизняки CPT"
+
+msgid "Create and manage unlimited email templates"
+msgstr "Создавать и управлять неограниченными шаблонами электронной почты"
+
+msgid "Create email templates under \"Mail\" menu"
+msgstr "Создайте шаблоны электронной почты в меню «Почта»"
+
+msgid "Create new password"
+msgstr "Создайте новый пароль"
+
+msgid "Created Date"
+msgstr "Созданная дата"
+
+msgid "CRM with AI-powered WhatsApp and Instagram chat."
+msgstr "CRM с поддержкой AI WhatsApp и чатом Instagram."
+
+msgid "Custom CSS"
+msgstr "Пользовательский CSS"
+
+msgid "Custom Email"
+msgstr "Пользовательская почта"
+
+msgid "Custom Password reset email"
+msgstr "Пользовательский пароль сброс электронной почты"
+
+msgid "Custom reasons to receive email block"
+msgstr "Пользовательские причины для получения блокировки электронной почты"
+
+msgid "Customize Email Design"
+msgstr "Настройка Email Design"
+
+msgid ""
+"Customize the appearance of your emails including fonts, colors, and "
+"formats."
+msgstr ""
+"Настройте внешний вид ваших электронных писем, включая шрифты, цвета и "
+"форматы."
+
+msgid "Daily"
+msgstr "Ежедневно"
+
+msgid "Date"
+msgstr "Дата"
+
+msgid "Date and Time Sent"
+msgstr "Дата и время отправлены"
+
+msgid "Date and time when email was sent"
+msgstr "Дата и время, когда была отправлена электронная почта"
+
+msgid "Date sent"
+msgstr "Дата отправления"
+
+msgid "Date:"
+msgstr "Дата:"
+
+msgid "Days"
+msgstr "Дни"
+
+msgid "Days to keep mail records"
+msgstr "Дни для хранения почтовых записей"
+
+msgid "Default text color for email content. Default: #333333"
+msgstr ""
+"Цвет текста по умолчанию для содержимого электронной почты. По умолчанию: "
+"#333333"
+
+msgid ""
+"Default values are already optimized for good readability on both desktop "
+"and mobile devices."
+msgstr ""
+"Значения по умолчанию уже оптимизированы для хорошей читаемости как на "
+"настольных, так и на мобильных устройствах."
+
+msgid "Delay unit"
+msgstr "Отделение задержки"
+
+msgid "Delay value"
+msgstr "Задержка стоимости"
+
+msgid "Deleted user"
+msgstr "Удаленный пользователь"
+
+msgid "Deleted user."
+msgstr "Удаленный пользователь."
+
+msgid "Deliverability Analysis"
+msgstr "Анализ эффективности"
+
+msgid "Deliverability Score"
+msgstr "Оценка достижимости"
+
+msgid "Deliverability Test from %s"
+msgstr "Тест на доставку от %s"
+
+msgid "Design"
+msgstr "Дизайн"
+
+msgid "Desktop"
+msgstr "рабочий стол"
+
+msgid "Desktop Font Size (px)"
+msgstr "Размер шрифта рабочего стола (px)"
+
+msgid "DKIM record found"
+msgstr "Найдена запись DKIM"
+
+msgid "DKIM record not found. DKIM helps prevent email spoofing."
+msgstr ""
+"DKIM не найдена. DKIM помогает предотвратить подделку электронной почты."
+
+msgid "DKIM result not found in headers"
+msgstr "Результат DKIM не найден в заголовках"
+
+msgid "DKIM Result: %s"
+msgstr "Результат DKIM: %s"
+
+msgid ""
+"DKIM signature not detected. Consider enabling DKIM signing for better email"
+" authentication."
+msgstr ""
+"Подпись DKIM не обнаружена. Подумайте о том, чтобы позволить подписи DKIM "
+"для лучшей аутентификации электронной почты."
+
+msgid ""
+"DKIM signature verification failed. Ensure DKIM is properly configured on "
+"your email server."
+msgstr ""
+"Проверка подписи DKIM не удалась. Убедитесь, что DKIM правильно настроен на "
+"вашем сервере электронной почты."
+
+msgid "DMARC not configured. Recommended for better deliverability."
+msgstr "DMARC не настроен. Рекомендован для лучшей доставки."
+
+msgid "DMARC policy configured"
+msgstr "Политика DMARC сконфигурирована"
+
+msgid "DMARC Result: %s"
+msgstr "Результат DMARC: %s"
+
+msgid "DMARC validation failed. Review your DMARC policy and alignment."
+msgstr ""
+"Проверка DMARC не удалась. Просмотрите свою политику и выравнивание DMARC."
+
+msgid "DNS Records"
+msgstr "DNS Records"
+
+msgid "Draft"
+msgstr "Проект"
+
+msgid "Dynamic content ($%s)"
+msgstr "Динамический контент (%s)"
+
+msgid "Each day"
+msgstr "Каждый день"
+
+msgid "Each hour"
+msgstr "Каждый час"
+
+msgid "Each month"
+msgstr "Каждый месяц"
+
+msgid "Each new content"
+msgstr "Каждый новый контент"
+
+msgid "Each week"
+msgstr "Каждую неделю"
+
+msgid "Each year"
+msgstr "Каждый год"
+
+msgid "Edit audio"
+msgstr "Редактировать аудио"
+
+msgid "Edit audios"
+msgstr "Редактировать аудио"
+
+msgid "Edit file"
+msgstr "Редактировать файл"
+
+msgid "Edit files"
+msgstr "Редактировать файлы"
+
+msgid "Edit image"
+msgstr "Редактировать изображение"
+
+msgid "Edit images"
+msgstr "Редактировать изображения"
+
+msgid "Edit Mail category"
+msgstr "Категория Почта"
+
+msgid "Edit Mail record"
+msgstr "Редактировать Mail Record"
+
+msgid "Edit Mail Record category"
+msgstr "Категория Mail Record"
+
+msgid "Edit Mail template"
+msgstr "Шаблон Mail"
+
+msgid "Edit video"
+msgstr "Редактировать видео"
+
+msgid "Edit videos"
+msgstr "Редактировать видео"
+
+msgid ""
+"Effortlessly manage your email campaigns with our WordPress Email Management"
+" Plugin. Schedule, send, and track emails directly from your dashboard to "
+"engage your audience like never before."
+msgstr ""
+"Усиленно управляйте своими кампаниями по электронной почте с помощью нашего "
+"плагина управления электронной почтой WordPress. Расписание, отправка и "
+"отслеживание электронных писем непосредственно с вашей панели инструментов "
+"для привлечения вашей аудитории как никогда раньше."
+
+msgid "Email"
+msgstr "Электронная почта"
+
+msgid ""
+"Email added to queue for retry. It will be sent at the next processing "
+"cycle."
+msgstr ""
+"Электронная почта, добавленная в очередь для повторного использования. Она "
+"будет отправлена на следующем цикле обработки."
+
+msgid "Email address"
+msgstr "Адрес электронной почты"
+
+msgid "Email after purchase"
+msgstr "Электронная почта после покупки"
+
+msgid "Email Background Color"
+msgstr "Email Фоновый цвет"
+
+msgid "Email configuration error"
+msgstr "Ошибка конфигурации электронной почты"
+
+msgid "Email Configuration:"
+msgstr "Конфигурация электронной почты:"
+
+msgid "Email content"
+msgstr "Содержание электронной почты"
+
+msgid "Email content not available."
+msgstr "Содержимое электронной почты недоступно."
+
+msgid "Email contents"
+msgstr "Содержимое электронной почты"
+
+msgid "Email contents after password creation link"
+msgstr "Содержимое электронной почты после создания пароля"
+
+msgid "Email contents after reset password link"
+msgstr "Содержимое электронной почты после сброса ссылки пароля"
+
+msgid "Email contents before password creation link"
+msgstr "Содержимое электронной почты перед созданием пароля"
+
+msgid "Email contents before reset password link"
+msgstr "Содержимое электронной почты перед сбросом ссылки пароля"
+
+msgid "Email Deliverability Test"
+msgstr "Тест на доставляемость электронной почты"
+
+msgid "Email Design"
+msgstr "Дизайн электронной почты"
+
+msgid "Email distribution"
+msgstr "Распределение электронной почты"
+
+msgid "Email error log cleared successfully"
+msgstr "Журнал ошибок электронной почты успешно очищен"
+
+msgid "Email Font Family"
+msgstr "Семейство шрифтов Email"
+
+msgid "Email Headers"
+msgstr "Заголовки электронной почты"
+
+msgid "Email headers (From, Reply-To, CC, BCC)"
+msgstr "Заголовки электронной почты (From, Reply-To, CC, BCC)"
+
+msgid "Email HTML Content"
+msgstr "HTML контент по электронной почте"
+
+msgid "Email HTML content"
+msgstr "Email HTML контент"
+
+msgid "Email legal address"
+msgstr "Юридический адрес электронной почты"
+
+msgid "Email max width (px)"
+msgstr "Email max width (px)"
+
+msgid "Email mechanics"
+msgstr "Механика электронной почты"
+
+msgid "Email not found."
+msgstr "Электронная почта не найдена."
+
+msgid "Email not sent. Errors have been found."
+msgstr "Электронная почта не отправлена, ошибки найдены."
+
+msgid "Email Notifications"
+msgstr "Уведомления по электронной почте"
+
+msgid "Email plain text content"
+msgstr "Email Простой текстовый контент"
+
+msgid "Email Scanner - Test Email"
+msgstr "Email Scanner - тест электронной почты"
+
+msgid "Email Security & Deliverability"
+msgstr "Безопасность и доставка электронной почты"
+
+msgid "Email sending failed"
+msgstr "Отправка электронной почты не удалась"
+
+msgid "Email sent by email address."
+msgstr "Электронная почта, отправленная по адресу электронной почты."
+
+msgid "Email sent from code"
+msgstr "Электронная почта, отправленная с кода"
+
+msgid "Email Statistics"
+msgstr "Статистика электронной почты"
+
+msgid "Email Subject"
+msgstr "Тема электронной почты"
+
+msgid "Email subject line"
+msgstr "Тема письма"
+
+msgid "Email subtitle"
+msgstr "Подзаголовок электронной почты"
+
+msgid "Email template is not available or not published"
+msgstr "Шаблон электронной почты недоступен или не опубликован"
+
+msgid "Email Text Content"
+msgstr "Email текстовый контент"
+
+msgid "Email type"
+msgstr "Тип электронной почты"
+
+msgid "Email verification code"
+msgstr "Код проверки электронной почты"
+
+msgid "emails every 10 min"
+msgstr "Электронные письма каждые 10 минут"
+
+msgid "emails every 10 minutes"
+msgstr "Электронные письма каждые 10 минут"
+
+msgid "emails every ten minutes"
+msgstr "Электронные письма каждые десять минут"
+
+msgid "Emails opened"
+msgstr "Открылись электронные письма"
+
+msgid "Emails opened (%s)"
+msgstr "Открытые электронные письма (%s)"
+
+msgid "Emails sent"
+msgstr "Отправленные электронные письма"
+
+msgid "emails sent"
+msgstr "Электронные письма отправлены"
+
+msgid "Emails sent (%s)"
+msgstr "Отправлено письмо (%s)"
+
+msgid "Emails sent as HTML only"
+msgstr "Электронные письма, отправленные только как HTML"
+
+msgid "Emails sent every ten minutes"
+msgstr "Электронные письма отправляются каждые десять минут"
+
+msgid "emails/day"
+msgstr "Электронные письма / день"
+
+msgid "Enable click tracking"
+msgstr "Включить click tracking"
+
+msgid "Enable delayed sending"
+msgstr "Возможность отсрочки отправки"
+
+msgid "Enable if your SMTP server requires authentication."
+msgstr "Включите, если ваш SMTP-сервер требует аутентификации."
+
+msgid "Enable open tracking"
+msgstr "Открытое отслеживание"
+
+msgid "Enable SMTP"
+msgstr "Включите SMTP"
+
+msgid ""
+"Enable SMTP for sending emails instead of using the default mail() function."
+msgstr ""
+"Включите SMTP для отправки электронных писем вместо использования функции "
+"почтовой рассылки по умолчанию."
+
+msgid "Enhance your workflow with these companion plugins."
+msgstr "Улучшите рабочий процесс с помощью этих плагинов-компаньонов."
+
+msgid "Enter delay value"
+msgstr "Введите значение задержки"
+
+msgid "Enter email or name..."
+msgstr "Введите e-mail или имя..."
+
+msgid "Enterprise legal name"
+msgstr "Юридическое название предприятия"
+
+msgid "Error activating plugin."
+msgstr "Ошибка активации плагина."
+
+msgid "Error Details"
+msgstr "Подробности ошибки"
+
+msgid "Error exporting settings."
+msgstr "Ошибка экспортирования настроек."
+
+msgid "Error importing settings."
+msgstr "Ошибка импорта настроек."
+
+msgid "Error installing plugin."
+msgstr "Ошибка установки плагина."
+
+msgid "Error log has been cleared"
+msgstr "Журнал ошибок был очищен"
+
+msgid "Error Message"
+msgstr "Сообщение об ошибке"
+
+msgid "Error message if email failed to send"
+msgstr "Ошибка, если электронная почта не смогла отправить"
+
+msgid "Error saving form."
+msgstr "Ошибка сохранения формы."
+
+msgid "Estimated completion: %s (%s)"
+msgstr "Оценочное завершение: %s (%s)"
+
+msgid "Estimated daily capacity"
+msgstr "Расчетная суточная емкость"
+
+msgid "Every 10 minutes"
+msgstr "каждые 10 минут"
+
+msgid "Everybody will receive"
+msgstr "Каждый получит"
+
+msgid "Exception emails"
+msgstr "Исключение email"
+
+msgid "Exception emails addresses"
+msgstr "Исключение адресов электронной почты"
+
+msgid "Exception emails addresses list"
+msgstr "Исключение адреса электронной почты список"
+
+msgid "Exception emails domains"
+msgstr "Исключение почтовых доменов"
+
+msgid "Exception emails domains list"
+msgstr "Исключение из списка доменов электронной почты"
+
+msgid "Expires: %s"
+msgstr "Разработчик: %s"
+
+msgid "Export settings"
+msgstr "Экспортные настройки"
+
+msgid "External Service Test"
+msgstr "Внешний сервисный тест"
+
+msgid "External Service Test (Optional)"
+msgstr "Тест внешнего сервиса (факультативно)"
+
+msgid "Failed"
+msgstr "неудачник"
+
+msgid "Failed to send"
+msgstr "Не удалось отправить"
+
+msgid "Failed to send test email"
+msgstr "Не удалось отправить тестовый e-mail"
+
+msgid "Features included:"
+msgstr "В число этих функций входят:"
+
+msgid "File"
+msgstr "Файлы"
+
+msgid "Finish Tutorial"
+msgstr "Финишный учебник"
+
+msgid "First of all, access the url below and use any of these credentials:"
+msgstr ""
+"Прежде всего, зайдите в URL ниже и используйте любой из этих учетных данных:"
+
+msgid "Follow us to keep in touch."
+msgstr "Следуйте за нами, чтобы оставаться на связи."
+
+msgid "Font size for H1 headings. Default: 22px"
+msgstr "Размер шрифта для заголовков H1. По умолчанию: 22px"
+
+msgid "Font size for H2 headings. Default: 18px"
+msgstr "Размер шрифта для заголовков H2. По умолчанию: 18px"
+
+msgid "Font size for H3 headings. Default: 16px"
+msgstr "Размер шрифта для заголовков H3. По умолчанию: 16px"
+
+msgid "fonts, sizes, colors"
+msgstr "шрифты, размеры, цвета"
+
+msgid "Footer Background Color"
+msgstr "Цвет фона для пенопласта"
+
+msgid "Footer Text Color"
+msgstr "Цвет текста в стиле Foter"
+
+msgid "Force send now"
+msgstr "Сила посылает"
+
+msgid "Format all WooCommerce emails"
+msgstr "Формат всех писем WooCommerce"
+
+msgid "Format all WordPress emails"
+msgstr "Формат всех писем WordPress"
+
+msgid "Found"
+msgstr "Найдено"
+
+msgid "Found %d email send(s) through mailpn"
+msgstr "Найдено почтовое сообщение %d send(s) through mailpn"
+
+msgid "From Email (SMTP)"
+msgstr "Электронная почта (SMTP)"
+
+msgid "From email not configured or invalid"
+msgstr "От электронной почты не настроены или недействительны"
+
+msgid "From Name (SMTP)"
+msgstr "От имени (SMTP)"
+
+msgid "From time to time"
+msgstr "Время от времени"
+
+msgid "From:"
+msgstr "Из:"
+
+msgid "Full SMTP configuration and customization"
+msgstr "Полная конфигурация SMTP и настройка"
+
+msgid "General plugin settings, slugs, and user roles."
+msgstr "Общие настройки плагина, слаги и роли пользователей."
+
+msgid "Get Started"
+msgstr "Начинай."
+
+msgid "Global Error Log"
+msgstr "Глобальный журнал ошибок"
+
+msgid "Go back to Mail-Tester and click \"Then check your score\" to see results"
+msgstr ""
+"Вернитесь к Mail-Tester и нажмите «Тогда проверьте свой счет», чтобы увидеть"
+" результаты."
+
+msgid ""
+"Go back to Mail-Tester and click \"Then check your score\" to see your "
+"deliverability report."
+msgstr ""
+"Вернитесь к Mail-Tester и нажмите «Тогда проверьте свой счет», чтобы увидеть"
+" отчет о доставке."
+
+msgid "Go to MailPN templates"
+msgstr "Зайдите в шаблоны MailPN"
+
+msgid "Go to Settings → Email contents and configure \"From Email\" field."
+msgstr ""
+"Перейдите в Настройки → Содержимое электронной почты и настройте поле «Из "
+"электронной почты»."
+
+msgid ""
+"Go to Settings → Email contents and configure a valid email address in "
+"\"From Email\" field."
+msgstr ""
+"Перейдите в Настройки → Содержимое электронной почты и настройте "
+"действительный адрес электронной почты в поле «Из электронной почты»."
+
+msgid "Go to templates"
+msgstr "Перейти к шаблонам"
+
+msgid "H1 Heading Size (px)"
+msgstr "H1 Размер заголовка (px)"
+
+msgid "H2 Heading Size (px)"
+msgstr "H2 Размер заголовка (px)"
+
+msgid "H3 Heading Size (px)"
+msgstr "H3 Размер заголовка (px)"
+
+msgid "Header & Footer"
+msgstr "Заголовок и фотоаппарат"
+
+msgid "Header Background Color"
+msgstr "Заголовок Фон цвет"
+
+msgid "Headers"
+msgstr "Заголовки"
+
+msgid "Hello"
+msgstr "Привет"
+
+msgid "Hide image"
+msgstr "Спрятать изображение"
+
+msgid "History"
+msgstr "История"
+
+msgid "Host is empty"
+msgstr "Хозяин пустой"
+
+msgid "Hourly"
+msgstr "Почасово"
+
+msgid "Hours"
+msgstr "Часы"
+
+msgid "hours"
+msgstr "часы"
+
+msgid "How to get email headers:"
+msgstr "Как получить заголовки электронной почты:"
+
+msgid "How to use Mail-Tester:"
+msgstr "Как использовать Mail-Tester:"
+
+msgid "https://padresenlanube.com/"
+msgstr "https://padresenlanube.com/"
+
+msgid "https://padresenlanube.com/plugins/mailpn/"
+msgstr "https://padresenlanube.com/plugins/mailpn/"
+
+msgid "ID of the post/page where the email was sent from"
+msgstr "ID поста / страницы, с которой было отправлено электронное письмо"
+
+msgid ""
+"If enabled, the welcome email will be sent after a specified delay instead "
+"of immediately upon user registration."
+msgstr ""
+"Если включено, приветственное письмо будет отправлено после указанной "
+"задержки, а не сразу после регистрации пользователя."
+
+msgid ""
+"If multiple welcome emails target the same user through different roles, "
+"only the first priority email will be sent. This prevents users with "
+"multiple roles from receiving duplicate welcome sequences."
+msgstr ""
+"Если несколько приветственных писем нацелены на одного и того же "
+"пользователя через разные роли, будет отправлено только первое приоритетное "
+"электронное письмо. Это предотвращает получение дубликатов приветственных "
+"последовательностей пользователями с несколькими ролями."
+
+msgid ""
+"If you activate this option the plugin will remove all options on "
+"deactivation. Please, be careful. This process cannot be undone."
+msgstr ""
+"Если вы активируете эту опцию, плагин удалит все опции при деактивации. "
+"Пожалуйста, будьте осторожны. Этот процесс не может быть отменен."
+
+msgid ""
+"If you complete this field the contents after the password creation link of "
+"the email will be customized with your information."
+msgstr ""
+"Если вы заполните это поле, содержимое после создания пароля ссылка на "
+"электронное письмо будет настроена с вашей информацией."
+
+msgid ""
+"If you complete this field the contents after the reset password link of the"
+" email will be customized with your information."
+msgstr ""
+"Если вы заполните это поле, содержимое после сброса ссылки пароля "
+"электронной почты будет настроено с вашей информацией."
+
+msgid ""
+"If you complete this field the contents before the password creation link of"
+" the email will be customized with your information."
+msgstr ""
+"Если вы заполните это поле, содержимое до создания пароля ссылка на "
+"электронное письмо будет настроена с вашей информацией."
+
+msgid ""
+"If you complete this field the contents before the reset password link of "
+"the email will be customized with your information."
+msgstr ""
+"Если вы заполните это поле, содержимое до сброса пароля ссылки на "
+"электронное письмо будет настроено с вашей информацией."
+
+msgid "If you didn't make this request, ignore this email or"
+msgstr "Если вы не сделали этот запрос, проигнорируйте это письмо или"
+
+msgid ""
+"If you select this option, the email will be active only in the temporal "
+"frame selected, after the date and time start, and before the date and time "
+"end."
+msgstr ""
+"Если вы выберете эту опцию, электронная почта будет активна только в "
+"выбранном временном кадре, после даты и времени начала, а также до даты и "
+"окончания времени."
+
+msgid ""
+"If you turn on this options the system will activate users notifications "
+"automatically on new accounts creation. It implieas that contacts will "
+"receive platform communications from the their user creation. Please, take "
+"into account to add this feature in your policies pages."
+msgstr ""
+"Если вы включите эти опции, система автоматически активирует уведомления "
+"пользователей о создании новых учетных записей. Это означает, что контакты "
+"будут получать сообщения платформы от их создания пользователя. Пожалуйста, "
+"учитывайте возможность добавления этой функции на страницах политик."
+
+msgid "Imminent"
+msgstr "Неизбежный"
+
+msgid "Import settings"
+msgstr "Условия импорта"
+
+msgid "In a specific date"
+msgstr "В конкретную дату"
+
+msgid "In a specific day each month"
+msgstr "В определенный день каждый месяц"
+
+msgid "In a specific day each week"
+msgstr "В определенный день каждую неделю"
+
+msgid "In a specific hour each day"
+msgstr "В определенный час каждый день"
+
+msgid "In a specific minute each hour"
+msgstr "В определённую минуту каждый час"
+
+msgid "In a specific month each year"
+msgstr "В определенный месяц каждый год"
+
+msgid "In a specific week each year"
+msgstr "В определенную неделю каждый год"
+
+msgid "In queue"
+msgstr "В очереди"
+
+msgid "Inline HTML content"
+msgstr "Встроенный HTML контент"
+
+msgid "Install"
+msgstr "устанавливать"
+
+msgid "Installing..."
+msgstr "Установка..."
+
+msgid "Invalid email template."
+msgstr "Недействительный шаблон электронной почты."
+
+msgid "Invalid JSON file."
+msgstr "Недействительный файл JSON."
+
+msgid "Invalid parameters."
+msgstr "Недействительные параметры."
+
+msgid "Invalid record data"
+msgstr "Недействительные данные о записи"
+
+msgid "Invalid role specified."
+msgstr "Недействительная роль уточняется."
+
+msgid "Invalid token."
+msgstr "Недействительный токен."
+
+msgid "Invalid user."
+msgstr "Недействительный пользователь."
+
+msgid "IP address of originating server"
+msgstr "IP-адрес исходного сервера"
+
+msgid ""
+"It looks like the link followed has expired. Please, set your notification "
+"preferences."
+msgstr ""
+"Похоже, что ссылка на него истекла. Пожалуйста, установите свои предпочтения"
+" в уведомлении."
+
+msgid "Just now"
+msgstr "Только сейчас."
+
+msgid "Last 24 hours"
+msgstr "Последние 24 часа"
+
+msgid "Last 24 hours trend"
+msgstr "Последние 24 часа тренд"
+
+msgid "Last 30 days"
+msgstr "Последние 30 дней"
+
+msgid "Last 30 days trend"
+msgstr "Последние 30 дней тренд"
+
+msgid "Last 7 days"
+msgstr "Последние 7 дней"
+
+msgid "Last 7 days trend"
+msgstr "Последние 7 дней тренд"
+
+msgid "Last scan: %s"
+msgstr "Оригинальное название: %s"
+
+msgid "Last sent"
+msgstr "Последний раз отправлено"
+
+msgid "Last sent: %s"
+msgstr "Оригинальное название: %s"
+
+msgid "Last year"
+msgstr "В прошлом году"
+
+msgid "Last year trend"
+msgstr "В прошлом году тренд"
+
+msgid "Legal name"
+msgstr "Юридическое название"
+
+msgid ""
+"Let us guide you through the main features of this powerful email management"
+" plugin."
+msgstr ""
+"Давайте проведем вас через основные функции этого мощного плагина для "
+"управления электронной почтой."
+
+msgid "Line"
+msgstr "Линия"
+
+msgid "Line Height"
+msgstr "Линия высота"
+
+msgid ""
+"Line height for email content. Use decimals like 1.4 or percentages like "
+"140%. Default: 1.4"
+msgstr ""
+"Высота строки для содержимого электронной почты. Используйте десятичные "
+"числа, такие как 1,4 или проценты, такие как 140%. По умолчанию: 1.4"
+
+msgid "Link Color"
+msgstr "Цвет ссылки"
+
+msgid "List-Unsubscribe header configured for all emails"
+msgstr "List-Unsubscribe Header настроен для всех писем"
+
+msgid "Live Preview"
+msgstr "Live Preview"
+
+msgid "Live Preview:"
+msgstr "Live Preview:"
+
+msgid "Load all {count} errors"
+msgstr "Загрузите все ошибки {count}"
+
+msgid "Load more"
+msgstr "Загрузить больше"
+
+msgid "Loading"
+msgstr "загрузка"
+
+msgid "Loading error details..."
+msgstr "Подробности ошибки загрузки..."
+
+msgid "Loading statistics..."
+msgstr "Статистика загрузки..."
+
+msgid "Loading..."
+msgstr "Загрузка..."
+
+msgid "Login"
+msgstr "Логин"
+
+msgid "Lowercase & Uppercase"
+msgstr "Нижняя и верхняя полки"
+
+msgid "Mail addressee"
+msgstr "Адрес электронной почты"
+
+msgid "Mail attachments"
+msgstr "Вложения в почту"
+
+msgid "Mail categories"
+msgstr "Категории почты"
+
+msgid "Mail details"
+msgstr "Почтовые детали"
+
+msgid "Mail HTML content"
+msgstr "Mail HTML контент"
+
+msgid "Mail Method:"
+msgstr "Почтовый метод:"
+
+msgid "Mail record"
+msgstr "Почтовый рекорд"
+
+msgid "Mail Record categories"
+msgstr "Категории почтовых записей"
+
+msgid "Mail record description"
+msgstr "Описание почтовой записи"
+
+msgid "Mail records"
+msgstr "Почтовые записи"
+
+msgid ""
+"Mail records older than this number of days will be permanently deleted. "
+"Minimum: 30 days."
+msgstr ""
+"Почтовые записи старше этого числа дней будут навсегда удалены. Минимум: 30 "
+"дней."
+
+msgid "Mail sending end date"
+msgstr "Отправка почты дата окончания"
+
+msgid "Mail sending end time"
+msgstr "Время окончания почты"
+
+msgid "Mail sending start date"
+msgstr "Отправка почты дата начала"
+
+msgid "Mail sending start time"
+msgstr "Время начала отправки почты"
+
+msgid "Mail subject"
+msgstr "Тема письма"
+
+msgid "Mail Template"
+msgstr "Почтовый шаблон"
+
+msgid "Mail template"
+msgstr "Почтовый шаблон"
+
+msgid "Mail template description"
+msgstr "Описание шаблона Mail"
+
+msgid "Mail template details"
+msgstr "Шаблон Mail Sharp Подробнее"
+
+msgid "Mail templates"
+msgstr "Шаблоны почты"
+
+msgid "Mail Type"
+msgstr "Тип почты"
+
+msgid "Mailing Manager"
+msgstr "Почтовый менеджер"
+
+msgid "Mailing Manager - MAILPN Settings"
+msgstr "Менеджер рассылки - Настройки MAILPN"
+
+msgid "Mailing Manager - PN"
+msgstr "Менеджер почтовых отправлений - PN"
+
+msgid "Mailing Manager - PN Role"
+msgstr "Менеджер по почте - PN-роль"
+
+msgid "Main background color"
+msgstr "Основной цвет фона"
+
+msgid "Main blue color"
+msgstr "Основной синий цвет"
+
+msgid "Main border color"
+msgstr "Цвет границ"
+
+msgid "Main color"
+msgstr "Основной цвет"
+
+msgid "Main green color"
+msgstr "Основной зеленый цвет"
+
+msgid "Manage subscription"
+msgstr "Управление подпиской"
+
+msgid ""
+"Manage users who have email notifications enabled. Search for users, enable "
+"or disable their notifications, and view their sending history."
+msgstr ""
+"Управлять пользователями, у которых есть уведомления по электронной почте. "
+"Поиск пользователей, включение или отключение их уведомлений и просмотр "
+"истории их отправки."
+
+msgid ""
+"Manage which users have the Mailing Manager role. Users with this role can "
+"manage email campaigns and settings."
+msgstr ""
+"Управляйте тем, кто имеет роль Менеджера Почты. Пользователи с этой ролью "
+"могут управлять кампаниями и настройками электронной почты."
+
+msgid "Maps to --mailpn-bg-color-main"
+msgstr "Карты для --mailpn-bg-colormain"
+
+msgid "Maps to --mailpn-bg-color-main-alt"
+msgstr "Карты для --mailpn-bg-color-main-alt"
+
+msgid "Maps to --mailpn-border-color-main"
+msgstr "Карты для -mailpn-border-color-main"
+
+msgid "Maps to --mailpn-border-color-main-alt"
+msgstr "Карты для -mailpn-border-color-main-alt"
+
+msgid "Maps to --mailpn-color-main"
+msgstr "Карты для -mailpn-color-main"
+
+msgid "Maps to --mailpn-color-main-alt"
+msgstr "Карты для -mailpn-color-main-alt"
+
+msgid "Maps to --mailpn-color-main-blue"
+msgstr "Карты для -mailpn-color-main-blue"
+
+msgid "Maps to --mailpn-color-main-green"
+msgstr "Карты для -mailpn-color-main-green"
+
+msgid "Mark all as read"
+msgstr "Марка все читается"
+
+msgid "Mark as read"
+msgstr "Марка читать"
+
+msgid "Mark as unread"
+msgstr "Марк непрочитанный"
+
+msgid "Maximum emails sent per day"
+msgstr "Максимальное количество писем, отправленных в день"
+
+msgid ""
+"Maximum width for the email on large screens. The email will be responsive "
+"and adapt to smaller screens. Default: 700"
+msgstr ""
+"Максимальная ширина для электронной почты на больших экранах. Электронная "
+"почта будет отзывчивой и адаптируется к меньшим экранам. По умолчанию: 700"
+
+msgid "Minutes"
+msgstr "Минутки"
+
+msgid "Missing email ID."
+msgstr "Пропавший электронный адрес."
+
+msgid "Missing record ID"
+msgstr "Пропавший рекордный ID"
+
+msgid "Missing required parameters"
+msgstr "Недостающие требуемые параметры"
+
+msgid "Missing required parameters."
+msgstr "Отсутствие необходимых параметров."
+
+msgid "Mobile"
+msgstr "Мобильный"
+
+msgid "Mobile Font Size (px)"
+msgstr "Размер мобильного шрифта (px)"
+
+msgid "Monitor email activity in the Dashboard"
+msgstr "Мониторинг активности электронной почты в Dashboard"
+
+msgid "Monthly"
+msgstr "ежемесячно"
+
+msgid "Months"
+msgstr "Месяцы"
+
+msgid "MX records configured"
+msgstr "MX-записи сконфигурированы"
+
+msgid "MX records not found"
+msgstr "MX-записи не найдены"
+
+msgid "Need help?"
+msgstr "Нужна помощь?"
+
+msgid "Network error"
+msgstr "Сетевая ошибка"
+
+msgid "New Mail category"
+msgstr "Новая категория почты"
+
+msgid "New Mail Record category"
+msgstr "Новая категория Mail Record"
+
+msgid "New user"
+msgstr "Новый пользователь"
+
+msgid "New user creation welcome email"
+msgstr "Создание новых пользователей приветствуется по электронной почте"
+
+msgid "New users active notifications"
+msgstr "Активные уведомления новых пользователей"
+
+msgid "Newsletter"
+msgstr "Информационное письмо"
+
+msgid "Newsletter welcome email"
+msgstr "Информационный бюллетень Welcome email"
+
+msgid "Next"
+msgstr "Следующий"
+
+msgid "Next Batch"
+msgstr "Следующая партия"
+
+msgid "Next send:"
+msgstr "Следующий шлет:"
+
+msgid "Next: %s"
+msgstr "Разработчик: %s"
+
+msgid "No"
+msgstr "Нет."
+
+msgid "No content available"
+msgstr "Нет контента доступного"
+
+msgid "No data for this period."
+msgstr "Никаких данных за этот период."
+
+msgid "No email configured. Configure email in settings first."
+msgstr "Сначала настройте электронную почту в настройках."
+
+msgid "No email sends found through the mailpn system."
+msgstr "Никаких сообщений электронной почты, найденных через систему mailpn."
+
+msgid "No emails pending in queue"
+msgstr "Никаких писем в очереди"
+
+msgid "No emails sent in the last 7 days."
+msgstr "За последние 7 дней не было отправлено ни одного электронного письма."
+
+msgid "No error details available"
+msgstr "Нет никаких сведений об ошибках"
+
+msgid "No errors in log"
+msgstr "Никаких ошибок в log"
+
+msgid "No file found"
+msgstr "Не найдено ни одного файла"
+
+msgid "No file uploaded"
+msgstr "Файл не загружается"
+
+msgid "No headers provided"
+msgstr "Заголовки не предусмотрены"
+
+msgid "No images uploaded"
+msgstr "Никаких изображений не загружается"
+
+msgid "No mail server configured (sendmail_path or mail() function)"
+msgstr "Не настроен почтовый сервер (функцияendmail_path или mail())."
+
+msgid ""
+"No newsletter welcome emails configured in MailPN. Please, create one to "
+"make the newsletter work correctly."
+msgstr ""
+"Никаких писем с приветствием, настроенных в MailPN. Пожалуйста, создайте их,"
+" чтобы сделать рассылку правильной."
+
+msgid "No notifications found."
+msgstr "Никаких уведомлений не найдено."
+
+msgid "No pending scheduled emails."
+msgstr "Никаких запланированных писем."
+
+msgid "No scan results yet. Click the button above to scan."
+msgstr ""
+"Пока нет результатов сканирования. Нажмите кнопку выше, чтобы сканировать."
+
+msgid ""
+"No scheduled sends at this time. Emails will be sent when new users "
+"register."
+msgstr ""
+"В это время не планируется отправка сообщений. Электронные письма будут "
+"отправляться при регистрации новых пользователей."
+
+msgid "No users currently have the %s role."
+msgstr "В настоящее время ни у кого из пользователей нет роли %s."
+
+msgid "No users selected."
+msgstr "Пользователи не выбираются."
+
+msgid "None"
+msgstr "Ни одного"
+
+msgid "Not configured"
+msgstr "Не сконфигурированный"
+
+msgid "Not found"
+msgstr "Не найдено"
+
+msgid "Not Mail record found"
+msgstr "Не найдена почтовая запись"
+
+msgid "Not Mail record found in Trash"
+msgstr "Не найдено почтовой записи в мусоре"
+
+msgid "Not Mail template found"
+msgstr "Не найден шаблон почты"
+
+msgid "Not Mail template found in Trash"
+msgstr "Не найден шаблон почты в мусоре"
+
+msgid "Not opened"
+msgstr "Не открывается"
+
+msgid "Notification status updated successfully."
+msgstr "Успешно обновляется статус уведомления."
+
+msgid "Notifications"
+msgstr "Уведомления"
+
+msgid "Number (0-9)"
+msgstr "Номер (0-9)"
+
+msgid "of"
+msgstr "из"
+
+msgid "One time email"
+msgstr "Один раз электронная почта"
+
+msgid "One-time email"
+msgstr "одноразовая электронная почта"
+
+msgid "Only send once"
+msgstr "Отправлять только один раз"
+
+msgid "Only specific users will receive"
+msgstr "Только конкретные пользователи получат"
+
+msgid "Only users with specific role will receive"
+msgstr "Только пользователи с определенной ролью могут получить"
+
+msgid "Open email → Click three dots (⋮) → Show original"
+msgstr ""
+
+msgid "Open email → File → Properties → Copy from \"Internet headers\""
+msgstr ""
+"Открытая электронная почта → Файл → Свойства → Копия из «Интернет-"
+"заголовков»"
+
+msgid "Open email → More → View raw message"
+msgstr "Открытая электронная почта → More → View raw message"
+
+msgid "Open Mail-Tester"
+msgstr "Открытый Mail-Tester"
+
+msgid "Open rate"
+msgstr "Открытый тариф"
+
+msgid "Open rate (%s)"
+msgstr "Открытый тариф (%s)"
+
+msgid "Open tracking disabled - no JavaScript in emails"
+msgstr ""
+"Отключено открытое отслеживание - нет JavaScript в электронных письмах"
+
+msgid ""
+"Open tracking enabled - uses inline JavaScript which may affect spam score"
+msgstr ""
+"Открытое отслеживание включено - использует встроенный JavaScript, который "
+"может повлиять на балл спама"
+
+msgid "Opened"
+msgstr "Открыто"
+
+msgid "Opened emails"
+msgstr "Открытые электронные письма"
+
+msgid "Oppps! We are not able to unsubscribe your account."
+msgstr "Мы не можем отписаться от вашей учетной записи."
+
+msgid ""
+"Optional subtitle that will be displayed below the title in the email body."
+msgstr ""
+"Дополнительный подзаголовок, который будет отображаться ниже заголовка в "
+"теле электронной почты."
+
+msgid "Order Complete"
+msgstr "Заказ завершен"
+
+msgid "Order Confirmation"
+msgstr "Подтверждение заказа"
+
+msgid "Order element"
+msgstr "Элемент порядка"
+
+msgid "Ordered element"
+msgstr "Заказываемый элемент"
+
+msgid "Padres en la Nube"
+msgstr "Padres en la Nube"
+
+msgid "Parent Mail category"
+msgstr "Категория родительская почта"
+
+msgid "Parent Mail category:"
+msgstr "Категория родительской почты:"
+
+msgid "Parent Mail record"
+msgstr "Почтовый рекорд родителя"
+
+msgid "Parent Mail Record category"
+msgstr "Категория «Родительская почта»"
+
+msgid "Parent Mail Record category:"
+msgstr "Категория «Родительская почта»:"
+
+msgid "Parent Mail template"
+msgstr "шаблон электронной почты"
+
+msgid "Passed"
+msgstr "Проходил"
+
+msgid "Password is empty"
+msgstr "Пароль пустой"
+
+msgid "Password Reset"
+msgstr "Сброс пароля"
+
+msgid "Password reset"
+msgstr "Сброс пароля"
+
+msgid "Password reset email"
+msgstr "Пароль сбросил e-mail"
+
+msgid "Password strength checker"
+msgstr "Проверка силы пароля"
+
+msgid "Paste complete email headers here:"
+msgstr "Вставьте полные заголовки электронной почты здесь:"
+
+msgid "Paste email headers"
+msgstr "Вставить заголовки электронной почты"
+
+msgid "Paste it below and click \"Send Test Email\""
+msgstr "Вставьте его ниже и нажмите «Отправить тестовую электронную почту»"
+
+msgid "Paste the test email address:"
+msgstr "Вставьте тестовый адрес электронной почты:"
+
+msgid "Paused"
+msgstr "Задержанный"
+
+msgid "Paused due to consecutive errors"
+msgstr "Приостановлен из-за последовательных ошибок"
+
+msgid "Paused due to daily limit"
+msgstr "Приостановлен из-за ежедневного лимита"
+
+msgid "Pending Emails"
+msgstr "Отсрочка электронной почты"
+
+msgid "Pending registrations (%d)"
+msgstr "До регистрации (%d)"
+
+msgid "Pending scheduled"
+msgstr "В ожидании запланированного"
+
+msgid "Pending Scheduled Emails"
+msgstr "Отсрочка запланированных электронных писем"
+
+msgid "per hour"
+msgstr "час"
+
+msgid "Period:"
+msgstr "Период:"
+
+msgid "Periodic email"
+msgstr "Периодическая электронная почта"
+
+msgid "Periodic time email"
+msgstr "Периодическое время электронной почты"
+
+msgid ""
+"Personalize the appearance of your emails with fonts, colors, and styles. "
+"See changes in real-time with the live preview."
+msgstr ""
+"Персонализируйте внешний вид ваших писем шрифтами, цветами и стилями. "
+"Смотрите изменения в режиме реального времени с предварительным просмотром в"
+" реальном времени."
+
+msgid "Please create a new user or login to save the information."
+msgstr ""
+"Пожалуйста, создайте нового пользователя или логин для сохранения "
+"информации."
+
+msgid "Please enter a search term."
+msgstr "Пожалуйста, введите поисковый запрос."
+
+msgid "Please provide a valid email address"
+msgstr "Пожалуйста, укажите действительный адрес электронной почты"
+
+msgid "please report it"
+msgstr "Пожалуйста, сообщите"
+
+msgid "Please, login to edit your preferences."
+msgstr "Пожалуйста, войдите для редактирования ваших предпочтений."
+
+msgid "Plugin"
+msgstr "Плагин"
+
+msgid "Plugin Email Scanner"
+msgstr "Плагин Email Scanner"
+
+msgid "Plugin main Banner"
+msgstr "Главный баннер плагина"
+
+msgid "Port is empty"
+msgstr "Порт пустует"
+
+msgid "Post creation failed, could not find original post:"
+msgstr "Создание поста не удалось, не удалось найти оригинальную статью:"
+
+msgid "Post not found"
+msgstr "Почта не найдена"
+
+msgctxt "Post Type general name"
+msgid "Mail records"
+msgstr "Почтовые записи"
+
+msgctxt "Post Type general name"
+msgid "Mail templates"
+msgstr "Шаблоны почты"
+
+msgctxt "Post Type singular name"
+msgid "Mail record"
+msgstr "Почтовый рекорд"
+
+msgctxt "Post Type singular name"
+msgid "Mail template"
+msgstr "Почтовый шаблон"
+
+msgid "Priority welcome email"
+msgstr "Приветственный адрес электронной почты"
+
+msgid "Processing queue"
+msgstr "Очередь обработки"
+
+msgid "Processing..."
+msgstr "Обработка..."
+
+msgid "Programmatic email (inline content)"
+msgstr "Программное письмо (внутренний контент)"
+
+msgid "Publish or update to begin sending."
+msgstr "Опубликовать или обновить, чтобы начать отправку."
+
+msgid "Published content email"
+msgstr "Опубликовано содержание email"
+
+msgid "Queue Details"
+msgstr "Подробности о Queue"
+
+msgid "Queue Paused"
+msgstr "Квью остановился"
+
+msgid "Queue resumed successfully"
+msgstr "Очередь успешно возобновилась"
+
+msgid "Queue Status"
+msgstr "статус очереди"
+
+msgid "Rate limit"
+msgstr "Ограничение по ставкам"
+
+msgid "Re-scan"
+msgstr "повторное сканирование"
+
+msgid "Read"
+msgstr "Читать"
+
+msgid "Ready"
+msgstr "Готовы"
+
+msgid "real-time"
+msgstr "в реальном времени"
+
+msgid "Recent errors from all email sending attempts"
+msgstr "Последние ошибки во всех попытках отправки электронной почты"
+
+msgid "Recipient"
+msgstr "Получатель"
+
+msgid "Recipient Email"
+msgstr "Получатель Email"
+
+msgid "Recipient email address"
+msgstr "Адрес электронной почты получателя"
+
+msgid "Recommended"
+msgstr "Рекомендуемый"
+
+msgid "Recommended Plugins"
+msgstr "Рекомендуемые плагины"
+
+msgid "Recommended plugins"
+msgstr "Рекомендуемые плагины"
+
+msgid "Record ID"
+msgstr "Запись ID"
+
+msgid "Remove %s Role"
+msgstr "Удалить %s"
+
+msgid "Remove element"
+msgstr "Удалить элемент"
+
+msgid "Remove from queue"
+msgstr "Убрать из очереди"
+
+msgid "Remove plugin options on deactivation"
+msgstr "Удалите параметры плагина при деактивации"
+
+msgid "Required field"
+msgstr "Требуемое поле"
+
+msgid "Resend emails with errors"
+msgstr "Отправлять электронные письма с ошибками"
+
+msgid "Resend errors"
+msgstr "Отправить ошибки"
+
+msgid "Resend to all"
+msgstr "Отправить всем"
+
+msgid "Reset your password"
+msgstr "Сбросьте пароль"
+
+msgid "Responsive design"
+msgstr "Адаптивный дизайн"
+
+msgid "Result"
+msgstr "Результат"
+
+msgid "Resume Queue"
+msgstr "Резюме очереди"
+
+msgid "Resuming..."
+msgstr "Возобновление..."
+
+msgid "Retry"
+msgstr "повторный"
+
+msgid "Return-Path configured: %s"
+msgstr "Настройка Return-Path: %s"
+
+msgid "Return-Path not found"
+msgstr "Возвращение не найдено"
+
+msgid "Roles receiving the email"
+msgstr "Роли, получающие электронную почту"
+
+msgid "Roles receiving this email"
+msgstr "Роли, получающие это письмо"
+
+msgid "Save options"
+msgstr "Сохранить варианты"
+
+msgid "Saved successfully"
+msgstr "Спасенные успешно"
+
+msgid ""
+"Scan all active plugins for wp_mail() calls to identify which plugins send "
+"emails."
+msgstr ""
+"Сканируйте все активные плагины для вызовов wp_mail(), чтобы определить, "
+"какие плагины отправляют электронные письма."
+
+msgid "Scan Plugins for Emails"
+msgstr "Плагины для сканирования электронной почты"
+
+msgid "Scanner Test: %s (line %d)"
+msgstr "Тест на сканер: %s (линия %d)"
+
+msgid "Schedule and queue email delivery"
+msgstr "Расписание и доставка электронной почты в очереди"
+
+msgid "Scheduled"
+msgstr "запланированный"
+
+msgid "Scheduled Date"
+msgstr "Запланированная дата"
+
+msgid "Scheduled date"
+msgstr "Запланированная дата"
+
+msgid "Scheduled for"
+msgstr "Запланировано для"
+
+msgid "Scheduled sends (%d)"
+msgstr "Запланированные отправки (%d)"
+
+msgid "Scheduled — will be sent on the next cron cycle."
+msgstr "Запланировано — будет отправлено на следующий цикл крон."
+
+msgid "Scheduled: %s"
+msgstr "Запланировано: %s"
+
+msgid "Search"
+msgstr "Поиск"
+
+msgid "Search emails..."
+msgstr "Поисковые электронные письма..."
+
+msgid "Search Mail categories"
+msgstr "Поисковые почтовые категории"
+
+msgid "Search Mail Record categories"
+msgstr "Поисковая почта Записи категорий"
+
+msgid "Search Mail records"
+msgstr "Поисковые почтовые записи"
+
+msgid "Search Mail templates"
+msgstr "Шаблоны Search Mail"
+
+msgid "Search user by email or name:"
+msgstr "Поиск пользователя по электронной почте или имени:"
+
+msgid "Searching users..."
+msgstr "Поиск пользователей..."
+
+msgid "Secondary Subtitle (H2)"
+msgstr "Вторичный подзаголовок (H2)"
+
+msgid "Security check failed."
+msgstr "Проверка безопасности провалилась."
+
+msgid "Security check failed: invalid nonce"
+msgstr "Проверка безопасности не удалась: недействительный nonce"
+
+msgid "Security check failed: Invalid nonce."
+msgstr "Проверка безопасности не удалась: Недействительный нонс."
+
+msgid "Security check failed: Nonce is required."
+msgstr "Проверка безопасности не удалась: нет необходимости."
+
+msgid "Select an option"
+msgstr "Выберите опцию"
+
+msgid "Select audio"
+msgstr "Выберите аудио"
+
+msgid "Select audios"
+msgstr "Выберите аудио"
+
+msgid "Select file"
+msgstr "Выберите файл"
+
+msgid "Select files"
+msgstr "Выберите файлы"
+
+msgid "Select image"
+msgstr "Выберите изображение"
+
+msgid "Select images"
+msgstr "Выберите изображения"
+
+msgid "Select the font family for email content."
+msgstr "Выберите семейство шрифтов для содержимого электронной почты."
+
+msgid "Select time unit"
+msgstr "Выберите время"
+
+msgid "Select Users"
+msgstr "Выберите пользователей"
+
+msgid "Select video"
+msgstr "Выберите видео"
+
+msgid "Select videos"
+msgstr "Выберите видео"
+
+msgid "Send"
+msgstr "Отправить"
+
+msgid "Send a custom Password reset email instead of the WP template."
+msgstr ""
+"Отправьте пользовательское электронное письмо с сбросом пароля вместо "
+"шаблона WP."
+
+msgid "Send a New user creation welcome email instead of the WP template."
+msgstr ""
+"Отправьте новое создание пользователя по электронной почте вместо шаблона "
+"WP."
+
+msgid ""
+"Send a test email to yourself, then copy and paste the complete email "
+"headers here for deep analysis. This will check authentication results, DKIM"
+" signatures, SPF validation, and more."
+msgstr ""
+"Отправьте тестовое электронное письмо себе, а затем скопируйте и вставьте "
+"полные заголовки электронной почты здесь для глубокого анализа. Это проверит"
+" результаты аутентификации, подписи DKIM, проверку SPF и многое другое."
+
+msgid ""
+"Send an email to the administrator account whenever an error is produced on "
+"sending. It can reduce dramatically the number of emails sent to the users."
+msgstr ""
+"Отправляйте электронное письмо в учетную запись администратора всякий раз, "
+"когда при отправке возникает ошибка. Это может значительно сократить "
+"количество писем, отправленных пользователям."
+
+msgid "Send errors to admin account"
+msgstr "Отправка ошибок в админ аккаунт"
+
+msgid "Send history"
+msgstr "Отправить историю"
+
+msgid "Send overview"
+msgstr "Отправить обзор"
+
+msgid "Send Test"
+msgstr "Отправить тест"
+
+msgid "Send Test Email"
+msgstr "Отправить тестовый e-mail"
+
+msgid "Send test email"
+msgstr "Отправить тест email"
+
+msgid "Sender email (From) is not configured in plugin settings"
+msgstr "Отправитель электронной почты (From) не настроен в настройках плагина"
+
+msgid "Sending delay"
+msgstr "Отправить задержку"
+
+msgid "Sending Limits"
+msgstr "Отправка лимитов"
+
+msgid "Sending now"
+msgstr "Отправляем сейчас"
+
+msgid "Sending period"
+msgstr "Отправочный период"
+
+msgid ""
+"Sending stopped automatically due to %d consecutive errors (limit: %d)."
+msgstr ""
+"Отправка автоматически прекращается из-за последовательных ошибок %d "
+"(предел: %d)."
+
+msgid "Sending tomorrow"
+msgstr "Отправляем завтра"
+
+msgid "Sending..."
+msgstr "Отправляем..."
+
+msgid "Sendings"
+msgstr "Отправки"
+
+msgid ""
+"sendmail_path is not configured on this server — PHP mail() may not work"
+msgstr ""
+"sendmail_path не настроен на этом сервере — почтовый индекс PHP может не "
+"работать"
+
+msgid "Sends to your email, bypassing queue"
+msgstr "Отправляет на электронную почту, минуя очередь"
+
+msgid "Sent"
+msgstr "отправленный"
+
+msgid "Sent emails"
+msgstr "Отправляем электронные письма"
+
+msgid "sent from the MAILPN plugin. You can customize the"
+msgstr "Вы можете настроить плагин MAILPN"
+
+msgid "Sent from:"
+msgstr "Отправлено из:"
+
+msgid "Sent successfully"
+msgstr "Отправлено успешно"
+
+msgid "Sent today"
+msgstr "Отправлено сегодня"
+
+msgid "Sent vs Opened"
+msgstr "Отправлено vs Открыто"
+
+msgid "Server IP"
+msgstr "Сервер IP"
+
+msgid "Server IP Address"
+msgstr "Сервер IP адрес"
+
+msgid "Set authentication credentials"
+msgstr "Установить учетные данные аутентификации"
+
+msgid ""
+"Set the addresses that will be excluded from the email sending. You can set "
+"the addresses separated by commas."
+msgstr ""
+"Установите адреса, которые будут исключены из отправки электронной почты. Вы"
+" можете установить адреса, разделенные запятыми."
+
+msgid ""
+"Set the domains that will be excluded from the email sending. You can set "
+"the domains separated by commas."
+msgstr ""
+"Установите домены, которые будут исключены из отправки электронной почты. Вы"
+" можете установить домены, разделенные запятыми."
+
+msgid ""
+"Set the email addresses or domains that will be excluded from the email "
+"sending."
+msgstr ""
+"Установите адреса электронной почты или домены, которые будут исключены из "
+"отправки электронной почты."
+
+msgid ""
+"Set the email addresses that will be allowed to receive emails even if their"
+" domain is excluded."
+msgstr ""
+"Установите адреса электронной почты, которые будут иметь право получать "
+"электронные письма, даже если их домен исключен."
+
+msgid ""
+"Set the maximum number of consecutive errors allowed before stopping the "
+"sending process. When this limit is reached, the queue will be paused and an"
+" email will be sent to the administrator. Default: 10, Minimum: 1."
+msgstr ""
+"Установить максимальное количество последовательных ошибок, допущенных перед"
+" остановкой процесса отправки. При достижении этого предела очередь будет "
+"приостановлена и администратору будет отправлено электронное письмо. По "
+"умолчанию: 10, Минимальное: 1."
+
+msgid ""
+"Set the maximum number of emails that can be sent per day. Check your mail "
+"server settings and the system will automatically be adjusted to this "
+"number. Default is 500."
+msgstr ""
+"Установите максимальное количество писем, которые можно отправлять в день. "
+"Проверьте настройки почтового сервера и система автоматически будет "
+"настроена на это число. По умолчанию 500."
+
+msgid ""
+"Set the number of emails that the system will send every 10 minutes. Default"
+" emails sent will be 5."
+msgstr ""
+"Установите количество электронных писем, которые система будет отправлять "
+"каждые 10 минут. По умолчанию отправленных писем будет 5."
+
+msgid "Set the way in which the emails will be sent."
+msgstr "Установите способ, которым будут отправляться электронные письма."
+
+msgid ""
+"Set up your email sender information, header and footer images, and legal "
+"details."
+msgstr ""
+"Настройте информацию об отправителе электронной почты, изображения заголовка"
+" и нижних колонтитулов и юридические детали."
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "Settings imported successfully. Reloading..."
+msgstr "Успешно импортированы. Перезагрузка..."
+
+msgid "Shortcodes"
+msgstr "Шорткоды"
+
+msgid "Show code context"
+msgstr "Показать код контекста"
+
+msgid "Show settings banner image"
+msgstr "Показать настройки баннера"
+
+msgid "Show the banner image at the top of the settings page."
+msgstr "Покажите изображение баннера в верхней части страницы настроек."
+
+msgid "Showing"
+msgstr "Показывать"
+
+msgid "Showing first 10 of {count}"
+msgstr "Первые 10 {count}"
+
+msgid "Showing first 30 of {count}"
+msgstr "Первые 30 моделей {count}"
+
+msgid "Showing {showing} of {total} errors"
+msgstr "Показать {showing} ошибки {total}"
+
+msgid "Site:"
+msgstr "Сайт:"
+
+msgid "Skip tutorial"
+msgstr "Скип учебник"
+
+msgid "SMTP Authentication"
+msgstr "SMTP аутентификация"
+
+msgid "SMTP Configuration"
+msgstr "Конфигурация SMTP"
+
+msgid "SMTP enabled (%s:%s with %s)"
+msgstr "SMTP включен (%s: %s с %s)"
+
+msgid "SMTP Host"
+msgstr "SMTP Host"
+
+msgid "SMTP Host is empty"
+msgstr "SMTP Host пустой"
+
+msgid "SMTP is disabled, using server PHP mail()"
+msgstr "SMTP отключен, используя почтовый сервер PHP()"
+
+msgid ""
+"SMTP is enabled and configured. The server may have rejected the connection "
+"or the credentials may be incorrect"
+msgstr ""
+"SMTP включен и настроен. Сервер может отклонить соединение или учетные "
+"данные могут быть неверными"
+
+msgid "SMTP is enabled but has configuration issues"
+msgstr "SMTP включен, но имеет проблемы с конфигурацией"
+
+msgid ""
+"SMTP not configured. Using PHP mail() function may have lower "
+"deliverability."
+msgstr ""
+"SMTP не настроен. Использование функции PHP mail() может иметь более низкую "
+"производительность."
+
+msgid "SMTP Password"
+msgstr "SMTP пароль"
+
+msgid "SMTP Password is empty"
+msgstr "SMTP пароль пустой"
+
+msgid "SMTP Port"
+msgstr "Порт SMTP"
+
+msgid "SMTP Port is empty"
+msgstr "Порт SMTP пуст"
+
+msgid "SMTP Security"
+msgstr "SMTP Безопасность"
+
+msgid "SMTP Username"
+msgstr "SMTP Имя пользователя"
+
+msgid "SMTP Username is empty"
+msgstr "SMTP Username пустой"
+
+msgid "SMTP:"
+msgstr "SMTP:"
+
+msgid "Sorry, you are not allowed to access this endpoint."
+msgstr "Извините, вам не разрешается доступ к этой конечной точке."
+
+msgid "Source file not found."
+msgstr "Источник файла не найден."
+
+msgid "Source post/page ID"
+msgstr "Источник сообщения / Page ID"
+
+msgid "Special Character (!@#$%^&*)"
+msgstr "Специальный персонаж (!@#$%^&*)"
+
+msgid "Specific users"
+msgstr "Конкретные пользователи"
+
+msgid "SPF record found and configured"
+msgstr "SPF-запись найдена и настроена"
+
+msgid "SPF record not found. Add an SPF record to authorize your server."
+msgstr ""
+"Запись SPF не найдена. Добавьте запись SPF для авторизации вашего сервера."
+
+msgid "SPF result not found in headers"
+msgstr "Результат SPF не найден в заголовках"
+
+msgid "SPF Result: %s"
+msgstr "Результаты SPF: %s"
+
+msgid ""
+"SPF validation failed. Check your SPF records and ensure your sending server"
+" is authorized."
+msgstr ""
+"Проверка SPF не удалась. Проверьте свои записи SPF и убедитесь, что ваш "
+"сервер отправки авторизован."
+
+msgid "SSL"
+msgstr "SSL"
+
+msgid "Statistics"
+msgstr "Статистика"
+
+msgid "Status"
+msgstr "Статус"
+
+msgid "Step %d of %d"
+msgstr "Шаг %d от %d"
+
+msgid "Subject"
+msgstr "Субъект"
+
+msgid "Subscribe again"
+msgstr "Подписаться еще раз"
+
+msgid "Successfully sent."
+msgstr "Успешно отправлено."
+
+msgid "Suggestion"
+msgstr "Предложение"
+
+msgid "System"
+msgstr "Система"
+
+msgid "Task and project management."
+msgstr "Управление задачами и проектами."
+
+msgctxt "Taxonomy general name"
+msgid "Mail categories"
+msgstr "Категории почты"
+
+msgctxt "Taxonomy general name"
+msgid "Mail Record categories"
+msgstr "Категории почтовых записей"
+
+msgctxt "Taxonomy singular name"
+msgid "Mail category"
+msgstr "Категория почты"
+
+msgctxt "Taxonomy singular name"
+msgid "Mail Record category"
+msgstr "Категория: Mail Record"
+
+msgid "Technical Details"
+msgstr "Технические детали"
+
+msgid "Template"
+msgstr "шаблон"
+
+msgid "Templates"
+msgstr "Шаблоны"
+
+msgid "Templates in Queue"
+msgstr "Шаблоны в очереди"
+
+msgid "Tertiary Heading (H3)"
+msgstr "Третичная головка (H3)"
+
+msgid "Test email"
+msgstr "Тест электронной почты"
+
+msgid "test email"
+msgstr "Тест электронной почты"
+
+msgid "Test Email - Main Title (H1)"
+msgstr "Тестовая электронная почта: Основное название (H1)"
+
+msgid "Test email content"
+msgstr "Тестировать email контент"
+
+msgid "Test email from MAILPN"
+msgstr "Тестовая почта от MAILPN"
+
+msgid "Test email sent successfully"
+msgstr "Тест электронной почты успешно"
+
+msgid "Test email sent successfully to"
+msgstr "Тест электронной почты, успешно отправленный"
+
+msgid "Test email sent successfully to %s. Check Mail-Tester for results."
+msgstr ""
+"Тестовый e-mail успешно отправлен в %s. Проверьте Mail-Tester на наличие "
+"результатов."
+
+msgid "Test with Mail-Tester"
+msgstr "Тестирование с помощью Mail-Tester"
+
+msgid "Testing"
+msgstr "Испытание"
+
+msgid "Text Color"
+msgstr "Цвет текста"
+
+msgid "Text color for buttons in emails. Default: #ffffff (white)"
+msgstr ""
+"Цвет текста для кнопок в электронных письмах. По умолчанию: #ffffff (белый)"
+
+msgid "Text color for email footer. Default: #6c757d"
+msgstr "Цвет текста для колонки электронной почты. По умолчанию: #6c757d"
+
+msgid "Thank you!"
+msgstr "Спасибо!"
+
+msgid "The email address that will be used as the sender when using SMTP."
+msgstr ""
+"Адрес электронной почты, который будет использоваться в качестве отправителя"
+" при использовании SMTP."
+
+msgid ""
+"The email sending process has been automatically paused due to %d consecutive errors.\n"
+"\n"
+"This usually indicates a server capacity issue or SMTP configuration problem.\n"
+"\n"
+"Please check your email server settings and use the 'Resend errors' button to resume sending when the issue is resolved.\n"
+"\n"
+"Template ID: %s\n"
+"Template: %s\n"
+"\n"
+"Site: %s"
+msgstr ""
+"Процесс отправки электронной почты был автоматически приостановлен из-за последовательных ошибок %d.\n"
+"\n"
+"Обычно это указывает на проблему с пропускной способностью сервера или SMTP-конфигурацию.\n"
+"\n"
+"Пожалуйста, проверьте настройки сервера электронной почты и используйте кнопку «Отправить ошибки», чтобы возобновить отправку при решении проблемы.\n"
+"\n"
+"Шаблон: %s\n"
+"Шаблон: %s\n"
+"\n"
+"Сайт: %s"
+
+msgid ""
+"The following %d email(s) had errors during sending. Click \"Accept\" to "
+"retry sending to these recipients."
+msgstr ""
+"Следующие сообщения электронной почты %d (s) имели ошибки во время отправки."
+" Нажмите «Принять» для повторного отправки этим получателям."
+
+msgid "The hostname of your SMTP server."
+msgstr "Имя хоста вашего SMTP-сервера."
+
+msgid ""
+"The mail queue is paused. This may be due to reaching the daily sending "
+"limit."
+msgstr ""
+"Очередь почты приостанавливается. Это может быть связано с достижением "
+"дневного лимита отправки."
+
+msgid "The name that will be used as the sender when using SMTP."
+msgstr ""
+"Имя, которое будет использоваться в качестве отправителя при использовании "
+"SMTP."
+
+msgid ""
+"The number of time units to wait before sending the abandoned cart email."
+msgstr ""
+"Количество часов, которые нужно подождать, прежде чем отправлять заброшенную"
+" тележку."
+
+msgid ""
+"The number of time units to wait before sending the email after purchase."
+msgstr ""
+"Количество часов, которые нужно подождать перед отправкой электронной почты "
+"после покупки."
+
+msgid "The number of time units to wait before sending the welcome email."
+msgstr ""
+"Количество часов, которые нужно подождать, прежде чем отправлять "
+"приветственное письмо."
+
+msgid ""
+"The original email content is generated dynamically and could not be fully "
+"reconstructed for this test."
+msgstr ""
+"Оригинальный контент электронной почты генерируется динамически и не может "
+"быть полностью восстановлен для этого теста."
+
+msgid ""
+"The port number of your SMTP server. Common ports: 587 (TLS), 465 (SSL)."
+msgstr "Номер порта вашего SMTP-сервера.Общие порты: 587 (TLS), 465 (SSL)."
+
+msgid "The security type for your SMTP connection."
+msgstr "Тип безопасности для вашего SMTP-соединения."
+
+msgid "The time unit for the delay period."
+msgstr "Единица времени для периода задержки."
+
+msgid "This email content is loaded dynamically from post meta: %s"
+msgstr ""
+"Этот контент электронной почты загружается динамически из мета-сообщения: %s"
+
+msgid "This email is not a periodic email."
+msgstr "Это письмо не является периодическим."
+
+msgid ""
+"This email is triggered automatically by events (new users, purchases, "
+"etc.)."
+msgstr ""
+"Это письмо автоматически срабатывает в результате событий (новых "
+"пользователей, покупок и т.д.)."
+
+msgid "This email was sent using MailPN plugin for WordPress."
+msgstr "Это письмо было отправлено с помощью плагина MailPN для WordPress."
+
+msgid "This is a"
+msgstr "Это - а"
+
+msgid ""
+"This is a one-time email. Use \"Resend All\" from the tools to send it "
+"again."
+msgstr ""
+"Это одноразовое электронное письмо. Используйте \"Отправить все\" из "
+"инструментов, чтобы отправить его снова."
+
+msgid ""
+"This is a recurring email. It will be sent again automatically based on the "
+"configured period."
+msgstr ""
+"Это повторяющееся электронное письмо, которое будет отправлено автоматически"
+" в зависимости от настроенного периода."
+
+msgid "This is a test email sent from %s to verify email deliverability."
+msgstr ""
+"Это тестовое электронное письмо, отправленное от %s для проверки доставки "
+"электронной почты."
+
+msgid "This is a test of the email found in %s at line %d."
+msgstr "Это тест электронной почты, найденный в %s на линии %d."
+
+msgid "This is a test to verify all formatting styles are applied correctly."
+msgstr ""
+"Это тест для проверки правильности применения всех стилей форматирования."
+
+msgid ""
+"This is the theoretical maximum. The actual daily limit below may be lower "
+"based on your email server capacity."
+msgstr ""
+"Это теоретический максимум. Фактический дневной лимит ниже может быть ниже "
+"на основе емкости вашего почтового сервера."
+
+msgid "This option sets the slug of the %1$s pages."
+msgstr "Эта опция устанавливает слизень страниц %1$s."
+
+msgid "This options section sets information that the email will be showing."
+msgstr ""
+"В этом разделе опций указана информация, которую будет показывать "
+"электронная почта."
+
+msgid ""
+"This usually indicates a server capacity issue or SMTP configuration "
+"problem."
+msgstr ""
+"Обычно это указывает на проблему с пропускной способностью сервера или SMTP-"
+"конфигурацию."
+
+msgid "This will overwrite your current settings. Continue?"
+msgstr "Это перезапишет ваши текущие настройки."
+
+msgid "Time email"
+msgstr "Время электронной почты"
+
+msgid "Time remaining"
+msgstr "Время остается"
+
+msgid "Timestamp"
+msgstr "метка времени"
+
+msgid "Tip:"
+msgstr "Совет:"
+
+msgid "Title"
+msgstr "Название"
+
+msgid "TLS"
+msgstr "ТТП"
+
+msgid "Total clicks"
+msgstr "Всего кликов"
+
+msgid "Total Clicks:"
+msgstr "Всего кликов:"
+
+msgid "Total emails"
+msgstr "Всего писем"
+
+msgid "Total errors"
+msgstr "Полные ошибки"
+
+msgid "Total pending"
+msgstr "Полный ход"
+
+msgid "Total sent"
+msgstr "Полный текст"
+
+msgid ""
+"Track clicks on links in emails to gather statistics about user engagement."
+msgstr ""
+"Отслеживайте клики по ссылкам в электронных письмах, чтобы собрать "
+"статистику о вовлеченности пользователей."
+
+msgid "Track email opens and clicks"
+msgstr "Отслеживание электронной почты открывается и клики"
+
+msgid "Track opens and clicks in email records"
+msgstr "Отслеживание открывается и кликает в записях электронной почты"
+
+msgid ""
+"Track when recipients open emails using a tracking pixel. Warning: Uses "
+"inline JavaScript which may affect spam score. Disable if you prioritize "
+"deliverability over tracking."
+msgstr ""
+"Отслеживайте, когда получатели открывают электронные письма с помощью "
+"пикселя отслеживания. Предупреждение: Использует встроенный JavaScript, "
+"который может повлиять на оценку спама. Отключите, если вы расставляете "
+"приоритет доставки по сравнению с отслеживанием."
+
+msgid "Type"
+msgstr "Тип"
+
+msgid "Typography"
+msgstr "Типография"
+
+msgid "Typography customization"
+msgstr "Настройка типографии"
+
+msgid "Unauthorized access"
+msgstr "Несанкционированный доступ"
+
+msgid "Unauthorized access."
+msgstr "Несанкционированный доступ."
+
+msgid "Unique URLs:"
+msgstr "Уникальные URL:"
+
+msgid "Unknown AJAX type"
+msgstr "Неизвестный тип AJAX"
+
+msgid "Unknown Email"
+msgstr "Неизвестный e-mail"
+
+msgid "Unknown User"
+msgstr "Неизвестный пользователь"
+
+msgid "Unknown user"
+msgstr "Неизвестный пользователь"
+
+msgid "Unread"
+msgstr "не читать"
+
+msgid "Unset email type."
+msgstr "Незагруженный тип электронной почты."
+
+msgid "Unsubscribe"
+msgstr "Не подписываться"
+
+msgid "Upcoming scheduled sends"
+msgstr "Предстоящие запланированные отправки"
+
+msgid "Upcoming sends"
+msgstr "Ближайшие посылки"
+
+msgid "Update Mail category"
+msgstr "Обновление Mail Category"
+
+msgid "Update Mail record"
+msgstr "Обновление Mail Record"
+
+msgid "Update Mail Record category"
+msgstr "Обновление Mail Record"
+
+msgid "Update Mail template"
+msgstr "Обновление Mail шаблон"
+
+msgid "Upload header and footer images for branding"
+msgstr "Загрузить изображения заголовка и футера для брендинга"
+
+msgid "URL"
+msgstr "URL"
+
+msgid ""
+"Use external services like Mail-Tester to get a comprehensive spam score and"
+" detailed deliverability report."
+msgstr ""
+"Используйте внешние сервисы, такие как Mail-Tester, чтобы получить полный "
+"рейтинг спама и подробный отчет о доставке."
+
+msgid "Use SMTP for native WordPress emails"
+msgstr "Используйте SMTP для нативных писем WordPress"
+
+msgid ""
+"Use the test email feature to verify your SMTP configuration before sending "
+"to users."
+msgstr ""
+"Используйте функцию тестовой электронной почты для проверки конфигурации "
+"SMTP перед отправкой пользователям."
+
+msgid "User"
+msgstr "Пользователь"
+
+msgid "User #%d (deleted)"
+msgstr "Пользователь #%d (удален)"
+
+msgid "User management and registration forms."
+msgstr "Формы управления пользователями и регистрации."
+
+msgid "User not found"
+msgstr "Пользователь не найден"
+
+msgid "User not found."
+msgstr "Пользователь не найден."
+
+msgid "User Roles"
+msgstr "роли пользователей"
+
+msgid "Username"
+msgstr "Имя пользователя"
+
+msgid "Username is empty"
+msgstr "Имя пользователя пусто"
+
+msgid "Users Receiving Emails"
+msgstr "Пользователи получают электронные письма"
+
+msgid "Users receiving the email"
+msgstr "Пользователи, получающие электронную почту"
+
+msgid "Users with %s Role"
+msgstr "Пользователи с функцией %s"
+
+msgid "View"
+msgstr "Видишь?"
+
+msgid "View content"
+msgstr "Просмотреть контент"
+
+msgid "View Details"
+msgstr "Посмотреть детали"
+
+msgid "View Full Log"
+msgstr "Смотреть полный текст"
+
+msgid "View in browser"
+msgstr "Посмотреть в браузере"
+
+msgid "View Mail record"
+msgstr "Посмотреть Mail Record"
+
+msgid "View Mail template"
+msgstr "View Mail шаблон"
+
+msgid "View Queue Details"
+msgstr "Посмотреть Queue Details"
+
+msgid "View Statistics"
+msgstr "Посмотреть статистику"
+
+msgid "View submissions"
+msgstr "Посмотреть материалы"
+
+msgid "Waiting for first send"
+msgstr "В ожидании первого отправления"
+
+msgid "Waiting for trigger"
+msgstr "Ждать триггера"
+
+msgid "Warning"
+msgstr "Предупреждение"
+
+msgid ""
+"We have received a request to reset the password for your account. If you "
+"made this request, click the link below to change your password:"
+msgstr ""
+"Мы получили запрос на сброс пароля для вашей учетной записи. Если вы сделали"
+" этот запрос, нажмите ссылку ниже, чтобы изменить свой пароль:"
+
+msgid "Weekly"
+msgstr "еженедельно"
+
+msgid "Weeks"
+msgstr "Недели"
+
+msgid "Welcome Email"
+msgstr "Приветственный e-mail"
+
+msgid "Welcome email"
+msgstr "Добро пожаловать e-mail"
+
+msgid "Welcome to Mailing Manager - PN"
+msgstr "Добро пожаловать в Mailing Manager - PN"
+
+msgid ""
+"When enabled, all native WordPress emails (password recovery, new user "
+"notification, comment notifications, admin notifications, etc.) will be sent"
+" via your SMTP server instead of the default PHP mail(). Requires SMTP to be"
+" enabled and configured above."
+msgstr ""
+"При включении все нативные электронные письма WordPress (восстановление "
+"пароля, новые уведомления пользователей, уведомления о комментариях, "
+"уведомления администратора и т. Д.) будут отправлены через ваш SMTP-сервер "
+"вместо почтовой почты PHP по умолчанию."
+
+msgid "When will it be sent?"
+msgstr "Когда он будет отправлен?"
+
+msgid "Which content will be sent?"
+msgstr "Какой контент будет отправлен?"
+
+msgid "while you adjust the options."
+msgstr "Пока вы корректируете варианты."
+
+msgid "Whitelist addresses from excluded domains"
+msgstr "Адреса из исключенных доменов"
+
+msgid "Whitelisted email addresses"
+msgstr "Белый список адресов электронной почты"
+
+msgid "Will resume at"
+msgstr "Возобновится в"
+
+msgid "WooCommerce abandoned cart email"
+msgstr "WooCommerce отказался от электронной почты"
+
+msgid "WooCommerce purchase email"
+msgstr "WooCommerce купить электронную почту"
+
+msgid "Yearly"
+msgstr "ежегодно"
+
+msgid "Years"
+msgstr "Годы"
+
+msgid "Yes"
+msgstr "Да."
+
+msgid "You are not authorized to perform this action."
+msgstr "Вы не уполномочены выполнять это действие."
+
+msgid ""
+"You can include several files to be sent with this email as attachments. To "
+"see the files here, please upload them in the library and then refresh this "
+"page."
+msgstr ""
+"Вы можете включить несколько файлов, которые будут отправлены с этим письмом"
+" в качестве вложений. Чтобы увидеть файлы здесь, пожалуйста, загрузите их в "
+"библиотеку, а затем обновите эту страницу."
+
+msgid ""
+"You can set complete domains that will be excluded from the email sending."
+msgstr ""
+"Вы можете установить полные домены, которые будут исключены из отправки "
+"электронной почты."
+
+msgid ""
+"You can set the addresses that will be excluded from the email sending."
+msgstr ""
+"Вы можете установить адреса, которые будут исключены из отправки электронной"
+" почты."
+
+msgid "You do not have permission to access this feature."
+msgstr "У вас нет разрешения на доступ к этой функции."
+
+msgid "You do not have permission to manage user roles."
+msgstr "У вас нет разрешения на управление ролями пользователей."
+
+msgid "You do not have permission to perform this action."
+msgstr "У вас нет разрешения на выполнение этого действия."
+
+msgid "You do not have permission."
+msgstr "У вас нет разрешения."
+
+msgid "You have %d unread email notification"
+msgid_plural "You have %d unread email notifications"
+msgstr[0] "У вас есть %d непрочитанное уведомление по электронной почте"
+msgstr[1] "У вас есть %d непрочитанные уведомления по электронной почте"
+msgstr[2] "У вас есть %d непрочитанные уведомления по электронной почте"
+
+msgid ""
+"You have a new user created on our platform. Please create a strong password"
+" to login."
+msgstr ""
+"У вас новый пользователь, созданный на нашей платформе. Пожалуйста, создайте"
+" надежный пароль для входа в систему."
+
+msgid "You must be logged in to view notifications."
+msgstr "Вы должны быть зарегистрированы для просмотра уведомлений."
+
+msgid ""
+"You now know the basics of Mailing Manager - PN. Start by creating your "
+"first email template or configuring your SMTP settings."
+msgstr ""
+"Теперь вы знаете основы Mailing Manager - PN. Начните с создания своего "
+"первого шаблона электронной почты или настройки параметров SMTP."
+
+msgid "You receive this email for your relationship with the project."
+msgstr "Вы получаете это письмо для ваших отношений с проектом."
+
+msgid "You're All Set!"
+msgstr "Ты в порядке!"
+
+msgid ""
+"Your email triggered spam filters. Review content for spam keywords, ensure "
+"proper authentication, and check blacklists."
+msgstr ""
+"Ваша электронная почта вызвала спам-фильтры. Просмотрите контент для "
+"ключевых слов спама, убедитесь в правильной аутентификации и проверьте "
+"черные списки."
+
+msgid ""
+"Your SMTP password or app password. For Gmail, you MUST use an App Password "
+"(not your regular password). To create an App Password: 1) Enable 2-Factor "
+"Authentication on your Google Account, 2) Go to Security → App passwords, 3)"
+" Generate a password for \"Mail\"."
+msgstr ""
+"Для Gmail вы должны использовать пароль приложения (не обычный пароль). "
+"Чтобы создать пароль приложения: 1) Включить 2-факторную аутентификацию на "
+"своей учетной записи Google, 2) Перейти в Security → Пароли приложений, 3) "
+"Создать пароль для «Почты»."
+
+msgid "Your SMTP username or email address."
+msgstr "Ваше имя пользователя SMTP или адрес электронной почты."
+
+msgid "your@email.com"
+msgstr "your@email.com"
+
+msgid "Every 5 minutes (MailPN notifications)"
+msgstr "Каждые 5 минут (уведомления MailPN)"
+
+msgid "Notification channels"
+msgstr "Каналы уведомлений"
+
+msgid "•••••••• (saved, leave blank to keep)"
+msgstr "••••••••• (спасён, оставляю пустым, чтобы сохранить)"
+
+msgid "Enter the value"
+msgstr "Введите ценность"
+
+msgid "Remove saved value"
+msgstr "Удалить сохраненную ценность"
+
+msgid "You do not have permission to access this page."
+msgstr "У вас нет разрешения на доступ к этой странице."
+
+msgid "Telegram"
+msgstr "Telegram"
+
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+msgid "SMS"
+msgstr "СМС"
+
+msgid ""
+"PN suite plugins fire the pn_notification_event action for transactional "
+"notifications. MailPN delivers each event through the channels every user "
+"opted into: email is on by default, Telegram, WhatsApp and SMS are off until"
+" the user enables them and records a destination. Preferences, consent and "
+"per-channel unsubscribes are checked when queueing and again before sending."
+msgstr ""
+"Плагины PN-комплекта запускают действие pn_notification_event для "
+"транзакционных уведомлений. MailPN передает каждое событие по каналам, в "
+"которые входит каждый пользователь: электронная почта включена по умолчанию,"
+" Telegram, WhatsApp и SMS отключены до тех пор, пока пользователь не включит"
+" их и не запишет пункт назначения. Предпочтения, согласие и отказ от "
+"подписки на канал проверяются при очередей и снова перед отправкой."
+
+msgid ""
+"Provider tokens are stored encrypted in the shared pn_suite_integrations "
+"option, masked here, and never included in settings export or import."
+msgstr ""
+"Токены провайдера хранятся в зашифрованном виде в общем опции "
+"pn_suite_integrations, замаскированные здесь и никогда не включенные в "
+"настройки экспорта или импорта."
+
+msgid "Notification channel settings saved."
+msgstr "Сохранены настройки канала уведомлений."
+
+msgid ""
+"Test notifications queued for %d channel(s). Check the send log below; in "
+"test mode nothing leaves this site."
+msgstr ""
+"Уведомления об испытаниях, выстраиваемые в очередь для канала (канала) %d. "
+"Проверьте журнал отправки ниже; в режиме тестирования ничто не покидает этот"
+" сайт."
+
+msgid ""
+"The SMS endpoint was not saved: it must be an https:// URL (http:// is only "
+"accepted for localhost)."
+msgstr ""
+"Конечная точка SMS не была сохранена: она должна быть https:// URL (http:// "
+"принимается только для локального хоста)."
+
+msgid "General"
+msgstr "Генерал"
+
+msgid "Test mode"
+msgstr "Режим испытания"
+
+msgid "Log notifications instead of sending them"
+msgstr "Уведомления о регистрации вместо их отправки"
+
+msgid ""
+"While test mode is on, no provider is contacted, email included. Every "
+"would-be send is recorded in the log below with status \"test\"."
+msgstr ""
+"Пока тестовый режим включен, ни с одним провайдером не связываются, включая "
+"электронную почту. Каждая возможная отправка записывается в журнал ниже со "
+"статусом «тест»."
+
+msgid "Enabled channels"
+msgstr "Включенные каналы"
+
+msgid ""
+"A disabled channel never sends, whatever the user preferences say. Email "
+"uses your existing MailPN sender, template and SMTP settings."
+msgstr ""
+"Отключенный канал никогда не отправляет, что бы ни говорили предпочтения "
+"пользователя. Email использует ваш существующий отправитель MailPN, шаблон и"
+" настройки SMTP."
+
+msgid "Bot token"
+msgstr "Бот-токен"
+
+msgid ""
+"Create a bot with @BotFather and paste its token. Users must start a chat "
+"with the bot before it can message them."
+msgstr ""
+"Создайте бота с помощью @BotFather и вставьте его токен.Пользователи должны "
+"начать чат с ботом, прежде чем он сможет отправить им сообщение."
+
+msgid "Default chat ID"
+msgstr "По умолчанию Chat ID"
+
+msgid ""
+"Optional fallback chat (for example your admin chat or a group) used when a "
+"user has no Telegram destination of their own. A per-user chat ID always "
+"wins."
+msgstr ""
+"Дополнительный резервный чат (например, ваш чат администратора или группа), "
+"используемый, когда у пользователя нет собственного назначения Telegram."
+
+msgid "Access token"
+msgstr "Доступ к токену"
+
+msgid ""
+"Permanent token of your Meta app / WhatsApp Business account (WhatsApp Cloud"
+" API)."
+msgstr ""
+"Постоянный токен вашего приложения Meta / учетной записи WhatsApp Business "
+"(WhatsApp Cloud API)."
+
+msgid "Phone number ID"
+msgstr "Идентификатор номера телефона"
+
+msgid ""
+"The phone number ID from Meta WhatsApp Manager (not the phone number "
+"itself)."
+msgstr ""
+"Идентификатор номера телефона от Meta WhatsApp Manager (не сам номер "
+"телефона)."
+
+msgid "Approved template name"
+msgstr "Утвержденное имя шаблона"
+
+msgid ""
+"Name of an approved message template. Required to start a conversation "
+"outside the 24-hour customer window; without it, free-form text is sent and "
+"only works inside that window."
+msgstr ""
+"Необходимо начать разговор за пределами 24-часового окна клиента; без него "
+"отправляется текст в свободной форме и работает только внутри этого окна."
+
+msgid "Template language"
+msgstr "Язык шаблонов"
+
+msgid "Language code of the approved template, for example en_US or es_ES."
+msgstr "Языковой код утвержденного шаблона, например en_US или es_ES."
+
+msgid "Template parameters"
+msgstr "Параметры шаблона"
+
+msgid ""
+"Comma-separated body parameters of the template, in order. Placeholders: "
+"{title}, {body}, {url}, {site_name}, {user_name}. Match them to the "
+"variables of your approved template."
+msgstr ""
+"Параметры корпуса шаблона, разделенные запятой. Заполнители: {title}, "
+"{body}, {url}, {site_name}, {user_name}. Сопоставьте их с переменными "
+"утвержденного шаблона."
+
+msgid "Graph API version"
+msgstr "Версия Graph API"
+
+msgid "Meta Graph API version used for the Cloud API endpoint."
+msgstr "Meta Graph API версия используется для облачных API конечной точки."
+
+msgid "Account SID"
+msgstr "Счет SID"
+
+msgid ""
+"Twilio account SID (or the account id of your Twilio-compatible provider)."
+msgstr ""
+"Twilio аккаунт SID (или идентификатор учетной записи вашего провайдера, "
+"совместимого с Twilio)."
+
+msgid "Auth token"
+msgstr "Auth Token"
+
+msgid ""
+"Twilio auth token (or compatible provider token). Sent as HTTP Basic auth "
+"together with the account SID."
+msgstr ""
+"Twilio auth token (или совместимый с провайдером токен). Отправлен в "
+"качестве HTTP Basic auth вместе с учетной записью SID."
+
+msgid "From number or Messaging Service SID"
+msgstr "От номера или службы обмена сообщениями SID"
+
+msgid ""
+"Sender phone number in E.164 format, an alphanumeric sender ID where "
+"supported, or a Messaging Service SID starting with MG."
+msgstr ""
+"Номер телефона отправителя в формате E.164, идентификатор отправителя с "
+"буквенно-цифровой записью, где поддерживается, или SID службы обмена "
+"сообщениями, начинающийся с MG."
+
+msgid "Endpoint"
+msgstr "Конечная точка"
+
+msgid ""
+"Leave blank for Twilio. For a Twilio-compatible provider, enter its Messages"
+" endpoint; {account_sid} is replaced with the account SID above."
+msgstr ""
+
+msgid "Save notification channel settings"
+msgstr "Сохранить настройки канала уведомлений"
+
+msgid "Send a test to yourself"
+msgstr "Отправьте тест самому себе"
+
+msgid ""
+"Queues a test notification for your own account on every enabled, configured"
+" channel, ignoring your per-event preferences but respecting unsubscribes "
+"and test mode. Set your destinations under Users > Profile > Notification "
+"destinations first."
+msgstr ""
+"Очередь из тестового уведомления для вашей собственной учетной записи на "
+"каждом включенном, настроенном канале, игнорируя ваши предпочтения в "
+"отношении каждого события, но уважая отказ от подписки и режим тестирования."
+" Сначала установите свои пункты назначения в разделе «Пользователи» > "
+"Профиль > Пункты уведомлений."
+
+msgid "Send test notification to me"
+msgstr "Отправить тестовое уведомление мне"
+
+msgid "Pending"
+msgstr "В ожидании"
+
+msgid "Sending"
+msgstr "Отправка"
+
+msgid "Skipped"
+msgstr "пропущенный"
+
+msgid "Test (not sent)"
+msgstr "Тест (не отправлен)"
+
+msgid "Send log"
+msgstr "Отправить журнал"
+
+msgid ""
+"The log keeps no phone numbers, chat IDs or tokens: destinations are stored "
+"as hashes and provider errors as codes. Sent, skipped and test entries are "
+"deleted after 30 days."
+msgstr ""
+"В журнале не хранятся номера телефонов, идентификаторы чатов или токены: "
+"пункты назначения хранятся в виде хешей и ошибок провайдера в виде кодов. "
+"Отправленные, пропущенные и тестовые записи удаляются через 30 дней."
+
+msgid "Plugin / event"
+msgstr "Плагин / Событие"
+
+msgid "Channel"
+msgstr "Канал"
+
+msgid "Attempts"
+msgstr "Попытки"
+
+msgid "Error code"
+msgstr "Код ошибки"
+
+msgid "MailPN test notification"
+msgstr "Тестовый запрос MailPN"
+
+msgid ""
+"This is a test notification from MailPN. If you can read it, this channel is"
+" configured correctly."
+msgstr ""
+"Это тестовое уведомление от MailPN. Если его можно прочитать, этот канал "
+"настроен правильно."
+
+msgid "Notification destinations"
+msgstr "Пункты уведомления"
+
+msgid ""
+"Where PN suite notifications can reach you besides email. A channel only "
+"sends when you also enable it for the event in your notification "
+"preferences; unchecking consent unsubscribes you from that channel "
+"immediately."
+msgstr ""
+"Канал отправляется только тогда, когда вы также включаете его для события в "
+"своих предпочтениях уведомлений; непроверяемое согласие немедленно отключает"
+" вас от этого канала."
+
+msgid "Telegram chat ID"
+msgstr "Telegram Chat"
+
+msgid "I agree to receive notifications by Telegram"
+msgstr "Я согласен получать уведомления от Telegram"
+
+msgid "Start a chat with the site bot first, then enter your numeric chat ID."
+msgstr ""
+"Сначала запустите чат с ботом сайта, затем введите свой цифровой "
+"идентификатор чата."
+
+msgid "WhatsApp number"
+msgstr "WhatsApp номер"
+
+msgid "I agree to receive notifications by WhatsApp"
+msgstr "Я согласен получать уведомления от WhatsApp"
+
+msgid "International format with country code, for example +34600000000."
+msgstr "Международный формат с кодом страны, например +34600000000."
+
+msgid "SMS number"
+msgstr "SMS номер"
+
+msgid "I agree to receive notifications by SMS"
+msgstr "Я согласен получать уведомления по SMS"
+
+msgid "International format with country code. Carrier charges may apply."
+msgstr "Международный формат с кодом страны. Возможны сборы перевозчика."
+
+msgid "Email notifications"
+msgstr "Уведомления по электронной почте"
+
+msgid "I agree to receive transactional notifications by email"
+msgstr "Я согласен получать транзакционные уведомления по электронной почте"
+
+msgid ""
+"Unchecking unsubscribes you from transactional suite notifications by email."
+" Newsletter preferences are managed separately."
+msgstr ""
+"Отключение подписки от уведомлений транзакционного пакета по электронной "
+"почте. Предпочтения новостных рассылок управляются отдельно."
+
+msgid ""
+"PN suite plugins fire the pn_notification_event action for transactional "
+"notifications. Preferences are per channel and per event, and they live in "
+"one place only: the UsersPN profile popup and settings, kept in sync. MailPN"
+" respects that single source and only sends; preferences, consent and per-"
+"channel unsubscribes are checked when queueing and again before sending."
+msgstr ""
+"Плагины PN-комплекта запускают действие pn_notification_event для "
+"транзакционных уведомлений. Предпочтения относятся к одному каналу и каждому"
+" событию, и они живут только в одном месте: всплывающее окно профиля UsersPN"
+" и настройки синхронизированы. MailPN уважает этот единственный источник и "
+"отправляет только; предпочтения, согласие и отказ от подписки на канал "
+"проверяются при очередей и снова перед отправкой."
+
+msgid ""
+"UsersPN is active, so channel credentials, channel switches and the per-"
+"plugin matrix are managed in UsersPN settings and are not duplicated here. "
+"This page only keeps the MailPN sending extras: test mode, Telegram default "
+"chat, WhatsApp template and SMS endpoint."
+msgstr ""
+"UsersPN активен, поэтому учетные данные канала, коммутаторы каналов и "
+"матрица per-plugin управляются в настройках UsersPN и не дублируются здесь. "
+"Эта страница только сохраняет MailPN отправки дополнительных: тестовый "
+"режим, чат по умолчанию Telegram, шаблон WhatsApp и конечная точка SMS."
+
+msgid "Open UsersPN settings"
+msgstr "Открытые настройки UsersPN"
+
+msgid ""
+"UsersPN is not active, so the fallback credentials below are used. They are "
+"stored encrypted in the shared pn_suite_integrations option, masked here, "
+"and never included in settings export or import. When UsersPN is active, its"
+" suite integrations take precedence and these fields are hidden."
+msgstr ""
+"UsersPN не активен, поэтому используются резервные учетные данные ниже. Они "
+"хранятся в зашифрованном виде в опции pn_suite_integrations, маскируются "
+"здесь и никогда не включаются в настройки экспорта или импорта. Когда "
+"UsersPN активен, его интеграция с пакетами имеет приоритет, и эти поля "
+"скрыты."
+
+msgid ""
+"Leave blank for Twilio. For a Twilio-compatible provider, enter its Messages"
+" endpoint; {account_sid} is replaced with the configured account SID."
+msgstr ""
+
+msgid ""
+"Queues a test notification for your own account on every enabled, configured"
+" channel, ignoring your per-event preferences but respecting consent, "
+"unsubscribes and test mode. Set your destinations and consent in the UsersPN"
+" profile popup first."
+msgstr ""
+
+msgctxt "Post Type general name"
+msgid "Campaigns"
+msgstr "Кампании"
+
+msgctxt "Post Type singular name"
+msgid "Campaign"
+msgstr "Кампания"
+
+msgctxt "Post Type general name"
+msgid "Sendings"
+msgstr "Отправки"
+
+msgctxt "Post Type singular name"
+msgid "Sending"
+msgstr "Отправка"
+
+msgid "WooCommerce product buyers"
+msgstr "Покупатели WooCommerce"
+
+msgid "Content shortcodes"
+msgstr "Содержание шорткодов"
+
+msgid "Product whose buyers will receive the email"
+msgstr "Продукт, покупатели которого получат электронное письмо"
+
+msgid ""
+"The email is sent once to everyone who has bought this product, registered "
+"customers and guest checkouts alike. Unsubscribed and suppressed addresses "
+"are always excluded."
+msgstr ""
+"Электронное письмо отправляется один раз всем, кто купил этот продукт, "
+"зарегистрированным клиентам и гостевым кассам. Неподписанные и подавленные "
+"адреса всегда исключаются."
+
+msgid "Users who bought a product"
+msgstr "Пользователи, которые купили продукт"
+
+msgid "Users who bought from a category"
+msgstr "Пользователи, которые купили в категории"
+
+msgid "Category whose buyers will receive the email"
+msgstr "Категория, покупатели которой получат электронное письмо"
+
+msgid ""
+"Every registered user who has bought this product will receive the email. "
+"Guest checkouts without an account are not included. Unsubscribed and "
+"suppressed addresses are always excluded."
+msgstr ""
+"Каждый зарегистрированный пользователь, купивший данный продукт, получит "
+"электронное письмо. Гостевые кассы без аккаунта не включены. Неподписанные и"
+" подавленные адреса всегда исключаются."
+
+msgid ""
+"Every registered user who has bought any product from this category will "
+"receive the email. Guest checkouts without an account are not included. "
+"Unsubscribed and suppressed addresses are always excluded."
+msgstr ""
+"Каждый зарегистрированный пользователь, купивший какой-либо товар из этой "
+"категории, получит электронное письмо. Гостевые кассы без учетной записи не "
+"включены. Неподписанные и подавленные адреса всегда исключаются."
+
+msgid ""
+"Membership is recalculated when the campaign is sent. Pick a saved segment "
+"or create a new one below without leaving this screen."
+msgstr ""
+"Членство пересчитывается при отправке кампании. Выберите сохраненный сегмент"
+" или создайте новый ниже, не покидая этого экрана."
+
+msgid ""
+"When you are ready, send the email from here or with the publish button: you"
+" will first see a summary of who receives it, when and with what settings, "
+"and nothing is sent until you confirm."
+msgstr ""
+"Когда вы будете готовы, отправьте электронное письмо отсюда или с кнопкой "
+"публикации: сначала вы увидите резюме того, кто его получает, когда и с "
+"какими настройками, и ничего не отправляется до тех пор, пока вы не "
+"подтвердите."
+
+msgid "Send the email"
+msgstr "Отправить e-mail"
+
+msgid "Review before sending"
+msgstr "Проверка перед отправкой"
+
+msgid "Preparing the summary…"
+msgstr "Подготовка резюме..."
+
+msgid "Confirm and send"
+msgstr "Подтвердить и отправить"
+
+msgid ""
+"The summary could not be prepared, so nothing has been sent. Please try "
+"again."
+msgstr "Резюме не удалось подготовить, поэтому ничего не было отправлено."
+
+msgid "Recipients"
+msgstr "Получатели"
+
+msgid "No recipients match this campaign right now."
+msgstr "Ни один из получателей не соответствует этой кампании прямо сейчас."
+
+msgid "… and %d more"
+msgstr "%d больше"
+
+msgid "Reply to"
+msgstr "Отвечать"
+
+msgid "Total recipients"
+msgstr "Всего получателей"
+
+msgid "From"
+msgstr "из"
+
+msgid "Distribution"
+msgstr "Распределение"
+
+msgid "%d user selected"
+msgid_plural "%d users selected"
+msgstr[0] "Пользователь %d выбран"
+msgstr[1] "Пользователи %d выбрали"
+msgstr[2] "Пользователи %d выбрали"
+
+msgid "Scheduled for %s."
+msgstr "Запланировано для %s."
+
+msgid "Only inside the campaign time window: from %1$s to %2$s."
+msgstr "Только внутри временного окна кампании: от %1$s до %2$s."
+
+msgid ""
+"This campaign was already sent: publishing it again will not send it a "
+"second time."
+msgstr ""
+"Эта кампания уже была отправлена: публиковать ее снова не отправят во второй"
+" раз."
+
+msgid "This campaign is already in the sending queue."
+msgstr "Эта кампания уже находится в очереди отправки."
+
+msgid "Immediately, as soon as you confirm."
+msgstr "Сразу же, как только подтвердишь."
+
+msgid "It joins the sending queue as soon as you confirm."
+msgstr "Он присоединяется к очереди отправки, как только вы подтвердите."
+
+msgid "It joins the sending queue at the scheduled time, %s."
+msgstr "Он присоединяется к очереди отправки в запланированное время, %s."
+
+msgid ""
+"The sending queue is currently paused; it is projected to resume on %s."
+msgstr ""
+"Очередь отправки в настоящее время приостановлена; ожидается, что она "
+"возобновится на %s."
+
+msgid "Projected sending: all emails in the first queue run, at %s."
+msgstr ""
+"Прогнозируемая отправка: все электронные письма в первой очереди, на %s."
+
+msgid "Projected sending: first email (%1$s), last email (%2$s)."
+msgstr ""
+"Прогнозируемая отправка: первая электронная почта (%1$s), последняя "
+"электронная почта (%2$s)."
+
+msgid "%d email is already waiting in the queue ahead of this campaign."
+msgid_plural ""
+"%d emails are already waiting in the queue ahead of this campaign."
+msgstr[0] "Электронная почта %d уже ждет в очереди перед этой кампанией."
+msgstr[1] "Электронные письма %d уже ждут в очереди перед этой кампанией."
+msgstr[2] "Электронные письма %d уже ждут в очереди перед этой кампанией."
+
+msgid ""
+"Sending limits applied: at most %1$d emails every 10 minutes and %2$d per "
+"day."
+msgstr ""
+"Ограничения на отправку применяются: максимум писем %1$d каждые 10 минут и "
+"%2$d в день."
+
+msgid ""
+"A/B test: a sample of %1$d recipients is sent first; the remaining %2$d "
+"recipients are queued after a %3$d-hour wait once the sample has been sent."
+msgid_plural ""
+"A/B test: a sample of %1$d recipients is sent first; the remaining %2$d "
+"recipients are queued after a %3$d-hour wait once the sample has been sent."
+msgstr[0] ""
+"A/B тест: сначала отправляется образец получателей %1$d; оставшиеся "
+"получатели %2$d стоят в очереди после ожидания %3$d-часа после отправки "
+"образца."
+msgstr[1] ""
+"A/B тест: сначала отправляется образец получателей %1$d; оставшиеся "
+"получатели %2$d стоят в очереди после ожидания %3$d-часа после отправки "
+"образца."
+msgstr[2] ""
+"A/B тест: сначала отправляется образец получателей %1$d; оставшиеся "
+"получатели %2$d стоят в очереди после ожидания %3$d-часа после отправки "
+"образца."
+
+msgid ""
+"%d recipient falls outside the campaign time window and would not receive "
+"the email."
+msgid_plural ""
+"%d recipients fall outside the campaign time window and would not receive "
+"the email."
+msgstr[0] ""
+"Получатель %d выходит за окно времени кампании и не получает электронную "
+"почту."
+msgstr[1] ""
+"Получатели %d выходят за окно времени кампании и не получают электронную "
+"почту."
+msgstr[2] ""
+"Получатели %d выходят за окно времени кампании и не получают электронную "
+"почту."
+
+msgid "Outside the time window"
+msgstr "За окном времени"
+
+msgid "Repeatedly: %s."
+msgstr "Неоднократно: %s."
+
+msgid "Each time new content is published."
+msgstr "Каждый раз публикуется новый контент."
+
+msgid "From time to time: %s."
+msgstr "Время от времени: %s."
+
+msgid "On the specific date pattern chosen in the campaign settings."
+msgstr "На конкретной схеме даты, выбранной в настройках кампании."
+
+msgid "When new content is published, as configured in the campaign settings."
+msgstr "При публикации нового контента, как настроено в настройках кампании."
+
+msgid "When a new user registers, after a delay of %1$s %2$s."
+msgstr "При регистрации нового пользователя, после задержки %1$s %2$s."
+
+msgid "When a new user registers."
+msgstr "Когда регистрируется новый пользователь."
+
+msgid "When a visitor subscribes to the newsletter."
+msgstr "Когда посетитель подписывается на рассылку."
+
+msgid "After each purchase, with a delay of %1$s %2$s."
+msgstr "После каждой покупки, с задержкой %1$s %2$s."
+
+msgid "After each purchase."
+msgstr "После каждой покупки."
+
+msgid "After a cart is abandoned, with a delay of %1$s %2$s."
+msgstr "После того, как тележка была оставлена, с задержкой %1$s %2$s."
+
+msgid "After a cart is abandoned."
+msgstr "После того, как телега была заброшена."
+
+msgid "When it is triggered from code, once per recipient."
+msgstr "Когда он запускается из кода, один раз на получателя."
+
+msgid "When it is triggered from code."
+msgstr "Когда он запускается из кода."
+
+msgid "When a user requests it."
+msgstr "Когда пользователь запрашивает его."
+
+msgid "According to the campaign type settings."
+msgstr "В соответствии с настройками типа кампании."
+
+msgid "MailPN email template"
+msgstr "MailPN email шаблон"
+
+msgid "Segment created and selected."
+msgstr "Сегмент создан и выбран."
+
+msgid ""
+"The segment could not be created. Please review the conditions and try "
+"again."
+msgstr ""
+"Сегмент не удалось создать. Пожалуйста, просмотрите условия и попробуйте еще"
+" раз."
+
+msgid "The segment could not be saved. Please try again."
+msgstr "Сегмент не удалось спасти. Пожалуйста, попробуйте еще раз."
+
+msgid "Create new segment"
+msgstr "Создаем новый сегмент"
+
+msgid "Enabled"
+msgstr "включенный"
+
+msgid "Disabled"
+msgstr "инвалид"
+
+msgid "Managed in UsersPN settings"
+msgstr "Управляемый в настройках UsersPN"
+
+msgid ""
+"While test mode is on, no provider is contacted, email included. Every "
+"would-be send is recorded in the send log of the Notification channels page "
+"with status \"test\"."
+msgstr ""
+"Пока тестовый режим включен, ни с одним провайдером не связываются, "
+"включается электронная почта. Каждая возможная отправка записывается в "
+"журнал отправки страницы каналов уведомлений со статусом «тест»."
+
+msgid ""
+"Channels the PN suite uses for transactional notifications. Per-user "
+"preferences and destinations stay in UsersPN; this section holds the channel"
+" switches, the test mode, the MailPN sending extras and, while UsersPN is "
+"not active, the fallback credentials."
+msgstr ""
+"Каналы, которые использует PN-комплект для транзакционных уведомлений. "
+"Предпочтения и назначения пользователя остаются в UsersPN; в этом разделе "
+"хранятся переключатели каналов, тестовый режим, дополнительные сообщения "
+"MailPN и, хотя UsersPN не активен, резервные учетные данные."
+
+msgid "Create segment"
+msgstr "Создаем сегмент"
+
+msgid "Add condition"
+msgstr "Добавить условие"
+
+msgid "Subscribers now:"
+msgstr "Абоненты сейчас:"
+
+msgid "All conditions (AND)"
+msgstr "Все условия (и)"
+
+msgid "Any condition (OR)"
+msgstr "Любое условие (или)"
+
+msgid "Match"
+msgstr "матч"
+
+msgid "Segment name"
+msgstr "Название сегмента"
+
+msgid "When"
+msgstr "Когда"
+
+msgid "utm_campaign (optional)"
+msgstr "utm_campaign (необязательно)"
+
+msgid ""
+"Leave empty to use the campaign title slug. Global UTM and attribution "
+"settings live under MailPN > Campaign features."
+msgstr ""
+"Оставьте пустой, чтобы использовать название кампании. Глобальные настройки "
+"UTM и атрибутов живут в соответствии с функциями MailPN > Campaign."
+
+msgid "A/B test the subject line"
+msgstr "A/B тестирует линию предмета"
+
+msgid ""
+"One-time campaigns only. Subject A is the campaign subject (or its title "
+"when no subject is set). A sample of recipients receives A or B first; after"
+" the wait window the rest automatically receives the winner. Suppression, "
+"unsubscribe and sending limits apply as in a normal send."
+msgstr ""
+"Только одноразовые кампании. Предмет А является предметом кампании (или его "
+"название, когда не установлен предмет). Образец получателей получает A или B"
+" первым; после окна ожидания остальные автоматически получают победителя. "
+"Подавление, отмена подписки и ограничения на отправку применяются как в "
+"обычной отправке."
+
+msgid "Subject B"
+msgstr "Тема B"
+
+msgid "Test sample (%)"
+msgstr "Проверка пробы (%)"
+
+msgid "Winning metric"
+msgstr "Победитель метрик"
+
+msgid "Click rate"
+msgstr "Клик по курсу"
+
+msgid "Wait (hours)"
+msgstr "Подождите (часы)"
+
+msgid "Test state:"
+msgstr "Состояние испытания:"
+
+msgid "too few recipients for a split, sent with subject A."
+msgstr "Слишком мало получателей для разделения, отправленных с предметом А."
+
+msgid "winner: %s"
+msgstr "Победитель: %s"
+
+msgid ""
+"A: %1$d sent, %2$d opens, %3$d clicks. B: %4$d sent, %5$d opens, %6$d "
+"clicks."
+msgstr ""
+"A: %1$d отправлен, %2$d открывается, %3$d щелкает. B: %4$d отправлен, %5$d "
+"открывается, %6$d щелкает."
+
+msgid "Decide winner now and send the rest"
+msgstr "Решите победителя сейчас и отправьте остальных."
+
+msgid "Reset test (allow a new A/B test on next send)"
+msgstr "Сброс (позволить новый A/B тест на следующей отправке)"
+
+msgid "Global UTM and attribution settings"
+msgstr "Глобальные настройки UTM и атрибутов"
+
+msgid ""
+"Alternative subject for the A/B test. A sample of the recipients (the test "
+"sample percentage below) is split evenly between subject A — the campaign "
+"subject in Campaign details, or the campaign title when you leave it empty —"
+" and this subject B. After the wait, the subject with the better rate for "
+"the winning metric (opens or clicks) is automatically sent to the remaining "
+"recipients."
+msgstr ""
+"Альтернативный предмет для теста A/B. Образец получателей (процент выборки "
+"ниже) равномерно распределяется между субъектом А — предметом кампании в "
+"деталях кампании или названием кампании, когда вы оставляете его пустым — и "
+"этим объектом B. После ожидания субъект с лучшей скоростью для выигрышной "
+"метрики (открывается или щелкает) автоматически отправляется остальным "
+"получателям."
+
+msgid "Simulate send"
+msgstr "Имитировать отправку"
+
+msgid "This is a simulation: nothing will be sent."
+msgstr "Это симуляция: ничего не будет отправлено."
+
+msgid ""
+"Leave empty to use the campaign title slug. Global UTM and attribution "
+"settings live in the Campaign features section of MailPN Settings."
+msgstr ""
+"Оставьте пустой, чтобы использовать название кампании. Глобальные настройки "
+"UTM и атрибутов живут в разделе функций кампании MailPN Настройки."
+
+msgid "%1$d user(s) have been assigned the %2$s role."
+msgstr "Пользователям %1$d (пользователям) была назначена роль %2$s."
+
+msgid "%1$d user(s) have been removed from the %2$s role."
+msgstr "Пользователь %1$d(ы) был удален из роли %2$s."
+
+msgid "%d items"
+msgstr "%d элементы"
+
+msgid "%s decoration"
+msgstr "%s Декорация"
+
+msgid "@%s"
+msgstr "@%s"
+
+msgid ""
+"A campaign click stores a signed first-party cookie (mailpn_attr, campaign "
+"id only, no personal data; last click wins). Checkout copies the campaign to"
+" the order. Disclose this cookie in your cookie policy."
+msgstr ""
+"В клике кампании хранится подписанный файл cookie первой стороны "
+"(mailpn_attr, только идентификатор кампании, никаких личных данных; "
+"последний клик выигрывает). Checkout копирует кампанию на заказ. Раскройте "
+"этот файл cookie в своей политике cookie."
+
+msgid ""
+"A consent source is required (where consent was captured, e.g. \"checkout-"
+"form\")."
+msgstr ""
+"Требуется источник согласия (где согласие было получено, например, «форма "
+"проверки»)."
+
+msgid "A valid email address is required."
+msgstr "Требуется действительный адрес электронной почты."
+
+msgid "A/B subject tests"
+msgstr "A/B предметные испытания"
+
+msgid "AC List #%d"
+msgstr "Список перемен #%d"
+
+msgid ""
+"AI crawlers are not blocked by default. To opt out, block them in "
+"robots.txt, for example:"
+msgstr ""
+"Сканеры ИИ не блокируются по умолчанию. Чтобы отказаться, заблокируйте их в "
+"robots.txt, например:"
+
+msgid "AI integration settings saved."
+msgstr "Сохранены настройки интеграции AI."
+
+msgid "AI integrations"
+msgstr "Интеграция AI"
+
+msgid "AI search summary"
+msgstr "Поисковая сводка"
+
+msgid "API Key: %s"
+msgstr "Ключ API: %s"
+
+msgid "API URL must use HTTPS."
+msgstr "URL API должен использовать HTTPS."
+
+msgid "API credentials not configured."
+msgstr "API-учетные данные не настроены."
+
+msgid "API key is not configured."
+msgstr "Ключ API не настроен."
+
+msgid "Abilities and endpoints"
+msgstr "Способности и конечные точки"
+
+msgid ""
+"Abilities provided by the PN Suite plugins (MailPN, PN Customers Manager, "
+"UsersPN, PN Tasks Manager, PN Cookies Manager, PN Learning Manager)."
+msgstr ""
+"Возможности, предоставляемые плагинами PN Suite (MailPN, PN Customers "
+"Manager, UsersPN, PN Tasks Manager, PN Cookies Manager, PN Learning "
+"Manager)."
+
+msgid "Ability"
+msgstr "способность"
+
+msgid ""
+"Activate WooCommerce to see orders and revenue attributed to campaigns."
+msgstr ""
+"Активируйте WooCommerce, чтобы увидеть заказы и доходы, связанные с "
+"кампаниями."
+
+msgid "ActiveCampaign"
+msgstr "ActiveCampaign"
+
+msgid "ActiveCampaign API Key"
+msgstr "API-ключ ActiveCampaign"
+
+msgid "ActiveCampaign API URL"
+msgstr "ActiveCampaign API URL"
+
+msgid "ActiveCampaign API error %1$d: %2$s"
+msgstr "Ошибка ActiveCampaign API %1$d: %2$s"
+
+msgid "ActiveCampaign Connection"
+msgstr "ActiveCampaign Подключение"
+
+msgid "ActiveCampaign List"
+msgstr "Список ActiveCampaign"
+
+msgid "Add MailPN subscriber"
+msgstr "Добавить подписку MailPN"
+
+msgid ""
+"Add a TXT record at \"_dmarc.%1$s\" with value: \"v=DMARC1; p=none; "
+"rua=mailto:%2$s\""
+msgstr ""
+"Добавить запись TXT в \"_dmarc.%1$s\" со значением: \"v=DMARC1; p=none; "
+"rua=mailto:%2$s\""
+
+msgid "Add new Campaign"
+msgstr "Добавить новую кампанию"
+
+msgid "Add new Sending"
+msgstr "Добавить новый Отправка"
+
+msgid ""
+"Add utm_source, utm_medium and utm_campaign to campaign links when sending"
+msgstr ""
+"Добавить utm_source, utm_medium и utm_campaign в ссылки кампании при "
+"отправке"
+
+msgid "Address (for example: comercial@%s)"
+msgstr "Адрес (например: comercial@%s)"
+
+msgid "Address (for example: info@%s)"
+msgstr "Адрес (например: info@%s)"
+
+msgid ""
+"Agency reports: branded printable HTML (Print to PDF) with cookie-consent "
+"aggregates and the CRM pipeline"
+msgstr ""
+"Отчеты агентства: фирменный HTML (отпечатанный в PDF) с агрегатами cookie-"
+"согласия и конвейером CRM"
+
+msgid "All Campaigns"
+msgstr "Все кампании"
+
+msgid "All Sendings"
+msgstr "Все посылки"
+
+msgid "All http(s) links"
+msgstr "Все ссылки http(s)"
+
+msgid "All source plugins"
+msgstr "Все исходные плагины"
+
+msgid "Almost done: check your inbox and confirm your subscription."
+msgstr ""
+"Почти готово: проверьте свой почтовый ящик и подтвердите свою подписку."
+
+msgid "Always on"
+msgstr "Всегда в курсе"
+
+msgid "Always require PN Cookies Manager consent"
+msgstr "Всегда требуйте согласия PN Cookies Manager"
+
+msgid "Amount"
+msgstr "Сумма"
+
+msgid "Apply to"
+msgstr "Применять"
+
+msgid "Are you sure you want to delete this list? Members will be unlinked."
+msgstr "Вы уверены, что хотите удалить этот список? Члены не будут связаны."
+
+msgid "Ascending"
+msgstr "Вознесение"
+
+msgid "At most once a month"
+msgstr "максимум раз в месяц"
+
+msgid "At most once a week"
+msgstr "максимум раз в неделю"
+
+msgid "Attribute WooCommerce orders to the campaign that brought the buyer"
+msgstr "Приписывать WooCommerce заказы к кампании, которая привела покупателя"
+
+msgid "Attributes found in Brevo"
+msgstr "Атрибуты, найденные в Brevo"
+
+msgid "Attribution"
+msgstr "Атрибуция"
+
+msgid "Attribution window (days)"
+msgstr "Окно атрибуции (дни)"
+
+msgid ""
+"Auto: require PN Cookies Manager analytics/advertising consent when "
+"available"
+msgstr ""
+"Авто: требуется согласие PN Cookies Manager на аналитику/рекламу, когда это "
+"возможно"
+
+msgid "Automatic (in season)"
+msgstr "Автоматический (в сезон)"
+
+msgid "Automatic UTM"
+msgstr "Автоматический UTM"
+
+msgid ""
+"Automatic UTM parameters on campaign links, WooCommerce revenue attribution "
+"per campaign, and A/B subject testing (configured per campaign in the "
+"campaign editor)."
+msgstr ""
+"Автоматические параметры UTM в ссылках кампании, атрибуция доходов "
+"WooCommerce за кампанию и тестирование предмета A/B (настроено на каждую "
+"кампанию в редакторе кампании)."
+
+msgid ""
+"Automatic shows it from %1$s to %2$s. Always on shows it all year. Off never"
+" shows it."
+msgstr "Автоматически показывает его от %1$s до %2$s. Всегда на шоу весь год."
+
+msgid ""
+"Automation hooks for the PN suite: pn_automation_trigger fires with "
+"mailpn.campaign_opened, mailpn.campaign_clicked and "
+"mailpn.subscriber_confirmed (IDs and timestamps only, no personal data)."
+msgstr ""
+"Автоматизация крючков для пакета PN: pn_automation_trigger загорается с "
+"mailpn.campaign_opened, mailpn.campaign_clicked и "
+"mailpn.subscriber_confirmed (только идентификаторы и временные метки, "
+"никаких персональных данных)."
+
+msgid "Bought from category"
+msgstr "Куплено из категории"
+
+msgid "Bought product"
+msgstr "Купленный продукт"
+
+msgid "Bounce rate (%s)"
+msgstr "Показатель отказов (%s)"
+
+msgid "Bounced"
+msgstr "выбитый"
+
+msgid "Bounced (%s)"
+msgstr "Скачок (%s)"
+
+msgid "Brevo"
+msgstr "Brevo"
+
+msgid "Brevo API Key"
+msgstr "API-ключ Brevo"
+
+msgid "Brevo API error %1$d: %2$s"
+msgstr "Ошибка Brevo API %1$d: %2$s"
+
+msgid "Brevo Connection"
+msgstr "Brevo Подключение"
+
+msgid "Brevo List"
+msgstr "Список Brevo"
+
+msgid "Brevo List %s"
+msgstr "Brevo Список %s"
+
+msgid "Button text"
+msgstr "Кнопка с текстом"
+
+msgid "Campaign"
+msgstr "Кампания"
+
+msgid "Campaign already imported: %s"
+msgstr "Кампания уже импортирована: %s"
+
+msgid "Campaign details"
+msgstr "Подробности кампании"
+
+msgid "Campaign feature settings saved."
+msgstr "Сохранены настройки функции кампании."
+
+msgid "Campaign features"
+msgstr "Особенности кампании"
+
+msgid "Campaign features: UTM & A/B subject test"
+msgstr "Особенности кампании: UTM & A/B предметный тест"
+
+msgid "Campaign has no ID."
+msgstr "Кампания не имеет удостоверения личности."
+
+msgid "Campaigns"
+msgstr "Кампании"
+
+msgid "Category"
+msgstr "Категория"
+
+msgid "Check MailPN suppression list"
+msgstr "Проверить список подавления MailPN"
+
+msgid "Checking MailPoet..."
+msgstr "Проверка MailPoet..."
+
+msgid "Checking connection..."
+msgstr "Проверка соединения..."
+
+msgid "Christmas"
+msgstr "Рождество"
+
+msgid "Click to choose or drag and drop the file here"
+msgstr "Нажмите, чтобы выбрать или перетащить и выбросить файл здесь"
+
+msgid "Click to choose or drag and drop the files here"
+msgstr "Нажмите, чтобы выбрать или перетащить и выбросить файлы здесь"
+
+msgid "Clicked"
+msgstr "щёлкать"
+
+msgid "Condition"
+msgstr "Состояние"
+
+msgid ""
+"Conditional automations for the CRM (field/operator/value conditions and "
+"trigger-wide gates) alongside your email journeys"
+msgstr ""
+"Условная автоматизация для CRM (поле/оператор/ценностные условия и спусковые"
+" ворота) наряду с вашими почтовыми поездками"
+
+msgid "Conditions"
+msgstr "Условия"
+
+msgid "Configure Mapping"
+msgstr "Настройка карт"
+
+msgid "Configure your ActiveCampaign API URL and Key in %s first."
+msgstr "Сначала настройте URL-адрес API ActiveCampaign и ключ в %s."
+
+msgid "Configure your Brevo API Key in %s first."
+msgstr "Сначала настройте API-ключ Brevo в %s."
+
+msgid "Configure your Klaviyo API Key in %s first."
+msgstr "Сначала настройте API-ключ Klaviyo в %s."
+
+msgid "Configure your Mailchimp API Key in %s first."
+msgstr "Сначала настройте API-ключ Mailchimp в %s."
+
+msgid "Confirm subscription"
+msgstr "Подтвердить подписку"
+
+msgid "Confirm that you want to receive our emails."
+msgstr "Подтвердите, что вы хотите получать наши электронные письма."
+
+msgid "Confirm your subscription to %s"
+msgstr "Подтвердите свою подписку на %s"
+
+msgid "Confirmation link expiry (hours)"
+msgstr "Срок действия подтверждения (часы)"
+
+msgid "Connected"
+msgstr "подключенный"
+
+msgid "Connection failed."
+msgstr "Связь не удалась."
+
+msgid "Connection successful!"
+msgstr "Связь успешна!"
+
+msgid "Connection successful."
+msgstr "Связь успешна."
+
+msgid "Consent"
+msgstr "Согласие"
+
+msgid "Consent source"
+msgstr "Источник согласия"
+
+msgid "Contacts"
+msgstr "Контакты"
+
+msgid "Cookie category"
+msgstr "Категория печенья"
+
+msgid ""
+"Cookie consent is recorded per user when a logged-in visitor has given it in"
+" the PN Cookies Manager banner; subscribers with no record count as not "
+"granted."
+msgstr ""
+"Согласие на использование файлов cookie записывается на одного пользователя,"
+" когда зарегистрированный посетитель предоставил его в баннере PN Cookies "
+"Manager; подписчики без учета записей не предоставляются."
+
+msgid "Cookies Manager"
+msgstr "Менеджер cookie"
+
+msgid "Copy %s shortcode"
+msgstr "Копии шорткодов %s"
+
+msgid "Could not connect to MailPoet."
+msgstr "Не удалось подключиться к MailPoet."
+
+msgid "Could not parse ActiveCampaign API response."
+msgstr "Не удалось разобрать ответ ActiveCampaign API."
+
+msgid "Could not parse Brevo API response."
+msgstr "Не удалось разобрать ответ Brevo API."
+
+msgid "Could not parse Klaviyo API response."
+msgstr "Не удалось разобрать ответ Klaviyo API."
+
+msgid "Could not parse Mailchimp API response."
+msgstr "Не удалось разобрать ответ Mailchimp API."
+
+msgid "Create Distribution List"
+msgstr "Создайте список рассылки"
+
+msgid "Create List"
+msgstr "Создать список"
+
+msgid "Create a new segment instead"
+msgstr "Создайте новый сегмент вместо"
+
+msgid ""
+"Create credentials for agents under %s and send them as HTTP Basic auth."
+msgstr ""
+"Создавайте учетные данные для агентов под %s и отправляйте их в виде HTTP "
+"Basic auth."
+
+msgid "Create your first campaign"
+msgstr "Создайте свою первую кампанию"
+
+msgid "Create your first campaign (MailPN > Campaigns > Add new)"
+msgstr "Создайте свою первую кампанию (MailPN > Кампании > Добавить новую)"
+
+msgid "Create your first segment"
+msgstr "Создайте свой первый сегмент"
+
+msgid "Created"
+msgstr "созданный"
+
+msgid "Created new user: %s"
+msgstr "Создан новый пользователь: %s"
+
+msgid "Customers Manager"
+msgstr "Менеджер по работе с клиентами"
+
+msgid "Decoration scope"
+msgstr "Сфера действия декора"
+
+msgid "Default content"
+msgstr "Контент по умолчанию"
+
+msgid "Default title"
+msgstr "Название Default"
+
+msgid "Delete"
+msgstr "Исключить"
+
+msgid "Delete this segment?"
+msgstr "Удалить этот сегмент?"
+
+msgid "Descending"
+msgstr "спускаться"
+
+msgid "Discovery index (public, schemas only)"
+msgstr "Индекс обнаружения (публичный, только схемы)"
+
+msgid "Distribution Lists"
+msgstr "Списки распределения"
+
+msgid "Do you want to unsubscribe from our emails?"
+msgstr "Вы хотите отказаться от подписки на наши электронные письма?"
+
+msgid "Domain (for example: @%s)"
+msgstr "Домен (например: @%s)"
+
+msgid "Done"
+msgstr "Сделано"
+
+msgid "Double opt-in"
+msgstr "Двойной выбор"
+
+msgid "Dynamic segment receiving the email"
+msgstr "Динамический сегмент, получающий электронную почту"
+
+msgid ""
+"Dynamic segments store only their conditions: membership is recalculated "
+"when a campaign is sent, so it always reflects current lists, tags, "
+"activity, purchases and consent. Suppressed addresses, pending double opt-in"
+" subscribers and users who turned notifications off are never included. Use "
+"a segment as a campaign destination with Email distribution = Dynamic "
+"segment in the campaign editor."
+msgstr ""
+"Динамические сегменты хранят только свои условия: членство пересчитывается "
+"при отправке кампании, поэтому оно всегда отражает текущие списки, теги, "
+"активность, покупки и согласие. Подавленные адреса, ожидающие двойного "
+"выбора подписчиков и пользователей, отключивших уведомления, никогда не "
+"включаются. Используйте сегмент в качестве пункта назначения кампании с "
+"распределением электронной почты = Динамический сегмент в редакторе "
+"кампании."
+
+msgid "Edit"
+msgstr "Редактировать"
+
+msgid "Edit Campaign"
+msgstr "Редактировать кампанию"
+
+msgid "Edit Sending"
+msgstr "Edit отправка"
+
+msgid "Edit segment"
+msgstr "Отдел редактирования"
+
+msgid "Email activity"
+msgstr "Электронная почта"
+
+msgid "Email address is on the suppression list."
+msgstr "Адрес электронной почты находится в списке подавления."
+
+msgid "Email preferences"
+msgstr "Предпочтения электронной почты"
+
+msgid "Email preferences for %s"
+msgstr "Предпочтения электронной почты для %s"
+
+msgid "Email subject"
+msgstr "Тема электронной почты"
+
+msgid "Enable ActiveCampaign integration to import contacts and campaigns."
+msgstr "Включите интеграцию ActiveCampaign для импорта контактов и кампаний."
+
+msgid ""
+"Enable Brevo (formerly Sendinblue) integration to import contacts and "
+"campaigns."
+msgstr ""
+"Включите интеграцию Brevo (ранее Sendinblue) для импорта контактов и "
+"кампаний."
+
+msgid "Enable Klaviyo integration to import contacts and campaigns."
+msgstr "Включите интеграцию Klaviyo для импорта контактов и кампаний."
+
+msgid ""
+"Enable MailPoet integration to import subscribers and newsletters. Requires "
+"the MailPoet plugin to be active."
+msgstr ""
+"Включите интеграцию MailPoet для импорта подписчиков и информационных "
+"бюллетеней. Требует, чтобы плагин MailPoet был активным."
+
+msgid "Enable Mailchimp integration to import contacts and campaigns."
+msgstr "Включите интеграцию Mailchimp для импорта контактов и кампаний."
+
+msgid "Enable abilities, REST endpoints, webhooks and llms.txt"
+msgstr "Включите возможности, конечные точки REST, веб-хуки и llms.txt"
+
+msgid "Enable the MailPoet integration in %s first."
+msgstr "Включите сначала интеграцию MailPoet в %s."
+
+msgid "Enter a secret"
+msgstr "Введите секрет"
+
+msgid "Enter list name..."
+msgstr "Введите имя в списке..."
+
+msgid "Errors"
+msgstr "ошибки"
+
+msgid "Estimated completion: %1$s (%2$s)"
+msgstr "Оценочное завершение: %1$s (%2$s)"
+
+msgid "Event"
+msgstr "Событие"
+
+msgid "Every campaign"
+msgstr "Каждая кампания"
+
+msgid ""
+"Explicit consent is required: pass consent as boolean true only when the "
+"person consented to receive newsletters."
+msgstr ""
+"Требуется явное согласие: согласие в качестве булевой истины должно быть "
+"получено только тогда, когда лицо дало согласие на получение информационных "
+"бюллетеней."
+
+msgid "Filter"
+msgstr "фильтр"
+
+msgid "Filter by recipient"
+msgstr "Фильтр от получателя"
+
+msgid "Filter by source plugin"
+msgstr "Фильтр по источнику плагина"
+
+msgid "Filter by template"
+msgstr "Фильтр по шаблону"
+
+msgid "Filter by type"
+msgstr "Фильтр по типу"
+
+msgid "From email address"
+msgstr "От электронного адреса"
+
+msgid "From name"
+msgstr "От имени"
+
+msgid "Go to Imports page"
+msgstr "Перейти на страницу Импорт"
+
+msgid "Granted"
+msgstr "допущенный"
+
+msgid "Halloween"
+msgstr "Хэллоуин"
+
+msgid "Has bought anything"
+msgstr "Купил что-нибудь"
+
+msgid "Has role"
+msgstr "роль"
+
+msgid "Has tag"
+msgstr "У него есть тег"
+
+msgid "How often"
+msgstr "Как часто"
+
+msgid "Import Complete"
+msgstr "Импорт полный"
+
+msgid "Import History"
+msgstr "История импорта"
+
+msgid "Import contacts and campaigns from external email marketing platforms."
+msgstr ""
+"Импорт контактов и кампаний с внешних платформ электронного маркетинга."
+
+msgid "Import contacts and campaigns from your ActiveCampaign account."
+msgstr ""
+"Импортируйте контакты и кампании из своей учетной записи ActiveCampaign."
+
+msgid "Import contacts and campaigns from your Brevo account."
+msgstr "Импортируйте контакты и кампании из своей учетной записи Brevo."
+
+msgid "Import contacts and campaigns from your Klaviyo account."
+msgstr "Импортируйте контакты и кампании из своей учетной записи Klaviyo."
+
+msgid "Import contacts and campaigns from your Mailchimp account."
+msgstr "Импортируйте контакты и кампании из своей учетной записи Mailchimp."
+
+msgid "Import settings file"
+msgstr "Импортный файл настроек"
+
+msgid "Import subscribers and newsletters from your MailPoet plugin."
+msgstr ""
+"Импорт подписчиков и информационных бюллетеней из вашего плагина MailPoet."
+
+msgid "Imported Campaign"
+msgstr "Импортная кампания"
+
+msgid "Imported Newsletter"
+msgstr "Импортный информационный бюллетень"
+
+msgid "Imported campaign: %s"
+msgstr "Импортная кампания: %s"
+
+msgid "Imported campaigns"
+msgstr "Импортные кампании"
+
+msgid "Imported contacts"
+msgstr "Импортные контакты"
+
+msgid "Imported newsletter: %s"
+msgstr "Импортная рассылка: %s"
+
+msgid "Imported newsletters"
+msgstr "Импортные информационные бюллетени"
+
+msgid "Imported subscribers"
+msgstr "Импортные подписчики"
+
+msgid "Importing campaigns..."
+msgstr "Импортные кампании..."
+
+msgid "Importing contacts..."
+msgstr "Импорт контактов..."
+
+msgid "Importing newsletters..."
+msgstr "Импорт информационных бюллетеней..."
+
+msgid "Importing subscribers..."
+msgstr "Импорт подписчиков..."
+
+msgid "Importing..."
+msgstr "Импортировать..."
+
+msgid "Imports"
+msgstr "импорт"
+
+msgid "In distribution list"
+msgstr "В списке распределения"
+
+msgid "Invalid ActiveCampaign API URL."
+msgstr "Недействительный URL-адрес API ActiveCampaign."
+
+msgid "Invalid Mailchimp API key format."
+msgstr "Недействительный формат API Mailchimp."
+
+msgid "Invalid email address."
+msgstr "Недействительный адрес электронной почты."
+
+msgid "Invalid import type."
+msgstr "Недействительный тип импорта."
+
+msgid "Invalid list."
+msgstr "Недействительный список."
+
+msgid "Invalid preferences link."
+msgstr "Недействительные предпочтения."
+
+msgid "Invalid tracking link."
+msgstr "Недействительная ссылка на отслеживание."
+
+msgid "Invalid unsubscribe link."
+msgstr "Недействительная ссылка на отказ от подписки."
+
+msgid "Klaviyo"
+msgstr "Klaviyo"
+
+msgid "Klaviyo API error %1$d: %2$s"
+msgstr "Ошибка Klaviyo API %1$d: %2$s"
+
+msgid "Klaviyo Connection"
+msgstr "Klaviyo Подключение"
+
+msgid "Klaviyo List"
+msgstr "Список Klaviyo"
+
+msgid "Klaviyo List %s"
+msgstr "Klaviyo Список %s"
+
+msgid "Klaviyo Private API Key"
+msgstr "Klaviyo Частный API ключ"
+
+msgid "LMS with online courses, quizzes and certificates."
+msgstr "LMS с онлайн-курсами, викторинами и сертификатами."
+
+msgid "Last import"
+msgstr "Последний импорт"
+
+msgid "Learning Manager"
+msgstr "Менеджер по обучению"
+
+msgid ""
+"Let AI search engines and user agents discover and safely operate MailPN: "
+"WordPress Abilities, REST endpoints with OpenAPI discovery, signed outgoing "
+"webhooks and a virtual llms.txt. Authenticate agents with WordPress "
+"Application Passwords; write abilities always require an authenticated user "
+"with the right capability, and no personal data is exposed anonymously."
+msgstr ""
+"Пусть поисковые системы и агенты пользователей ИИ обнаруживают и безопасно "
+"управляют MailPN: возможности WordPress, конечные точки REST с открытием "
+"OpenAPI, подписанные исходящие веб-хуки и виртуальные llms.txt. "
+"Аутентификационные агенты с паролями приложений WordPress; способности "
+"записи всегда требуют аутентифицированного пользователя с правильной "
+"способностью, и никакие личные данные не обнажаются анонимно."
+
+msgid ""
+"Links that already carry a utm_* parameter keep their own value for that "
+"parameter. Unsubscribe, view-in-browser and tracking links are never "
+"decorated; with click tracking on, the UTM parameters travel inside the "
+"signed destination URL."
+msgstr ""
+"Ссылки, которые уже имеют параметр utm_*, сохраняют свое значение для этого "
+"параметра. Отписки от подписки, просмотр в браузере и ссылки отслеживания "
+"никогда не оформляются; с отслеживанием кликов параметры UTM перемещаются "
+"внутри подписанного URL-адреса назначения."
+
+msgid "Links to this site only"
+msgstr "Ссылки только на этот сайт"
+
+msgid "List Name"
+msgstr "Имя в списке"
+
+msgid "List name is required."
+msgstr "Имя списка необходимо."
+
+msgid "Lists"
+msgstr "Списки"
+
+msgid "Lists and topics"
+msgstr "Списки и темы"
+
+msgid "Loading data from ActiveCampaign..."
+msgstr "Данные о загрузке ActiveCampaign..."
+
+msgid "Loading data from Brevo..."
+msgstr "Данные о загрузке Brevo..."
+
+msgid "Loading data from Klaviyo..."
+msgstr "Данные о загрузке Klaviyo..."
+
+msgid "Loading data from MailPoet..."
+msgstr "Данные о загрузке MailPoet..."
+
+msgid "Loading data from Mailchimp..."
+msgstr "Данные о загрузке Mailchimp..."
+
+msgid "Loading history..."
+msgstr "Загрузить историю..."
+
+msgid "Loading lists and tags..."
+msgstr "Списки загрузок и теги..."
+
+msgid "Loading lists..."
+msgstr "Списки загрузок..."
+
+msgid "Loading members..."
+msgstr "Погрузка членов..."
+
+msgid "MC List %s"
+msgstr "Список MC %s"
+
+msgid "MP List #%d"
+msgstr "Список участников #%d"
+
+msgid "Mail Manager"
+msgstr "Почтовый менеджер"
+
+msgid "Mail Manager Settings"
+msgstr "Настройки Mail Manager"
+
+msgid "MailPN"
+msgstr "MailPN"
+
+msgid "MailPN Role"
+msgstr "Роль MailPN"
+
+msgid "MailPN campaign or automation"
+msgstr "Кампания MailPN или автоматизация"
+
+msgid "MailPN campaign statistics"
+msgstr "Статистика кампаний MailPN"
+
+msgid "MailPN campaign:"
+msgstr "Кампания MailPN:"
+
+msgid ""
+"MailPN free stays complete: every current feature keeps working without Pro,"
+" with nothing locked, time-limited or quota-limited."
+msgstr ""
+"MailPN остается полным: каждая текущая функция продолжает работать без Pro, "
+"без каких-либо блокировок, ограниченных по времени или квотам."
+
+msgid "MailPN newsletter"
+msgstr "MailPN Информационный бюллетень"
+
+msgid "MailPN sending record"
+msgstr "MailPN записывает"
+
+msgid "MailPoet"
+msgstr "MailPoet"
+
+msgid "MailPoet Connection"
+msgstr "MailPoet Подключение"
+
+msgid "MailPoet List"
+msgstr "Список MailPoet"
+
+msgid "MailPoet active"
+msgstr "MailPoet активен"
+
+msgid "MailPoet integration not enabled."
+msgstr "Интеграция MailPoet не включена."
+
+msgid "MailPoet is active and responding!"
+msgstr "MailPoet активен и реагирует на запросы!"
+
+msgid "MailPoet newsletters table not found."
+msgstr "Таблица рассылки MailPoet не найдена."
+
+msgid "MailPoet plugin is not active."
+msgstr "Плагин MailPoet не активен."
+
+msgid "Mailchimp"
+msgstr "Mailchimp"
+
+msgid "Mailchimp API Key"
+msgstr "API-ключ Mailchimp"
+
+msgid "Mailchimp API error %1$d: %2$s"
+msgstr "Ошибка Mailchimp API %1$d: %2$s"
+
+msgid "Mailchimp Audience"
+msgstr "Зрители Mailchimp"
+
+msgid "Mailchimp Connection"
+msgstr "Mailchimp Подключение"
+
+msgid "Manage email preferences"
+msgstr "Управление предпочтениями электронной почты"
+
+msgid ""
+"Manage which users have the MailPN role. Users with this role can manage "
+"email campaigns and settings."
+msgstr ""
+"Управляйте тем, кто имеет роль MailPN. Пользователи с этой ролью могут "
+"управлять кампаниями и настройками электронной почты."
+
+msgid "Manage your email preferences"
+msgstr "Управляйте своими предпочтениями электронной почты"
+
+msgid "Manual"
+msgstr "Ручной"
+
+msgid "Map ActiveCampaign Lists to WordPress Roles"
+msgstr "Карта ActiveCampaign Список ролей WordPress"
+
+msgid "Map Brevo Lists to WordPress Roles"
+msgstr "Карта Brevo Список ролей WordPress"
+
+msgid "Map Klaviyo Lists to WordPress Roles"
+msgstr "Карта Klaviyo Список ролей WordPress"
+
+msgid "Map MailPoet Lists to WordPress Roles"
+msgstr "Карта MailPoet Список ролей WordPress"
+
+msgid "Map Mailchimp Audiences to WordPress Roles"
+msgstr "Карта Mailchimp Аудитории для ролей WordPress"
+
+msgid ""
+"Master switch for this plugin's seasonal decorations. When it is on, the "
+"decoration of the current period is applied automatically on its dates. "
+"Below you can also force one decoration all year or turn a period off."
+msgstr ""
+"Мастер-переключатель для сезонных украшений этого плагина. При его "
+"включении, оформление текущего периода применяется автоматически в его даты."
+" Ниже также можно заставить одно украшение круглый год или выключить период."
+
+msgid "Members"
+msgstr "Члены"
+
+msgid ""
+"Membership is recalculated when the campaign is sent. Create segments under "
+"MailPN > Segments & preferences."
+msgstr ""
+"При отправке кампании членство пересчитывается.Создайте сегменты в "
+"соответствии с MailPN > Сегменты и предпочтения."
+
+msgid "Monitor email activity under MailPN > Statistics"
+msgstr "Мониторинг активности электронной почты в MailPN > Статистика"
+
+msgid "More coming soon"
+msgstr "Скоро будет больше"
+
+msgid "More import sources will be available in future updates."
+msgstr "В будущих обновлениях будет доступно больше источников импорта."
+
+msgid "Name"
+msgstr "Имя"
+
+msgid "Network error. Please try again."
+msgstr "Ошибка сети. Пожалуйста, попробуйте еще раз."
+
+msgid "Never require consent (first-party cookie)"
+msgstr "Никогда не требуйте согласия (первосторонние файлы cookie)"
+
+msgid "New Import"
+msgstr "Новый импорт"
+
+msgid "New segment"
+msgstr "Новый сегмент"
+
+msgid "Newsletter already imported: %s"
+msgstr "Уже импортировано: %s"
+
+msgid "Newsletter and email marketing with SMTP delivery."
+msgstr ""
+"Информационный бюллетень и маркетинг по электронной почте с доставкой SMTP."
+
+msgid "Newsletter has no ID."
+msgstr "У газеты нет удостоверения личности."
+
+msgid "Newsletters"
+msgstr "Информационные бюллетени"
+
+msgid ""
+"No A/B tests yet. Enable one in a one-time campaign editor: subject B, "
+"sample percentage, winning metric and wait window. The sample is sent first "
+"and the rest automatically receives the winning subject."
+msgstr ""
+"Пока нет A/B тестов. Включите один в одноразовом редакторе кампании: тема B,"
+" процент выборки, метрика выигрыша и окно ожидания. Образец отправляется "
+"первым, а остальные автоматически получают победившую тему."
+
+msgid "No Campaign found"
+msgstr "Кампания не найдена"
+
+msgid "No Campaign found in Trash"
+msgstr "Кампания не найдена в мусоре"
+
+msgid "No MailPN campaign (mailpn_mail) exists with that ID."
+msgstr "Кампания MailPN (mailpn_mail) не существует с этим идентификатором."
+
+msgid "No Sending found"
+msgstr "Отправка не найдена"
+
+msgid "No Sending found in Trash"
+msgstr "Отправка не найдена в мусоре"
+
+msgid ""
+"No attributed orders yet. Orders placed within the attribution window after "
+"a campaign click will appear here."
+msgstr ""
+"Заказы, размещенные в окне атрибуции после клика кампании, будут "
+"отображаться здесь."
+
+msgid "No conditions (all reachable subscribers)"
+msgstr "Нет условий (все доступные подписчики)"
+
+msgid "No data for this period yet."
+msgstr "Пока данных за этот период нет."
+
+msgid "No distribution lists found. Create one to get started."
+msgstr "Никаких списков рассылки не найдено. Создайте один, чтобы начать."
+
+msgid ""
+"No distribution lists yet: create them under MailPN > Distribution Lists."
+msgstr ""
+"Списки рассылки пока отсутствуют: создайте их в разделе MailPN > Список "
+"рассылки."
+
+msgid "No imports have been performed yet."
+msgstr "Импорта пока не производилось."
+
+msgid "No lists found. Contacts will be imported as subscribers."
+msgstr ""
+"Никаких списков не найдено. Контакты будут импортированы в качестве "
+"подписчиков."
+
+msgid "No lists or tags found. Contacts will be imported as subscribers."
+msgstr ""
+"Никаких списков или тегов не найдено. Контакты будут импортированы в "
+"качестве подписчиков."
+
+msgid "No lists or tags found. Subscribers will be imported as subscribers."
+msgstr ""
+"Никаких списков или тегов не найдено. Подписчики будут импортированы в "
+"качестве подписчиков."
+
+msgid "No members in this list."
+msgstr "Членов в этом списке нет."
+
+msgid "No page: use the built-in signed link page"
+msgstr "Нет страницы: используйте встроенную страницу с подписью"
+
+msgid "No segments yet. Create the first one below."
+msgstr "Пока нет сегментов. Создайте первый ниже."
+
+msgid "No unread email notifications."
+msgstr "Непрочитанные уведомления по электронной почте."
+
+msgid "Not granted / unknown"
+msgstr "Не предоставлено / неизвестно"
+
+msgid "Off"
+msgstr "Остановиться"
+
+msgid ""
+"One licence for the whole suite (1, 5 or unlimited sites), with signed "
+"updates from padresenlanube.com"
+msgstr ""
+"Одна лицензия на весь пакет (1, 5 или неограниченные сайты) с подписанными "
+"обновлениями от padresenlanube.com"
+
+msgid "Only a dynamic segment will receive"
+msgstr "Только динамический сегмент может"
+
+msgid "Open email queue status, %d pending"
+msgstr "Открытая очередь электронной почты, %d в ожидании"
+
+msgid "OpenAPI document (public, schemas only)"
+msgstr "OpenAPI документ (публичный, только схемы)"
+
+msgid "Opened or clicked"
+msgstr "Открытый или щелкнутый"
+
+msgid "Operator"
+msgstr "оператор"
+
+msgid ""
+"Optional. Put the [mailpn-preferences] shortcode on that page; signed links "
+"from emails will land there. Without a page, the signed link renders the "
+"form by itself. Subscribers choose lists/topics and frequency (every "
+"campaign, weekly or monthly) without logging in; every change is audited on "
+"their user record."
+msgstr ""
+"Опционально. Поместите на эту страницу шорткод [mailpn-preferences]; там "
+"будут появляться подписанные ссылки из электронных писем. Без страницы "
+"подписанная ссылка сама по себе отображает форму. Абоненты выбирают "
+"списки/темы и частоту (каждая кампания, еженедельно или ежемесячно) без "
+"входа в систему; каждое изменение проверяется на их пользовательской записи."
+
+msgid "Orders"
+msgstr "Заказы"
+
+msgid "PN Analytics"
+msgstr "PN Analytics"
+
+msgid "PN Code Bridge"
+msgstr "Мост PN Code Bridge"
+
+msgid "PN Cookies Manager"
+msgstr "PN Cookies Менеджер"
+
+msgid "PN Customers Manager"
+msgstr "PN Менеджер по работе с клиентами"
+
+msgid "PN Learning Manager"
+msgstr "PN Learning Manager (Управление обучением)"
+
+msgid "PN Plugins Manager"
+msgstr "PN плагины менеджер"
+
+msgid "PN Suite"
+msgstr "Пр-люкс"
+
+msgid "PN Suite Pro"
+msgstr "PN Suite Pro"
+
+msgid ""
+"PN Suite Pro is a separate add-on for the whole PN suite, sold and installed"
+" outside WordPress.org. For MailPN it adds:"
+msgstr ""
+
+msgid ""
+"PN Suite Pro is active on this site, so there is nothing to upgrade here."
+msgstr ""
+"PN Suite Pro активно работает на этом сайте, поэтому здесь нечего обновлять."
+
+msgid "PN Tasks Manager"
+msgstr "PN Tasks Manager"
+
+msgid "Parent Campaign"
+msgstr "Родительская кампания"
+
+msgid "Parent Sending"
+msgstr "Отправка родителей"
+
+msgid ""
+"Pending subscribers receive no campaigns or welcome emails until they "
+"confirm. Confirmation links are signed, expire, and only confirm on POST so "
+"mail scanners cannot confirm by following the link."
+msgstr ""
+"Пока подписчики не получат никаких кампаний или приветственных писем, пока "
+"они не подтвердятся. Подтверждающие ссылки подписаны, истекают и "
+"подтверждаются только на POST, поэтому сканеры почты не могут подтвердить, "
+"перейдя по ссылке."
+
+msgid "Permission"
+msgstr "Разрешение"
+
+msgid "Please confirm that you want to receive our emails."
+msgstr ""
+"Пожалуйста, подтвердите, что вы хотите получать наши электронные письма."
+
+msgid "Please enter a list name."
+msgstr "Пожалуйста, введите имя списка."
+
+msgid ""
+"Please install and activate the MailPoet plugin to use this import source."
+msgstr ""
+"Пожалуйста, установите и активируйте плагин MailPoet для использования этого"
+" источника импорта."
+
+msgid "Preference center page"
+msgstr "Страница центра предпочтений"
+
+msgid ""
+"Pricing placeholder: plans and pricing will be published at "
+"padresenlanube.com."
+msgstr ""
+"Ценообразование: планы и цены будут опубликованы на padresenlanube.com."
+
+msgid "Priority support"
+msgstr "Приоритетная поддержка"
+
+msgid "Pro active"
+msgstr "Активный"
+
+msgid ""
+"Processing and completed orders, most recent 1000 attributed orders. Revenue"
+" is the order total at purchase time."
+msgstr ""
+"Обработка и завершение заказов, последние 1000 отнесенных заказов. Выручка -"
+" это сумма заказа на момент покупки."
+
+msgid ""
+"Processing and completed orders. Product/category/amount fields only apply "
+"to the matching purchase type."
+msgstr ""
+"Поля \"Продукт/категория/сумма\" применяются только к соответствующему типу "
+"покупки."
+
+msgid "Product ID"
+msgstr "Идентификатор продукта"
+
+msgid "Public"
+msgstr "Публичное"
+
+msgid ""
+"Public read (discovery index, OpenAPI, llms.txt) is on by default and "
+"contains schemas only. Turning this off disables the whole AI layer for "
+"MailPN."
+msgstr ""
+"Публичное чтение (индекс обнаружения, OpenAPI, llms.txt) включено по "
+"умолчанию и содержит только схемы. Отключение этого отключает весь слой AI "
+"для MailPN."
+
+msgid "Public, disableable above"
+msgstr "Общественный, вышеописанный"
+
+msgid "Purchase"
+msgstr "Покупка"
+
+msgid "REST endpoint"
+msgstr "конечная точка REST"
+
+msgid "Read the documentation"
+msgstr "Прочитайте документацию"
+
+msgid ""
+"Receives subscriber.unsubscribed and email.bounced events as signed JSON "
+"POSTs. Both URL and secret are required; unsigned deliveries are never sent."
+msgstr ""
+"Получает подписку на события, неподписанные и отправленные по электронной "
+"почте, как подписанные JSON POSTs. Требуются URL-адрес и секрет; "
+"неподписанные поставки никогда не отправляются."
+
+msgid "Recent subscription changes (audit)"
+msgstr "Последние изменения в подписке (аудитория)"
+
+msgid "Remove"
+msgstr "Удалить"
+
+msgid "Remove %s"
+msgstr "Удалить %s"
+
+msgid "Remove saved secret"
+msgstr "Удалить сохраненный секрет"
+
+msgid "Remove this member from the list?"
+msgstr "Удалить этого человека из списка?"
+
+msgid "Replace file"
+msgstr "Заменить файл"
+
+msgid "Replay the onboarding tutorial"
+msgstr "Повторите обучающий курс по бортовой игре"
+
+msgid "Require email confirmation for new subscribers from the subscribe form"
+msgstr ""
+"Требуйте подтверждение электронной почты для новых подписчиков из формы "
+"подписки"
+
+msgid "Revenue"
+msgstr "Доход"
+
+msgid "Revenue by campaign"
+msgstr "Доходы от кампании"
+
+msgid "Roles"
+msgstr "Роли"
+
+msgid "SMTP enabled (%1$s:%2$s with %3$s)"
+msgstr "SMTP включен (%1$s: %2$s с %3$s)"
+
+msgid "Save"
+msgstr "Спасти"
+
+msgid "Save AI integration settings"
+msgstr "Сохранить настройки интеграции AI"
+
+msgid "Save campaign feature settings"
+msgstr "Сохранить параметры кампании"
+
+msgid "Save preferences"
+msgstr "Сохранить предпочтения"
+
+msgid "Save segment"
+msgstr "Экономия сегмента"
+
+msgid "Save subscription settings"
+msgstr "Сохранить настройки подписки"
+
+msgid "Saved."
+msgstr "Спасён."
+
+msgid "Scanner Test: %1$s (line %2$d)"
+msgstr "Тест на сканер: %1$s (линия %2$d)"
+
+msgid "Search Campaigns"
+msgstr "Поисковые кампании"
+
+msgid "Search Sendings"
+msgstr "Поисковые рассылки"
+
+msgid "Search…"
+msgstr "Поиск..."
+
+msgid "Seasonal decorations"
+msgstr "Сезонные декорации"
+
+msgid "See less"
+msgstr "Меньше смотри"
+
+msgid "See more"
+msgstr "Больше"
+
+msgid "See PN Suite Pro at padresenlanube.com"
+msgstr "См. PN Suite Pro на сайтеpadresenlanube.com"
+
+msgid ""
+"Segment deleted. Campaigns pointing to it will reach nobody until you pick "
+"another destination."
+msgstr ""
+"Кампании, указывающие на это, не достигнут никого, пока вы не выберете "
+"другой пункт назначения."
+
+msgid "Segments"
+msgstr "Сегменты"
+
+msgid "Segments & preferences"
+msgstr "Сегменты и предпочтения"
+
+msgid "Select What to Import"
+msgstr "Выберите, что импортировать"
+
+msgid "Select category"
+msgstr "Выберите категорию"
+
+msgid "Send me the newsletter"
+msgstr "Отправьте мне информационный бюллетень"
+
+msgid ""
+"Sending stopped automatically due to %1$d consecutive errors (limit: %2$d)."
+msgstr ""
+"Отправка автоматически прекращается из-за последовательных ошибок %1$d "
+"(предел: %2$d)."
+
+msgid "Serve a virtual /llms.txt for AI search engines"
+msgstr "Обслуживать виртуальный /llms.txt для поисковых систем AI"
+
+msgid ""
+"Settings imported. API keys and passwords are not imported for security: "
+"please re-enter them manually. Reloading..."
+msgstr ""
+"Настройки импортные. Ключи и пароли API не импортируются для обеспечения "
+"безопасности: пожалуйста, введите их вручную. Перезагрузка..."
+
+msgid ""
+"Show the interactive onboarding tutorial when loading the plugin settings "
+"page."
+msgstr ""
+"Покажите интерактивное руководство по бортовой загрузке при загрузке "
+"страницы настроек плагина."
+
+msgid "Show tutorial on settings page load"
+msgstr "Показать учебник по загрузке страницы настроек"
+
+msgid "Showing %1$d–%2$d of %3$d"
+msgstr "%1$d-%2$d от %3$d"
+
+msgid "Sort"
+msgstr "сортировать"
+
+msgid "Sort by"
+msgstr "Сортировать по"
+
+msgid "Sort direction"
+msgstr "Сортировать направление"
+
+msgid "Source"
+msgstr "Источник"
+
+msgid "Source plugin"
+msgstr "Источник плагина"
+
+msgid "Start Import"
+msgstr "Начать импорт"
+
+msgid "Start New Import"
+msgstr "Начать новый импорт"
+
+msgid "State"
+msgstr "государство"
+
+msgid "Step %1$d of %2$d"
+msgstr "Шаг %1$d от %2$d"
+
+msgid ""
+"Stored encrypted, masked here, and excluded from settings export/import. "
+"Deliveries carry an X-PN-Signature: sha256=<hex> header (HMAC SHA-256 of the"
+" raw JSON body)."
+msgstr ""
+"Поставки несут X-PN-подпись: sha256 = заголовок <hex> (HMAC SHA-256 сырого "
+"корпуса JSON)."
+
+msgid "Subject A"
+msgstr "Предмет А"
+
+msgid "Subject B:"
+msgstr "Тема B:"
+
+msgid ""
+"Subject line recipients see. Leave empty to use the campaign title as the "
+"subject."
+msgstr ""
+"Получатели строки темы см. Оставьте пустой, чтобы использовать название "
+"кампании в качестве темы."
+
+msgid "Subscribe"
+msgstr "Подписаться"
+
+msgid "Subscribe form shortcode:"
+msgstr "Подпишитесь на форму Shortcode:"
+
+msgid "Subscriber"
+msgstr "Подписчик"
+
+msgid "Subscribers"
+msgstr "Подписчики"
+
+msgid "Subscribers now"
+msgstr "Подписчики сейчас"
+
+msgid "Subscription confirmed"
+msgstr "Подписка подтверждена"
+
+msgid "Subscription, double opt-in and preference center"
+msgstr "Подписка, двойной опцион и центр предпочтений"
+
+msgid "Suite Pro"
+msgstr "Suite Pro"
+
+msgid "Suite pages only"
+msgstr "Только для люксовых страниц"
+
+msgid ""
+"Suite pages only applies the decorations where this suite shows its own "
+"interface. Whole platform applies them on every front-end and administration"
+" page of the site, theme buttons included. Turning it on in any one suite "
+"plugin turns it on for the whole platform."
+msgstr ""
+"Страницы Suite применяют только те украшения, где этот набор показывает свой"
+" собственный интерфейс. Вся платформа применяет их на каждой интерфейсной и "
+"административной странице сайта, включая кнопки темы. Включение в любой "
+"плагин люкса включает его для всей платформы."
+
+msgid "Tags"
+msgstr "Тэги"
+
+msgid "Tags (comma separated)"
+msgstr "Tags (разделенная запятая)"
+
+msgid "Tags found in ActiveCampaign"
+msgstr "Теги, найденные в ActiveCampaign"
+
+msgid "Tags found in Klaviyo"
+msgstr "Теги, найденные в Klaviyo"
+
+msgid "Tags found in MailPoet"
+msgstr "Теги, найденные в MailPoet"
+
+msgid "Tags found in Mailchimp"
+msgstr "Теги, найденные в Mailchimp"
+
+msgid "Tasks Manager"
+msgstr "Задачи менеджера"
+
+msgid "Test Connection"
+msgstr "Тестовое соединение"
+
+msgid "Testing connection..."
+msgstr "Тестирование соединения..."
+
+msgid "Thanks for subscribing."
+msgstr "Спасибо, что подписались."
+
+msgid "Thanks, your subscription is confirmed."
+msgstr "Спасибо, подписка подтверждена."
+
+msgid ""
+"The email sending process has been automatically paused due to %1$d consecutive errors.\n"
+"\n"
+"This usually indicates a server capacity issue or SMTP configuration problem.\n"
+"\n"
+"Please check your email server settings and use the Resend errors button to resume sending when the issue is resolved.\n"
+"\n"
+"Template ID: %2$s\n"
+"Template: %3$s\n"
+"\n"
+"Site: %4$s"
+msgstr ""
+"Процесс отправки электронной почты был автоматически приостановлен из-за последовательных ошибок %1$d.\n"
+"\n"
+"Обычно это указывает на проблему с пропускной способностью сервера или SMTP-конфигурацию.\n"
+"\n"
+"Пожалуйста, проверьте настройки сервера электронной почты и используйте кнопку «Отправить ошибки», чтобы возобновить отправку при решении проблемы.\n"
+"\n"
+"Шаблон: %2$s\n"
+"Шаблон: %3$s\n"
+"\n"
+"Сайт: %4$s"
+
+msgid "The requested settings section could not be found."
+msgstr "Запрошенный раздел настроек найти не удалось."
+
+msgid ""
+"The segment was not saved: add at least one complete condition (for example "
+"a selected list, tag or product)."
+msgstr ""
+"Сегмент не сохранился: добавьте хотя бы одно полное условие (например, "
+"выбранный список, тег или продукт)."
+
+msgid ""
+"The webhook URL was not saved: it must be a valid http:// or https:// URL."
+msgstr ""
+"URL-адрес веб-хука не был сохранен: он должен быть действительным http: / / "
+"или https: / / URL."
+
+msgid ""
+"This address is on the suppression list and was not subscribed. Suppressed "
+"addresses are never reactivated through this ability."
+msgstr ""
+"Этот адрес находится в списке подавления и не был подписан. Подавленные "
+"адреса никогда не активируются с помощью этой возможности."
+
+msgid ""
+"This confirmation link is invalid or has expired. Please subscribe again to "
+"get a new one."
+msgstr ""
+"Эта ссылка подтверждения недействительна или истекла. Пожалуйста, "
+"подпишитесь снова, чтобы получить новую."
+
+msgid "This email view link has expired."
+msgstr "Срок действия этой ссылки на просмотр электронной почты истек."
+
+msgid "This is a test of the email found in %1$s at line %2$d."
+msgstr "Это тест электронной почты, найденный в %1$s на линии %2$d."
+
+msgid ""
+"This link expires in %d hours. If you did not request this, ignore this "
+"email and nothing will happen."
+msgstr ""
+"Эта ссылка истекает в часы %d. Если вы не запросили это, проигнорируйте это "
+"письмо и ничего не произойдет."
+
+msgid ""
+"This option sets the sender email that will appear in the emails that the "
+"system sends. Defaults to your site admin email."
+msgstr ""
+"Эта опция устанавливает отправитель электронной почты, которая появится в "
+"электронных письмах, которые система отправляет."
+
+msgid ""
+"This option sets the sender name that will appear in the emails that the "
+"system sends. Defaults to your site name."
+msgstr ""
+"Эта опция устанавливает имя отправителя, которое появится в электронных "
+"письмах, которые система отправляет."
+
+msgid "Too many attempts. Please try again later."
+msgstr "Слишком много попыток, пожалуйста, попробуйте еще раз."
+
+msgid "Total spent at least"
+msgstr "Всего потрачено минимум"
+
+msgid "Track opens and clicks under MailPN > Sendings"
+msgstr "Открывается и нажимает трек в разделе MailPN > Отправки"
+
+msgid "UTM parameters"
+msgstr "Параметры UTM"
+
+msgid "Unattributed"
+msgstr "неприписанный"
+
+msgid "Unexpected response from Brevo."
+msgstr "Неожиданный ответ от Brevo."
+
+msgid "Unexpected response from Klaviyo."
+msgstr "Неожиданный ответ от Klaviyo."
+
+msgid "Unexpected response from Mailchimp."
+msgstr "Неожиданный ответ от Mailchimp."
+
+msgid "Unsubscribe from all emails"
+msgstr "Отписаться от всех электронных писем"
+
+msgid "Unsubscribe from all emails?"
+msgstr "Отписаться от всех электронных писем?"
+
+msgid "Unsubscribe rate (%s)"
+msgstr "Скорость отказа от подписки (%s)"
+
+msgid "Unsubscribed"
+msgstr "Неподписанный"
+
+msgid "Unsubscribed (%s)"
+msgstr "Неподписанный (%s)"
+
+msgid "Untitled segment"
+msgstr "Безымянный сегмент"
+
+msgid "Update Campaign"
+msgstr "Обновление кампании"
+
+msgid "Update Sending"
+msgstr "Отправка обновлений"
+
+msgid "Updated"
+msgstr "Обновлено"
+
+msgid "Updated existing user: %s"
+msgstr "Обновленный пользователь: %s"
+
+msgid "Upload a file"
+msgstr "Загрузить файл"
+
+msgid "Upload a video"
+msgstr "Загрузить видео"
+
+msgid "Upload an audio file"
+msgstr "Загрузить аудиофайл"
+
+msgid "Upload an image"
+msgstr "Загрузить изображение"
+
+msgid "Upload audio files"
+msgstr "Загрузить аудио файлы"
+
+msgid "Upload files"
+msgstr "Загрузить файлы"
+
+msgid "Upload images"
+msgstr "Загрузить изображения"
+
+msgid "Upload videos"
+msgstr "Загрузить видео"
+
+msgid ""
+"Use the personal preferences link from one of our emails to manage your "
+"subscription."
+msgstr ""
+"Используйте ссылку личных предпочтений из одного из наших электронных писем "
+"для управления вашей подпиской."
+
+msgid "Users > Profile > Application Passwords"
+msgstr "Пользователи > Профиль > Пароли приложений"
+
+msgid "UsersPN"
+msgstr "UsersPN"
+
+msgid ""
+"UsersPN is active, so channel credentials, channel switches and the per-"
+"plugin matrix are managed in UsersPN settings and are not duplicated here. "
+"This section only keeps the MailPN sending extras: test mode, Telegram "
+"default chat, WhatsApp template and SMS endpoint."
+msgstr ""
+"UsersPN активен, поэтому учетные данные канала, коммутаторы каналов и "
+"матрица per-plugin управляются в настройках UsersPN и не дублируются здесь. "
+"Этот раздел только сохраняет MailPN отправки дополнительных: тестовый режим,"
+" чат по умолчанию Telegram, шаблон WhatsApp и конечная точка SMS."
+
+msgid "Using local MailPoet plugin data."
+msgstr "Использование локальных данных плагина MailPoet."
+
+msgid "View Campaign"
+msgstr "Посмотреть Кампания"
+
+msgid "View Sending"
+msgstr "Посмотреть Отправка"
+
+msgid "View campaigns"
+msgstr "Посмотреть кампании"
+
+msgid ""
+"We could not process that subscription. Please check the email address and "
+"try again."
+msgstr ""
+"Мы не смогли обработать эту подписку. Пожалуйста, проверьте адрес "
+"электронной почты и попробуйте еще раз."
+
+msgid "Webhook URL"
+msgstr "Web-cook URL"
+
+msgid "Webhook secret"
+msgstr "Секрет Web-cook"
+
+msgid "Welcome to MailPN"
+msgstr "Добро пожаловать в MailPN"
+
+msgid ""
+"When unchecked, imported users will not receive emails until manually "
+"enabled."
+msgstr ""
+"При отсутствии контроля импортированные пользователи не будут получать "
+"электронные письма до тех пор, пока они не будут включены вручную."
+
+msgid "Whole platform"
+msgstr "Вся платформа"
+
+msgid "Winner"
+msgstr "победитель"
+
+msgid ""
+"With PN Cookies Manager active and consent not yet given, the cookie is set "
+"as soon as the visitor accepts analytics or advertising on the landing page."
+" Developers can override with the mailpn_attribution_consent filter."
+msgstr ""
+"С PN Cookies Manager активен и согласие еще не дано, файл cookie "
+"устанавливается, как только посетитель принимает аналитику или рекламу на "
+"целевой странице. Разработчики могут переопределить с помощью фильтра "
+"mailpn_attribution_consent."
+
+msgid "Within days (0 = all time)"
+msgstr "В течение нескольких дней (0 = все время)"
+
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+msgid ""
+"WooCommerce is not active: attribution stays inactive and no order data is "
+"recorded. The settings below apply as soon as WooCommerce is activated."
+msgstr ""
+"WooCommerce не активен: атрибуция остается неактивной и данные заказа не "
+"регистрируются.Настройки ниже применяются, как только WooCommerce "
+"активирован."
+
+msgid "WooCommerce is not active: this condition matches nobody until it is."
+msgstr ""
+"WooCommerce не активен: это условие никому не подходит, пока оно не будет "
+"выполнено."
+
+msgid "WooCommerce purchase"
+msgstr "WooCommerce купить"
+
+msgid "WooCommerce revenue attribution"
+msgstr "Присвоение доходов WooCommerce"
+
+msgid "WordPress Role"
+msgstr "Роль WordPress"
+
+msgid ""
+"You can replay this tutorial anytime with the \"Replay tutorial\" button at "
+"the bottom of this page."
+msgstr ""
+"Вы можете воспроизвести это руководство в любое время с помощью кнопки "
+"«Переиграть учебник» внизу этой страницы."
+
+msgid "You have been unsubscribed from all emails."
+msgstr "Вы были отписаны от всех электронных писем."
+
+msgid "You have been unsubscribed."
+msgstr "Вы были неподписаны."
+
+msgid ""
+"You now know the basics of MailPN. Create your first campaign from the "
+"MailPN > Campaigns menu, then check results under MailPN > Statistics."
+msgstr ""
+
+msgid "Your ActiveCampaign account API URL. Found in Settings > Developer."
+msgstr ""
+"Ваша учетная запись ActiveCampaign API URL. найдено в Настройках > "
+"Разработчик."
+
+msgid "Your ActiveCampaign account API key. Found in Settings > Developer."
+msgstr ""
+"Ваш ключ API учетной записи ActiveCampaign. Найден в настройках > "
+"Разработчик."
+
+msgid "Your Brevo API key. Found in SMTP & API > API Keys."
+msgstr "Ваш ключ API Brevo. Найден в SMTP & API > API Keys."
+
+msgid "Your Klaviyo private API key. Found in Account > Settings > API Keys."
+msgstr ""
+"Ваш частный API-ключ Klaviyo. Найден в Аккаунте > Настройки > Ключи API."
+
+msgid "Your Mailchimp API key. Found in Account > Extras > API keys."
+msgstr ""
+"Ваш ключ API Mailchimp. Найден в Аккаунте > Дополнительные данные > Ключи "
+"API."
+
+msgid "Your email address"
+msgstr "Ваш адрес электронной почты"
+
+msgid "Your name"
+msgstr "Твое имя"
+
+msgid "Your preferences have been saved."
+msgstr "Ваши предпочтения были сохранены."
+
+msgid "activity"
+msgstr "деятельность"
+
+msgid "ask in the support forum"
+msgstr "Задать вопрос на форуме поддержки"
+
+msgid "comercial@%s"
+msgstr "comrecial@%s"
+
+msgid "consent"
+msgstr "согласие"
+
+msgid "days"
+msgstr "дни"
+
+msgid "has"
+msgstr "иметь"
+
+msgid "has not"
+msgstr "не имеет"
+
+msgid "info@%s"
+msgstr "Источник: %s"
+
+msgid "is in / has"
+msgstr "находится / имеет"
+
+msgid "is not in / has not"
+msgstr "Не входит / не имеет"
+
+msgid "list"
+msgstr "список"
+
+msgid "llms.txt"
+msgstr "llms.txt"
+
+msgid "manage_options"
+msgstr "Управлять_опциями"
+
+msgid "manage_options or edit_mailpn_mail"
+msgstr "Управлять_опциями или редактировать_mailpn_mail"
+
+msgid "manage_options, explicit consent required"
+msgstr "ru_options, требуется явное согласие"
+
+msgid "not within the last"
+msgstr "Не в последнюю"
+
+msgid "optionally with list IDs and a name field:"
+msgstr "необязательно с идентификаторами списка и полем имени:"
+
+msgid "or"
+msgstr "или"
+
+msgid "role"
+msgstr "роль"
+
+msgid "tag"
+msgstr "тег"
+
+msgid "text"
+msgstr "текст"
+
+msgid ""
+"utm_campaign is the campaign title slug, overridable per campaign in the "
+"campaign editor."
+msgstr ""
+"utm_campaign - это слизняк заголовка кампании, который можно переоценить в "
+"каждой кампании в редакторе кампании."
+
+msgid "utm_medium"
+msgstr "utm_medium"
+
+msgid "utm_source"
+msgstr "utm_source"
+
+msgid "within the last"
+msgstr "В пределах последней"
+
+msgid "In grace period"
+msgstr "В льготный период"
+
+msgid "Suspended"
+msgstr "Приостановлен"
+
+msgid "Invalid licence"
+msgstr "Недействительная лицензия"
+
+msgid "Not activated"
+msgstr "Не активируется"
+
+msgid "Licence status: %s"
+msgstr "Лицензионный статус: %s"
+
+msgid "Plan: %s"
+msgstr "Разработчик: %s"
+
+msgid ""
+"No licence has been activated on this site yet, so there is no expiry date "
+"to count down."
+msgstr ""
+"На этом сайте еще не была активирована лицензия, поэтому нет даты истечения "
+"срока действия."
+
+msgid "The licence expired on %s."
+msgstr "Лицензия истекла на %s."
+
+msgid "Grace period ends on %s."
+msgstr "Период благодати заканчивается на %s."
+
+msgid "Licence expires on %s."
+msgstr "Лицензия истекает на %s."
+
+msgid "Licence expired on %s."
+msgstr "Лицензия истекла на %s."
+
+msgid "Lifetime licence: it does not expire."
+msgstr "Лицензия на пожизненное пользование: срок ее действия не истекает."
+
+msgid "Sites in use: %1$d of %2$d"
+msgstr "Используемые сайты: %1$d от %2$d"
+
+msgid "Sites in use: %d (unlimited plan)"
+msgstr "Сайты в использовании: %d (неограниченный план)"
+
+msgid "Expired"
+msgstr "истекший"
+
+msgid "Cancelled"
+msgstr "отменено"
+
+msgid "Revoked"
+msgstr "отмененный"
+
+msgid "day remaining"
+msgid_plural "days remaining"
+msgstr[0] "день оставшийся"
+msgstr[1] "дней, оставшихся"
+msgstr[2] "дней, оставшихся"
+
+msgid "day of grace remaining"
+msgid_plural "days of grace remaining"
+msgstr[0] "День благодати остался"
+msgstr[1] "Дни благодати остались"
+msgstr[2] "Дни благодати остались"

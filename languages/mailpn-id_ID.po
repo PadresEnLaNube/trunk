@@ -1,0 +1,5992 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Filkers WooCommerce Marketing\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-07-31 14:12+0000\n"
+"PO-Revision-Date: 2026-12-28 07:00+0100\n"
+"Last-Translator: \n"
+"Language-Team: Español\n"
+"Language: id_ID\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Domain: filkers\n"
+"X-Generator: PN suite i18n batch (machine first pass) 2026-12-28\n"
+"X-Loco-Version: 2.8.9; wp-7.1.2; php-8.3.33\n"
+
+msgid "\""
+msgstr "\""
+
+msgid "%d click"
+msgid_plural "%d clicks"
+msgstr[0] "%d klik"
+msgstr[1] "%d klik"
+
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d hari"
+msgstr[1] "%d hari"
+
+msgid "%d day ago"
+msgid_plural "%d days ago"
+msgstr[0] "%d hari yang lalu"
+msgstr[1] "%d hari yang lalu"
+
+msgid "%d days"
+msgstr "%d hari"
+
+msgid "%d emails pending in queue"
+msgstr "Email %d tertunda dalam antrian"
+
+msgid "%d error occurred during sending."
+msgid_plural "%d errors occurred during sending."
+msgstr[0] "Terjadi kesalahan %d saat pengiriman."
+msgstr[1] "Terjadi kesalahan %d saat pengiriman."
+
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d jam"
+msgstr[1] "%d jam"
+
+msgid "%d hour ago"
+msgid_plural "%d hours ago"
+msgstr[0] "%d jam yang lalu"
+msgstr[1] "%d beberapa jam yang lalu"
+
+msgid "%d hours"
+msgstr "%d jam"
+
+msgid "%d min"
+msgstr "%d mnt"
+
+msgid "%d minute ago"
+msgid_plural "%d minutes ago"
+msgstr[0] "%d menit yang lalu"
+msgstr[1] "%d beberapa menit yang lalu"
+
+msgid "%d month"
+msgid_plural "%d months"
+msgstr[0] "%d bulan"
+msgstr[1] "%d bulan"
+
+msgid "%d recipients"
+msgstr "Penerima %d"
+
+msgid "%d sent"
+msgstr "%d terkirim"
+
+msgid "%d user"
+msgid_plural "%d users"
+msgstr[0] "pengguna %d"
+msgstr[1] "pengguna %d"
+
+msgid "%d user(s) have been assigned the %s role."
+msgstr "Pengguna %d telah diberi peran %s."
+
+msgid "%d user(s) have been removed from the %s role."
+msgstr "Pengguna %d telah dihapus dari peran %s."
+
+msgid "%d week"
+msgid_plural "%d weeks"
+msgstr[0] "minggu %d"
+msgstr[1] "%d minggu"
+
+msgid "%s hour"
+msgid_plural "%s hours"
+msgstr[0] "%s jam"
+msgstr[1] "%s jam"
+
+msgid "%s minute"
+msgid_plural "%s minutes"
+msgstr[0] "%s menit"
+msgstr[1] "%s menit"
+
+msgid "%s slug"
+msgstr "Siput %s"
+
+msgid "(dynamic)"
+msgstr "(dinamis)"
+
+msgid "(from mail template)"
+msgstr "(dari templat surat)"
+
+msgid "... and %d more"
+msgstr "... dan %d lainnya"
+
+msgid "1 year"
+msgstr "1 tahun"
+
+msgid "24 h"
+msgstr "24 jam"
+
+msgid "30 days"
+msgstr "30 hari"
+
+msgid "7 days"
+msgstr "7 hari"
+
+msgid "[%s] Email sending stopped due to consecutive errors"
+msgstr "[%s] Pengiriman email terhenti karena kesalahan berturut-turut"
+
+msgid "Abandoned Cart"
+msgstr "Gerobak Terbengkalai"
+
+msgid "Abandoned cart email"
+msgstr "Email keranjang terbengkalai"
+
+msgid "Accept and resend"
+msgstr "Terima dan kirim ulang"
+
+msgid "Account verification code"
+msgstr "Kode verifikasi akun"
+
+msgid "Action"
+msgstr "Tindakan"
+
+msgid "Actions"
+msgstr "Tindakan"
+
+msgid "Activate"
+msgstr "Aktifkan"
+
+msgid "Activating..."
+msgstr "Mengaktifkan..."
+
+msgid "Active"
+msgstr "Aktif"
+
+msgid "Active — triggered automatically by events."
+msgstr "Aktif — dipicu secara otomatis oleh peristiwa."
+
+msgid ""
+"Add a TXT record to your DNS: \"v=spf1 mx a ~all\" or contact your hosting "
+"provider to configure SPF."
+msgstr ""
+"Tambahkan data TXT ke DNS Anda: \"v=spf1 mx a ~all\" atau hubungi penyedia "
+"hosting Anda untuk mengonfigurasi SPF."
+
+msgid "Add audio"
+msgstr "Tambahkan audio"
+
+msgid "Add audios"
+msgstr "Tambahkan audio"
+
+msgid "Add custom CSS rules for the plugin front-end elements."
+msgstr "Tambahkan aturan CSS khusus untuk elemen front-end plugin."
+
+msgid "Add element"
+msgstr "Tambahkan elemen"
+
+msgid "Add file"
+msgstr "Tambahkan berkas"
+
+msgid "Add files"
+msgstr "Tambahkan file"
+
+msgid "Add image"
+msgstr "Tambahkan gambar"
+
+msgid "Add images"
+msgstr "Tambahkan gambar"
+
+msgid "Add legal information and company details"
+msgstr "Tambahkan informasi hukum dan detail perusahaan"
+
+msgid "Add New Mail category"
+msgstr "Tambahkan kategori Surat Baru"
+
+msgid "Add new Mail record"
+msgstr "Tambahkan catatan Mail baru"
+
+msgid "Add New Mail Record category"
+msgstr "Tambahkan kategori Catatan Surat Baru"
+
+msgid "Add new Mail template"
+msgstr "Tambahkan templat Mail baru"
+
+msgid "Add video"
+msgstr "Tambahkan video"
+
+msgid "Add videos"
+msgstr "Tambahkan video"
+
+msgid "Advanced Header Analysis"
+msgstr "Analisis Tajuk Tingkat Lanjut"
+
+msgid "Advanced Header Analysis (Optional)"
+msgstr "Analisis Header Tingkat Lanjut (Opsional)"
+
+msgid "AJAX type not specified"
+msgstr "Tipe AJAX tidak ditentukan"
+
+msgid ""
+"All design changes are reflected instantly in both desktop and mobile views."
+msgstr ""
+"Semua perubahan desain langsung terlihat di tampilan desktop dan seluler."
+
+msgid "All done! You have been unsubscribed."
+msgstr "Semuanya selesai! Anda telah berhenti berlangganan."
+
+msgid "All Mail categories"
+msgstr "Semua kategori Email"
+
+msgid "All Mail Record categories"
+msgstr "Semua kategori Catatan Surat"
+
+msgid "All Mail records"
+msgstr "Semua catatan Mail"
+
+msgid "All Mail templates"
+msgstr "Semua templat Mail"
+
+msgid "All mail templates"
+msgstr "Semua templat email"
+
+msgid "All mail types"
+msgstr "Semua jenis surat"
+
+msgid "All rights reserved"
+msgstr "Semua hak dilindungi undang-undang"
+
+msgid "All time"
+msgstr "Sepanjang waktu"
+
+msgid "All users"
+msgstr "Semua pengguna"
+
+msgid "All-time trend"
+msgstr "Tren sepanjang masa"
+
+msgid ""
+"Allow specific email addresses to receive emails even if their domain is "
+"excluded."
+msgstr ""
+"Izinkan alamat email tertentu menerima email meskipun domainnya "
+"dikecualikan."
+
+msgid ""
+"Also there are new contents to be published in the future and sent by email."
+msgstr ""
+"Juga ada konten baru yang akan diterbitkan di masa depan dan dikirim melalui"
+" email."
+
+msgid "Alternative background color"
+msgstr "Warna latar belakang alternatif"
+
+msgid "Alternative border color"
+msgstr "Warna tepian alternatif"
+
+msgid "Alternative color"
+msgstr "Warna alternatif"
+
+msgid "An error has occurred. Please try again in a few minutes."
+msgstr "Telah terjadi kesalahan. Silakan coba lagi dalam beberapa menit."
+
+msgid "An error occurred while checking the Mail."
+msgstr "Terjadi kesalahan saat memeriksa Mail."
+
+msgid "An error occurred while getting the errors list."
+msgstr "Terjadi kesalahan saat mengambil daftar kesalahan."
+
+msgid "An error occurred while resending the errors."
+msgstr "Terjadi kesalahan saat mengirim ulang kesalahan tersebut."
+
+msgid "An error occurred while resending the mail."
+msgstr "Terjadi kesalahan saat mengirim ulang email."
+
+msgid "Analyze Headers"
+msgstr "Analisis Header"
+
+msgid ""
+"Analyze your email configuration to ensure maximum deliverability and avoid "
+"spam filters. This tool checks DNS records (SPF, DKIM, DMARC), blacklists, "
+"and email content."
+msgstr ""
+"Analisis konfigurasi email Anda untuk memastikan kemampuan pengiriman "
+"maksimum dan menghindari filter spam. Alat ini memeriksa catatan DNS (SPF, "
+"DKIM, DMARC), daftar hitam, dan konten email."
+
+msgid "Analyzing email configuration..."
+msgstr "Menganalisis konfigurasi email..."
+
+msgid "and spacing to match your brand."
+msgstr "dan jarak agar sesuai dengan merek Anda."
+
+msgid "Any content you publish in the post type selected will be sent."
+msgstr ""
+"Konten apa pun yang Anda publikasikan dalam jenis postingan yang dipilih "
+"akan dikirim."
+
+msgid "Are you sure you want to clear the error log?"
+msgstr "Apakah Anda yakin ingin menghapus log kesalahan?"
+
+msgid ""
+"Are you sure you want to hide the banner image? You can re-enable it in "
+"System settings."
+msgstr ""
+"Apakah Anda yakin ingin menyembunyikan gambar spanduk? Anda dapat "
+"mengaktifkannya kembali di pengaturan Sistem."
+
+msgid "Are you sure you want to remove this email from the queue?"
+msgstr "Apakah Anda yakin ingin menghapus email ini dari antrean?"
+
+msgid ""
+"Are you sure you want to resume the queue? Make sure you have fixed the "
+"issue that caused the errors."
+msgstr ""
+"Apakah Anda yakin ingin melanjutkan antrean? Make yakin Anda telah "
+"memperbaiki masalah yang menyebabkan kesalahan."
+
+msgid "Assign %s Role"
+msgstr "Tetapkan Peran %s"
+
+msgid "Atleast 8 Character"
+msgstr "Minimal 8 Karakter"
+
+msgid "Auto-delete old mail records"
+msgstr "Hapus otomatis catatan email lama"
+
+msgid ""
+"Automatically checks your email configuration including DNS records (SPF, "
+"DKIM, DMARC, MX), SMTP settings, and sender configuration. Provides a "
+"deliverability score (0-100) and specific recommendations for improving "
+"email delivery and avoiding spam filters."
+msgstr ""
+"Secara otomatis memeriksa konfigurasi email Anda termasuk data DNS (SPF, "
+"DKIM, DMARC, MX), pengaturan SMTP, dan konfigurasi pengirim. Memberikan skor"
+" keterkiriman (0-100) dan rekomendasi khusus untuk meningkatkan pengiriman "
+"email dan menghindari filter spam."
+
+msgid ""
+"Automatically delete mail records older than the specified number of days to"
+" save database space."
+msgstr ""
+"Secara otomatis menghapus catatan email yang lebih lama dari jumlah hari "
+"yang ditentukan untuk menghemat ruang database."
+
+msgid ""
+"Automatically wrap all WooCommerce emails (order confirmations, shipping "
+"notifications, etc.) with the MailPN email template. Requires WooCommerce "
+"plugin to be active. Adds header/footer, applies custom styling, and logs "
+"all sends."
+msgstr ""
+"Secara otomatis membungkus semua email WooCommerce (konfirmasi pesanan, "
+"pemberitahuan pengiriman, dll.) dengan template email MailPN. Membutuhkan "
+"plugin WooCommerce untuk aktif. Menambahkan header/footer, menerapkan gaya "
+"khusus, dan mencatat semua pengiriman."
+
+msgid ""
+"Automatically wrap all WordPress core emails (password change, email change,"
+" admin notifications, etc.) with the MailPN email template. Adds "
+"header/footer, makes links clickable, removes [Site Name] from subjects, and"
+" logs all sends."
+msgstr ""
+"Secara otomatis menggabungkan semua email inti WordPress (perubahan kata "
+"sandi, perubahan email, notifikasi admin, dll.) dengan template email "
+"MailPN. Menambahkan header/footer, membuat tautan dapat diklik, menghapus "
+"[Site Name] dari subjek, dan mencatat semua pengiriman."
+
+msgid "Back"
+msgstr "Kembali"
+
+msgid "Background color for buttons in emails. Default: #2271b1"
+msgstr "Warna latar belakang untuk tombol di email. Bawaan: #2271b1"
+
+msgid "Background color for email footer section. Default: #ffffff (white)"
+msgstr ""
+"Warna latar belakang untuk bagian footer email. Bawaan: #ffffff (putih)"
+
+msgid "Background color for email header section. Default: #ffffff (white)"
+msgstr ""
+"Warna latar belakang untuk bagian header email. Bawaan: #ffffff (putih)"
+
+msgid "Background color for the email content. Default: #ffffff (white)"
+msgstr "Warna latar belakang untuk konten email. Bawaan: #ffffff (putih)"
+
+msgid "Base font size for desktop email viewing. Default: 14px"
+msgstr "Ukuran font dasar untuk tampilan email desktop. Bawaan: 14 piksel"
+
+msgid ""
+"Base font size for mobile email viewing (screens under 600px). Default: 14px"
+msgstr ""
+"Ukuran font dasar untuk tampilan email seluler (layar di bawah 600 piksel). "
+"Bawaan: 14 piksel"
+
+msgid "Based on current rate limit:"
+msgstr "Berdasarkan batas tarif saat ini:"
+
+msgid "Batch"
+msgstr "kumpulan"
+
+msgid "Blacklist Check"
+msgstr "Pemeriksaan Daftar Hitam"
+
+msgid ""
+"Border radius for buttons. 0 = square, higher values = more rounded. "
+"Default: 4px"
+msgstr ""
+"Radius batas untuk tombol. 0 = persegi, nilai lebih tinggi = lebih bulat. "
+"Bawaan: 4 piksel"
+
+msgid "Button Background Color"
+msgstr "Warna Latar Belakang Tombol"
+
+msgid "Button Border Radius (px)"
+msgstr "Radius Batas Tombol (px)"
+
+msgid "Button Example"
+msgstr "Contoh Tombol"
+
+msgid "Button Text Color"
+msgstr "Warna Teks Tombol"
+
+msgid "Cancel"
+msgstr "Batalkan"
+
+msgid "Changes will be reflected in"
+msgstr "Perubahan akan tercermin dalam"
+
+msgid "Check Deliverability"
+msgstr "Periksa Keterkiriman"
+
+msgid ""
+"Check our documentation or use the tooltips throughout the interface for "
+"guidance."
+msgstr ""
+"Periksa dokumentasi kami atau gunakan tooltip di seluruh antarmuka untuk "
+"panduan."
+
+msgid "Clear Log"
+msgstr "Hapus Catatan"
+
+msgid "Clearing..."
+msgstr "Membersihkan..."
+
+msgid "Click \"Open Mail-Tester\" to get a unique test email address"
+msgstr ""
+"Klik \"Buka Penguji Surat\" untuk mendapatkan alamat email percobaan yang "
+"unik"
+
+msgid ""
+"Click \"Resend errors\" button below to retry sending to all failed "
+"recipients."
+msgstr ""
+"Klik tombol \"Kirim ulang kesalahan\" di bawah untuk mencoba lagi pengiriman"
+" ke semua penerima yang gagal."
+
+msgid "Click rate (%s)"
+msgstr "Rasio klik (%s)"
+
+msgid "Click Statistics"
+msgstr "Klik Statistik"
+
+msgid "Click tracking table not available."
+msgstr "Tabel pelacakan klik tidak tersedia."
+
+msgid "Clicked URL"
+msgstr "URL yang diklik"
+
+msgid "Clicks"
+msgstr "Klik"
+
+msgid "Clicks (%s)"
+msgstr "Klik (%s)"
+
+msgid "Clicks by URL"
+msgstr "Klik berdasarkan URL"
+
+msgid "Clicks Details"
+msgstr "Detail Klik"
+
+msgid "Close"
+msgstr "Tutup"
+
+msgid "Color for links in emails. Default: #2271b1"
+msgstr "Warna untuk tautan di email. Bawaan: #2271b1"
+
+msgid "Color schemes"
+msgstr "Skema warna"
+
+msgid "Colors"
+msgstr "Warna"
+
+msgid "Configure Email Contents"
+msgstr "Konfigurasikan Isi Email"
+
+msgid "Configure Return-Path header for better bounce handling."
+msgstr ""
+"Konfigurasikan header Return-Path untuk penanganan pentalan yang lebih baik."
+
+msgid "Configure sender name and email address"
+msgstr "Konfigurasikan nama pengirim dan alamat email"
+
+msgid "Configure SMTP host, port, and security"
+msgstr "Konfigurasikan host SMTP, port, dan keamanan"
+
+msgid ""
+"Configure SMTP in Settings → SMTP Configuration. Use services like Gmail, "
+"SendGrid, or Mailgun for better deliverability."
+msgstr ""
+"Konfigurasikan SMTP di Pengaturan → Konfigurasi SMTP. Gunakan layanan "
+"seperti Gmail, SendGrid, atau Mailgun untuk kemampuan pengiriman yang lebih "
+"baik."
+
+msgid ""
+"Configure SMTP settings to ensure reliable email delivery. Connect to Gmail,"
+" Outlook, or any custom SMTP server."
+msgstr ""
+"Konfigurasikan pengaturan SMTP untuk memastikan pengiriman email yang andal."
+" Hubungkan ke Gmail, Outlook, atau server SMTP khusus apa pun."
+
+msgid "Configure the design of the plugin."
+msgstr "Konfigurasikan desain plugin."
+
+msgid ""
+"Configure the URL slugs for the custom post types registered by this plugin."
+msgstr ""
+"Konfigurasikan siput URL untuk jenis posting khusus yang didaftarkan oleh "
+"plugin ini."
+
+msgid ""
+"Configure your SMTP server settings for sending emails. To set up SMTP: 1) "
+"Enable SMTP by checking the \"Enable SMTP\" checkbox, 2) Enter your SMTP "
+"Host (e.g., smtp.gmail.com for Gmail, smtp.mail.yahoo.com for Yahoo), 3) Set"
+" the SMTP Port (commonly 587 for TLS or 465 for SSL), 4) Select the Security"
+" type (TLS, SSL, or None), 5) If your server requires authentication, enable"
+" \"SMTP Authentication\" and enter your Username and Password (for Gmail, "
+"you must use an App Password, not your regular password), 6) Optionally set "
+"the From Email and From Name that will appear as the sender. After "
+"configuration, test your settings by sending a test email."
+msgstr ""
+"Konfigurasikan pengaturan server SMTP Anda untuk mengirim email. Untuk "
+"menyiapkan SMTP: 1) Aktifkan SMTP dengan mencentang kotak \"Aktifkan SMTP\","
+" 2) Masukkan Host SMTP Anda (misalnya, smtp.gmail.com untuk Gmail, "
+"smtp.mail.yahoo.com untuk Yahoo), 3) Tetapkan Port SMTP (umumnya 587 untuk "
+"TLS atau 465 untuk SSL), 4) Pilih jenis Keamanan (TLS, SSL, atau Tidak Ada),"
+" 5) Jika server Anda memerlukan otentikasi, aktifkan \"Otentikasi SMTP\" dan"
+" masukkan Nama Pengguna dan Kata Sandi Anda (untuk Gmail, Anda harus "
+"menggunakan Kata Sandi Aplikasi, bukan kata sandi biasa), 6) Secara opsional"
+" atur Dari Email dan Nama Dari yang akan muncul sebagai pengirim. Setelah "
+"konfigurasi, uji pengaturan Anda dengan mengirimkan email percobaan."
+
+msgid "Configured"
+msgstr "Dikonfigurasi"
+
+msgid "Configured: %s"
+msgstr "Dikonfigurasi: %s"
+
+msgid "Consecutive errors"
+msgstr "Kesalahan berturut-turut"
+
+msgid "Consecutive errors limit"
+msgstr "Batas kesalahan berturut-turut"
+
+msgid ""
+"Consider adding a text/plain version alongside HTML for better compatibility"
+" and deliverability. Many spam filters prefer multipart emails."
+msgstr ""
+"Pertimbangkan untuk menambahkan versi teks/biasa bersama HTML untuk "
+"kompatibilitas dan keterkiriman yang lebih baik. Banyak filter spam lebih "
+"memilih email multi-bagian."
+
+msgid ""
+"Consider disabling \"Enable open tracking\" in Settings → Email mechanics to"
+" improve deliverability. Spam filters penalize JavaScript in emails."
+msgstr ""
+"Pertimbangkan untuk menonaktifkan \"Aktifkan pelacakan terbuka\" di "
+"Pengaturan → Mekanisme email untuk meningkatkan kemampuan pengiriman. Filter"
+" spam menghukum JavaScript dalam email."
+
+msgid ""
+"Contact your email provider or hosting to enable DKIM signing. They will "
+"provide DNS records to add to your domain."
+msgstr ""
+"Hubungi penyedia email atau hosting Anda untuk mengaktifkan penandatanganan "
+"DKIM. Mereka akan memberikan data DNS untuk ditambahkan ke domain Anda."
+
+msgid "Contact your hosting provider to configure MX records for your domain."
+msgstr ""
+"Hubungi penyedia hosting Anda untuk mengonfigurasi data MX untuk domain "
+"Anda."
+
+msgid "Content"
+msgstr "Konten"
+
+msgid "Content from mail template"
+msgstr "Konten dari templat email"
+
+msgid "Content from mail template (queued)"
+msgstr "Konten dari template email (antrian)"
+
+msgid "Control sending rates and daily limits"
+msgstr "Kontrol tarif pengiriman dan batas harian"
+
+msgid "Cookie consent and GDPR compliance."
+msgstr "Persetujuan cookie dan kepatuhan GDPR."
+
+msgid "Copy the email address (e.g., test-xxxxx@srv1.mail-tester.com)"
+msgstr "Salin alamat email (mis., test-xxxx@srv1.mail-tester.com)"
+
+msgid ""
+"Could not detect SPF validation in headers. This might indicate the headers "
+"are incomplete."
+msgstr ""
+"Tidak dapat mendeteksi validasi SPF di header. Ini mungkin menunjukkan "
+"header tidak lengkap."
+
+msgid "CPT Slugs"
+msgstr "Siput CPT"
+
+msgid "Create and manage unlimited email templates"
+msgstr "Buat dan kelola template email tanpa batas"
+
+msgid "Create email templates under \"Mail\" menu"
+msgstr "Buat template email di menu \"Mail\"."
+
+msgid "Create new password"
+msgstr "Buat kata sandi baru"
+
+msgid "Created Date"
+msgstr "Tanggal Dibuat"
+
+msgid "CRM with AI-powered WhatsApp and Instagram chat."
+msgstr "CRM dengan obrolan WhatsApp dan Instagram yang didukung AI."
+
+msgid "Custom CSS"
+msgstr "CSS khusus"
+
+msgid "Custom Email"
+msgstr "Email Khusus"
+
+msgid "Custom Password reset email"
+msgstr "Email pengaturan ulang kata sandi khusus"
+
+msgid "Custom reasons to receive email block"
+msgstr "Alasan khusus untuk menerima blok email"
+
+msgid "Customize Email Design"
+msgstr "Sesuaikan Desain Email"
+
+msgid ""
+"Customize the appearance of your emails including fonts, colors, and "
+"formats."
+msgstr "Sesuaikan tampilan email Anda termasuk font, warna, dan format."
+
+msgid "Daily"
+msgstr "Setiap hari"
+
+msgid "Date"
+msgstr "Tanggal"
+
+msgid "Date and Time Sent"
+msgstr "Tanggal dan Waktu Dikirim"
+
+msgid "Date and time when email was sent"
+msgstr "Tanggal dan waktu email dikirim"
+
+msgid "Date sent"
+msgstr "Tanggal dikirim"
+
+msgid "Date:"
+msgstr "Tanggal:"
+
+msgid "Days"
+msgstr "hari"
+
+msgid "Days to keep mail records"
+msgstr "Hari untuk menyimpan catatan surat"
+
+msgid "Default text color for email content. Default: #333333"
+msgstr "Warna teks default untuk konten email. Bawaan: #333333"
+
+msgid ""
+"Default values are already optimized for good readability on both desktop "
+"and mobile devices."
+msgstr ""
+"Nilai default sudah dioptimalkan untuk keterbacaan yang baik di desktop dan "
+"perangkat seluler."
+
+msgid "Delay unit"
+msgstr "Satuan penundaan"
+
+msgid "Delay value"
+msgstr "Nilai penundaan"
+
+msgid "Deleted user"
+msgstr "Pengguna yang dihapus"
+
+msgid "Deleted user."
+msgstr "Pengguna yang dihapus."
+
+msgid "Deliverability Analysis"
+msgstr "Analisis Keterkiriman"
+
+msgid "Deliverability Score"
+msgstr "Skor Keterkiriman"
+
+msgid "Deliverability Test from %s"
+msgstr "Uji Keterkiriman dari %s"
+
+msgid "Design"
+msgstr "Desain"
+
+msgid "Desktop"
+msgstr "Desktop"
+
+msgid "Desktop Font Size (px)"
+msgstr "Ukuran Font Desktop (px)"
+
+msgid "DKIM record found"
+msgstr "Catatan DKIM ditemukan"
+
+msgid "DKIM record not found. DKIM helps prevent email spoofing."
+msgstr "Catatan DKIM tidak ditemukan. DKIM membantu mencegah spoofing email."
+
+msgid "DKIM result not found in headers"
+msgstr "Hasil DKIM tidak ditemukan di header"
+
+msgid "DKIM Result: %s"
+msgstr "Hasil DKIM: %s"
+
+msgid ""
+"DKIM signature not detected. Consider enabling DKIM signing for better email"
+" authentication."
+msgstr ""
+"Tanda tangan DKIM tidak terdeteksi. Pertimbangkan untuk mengaktifkan "
+"penandatanganan DKIM untuk autentikasi email yang lebih baik."
+
+msgid ""
+"DKIM signature verification failed. Ensure DKIM is properly configured on "
+"your email server."
+msgstr ""
+"Verifikasi tanda tangan DKIM gagal. Pastikan DKIM dikonfigurasi dengan benar"
+" di server email Anda."
+
+msgid "DMARC not configured. Recommended for better deliverability."
+msgstr ""
+"DMARC tidak dikonfigurasi. Direkomendasikan untuk kemampuan pengiriman yang "
+"lebih baik."
+
+msgid "DMARC policy configured"
+msgstr "Kebijakan DMARC dikonfigurasi"
+
+msgid "DMARC Result: %s"
+msgstr "Hasil DMARC: %s"
+
+msgid "DMARC validation failed. Review your DMARC policy and alignment."
+msgstr "Validasi DMARC gagal. Tinjau kebijakan dan penyelarasan DMARC Anda."
+
+msgid "DNS Records"
+msgstr "Catatan DNS"
+
+msgid "Draft"
+msgstr "Draf"
+
+msgid "Dynamic content ($%s)"
+msgstr "Konten dinamis ($%s)"
+
+msgid "Each day"
+msgstr "Setiap hari"
+
+msgid "Each hour"
+msgstr "Setiap jam"
+
+msgid "Each month"
+msgstr "Setiap bulan"
+
+msgid "Each new content"
+msgstr "Setiap konten baru"
+
+msgid "Each week"
+msgstr "Setiap minggu"
+
+msgid "Each year"
+msgstr "Setiap tahun"
+
+msgid "Edit audio"
+msgstr "Mengedit audio"
+
+msgid "Edit audios"
+msgstr "Edit audio"
+
+msgid "Edit file"
+msgstr "Sunting berkas"
+
+msgid "Edit files"
+msgstr "Mengedit file"
+
+msgid "Edit image"
+msgstr "Sunting gambar"
+
+msgid "Edit images"
+msgstr "Mengedit gambar"
+
+msgid "Edit Mail category"
+msgstr "Edit kategori Surat"
+
+msgid "Edit Mail record"
+msgstr "Edit catatan Mail"
+
+msgid "Edit Mail Record category"
+msgstr "Edit kategori Catatan Surat"
+
+msgid "Edit Mail template"
+msgstr "Edit templat Surat"
+
+msgid "Edit video"
+msgstr "Sunting video"
+
+msgid "Edit videos"
+msgstr "Mengedit video"
+
+msgid ""
+"Effortlessly manage your email campaigns with our WordPress Email Management"
+" Plugin. Schedule, send, and track emails directly from your dashboard to "
+"engage your audience like never before."
+msgstr ""
+"Kelola kampanye email Anda dengan mudah menggunakan Plugin Manajemen Email "
+"WordPress kami. Jadwalkan, kirim, dan lacak email langsung dari dasbor Anda "
+"untuk melibatkan audiens Anda dengan cara yang belum pernah ada sebelumnya."
+
+msgid "Email"
+msgstr "Surel"
+
+msgid ""
+"Email added to queue for retry. It will be sent at the next processing "
+"cycle."
+msgstr ""
+"Email ditambahkan ke antrean untuk dicoba lagi. Ini akan dikirim pada siklus"
+" pemrosesan berikutnya."
+
+msgid "Email address"
+msgstr "Alamat email"
+
+msgid "Email after purchase"
+msgstr "Email setelah pembelian"
+
+msgid "Email Background Color"
+msgstr "Warna Latar Belakang Email"
+
+msgid "Email configuration error"
+msgstr "Kesalahan konfigurasi email"
+
+msgid "Email Configuration:"
+msgstr "Konfigurasi Email:"
+
+msgid "Email content"
+msgstr "Konten email"
+
+msgid "Email content not available."
+msgstr "Konten email tidak tersedia."
+
+msgid "Email contents"
+msgstr "Isi email"
+
+msgid "Email contents after password creation link"
+msgstr "Isi email setelah tautan pembuatan kata sandi"
+
+msgid "Email contents after reset password link"
+msgstr "Isi email setelah tautan setel ulang kata sandi"
+
+msgid "Email contents before password creation link"
+msgstr "Isi email sebelum tautan pembuatan kata sandi"
+
+msgid "Email contents before reset password link"
+msgstr "Isi email sebelum tautan setel ulang kata sandi"
+
+msgid "Email Deliverability Test"
+msgstr "Tes Keterkiriman Email"
+
+msgid "Email Design"
+msgstr "Desain Email"
+
+msgid "Email distribution"
+msgstr "Distribusi email"
+
+msgid "Email error log cleared successfully"
+msgstr "Log kesalahan email berhasil dihapus"
+
+msgid "Email Font Family"
+msgstr "Keluarga Font Email"
+
+msgid "Email Headers"
+msgstr "Header Email"
+
+msgid "Email headers (From, Reply-To, CC, BCC)"
+msgstr "Header email (Dari, Balas Ke, CC, BCC)"
+
+msgid "Email HTML Content"
+msgstr "Konten HTML Email"
+
+msgid "Email HTML content"
+msgstr "Konten HTML email"
+
+msgid "Email legal address"
+msgstr "Alamat email resmi"
+
+msgid "Email max width (px)"
+msgstr "Lebar maksimal email (px)"
+
+msgid "Email mechanics"
+msgstr "Mekanik email"
+
+msgid "Email not found."
+msgstr "Email tidak ditemukan."
+
+msgid "Email not sent. Errors have been found."
+msgstr "Email tidak terkirim. Kesalahan telah ditemukan."
+
+msgid "Email Notifications"
+msgstr "Pemberitahuan Email"
+
+msgid "Email plain text content"
+msgstr "Email berisi konten teks biasa"
+
+msgid "Email Scanner - Test Email"
+msgstr "Pemindai Email - Uji Email"
+
+msgid "Email Security & Deliverability"
+msgstr "Keamanan & Keterkiriman Email"
+
+msgid "Email sending failed"
+msgstr "Pengiriman email gagal"
+
+msgid "Email sent by email address."
+msgstr "Email dikirim melalui alamat email."
+
+msgid "Email sent from code"
+msgstr "Email dikirim dari kode"
+
+msgid "Email Statistics"
+msgstr "Statistik Email"
+
+msgid "Email Subject"
+msgstr "Subjek Email"
+
+msgid "Email subject line"
+msgstr "Baris subjek email"
+
+msgid "Email subtitle"
+msgstr "Subjudul email"
+
+msgid "Email template is not available or not published"
+msgstr "Templat email tidak tersedia atau tidak dipublikasikan"
+
+msgid "Email Text Content"
+msgstr "Konten Teks Email"
+
+msgid "Email type"
+msgstr "Jenis email"
+
+msgid "Email verification code"
+msgstr "Kode verifikasi email"
+
+msgid "emails every 10 min"
+msgstr "email setiap 10 menit"
+
+msgid "emails every 10 minutes"
+msgstr "email setiap 10 menit"
+
+msgid "emails every ten minutes"
+msgstr "email setiap sepuluh menit"
+
+msgid "Emails opened"
+msgstr "Email dibuka"
+
+msgid "Emails opened (%s)"
+msgstr "Email dibuka (%s)"
+
+msgid "Emails sent"
+msgstr "Email terkirim"
+
+msgid "emails sent"
+msgstr "email terkirim"
+
+msgid "Emails sent (%s)"
+msgstr "Email terkirim (%s)"
+
+msgid "Emails sent as HTML only"
+msgstr "Email dikirim sebagai HTML saja"
+
+msgid "Emails sent every ten minutes"
+msgstr "Email dikirim setiap sepuluh menit"
+
+msgid "emails/day"
+msgstr "email/hari"
+
+msgid "Enable click tracking"
+msgstr "Aktifkan pelacakan klik"
+
+msgid "Enable delayed sending"
+msgstr "Aktifkan pengiriman tertunda"
+
+msgid "Enable if your SMTP server requires authentication."
+msgstr "Aktifkan jika server SMTP Anda memerlukan autentikasi."
+
+msgid "Enable open tracking"
+msgstr "Aktifkan pelacakan terbuka"
+
+msgid "Enable SMTP"
+msgstr "Aktifkan SMTP"
+
+msgid ""
+"Enable SMTP for sending emails instead of using the default mail() function."
+msgstr ""
+"Aktifkan SMTP untuk mengirim email alih-alih menggunakan fungsi mail() "
+"default."
+
+msgid "Enhance your workflow with these companion plugins."
+msgstr "Tingkatkan alur kerja Anda dengan plugin pendamping ini."
+
+msgid "Enter delay value"
+msgstr "Masukkan nilai penundaan"
+
+msgid "Enter email or name..."
+msgstr "Masukkan email atau nama..."
+
+msgid "Enterprise legal name"
+msgstr "Nama resmi perusahaan"
+
+msgid "Error activating plugin."
+msgstr "Kesalahan saat mengaktifkan plugin."
+
+msgid "Error Details"
+msgstr "Detail Kesalahan"
+
+msgid "Error exporting settings."
+msgstr "Terjadi kesalahan saat mengekspor setelan."
+
+msgid "Error importing settings."
+msgstr "Terjadi kesalahan saat mengimpor setelan."
+
+msgid "Error installing plugin."
+msgstr "Kesalahan saat memasang plugin."
+
+msgid "Error log has been cleared"
+msgstr "Log kesalahan telah dihapus"
+
+msgid "Error Message"
+msgstr "Pesan Kesalahan"
+
+msgid "Error message if email failed to send"
+msgstr "Pesan kesalahan jika email gagal terkirim"
+
+msgid "Error saving form."
+msgstr "Terjadi kesalahan saat menyimpan formulir."
+
+msgid "Estimated completion: %s (%s)"
+msgstr "Perkiraan penyelesaian: %s (%s)"
+
+msgid "Estimated daily capacity"
+msgstr "Perkiraan kapasitas harian"
+
+msgid "Every 10 minutes"
+msgstr "Setiap 10 menit"
+
+msgid "Everybody will receive"
+msgstr "Semua orang akan menerima"
+
+msgid "Exception emails"
+msgstr "Email pengecualian"
+
+msgid "Exception emails addresses"
+msgstr "Alamat email pengecualian"
+
+msgid "Exception emails addresses list"
+msgstr "Daftar alamat email pengecualian"
+
+msgid "Exception emails domains"
+msgstr "Domain email pengecualian"
+
+msgid "Exception emails domains list"
+msgstr "Daftar domain email pengecualian"
+
+msgid "Expires: %s"
+msgstr "Kedaluwarsa: %s"
+
+msgid "Export settings"
+msgstr "Ekspor pengaturan"
+
+msgid "External Service Test"
+msgstr "Tes Layanan Eksternal"
+
+msgid "External Service Test (Optional)"
+msgstr "Uji Layanan Eksternal (Opsional)"
+
+msgid "Failed"
+msgstr "Gagal"
+
+msgid "Failed to send"
+msgstr "Gagal mengirim"
+
+msgid "Failed to send test email"
+msgstr "Gagal mengirim email percobaan"
+
+msgid "Features included:"
+msgstr "Fitur termasuk:"
+
+msgid "File"
+msgstr "Mengajukan"
+
+msgid "Finish Tutorial"
+msgstr "Selesaikan Tutorialnya"
+
+msgid "First of all, access the url below and use any of these credentials:"
+msgstr ""
+"Pertama-tama, akses url di bawah dan gunakan salah satu kredensial berikut:"
+
+msgid "Follow us to keep in touch."
+msgstr "Ikuti kami untuk tetap berhubungan."
+
+msgid "Font size for H1 headings. Default: 22px"
+msgstr "Ukuran font untuk judul H1. Bawaan: 22 piksel"
+
+msgid "Font size for H2 headings. Default: 18px"
+msgstr "Ukuran font untuk judul H2. Bawaan: 18 piksel"
+
+msgid "Font size for H3 headings. Default: 16px"
+msgstr "Ukuran font untuk judul H3. Bawaan: 16 piksel"
+
+msgid "fonts, sizes, colors"
+msgstr "font, ukuran, warna"
+
+msgid "Footer Background Color"
+msgstr "Warna Latar Belakang Catatan Kaki"
+
+msgid "Footer Text Color"
+msgstr "Warna Teks Catatan Kaki"
+
+msgid "Force send now"
+msgstr "Kirim paksa sekarang"
+
+msgid "Format all WooCommerce emails"
+msgstr "Format semua email WooCommerce"
+
+msgid "Format all WordPress emails"
+msgstr "Format semua email WordPress"
+
+msgid "Found"
+msgstr "Ditemukan"
+
+msgid "Found %d email send(s) through mailpn"
+msgstr "Ditemukan pengiriman email %d melalui mailpn"
+
+msgid "From Email (SMTP)"
+msgstr "Dari Email (SMTP)"
+
+msgid "From email not configured or invalid"
+msgstr "Dari email tidak dikonfigurasi atau tidak valid"
+
+msgid "From Name (SMTP)"
+msgstr "Dari Nama (SMTP)"
+
+msgid "From time to time"
+msgstr "Dari waktu ke waktu"
+
+msgid "From:"
+msgstr "Dari:"
+
+msgid "Full SMTP configuration and customization"
+msgstr "Konfigurasi dan penyesuaian SMTP penuh"
+
+msgid "General plugin settings, slugs, and user roles."
+msgstr "Pengaturan plugin umum, siput, dan peran pengguna."
+
+msgid "Get Started"
+msgstr "Memulai"
+
+msgid "Global Error Log"
+msgstr "Log Kesalahan Global"
+
+msgid "Go back to Mail-Tester and click \"Then check your score\" to see results"
+msgstr ""
+"Kembali ke Mail-Tester dan klik \"Kemudian periksa skor Anda\" untuk melihat"
+" hasilnya"
+
+msgid ""
+"Go back to Mail-Tester and click \"Then check your score\" to see your "
+"deliverability report."
+msgstr ""
+"Kembali ke Mail-Tester dan klik \"Kemudian periksa skor Anda\" untuk melihat"
+" laporan keterkiriman Anda."
+
+msgid "Go to MailPN templates"
+msgstr "Buka templat MailPN"
+
+msgid "Go to Settings → Email contents and configure \"From Email\" field."
+msgstr "Buka Pengaturan → Konten email dan konfigurasikan bidang \"Dari Email\"."
+
+msgid ""
+"Go to Settings → Email contents and configure a valid email address in "
+"\"From Email\" field."
+msgstr ""
+"Buka Pengaturan → Isi email dan konfigurasikan alamat email yang valid di "
+"bidang \"Dari Email\"."
+
+msgid "Go to templates"
+msgstr "Buka templat"
+
+msgid "H1 Heading Size (px)"
+msgstr "Ukuran Judul H1 (px)"
+
+msgid "H2 Heading Size (px)"
+msgstr "Ukuran Judul H2 (px)"
+
+msgid "H3 Heading Size (px)"
+msgstr "Ukuran Judul H3 (px)"
+
+msgid "Header & Footer"
+msgstr "Tajuk & Kaki"
+
+msgid "Header Background Color"
+msgstr "Warna Latar Belakang Tajuk"
+
+msgid "Headers"
+msgstr "Header"
+
+msgid "Hello"
+msgstr "Halo"
+
+msgid "Hide image"
+msgstr "Sembunyikan gambar"
+
+msgid "History"
+msgstr "Sejarah"
+
+msgid "Host is empty"
+msgstr "Tuan rumah kosong"
+
+msgid "Hourly"
+msgstr "Setiap jam"
+
+msgid "Hours"
+msgstr "Jam"
+
+msgid "hours"
+msgstr "jam"
+
+msgid "How to get email headers:"
+msgstr "Cara mendapatkan header email:"
+
+msgid "How to use Mail-Tester:"
+msgstr "Cara menggunakan Penguji Surat:"
+
+msgid "https://padresenlanube.com/"
+msgstr "https://padresenlanube.com/"
+
+msgid "https://padresenlanube.com/plugins/mailpn/"
+msgstr "https://padresenlanube.com/plugins/mailpn/"
+
+msgid "ID of the post/page where the email was sent from"
+msgstr "ID postingan/halaman tempat email dikirim"
+
+msgid ""
+"If enabled, the welcome email will be sent after a specified delay instead "
+"of immediately upon user registration."
+msgstr ""
+"Jika diaktifkan, email selamat datang akan dikirim setelah penundaan "
+"tertentu, bukan segera setelah pendaftaran pengguna."
+
+msgid ""
+"If multiple welcome emails target the same user through different roles, "
+"only the first priority email will be sent. This prevents users with "
+"multiple roles from receiving duplicate welcome sequences."
+msgstr ""
+"Jika beberapa email selamat datang menargetkan pengguna yang sama melalui "
+"peran berbeda, hanya email prioritas pertama yang akan dikirim. Hal ini "
+"mencegah pengguna dengan banyak peran menerima duplikat urutan selamat "
+"datang."
+
+msgid ""
+"If you activate this option the plugin will remove all options on "
+"deactivation. Please, be careful. This process cannot be undone."
+msgstr ""
+"Jika Anda mengaktifkan opsi ini plugin akan menghapus semua opsi "
+"penonaktifan. Mohon berhati-hati. Proses ini tidak dapat dibatalkan."
+
+msgid ""
+"If you complete this field the contents after the password creation link of "
+"the email will be customized with your information."
+msgstr ""
+"Jika Anda melengkapi kolom ini, konten setelah tautan pembuatan kata sandi "
+"email akan disesuaikan dengan informasi Anda."
+
+msgid ""
+"If you complete this field the contents after the reset password link of the"
+" email will be customized with your information."
+msgstr ""
+"Jika Anda melengkapi kolom ini, konten setelah tautan setel ulang kata sandi"
+" email akan disesuaikan dengan informasi Anda."
+
+msgid ""
+"If you complete this field the contents before the password creation link of"
+" the email will be customized with your information."
+msgstr ""
+"Jika Anda melengkapi kolom ini, konten sebelum tautan pembuatan kata sandi "
+"email akan disesuaikan dengan informasi Anda."
+
+msgid ""
+"If you complete this field the contents before the reset password link of "
+"the email will be customized with your information."
+msgstr ""
+"Jika Anda melengkapi kolom ini, konten sebelum tautan setel ulang kata sandi"
+" email akan disesuaikan dengan informasi Anda."
+
+msgid "If you didn't make this request, ignore this email or"
+msgstr "Jika Anda tidak mengajukan permintaan ini, abaikan email ini atau"
+
+msgid ""
+"If you select this option, the email will be active only in the temporal "
+"frame selected, after the date and time start, and before the date and time "
+"end."
+msgstr ""
+"Jika Anda memilih opsi ini, email hanya akan aktif dalam jangka waktu yang "
+"dipilih, setelah tanggal dan waktu mulai, dan sebelum tanggal dan waktu "
+"berakhir."
+
+msgid ""
+"If you turn on this options the system will activate users notifications "
+"automatically on new accounts creation. It implieas that contacts will "
+"receive platform communications from the their user creation. Please, take "
+"into account to add this feature in your policies pages."
+msgstr ""
+"Jika Anda mengaktifkan opsi ini, sistem akan mengaktifkan notifikasi "
+"pengguna secara otomatis pada pembuatan akun baru. Ini menyiratkan bahwa "
+"kontak akan menerima komunikasi platform dari kreasi penggunanya. Harap "
+"pertimbangkan untuk menambahkan fitur ini di halaman kebijakan Anda."
+
+msgid "Imminent"
+msgstr "Segera"
+
+msgid "Import settings"
+msgstr "Impor pengaturan"
+
+msgid "In a specific date"
+msgstr "Pada tanggal tertentu"
+
+msgid "In a specific day each month"
+msgstr "Pada hari tertentu setiap bulannya"
+
+msgid "In a specific day each week"
+msgstr "Pada hari tertentu setiap minggunya"
+
+msgid "In a specific hour each day"
+msgstr "Pada jam tertentu setiap harinya"
+
+msgid "In a specific minute each hour"
+msgstr "Dalam menit tertentu setiap jamnya"
+
+msgid "In a specific month each year"
+msgstr "Pada bulan tertentu setiap tahunnya"
+
+msgid "In a specific week each year"
+msgstr "Dalam minggu tertentu setiap tahunnya"
+
+msgid "In queue"
+msgstr "Dalam antrian"
+
+msgid "Inline HTML content"
+msgstr "Konten HTML sebaris"
+
+msgid "Install"
+msgstr "Instal"
+
+msgid "Installing..."
+msgstr "Memasang..."
+
+msgid "Invalid email template."
+msgstr "Templat email tidak valid."
+
+msgid "Invalid JSON file."
+msgstr "Berkas JSON tidak valid."
+
+msgid "Invalid parameters."
+msgstr "Parameter tidak valid."
+
+msgid "Invalid record data"
+msgstr "Data rekaman tidak valid"
+
+msgid "Invalid role specified."
+msgstr "Peran yang ditentukan tidak valid."
+
+msgid "Invalid token."
+msgstr "Token tidak valid."
+
+msgid "Invalid user."
+msgstr "Pengguna tidak valid."
+
+msgid "IP address of originating server"
+msgstr "Alamat IP server asal"
+
+msgid ""
+"It looks like the link followed has expired. Please, set your notification "
+"preferences."
+msgstr ""
+"Tampaknya tautan yang diikuti telah kedaluwarsa. Silakan atur preferensi "
+"notifikasi Anda."
+
+msgid "Just now"
+msgstr "Baru saja"
+
+msgid "Last 24 hours"
+msgstr "24 jam terakhir"
+
+msgid "Last 24 hours trend"
+msgstr "Tren 24 jam terakhir"
+
+msgid "Last 30 days"
+msgstr "30 hari terakhir"
+
+msgid "Last 30 days trend"
+msgstr "Tren 30 hari terakhir"
+
+msgid "Last 7 days"
+msgstr "7 hari terakhir"
+
+msgid "Last 7 days trend"
+msgstr "Tren 7 hari terakhir"
+
+msgid "Last scan: %s"
+msgstr "Pemindaian terakhir: %s"
+
+msgid "Last sent"
+msgstr "Terakhir dikirim"
+
+msgid "Last sent: %s"
+msgstr "Terakhir dikirim: %s"
+
+msgid "Last year"
+msgstr "Tahun lalu"
+
+msgid "Last year trend"
+msgstr "Tren tahun lalu"
+
+msgid "Legal name"
+msgstr "Nama sah"
+
+msgid ""
+"Let us guide you through the main features of this powerful email management"
+" plugin."
+msgstr ""
+"Biarkan kami memandu Anda melalui fitur-fitur utama plugin manajemen email "
+"yang kuat ini."
+
+msgid "Line"
+msgstr "Garis"
+
+msgid "Line Height"
+msgstr "Tinggi Garis"
+
+msgid ""
+"Line height for email content. Use decimals like 1.4 or percentages like "
+"140%. Default: 1.4"
+msgstr ""
+"Tinggi garis untuk konten email. Gunakan desimal seperti 1,4 atau persentase"
+" seperti 140%. Bawaan: 1.4"
+
+msgid "Link Color"
+msgstr "Warna Tautan"
+
+msgid "List-Unsubscribe header configured for all emails"
+msgstr "Header Daftar-Berhenti Berlangganan dikonfigurasi untuk semua email"
+
+msgid "Live Preview"
+msgstr "Pratinjau Langsung"
+
+msgid "Live Preview:"
+msgstr "Pratinjau Langsung:"
+
+msgid "Load all {count} errors"
+msgstr "Muat semua kesalahan {count}"
+
+msgid "Load more"
+msgstr "Muat lebih banyak"
+
+msgid "Loading"
+msgstr "Memuat"
+
+msgid "Loading error details..."
+msgstr "Saat memuat detail kesalahan..."
+
+msgid "Loading statistics..."
+msgstr "Memuat statistik..."
+
+msgid "Loading..."
+msgstr "Memuat..."
+
+msgid "Login"
+msgstr "Masuk"
+
+msgid "Lowercase & Uppercase"
+msgstr "Huruf Kecil & Huruf Besar"
+
+msgid "Mail addressee"
+msgstr "Penerima surat"
+
+msgid "Mail attachments"
+msgstr "Lampiran surat"
+
+msgid "Mail categories"
+msgstr "Kategori surat"
+
+msgid "Mail details"
+msgstr "Detail surat"
+
+msgid "Mail HTML content"
+msgstr "Kirimkan konten HTML"
+
+msgid "Mail Method:"
+msgstr "Metode Surat:"
+
+msgid "Mail record"
+msgstr "Catatan surat"
+
+msgid "Mail Record categories"
+msgstr "Kategori Catatan Surat"
+
+msgid "Mail record description"
+msgstr "Deskripsi catatan surat"
+
+msgid "Mail records"
+msgstr "Catatan surat"
+
+msgid ""
+"Mail records older than this number of days will be permanently deleted. "
+"Minimum: 30 days."
+msgstr ""
+"Catatan email yang lebih lama dari jumlah hari ini akan dihapus secara "
+"permanen. Minimal: 30 hari."
+
+msgid "Mail sending end date"
+msgstr "Tanggal akhir pengiriman surat"
+
+msgid "Mail sending end time"
+msgstr "Waktu akhir pengiriman surat"
+
+msgid "Mail sending start date"
+msgstr "Tanggal mulai pengiriman surat"
+
+msgid "Mail sending start time"
+msgstr "Waktu mulai pengiriman surat"
+
+msgid "Mail subject"
+msgstr "Subjek surat"
+
+msgid "Mail Template"
+msgstr "Templat Surat"
+
+msgid "Mail template"
+msgstr "Templat surat"
+
+msgid "Mail template description"
+msgstr "Deskripsi templat surat"
+
+msgid "Mail template details"
+msgstr "Detail templat surat"
+
+msgid "Mail templates"
+msgstr "Templat surat"
+
+msgid "Mail Type"
+msgstr "Jenis Surat"
+
+msgid "Mailing Manager"
+msgstr "Manajer Surat"
+
+msgid "Mailing Manager - MAILPN Settings"
+msgstr "Manajer Surat - Pengaturan MAILPN"
+
+msgid "Mailing Manager - PN"
+msgstr "Manajer Surat - PN"
+
+msgid "Mailing Manager - PN Role"
+msgstr "Manajer Surat - Peran PN"
+
+msgid "Main background color"
+msgstr "Warna latar belakang utama"
+
+msgid "Main blue color"
+msgstr "Warna biru utama"
+
+msgid "Main border color"
+msgstr "Warna batas utama"
+
+msgid "Main color"
+msgstr "Warna utama"
+
+msgid "Main green color"
+msgstr "Warna hijau utama"
+
+msgid "Manage subscription"
+msgstr "Kelola langganan"
+
+msgid ""
+"Manage users who have email notifications enabled. Search for users, enable "
+"or disable their notifications, and view their sending history."
+msgstr ""
+"Kelola pengguna yang mengaktifkan notifikasi email. Telusuri pengguna, "
+"aktifkan atau nonaktifkan notifikasi mereka, dan lihat riwayat pengiriman "
+"mereka."
+
+msgid ""
+"Manage which users have the Mailing Manager role. Users with this role can "
+"manage email campaigns and settings."
+msgstr ""
+"Kelola pengguna mana yang memiliki peran Manajer Surat. Pengguna dengan "
+"peran ini dapat mengelola kampanye dan pengaturan email."
+
+msgid "Maps to --mailpn-bg-color-main"
+msgstr "Peta ke --mailpn-bg-color-main"
+
+msgid "Maps to --mailpn-bg-color-main-alt"
+msgstr "Peta ke --mailpn-bg-color-main-alt"
+
+msgid "Maps to --mailpn-border-color-main"
+msgstr "Peta ke --mailpn-border-color-main"
+
+msgid "Maps to --mailpn-border-color-main-alt"
+msgstr "Peta ke --mailpn-border-color-main-alt"
+
+msgid "Maps to --mailpn-color-main"
+msgstr "Peta ke --mailpn-color-main"
+
+msgid "Maps to --mailpn-color-main-alt"
+msgstr "Peta ke --mailpn-color-main-alt"
+
+msgid "Maps to --mailpn-color-main-blue"
+msgstr "Peta ke --mailpn-color-main-blue"
+
+msgid "Maps to --mailpn-color-main-green"
+msgstr "Peta ke --mailpn-color-main-green"
+
+msgid "Mark all as read"
+msgstr "Tandai semua sebagai telah dibaca"
+
+msgid "Mark as read"
+msgstr "Tandai sebagai telah dibaca"
+
+msgid "Mark as unread"
+msgstr "Tandai sebagai belum dibaca"
+
+msgid "Maximum emails sent per day"
+msgstr "Email maksimum yang dikirim per hari"
+
+msgid ""
+"Maximum width for the email on large screens. The email will be responsive "
+"and adapt to smaller screens. Default: 700"
+msgstr ""
+"Lebar maksimum untuk email di layar besar. Email akan responsif dan "
+"beradaptasi dengan layar yang lebih kecil. Bawaan: 700"
+
+msgid "Minutes"
+msgstr "Menit"
+
+msgid "Missing email ID."
+msgstr "ID email tidak ada."
+
+msgid "Missing record ID"
+msgstr "ID rekaman tidak ada"
+
+msgid "Missing required parameters"
+msgstr "Parameter yang diperlukan tidak ada"
+
+msgid "Missing required parameters."
+msgstr "Parameter yang diperlukan tidak ada."
+
+msgid "Mobile"
+msgstr "Seluler"
+
+msgid "Mobile Font Size (px)"
+msgstr "Ukuran Font Seluler (px)"
+
+msgid "Monitor email activity in the Dashboard"
+msgstr "Pantau aktivitas email di Dasbor"
+
+msgid "Monthly"
+msgstr "Bulanan"
+
+msgid "Months"
+msgstr "Bulan"
+
+msgid "MX records configured"
+msgstr "Data MX dikonfigurasi"
+
+msgid "MX records not found"
+msgstr "Data MX tidak ditemukan"
+
+msgid "Need help?"
+msgstr "Butuh bantuan?"
+
+msgid "Network error"
+msgstr "Kesalahan jaringan"
+
+msgid "New Mail category"
+msgstr "Kategori Surat Baru"
+
+msgid "New Mail Record category"
+msgstr "Kategori Catatan Surat Baru"
+
+msgid "New user"
+msgstr "Pengguna baru"
+
+msgid "New user creation welcome email"
+msgstr "New user creation welcome email"
+
+msgid "New users active notifications"
+msgstr "New users active notifications"
+
+msgid "Newsletter"
+msgstr "Buletin"
+
+msgid "Newsletter welcome email"
+msgstr "Email selamat datang buletin"
+
+msgid "Next"
+msgstr "Selanjutnya"
+
+msgid "Next Batch"
+msgstr "Gelombang Berikutnya"
+
+msgid "Next send:"
+msgstr "Selanjutnya kirim:"
+
+msgid "Next: %s"
+msgstr "Berikutnya: %s"
+
+msgid "No"
+msgstr "Tidak"
+
+msgid "No content available"
+msgstr "Tidak ada konten yang tersedia"
+
+msgid "No data for this period."
+msgstr "Tidak ada data untuk periode ini."
+
+msgid "No email configured. Configure email in settings first."
+msgstr ""
+"Tidak ada email yang dikonfigurasi. Konfigurasikan email di pengaturan "
+"terlebih dahulu."
+
+msgid "No email sends found through the mailpn system."
+msgstr "Tidak ada pengiriman email yang ditemukan melalui sistem mailpn."
+
+msgid "No emails pending in queue"
+msgstr "Tidak ada email yang tertunda dalam antrean"
+
+msgid "No emails sent in the last 7 days."
+msgstr "Tidak ada email yang dikirim dalam 7 hari terakhir."
+
+msgid "No error details available"
+msgstr "Tidak ada detail kesalahan yang tersedia"
+
+msgid "No errors in log"
+msgstr "Tidak ada kesalahan dalam log"
+
+msgid "No file found"
+msgstr "Tidak ada berkas yang ditemukan"
+
+msgid "No file uploaded"
+msgstr "Tidak ada file yang diunggah"
+
+msgid "No headers provided"
+msgstr "Tidak ada header yang disediakan"
+
+msgid "No images uploaded"
+msgstr "Tidak ada gambar yang diunggah"
+
+msgid "No mail server configured (sendmail_path or mail() function)"
+msgstr ""
+"Tidak ada server email yang dikonfigurasi (fungsi sendmail_path atau mail())"
+
+msgid ""
+"No newsletter welcome emails configured in MailPN. Please, create one to "
+"make the newsletter work correctly."
+msgstr ""
+"Tidak ada email selamat datang buletin yang dikonfigurasi di MailPN. Harap "
+"buat satu agar buletin berfungsi dengan benar."
+
+msgid "No notifications found."
+msgstr "Tidak ada pemberitahuan yang ditemukan."
+
+msgid "No pending scheduled emails."
+msgstr "Tidak ada email terjadwal yang tertunda."
+
+msgid "No scan results yet. Click the button above to scan."
+msgstr "Belum ada hasil pemindaian. Klik tombol di atas untuk memindai."
+
+msgid ""
+"No scheduled sends at this time. Emails will be sent when new users "
+"register."
+msgstr ""
+"Tidak ada pengiriman terjadwal saat ini. Email akan dikirim ketika pengguna "
+"baru mendaftar."
+
+msgid "No users currently have the %s role."
+msgstr "Saat ini tidak ada pengguna yang memiliki peran %s."
+
+msgid "No users selected."
+msgstr "Tidak ada pengguna yang dipilih."
+
+msgid "None"
+msgstr "Tidak ada"
+
+msgid "Not configured"
+msgstr "Tidak dikonfigurasi"
+
+msgid "Not found"
+msgstr "Tidak ditemukan"
+
+msgid "Not Mail record found"
+msgstr "Catatan email tidak ditemukan"
+
+msgid "Not Mail record found in Trash"
+msgstr "Tidak ada catatan Mail yang ditemukan di Sampah"
+
+msgid "Not Mail template found"
+msgstr "Templat Mail tidak ditemukan"
+
+msgid "Not Mail template found in Trash"
+msgstr "Templat Mail tidak ditemukan di Sampah"
+
+msgid "Not opened"
+msgstr "Tidak dibuka"
+
+msgid "Notification status updated successfully."
+msgstr "Status notifikasi berhasil diperbarui."
+
+msgid "Notifications"
+msgstr "Pemberitahuan"
+
+msgid "Number (0-9)"
+msgstr "Nomor (0-9)"
+
+msgid "of"
+msgstr "dari"
+
+msgid "One time email"
+msgstr "Email satu kali"
+
+msgid "One-time email"
+msgstr "Email satu kali"
+
+msgid "Only send once"
+msgstr "Hanya kirim sekali"
+
+msgid "Only specific users will receive"
+msgstr "Hanya pengguna tertentu yang akan menerima"
+
+msgid "Only users with specific role will receive"
+msgstr "Hanya pengguna dengan peran tertentu yang akan menerima"
+
+msgid "Open email → Click three dots (⋮) → Show original"
+msgstr "Buka email → Klik tiga titik (⋮) → Tampilkan yang asli"
+
+msgid "Open email → File → Properties → Copy from \"Internet headers\""
+msgstr "Buka email → File → Properti → Salin dari \"Header Internet\""
+
+msgid "Open email → More → View raw message"
+msgstr "Buka email → Lainnya → Lihat pesan mentah"
+
+msgid "Open Mail-Tester"
+msgstr "Buka Penguji Surat"
+
+msgid "Open rate"
+msgstr "Tarif terbuka"
+
+msgid "Open rate (%s)"
+msgstr "Tarif terbuka (%s)"
+
+msgid "Open tracking disabled - no JavaScript in emails"
+msgstr "Pelacakan terbuka dinonaktifkan - tidak ada JavaScript di email"
+
+msgid ""
+"Open tracking enabled - uses inline JavaScript which may affect spam score"
+msgstr ""
+"Pelacakan terbuka diaktifkan - menggunakan JavaScript sebaris yang dapat "
+"memengaruhi skor spam"
+
+msgid "Opened"
+msgstr "Dibuka"
+
+msgid "Opened emails"
+msgstr "Email yang dibuka"
+
+msgid "Oppps! We are not able to unsubscribe your account."
+msgstr "Ups! Kami tidak dapat berhenti berlangganan akun Anda."
+
+msgid ""
+"Optional subtitle that will be displayed below the title in the email body."
+msgstr ""
+"Subtitle opsional yang akan ditampilkan di bawah judul di badan email."
+
+msgid "Order Complete"
+msgstr "Pesanan Selesai"
+
+msgid "Order Confirmation"
+msgstr "Konfirmasi Pesanan"
+
+msgid "Order element"
+msgstr "Elemen pesanan"
+
+msgid "Ordered element"
+msgstr "Elemen yang dipesan"
+
+msgid "Padres en la Nube"
+msgstr "Padres en la Nube"
+
+msgid "Parent Mail category"
+msgstr "Kategori Surat Induk"
+
+msgid "Parent Mail category:"
+msgstr "Kategori Surat Induk:"
+
+msgid "Parent Mail record"
+msgstr "Catatan Surat Induk"
+
+msgid "Parent Mail Record category"
+msgstr "Kategori Catatan Surat Induk"
+
+msgid "Parent Mail Record category:"
+msgstr "Kategori Catatan Surat Induk:"
+
+msgid "Parent Mail template"
+msgstr "Templat Surat Induk"
+
+msgid "Passed"
+msgstr "Lulus"
+
+msgid "Password is empty"
+msgstr "Kata sandi kosong"
+
+msgid "Password Reset"
+msgstr "Reset Kata Sandi"
+
+msgid "Password reset"
+msgstr "Penyetelan ulang kata sandi"
+
+msgid "Password reset email"
+msgstr "Email pengaturan ulang kata sandi"
+
+msgid "Password strength checker"
+msgstr "Pemeriksa kekuatan kata sandi"
+
+msgid "Paste complete email headers here:"
+msgstr "Tempelkan header email lengkap di sini:"
+
+msgid "Paste email headers"
+msgstr "Tempelkan header email"
+
+msgid "Paste it below and click \"Send Test Email\""
+msgstr "Tempelkan di bawah dan klik \"Kirim Email Uji\""
+
+msgid "Paste the test email address:"
+msgstr "Tempelkan alamat email percobaan:"
+
+msgid "Paused"
+msgstr "Dijeda"
+
+msgid "Paused due to consecutive errors"
+msgstr "Dijeda karena kesalahan berturut-turut"
+
+msgid "Paused due to daily limit"
+msgstr "Dijeda karena batas harian"
+
+msgid "Pending Emails"
+msgstr "Email yang Tertunda"
+
+msgid "Pending registrations (%d)"
+msgstr "Pendaftaran tertunda (%d)"
+
+msgid "Pending scheduled"
+msgstr "Dijadwalkan tertunda"
+
+msgid "Pending Scheduled Emails"
+msgstr "Email Terjadwal yang Tertunda"
+
+msgid "per hour"
+msgstr "per jam"
+
+msgid "Period:"
+msgstr "Periode:"
+
+msgid "Periodic email"
+msgstr "Email berkala"
+
+msgid "Periodic time email"
+msgstr "Email waktu berkala"
+
+msgid ""
+"Personalize the appearance of your emails with fonts, colors, and styles. "
+"See changes in real-time with the live preview."
+msgstr ""
+"Personalisasikan tampilan email Anda dengan font, warna, dan gaya. Lihat "
+"perubahan secara real-time dengan pratinjau langsung."
+
+msgid "Please create a new user or login to save the information."
+msgstr "Silakan buat pengguna baru atau login untuk menyimpan informasi."
+
+msgid "Please enter a search term."
+msgstr "Silakan masukkan istilah pencarian."
+
+msgid "Please provide a valid email address"
+msgstr "Harap berikan alamat email yang valid"
+
+msgid "please report it"
+msgstr "tolong laporkan"
+
+msgid "Please, login to edit your preferences."
+msgstr "Silakan masuk untuk mengedit preferensi Anda."
+
+msgid "Plugin"
+msgstr "Pengaya"
+
+msgid "Plugin Email Scanner"
+msgstr "Pemindai Email Plugin"
+
+msgid "Plugin main Banner"
+msgstr "Spanduk utama plugin"
+
+msgid "Port is empty"
+msgstr "Pelabuhan kosong"
+
+msgid "Post creation failed, could not find original post:"
+msgstr "Pembuatan postingan gagal, tidak dapat menemukan postingan asli:"
+
+msgid "Post not found"
+msgstr "Postingan tidak ditemukan"
+
+msgctxt "Post Type general name"
+msgid "Mail records"
+msgstr "Catatan surat"
+
+msgctxt "Post Type general name"
+msgid "Mail templates"
+msgstr "Templat surat"
+
+msgctxt "Post Type singular name"
+msgid "Mail record"
+msgstr "Catatan surat"
+
+msgctxt "Post Type singular name"
+msgid "Mail template"
+msgstr "Templat surat"
+
+msgid "Priority welcome email"
+msgstr "Email selamat datang prioritas"
+
+msgid "Processing queue"
+msgstr "Antrian pemrosesan"
+
+msgid "Processing..."
+msgstr "Memproses..."
+
+msgid "Programmatic email (inline content)"
+msgstr "Email terprogram (konten sebaris)"
+
+msgid "Publish or update to begin sending."
+msgstr "Publikasikan atau perbarui untuk mulai mengirim."
+
+msgid "Published content email"
+msgstr "Email konten yang dipublikasikan"
+
+msgid "Queue Details"
+msgstr "Detail Antrian"
+
+msgid "Queue Paused"
+msgstr "Antrian Dijeda"
+
+msgid "Queue resumed successfully"
+msgstr "Antrian berhasil dilanjutkan"
+
+msgid "Queue Status"
+msgstr "Status Antrian"
+
+msgid "Rate limit"
+msgstr "Batas tarif"
+
+msgid "Re-scan"
+msgstr "Pindai ulang"
+
+msgid "Read"
+msgstr "Baca"
+
+msgid "Ready"
+msgstr "Siap"
+
+msgid "real-time"
+msgstr "waktu nyata"
+
+msgid "Recent errors from all email sending attempts"
+msgstr "Kesalahan terkini dari semua upaya pengiriman email"
+
+msgid "Recipient"
+msgstr "Penerima"
+
+msgid "Recipient Email"
+msgstr "Email Penerima"
+
+msgid "Recipient email address"
+msgstr "Alamat email penerima"
+
+msgid "Recommended"
+msgstr "Direkomendasikan"
+
+msgid "Recommended Plugins"
+msgstr "Plugin yang Direkomendasikan"
+
+msgid "Recommended plugins"
+msgstr "Plugin yang direkomendasikan"
+
+msgid "Record ID"
+msgstr "Rekam ID"
+
+msgid "Remove %s Role"
+msgstr "Hapus Peran %s"
+
+msgid "Remove element"
+msgstr "Hapus elemen"
+
+msgid "Remove from queue"
+msgstr "Hapus dari antrian"
+
+msgid "Remove plugin options on deactivation"
+msgstr "Hapus opsi plugin saat penonaktifan"
+
+msgid "Required field"
+msgstr "Bidang yang wajib diisi"
+
+msgid "Resend emails with errors"
+msgstr "Kirim ulang email dengan kesalahan"
+
+msgid "Resend errors"
+msgstr "Kirim ulang kesalahan"
+
+msgid "Resend to all"
+msgstr "Kirim ulang ke semua"
+
+msgid "Reset your password"
+msgstr "Setel ulang kata sandi Anda"
+
+msgid "Responsive design"
+msgstr "Desain responsif"
+
+msgid "Result"
+msgstr "Hasil"
+
+msgid "Resume Queue"
+msgstr "Lanjutkan Antrian"
+
+msgid "Resuming..."
+msgstr "Melanjutkan..."
+
+msgid "Retry"
+msgstr "Coba lagi"
+
+msgid "Return-Path configured: %s"
+msgstr "Jalur Kembali dikonfigurasi: %s"
+
+msgid "Return-Path not found"
+msgstr "Jalur Kembali tidak ditemukan"
+
+msgid "Roles receiving the email"
+msgstr "Peran menerima email"
+
+msgid "Roles receiving this email"
+msgstr "Peran yang menerima email ini"
+
+msgid "Save options"
+msgstr "Simpan opsi"
+
+msgid "Saved successfully"
+msgstr "Berhasil disimpan"
+
+msgid ""
+"Scan all active plugins for wp_mail() calls to identify which plugins send "
+"emails."
+msgstr ""
+"Pindai semua plugin aktif untuk panggilan wp_mail() untuk mengidentifikasi "
+"plugin mana yang mengirim email."
+
+msgid "Scan Plugins for Emails"
+msgstr "Pindai Plugin untuk Email"
+
+msgid "Scanner Test: %s (line %d)"
+msgstr "Uji Pemindai: %s (jalur %d)"
+
+msgid "Schedule and queue email delivery"
+msgstr "Jadwalkan dan antri pengiriman email"
+
+msgid "Scheduled"
+msgstr "Dijadwalkan"
+
+msgid "Scheduled Date"
+msgstr "Tanggal yang Dijadwalkan"
+
+msgid "Scheduled date"
+msgstr "Tanggal yang dijadwalkan"
+
+msgid "Scheduled for"
+msgstr "Dijadwalkan untuk"
+
+msgid "Scheduled sends (%d)"
+msgstr "Pengiriman terjadwal (%d)"
+
+msgid "Scheduled — will be sent on the next cron cycle."
+msgstr "Terjadwal — akan dikirim pada siklus cron berikutnya."
+
+msgid "Scheduled: %s"
+msgstr "Dijadwalkan: %s"
+
+msgid "Search"
+msgstr "Cari"
+
+msgid "Search emails..."
+msgstr "Telusuri email..."
+
+msgid "Search Mail categories"
+msgstr "Cari kategori Email"
+
+msgid "Search Mail Record categories"
+msgstr "Cari kategori Catatan Surat"
+
+msgid "Search Mail records"
+msgstr "Cari catatan Mail"
+
+msgid "Search Mail templates"
+msgstr "Cari templat Email"
+
+msgid "Search user by email or name:"
+msgstr "Cari pengguna berdasarkan email atau nama:"
+
+msgid "Searching users..."
+msgstr "Menelusuri pengguna..."
+
+msgid "Secondary Subtitle (H2)"
+msgstr "Subtitle Sekunder (H2)"
+
+msgid "Security check failed."
+msgstr "Pemeriksaan keamanan gagal."
+
+msgid "Security check failed: invalid nonce"
+msgstr "Pemeriksaan keamanan gagal: nonce tidak valid"
+
+msgid "Security check failed: Invalid nonce."
+msgstr "Pemeriksaan keamanan gagal: Nonce tidak valid."
+
+msgid "Security check failed: Nonce is required."
+msgstr "Pemeriksaan keamanan gagal: Nonce diperlukan."
+
+msgid "Select an option"
+msgstr "Pilih sebuah opsi"
+
+msgid "Select audio"
+msgstr "Pilih audio"
+
+msgid "Select audios"
+msgstr "Pilih audio"
+
+msgid "Select file"
+msgstr "Pilih berkas"
+
+msgid "Select files"
+msgstr "Pilih file"
+
+msgid "Select image"
+msgstr "Pilih gambar"
+
+msgid "Select images"
+msgstr "Pilih gambar"
+
+msgid "Select the font family for email content."
+msgstr "Pilih jenis font untuk konten email."
+
+msgid "Select time unit"
+msgstr "Pilih satuan waktu"
+
+msgid "Select Users"
+msgstr "Pilih Pengguna"
+
+msgid "Select video"
+msgstr "Pilih video"
+
+msgid "Select videos"
+msgstr "Pilih video"
+
+msgid "Send"
+msgstr "Kirim"
+
+msgid "Send a custom Password reset email instead of the WP template."
+msgstr "Kirim email pengaturan ulang kata sandi khusus alih-alih templat WP."
+
+msgid "Send a New user creation welcome email instead of the WP template."
+msgstr ""
+"Kirim email selamat datang kreasi pengguna baru alih-alih template WP."
+
+msgid ""
+"Send a test email to yourself, then copy and paste the complete email "
+"headers here for deep analysis. This will check authentication results, DKIM"
+" signatures, SPF validation, and more."
+msgstr ""
+"Kirim email percobaan ke diri Anda sendiri, lalu salin dan tempel header "
+"email lengkap di sini untuk analisis mendalam. Ini akan memeriksa hasil "
+"otentikasi, tanda tangan DKIM, validasi SPF, dan lainnya."
+
+msgid ""
+"Send an email to the administrator account whenever an error is produced on "
+"sending. It can reduce dramatically the number of emails sent to the users."
+msgstr ""
+"Kirim email ke akun administrator setiap kali terjadi kesalahan saat "
+"pengiriman. Ini dapat mengurangi secara drastis jumlah email yang dikirim ke"
+" pengguna."
+
+msgid "Send errors to admin account"
+msgstr "Kirim kesalahan ke akun admin"
+
+msgid "Send history"
+msgstr "Kirim riwayat"
+
+msgid "Send overview"
+msgstr "Kirim ikhtisar"
+
+msgid "Send Test"
+msgstr "Kirim Tes"
+
+msgid "Send Test Email"
+msgstr "Kirim Email Uji"
+
+msgid "Send test email"
+msgstr "Kirim email percobaan"
+
+msgid "Sender email (From) is not configured in plugin settings"
+msgstr "Email pengirim (Dari) tidak dikonfigurasi dalam pengaturan plugin"
+
+msgid "Sending delay"
+msgstr "Pengiriman tertunda"
+
+msgid "Sending Limits"
+msgstr "Batas Pengiriman"
+
+msgid "Sending now"
+msgstr "Mengirim sekarang"
+
+msgid "Sending period"
+msgstr "Periode pengiriman"
+
+msgid ""
+"Sending stopped automatically due to %d consecutive errors (limit: %d)."
+msgstr ""
+"Pengiriman dihentikan secara otomatis karena kesalahan berturut-turut %d "
+"(batas: %d)."
+
+msgid "Sending tomorrow"
+msgstr "Pengiriman besok"
+
+msgid "Sending..."
+msgstr "Mengirim..."
+
+msgid "Sendings"
+msgstr "Pengiriman"
+
+msgid ""
+"sendmail_path is not configured on this server — PHP mail() may not work"
+msgstr ""
+"sendmail_path tidak dikonfigurasi di server ini — PHP mail() mungkin tidak "
+"berfungsi"
+
+msgid "Sends to your email, bypassing queue"
+msgstr "Mengirim ke email Anda, melewati antrian"
+
+msgid "Sent"
+msgstr "Terkirim"
+
+msgid "Sent emails"
+msgstr "Mengirim email"
+
+msgid "sent from the MAILPN plugin. You can customize the"
+msgstr "dikirim dari plugin MAILPN. Anda dapat menyesuaikannya"
+
+msgid "Sent from:"
+msgstr "Dikirim dari:"
+
+msgid "Sent successfully"
+msgstr "Berhasil dikirim"
+
+msgid "Sent today"
+msgstr "Dikirim hari ini"
+
+msgid "Sent vs Opened"
+msgstr "Terkirim vs Dibuka"
+
+msgid "Server IP"
+msgstr "IP server"
+
+msgid "Server IP Address"
+msgstr "Alamat IP Server"
+
+msgid "Set authentication credentials"
+msgstr "Tetapkan kredensial autentikasi"
+
+msgid ""
+"Set the addresses that will be excluded from the email sending. You can set "
+"the addresses separated by commas."
+msgstr ""
+"Tetapkan alamat yang akan dikecualikan dari pengiriman email. Anda dapat "
+"mengatur alamat yang dipisahkan dengan koma."
+
+msgid ""
+"Set the domains that will be excluded from the email sending. You can set "
+"the domains separated by commas."
+msgstr ""
+"Tetapkan domain yang akan dikecualikan dari pengiriman email. Anda dapat "
+"mengatur domain yang dipisahkan dengan koma."
+
+msgid ""
+"Set the email addresses or domains that will be excluded from the email "
+"sending."
+msgstr ""
+"Tetapkan alamat email atau domain yang akan dikecualikan dari pengiriman "
+"email."
+
+msgid ""
+"Set the email addresses that will be allowed to receive emails even if their"
+" domain is excluded."
+msgstr ""
+"Tetapkan alamat email yang diizinkan untuk menerima email meskipun domainnya"
+" dikecualikan."
+
+msgid ""
+"Set the maximum number of consecutive errors allowed before stopping the "
+"sending process. When this limit is reached, the queue will be paused and an"
+" email will be sent to the administrator. Default: 10, Minimum: 1."
+msgstr ""
+"Tetapkan jumlah maksimum kesalahan berturut-turut yang diperbolehkan sebelum"
+" menghentikan proses pengiriman. Ketika batas ini tercapai, antrian akan "
+"dijeda dan email akan dikirim ke administrator. Bawaan: 10, Minimal: 1."
+
+msgid ""
+"Set the maximum number of emails that can be sent per day. Check your mail "
+"server settings and the system will automatically be adjusted to this "
+"number. Default is 500."
+msgstr ""
+"Tetapkan jumlah maksimal email yang dapat dikirim per hari. Periksa "
+"pengaturan server email Anda dan sistem akan secara otomatis disesuaikan "
+"dengan nomor ini. Standarnya adalah 500."
+
+msgid ""
+"Set the number of emails that the system will send every 10 minutes. Default"
+" emails sent will be 5."
+msgstr ""
+"Tetapkan jumlah email yang akan dikirim sistem setiap 10 menit. Email "
+"default yang dikirim adalah 5."
+
+msgid "Set the way in which the emails will be sent."
+msgstr "Atur cara pengiriman email."
+
+msgid ""
+"Set up your email sender information, header and footer images, and legal "
+"details."
+msgstr ""
+"Siapkan informasi pengirim email Anda, gambar header dan footer, serta "
+"detail hukum."
+
+msgid "Settings"
+msgstr "Pengaturan"
+
+msgid "Settings imported successfully. Reloading..."
+msgstr "Pengaturan berhasil diimpor. Memuat ulang..."
+
+msgid "Shortcodes"
+msgstr "Kode pendek"
+
+msgid "Show code context"
+msgstr "Tampilkan konteks kode"
+
+msgid "Show settings banner image"
+msgstr "Tampilkan gambar spanduk pengaturan"
+
+msgid "Show the banner image at the top of the settings page."
+msgstr "Tampilkan gambar spanduk di bagian atas halaman pengaturan."
+
+msgid "Showing"
+msgstr "Menampilkan"
+
+msgid "Showing first 10 of {count}"
+msgstr "Menampilkan 10 pertama {count}"
+
+msgid "Showing first 30 of {count}"
+msgstr "Menampilkan 30 pertama {count}"
+
+msgid "Showing {showing} of {total} errors"
+msgstr "Menampilkan kesalahan {showing} dari {total}"
+
+msgid "Site:"
+msgstr "Situs:"
+
+msgid "Skip tutorial"
+msgstr "Lewati tutorial"
+
+msgid "SMTP Authentication"
+msgstr "Otentikasi SMTP"
+
+msgid "SMTP Configuration"
+msgstr "Konfigurasi SMTP"
+
+msgid "SMTP enabled (%s:%s with %s)"
+msgstr "SMTP diaktifkan (%s:%s dengan %s)"
+
+msgid "SMTP Host"
+msgstr "Tuan Rumah SMTP"
+
+msgid "SMTP Host is empty"
+msgstr "Host SMTP kosong"
+
+msgid "SMTP is disabled, using server PHP mail()"
+msgstr "SMTP dinonaktifkan, menggunakan server PHP mail()"
+
+msgid ""
+"SMTP is enabled and configured. The server may have rejected the connection "
+"or the credentials may be incorrect"
+msgstr ""
+"SMTP diaktifkan dan dikonfigurasi. Server mungkin menolak koneksi atau "
+"kredensialnya mungkin salah"
+
+msgid "SMTP is enabled but has configuration issues"
+msgstr "SMTP diaktifkan tetapi mengalami masalah konfigurasi"
+
+msgid ""
+"SMTP not configured. Using PHP mail() function may have lower "
+"deliverability."
+msgstr ""
+"SMTP tidak dikonfigurasi. Menggunakan fungsi PHP mail() mungkin memiliki "
+"kemampuan pengiriman yang lebih rendah."
+
+msgid "SMTP Password"
+msgstr "Kata Sandi SMTP"
+
+msgid "SMTP Password is empty"
+msgstr "Kata Sandi SMTP kosong"
+
+msgid "SMTP Port"
+msgstr "Pelabuhan SMTP"
+
+msgid "SMTP Port is empty"
+msgstr "Port SMTP kosong"
+
+msgid "SMTP Security"
+msgstr "Keamanan SMTP"
+
+msgid "SMTP Username"
+msgstr "Nama Pengguna SMTP"
+
+msgid "SMTP Username is empty"
+msgstr "Nama Pengguna SMTP kosong"
+
+msgid "SMTP:"
+msgstr "SMTP:"
+
+msgid "Sorry, you are not allowed to access this endpoint."
+msgstr "Maaf, Anda tidak diperbolehkan mengakses titik akhir ini."
+
+msgid "Source file not found."
+msgstr "File sumber tidak ditemukan."
+
+msgid "Source post/page ID"
+msgstr "ID postingan/halaman sumber"
+
+msgid "Special Character (!@#$%^&*)"
+msgstr "Karakter Khusus (!@#$%^&*)"
+
+msgid "Specific users"
+msgstr "Pengguna tertentu"
+
+msgid "SPF record found and configured"
+msgstr "Catatan SPF ditemukan dan dikonfigurasi"
+
+msgid "SPF record not found. Add an SPF record to authorize your server."
+msgstr ""
+"Catatan SPF tidak ditemukan. Tambahkan data SPF untuk mengotorisasi server "
+"Anda."
+
+msgid "SPF result not found in headers"
+msgstr "Hasil SPF tidak ditemukan di header"
+
+msgid "SPF Result: %s"
+msgstr "Hasil SPF: %s"
+
+msgid ""
+"SPF validation failed. Check your SPF records and ensure your sending server"
+" is authorized."
+msgstr ""
+"Validasi SPF gagal. Periksa catatan SPF Anda dan pastikan server pengirim "
+"Anda diotorisasi."
+
+msgid "SSL"
+msgstr "SSL"
+
+msgid "Statistics"
+msgstr "Statistik"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Step %d of %d"
+msgstr "Langkah %d dari %d"
+
+msgid "Subject"
+msgstr "Subyek"
+
+msgid "Subscribe again"
+msgstr "Berlangganan lagi"
+
+msgid "Successfully sent."
+msgstr "Berhasil dikirim."
+
+msgid "Suggestion"
+msgstr "Saran"
+
+msgid "System"
+msgstr "Sistem"
+
+msgid "Task and project management."
+msgstr "Manajemen tugas dan proyek."
+
+msgctxt "Taxonomy general name"
+msgid "Mail categories"
+msgstr "Kategori surat"
+
+msgctxt "Taxonomy general name"
+msgid "Mail Record categories"
+msgstr "Kategori Catatan Surat"
+
+msgctxt "Taxonomy singular name"
+msgid "Mail category"
+msgstr "Kategori surat"
+
+msgctxt "Taxonomy singular name"
+msgid "Mail Record category"
+msgstr "Kategori Catatan Surat"
+
+msgid "Technical Details"
+msgstr "Detail Teknis"
+
+msgid "Template"
+msgstr "Templat"
+
+msgid "Templates"
+msgstr "Templat"
+
+msgid "Templates in Queue"
+msgstr "Templat dalam Antrean"
+
+msgid "Tertiary Heading (H3)"
+msgstr "Pos Tersier (H3)"
+
+msgid "Test email"
+msgstr "Tes email"
+
+msgid "test email"
+msgstr "email percobaan"
+
+msgid "Test Email - Main Title (H1)"
+msgstr "Email Uji - Judul Utama (H1)"
+
+msgid "Test email content"
+msgstr "Uji konten email"
+
+msgid "Test email from MAILPN"
+msgstr "Uji email dari MAILPN"
+
+msgid "Test email sent successfully"
+msgstr "Email percobaan berhasil dikirim"
+
+msgid "Test email sent successfully to"
+msgstr "Email percobaan berhasil dikirim ke"
+
+msgid "Test email sent successfully to %s. Check Mail-Tester for results."
+msgstr ""
+"Email percobaan berhasil dikirim ke %s. Periksa Mail-Tester untuk mengetahui"
+" hasilnya."
+
+msgid "Test with Mail-Tester"
+msgstr "Uji dengan Mail-Tester"
+
+msgid "Testing"
+msgstr "Pengujian"
+
+msgid "Text Color"
+msgstr "Warna Teks"
+
+msgid "Text color for buttons in emails. Default: #ffffff (white)"
+msgstr "Warna teks untuk tombol di email. Bawaan: #ffffff (putih)"
+
+msgid "Text color for email footer. Default: #6c757d"
+msgstr "Warna teks untuk footer email. Bawaan: #6c757d"
+
+msgid "Thank you!"
+msgstr "Terima kasih!"
+
+msgid "The email address that will be used as the sender when using SMTP."
+msgstr ""
+"Alamat email yang akan digunakan sebagai pengirim saat menggunakan SMTP."
+
+msgid ""
+"The email sending process has been automatically paused due to %d consecutive errors.\n"
+"\n"
+"This usually indicates a server capacity issue or SMTP configuration problem.\n"
+"\n"
+"Please check your email server settings and use the 'Resend errors' button to resume sending when the issue is resolved.\n"
+"\n"
+"Template ID: %s\n"
+"Template: %s\n"
+"\n"
+"Site: %s"
+msgstr ""
+"Proses pengiriman email secara otomatis dihentikan sementara karena kesalahan berturut-turut %d.\n"
+"\n"
+"Ini biasanya menunjukkan masalah kapasitas server atau masalah konfigurasi SMTP.\n"
+"\n"
+"Silakan periksa pengaturan server email Anda dan gunakan tombol 'Kirim ulang kesalahan' untuk melanjutkan pengiriman ketika masalah telah teratasi.\n"
+"\n"
+"ID Templat: %s\n"
+"Templat: %s\n"
+"\n"
+"Situs: %s"
+
+msgid ""
+"The following %d email(s) had errors during sending. Click \"Accept\" to "
+"retry sending to these recipients."
+msgstr ""
+"Email %d berikut mengalami kesalahan saat pengiriman. Klik \"Terima\" untuk "
+"mencoba lagi mengirim ke penerima ini."
+
+msgid "The hostname of your SMTP server."
+msgstr "Nama host server SMTP Anda."
+
+msgid ""
+"The mail queue is paused. This may be due to reaching the daily sending "
+"limit."
+msgstr ""
+"Antrian email dijeda. Hal ini mungkin disebabkan oleh tercapainya batas "
+"pengiriman harian."
+
+msgid "The name that will be used as the sender when using SMTP."
+msgstr "Nama yang akan dijadikan pengirim saat menggunakan SMTP."
+
+msgid ""
+"The number of time units to wait before sending the abandoned cart email."
+msgstr ""
+"Jumlah unit waktu menunggu sebelum mengirim email keranjang yang "
+"ditinggalkan."
+
+msgid ""
+"The number of time units to wait before sending the email after purchase."
+msgstr ""
+"Jumlah satuan waktu menunggu sebelum mengirim email setelah pembelian."
+
+msgid "The number of time units to wait before sending the welcome email."
+msgstr "Jumlah satuan waktu menunggu sebelum mengirim email selamat datang."
+
+msgid ""
+"The original email content is generated dynamically and could not be fully "
+"reconstructed for this test."
+msgstr ""
+"Konten email asli dibuat secara dinamis dan tidak dapat direkonstruksi "
+"sepenuhnya untuk pengujian ini."
+
+msgid ""
+"The port number of your SMTP server. Common ports: 587 (TLS), 465 (SSL)."
+msgstr "Nomor port server SMTP Anda. Port umum: 587 (TLS), 465 (SSL)."
+
+msgid "The security type for your SMTP connection."
+msgstr "Jenis keamanan untuk koneksi SMTP Anda."
+
+msgid "The time unit for the delay period."
+msgstr "Satuan waktu untuk periode penundaan."
+
+msgid "This email content is loaded dynamically from post meta: %s"
+msgstr "Konten email ini dimuat secara dinamis dari meta postingan: %s"
+
+msgid "This email is not a periodic email."
+msgstr "Email ini bukan email berkala."
+
+msgid ""
+"This email is triggered automatically by events (new users, purchases, "
+"etc.)."
+msgstr ""
+"Email ini dipicu secara otomatis oleh peristiwa (pengguna baru, pembelian, "
+"dll.)."
+
+msgid "This email was sent using MailPN plugin for WordPress."
+msgstr "Email ini dikirim menggunakan plugin MailPN untuk WordPress."
+
+msgid "This is a"
+msgstr "Ini adalah sebuah"
+
+msgid ""
+"This is a one-time email. Use \"Resend All\" from the tools to send it "
+"again."
+msgstr ""
+"Ini adalah email satu kali. Gunakan \"Kirim Ulang Semua\" dari alat untuk "
+"mengirimnya lagi."
+
+msgid ""
+"This is a recurring email. It will be sent again automatically based on the "
+"configured period."
+msgstr ""
+"Ini adalah email berulang. Ini akan dikirim lagi secara otomatis berdasarkan"
+" periode yang dikonfigurasi."
+
+msgid "This is a test email sent from %s to verify email deliverability."
+msgstr ""
+"Ini adalah email percobaan yang dikirim dari %s untuk memverifikasi "
+"kemampuan pengiriman email."
+
+msgid "This is a test of the email found in %s at line %d."
+msgstr "Ini adalah pengujian email yang ditemukan di %s di baris %d."
+
+msgid "This is a test to verify all formatting styles are applied correctly."
+msgstr ""
+"Ini adalah tes untuk memverifikasi semua gaya pemformatan diterapkan dengan "
+"benar."
+
+msgid ""
+"This is the theoretical maximum. The actual daily limit below may be lower "
+"based on your email server capacity."
+msgstr ""
+"Ini adalah batas maksimum teoretis. Batas harian sebenarnya di bawah ini "
+"mungkin lebih rendah berdasarkan kapasitas server email Anda."
+
+msgid "This option sets the slug of the %1$s pages."
+msgstr "Opsi ini menyetel slug halaman %1$s."
+
+msgid "This options section sets information that the email will be showing."
+msgstr "Bagian opsi ini mengatur informasi yang akan ditampilkan email."
+
+msgid ""
+"This usually indicates a server capacity issue or SMTP configuration "
+"problem."
+msgstr ""
+"Ini biasanya menunjukkan masalah kapasitas server atau masalah konfigurasi "
+"SMTP."
+
+msgid "This will overwrite your current settings. Continue?"
+msgstr "Ini akan menimpa pengaturan Anda saat ini. Melanjutkan?"
+
+msgid "Time email"
+msgstr "Email waktu"
+
+msgid "Time remaining"
+msgstr "Sisa waktu"
+
+msgid "Timestamp"
+msgstr "Stempel waktu"
+
+msgid "Tip:"
+msgstr "Kiat:"
+
+msgid "Title"
+msgstr "Judul"
+
+msgid "TLS"
+msgstr "TLS"
+
+msgid "Total clicks"
+msgstr "Jumlah klik"
+
+msgid "Total Clicks:"
+msgstr "Jumlah Klik:"
+
+msgid "Total emails"
+msgstr "Jumlah email"
+
+msgid "Total errors"
+msgstr "Kesalahan total"
+
+msgid "Total pending"
+msgstr "Jumlahnya tertunda"
+
+msgid "Total sent"
+msgstr "Jumlah terkirim"
+
+msgid ""
+"Track clicks on links in emails to gather statistics about user engagement."
+msgstr ""
+"Lacak klik pada tautan di email untuk mengumpulkan statistik tentang "
+"keterlibatan pengguna."
+
+msgid "Track email opens and clicks"
+msgstr "Lacak email terbuka dan klik"
+
+msgid "Track opens and clicks in email records"
+msgstr "Lacak terbuka dan klik di catatan email"
+
+msgid ""
+"Track when recipients open emails using a tracking pixel. Warning: Uses "
+"inline JavaScript which may affect spam score. Disable if you prioritize "
+"deliverability over tracking."
+msgstr ""
+"Lacak kapan penerima membuka email menggunakan piksel pelacakan. Peringatan:"
+" Menggunakan JavaScript sebaris yang dapat memengaruhi skor spam. "
+"Nonaktifkan jika Anda memprioritaskan kemampuan pengiriman dibandingkan "
+"pelacakan."
+
+msgid "Type"
+msgstr "Ketik"
+
+msgid "Typography"
+msgstr "Tipografi"
+
+msgid "Typography customization"
+msgstr "Kustomisasi tipografi"
+
+msgid "Unauthorized access"
+msgstr "Akses tidak sah"
+
+msgid "Unauthorized access."
+msgstr "Akses tidak sah."
+
+msgid "Unique URLs:"
+msgstr "URL unik:"
+
+msgid "Unknown AJAX type"
+msgstr "Tipe AJAX tidak diketahui"
+
+msgid "Unknown Email"
+msgstr "Email Tidak Dikenal"
+
+msgid "Unknown User"
+msgstr "Pengguna Tidak Dikenal"
+
+msgid "Unknown user"
+msgstr "Pengguna tidak dikenal"
+
+msgid "Unread"
+msgstr "Belum dibaca"
+
+msgid "Unset email type."
+msgstr "Batalkan penyetelan jenis email."
+
+msgid "Unsubscribe"
+msgstr "Berhenti berlangganan"
+
+msgid "Upcoming scheduled sends"
+msgstr "Pengiriman terjadwal yang akan datang"
+
+msgid "Upcoming sends"
+msgstr "Pengiriman mendatang"
+
+msgid "Update Mail category"
+msgstr "Perbarui kategori Email"
+
+msgid "Update Mail record"
+msgstr "Perbarui catatan Mail"
+
+msgid "Update Mail Record category"
+msgstr "Perbarui kategori Catatan Surat"
+
+msgid "Update Mail template"
+msgstr "Perbarui templat Email"
+
+msgid "Upload header and footer images for branding"
+msgstr "Unggah gambar header dan footer untuk pencitraan merek"
+
+msgid "URL"
+msgstr "URL"
+
+msgid ""
+"Use external services like Mail-Tester to get a comprehensive spam score and"
+" detailed deliverability report."
+msgstr ""
+"Gunakan layanan eksternal seperti Mail-Tester untuk mendapatkan skor spam "
+"yang komprehensif dan laporan keterkiriman yang terperinci."
+
+msgid "Use SMTP for native WordPress emails"
+msgstr "Gunakan SMTP untuk email WordPress asli"
+
+msgid ""
+"Use the test email feature to verify your SMTP configuration before sending "
+"to users."
+msgstr ""
+"Gunakan fitur email percobaan untuk memverifikasi konfigurasi SMTP Anda "
+"sebelum mengirimkannya ke pengguna."
+
+msgid "User"
+msgstr "Pengguna"
+
+msgid "User #%d (deleted)"
+msgstr "Pengguna #%d (dihapus)"
+
+msgid "User management and registration forms."
+msgstr "Manajemen pengguna dan formulir pendaftaran."
+
+msgid "User not found"
+msgstr "Pengguna tidak ditemukan"
+
+msgid "User not found."
+msgstr "Pengguna tidak ditemukan."
+
+msgid "User Roles"
+msgstr "Peran Pengguna"
+
+msgid "Username"
+msgstr "Nama pengguna"
+
+msgid "Username is empty"
+msgstr "Nama pengguna kosong"
+
+msgid "Users Receiving Emails"
+msgstr "Pengguna Menerima Email"
+
+msgid "Users receiving the email"
+msgstr "Pengguna menerima email"
+
+msgid "Users with %s Role"
+msgstr "Pengguna dengan Peran %s"
+
+msgid "View"
+msgstr "Lihat"
+
+msgid "View content"
+msgstr "Lihat konten"
+
+msgid "View Details"
+msgstr "Lihat Detail"
+
+msgid "View Full Log"
+msgstr "Lihat Log Lengkap"
+
+msgid "View in browser"
+msgstr "Lihat di peramban"
+
+msgid "View Mail record"
+msgstr "Lihat catatan Mail"
+
+msgid "View Mail template"
+msgstr "Lihat templat Surat"
+
+msgid "View Queue Details"
+msgstr "Lihat Detail Antrian"
+
+msgid "View Statistics"
+msgstr "Lihat Statistik"
+
+msgid "View submissions"
+msgstr "Lihat kiriman"
+
+msgid "Waiting for first send"
+msgstr "Menunggu pengiriman pertama"
+
+msgid "Waiting for trigger"
+msgstr "Menunggu pemicu"
+
+msgid "Warning"
+msgstr "Peringatan"
+
+msgid ""
+"We have received a request to reset the password for your account. If you "
+"made this request, click the link below to change your password:"
+msgstr ""
+"Kami telah menerima permintaan untuk mengatur ulang kata sandi akun Anda. "
+"Jika Anda membuat permintaan ini, klik tautan di bawah untuk mengubah kata "
+"sandi Anda:"
+
+msgid "Weekly"
+msgstr "Mingguan"
+
+msgid "Weeks"
+msgstr "Minggu"
+
+msgid "Welcome Email"
+msgstr "Email Selamat Datang"
+
+msgid "Welcome email"
+msgstr "Email selamat datang"
+
+msgid "Welcome to Mailing Manager - PN"
+msgstr "Selamat datang di Manajer Surat - PN"
+
+msgid ""
+"When enabled, all native WordPress emails (password recovery, new user "
+"notification, comment notifications, admin notifications, etc.) will be sent"
+" via your SMTP server instead of the default PHP mail(). Requires SMTP to be"
+" enabled and configured above."
+msgstr ""
+"Jika diaktifkan, semua email WordPress asli (pemulihan kata sandi, "
+"notifikasi pengguna baru, notifikasi komentar, notifikasi admin, dll.) akan "
+"dikirim melalui server SMTP Anda, bukan email PHP default(). Membutuhkan "
+"SMTP untuk diaktifkan dan dikonfigurasi di atas."
+
+msgid "When will it be sent?"
+msgstr "Kapan akan dikirim?"
+
+msgid "Which content will be sent?"
+msgstr "Konten mana yang akan dikirim?"
+
+msgid "while you adjust the options."
+msgstr "saat Anda menyesuaikan opsi."
+
+msgid "Whitelist addresses from excluded domains"
+msgstr "Masukkan alamat ke daftar putih dari domain yang dikecualikan"
+
+msgid "Whitelisted email addresses"
+msgstr "Alamat email yang masuk daftar putih"
+
+msgid "Will resume at"
+msgstr "Akan dilanjutkan pada"
+
+msgid "WooCommerce abandoned cart email"
+msgstr "WooCommerce meninggalkan email keranjang"
+
+msgid "WooCommerce purchase email"
+msgstr "Email pembelian WooCommerce"
+
+msgid "Yearly"
+msgstr "Tahunan"
+
+msgid "Years"
+msgstr "Bertahun-tahun"
+
+msgid "Yes"
+msgstr "Ya"
+
+msgid "You are not authorized to perform this action."
+msgstr "Anda tidak berwenang untuk melakukan tindakan ini."
+
+msgid ""
+"You can include several files to be sent with this email as attachments. To "
+"see the files here, please upload them in the library and then refresh this "
+"page."
+msgstr ""
+"Anda dapat menyertakan beberapa file yang akan dikirim dengan email ini "
+"sebagai lampiran. Untuk melihat file di sini, silakan unggah ke perpustakaan"
+" lalu segarkan halaman ini."
+
+msgid ""
+"You can set complete domains that will be excluded from the email sending."
+msgstr ""
+"Anda dapat mengatur domain lengkap yang akan dikecualikan dari pengiriman "
+"email."
+
+msgid ""
+"You can set the addresses that will be excluded from the email sending."
+msgstr ""
+"Anda dapat mengatur alamat yang akan dikecualikan dari pengiriman email."
+
+msgid "You do not have permission to access this feature."
+msgstr "Anda tidak memiliki izin untuk mengakses fitur ini."
+
+msgid "You do not have permission to manage user roles."
+msgstr "Anda tidak memiliki izin untuk mengelola peran pengguna."
+
+msgid "You do not have permission to perform this action."
+msgstr "Anda tidak memiliki izin untuk melakukan tindakan ini."
+
+msgid "You do not have permission."
+msgstr "Anda tidak memiliki izin."
+
+msgid "You have %d unread email notification"
+msgid_plural "You have %d unread email notifications"
+msgstr[0] "Anda memiliki notifikasi email %d yang belum dibaca"
+msgstr[1] "Anda memiliki notifikasi email %d yang belum dibaca"
+
+msgid ""
+"You have a new user created on our platform. Please create a strong password"
+" to login."
+msgstr ""
+"Anda memiliki pengguna baru yang dibuat di platform kami. Harap buat kata "
+"sandi yang kuat untuk login."
+
+msgid "You must be logged in to view notifications."
+msgstr "Anda harus masuk untuk melihat notifikasi."
+
+msgid ""
+"You now know the basics of Mailing Manager - PN. Start by creating your "
+"first email template or configuring your SMTP settings."
+msgstr ""
+"Anda sekarang mengetahui dasar-dasar Manajer Surat - PN. Mulailah dengan "
+"membuat template email pertama Anda atau mengonfigurasi pengaturan SMTP "
+"Anda."
+
+msgid "You receive this email for your relationship with the project."
+msgstr "Anda menerima email ini untuk hubungan Anda dengan proyek."
+
+msgid "You're All Set!"
+msgstr "Anda sudah siap!"
+
+msgid ""
+"Your email triggered spam filters. Review content for spam keywords, ensure "
+"proper authentication, and check blacklists."
+msgstr ""
+"Email Anda memicu filter spam. Tinjau konten untuk kata kunci spam, pastikan"
+" otentikasi yang tepat, dan periksa daftar hitam."
+
+msgid ""
+"Your SMTP password or app password. For Gmail, you MUST use an App Password "
+"(not your regular password). To create an App Password: 1) Enable 2-Factor "
+"Authentication on your Google Account, 2) Go to Security → App passwords, 3)"
+" Generate a password for \"Mail\"."
+msgstr ""
+"Kata sandi SMTP atau kata sandi aplikasi Anda. Untuk Gmail, Anda HARUS "
+"menggunakan Kata Sandi Aplikasi (bukan kata sandi biasa). Untuk membuat Kata"
+" Sandi Aplikasi: 1) Aktifkan Otentikasi 2 Faktor pada Akun Google Anda, 2) "
+"Buka Keamanan → Kata sandi aplikasi, 3) Buat kata sandi untuk \"Mail\"."
+
+msgid "Your SMTP username or email address."
+msgstr "Nama pengguna atau alamat email SMTP Anda."
+
+msgid "your@email.com"
+msgstr "anda@email.com"
+
+msgid "Every 5 minutes (MailPN notifications)"
+msgstr "Setiap 5 menit (pemberitahuan MailPN)"
+
+msgid "Notification channels"
+msgstr "Saluran notifikasi"
+
+msgid "•••••••• (saved, leave blank to keep)"
+msgstr "•••••••• (disimpan, biarkan kosong untuk disimpan)"
+
+msgid "Enter the value"
+msgstr "Masukkan nilainya"
+
+msgid "Remove saved value"
+msgstr "Hapus nilai yang disimpan"
+
+msgid "You do not have permission to access this page."
+msgstr "Anda tidak memiliki izin untuk mengakses halaman ini."
+
+msgid "Telegram"
+msgstr "Telegram"
+
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+msgid "SMS"
+msgstr "SMS"
+
+msgid ""
+"PN suite plugins fire the pn_notification_event action for transactional "
+"notifications. MailPN delivers each event through the channels every user "
+"opted into: email is on by default, Telegram, WhatsApp and SMS are off until"
+" the user enables them and records a destination. Preferences, consent and "
+"per-channel unsubscribes are checked when queueing and again before sending."
+msgstr ""
+"Plugin PN suite mengaktifkan tindakan pn_notification_event untuk notifikasi"
+" transaksional. MailPN mengirimkan setiap acara melalui saluran yang dipilih"
+" setiap pengguna: email diaktifkan secara default, Telegram, WhatsApp, dan "
+"SMS dinonaktifkan hingga pengguna mengaktifkannya dan mencatat tujuan. "
+"Preferensi, persetujuan, dan berhenti berlangganan per saluran diperiksa "
+"saat mengantri dan diperiksa lagi sebelum pengiriman."
+
+msgid ""
+"Provider tokens are stored encrypted in the shared pn_suite_integrations "
+"option, masked here, and never included in settings export or import."
+msgstr ""
+"Token penyedia disimpan terenkripsi dalam opsi pn_suite_integrations "
+"bersama, disamarkan di sini, dan tidak pernah disertakan dalam pengaturan "
+"ekspor atau impor."
+
+msgid "Notification channel settings saved."
+msgstr "Pengaturan saluran notifikasi disimpan."
+
+msgid ""
+"Test notifications queued for %d channel(s). Check the send log below; in "
+"test mode nothing leaves this site."
+msgstr ""
+"Notifikasi pengujian dimasukkan dalam antrean untuk saluran %d. Periksa log "
+"pengiriman di bawah ini; dalam mode uji tidak ada yang keluar dari situs "
+"ini."
+
+msgid ""
+"The SMS endpoint was not saved: it must be an https:// URL (http:// is only "
+"accepted for localhost)."
+msgstr ""
+"Titik akhir SMS tidak disimpan: harus berupa URL https:// (http:// hanya "
+"diterima untuk localhost)."
+
+msgid "General"
+msgstr "Umum"
+
+msgid "Test mode"
+msgstr "Modus uji"
+
+msgid "Log notifications instead of sending them"
+msgstr "Catat pemberitahuan alih-alih mengirimkannya"
+
+msgid ""
+"While test mode is on, no provider is contacted, email included. Every "
+"would-be send is recorded in the log below with status \"test\"."
+msgstr ""
+"Saat mode pengujian aktif, tidak ada penyedia yang dihubungi, termasuk "
+"email. Setiap calon pengiriman dicatat dalam log di bawah ini dengan status "
+"\"test\"."
+
+msgid "Enabled channels"
+msgstr "Saluran yang diaktifkan"
+
+msgid ""
+"A disabled channel never sends, whatever the user preferences say. Email "
+"uses your existing MailPN sender, template and SMTP settings."
+msgstr ""
+"Saluran yang dinonaktifkan tidak akan pernah terkirim, apa pun yang "
+"dikatakan preferensi pengguna. Email menggunakan pengaturan pengirim, "
+"templat, dan SMTP MailPN yang ada."
+
+msgid "Bot token"
+msgstr "Token bot"
+
+msgid ""
+"Create a bot with @BotFather and paste its token. Users must start a chat "
+"with the bot before it can message them."
+msgstr ""
+"Buat bot dengan @Botfather dan tempelkan tokennya. Pengguna harus memulai "
+"obrolan dengan bot sebelum dapat mengirim pesan kepada mereka."
+
+msgid "Default chat ID"
+msgstr "ID obrolan bawaan"
+
+msgid ""
+"Optional fallback chat (for example your admin chat or a group) used when a "
+"user has no Telegram destination of their own. A per-user chat ID always "
+"wins."
+msgstr ""
+"Obrolan cadangan opsional (misalnya obrolan admin atau grup Anda) digunakan "
+"ketika pengguna tidak memiliki tujuan Telegram sendiri. ID obrolan per "
+"pengguna selalu menang."
+
+msgid "Access token"
+msgstr "Token akses"
+
+msgid ""
+"Permanent token of your Meta app / WhatsApp Business account (WhatsApp Cloud"
+" API)."
+msgstr ""
+"Token permanen aplikasi Meta / akun Bisnis WhatsApp Anda (WhatsApp Cloud "
+"API)."
+
+msgid "Phone number ID"
+msgstr "Phone number ID"
+
+msgid ""
+"The phone number ID from Meta WhatsApp Manager (not the phone number "
+"itself)."
+msgstr ""
+"ID nomor telepon dari Meta WhatsApp Manager (bukan nomor telepon itu "
+"sendiri)."
+
+msgid "Approved template name"
+msgstr "Nama templat yang disetujui"
+
+msgid ""
+"Name of an approved message template. Required to start a conversation "
+"outside the 24-hour customer window; without it, free-form text is sent and "
+"only works inside that window."
+msgstr ""
+"Nama template pesan yang disetujui. Diperlukan untuk memulai percakapan di "
+"luar jendela pelanggan 24 jam; tanpanya, teks bentuk bebas akan dikirim dan "
+"hanya berfungsi di dalam jendela itu."
+
+msgid "Template language"
+msgstr "Bahasa templat"
+
+msgid "Language code of the approved template, for example en_US or es_ES."
+msgstr "Kode bahasa template yang disetujui, misalnya en_US atau es_ES."
+
+msgid "Template parameters"
+msgstr "Parameter templat"
+
+msgid ""
+"Comma-separated body parameters of the template, in order. Placeholders: "
+"{title}, {body}, {url}, {site_name}, {user_name}. Match them to the "
+"variables of your approved template."
+msgstr ""
+"Parameter isi templat yang dipisahkan koma, secara berurutan. Penampung: "
+"{title}, {body}, {url}, {site_name}, {user_name}. Cocokkan dengan variabel "
+"template yang Anda setujui."
+
+msgid "Graph API version"
+msgstr "Versi API grafik"
+
+msgid "Meta Graph API version used for the Cloud API endpoint."
+msgstr "Versi API Grafik Meta digunakan untuk titik akhir Cloud API."
+
+msgid "Account SID"
+msgstr "SID akun"
+
+msgid ""
+"Twilio account SID (or the account id of your Twilio-compatible provider)."
+msgstr ""
+"SID akun Twilio (atau id akun penyedia Anda yang kompatibel dengan Twilio)."
+
+msgid "Auth token"
+msgstr "Token autentikasi"
+
+msgid ""
+"Twilio auth token (or compatible provider token). Sent as HTTP Basic auth "
+"together with the account SID."
+msgstr ""
+"Token autentikasi Twilio (atau token penyedia yang kompatibel). Dikirim "
+"sebagai autentikasi HTTP Basic bersama dengan SID akun."
+
+msgid "From number or Messaging Service SID"
+msgstr "Dari nomor atau SID Layanan Pesan"
+
+msgid ""
+"Sender phone number in E.164 format, an alphanumeric sender ID where "
+"supported, or a Messaging Service SID starting with MG."
+msgstr ""
+"Nomor telepon pengirim dalam format E.164, ID pengirim alfanumerik jika "
+"didukung, atau SID Layanan Pesan yang dimulai dengan MG."
+
+msgid "Endpoint"
+msgstr "Titik akhir"
+
+msgid ""
+"Leave blank for Twilio. For a Twilio-compatible provider, enter its Messages"
+" endpoint; {account_sid} is replaced with the account SID above."
+msgstr ""
+"Biarkan kosong untuk Twilio. Untuk penyedia yang kompatibel dengan Twilio, "
+"masukkan titik akhir Pesannya; {account_sid} diganti dengan SID akun diatas."
+
+msgid "Save notification channel settings"
+msgstr "Simpan pengaturan saluran notifikasi"
+
+msgid "Send a test to yourself"
+msgstr "Kirimkan tes kepada diri Anda sendiri"
+
+msgid ""
+"Queues a test notification for your own account on every enabled, configured"
+" channel, ignoring your per-event preferences but respecting unsubscribes "
+"and test mode. Set your destinations under Users > Profile > Notification "
+"destinations first."
+msgstr ""
+"Mengantri pemberitahuan pengujian untuk akun Anda sendiri di setiap saluran "
+"yang diaktifkan dan dikonfigurasi, mengabaikan preferensi per acara Anda "
+"namun tetap menghormati berhenti berlangganan dan mode pengujian. Tetapkan "
+"tujuan Anda di Pengguna > Profil > Tujuan pemberitahuan terlebih dahulu."
+
+msgid "Send test notification to me"
+msgstr "Kirim pemberitahuan tes kepada saya"
+
+msgid "Pending"
+msgstr "Tertunda"
+
+msgid "Sending"
+msgstr "Mengirim"
+
+msgid "Skipped"
+msgstr "Dilewati"
+
+msgid "Test (not sent)"
+msgstr "Tes (tidak terkirim)"
+
+msgid "Send log"
+msgstr "Kirim catatan"
+
+msgid ""
+"The log keeps no phone numbers, chat IDs or tokens: destinations are stored "
+"as hashes and provider errors as codes. Sent, skipped and test entries are "
+"deleted after 30 days."
+msgstr ""
+"Log tidak menyimpan nomor telepon, ID obrolan, atau token: tujuan disimpan "
+"sebagai hash dan kesalahan penyedia sebagai kode. Entri yang dikirim, "
+"dilewati, dan diuji akan dihapus setelah 30 hari."
+
+msgid "Plugin / event"
+msgstr "Plugin/acara"
+
+msgid "Channel"
+msgstr "Saluran"
+
+msgid "Attempts"
+msgstr "Upaya"
+
+msgid "Error code"
+msgstr "Kode kesalahan"
+
+msgid "MailPN test notification"
+msgstr "Pemberitahuan pengujian MailPN"
+
+msgid ""
+"This is a test notification from MailPN. If you can read it, this channel is"
+" configured correctly."
+msgstr ""
+"Ini adalah notifikasi pengujian dari MailPN. Jika Anda dapat membacanya, "
+"saluran ini dikonfigurasi dengan benar."
+
+msgid "Notification destinations"
+msgstr "Tujuan pemberitahuan"
+
+msgid ""
+"Where PN suite notifications can reach you besides email. A channel only "
+"sends when you also enable it for the event in your notification "
+"preferences; unchecking consent unsubscribes you from that channel "
+"immediately."
+msgstr ""
+"Dimana notifikasi PN suite dapat menghubungi Anda selain email. Saluran "
+"hanya terkirim bila Anda juga mengaktifkannya untuk acara di preferensi "
+"notifikasi Anda; menghapus centang persetujuan akan segera menghentikan "
+"langganan Anda dari saluran itu."
+
+msgid "Telegram chat ID"
+msgstr "ID obrolan Telegram"
+
+msgid "I agree to receive notifications by Telegram"
+msgstr "Saya setuju untuk menerima pemberitahuan melalui Telegram"
+
+msgid "Start a chat with the site bot first, then enter your numeric chat ID."
+msgstr ""
+"Mulai obrolan dengan bot situs terlebih dahulu, lalu masukkan ID obrolan "
+"numerik Anda."
+
+msgid "WhatsApp number"
+msgstr "nomor WhatsApp"
+
+msgid "I agree to receive notifications by WhatsApp"
+msgstr "Saya setuju untuk menerima pemberitahuan melalui WhatsApp"
+
+msgid "International format with country code, for example +34600000000."
+msgstr "Format internasional dengan kode negara, misalnya +34600000000."
+
+msgid "SMS number"
+msgstr "nomor SMS"
+
+msgid "I agree to receive notifications by SMS"
+msgstr "Saya setuju untuk menerima pemberitahuan melalui SMS"
+
+msgid "International format with country code. Carrier charges may apply."
+msgstr ""
+"Format internasional dengan kode negara. Biaya operator mungkin berlaku."
+
+msgid "Email notifications"
+msgstr "Pemberitahuan email"
+
+msgid "I agree to receive transactional notifications by email"
+msgstr "Saya setuju untuk menerima pemberitahuan transaksi melalui email"
+
+msgid ""
+"Unchecking unsubscribes you from transactional suite notifications by email."
+" Newsletter preferences are managed separately."
+msgstr ""
+"Menghapus centang akan menghentikan langganan Anda dari notifikasi rangkaian"
+" transaksional melalui email. Preferensi buletin dikelola secara terpisah."
+
+msgid ""
+"PN suite plugins fire the pn_notification_event action for transactional "
+"notifications. Preferences are per channel and per event, and they live in "
+"one place only: the UsersPN profile popup and settings, kept in sync. MailPN"
+" respects that single source and only sends; preferences, consent and per-"
+"channel unsubscribes are checked when queueing and again before sending."
+msgstr ""
+"Plugin PN suite mengaktifkan tindakan pn_notification_event untuk notifikasi"
+" transaksional. Preferensi berlaku per saluran dan per acara, dan hanya ada "
+"di satu tempat: popup dan pengaturan profil UsersPN, tetap sinkron. MailPN "
+"menghormati sumber tunggal itu dan hanya mengirimkan; preferensi, "
+"persetujuan, dan berhenti berlangganan per saluran diperiksa saat mengantri "
+"dan diperiksa lagi sebelum pengiriman."
+
+msgid ""
+"UsersPN is active, so channel credentials, channel switches and the per-"
+"plugin matrix are managed in UsersPN settings and are not duplicated here. "
+"This page only keeps the MailPN sending extras: test mode, Telegram default "
+"chat, WhatsApp template and SMS endpoint."
+msgstr ""
+"UsersPN aktif, jadi kredensial saluran, peralihan saluran, dan matriks per "
+"plugin dikelola dalam pengaturan UsersPN dan tidak diduplikasi di sini. "
+"Halaman ini hanya menyimpan tambahan pengiriman MailPN: mode uji, obrolan "
+"default Telegram, templat WhatsApp, dan titik akhir SMS."
+
+msgid "Open UsersPN settings"
+msgstr "Buka pengaturan UsersPN"
+
+msgid ""
+"UsersPN is not active, so the fallback credentials below are used. They are "
+"stored encrypted in the shared pn_suite_integrations option, masked here, "
+"and never included in settings export or import. When UsersPN is active, its"
+" suite integrations take precedence and these fields are hidden."
+msgstr ""
+"UsersPN tidak aktif, jadi kredensial cadangan di bawah ini digunakan. Mereka"
+" disimpan terenkripsi dalam opsi pn_suite_integrations bersama, "
+"disembunyikan di sini, dan tidak pernah disertakan dalam pengaturan ekspor "
+"atau impor. Saat UsersPN aktif, integrasi rangkaiannya akan diutamakan dan "
+"bidang ini disembunyikan."
+
+msgid ""
+"Leave blank for Twilio. For a Twilio-compatible provider, enter its Messages"
+" endpoint; {account_sid} is replaced with the configured account SID."
+msgstr ""
+"Biarkan kosong untuk Twilio. Untuk penyedia yang kompatibel dengan Twilio, "
+"masukkan titik akhir Pesannya; {account_sid} diganti dengan SID akun yang "
+"dikonfigurasi."
+
+msgid ""
+"Queues a test notification for your own account on every enabled, configured"
+" channel, ignoring your per-event preferences but respecting consent, "
+"unsubscribes and test mode. Set your destinations and consent in the UsersPN"
+" profile popup first."
+msgstr ""
+"Mengantrekan pemberitahuan pengujian untuk akun Anda sendiri di setiap "
+"saluran yang diaktifkan dan dikonfigurasi, mengabaikan preferensi per acara "
+"Anda namun tetap menghormati persetujuan, berhenti berlangganan, dan mode "
+"pengujian. Tetapkan tujuan Anda dan setujui di popup profil UsersPN terlebih"
+" dahulu."
+
+msgctxt "Post Type general name"
+msgid "Campaigns"
+msgstr "Kampanye"
+
+msgctxt "Post Type singular name"
+msgid "Campaign"
+msgstr "Kampanye"
+
+msgctxt "Post Type general name"
+msgid "Sendings"
+msgstr "Pengiriman"
+
+msgctxt "Post Type singular name"
+msgid "Sending"
+msgstr "Mengirim"
+
+msgid "WooCommerce product buyers"
+msgstr "WooCommerce pembeli produk"
+
+msgid "Content shortcodes"
+msgstr "Kode pendek konten"
+
+msgid "Product whose buyers will receive the email"
+msgstr "Produk yang pembelinya akan menerima email"
+
+msgid ""
+"The email is sent once to everyone who has bought this product, registered "
+"customers and guest checkouts alike. Unsubscribed and suppressed addresses "
+"are always excluded."
+msgstr ""
+"Email dikirim satu kali ke semua orang yang telah membeli produk ini, "
+"pelanggan terdaftar, dan kasir tamu. Alamat yang tidak berlangganan dan "
+"disembunyikan selalu dikecualikan."
+
+msgid "Users who bought a product"
+msgstr "Pengguna yang membeli suatu produk"
+
+msgid "Users who bought from a category"
+msgstr "Pengguna yang membeli dari suatu kategori"
+
+msgid "Category whose buyers will receive the email"
+msgstr "Kategori yang pembelinya akan menerima email"
+
+msgid ""
+"Every registered user who has bought this product will receive the email. "
+"Guest checkouts without an account are not included. Unsubscribed and "
+"suppressed addresses are always excluded."
+msgstr ""
+"Setiap pengguna terdaftar yang telah membeli produk ini akan menerima email."
+" Pembayaran tamu tanpa akun tidak termasuk. Alamat yang tidak berlangganan "
+"dan disembunyikan selalu dikecualikan."
+
+msgid ""
+"Every registered user who has bought any product from this category will "
+"receive the email. Guest checkouts without an account are not included. "
+"Unsubscribed and suppressed addresses are always excluded."
+msgstr ""
+"Setiap pengguna terdaftar yang telah membeli produk apa pun dari kategori "
+"ini akan menerima email. Pembayaran tamu tanpa akun tidak termasuk. Alamat "
+"yang tidak berlangganan dan disembunyikan selalu dikecualikan."
+
+msgid ""
+"Membership is recalculated when the campaign is sent. Pick a saved segment "
+"or create a new one below without leaving this screen."
+msgstr ""
+"Keanggotaan dihitung ulang saat kampanye dikirim. Pilih segmen yang disimpan"
+" atau buat segmen baru di bawah tanpa meninggalkan layar ini."
+
+msgid ""
+"When you are ready, send the email from here or with the publish button: you"
+" will first see a summary of who receives it, when and with what settings, "
+"and nothing is sent until you confirm."
+msgstr ""
+"Jika Anda sudah siap, kirim email dari sini atau dengan tombol terbitkan: "
+"pertama-tama Anda akan melihat ringkasan siapa yang menerimanya, kapan dan "
+"dengan pengaturan apa, dan tidak ada yang dikirim sampai Anda mengonfirmasi."
+
+msgid "Send the email"
+msgstr "Kirim emailnya"
+
+msgid "Review before sending"
+msgstr "Tinjau sebelum mengirim"
+
+msgid "Preparing the summary…"
+msgstr "Mempersiapkan ringkasan…"
+
+msgid "Confirm and send"
+msgstr "Konfirmasikan dan kirim"
+
+msgid ""
+"The summary could not be prepared, so nothing has been sent. Please try "
+"again."
+msgstr ""
+"Ringkasannya tidak dapat disiapkan, jadi tidak ada yang dikirim. Silakan "
+"coba lagi."
+
+msgid "Recipients"
+msgstr "Penerima"
+
+msgid "No recipients match this campaign right now."
+msgstr "Tidak ada penerima yang cocok dengan kampanye ini saat ini."
+
+msgid "… and %d more"
+msgstr "…dan %d lainnya"
+
+msgid "Reply to"
+msgstr "Membalas ke"
+
+msgid "Total recipients"
+msgstr "Jumlah penerima"
+
+msgid "From"
+msgstr "Dari"
+
+msgid "Distribution"
+msgstr "Distribusi"
+
+msgid "%d user selected"
+msgid_plural "%d users selected"
+msgstr[0] "%d dipilih pengguna"
+msgstr[1] "%d dipilih pengguna"
+
+msgid "Scheduled for %s."
+msgstr "Dijadwalkan untuk %s."
+
+msgid "Only inside the campaign time window: from %1$s to %2$s."
+msgstr "Hanya di dalam jendela waktu kampanye: dari %1$s hingga %2$s."
+
+msgid ""
+"This campaign was already sent: publishing it again will not send it a "
+"second time."
+msgstr ""
+"Kampanye ini telah dikirim: memublikasikannya lagi tidak akan mengirimkannya"
+" untuk kedua kalinya."
+
+msgid "This campaign is already in the sending queue."
+msgstr "Kampanye ini sudah berada dalam antrean pengiriman."
+
+msgid "Immediately, as soon as you confirm."
+msgstr "Segera, segera setelah Anda mengonfirmasi."
+
+msgid "It joins the sending queue as soon as you confirm."
+msgstr ""
+"Ia bergabung dengan antrian pengiriman segera setelah Anda mengonfirmasi."
+
+msgid "It joins the sending queue at the scheduled time, %s."
+msgstr ""
+"Ia bergabung dengan antrian pengiriman pada waktu yang dijadwalkan, %s."
+
+msgid ""
+"The sending queue is currently paused; it is projected to resume on %s."
+msgstr ""
+"Antrean pengiriman saat ini dijeda; diperkirakan akan dilanjutkan pada %s."
+
+msgid "Projected sending: all emails in the first queue run, at %s."
+msgstr ""
+"Pengiriman yang diproyeksikan: semua email di antrian pertama dijalankan, di"
+" %s."
+
+msgid "Projected sending: first email (%1$s), last email (%2$s)."
+msgstr "Proyeksi pengiriman: email pertama (%1$s), email terakhir (%2$s)."
+
+msgid "%d email is already waiting in the queue ahead of this campaign."
+msgid_plural ""
+"%d emails are already waiting in the queue ahead of this campaign."
+msgstr[0] "Email %d sudah menunggu dalam antrian menjelang kampanye ini."
+msgstr[1] "Email %d sudah menunggu dalam antrian menjelang kampanye ini."
+
+msgid ""
+"Sending limits applied: at most %1$d emails every 10 minutes and %2$d per "
+"day."
+msgstr ""
+"Batas pengiriman diterapkan: paling banyak email %1$d setiap 10 menit dan "
+"%2$d per hari."
+
+msgid ""
+"A/B test: a sample of %1$d recipients is sent first; the remaining %2$d "
+"recipients are queued after a %3$d-hour wait once the sample has been sent."
+msgid_plural ""
+"A/B test: a sample of %1$d recipients is sent first; the remaining %2$d "
+"recipients are queued after a %3$d-hour wait once the sample has been sent."
+msgstr[0] ""
+"Tes A/B: sampel penerima %1$d dikirim terlebih dahulu; penerima %2$d yang "
+"tersisa akan mengantri setelah menunggu %3$d-jam setelah sampel dikirim."
+msgstr[1] ""
+"Tes A/B: sampel penerima %1$d dikirim terlebih dahulu; penerima %2$d yang "
+"tersisa akan mengantri setelah menunggu %3$d-jam setelah sampel dikirim."
+
+msgid ""
+"%d recipient falls outside the campaign time window and would not receive "
+"the email."
+msgid_plural ""
+"%d recipients fall outside the campaign time window and would not receive "
+"the email."
+msgstr[0] ""
+"Penerima %d berada di luar jangka waktu kampanye dan tidak akan menerima "
+"email."
+msgstr[1] ""
+"Penerima %d berada di luar jangka waktu kampanye dan tidak akan menerima "
+"email."
+
+msgid "Outside the time window"
+msgstr "Di luar jendela waktu"
+
+msgid "Repeatedly: %s."
+msgstr "Berulang kali: %s."
+
+msgid "Each time new content is published."
+msgstr "Setiap kali konten baru diterbitkan."
+
+msgid "From time to time: %s."
+msgstr "Dari waktu ke waktu: %s."
+
+msgid "On the specific date pattern chosen in the campaign settings."
+msgstr "Pada pola tanggal tertentu yang dipilih dalam pengaturan kampanye."
+
+msgid "When new content is published, as configured in the campaign settings."
+msgstr ""
+"Saat konten baru dipublikasikan, sebagaimana dikonfigurasi dalam pengaturan "
+"kampanye."
+
+msgid "When a new user registers, after a delay of %1$s %2$s."
+msgstr "Saat pengguna baru mendaftar, setelah penundaan %1$s %2$s."
+
+msgid "When a new user registers."
+msgstr "Ketika pengguna baru mendaftar."
+
+msgid "When a visitor subscribes to the newsletter."
+msgstr "Ketika pengunjung berlangganan buletin."
+
+msgid "After each purchase, with a delay of %1$s %2$s."
+msgstr "Setelah setiap pembelian, dengan penundaan sebesar %1$s %2$s."
+
+msgid "After each purchase."
+msgstr "Setelah setiap pembelian."
+
+msgid "After a cart is abandoned, with a delay of %1$s %2$s."
+msgstr "Setelah kereta ditinggalkan, dengan penundaan sebesar %1$s %2$s."
+
+msgid "After a cart is abandoned."
+msgstr "Setelah gerobak ditinggalkan."
+
+msgid "When it is triggered from code, once per recipient."
+msgstr "Ketika dipicu dari kode, satu kali per penerima."
+
+msgid "When it is triggered from code."
+msgstr "Ketika dipicu dari kode."
+
+msgid "When a user requests it."
+msgstr "Saat pengguna memintanya."
+
+msgid "According to the campaign type settings."
+msgstr "Menurut pengaturan jenis kampanye."
+
+msgid "MailPN email template"
+msgstr "Templat email MailPN"
+
+msgid "Segment created and selected."
+msgstr "Segmen dibuat dan dipilih."
+
+msgid ""
+"The segment could not be created. Please review the conditions and try "
+"again."
+msgstr "Segmen tidak dapat dibuat. Harap tinjau ketentuannya dan coba lagi."
+
+msgid "The segment could not be saved. Please try again."
+msgstr "Segmen tersebut tidak dapat disimpan. Silakan coba lagi."
+
+msgid "Create new segment"
+msgstr "Buat segmen baru"
+
+msgid "Enabled"
+msgstr "Diaktifkan"
+
+msgid "Disabled"
+msgstr "Dengan disabilitas"
+
+msgid "Managed in UsersPN settings"
+msgstr "Dikelola dalam pengaturan UsersPN"
+
+msgid ""
+"While test mode is on, no provider is contacted, email included. Every "
+"would-be send is recorded in the send log of the Notification channels page "
+"with status \"test\"."
+msgstr ""
+"Saat mode pengujian aktif, tidak ada penyedia yang dihubungi, termasuk "
+"email. Setiap calon pengiriman dicatat dalam log pengiriman halaman Saluran "
+"notifikasi dengan status \"test\"."
+
+msgid ""
+"Channels the PN suite uses for transactional notifications. Per-user "
+"preferences and destinations stay in UsersPN; this section holds the channel"
+" switches, the test mode, the MailPN sending extras and, while UsersPN is "
+"not active, the fallback credentials."
+msgstr ""
+"Saluran yang digunakan suite PN untuk notifikasi transaksional. Preferensi "
+"dan tujuan per pengguna tetap di UsersPN; bagian ini menyimpan saklar "
+"saluran, mode pengujian, MailPN mengirim ekstra dan, ketika UsersPN tidak "
+"aktif, kredensial cadangan."
+
+msgid "Create segment"
+msgstr "Buat segmen"
+
+msgid "Add condition"
+msgstr "Tambahkan kondisi"
+
+msgid "Subscribers now:"
+msgstr "Pelanggan sekarang:"
+
+msgid "All conditions (AND)"
+msgstr "Semua kondisi (DAN)"
+
+msgid "Any condition (OR)"
+msgstr "Kondisi apa pun (ATAU)"
+
+msgid "Match"
+msgstr "Cocok"
+
+msgid "Segment name"
+msgstr "Nama segmen"
+
+msgid "When"
+msgstr "Kapan"
+
+msgid "utm_campaign (optional)"
+msgstr "utm_campaign (opsional)"
+
+msgid ""
+"Leave empty to use the campaign title slug. Global UTM and attribution "
+"settings live under MailPN > Campaign features."
+msgstr ""
+"Biarkan kosong untuk menggunakan siput judul kampanye. UTM global dan "
+"pengaturan atribusi ada di MailPN > Fitur kampanye."
+
+msgid "A/B test the subject line"
+msgstr "Uji A/B baris subjek"
+
+msgid ""
+"One-time campaigns only. Subject A is the campaign subject (or its title "
+"when no subject is set). A sample of recipients receives A or B first; after"
+" the wait window the rest automatically receives the winner. Suppression, "
+"unsubscribe and sending limits apply as in a normal send."
+msgstr ""
+"Kampanye satu kali saja. Subjek A adalah subjek kampanye (atau judulnya bila"
+" tidak ada subjek yang ditetapkan). Sampel penerima menerima A atau B "
+"terlebih dahulu; setelah jendela tunggu sisanya secara otomatis menerima "
+"pemenang. Batasan penindasan, berhenti berlangganan, dan pengiriman berlaku "
+"seperti pada pengiriman normal."
+
+msgid "Subject B"
+msgstr "Subjek B"
+
+msgid "Test sample (%)"
+msgstr "Sampel uji (%)"
+
+msgid "Winning metric"
+msgstr "Metrik kemenangan"
+
+msgid "Click rate"
+msgstr "Rasio klik"
+
+msgid "Wait (hours)"
+msgstr "Tunggu (jam)"
+
+msgid "Test state:"
+msgstr "Status pengujian:"
+
+msgid "too few recipients for a split, sent with subject A."
+msgstr "terlalu sedikit penerima untuk dibagi, dikirim dengan subjek A."
+
+msgid "winner: %s"
+msgstr "pemenang: %s"
+
+msgid ""
+"A: %1$d sent, %2$d opens, %3$d clicks. B: %4$d sent, %5$d opens, %6$d "
+"clicks."
+msgstr ""
+"A: %1$d terkirim, %2$d terbuka, %3$d klik. B: %4$d terkirim, %5$d terbuka, "
+"%6$d klik."
+
+msgid "Decide winner now and send the rest"
+msgstr "Tentukan pemenang sekarang dan kirimkan sisanya"
+
+msgid "Reset test (allow a new A/B test on next send)"
+msgstr ""
+"Setel ulang pengujian (izinkan pengujian A/B baru pada pengiriman "
+"berikutnya)"
+
+msgid "Global UTM and attribution settings"
+msgstr "Pengaturan UTM dan atribusi global"
+
+msgid ""
+"Alternative subject for the A/B test. A sample of the recipients (the test "
+"sample percentage below) is split evenly between subject A — the campaign "
+"subject in Campaign details, or the campaign title when you leave it empty —"
+" and this subject B. After the wait, the subject with the better rate for "
+"the winning metric (opens or clicks) is automatically sent to the remaining "
+"recipients."
+msgstr ""
+"Subjek alternatif untuk tes A/B. Sampel penerima (persentase sampel uji di "
+"bawah) dibagi rata antara subjek A — subjek kampanye di detail Kampanye, "
+"atau judul kampanye jika Anda membiarkannya kosong — dan subjek B. Setelah "
+"menunggu, subjek dengan tingkat yang lebih baik untuk metrik kemenangan "
+"(pembukaan atau klik) secara otomatis dikirim ke penerima yang tersisa."
+
+msgid "Simulate send"
+msgstr "Simulasikan pengiriman"
+
+msgid "This is a simulation: nothing will be sent."
+msgstr "Ini adalah simulasi: tidak ada yang dikirim."
+
+msgid ""
+"Leave empty to use the campaign title slug. Global UTM and attribution "
+"settings live in the Campaign features section of MailPN Settings."
+msgstr ""
+"Biarkan kosong untuk menggunakan siput judul kampanye. Pengaturan UTM dan "
+"atribusi global ada di bagian Fitur kampanye di Pengaturan MailPN."
+
+msgid "%1$d user(s) have been assigned the %2$s role."
+msgstr "Pengguna %1$d telah diberi peran %2$s."
+
+msgid "%1$d user(s) have been removed from the %2$s role."
+msgstr "Pengguna %1$d telah dihapus dari peran %2$s."
+
+msgid "%d items"
+msgstr "item %d"
+
+msgid "%s decoration"
+msgstr "Dekorasi %s"
+
+msgid "@%s"
+msgstr "@%s"
+
+msgid ""
+"A campaign click stores a signed first-party cookie (mailpn_attr, campaign "
+"id only, no personal data; last click wins). Checkout copies the campaign to"
+" the order. Disclose this cookie in your cookie policy."
+msgstr ""
+"Klik kampanye menyimpan cookie pihak pertama yang ditandatangani "
+"(mailpn_attr, hanya id kampanye, tanpa data pribadi; klik terakhir menang). "
+"Checkout menyalin kampanye ke pesanan. Ungkapkan cookie ini dalam kebijakan "
+"cookie Anda."
+
+msgid ""
+"A consent source is required (where consent was captured, e.g. \"checkout-"
+"form\")."
+msgstr ""
+"Sumber persetujuan diperlukan (jika persetujuan diambil, misalnya \"formulir"
+" pembayaran\")."
+
+msgid "A valid email address is required."
+msgstr "Diperlukan alamat email yang valid."
+
+msgid "A/B subject tests"
+msgstr "Tes mata pelajaran A/B"
+
+msgid "AC List #%d"
+msgstr "Daftar AC #%d"
+
+msgid ""
+"AI crawlers are not blocked by default. To opt out, block them in "
+"robots.txt, for example:"
+msgstr ""
+"Perayap AI tidak diblokir secara default. Untuk memilih tidak ikut serta, "
+"blokir mereka di robots.txt, misalnya:"
+
+msgid "AI integration settings saved."
+msgstr "Pengaturan integrasi AI disimpan."
+
+msgid "AI integrations"
+msgstr "Integrasi AI"
+
+msgid "AI search summary"
+msgstr "Ringkasan pencarian AI"
+
+msgid "API Key: %s"
+msgstr "Kunci API: %s"
+
+msgid "API URL must use HTTPS."
+msgstr "URL API harus menggunakan HTTPS."
+
+msgid "API credentials not configured."
+msgstr "Kredensial API tidak dikonfigurasi."
+
+msgid "API key is not configured."
+msgstr "Kunci API tidak dikonfigurasi."
+
+msgid "Abilities and endpoints"
+msgstr "Kemampuan dan titik akhir"
+
+msgid ""
+"Abilities provided by the PN Suite plugins (MailPN, PN Customers Manager, "
+"UsersPN, PN Tasks Manager, PN Cookies Manager, PN Learning Manager)."
+msgstr ""
+"Kemampuan yang disediakan oleh plugin PN Suite (MailPN, PN Customers "
+"Manager, UsersPN, PN Tasks Manager, PN Cookies Manager, PN Learning "
+"Manager)."
+
+msgid "Ability"
+msgstr "Kemampuan"
+
+msgid ""
+"Activate WooCommerce to see orders and revenue attributed to campaigns."
+msgstr ""
+"Aktifkan WooCommerce untuk melihat pesanan dan pendapatan yang diatribusikan"
+" ke kampanye."
+
+msgid "ActiveCampaign"
+msgstr "ActiveCampaign"
+
+msgid "ActiveCampaign API Key"
+msgstr "Kunci API ActiveCampaign"
+
+msgid "ActiveCampaign API URL"
+msgstr "URL API ActiveCampaign"
+
+msgid "ActiveCampaign API error %1$d: %2$s"
+msgstr "Kesalahan API ActiveCampaign %1$d: %2$s"
+
+msgid "ActiveCampaign Connection"
+msgstr "Koneksi ActiveCampaign"
+
+msgid "ActiveCampaign List"
+msgstr "Daftar ActiveCampaign"
+
+msgid "Add MailPN subscriber"
+msgstr "Tambahkan pelanggan MailPN"
+
+msgid ""
+"Add a TXT record at \"_dmarc.%1$s\" with value: \"v=DMARC1; p=none; "
+"rua=mailto:%2$s\""
+msgstr ""
+"Tambahkan data TXT di \"_dmarc.%1$s\" dengan nilai: \"v=DMARC1; p=none; "
+"rua=mailto:%2$s\""
+
+msgid "Add new Campaign"
+msgstr "Tambahkan Kampanye baru"
+
+msgid "Add new Sending"
+msgstr "Tambahkan Pengiriman baru"
+
+msgid ""
+"Add utm_source, utm_medium and utm_campaign to campaign links when sending"
+msgstr ""
+"Tambahkan utm_source, utm_medium, dan utm_campaign ke tautan kampanye saat "
+"mengirim"
+
+msgid "Address (for example: comercial@%s)"
+msgstr "Alamat (misalnya: comercial@%s)"
+
+msgid "Address (for example: info@%s)"
+msgstr "Alamat (misalnya: info@%s)"
+
+msgid ""
+"Agency reports: branded printable HTML (Print to PDF) with cookie-consent "
+"aggregates and the CRM pipeline"
+msgstr ""
+"Laporan agensi: HTML bermerek yang dapat dicetak (Cetak ke PDF) dengan "
+"agregat persetujuan cookie dan saluran CRM"
+
+msgid "All Campaigns"
+msgstr "Semua Kampanye"
+
+msgid "All Sendings"
+msgstr "Semua Pengiriman"
+
+msgid "All http(s) links"
+msgstr "Semua tautan http"
+
+msgid "All source plugins"
+msgstr "Semua plugin sumber"
+
+msgid "Almost done: check your inbox and confirm your subscription."
+msgstr ""
+"Hampir selesai: periksa kotak masuk Anda dan konfirmasi langganan Anda."
+
+msgid "Always on"
+msgstr "Selalu aktif"
+
+msgid "Always require PN Cookies Manager consent"
+msgstr "Selalu memerlukan persetujuan PN Cookies Manager"
+
+msgid "Amount"
+msgstr "Jumlah"
+
+msgid "Apply to"
+msgstr "Terapkan ke"
+
+msgid "Are you sure you want to delete this list? Members will be unlinked."
+msgstr ""
+"Apakah Anda yakin ingin menghapus daftar ini? Tautan anggota akan "
+"dibatalkan."
+
+msgid "Ascending"
+msgstr "Naik"
+
+msgid "At most once a month"
+msgstr "Paling banyak sebulan sekali"
+
+msgid "At most once a week"
+msgstr "Paling banyak seminggu sekali"
+
+msgid "Attribute WooCommerce orders to the campaign that brought the buyer"
+msgstr "Atribusikan pesanan WooCommerce ke kampanye yang mendatangkan pembeli"
+
+msgid "Attributes found in Brevo"
+msgstr "Atribut ditemukan di Brevo"
+
+msgid "Attribution"
+msgstr "Atribusi"
+
+msgid "Attribution window (days)"
+msgstr "Periode atribusi (hari)"
+
+msgid ""
+"Auto: require PN Cookies Manager analytics/advertising consent when "
+"available"
+msgstr ""
+"Otomatis: memerlukan persetujuan analitik/iklan PN Cookies Manager bila "
+"tersedia"
+
+msgid "Automatic (in season)"
+msgstr "Otomatis (sesuai musim)"
+
+msgid "Automatic UTM"
+msgstr "UTM otomatis"
+
+msgid ""
+"Automatic UTM parameters on campaign links, WooCommerce revenue attribution "
+"per campaign, and A/B subject testing (configured per campaign in the "
+"campaign editor)."
+msgstr ""
+"Parameter UTM otomatis pada tautan kampanye, atribusi pendapatan WooCommerce"
+" per kampanye, dan pengujian subjek A/B (dikonfigurasi per kampanye di "
+"editor kampanye)."
+
+msgid ""
+"Automatic shows it from %1$s to %2$s. Always on shows it all year. Off never"
+" shows it."
+msgstr ""
+"Otomatis menampilkannya dari %1$s hingga %2$s. Selalu ditayangkan sepanjang "
+"tahun. Off tidak pernah menunjukkannya."
+
+msgid ""
+"Automation hooks for the PN suite: pn_automation_trigger fires with "
+"mailpn.campaign_opened, mailpn.campaign_clicked and "
+"mailpn.subscriber_confirmed (IDs and timestamps only, no personal data)."
+msgstr ""
+"Kait otomatisasi untuk rangkaian PN: pn_automation_trigger diaktifkan dengan"
+" mailpn.campaign_opened, mailpn.campaign_clicked, dan "
+"mailpn.subscriber_confirmed (hanya ID dan stempel waktu, tidak ada data "
+"pribadi)."
+
+msgid "Bought from category"
+msgstr "Dibeli dari kategori"
+
+msgid "Bought product"
+msgstr "Produk yang dibeli"
+
+msgid "Bounce rate (%s)"
+msgstr "Rasio pentalan (%s)"
+
+msgid "Bounced"
+msgstr "Terpental"
+
+msgid "Bounced (%s)"
+msgstr "Terpental (%s)"
+
+msgid "Brevo"
+msgstr "Brevo"
+
+msgid "Brevo API Key"
+msgstr "Kunci API Brevo"
+
+msgid "Brevo API error %1$d: %2$s"
+msgstr "Kesalahan API Brevo %1$d: %2$s"
+
+msgid "Brevo Connection"
+msgstr "Koneksi Brevo"
+
+msgid "Brevo List"
+msgstr "Daftar Brevo"
+
+msgid "Brevo List %s"
+msgstr "Brevo Daftar %s"
+
+msgid "Button text"
+msgstr "Teks tombol"
+
+msgid "Campaign"
+msgstr "Kampanye"
+
+msgid "Campaign already imported: %s"
+msgstr "Kampanye sudah diimpor: %s"
+
+msgid "Campaign details"
+msgstr "Detail kampanye"
+
+msgid "Campaign feature settings saved."
+msgstr "Setelan fitur kampanye disimpan."
+
+msgid "Campaign features"
+msgstr "Fitur kampanye"
+
+msgid "Campaign features: UTM & A/B subject test"
+msgstr "Fitur kampanye: tes subjek UTM & A/B"
+
+msgid "Campaign has no ID."
+msgstr "Kampanye tidak memiliki ID."
+
+msgid "Campaigns"
+msgstr "Kampanye"
+
+msgid "Category"
+msgstr "Kategori"
+
+msgid "Check MailPN suppression list"
+msgstr "Periksa daftar penindasan MailPN"
+
+msgid "Checking MailPoet..."
+msgstr "Memeriksa MailPoet..."
+
+msgid "Checking connection..."
+msgstr "Memeriksa koneksi..."
+
+msgid "Christmas"
+msgstr "Natal"
+
+msgid "Click to choose or drag and drop the file here"
+msgstr "Klik untuk memilih atau drag dan drop file di sini"
+
+msgid "Click to choose or drag and drop the files here"
+msgstr "Klik untuk memilih atau drag dan drop file di sini"
+
+msgid "Clicked"
+msgstr "Diklik"
+
+msgid "Condition"
+msgstr "Kondisi"
+
+msgid ""
+"Conditional automations for the CRM (field/operator/value conditions and "
+"trigger-wide gates) alongside your email journeys"
+msgstr ""
+"Otomatisasi bersyarat untuk CRM (kondisi lapangan/operator/nilai dan gerbang"
+" seluruh pemicu) di samping perjalanan email Anda"
+
+msgid "Conditions"
+msgstr "Kondisi"
+
+msgid "Configure Mapping"
+msgstr "Konfigurasikan Pemetaan"
+
+msgid "Configure your ActiveCampaign API URL and Key in %s first."
+msgstr ""
+"Konfigurasikan URL API ActiveCampaign Anda dan masukkan %s terlebih dahulu."
+
+msgid "Configure your Brevo API Key in %s first."
+msgstr "Konfigurasikan Kunci API Brevo Anda di %s terlebih dahulu."
+
+msgid "Configure your Klaviyo API Key in %s first."
+msgstr "Konfigurasikan Kunci API Klaviyo Anda di %s terlebih dahulu."
+
+msgid "Configure your Mailchimp API Key in %s first."
+msgstr "Konfigurasikan Kunci API Mailchimp Anda di %s terlebih dahulu."
+
+msgid "Confirm subscription"
+msgstr "Konfirmasikan langganan"
+
+msgid "Confirm that you want to receive our emails."
+msgstr "Konfirmasikan bahwa Anda ingin menerima email kami."
+
+msgid "Confirm your subscription to %s"
+msgstr "Konfirmasikan langganan Anda ke %s"
+
+msgid "Confirmation link expiry (hours)"
+msgstr "Masa berlaku tautan konfirmasi (jam)"
+
+msgid "Connected"
+msgstr "Terhubung"
+
+msgid "Connection failed."
+msgstr "Koneksi gagal."
+
+msgid "Connection successful!"
+msgstr "Koneksi berhasil!"
+
+msgid "Connection successful."
+msgstr "Koneksi berhasil."
+
+msgid "Consent"
+msgstr "Persetujuan"
+
+msgid "Consent source"
+msgstr "Sumber persetujuan"
+
+msgid "Contacts"
+msgstr "Kontak"
+
+msgid "Cookie category"
+msgstr "Kategori kue"
+
+msgid ""
+"Cookie consent is recorded per user when a logged-in visitor has given it in"
+" the PN Cookies Manager banner; subscribers with no record count as not "
+"granted."
+msgstr ""
+"Persetujuan cookie dicatat per pengguna ketika pengunjung yang masuk telah "
+"memberikannya di spanduk PN Cookies Manager; pelanggan tanpa jumlah catatan "
+"sebagai tidak diberikan."
+
+msgid "Cookies Manager"
+msgstr "Manajer Cookie"
+
+msgid "Copy %s shortcode"
+msgstr "Salin kode pendek %s"
+
+msgid "Could not connect to MailPoet."
+msgstr "Tidak dapat terhubung ke MailPoet."
+
+msgid "Could not parse ActiveCampaign API response."
+msgstr "Tidak dapat menguraikan respons API ActiveCampaign."
+
+msgid "Could not parse Brevo API response."
+msgstr "Tidak dapat menguraikan respons API Brevo."
+
+msgid "Could not parse Klaviyo API response."
+msgstr "Tidak dapat menguraikan respons API Klaviyo."
+
+msgid "Could not parse Mailchimp API response."
+msgstr "Tidak dapat menguraikan respons API Mailchimp."
+
+msgid "Create Distribution List"
+msgstr "Buat Daftar Distribusi"
+
+msgid "Create List"
+msgstr "Buat Daftar"
+
+msgid "Create a new segment instead"
+msgstr "Buatlah segmen baru sebagai gantinya"
+
+msgid ""
+"Create credentials for agents under %s and send them as HTTP Basic auth."
+msgstr ""
+"Buat kredensial untuk agen di bawah %s dan kirimkan sebagai autentikasi HTTP"
+" Basic."
+
+msgid "Create your first campaign"
+msgstr "Buat kampanye pertama Anda"
+
+msgid "Create your first campaign (MailPN > Campaigns > Add new)"
+msgstr "Buat kampanye pertama Anda (MailPN > Kampanye > Tambahkan baru)"
+
+msgid "Create your first segment"
+msgstr "Buat segmen pertama Anda"
+
+msgid "Created"
+msgstr "Dibuat"
+
+msgid "Created new user: %s"
+msgstr "Membuat pengguna baru: %s"
+
+msgid "Customers Manager"
+msgstr "Manajer Pelanggan"
+
+msgid "Decoration scope"
+msgstr "Ruang lingkup dekorasi"
+
+msgid "Default content"
+msgstr "Konten bawaan"
+
+msgid "Default title"
+msgstr "Judul bawaan"
+
+msgid "Delete"
+msgstr "Hapus"
+
+msgid "Delete this segment?"
+msgstr "Hapus segmen ini?"
+
+msgid "Descending"
+msgstr "Menurun"
+
+msgid "Discovery index (public, schemas only)"
+msgstr "Indeks penemuan (publik, hanya skema)"
+
+msgid "Distribution Lists"
+msgstr "Daftar Distribusi"
+
+msgid "Do you want to unsubscribe from our emails?"
+msgstr "Apakah Anda ingin berhenti berlangganan email kami?"
+
+msgid "Domain (for example: @%s)"
+msgstr "Domain (misalnya: @%s)"
+
+msgid "Done"
+msgstr "Selesai"
+
+msgid "Double opt-in"
+msgstr "Keikutsertaan ganda"
+
+msgid "Dynamic segment receiving the email"
+msgstr "Segmen dinamis menerima email"
+
+msgid ""
+"Dynamic segments store only their conditions: membership is recalculated "
+"when a campaign is sent, so it always reflects current lists, tags, "
+"activity, purchases and consent. Suppressed addresses, pending double opt-in"
+" subscribers and users who turned notifications off are never included. Use "
+"a segment as a campaign destination with Email distribution = Dynamic "
+"segment in the campaign editor."
+msgstr ""
+"Segmen dinamis hanya menyimpan ketentuannya: keanggotaan dihitung ulang saat"
+" kampanye dikirim, sehingga selalu mencerminkan daftar, tag, aktivitas, "
+"pembelian, dan persetujuan saat ini. Alamat yang disembunyikan, pelanggan "
+"double opt-in yang tertunda, dan pengguna yang menonaktifkan notifikasi "
+"tidak pernah disertakan. Gunakan segmen sebagai tujuan kampanye dengan "
+"Distribusi email = Segmen dinamis di editor kampanye."
+
+msgid "Edit"
+msgstr "Sunting"
+
+msgid "Edit Campaign"
+msgstr "Sunting Kampanye"
+
+msgid "Edit Sending"
+msgstr "Sunting Mengirim"
+
+msgid "Edit segment"
+msgstr "Sunting segmen"
+
+msgid "Email activity"
+msgstr "Aktivitas email"
+
+msgid "Email address is on the suppression list."
+msgstr "Alamat email ada dalam daftar penindasan."
+
+msgid "Email preferences"
+msgstr "Preferensi email"
+
+msgid "Email preferences for %s"
+msgstr "Preferensi email untuk %s"
+
+msgid "Email subject"
+msgstr "Subjek email"
+
+msgid "Enable ActiveCampaign integration to import contacts and campaigns."
+msgstr ""
+"Aktifkan integrasi ActiveCampaign untuk mengimpor kontak dan kampanye."
+
+msgid ""
+"Enable Brevo (formerly Sendinblue) integration to import contacts and "
+"campaigns."
+msgstr ""
+"Aktifkan integrasi Brevo (sebelumnya Sendinblue) untuk mengimpor kontak dan "
+"kampanye."
+
+msgid "Enable Klaviyo integration to import contacts and campaigns."
+msgstr "Aktifkan integrasi Klaviyo untuk mengimpor kontak dan kampanye."
+
+msgid ""
+"Enable MailPoet integration to import subscribers and newsletters. Requires "
+"the MailPoet plugin to be active."
+msgstr ""
+"Aktifkan integrasi MailPoet untuk mengimpor pelanggan dan buletin. "
+"Membutuhkan plugin MailPoet untuk aktif."
+
+msgid "Enable Mailchimp integration to import contacts and campaigns."
+msgstr "Aktifkan integrasi Mailchimp untuk mengimpor kontak dan kampanye."
+
+msgid "Enable abilities, REST endpoints, webhooks and llms.txt"
+msgstr "Aktifkan kemampuan, titik akhir REST, webhook, dan llms.txt"
+
+msgid "Enable the MailPoet integration in %s first."
+msgstr "Aktifkan integrasi MailPoet di %s terlebih dahulu."
+
+msgid "Enter a secret"
+msgstr "Masukkan rahasia"
+
+msgid "Enter list name..."
+msgstr "Masukkan nama daftar..."
+
+msgid "Errors"
+msgstr "Kesalahan"
+
+msgid "Estimated completion: %1$s (%2$s)"
+msgstr "Perkiraan penyelesaian: %1$s (%2$s)"
+
+msgid "Event"
+msgstr "Acara"
+
+msgid "Every campaign"
+msgstr "Setiap kampanye"
+
+msgid ""
+"Explicit consent is required: pass consent as boolean true only when the "
+"person consented to receive newsletters."
+msgstr ""
+"Persetujuan eksplisit diperlukan: berikan persetujuan sebagai boolean true "
+"hanya jika orang tersebut menyetujui untuk menerima buletin."
+
+msgid "Filter"
+msgstr "Menyaring"
+
+msgid "Filter by recipient"
+msgstr "Filter berdasarkan penerima"
+
+msgid "Filter by source plugin"
+msgstr "Filter berdasarkan plugin sumber"
+
+msgid "Filter by template"
+msgstr "Filter berdasarkan templat"
+
+msgid "Filter by type"
+msgstr "Saring berdasarkan jenis"
+
+msgid "From email address"
+msgstr "Dari alamat email"
+
+msgid "From name"
+msgstr "Dari nama"
+
+msgid "Go to Imports page"
+msgstr "Buka halaman Impor"
+
+msgid "Granted"
+msgstr "Memang benar"
+
+msgid "Halloween"
+msgstr "Hallowen"
+
+msgid "Has bought anything"
+msgstr "Telah membeli apa pun"
+
+msgid "Has role"
+msgstr "Memiliki peran"
+
+msgid "Has tag"
+msgstr "Memiliki tanda"
+
+msgid "How often"
+msgstr "Seberapa sering"
+
+msgid "Import Complete"
+msgstr "Impor Selesai"
+
+msgid "Import History"
+msgstr "Impor Riwayat"
+
+msgid "Import contacts and campaigns from external email marketing platforms."
+msgstr "Impor kontak dan kampanye dari platform pemasaran email eksternal."
+
+msgid "Import contacts and campaigns from your ActiveCampaign account."
+msgstr "Impor kontak dan kampanye dari akun ActiveCampaign Anda."
+
+msgid "Import contacts and campaigns from your Brevo account."
+msgstr "Impor kontak dan kampanye dari akun Brevo Anda."
+
+msgid "Import contacts and campaigns from your Klaviyo account."
+msgstr "Impor kontak dan kampanye dari akun Klaviyo Anda."
+
+msgid "Import contacts and campaigns from your Mailchimp account."
+msgstr "Impor kontak dan kampanye dari akun Mailchimp Anda."
+
+msgid "Import settings file"
+msgstr "Impor file pengaturan"
+
+msgid "Import subscribers and newsletters from your MailPoet plugin."
+msgstr "Impor pelanggan dan buletin dari plugin MailPoet Anda."
+
+msgid "Imported Campaign"
+msgstr "Kampanye yang Diimpor"
+
+msgid "Imported Newsletter"
+msgstr "Buletin yang Diimpor"
+
+msgid "Imported campaign: %s"
+msgstr "Kampanye yang diimpor: %s"
+
+msgid "Imported campaigns"
+msgstr "Kampanye yang diimpor"
+
+msgid "Imported contacts"
+msgstr "Kontak yang diimpor"
+
+msgid "Imported newsletter: %s"
+msgstr "Buletin yang diimpor: %s"
+
+msgid "Imported newsletters"
+msgstr "Buletin yang diimpor"
+
+msgid "Imported subscribers"
+msgstr "Pelanggan yang diimpor"
+
+msgid "Importing campaigns..."
+msgstr "Mengimpor kampanye..."
+
+msgid "Importing contacts..."
+msgstr "Mengimpor kontak..."
+
+msgid "Importing newsletters..."
+msgstr "Mengimpor buletin..."
+
+msgid "Importing subscribers..."
+msgstr "Mengimpor pelanggan..."
+
+msgid "Importing..."
+msgstr "Mengimpor..."
+
+msgid "Imports"
+msgstr "Impor"
+
+msgid "In distribution list"
+msgstr "Dalam daftar distribusi"
+
+msgid "Invalid ActiveCampaign API URL."
+msgstr "URL API ActiveCampaign tidak valid."
+
+msgid "Invalid Mailchimp API key format."
+msgstr "Format kunci API Mailchimp tidak valid."
+
+msgid "Invalid email address."
+msgstr "Alamat email tidak valid."
+
+msgid "Invalid import type."
+msgstr "Jenis impor tidak valid."
+
+msgid "Invalid list."
+msgstr "Daftar tidak valid."
+
+msgid "Invalid preferences link."
+msgstr "Tautan preferensi tidak valid."
+
+msgid "Invalid tracking link."
+msgstr "Tautan pelacakan tidak valid."
+
+msgid "Invalid unsubscribe link."
+msgstr "Tautan berhenti berlangganan tidak valid."
+
+msgid "Klaviyo"
+msgstr "Klaviyo"
+
+msgid "Klaviyo API error %1$d: %2$s"
+msgstr "Kesalahan API Klaviyo %1$d: %2$s"
+
+msgid "Klaviyo Connection"
+msgstr "Koneksi Klaviyo"
+
+msgid "Klaviyo List"
+msgstr "Daftar Klaviyo"
+
+msgid "Klaviyo List %s"
+msgstr "Klaviyo Daftar %s"
+
+msgid "Klaviyo Private API Key"
+msgstr "Kunci API Pribadi Klaviyo"
+
+msgid "LMS with online courses, quizzes and certificates."
+msgstr "LMS dengan kursus online, kuis, dan sertifikat."
+
+msgid "Last import"
+msgstr "Impor terakhir"
+
+msgid "Learning Manager"
+msgstr "Manajer Pembelajaran"
+
+msgid ""
+"Let AI search engines and user agents discover and safely operate MailPN: "
+"WordPress Abilities, REST endpoints with OpenAPI discovery, signed outgoing "
+"webhooks and a virtual llms.txt. Authenticate agents with WordPress "
+"Application Passwords; write abilities always require an authenticated user "
+"with the right capability, and no personal data is exposed anonymously."
+msgstr ""
+"Biarkan mesin pencari AI dan agen pengguna menemukan dan mengoperasikan "
+"MailPN dengan aman: Kemampuan WordPress, titik akhir REST dengan penemuan "
+"OpenAPI, webhook keluar yang ditandatangani, dan llms.txt virtual. "
+"Otentikasi agen dengan Kata Sandi Aplikasi WordPress; kemampuan menulis "
+"selalu memerlukan pengguna yang diautentikasi dengan kemampuan yang tepat, "
+"dan tidak ada data pribadi yang diekspos secara anonim."
+
+msgid ""
+"Links that already carry a utm_* parameter keep their own value for that "
+"parameter. Unsubscribe, view-in-browser and tracking links are never "
+"decorated; with click tracking on, the UTM parameters travel inside the "
+"signed destination URL."
+msgstr ""
+"Tautan yang sudah membawa parameter utm_* mempertahankan nilainya sendiri "
+"untuk parameter tersebut. Tautan berhenti berlangganan, lihat di browser, "
+"dan pelacakan tidak pernah dihias; dengan pelacakan klik aktif, parameter "
+"UTM masuk ke dalam URL tujuan yang ditandatangani."
+
+msgid "Links to this site only"
+msgstr "Tautan ke situs ini saja"
+
+msgid "List Name"
+msgstr "Nama Daftar"
+
+msgid "List name is required."
+msgstr "Nama daftar wajib diisi."
+
+msgid "Lists"
+msgstr "Daftar"
+
+msgid "Lists and topics"
+msgstr "Daftar dan topik"
+
+msgid "Loading data from ActiveCampaign..."
+msgstr "Memuat data dari ActiveCampaign..."
+
+msgid "Loading data from Brevo..."
+msgstr "Memuat data dari Brevo..."
+
+msgid "Loading data from Klaviyo..."
+msgstr "Memuat data dari Klaviyo..."
+
+msgid "Loading data from MailPoet..."
+msgstr "Memuat data dari MailPoet..."
+
+msgid "Loading data from Mailchimp..."
+msgstr "Memuat data dari Mailchimp..."
+
+msgid "Loading history..."
+msgstr "Memuat riwayat..."
+
+msgid "Loading lists and tags..."
+msgstr "Memuat daftar dan tag..."
+
+msgid "Loading lists..."
+msgstr "Memuat daftar..."
+
+msgid "Loading members..."
+msgstr "Memuat anggota..."
+
+msgid "MC List %s"
+msgstr "Daftar MC %s"
+
+msgid "MP List #%d"
+msgstr "Daftar Anggota Parlemen #%d"
+
+msgid "Mail Manager"
+msgstr "Manajer Surat"
+
+msgid "Mail Manager Settings"
+msgstr "Pengaturan Manajer Surat"
+
+msgid "MailPN"
+msgstr "MailPN"
+
+msgid "MailPN Role"
+msgstr "Peran MailPN"
+
+msgid "MailPN campaign or automation"
+msgstr "Kampanye atau otomatisasi MailPN"
+
+msgid "MailPN campaign statistics"
+msgstr "Statistik kampanye MailPN"
+
+msgid "MailPN campaign:"
+msgstr "Kampanye MailPN:"
+
+msgid ""
+"MailPN free stays complete: every current feature keeps working without Pro,"
+" with nothing locked, time-limited or quota-limited."
+msgstr ""
+"MailPN gratis tetap lengkap: setiap fitur saat ini tetap berfungsi tanpa "
+"Pro, tanpa ada yang dikunci, dibatasi waktu, atau dibatasi kuota."
+
+msgid "MailPN newsletter"
+msgstr "Buletin MailPN"
+
+msgid "MailPN sending record"
+msgstr "MailPN mengirimkan catatan"
+
+msgid "MailPoet"
+msgstr "MailPoet"
+
+msgid "MailPoet Connection"
+msgstr "Koneksi MailPoet"
+
+msgid "MailPoet List"
+msgstr "Daftar MailPoet"
+
+msgid "MailPoet active"
+msgstr "MailPoet aktif"
+
+msgid "MailPoet integration not enabled."
+msgstr "Integrasi MailPoet tidak diaktifkan."
+
+msgid "MailPoet is active and responding!"
+msgstr "MailPoet aktif dan merespons!"
+
+msgid "MailPoet newsletters table not found."
+msgstr "Tabel buletin MailPoet tidak ditemukan."
+
+msgid "MailPoet plugin is not active."
+msgstr "Plugin MailPoet tidak aktif."
+
+msgid "Mailchimp"
+msgstr "Mailchimp"
+
+msgid "Mailchimp API Key"
+msgstr "Kunci API Mailchimp"
+
+msgid "Mailchimp API error %1$d: %2$s"
+msgstr "Kesalahan API Mailchimp %1$d: %2$s"
+
+msgid "Mailchimp Audience"
+msgstr "Mailchimp Penonton"
+
+msgid "Mailchimp Connection"
+msgstr "Koneksi Mailchimp"
+
+msgid "Manage email preferences"
+msgstr "Kelola preferensi email"
+
+msgid ""
+"Manage which users have the MailPN role. Users with this role can manage "
+"email campaigns and settings."
+msgstr ""
+"Kelola pengguna mana yang memiliki peran MailPN. Pengguna dengan peran ini "
+"dapat mengelola kampanye dan pengaturan email."
+
+msgid "Manage your email preferences"
+msgstr "Kelola preferensi email Anda"
+
+msgid "Manual"
+msgstr "petunjuk"
+
+msgid "Map ActiveCampaign Lists to WordPress Roles"
+msgstr "Petakan Daftar ActiveCampaign ke Peran WordPress"
+
+msgid "Map Brevo Lists to WordPress Roles"
+msgstr "Memetakan Daftar Brevo ke Peran WordPress"
+
+msgid "Map Klaviyo Lists to WordPress Roles"
+msgstr "Petakan Daftar Klaviyo ke Peran WordPress"
+
+msgid "Map MailPoet Lists to WordPress Roles"
+msgstr "Memetakan Daftar MailPoet ke Peran WordPress"
+
+msgid "Map Mailchimp Audiences to WordPress Roles"
+msgstr "Petakan Audiens Mailchimp ke Peran WordPress"
+
+msgid ""
+"Master switch for this plugin's seasonal decorations. When it is on, the "
+"decoration of the current period is applied automatically on its dates. "
+"Below you can also force one decoration all year or turn a period off."
+msgstr ""
+"Tombol utama untuk dekorasi musiman plugin ini. Jika aktif, dekorasi periode"
+" saat ini diterapkan secara otomatis pada tanggalnya. Di bawah ini Anda juga"
+" dapat memaksakan satu dekorasi sepanjang tahun atau mematikan suatu "
+"periode."
+
+msgid "Members"
+msgstr "Anggota"
+
+msgid ""
+"Membership is recalculated when the campaign is sent. Create segments under "
+"MailPN > Segments & preferences."
+msgstr ""
+"Keanggotaan dihitung ulang saat kampanye dikirim. Buat segmen di bawah "
+"MailPN > Segmen & preferensi."
+
+msgid "Monitor email activity under MailPN > Statistics"
+msgstr "Pantau aktivitas email di MailPN > Statistik"
+
+msgid "More coming soon"
+msgstr "Lebih banyak lagi segera hadir"
+
+msgid "More import sources will be available in future updates."
+msgstr "Sumber impor lainnya akan tersedia di pembaruan mendatang."
+
+msgid "Name"
+msgstr "Nama"
+
+msgid "Network error. Please try again."
+msgstr "Kesalahan jaringan. Silakan coba lagi."
+
+msgid "Never require consent (first-party cookie)"
+msgstr "Tidak pernah memerlukan persetujuan (cookie pihak pertama)"
+
+msgid "New Import"
+msgstr "Impor Baru"
+
+msgid "New segment"
+msgstr "Segmen baru"
+
+msgid "Newsletter already imported: %s"
+msgstr "Buletin sudah diimpor: %s"
+
+msgid "Newsletter and email marketing with SMTP delivery."
+msgstr "Buletin dan pemasaran email dengan pengiriman SMTP."
+
+msgid "Newsletter has no ID."
+msgstr "Buletin tidak memiliki ID."
+
+msgid "Newsletters"
+msgstr "Buletin"
+
+msgid ""
+"No A/B tests yet. Enable one in a one-time campaign editor: subject B, "
+"sample percentage, winning metric and wait window. The sample is sent first "
+"and the rest automatically receives the winning subject."
+msgstr ""
+"Belum ada pengujian A/B. Aktifkan satu dalam editor kampanye satu kali: "
+"subjek B, persentase sampel, metrik pemenang, dan jangka waktu tunggu. "
+"Sampel dikirim terlebih dahulu dan sisanya otomatis menerima subjek "
+"pemenang."
+
+msgid "No Campaign found"
+msgstr "Tidak ada Kampanye yang ditemukan"
+
+msgid "No Campaign found in Trash"
+msgstr "Tidak ada Kampanye yang ditemukan di Sampah"
+
+msgid "No MailPN campaign (mailpn_mail) exists with that ID."
+msgstr "Tidak ada kampanye MailPN (mailpn_mail) dengan ID tersebut."
+
+msgid "No Sending found"
+msgstr "Tidak ada Pengiriman yang ditemukan"
+
+msgid "No Sending found in Trash"
+msgstr "Tidak ada Pengiriman yang ditemukan di Sampah"
+
+msgid ""
+"No attributed orders yet. Orders placed within the attribution window after "
+"a campaign click will appear here."
+msgstr ""
+"Belum ada pesanan yang diatribusikan. Pesanan yang ditempatkan dalam jendela"
+" atribusi setelah klik kampanye akan muncul di sini."
+
+msgid "No conditions (all reachable subscribers)"
+msgstr "Tanpa syarat (semua pelanggan yang dapat dijangkau)"
+
+msgid "No data for this period yet."
+msgstr "Belum ada data untuk periode ini."
+
+msgid "No distribution lists found. Create one to get started."
+msgstr "Tidak ada daftar distribusi yang ditemukan. Buat satu untuk memulai."
+
+msgid ""
+"No distribution lists yet: create them under MailPN > Distribution Lists."
+msgstr ""
+"Belum ada daftar distribusi: buatlah di bawah MailPN > Daftar Distribusi."
+
+msgid "No imports have been performed yet."
+msgstr "Belum ada impor yang dilakukan."
+
+msgid "No lists found. Contacts will be imported as subscribers."
+msgstr ""
+"Tidak ada daftar yang ditemukan. Kontak akan diimpor sebagai pelanggan."
+
+msgid "No lists or tags found. Contacts will be imported as subscribers."
+msgstr ""
+"Tidak ada daftar atau tag yang ditemukan. Kontak akan diimpor sebagai "
+"pelanggan."
+
+msgid "No lists or tags found. Subscribers will be imported as subscribers."
+msgstr ""
+"Tidak ada daftar atau tag yang ditemukan. Pelanggan akan diimpor sebagai "
+"pelanggan."
+
+msgid "No members in this list."
+msgstr "Tidak ada anggota dalam daftar ini."
+
+msgid "No page: use the built-in signed link page"
+msgstr "Tidak ada halaman: gunakan halaman tautan masuk bawaan"
+
+msgid "No segments yet. Create the first one below."
+msgstr "Belum ada segmen. Buat yang pertama di bawah ini."
+
+msgid "No unread email notifications."
+msgstr "Tidak ada notifikasi email yang belum dibaca."
+
+msgid "Not granted / unknown"
+msgstr "Tidak diberikan/tidak diketahui"
+
+msgid "Off"
+msgstr "Mati"
+
+msgid ""
+"One licence for the whole suite (1, 5 or unlimited sites), with signed "
+"updates from padresenlanube.com"
+msgstr ""
+"Satu lisensi untuk seluruh rangkaian (1, 5 atau situs tidak terbatas), "
+"dengan pembaruan yang ditandatangani dari padresenlanube.com"
+
+msgid "Only a dynamic segment will receive"
+msgstr "Hanya segmen dinamis yang akan menerima"
+
+msgid "Open email queue status, %d pending"
+msgstr "Buka status antrean email, %d tertunda"
+
+msgid "OpenAPI document (public, schemas only)"
+msgstr "Dokumen OpenAPI (publik, hanya skema)"
+
+msgid "Opened or clicked"
+msgstr "Dibuka atau diklik"
+
+msgid "Operator"
+msgstr "Operator"
+
+msgid ""
+"Optional. Put the [mailpn-preferences] shortcode on that page; signed links "
+"from emails will land there. Without a page, the signed link renders the "
+"form by itself. Subscribers choose lists/topics and frequency (every "
+"campaign, weekly or monthly) without logging in; every change is audited on "
+"their user record."
+msgstr ""
+"Opsional. Letakkan shortcode [mailpn-preferences] di halaman itu; tautan "
+"yang ditandatangani dari email akan mendarat di sana. Tanpa halaman, link "
+"yang ditandatangani akan merender formulir dengan sendirinya. Pelanggan "
+"memilih daftar/topik dan frekuensi (setiap kampanye, mingguan atau bulanan) "
+"tanpa login; setiap perubahan diaudit pada catatan penggunanya."
+
+msgid "Orders"
+msgstr "Pesanan"
+
+msgid "PN Analytics"
+msgstr "Analisis PN"
+
+msgid "PN Code Bridge"
+msgstr "Jembatan Kode PN"
+
+msgid "PN Cookies Manager"
+msgstr "Manajer Cookie PN"
+
+msgid "PN Customers Manager"
+msgstr "Manajer Pelanggan PN"
+
+msgid "PN Learning Manager"
+msgstr "Manajer Pembelajaran PN"
+
+msgid "PN Plugins Manager"
+msgstr "Manajer Plugin PN"
+
+msgid "PN Suite"
+msgstr "Suite PN"
+
+msgid "PN Suite Pro"
+msgstr "PN Suite Pro"
+
+msgid ""
+"PN Suite Pro is a separate add-on for the whole PN suite, sold and installed"
+" outside WordPress.org. For MailPN it adds:"
+msgstr ""
+"PN Suite Pro adalah add-on terpisah untuk keseluruhan PN suite, dijual dan "
+"dipasang di luar WordPress.org. Untuk MailPN ia menambahkan:"
+
+msgid ""
+"PN Suite Pro is active on this site, so there is nothing to upgrade here."
+msgstr ""
+"PN Suite Pro aktif di situs ini, jadi tidak ada yang perlu diupgrade di "
+"sini."
+
+msgid "PN Tasks Manager"
+msgstr "Manajer Tugas PN"
+
+msgid "Parent Campaign"
+msgstr "Kampanye Orang Tua"
+
+msgid "Parent Sending"
+msgstr "Pengiriman Orang Tua"
+
+msgid ""
+"Pending subscribers receive no campaigns or welcome emails until they "
+"confirm. Confirmation links are signed, expire, and only confirm on POST so "
+"mail scanners cannot confirm by following the link."
+msgstr ""
+"Pelanggan yang menunggu keputusan tidak akan menerima kampanye atau email "
+"selamat datang sampai mereka mengonfirmasi. Tautan konfirmasi "
+"ditandatangani, kedaluwarsa, dan hanya mengonfirmasi di POST sehingga "
+"pemindai email tidak dapat mengonfirmasi dengan mengikuti tautan tersebut."
+
+msgid "Permission"
+msgstr "Izin"
+
+msgid "Please confirm that you want to receive our emails."
+msgstr "Harap konfirmasi bahwa Anda ingin menerima email kami."
+
+msgid "Please enter a list name."
+msgstr "Silakan masukkan nama daftar."
+
+msgid ""
+"Please install and activate the MailPoet plugin to use this import source."
+msgstr ""
+"Silakan instal dan aktifkan plugin MailPoet untuk menggunakan sumber impor "
+"ini."
+
+msgid "Preference center page"
+msgstr "Halaman pusat preferensi"
+
+msgid ""
+"Pricing placeholder: plans and pricing will be published at "
+"padresenlanube.com."
+msgstr ""
+"Placeholder harga: paket dan harga akan dipublikasikan di "
+"padresenlanube.com."
+
+msgid "Priority support"
+msgstr "Dukungan prioritas"
+
+msgid "Pro active"
+msgstr "Pro aktif"
+
+msgid ""
+"Processing and completed orders, most recent 1000 attributed orders. Revenue"
+" is the order total at purchase time."
+msgstr ""
+"Memproses dan menyelesaikan pesanan, 1000 pesanan yang diatribusikan "
+"terbaru. Pendapatan adalah total pesanan pada waktu pembelian."
+
+msgid ""
+"Processing and completed orders. Product/category/amount fields only apply "
+"to the matching purchase type."
+msgstr ""
+"Memproses dan menyelesaikan pesanan. Bidang produk/kategori/jumlah hanya "
+"berlaku untuk jenis pembelian yang cocok."
+
+msgid "Product ID"
+msgstr "ID Produk"
+
+msgid "Public"
+msgstr "Publik"
+
+msgid ""
+"Public read (discovery index, OpenAPI, llms.txt) is on by default and "
+"contains schemas only. Turning this off disables the whole AI layer for "
+"MailPN."
+msgstr ""
+"Pembacaan publik (indeks penemuan, OpenAPI, llms.txt) diaktifkan secara "
+"default dan hanya berisi skema. Mematikan ini akan menonaktifkan seluruh "
+"lapisan AI untuk MailPN."
+
+msgid "Public, disableable above"
+msgstr "Publik, dapat dinonaktifkan di atas"
+
+msgid "Purchase"
+msgstr "Beli"
+
+msgid "REST endpoint"
+msgstr "Titik akhir REST"
+
+msgid "Read the documentation"
+msgstr "Baca dokumentasinya"
+
+msgid ""
+"Receives subscriber.unsubscribed and email.bounced events as signed JSON "
+"POSTs. Both URL and secret are required; unsigned deliveries are never sent."
+msgstr ""
+"Menerima peristiwa subscriber.unsubscribed dan email.bounce sebagai JSON "
+"POST yang ditandatangani. URL dan rahasia diperlukan; pengiriman yang tidak "
+"ditandatangani tidak pernah dikirim."
+
+msgid "Recent subscription changes (audit)"
+msgstr "Perubahan langganan terkini (audit)"
+
+msgid "Remove"
+msgstr "Hapus"
+
+msgid "Remove %s"
+msgstr "Hapus %s"
+
+msgid "Remove saved secret"
+msgstr "Hapus rahasia yang disimpan"
+
+msgid "Remove this member from the list?"
+msgstr "Hapus anggota ini dari daftar?"
+
+msgid "Replace file"
+msgstr "Ganti berkas"
+
+msgid "Replay the onboarding tutorial"
+msgstr "Putar ulang tutorial orientasi"
+
+msgid "Require email confirmation for new subscribers from the subscribe form"
+msgstr ""
+"Memerlukan konfirmasi email untuk pelanggan baru dari formulir berlangganan"
+
+msgid "Revenue"
+msgstr "Pendapatan"
+
+msgid "Revenue by campaign"
+msgstr "Pendapatan berdasarkan kampanye"
+
+msgid "Roles"
+msgstr "Peran"
+
+msgid "SMTP enabled (%1$s:%2$s with %3$s)"
+msgstr "SMTP diaktifkan (%1$s:%2$s dengan %3$s)"
+
+msgid "Save"
+msgstr "Simpan"
+
+msgid "Save AI integration settings"
+msgstr "Simpan pengaturan integrasi AI"
+
+msgid "Save campaign feature settings"
+msgstr "Simpan pengaturan fitur kampanye"
+
+msgid "Save preferences"
+msgstr "Simpan preferensi"
+
+msgid "Save segment"
+msgstr "Simpan segmen"
+
+msgid "Save subscription settings"
+msgstr "Simpan pengaturan berlangganan"
+
+msgid "Saved."
+msgstr "Disimpan."
+
+msgid "Scanner Test: %1$s (line %2$d)"
+msgstr "Uji Pemindai: %1$s (jalur %2$d)"
+
+msgid "Search Campaigns"
+msgstr "Kampanye Penelusuran"
+
+msgid "Search Sendings"
+msgstr "Kiriman Pencarian"
+
+msgid "Search…"
+msgstr "Cari…"
+
+msgid "Seasonal decorations"
+msgstr "Dekorasi musiman"
+
+msgid "See less"
+msgstr "Lihat lebih sedikit"
+
+msgid "See more"
+msgstr "Lihat selengkapnya"
+
+msgid "See PN Suite Pro at padresenlanube.com"
+msgstr "Lihat PN Suite Pro di padresenlanube.com"
+
+msgid ""
+"Segment deleted. Campaigns pointing to it will reach nobody until you pick "
+"another destination."
+msgstr ""
+"Segmen dihapus. Kampanye yang mengarah ke sana tidak akan menjangkau siapa "
+"pun sampai Anda memilih tujuan lain."
+
+msgid "Segments"
+msgstr "Segmen"
+
+msgid "Segments & preferences"
+msgstr "Segmen & preferensi"
+
+msgid "Select What to Import"
+msgstr "Pilih Apa yang Akan Diimpor"
+
+msgid "Select category"
+msgstr "Pilih kategori"
+
+msgid "Send me the newsletter"
+msgstr "Kirimi saya buletin"
+
+msgid ""
+"Sending stopped automatically due to %1$d consecutive errors (limit: %2$d)."
+msgstr ""
+"Pengiriman dihentikan secara otomatis karena kesalahan berturut-turut %1$d "
+"(batas: %2$d)."
+
+msgid "Serve a virtual /llms.txt for AI search engines"
+msgstr "Sajikan /llms.txt virtual untuk mesin pencari AI"
+
+msgid ""
+"Settings imported. API keys and passwords are not imported for security: "
+"please re-enter them manually. Reloading..."
+msgstr ""
+"Pengaturan diimpor. Kunci API dan kata sandi tidak diimpor demi keamanan: "
+"harap masukkan kembali secara manual. Memuat ulang..."
+
+msgid ""
+"Show the interactive onboarding tutorial when loading the plugin settings "
+"page."
+msgstr ""
+"Tampilkan tutorial orientasi interaktif saat memuat halaman pengaturan "
+"plugin."
+
+msgid "Show tutorial on settings page load"
+msgstr "Tampilkan tutorial tentang pemuatan halaman pengaturan"
+
+msgid "Showing %1$d–%2$d of %3$d"
+msgstr "Menampilkan %1$d–%2$d dari %3$d"
+
+msgid "Sort"
+msgstr "Sortir"
+
+msgid "Sort by"
+msgstr "Urutkan berdasarkan"
+
+msgid "Sort direction"
+msgstr "Urutkan arah"
+
+msgid "Source"
+msgstr "Sumber"
+
+msgid "Source plugin"
+msgstr "Plugin sumber"
+
+msgid "Start Import"
+msgstr "Mulai Impor"
+
+msgid "Start New Import"
+msgstr "Mulai Impor Baru"
+
+msgid "State"
+msgstr "Negara"
+
+msgid "Step %1$d of %2$d"
+msgstr "Langkah %1$d dari %2$d"
+
+msgid ""
+"Stored encrypted, masked here, and excluded from settings export/import. "
+"Deliveries carry an X-PN-Signature: sha256=<hex> header (HMAC SHA-256 of the"
+" raw JSON body)."
+msgstr ""
+"Disimpan terenkripsi, ditutupi di sini, dan dikecualikan dari pengaturan "
+"ekspor/impor. Pengiriman membawa X-PN-Signature: sha256=<hex> header (HMAC "
+"SHA-256 dari badan JSON mentah)."
+
+msgid "Subject A"
+msgstr "Subyek A"
+
+msgid "Subject B:"
+msgstr "Subyek B:"
+
+msgid ""
+"Subject line recipients see. Leave empty to use the campaign title as the "
+"subject."
+msgstr ""
+"Penerima baris subjek melihat. Biarkan kosong untuk menggunakan judul "
+"kampanye sebagai subjek."
+
+msgid "Subscribe"
+msgstr "Berlangganan"
+
+msgid "Subscribe form shortcode:"
+msgstr "Kode pendek formulir berlangganan:"
+
+msgid "Subscriber"
+msgstr "Pelanggan"
+
+msgid "Subscribers"
+msgstr "Pelanggan"
+
+msgid "Subscribers now"
+msgstr "Pelanggan sekarang"
+
+msgid "Subscription confirmed"
+msgstr "Langganan dikonfirmasi"
+
+msgid "Subscription, double opt-in and preference center"
+msgstr "Berlangganan, pilihan ganda, dan pusat preferensi"
+
+msgid "Suite Pro"
+msgstr "Suite Pro"
+
+msgid "Suite pages only"
+msgstr "Hanya halaman suite"
+
+msgid ""
+"Suite pages only applies the decorations where this suite shows its own "
+"interface. Whole platform applies them on every front-end and administration"
+" page of the site, theme buttons included. Turning it on in any one suite "
+"plugin turns it on for the whole platform."
+msgstr ""
+"Halaman suite hanya menerapkan dekorasi di mana suite ini menampilkan "
+"antarmukanya sendiri. Seluruh platform menerapkannya di setiap halaman "
+"front-end dan administrasi situs, termasuk tombol tema. Mengaktifkannya di "
+"salah satu plugin suite akan mengaktifkannya untuk seluruh platform."
+
+msgid "Tags"
+msgstr "Tag"
+
+msgid "Tags (comma separated)"
+msgstr "Tag (dipisahkan koma)"
+
+msgid "Tags found in ActiveCampaign"
+msgstr "Tag ditemukan di ActiveCampaign"
+
+msgid "Tags found in Klaviyo"
+msgstr "Tag ditemukan di Klaviyo"
+
+msgid "Tags found in MailPoet"
+msgstr "Tag ditemukan di MailPoet"
+
+msgid "Tags found in Mailchimp"
+msgstr "Tag ditemukan di Mailchimp"
+
+msgid "Tasks Manager"
+msgstr "Manajer Tugas"
+
+msgid "Test Connection"
+msgstr "Uji Koneksi"
+
+msgid "Testing connection..."
+msgstr "Menguji koneksi..."
+
+msgid "Thanks for subscribing."
+msgstr "Terima kasih telah berlangganan."
+
+msgid "Thanks, your subscription is confirmed."
+msgstr "Terima kasih, langganan Anda telah dikonfirmasi."
+
+msgid ""
+"The email sending process has been automatically paused due to %1$d consecutive errors.\n"
+"\n"
+"This usually indicates a server capacity issue or SMTP configuration problem.\n"
+"\n"
+"Please check your email server settings and use the Resend errors button to resume sending when the issue is resolved.\n"
+"\n"
+"Template ID: %2$s\n"
+"Template: %3$s\n"
+"\n"
+"Site: %4$s"
+msgstr ""
+"Proses pengiriman email secara otomatis dihentikan sementara karena kesalahan berturut-turut %1$d.\n"
+"\n"
+"Ini biasanya menunjukkan masalah kapasitas server atau masalah konfigurasi SMTP.\n"
+"\n"
+"Silakan periksa pengaturan server email Anda dan gunakan tombol Kirim ulang kesalahan untuk melanjutkan pengiriman ketika masalah telah teratasi.\n"
+"\n"
+"ID Templat: %2$s\n"
+"Templat: %3$s\n"
+"\n"
+"Situs: %4$s"
+
+msgid "The requested settings section could not be found."
+msgstr "Bagian pengaturan yang diminta tidak dapat ditemukan."
+
+msgid ""
+"The segment was not saved: add at least one complete condition (for example "
+"a selected list, tag or product)."
+msgstr ""
+"Segmen tidak disimpan: tambahkan setidaknya satu kondisi lengkap (misalnya "
+"daftar, tag, atau produk yang dipilih)."
+
+msgid ""
+"The webhook URL was not saved: it must be a valid http:// or https:// URL."
+msgstr ""
+"URL webhook tidak disimpan: URL tersebut harus berupa URL http:// atau "
+"https:// yang valid."
+
+msgid ""
+"This address is on the suppression list and was not subscribed. Suppressed "
+"addresses are never reactivated through this ability."
+msgstr ""
+"Alamat ini ada dalam daftar penindasan dan tidak berlangganan. Alamat yang "
+"disembunyikan tidak pernah diaktifkan kembali melalui kemampuan ini."
+
+msgid ""
+"This confirmation link is invalid or has expired. Please subscribe again to "
+"get a new one."
+msgstr ""
+"Tautan konfirmasi ini tidak valid atau telah kedaluwarsa. Silakan "
+"berlangganan lagi untuk mendapatkan yang baru."
+
+msgid "This email view link has expired."
+msgstr "Tautan tampilan email ini telah kedaluwarsa."
+
+msgid "This is a test of the email found in %1$s at line %2$d."
+msgstr "Ini adalah pengujian email yang ditemukan di %1$s di baris %2$d."
+
+msgid ""
+"This link expires in %d hours. If you did not request this, ignore this "
+"email and nothing will happen."
+msgstr ""
+"Tautan ini kedaluwarsa dalam %d jam. Jika Anda tidak memintanya, abaikan "
+"email ini dan tidak akan terjadi apa-apa."
+
+msgid ""
+"This option sets the sender email that will appear in the emails that the "
+"system sends. Defaults to your site admin email."
+msgstr ""
+"Opsi ini mengatur email pengirim yang akan muncul di email yang dikirimkan "
+"sistem. Defaultnya adalah email admin situs Anda."
+
+msgid ""
+"This option sets the sender name that will appear in the emails that the "
+"system sends. Defaults to your site name."
+msgstr ""
+"Opsi ini menetapkan nama pengirim yang akan muncul di email yang dikirimkan "
+"sistem. Default untuk nama situs Anda."
+
+msgid "Too many attempts. Please try again later."
+msgstr "Terlalu banyak upaya. Silakan coba lagi nanti."
+
+msgid "Total spent at least"
+msgstr "Setidaknya total pengeluaran"
+
+msgid "Track opens and clicks under MailPN > Sendings"
+msgstr "Lacak terbuka dan klik di bawah MailPN > Pengiriman"
+
+msgid "UTM parameters"
+msgstr "Parameter UTM"
+
+msgid "Unattributed"
+msgstr "Tanpa atribut"
+
+msgid "Unexpected response from Brevo."
+msgstr "Respons tak terduga dari Brevo."
+
+msgid "Unexpected response from Klaviyo."
+msgstr "Respons tak terduga dari Klaviyo."
+
+msgid "Unexpected response from Mailchimp."
+msgstr "Respons tak terduga dari Mailchimp."
+
+msgid "Unsubscribe from all emails"
+msgstr "Berhenti berlangganan dari semua email"
+
+msgid "Unsubscribe from all emails?"
+msgstr "Berhenti berlangganan semua email?"
+
+msgid "Unsubscribe rate (%s)"
+msgstr "Tingkat berhenti berlangganan (%s)"
+
+msgid "Unsubscribed"
+msgstr "Berhenti berlangganan"
+
+msgid "Unsubscribed (%s)"
+msgstr "Berhenti berlangganan (%s)"
+
+msgid "Untitled segment"
+msgstr "Segmen tanpa judul"
+
+msgid "Update Campaign"
+msgstr "Perbarui Kampanye"
+
+msgid "Update Sending"
+msgstr "Perbarui Pengiriman"
+
+msgid "Updated"
+msgstr "Diperbarui"
+
+msgid "Updated existing user: %s"
+msgstr "Pengguna yang ada diperbarui: %s"
+
+msgid "Upload a file"
+msgstr "Unggah file"
+
+msgid "Upload a video"
+msgstr "Unggah video"
+
+msgid "Upload an audio file"
+msgstr "Unggah file audio"
+
+msgid "Upload an image"
+msgstr "Unggah gambar"
+
+msgid "Upload audio files"
+msgstr "Unggah file audio"
+
+msgid "Upload files"
+msgstr "Unggah file"
+
+msgid "Upload images"
+msgstr "Unggah gambar"
+
+msgid "Upload videos"
+msgstr "Unggah video"
+
+msgid ""
+"Use the personal preferences link from one of our emails to manage your "
+"subscription."
+msgstr ""
+"Gunakan tautan preferensi pribadi dari salah satu email kami untuk mengelola"
+" langganan Anda."
+
+msgid "Users > Profile > Application Passwords"
+msgstr "Pengguna > Profil > Kata Sandi Aplikasi"
+
+msgid "UsersPN"
+msgstr "UsersPN"
+
+msgid ""
+"UsersPN is active, so channel credentials, channel switches and the per-"
+"plugin matrix are managed in UsersPN settings and are not duplicated here. "
+"This section only keeps the MailPN sending extras: test mode, Telegram "
+"default chat, WhatsApp template and SMS endpoint."
+msgstr ""
+"UsersPN aktif, jadi kredensial saluran, peralihan saluran, dan matriks per "
+"plugin dikelola dalam pengaturan UsersPN dan tidak diduplikasi di sini. "
+"Bagian ini hanya menyimpan tambahan pengiriman MailPN: mode uji, obrolan "
+"default Telegram, templat WhatsApp, dan titik akhir SMS."
+
+msgid "Using local MailPoet plugin data."
+msgstr "Menggunakan data plugin MailPoet lokal."
+
+msgid "View Campaign"
+msgstr "Lihat Kampanye"
+
+msgid "View Sending"
+msgstr "Lihat Pengiriman"
+
+msgid "View campaigns"
+msgstr "Lihat kampanye"
+
+msgid ""
+"We could not process that subscription. Please check the email address and "
+"try again."
+msgstr ""
+"Kami tidak dapat memproses langganan tersebut. Silakan periksa alamat email "
+"dan coba lagi."
+
+msgid "Webhook URL"
+msgstr "URL kait web"
+
+msgid "Webhook secret"
+msgstr "Rahasia webhook"
+
+msgid "Welcome to MailPN"
+msgstr "Selamat datang di MailPN"
+
+msgid ""
+"When unchecked, imported users will not receive emails until manually "
+"enabled."
+msgstr ""
+"Jika tidak dicentang, pengguna yang diimpor tidak akan menerima email sampai"
+" diaktifkan secara manual."
+
+msgid "Whole platform"
+msgstr "Seluruh platform"
+
+msgid "Winner"
+msgstr "Pemenang"
+
+msgid ""
+"With PN Cookies Manager active and consent not yet given, the cookie is set "
+"as soon as the visitor accepts analytics or advertising on the landing page."
+" Developers can override with the mailpn_attribution_consent filter."
+msgstr ""
+"Dengan PN Cookies Manager aktif dan persetujuan belum diberikan, cookie "
+"disetel segera setelah pengunjung menerima analitik atau iklan di halaman "
+"arahan. Pengembang dapat mengganti dengan filter mailpn_attribution_consent."
+
+msgid "Within days (0 = all time)"
+msgstr "Dalam beberapa hari (0 = sepanjang waktu)"
+
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+msgid ""
+"WooCommerce is not active: attribution stays inactive and no order data is "
+"recorded. The settings below apply as soon as WooCommerce is activated."
+msgstr ""
+"WooCommerce tidak aktif: atribusi tetap tidak aktif dan tidak ada data "
+"pesanan yang dicatat. Pengaturan di bawah ini berlaku segera setelah "
+"WooCommerce diaktifkan."
+
+msgid "WooCommerce is not active: this condition matches nobody until it is."
+msgstr ""
+"WooCommerce tidak aktif: kondisi ini tidak cocok dengan siapa pun hingga "
+"kondisi ini aktif."
+
+msgid "WooCommerce purchase"
+msgstr "pembelian WooCommerce"
+
+msgid "WooCommerce revenue attribution"
+msgstr "Atribusi pendapatan WooCommerce"
+
+msgid "WordPress Role"
+msgstr "Peran WordPress"
+
+msgid ""
+"You can replay this tutorial anytime with the \"Replay tutorial\" button at "
+"the bottom of this page."
+msgstr ""
+"Anda dapat memutar ulang tutorial ini kapan saja dengan tombol \"Putar ulang"
+" tutorial\" di bagian bawah halaman ini."
+
+msgid "You have been unsubscribed from all emails."
+msgstr "Anda telah berhenti berlangganan semua email."
+
+msgid "You have been unsubscribed."
+msgstr "Anda telah berhenti berlangganan."
+
+msgid ""
+"You now know the basics of MailPN. Create your first campaign from the "
+"MailPN > Campaigns menu, then check results under MailPN > Statistics."
+msgstr ""
+"Anda sekarang mengetahui dasar-dasar MailPN. Buat kampanye pertama Anda dari"
+" menu MailPN > Kampanye, lalu periksa hasilnya di MailPN > Statistik."
+
+msgid "Your ActiveCampaign account API URL. Found in Settings > Developer."
+msgstr ""
+"URL API akun ActiveCampaign Anda. Ditemukan di Pengaturan> Pengembang."
+
+msgid "Your ActiveCampaign account API key. Found in Settings > Developer."
+msgstr ""
+"Kunci API akun ActiveCampaign Anda. Ditemukan di Pengaturan> Pengembang."
+
+msgid "Your Brevo API key. Found in SMTP & API > API Keys."
+msgstr "Kunci API Brevo Anda. Ditemukan di SMTP & API > Kunci API."
+
+msgid "Your Klaviyo private API key. Found in Account > Settings > API Keys."
+msgstr ""
+"Kunci API pribadi Klaviyo Anda. Ditemukan di Akun > Pengaturan > Kunci API."
+
+msgid "Your Mailchimp API key. Found in Account > Extras > API keys."
+msgstr "Kunci API Mailchimp Anda. Ditemukan di Akun > Ekstra > Kunci API."
+
+msgid "Your email address"
+msgstr "Alamat email Anda"
+
+msgid "Your name"
+msgstr "Namamu"
+
+msgid "Your preferences have been saved."
+msgstr "Preferensi Anda telah disimpan."
+
+msgid "activity"
+msgstr "aktivitas"
+
+msgid "ask in the support forum"
+msgstr "tanyakan di forum dukungan"
+
+msgid "comercial@%s"
+msgstr "komersial@%s"
+
+msgid "consent"
+msgstr "persetujuan"
+
+msgid "days"
+msgstr "hari"
+
+msgid "has"
+msgstr "memiliki"
+
+msgid "has not"
+msgstr "belum"
+
+msgid "info@%s"
+msgstr "info@%s"
+
+msgid "is in / has"
+msgstr "ada di / memiliki"
+
+msgid "is not in / has not"
+msgstr "tidak masuk/belum"
+
+msgid "list"
+msgstr "daftar"
+
+msgid "llms.txt"
+msgstr "llms.txt"
+
+msgid "manage_options"
+msgstr "kelola_pilihan"
+
+msgid "manage_options or edit_mailpn_mail"
+msgstr "kelola_options atau edit_mailpn_mail"
+
+msgid "manage_options, explicit consent required"
+msgstr "kelola_pilihan, diperlukan persetujuan eksplisit"
+
+msgid "not within the last"
+msgstr "tidak dalam yang terakhir"
+
+msgid "optionally with list IDs and a name field:"
+msgstr "opsional dengan ID daftar dan bidang nama:"
+
+msgid "or"
+msgstr "atau"
+
+msgid "role"
+msgstr "peran"
+
+msgid "tag"
+msgstr "menandai"
+
+msgid "text"
+msgstr "teks"
+
+msgid ""
+"utm_campaign is the campaign title slug, overridable per campaign in the "
+"campaign editor."
+msgstr ""
+"utm_campaign adalah slug judul kampanye, dapat diganti per kampanye di "
+"editor kampanye."
+
+msgid "utm_medium"
+msgstr "utm_medium"
+
+msgid "utm_source"
+msgstr "utm_source"
+
+msgid "within the last"
+msgstr "dalam yang terakhir"
+
+msgid "In grace period"
+msgstr "Dalam masa tenggang"
+
+msgid "Suspended"
+msgstr "Ditangguhkan"
+
+msgid "Invalid licence"
+msgstr "Lisensi tidak valid"
+
+msgid "Not activated"
+msgstr "Tidak diaktifkan"
+
+msgid "Licence status: %s"
+msgstr "Status lisensi: %s"
+
+msgid "Plan: %s"
+msgstr "Paket: %s"
+
+msgid ""
+"No licence has been activated on this site yet, so there is no expiry date "
+"to count down."
+msgstr ""
+"Belum ada lisensi yang diaktifkan di situs ini, jadi tidak ada tanggal "
+"kedaluwarsa untuk dihitung mundur."
+
+msgid "The licence expired on %s."
+msgstr "Lisensi berakhir pada %s."
+
+msgid "Grace period ends on %s."
+msgstr "Masa tenggang berakhir pada %s."
+
+msgid "Licence expires on %s."
+msgstr "Lisensi kedaluwarsa pada %s."
+
+msgid "Licence expired on %s."
+msgstr "Lisensi kedaluwarsa pada %s."
+
+msgid "Lifetime licence: it does not expire."
+msgstr "Lisensi seumur hidup: tidak habis masa berlakunya."
+
+msgid "Sites in use: %1$d of %2$d"
+msgstr "Situs yang digunakan: %1$d dari %2$d"
+
+msgid "Sites in use: %d (unlimited plan)"
+msgstr "Situs yang digunakan: %d (paket tidak terbatas)"
+
+msgid "Expired"
+msgstr "Kedaluwarsa"
+
+msgid "Cancelled"
+msgstr "Dibatalkan"
+
+msgid "Revoked"
+msgstr "Dicabut"
+
+msgid "day remaining"
+msgid_plural "days remaining"
+msgstr[0] "hari yang tersisa"
+msgstr[1] "hari tersisa"
+
+msgid "day of grace remaining"
+msgid_plural "days of grace remaining"
+msgstr[0] "sisa hari kasih karunia"
+msgstr[1] "sisa hari kasih karunia"

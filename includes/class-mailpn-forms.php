@@ -335,10 +335,10 @@ class MAILPN_Forms {
             break;
           case 'checkbox':
             ?>
-              <label class="mailpn-switch">
+              <span class="mailpn-switch">
                 <input id="<?php echo esc_attr($mailpn_input['id']) . ((array_key_exists('multiple', $mailpn_input) && $mailpn_input['multiple']) ? '[]' : ''); ?>" name="<?php echo esc_attr($mailpn_input['id']) . ((array_key_exists('multiple', $mailpn_input) && $mailpn_input['multiple']) ? '[]' : ''); ?>" class="<?php echo array_key_exists('class', $mailpn_input) ? esc_attr($mailpn_input['class']) : ''; ?> mailpn-checkbox mailpn-checkbox-switch mailpn-field" type="<?php echo esc_attr($mailpn_input['type']); ?>" <?php echo $mailpn_value == 'on' ? 'checked="checked"' : ''; ?> <?php echo (((array_key_exists('disabled', $mailpn_input) && $mailpn_input['disabled'] == 'true') || $disabled) ? 'disabled' : ''); ?> <?php echo ((array_key_exists('required', $mailpn_input) && $mailpn_input['required'] == true) ? 'required' : ''); ?> <?php echo wp_kses_post($mailpn_parent_block); ?>>
                 <span class="mailpn-slider mailpn-round"></span>
-              </label>
+              </span>
             <?php
             break;
           case 'range':
@@ -373,9 +373,9 @@ class MAILPN_Forms {
                   <?php endif ?>
                 </div>
 
-                <div class="mailpn-input-stars mailpn-text-align-center mailpn-pt-20">
+                <div class="mailpn-input-stars mailpn-text-align-center mailpn-pt-20" role="radiogroup" aria-label="<?php esc_attr_e('Rating', 'mailpn'); ?>">
                   <?php foreach (range(1, $mailpn_stars) as $index => $star): ?>
-                    <i class="material-icons-outlined mailpn-input-star">star_border</i>
+                    <i class="material-icons-outlined mailpn-input-star" role="radio" aria-checked="false" tabindex="<?php echo $index === 0 ? '0' : '-1'; ?>" data-mailpn-star-value="<?php echo esc_attr($star); ?>">star_border</i>
                   <?php endforeach ?>
                 </div>
 
@@ -402,16 +402,19 @@ class MAILPN_Forms {
             break;
           case 'password':
             ?>
+              <?php /* The strength meter is a front-end aid only: in wp-admin (settings) password fields render just the show/hide eye, whatever the field declares or any setting says. */ ?>
+              <?php $mailpn_password_strength = (!is_admin() && array_key_exists('password_strength', $mailpn_input) && $mailpn_input['password_strength'] == 'true'); ?>
               <div class="mailpn-password-checker">
                 <div class="mailpn-password-input mailpn-position-relative">
-                  <input id="<?php echo esc_attr($mailpn_input['id']) . ((array_key_exists('multiple', $mailpn_input) && $mailpn_input['multiple'] == 'true') ? '[]' : ''); ?>" name="<?php echo esc_attr($mailpn_input['id']) . ((array_key_exists('multiple', $mailpn_input) && $mailpn_input['multiple'] == 'true') ? '[]' : ''); ?>" <?php echo (array_key_exists('multiple', $mailpn_input) && $mailpn_input['multiple'] == 'true' ? 'multiple' : ''); ?> class="mailpn-field mailpn-password-strength <?php echo array_key_exists('class', $mailpn_input) ? esc_attr($mailpn_input['class']) : ''; ?>" type="<?php echo esc_attr($mailpn_input['type']); ?>" <?php echo ((array_key_exists('required', $mailpn_input) && $mailpn_input['required'] == 'true') ? 'required' : ''); ?> <?php echo ((array_key_exists('disabled', $mailpn_input) && $mailpn_input['disabled'] == 'true') ? 'disabled' : ''); ?> value="<?php echo (!empty($mailpn_input['button_text']) ? esc_html($mailpn_input['button_text']) : esc_attr($mailpn_value)); ?>" placeholder="<?php echo (array_key_exists('placeholder', $mailpn_input) ? esc_attr($mailpn_input['placeholder']) : ''); ?>" <?php echo wp_kses_post($mailpn_parent_block); ?>/>
+                  <input id="<?php echo esc_attr($mailpn_input['id']) . ((array_key_exists('multiple', $mailpn_input) && $mailpn_input['multiple'] == 'true') ? '[]' : ''); ?>" name="<?php echo esc_attr($mailpn_input['id']) . ((array_key_exists('multiple', $mailpn_input) && $mailpn_input['multiple'] == 'true') ? '[]' : ''); ?>" <?php echo (array_key_exists('multiple', $mailpn_input) && $mailpn_input['multiple'] == 'true' ? 'multiple' : ''); ?> class="mailpn-field<?php echo $mailpn_password_strength ? ' mailpn-password-strength' : ''; ?> <?php echo array_key_exists('class', $mailpn_input) ? esc_attr($mailpn_input['class']) : ''; ?>" type="<?php echo esc_attr($mailpn_input['type']); ?>" <?php echo ((array_key_exists('required', $mailpn_input) && $mailpn_input['required'] == 'true') ? 'required' : ''); ?> <?php echo ((array_key_exists('disabled', $mailpn_input) && $mailpn_input['disabled'] == 'true') ? 'disabled' : ''); ?> value="<?php echo (!empty($mailpn_input['button_text']) ? esc_html($mailpn_input['button_text']) : esc_attr($mailpn_value)); ?>" placeholder="<?php echo (array_key_exists('placeholder', $mailpn_input) ? esc_attr($mailpn_input['placeholder']) : ''); ?>" <?php echo wp_kses_post($mailpn_parent_block); ?>/>
 
-                  <a href="#" class="mailpn-show-pass mailpn-cursor-pointer mailpn-display-none-soft">
-                    <i class="material-icons-outlined mailpn-font-size-20 mailpn-vertical-align-middle">visibility</i>
+                  <a href="#" class="mailpn-show-pass mailpn-cursor-pointer mailpn-tooltip" role="button" aria-pressed="false" title="<?php esc_attr_e('Show password', 'mailpn'); ?>" aria-label="<?php esc_attr_e('Show password', 'mailpn'); ?>" data-mailpn-show-label="<?php esc_attr_e('Show password', 'mailpn'); ?>" data-mailpn-hide-label="<?php esc_attr_e('Hide password', 'mailpn'); ?>">
+                    <i class="material-icons-outlined mailpn-font-size-20 mailpn-vertical-align-middle" aria-hidden="true">visibility</i>
                   </a>
                 </div>
 
-                <div id="mailpn-popover-pass" class="mailpn-display-none-soft">
+                <?php if ($mailpn_password_strength) { ?>
+                <div id="mailpn-popover-pass" class="mailpn-password-popover mailpn-display-none-soft">
                   <div class="mailpn-progress-bar-wrapper">
                     <div class="mailpn-password-strength-bar"></div>
                   </div>
@@ -432,10 +435,11 @@ class MAILPN_Forms {
                     </li>
                     <li class="eight-character">
                       <i class="material-icons-outlined mailpn-font-size-20 mailpn-vertical-align-middle">radio_button_unchecked</i>
-                      <span><?php esc_html_e('Atleast 8 Character', 'mailpn'); ?></span>
+                      <span><?php esc_html_e('At least 8 characters', 'mailpn'); ?></span>
                     </li>
                   </ul>
                 </div>
+                <?php } ?>
               </div>
             <?php
             break;
@@ -664,6 +668,39 @@ class MAILPN_Forms {
         </div>
         <?php
         break;
+      case 'spam_scan':
+        // Scheduled spam & deliverability scan panel (1.0.241): the
+        // Run now button, the schedule/result status line and the
+        // scan history, rendered by MAILPN_Spam_Scan. The enabled and
+        // frequency fields above are regular settings keys saved by
+        // the generic options save; this panel stores nothing itself.
+        if (class_exists('MAILPN_Spam_Scan')) {
+          MAILPN_Spam_Scan::render_panel();
+        }
+        break;
+      case 'mail_audit':
+        // Email audit panel (1.0.242): the Run audit button, the
+        // schedule status line, the latest audit with its comparison
+        // against the previous one and the audit history, rendered
+        // by MAILPN_Mail_Audit. The enabled and frequency fields
+        // above are regular settings keys saved by the generic
+        // options save; this panel stores nothing itself.
+        if (class_exists('MAILPN_Mail_Audit')) {
+          MAILPN_Mail_Audit::render_panel();
+        }
+        break;
+      case 'bounce_processing':
+        // Automatic bounce processing panel (1.0.248): the Test
+        // connection and Process now buttons, the configuration
+        // status line, the 30-day bounce rate, the last run and
+        // the most recent logged bounces, rendered by
+        // MAILPN_Bounce_Processor. The configuration fields above
+        // are regular settings keys saved by the generic options
+        // save; this panel stores nothing itself.
+        if (class_exists('MAILPN_Bounce_Processor')) {
+          MAILPN_Bounce_Processor::render_panel();
+        }
+        break;
       case 'header_analyzer':
         if (!current_user_can('manage_options')) {
           ?>
@@ -791,6 +828,47 @@ class MAILPN_Forms {
         }
         if (class_exists('MAILPN_Features')) {
           MAILPN_Features::render_settings_section_fields();
+        }
+        break;
+
+      case 'ai_integrations':
+        // AI Integrations subsection of the "Integrations"
+        // settings section (1.0.224): the toggles, webhook URL and
+        // secret, and the abilities table of the retired standalone
+        // "AI integrations" page, rendered by MAILPN_AI because
+        // their values live in its own options. The generic options
+        // save ignores their names and
+        // MAILPN_AI::handle_options_form_save() stores them on the
+        // mailpn_form_save action.
+        if (!current_user_can('manage_options')) {
+          ?>
+          <div class="mailpn-field"><p class="mailpn-color-error"><?php esc_html_e('You do not have permission.', 'mailpn'); ?></p></div>
+          <?php
+          break;
+        }
+        if (class_exists('MAILPN_AI')) {
+          MAILPN_AI::render_settings_section_fields();
+        }
+        break;
+
+      case 'segments':
+        // "Segments & preferences" settings section (1.0.224): the
+        // segment list and editor, the subscription/double opt-in
+        // settings and the recent audit of the retired standalone
+        // "Segments & preferences" page, rendered by
+        // MAILPN_Phase2. Segment writes go through its own AJAX
+        // endpoints (the block is not a form of its own inside the
+        // settings form); the subscription settings are stored by
+        // MAILPN_Phase2::handle_options_form_save() on the
+        // mailpn_form_save action.
+        if (!current_user_can('manage_options')) {
+          ?>
+          <div class="mailpn-field"><p class="mailpn-color-error"><?php esc_html_e('You do not have permission.', 'mailpn'); ?></p></div>
+          <?php
+          break;
+        }
+        if (class_exists('MAILPN_Phase2')) {
+          MAILPN_Phase2::render_settings_section_fields();
         }
         break;
 
@@ -996,15 +1074,15 @@ class MAILPN_Forms {
             </a>
 
             <div class="mailpn-content mailpn-pl-10 mailpn-toggle-content mailpn-mb-20 mailpn-display-none-soft">
-              <?php if (self::$mailpn_deferred_sections && self::$mailpn_deferred_current !== ''): ?>
-                <div class="mailpn-section-lazy-placeholder" data-mailpn-section-lazy-placeholder="<?php echo esc_attr(self::$mailpn_deferred_current); ?>"><?php MAILPN_Data::mailpn_loader(true); ?></div>
-              <?php endif; ?>
               <?php if (array_key_exists('description', $input_array) && !empty($input_array['description'])): ?>
                 <div class="mailpn-section-info-block mailpn-mb-20">
                   <i class="material-icons-outlined mailpn-section-info-icon">info</i>
                   <small><?php echo wp_kses_post($input_array['description']); ?></small>
                 </div>
               <?php endif ?>
+              <?php if (self::$mailpn_deferred_sections && self::$mailpn_deferred_current !== ''): ?>
+                <div class="mailpn-section-lazy-placeholder" data-mailpn-section-lazy-placeholder="<?php echo esc_attr(self::$mailpn_deferred_current); ?>"><?php MAILPN_Data::mailpn_loader(true); ?></div>
+              <?php endif; ?>
         <?php elseif ($input_array['section'] == 'end'): ?>
             </div>
           </div>

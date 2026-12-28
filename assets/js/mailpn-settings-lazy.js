@@ -400,6 +400,163 @@
     }
   }
 
+  // 6) Deep links from the configuration status blocks: their
+  //    "Configure" buttons carry ?section=parent.child (older links
+  //    used a #section-id hash). Arriving through one must leave the
+  //    section OPEN with its fields loaded, exactly as if the admin
+  //    had clicked its header, so open every section in the chain
+  //    (outermost first; a nested section's markup can arrive with
+  //    its parent's fields) through the same load mechanism, then
+  //    scroll the last one into view.
+  var dlClassPrefix = (typeof C !== 'undefined') ? C : P.replace(/_/g, '-');
+
+  function dlOpenSection(wrapper) {
+    if (typeof openSection === 'function') {
+      try {
+        openSection(wrapper);
+        return;
+      } catch (e) {}
+    }
+    var content = null;
+    for (var i = 0; i < wrapper.children.length; i++) {
+      var child = wrapper.children[i];
+      if (child.classList && (child.classList.contains(dlClassPrefix + '-toggle-content') || child.classList.contains(P + '-toggle-content'))) {
+        content = child;
+        break;
+      }
+    }
+    if (content) {
+      content.classList.remove(dlClassPrefix + '-display-none-soft');
+      content.classList.remove(P + '-display-none-soft');
+      content.style.display = '';
+      if (window.jQuery) {
+        window.jQuery(content).show();
+      }
+    }
+    var icon = wrapper.querySelector('.' + dlClassPrefix + '-toggle .material-icons-outlined, .' + dlClassPrefix + '-toggle i, .' + P + '-toggle .material-icons-outlined, .' + P + '-toggle i');
+    if (icon) {
+      icon.textContent = 'clear';
+    }
+  }
+
+  function dlOpenSubsection(el, wrapper) {
+    if (!el || el === wrapper) {
+      return;
+    }
+    // The target is a plain Forms subsection inside a lazy section:
+    // its fields arrived with the parent section's load, so open it
+    // the way a manual click on its header does (the plugin's own
+    // toggle handler). A subsection hidden by its parent condition
+    // stays hidden, exactly as when opened by hand.
+    var toggle = null;
+    var content = null;
+    for (var i = 0; i < el.children.length; i++) {
+      var child = el.children[i];
+      if (!child.classList) {
+        continue;
+      }
+      if (child.classList.contains(dlClassPrefix + '-toggle') || child.classList.contains(P + '-toggle')) {
+        toggle = child;
+      }
+      if (child.classList.contains(dlClassPrefix + '-toggle-content') || child.classList.contains(P + '-toggle-content')) {
+        content = child;
+      }
+    }
+    if (!content || getComputedStyle(content).display !== 'none') {
+      return;
+    }
+    if (toggle) {
+      toggle.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true }));
+      setTimeout(function () {
+        if (getComputedStyle(content).display === 'none') {
+          dlOpenSection(el);
+        }
+      }, 350);
+    } else {
+      dlOpenSection(el);
+    }
+  }
+
+  function dlWrapperFor(el) {
+    var node = el;
+    while (node && node !== document.body) {
+      if (node.getAttribute && node.getAttribute(LAZY_ATTR)) {
+        return node;
+      }
+      node = node.parentElement;
+    }
+    return null;
+  }
+
+  function dlWaitFor(id) {
+    return new Promise(function (resolve) {
+      var tries = 0;
+      (function tick() {
+        var el = document.getElementById(id);
+        if (el || tries++ >= 30) {
+          resolve(el || null);
+          return;
+        }
+        setTimeout(tick, 200);
+      })();
+    });
+  }
+
+  function dlOpenDeepLink() {
+    var ids = [];
+    try {
+      var sec = new URLSearchParams(window.location.search).get('section');
+      if (sec) {
+        ids = sec.split('.').filter(function (s) { return s !== ''; });
+      }
+    } catch (e) {}
+    if (!ids.length && window.location.hash && window.location.hash.length > 1) {
+      ids = [window.location.hash.slice(1)];
+    }
+    if (!ids.length) {
+      return;
+    }
+    var chain = Promise.resolve();
+    var lastWrapper = null;
+    ids.forEach(function (id) {
+      chain = chain.then(function () {
+        return dlWaitFor(id).then(function (el) {
+          if (!el) {
+            return null;
+          }
+          var wrapper = dlWrapperFor(el);
+          if (!wrapper) {
+            return null;
+          }
+          lastWrapper = wrapper;
+          dlOpenSection(wrapper);
+          return loadSection(wrapper).then(function () {
+            dlOpenSection(wrapper);
+            dlOpenSubsection(el, wrapper);
+          }, function () {
+            dlOpenSection(wrapper);
+            dlOpenSubsection(el, wrapper);
+          });
+        });
+      });
+    });
+    chain.then(function () {
+      if (lastWrapper && lastWrapper.scrollIntoView) {
+        setTimeout(function () {
+          lastWrapper.scrollIntoView({ block: 'start' });
+          window.scrollBy(0, -50);
+        }, 80);
+      }
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', dlOpenDeepLink);
+  } else {
+    dlOpenDeepLink();
+  }
+  window.addEventListener('hashchange', dlOpenDeepLink);
+
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', autoload);
   } else {

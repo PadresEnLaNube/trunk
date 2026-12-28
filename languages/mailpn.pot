@@ -2732,6 +2732,11 @@ msgstr ""
 msgid "Re-scan"
 msgstr ""
 
+#: includes/class-mailpn-common.php:457 includes/class-mailpn-common.php:458
+#: includes/class-mailpn-notifications-manager.php:132
+msgid "Read"
+msgstr ""
+
 #: includes/class-mailpn-post-type-mail.php:819
 msgid "Ready"
 msgstr ""
@@ -3808,6 +3813,11 @@ msgstr ""
 
 #: includes/class-mailpn-ajax.php:107 includes/class-mailpn-ajax.php:174
 msgid "Unknown user"
+msgstr ""
+
+#: includes/class-mailpn-common.php:457 includes/class-mailpn-common.php:458
+#: includes/class-mailpn-notifications-manager.php:132
+msgid "Unread"
 msgstr ""
 
 #: includes/class-mailpn-post-type-rec.php:474
@@ -6723,6 +6733,15 @@ msgstr ""
 msgid "Seasonal decorations"
 msgstr ""
 
+#: includes/class-mailpn-common.php:460
+msgid "See less"
+msgstr ""
+
+#: includes/class-mailpn-common.php:459
+#: includes/class-mailpn-notifications-manager.php:184
+msgid "See more"
+msgstr ""
+
 #: includes/class-mailpn-settings.php:1421
 msgid "See PN Suite Pro at padresenlanube.com"
 msgstr ""
@@ -7385,3 +7404,64 @@ msgstr ""
 #: includes/class-mailpn-phase2.php:1747
 msgid "within the last"
 msgstr ""
+
+msgid "In grace period"
+msgstr ""
+
+msgid "Suspended"
+msgstr ""
+
+msgid "Invalid licence"
+msgstr ""
+
+msgid "Not activated"
+msgstr ""
+
+msgid "Licence status: %s"
+msgstr ""
+
+msgid "Plan: %s"
+msgstr ""
+
+msgid "No licence has been activated on this site yet, so there is no expiry date to count down."
+msgstr ""
+
+msgid "The licence expired on %s."
+msgstr ""
+
+msgid "Grace period ends on %s."
+msgstr ""
+
+msgid "Licence expires on %s."
+msgstr ""
+
+msgid "Licence expired on %s."
+msgstr ""
+
+msgid "Lifetime licence: it does not expire."
+msgstr ""
+
+msgid "Sites in use: %1$d of %2$d"
+msgstr ""
+
+msgid "Sites in use: %d (unlimited plan)"
+msgstr ""
+
+msgid "Expired"
+msgstr ""
+
+msgid "Cancelled"
+msgstr ""
+
+msgid "Revoked"
+msgstr ""
+
+msgid "day remaining"
+msgid_plural "days remaining"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "day of grace remaining"
+msgid_plural "days of grace remaining"
+msgstr[0] ""
+msgstr[1] ""

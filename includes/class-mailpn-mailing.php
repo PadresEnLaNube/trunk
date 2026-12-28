@@ -236,6 +236,10 @@ class MAILPN_Mailing {
       }
     }
 
+    // Every HTML email also gets a generated plain-text part
+    // (multipart/alternative) when PHPMailer is ready to send.
+    add_action('phpmailer_init', [$this, 'mailpn_add_plain_text_part'], 20);
+
     $mailpn_user_to = $atts['mailpn_user_to'];
     $mailpn_id = $atts['mailpn_id'];
     $post_id = $atts['post_id'];
@@ -460,7 +464,7 @@ class MAILPN_Mailing {
 
     if (filter_var($mailpn_user_to, FILTER_VALIDATE_EMAIL)) {
       $mailpn_result = wp_mail($mailpn_user_to, $mailpn_subject, $mailpn_message, $headers, $mailpn_attachments);
-    }elseif (!empty($user_email) && !(self::mailpn_once_mailed($mailpn_id, $mailpn_user_to, $mailpn_once, $mailpn_type)) && (!class_exists('USERSPN') || get_user_meta($mailpn_user_to, 'userspn_notifications', true) == 'on' || in_array($mailpn_type, ['email_verify_code']))) {
+    }elseif (!empty($user_email) && !(self::mailpn_once_mailed($mailpn_id, $mailpn_user_to, $mailpn_once, $mailpn_type)) && (!class_exists('USERSPN') || !metadata_exists('user', $mailpn_user_to, 'userspn_notifications') || get_user_meta($mailpn_user_to, 'userspn_notifications', true) == 'on' || in_array($mailpn_type, ['email_verify_code']))) {
       $mailpn_result = wp_mail($user_email, $mailpn_subject, $mailpn_message, $headers, $mailpn_attachments);
     }else{
       // Build a diagnostic reason for why the email was not sent
@@ -468,7 +472,7 @@ class MAILPN_Mailing {
       if (empty($user_email)) {
         $skip_reasons[] = 'No email address found for user ID ' . $mailpn_user_to;
       }
-      if (class_exists('USERSPN') && get_user_meta($mailpn_user_to, 'userspn_notifications', true) != 'on' && !in_array($mailpn_type, ['email_verify_code'])) {
+      if (class_exists('USERSPN') && metadata_exists('user', $mailpn_user_to, 'userspn_notifications') && get_user_meta($mailpn_user_to, 'userspn_notifications', true) != 'on' && !in_array($mailpn_type, ['email_verify_code'])) {
         $skip_reasons[] = 'User has email notifications disabled';
       }
       if (!empty($mailpn_id) && self::mailpn_once_mailed($mailpn_id, $mailpn_user_to, $mailpn_once, $mailpn_type)) {
@@ -790,6 +794,125 @@ class MAILPN_Mailing {
   }
 
   /**
+   * Give every HTML email a plain-text part (multipart/alternative).
+   *
+   * Runs on phpmailer_init, after the SMTP configuration. When the
+   * message is HTML and no plain part exists yet — a template or
+   * another plugin may define its own, which is always respected —
+   * the text part is generated from the final HTML body, so campaigns,
+   * automatic emails and wrapped HTML notifications all travel as
+   * multipart. The HTML part is never touched, so open and click
+   * tracking keep working exactly as before.
+   *
+   * @param PHPMailer $phpmailer The PHPMailer instance
+   * @since 1.0.223
+   */
+  public function mailpn_add_plain_text_part($phpmailer) {
+    try {
+      if (!is_object($phpmailer) || empty($phpmailer->Body)) {
+        return;
+      }
+      // A plain part defined by the template or another plugin wins.
+      if (isset($phpmailer->AltBody) && trim((string) $phpmailer->AltBody) !== '') {
+        return;
+      }
+      $content_type = isset($phpmailer->ContentType) ? strtolower((string) $phpmailer->ContentType) : '';
+      if (strpos($content_type, 'text/plain') !== false) {
+        return;
+      }
+      $is_html = strpos($content_type, 'text/html') !== false
+        || preg_match('/<(html|body|table|div|p|br|a|img)\b/i', (string) $phpmailer->Body) === 1;
+      if (!$is_html) {
+        return;
+      }
+      $plain = self::mailpn_html_to_plain_text($phpmailer->Body);
+      if ($plain !== '') {
+        $phpmailer->AltBody = $plain;
+      }
+    } catch (Throwable $e) {
+      // A failure here must never break sending: the HTML part still goes out.
+    }
+  }
+
+  /**
+   * Build a readable plain-text version of an HTML email body.
+   *
+   * Links keep their destination as "text (URL)" so nothing is lost
+   * when the HTML part is not rendered, images keep their alt text
+   * (tracking pixels and spacer images are dropped), block elements
+   * become line breaks, list items get a dash, entities are decoded
+   * and long lines are wrapped without cutting words, so URLs and the
+   * signed tracking links inside them stay whole.
+   *
+   * @param string $html HTML fragment or document.
+   * @return string Plain text.
+   * @since 1.0.223
+   */
+  public static function mailpn_html_to_plain_text($html) {
+    $text = (string) $html;
+    if (trim($text) === '') {
+      return '';
+    }
+    // Parts that are never message content.
+    $text = preg_replace('/<(head|style|script)\b[^>]*>.*?<\/\1>/is', '', $text);
+    // Tracking pixels and spacer images carry no content: drop them
+    // before the alt-text pass so they leave no trace in the text part.
+    $text = preg_replace('/<img\b[^>]*\b(?:width|height)\s*=\s*["\']?1["\']?(?=[\s\/>])[^>]*>/i', '', $text);
+    // Links: keep the destination readable next to the link text.
+    $text = preg_replace_callback(
+      '/<a\b[^>]*\bhref\s*=\s*(["\'])(.*?)\1[^>]*>(.*?)<\/a>/is',
+      function ($matches) {
+        $href = html_entity_decode(trim($matches[2]), ENT_QUOTES, 'UTF-8');
+        $label = trim(preg_replace('/\s+/', ' ', html_entity_decode(wp_strip_all_tags($matches[3]), ENT_QUOTES, 'UTF-8')));
+        if ($href === '' || $href === '#' || stripos($href, 'javascript:') === 0) {
+          return $label;
+        }
+        if (stripos($href, 'mailto:') === 0) {
+          $address = substr($href, 7);
+          return ($label === '' || strcasecmp($label, $address) === 0) ? $address : $label . ' (' . $address . ')';
+        }
+        if ($label === '') {
+          return $href;
+        }
+        if (strcasecmp($label, $href) === 0) {
+          return $href;
+        }
+        return $label . ' (' . $href . ')';
+      },
+      $text
+    );
+    // Images keep their alt text, if any; the tag itself goes.
+    $text = preg_replace('/<img\b[^>]*\balt\s*=\s*"([^"]*)"[^>]*>/i', ' $1 ', $text);
+    $text = preg_replace("/<img\b[^>]*\balt\s*=\s*'([^']*)'[^>]*>/i", ' $1 ', $text);
+    $text = preg_replace('/<img\b[^>]*>/i', '', $text);
+    // Breaks from the block structure.
+    $text = preg_replace('/<br\s*\/?>/i', "\n", $text);
+    $text = preg_replace('/<li\b[^>]*>/i', "\n- ", $text);
+    $text = preg_replace('/<\/(p|div|h[1-6]|blockquote|ul|ol|table|section|article)>/i', "\n\n", $text);
+    $text = preg_replace('/<\/(li|tr)>/i', "\n", $text);
+    $text = preg_replace('/<\/(td|th)>/i', ' ', $text);
+    $text = wp_strip_all_tags($text);
+    $text = html_entity_decode($text, ENT_QUOTES, 'UTF-8');
+    $text = str_replace(["\r\n", "\r"], "\n", $text);
+    $text = str_replace("\xC2\xA0", ' ', $text);
+    $text = preg_replace('/[ \t]+/', ' ', $text);
+    $text = preg_replace('/^[ \t]+|[ \t]+$/m', '', $text);
+    $text = preg_replace('/\n{3,}/', "\n\n", $text);
+    $text = trim($text);
+    // Wrap long lines without cutting words, so URLs stay whole.
+    if ($text !== '') {
+      $lines = explode("\n", $text);
+      foreach ($lines as $i => $line) {
+        if (strlen($line) > 75) {
+          $lines[$i] = wordwrap($line, 75, "\n", false);
+        }
+      }
+      $text = implode("\n", $lines);
+    }
+    return $text;
+  }
+
+  /**
    * Process HTML content to add inline styles for WordPress buttons
    *
    * @param string $content HTML content
@@ -1078,7 +1201,8 @@ class MAILPN_Mailing {
                         <table align="center">
                           <tr>
                             <td align="center">
-                              <a href="<?php echo esc_url(add_query_arg(['mailpn_action' => 'popup_open', 'mailpn_popup' => 'userspn-profile-popup', 'mailpn_tab' => 'notifications', 'user_id' => $mailpn_user_to, '_wpnonce' => wp_create_nonce('mailpn_action_' . $mailpn_user_to)], home_url())); ?>"><small><?php esc_html_e('Manage subscription', 'mailpn'); ?></small></a>
+                              <?php // Signed token, not a nonce: this link is opened logged out, long after any nonce has expired; the popup_open handler verifies the token. ?>
+                              <a href="<?php echo esc_url(add_query_arg(['mailpn_action' => 'popup_open', 'mailpn_popup' => 'userspn-profile-popup', 'mailpn_tab' => 'notifications', 'user_id' => $mailpn_user_to, 't' => wp_hash('popup|' . $mailpn_user_to)], home_url())); ?>"><small><?php esc_html_e('Manage subscription', 'mailpn'); ?></small></a>
                             </td>
                             
                             <td></td>
@@ -1725,7 +1849,10 @@ class MAILPN_Mailing {
                 $pause_timestamp = get_option('mailpn_queue_paused');
                 $paused_by_errors = get_option('mailpn_queue_paused_by_errors');
                 $consecutive_errors = get_option('mailpn_consecutive_errors_count', 0);
-                $consecutive_limit = get_option('mailpn_consecutive_errors_limit', 10);
+                $consecutive_limit = intval(get_option('mailpn_consecutive_errors_limit', 10));
+                if ($consecutive_limit <= 0) {
+                  $consecutive_limit = 10;
+                }
               ?>
               <div class="mailpn-status-paused">
                 <div class="mailpn-status-paused-header">
@@ -2165,6 +2292,7 @@ class MAILPN_Mailing {
     if (get_option('mailpn_queue_paused_by_errors')) {
       delete_option('mailpn_queue_paused');
       delete_option('mailpn_queue_paused_by_errors');
+      delete_option('mailpn_queue_paused_manual');
     }
 
     // 6. Clear mailpn_error option for this mail
@@ -2230,8 +2358,16 @@ class MAILPN_Mailing {
 
     $status_class = empty($queue_paused) ? 'mailpn-queue-btn-active' : 'mailpn-queue-btn-paused';
     $status_icon = empty($queue_paused) ? 'send' : 'pause_circle';
+
+    // Corporate colour: the site's configured MailPN colour, exposed
+    // as a CSS variable so the button follows each site's branding.
+    $mailpn_float_color = sanitize_hex_color((string) get_option('mailpn_links_color'));
+    $mailpn_float_style = '';
+    if (!empty($mailpn_float_color)) {
+      $mailpn_float_style = ' style="--mailpn-float-bg: ' . esc_attr($mailpn_float_color) . '"';
+    }
     ?>
-    <div id="mailpn-queue-status-float" class="mailpn-queue-float-button <?php echo esc_attr($status_class); ?>">
+    <div id="mailpn-queue-status-float" class="mailpn-queue-float-button <?php echo esc_attr($status_class); ?>"<?php echo $mailpn_float_style; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Attribute built from a sanitized hex colour only. ?>>
       <button type="button" class="mailpn-queue-float-btn" id="mailpn-open-queue-status" aria-label="<?php echo esc_attr(sprintf(/* translators: %d: number of pending emails. */ __('Open email queue status, %d pending', 'mailpn'), (int) $total_pending)); ?>">
         <i class="material-icons-outlined" aria-hidden="true"><?php echo esc_html($status_icon); ?></i>
         <span class="mailpn-queue-count"><?php echo esc_html($total_pending); ?></span>
@@ -2259,6 +2395,44 @@ class MAILPN_Mailing {
     return $mailpn_return_string;
   }
 
+  /**
+   * Whether a PHPMailer error is a temporary SMTP rejection (relay
+   * throttling, rate limiting or a refused MAIL FROM), as opposed to
+   * a permanent failure for that recipient. Temporary rejections hit
+   * every recipient equally, so the queue pauses and retries later
+   * instead of dropping recipients one by one.
+   *
+   * @param string $error_message PHPMailer ErrorInfo text.
+   * @return bool
+   */
+  public static function mailpn_is_temporary_smtp_error($error_message) {
+    if (!is_string($error_message) || $error_message === '') {
+      return false;
+    }
+
+    // SMTP 45x replies are temporary by definition (rate limiting
+    // replies such as 450/451 4.7.1 included).
+    if (preg_match('/\b45[0-2]\b/', $error_message)) {
+      return true;
+    }
+
+    $temporary_needles = [
+      'ratelimit',
+      'rate limit',
+      'too many messages',
+      'try again later',
+      'temporarily deferred',
+      'mail from command failed',
+    ];
+    foreach ($temporary_needles as $needle) {
+      if (stripos($error_message, $needle) !== false) {
+        return true;
+      }
+    }
+
+    return false;
+  }
+
   public function mailpn_queue_process() {
     $mailpn_queue = get_option('mailpn_queue');
     $mailpn_queue_paused = get_option('mailpn_queue_paused');
@@ -2276,9 +2450,16 @@ class MAILPN_Mailing {
     $mails_sent_every_ten_minutes = get_option('mailpn_sent_every_ten_minutes', 5);
     $mails_sent_every_day = get_option('mailpn_sent_every_day', 500);
 
-    // Get consecutive errors counter and limit
+    // Get consecutive errors counter and limit. The stored limit can
+    // be an empty string when the settings field was saved blank;
+    // intval('') is 0 and the "limit > 0" check below would then
+    // disable the circuit breaker entirely, so an empty or invalid
+    // stored value falls back to the documented default of 10.
     $consecutive_errors_count = get_option('mailpn_consecutive_errors_count', 0);
     $consecutive_errors_limit = intval(get_option('mailpn_consecutive_errors_limit', 10));
+    if ($consecutive_errors_limit <= 0) {
+      $consecutive_errors_limit = 10;
+    }
 
     if (!empty($mailpn_queue)) {
       if (empty($mailpn_queue_paused)) {
@@ -2349,6 +2530,26 @@ class MAILPN_Mailing {
                 // Don't increment error counter for validation issues
                 // The email will be removed from queue below (continues processing)
               } else {
+                // A temporary SMTP rejection (relay throttling such as
+                // a 450/451 rate limit, or a refused MAIL FROM) is not
+                // this recipient's fault: pause the queue at once and
+                // keep the recipient queued for a later retry instead
+                // of dropping them and burning through the whole queue
+                // against a relay that is refusing everything.
+                $mailpn_last_smtp_error = '';
+                if (isset($GLOBALS['mailpn_last_error']) && is_array($GLOBALS['mailpn_last_error']) && isset($GLOBALS['mailpn_last_error']['phpmailer_error'])) {
+                  $mailpn_last_smtp_error = (string) $GLOBALS['mailpn_last_error']['phpmailer_error'];
+                }
+                if ($mailpn_last_smtp_error !== '' && self::mailpn_is_temporary_smtp_error($mailpn_last_smtp_error)) {
+                  update_option('mailpn_queue_paused', time());
+                  update_option('mailpn_queue_paused_by_errors', time());
+                  // Automatic pause: it keeps the 24-hour auto-expiry,
+                  // so any stale manual-pause flag must not apply.
+                  delete_option('mailpn_queue_paused_manual');
+                  update_option('mailpn_queue', $mailpn_queue);
+                  return false;
+                }
+
                 // Real sending error: increment consecutive errors counter
                 $consecutive_errors_count++;
                 update_option('mailpn_consecutive_errors_count', $consecutive_errors_count);
@@ -2358,6 +2559,8 @@ class MAILPN_Mailing {
                   // Pause the queue
                   update_option('mailpn_queue_paused', time());
                   update_option('mailpn_queue_paused_by_errors', time());
+                  // Automatic pause: keeps the 24-hour auto-expiry.
+                  delete_option('mailpn_queue_paused_manual');
 
                   // Send email to admin
                   $admin_email = get_option('admin_email');
@@ -2428,6 +2631,9 @@ Site: %4$s', 'mailpn' ),
 
                 if ($mailpn_mails_sent_today >= ($mails_sent_every_day - $mails_sent_every_ten_minutes)) {
                   update_option('mailpn_queue_paused', strtotime('now'));
+                  // Automatic daily-limit pause: it is expected to
+                  // clear the next day, so it is not a manual pause.
+                  delete_option('mailpn_queue_paused_manual');
                 }
 
                 return true;
@@ -2464,8 +2670,18 @@ Site: %4$s', 'mailpn' ),
           }
         }
       }else{
-        if (($mailpn_queue_paused + DAY_IN_SECONDS) < time()) {
+        // A manual pause (an admin pressed Pause) never expires on
+        // its own: only an explicit resume lifts it. The 24-hour
+        // auto-expiry below exists for the automatic pauses (daily
+        // limit / error brake), which are expected to clear the
+        // next day. Applying it to every pause silently resumed a
+        // queue an admin had ordered to stay paused (campaign
+        // 19449 on padresenlanube.com, 2026-12-27: the error-brake
+        // pause of 2026-12-26 11:38 CET expired after 24 hours and
+        // the ten-minute cron sent 25 more emails).
+        if (!get_option('mailpn_queue_paused_manual') && ($mailpn_queue_paused + DAY_IN_SECONDS) < time()) {
           delete_option('mailpn_queue_paused');
+          delete_option('mailpn_queue_paused_by_errors');
           delete_option('mailpn_mails_sent_today');
         }
       }
@@ -2589,7 +2805,7 @@ Site: %4$s', 'mailpn' ),
       // Check if user is blocked before adding to queue
       if (is_numeric($user_id)) {
         // Check notification status
-        if (class_exists('USERSPN') && get_user_meta($user_id, 'userspn_notifications', true) != 'on') {
+        if (class_exists('USERSPN') && metadata_exists('user', $user_id, 'userspn_notifications') && get_user_meta($user_id, 'userspn_notifications', true) != 'on') {
           $mailpn_type = get_post_meta($mail_id, 'mailpn_type', true);
           $mailpn_system_types = ['email_password_reset', 'email_verify_code', 'email_welcome'];
           if (!in_array($mailpn_type, $mailpn_system_types, true)) {
@@ -2627,12 +2843,24 @@ Site: %4$s', 'mailpn' ),
   public function mailpn_once_mailed($mail_id, $user_id, $mailpn_once, $mailpn_type) {
     if (!empty($user_id)) {
       if ($mailpn_type != 'email_verify_code') {
+        // Only a successful send counts for the once-only rule (1.0.217).
+        // A record left by a failed attempt (for example a relay rate-limit
+        // rejection) carries a non-empty mailpn_rec_error and must not block
+        // a later retry. The insert helper skips empty meta values, so a
+        // successful record may have no mailpn_rec_error row at all: success
+        // is therefore "error is empty OR the meta does not exist", the same
+        // definition the resend-errors paths use via empty( get_post_meta() ).
+        $mailpn_success_clause = [
+          'relation' => 'OR',
+          ['key' => 'mailpn_rec_error', 'value' => '', 'compare' => '='],
+          ['key' => 'mailpn_rec_error', 'compare' => 'NOT EXISTS'],
+        ];
         if ($mailpn_once) {
-          if (!empty($mailpn_type) && !empty(get_posts(['fields' => 'ids', 'numberposts' => -1, 'post_type' => 'mailpn_rec', 'post_status' => 'publish', 'meta_query' => ['relation'  => 'AND', ['key' => 'mailpn_rec_type', 'value' => $mailpn_type, ], ['key' => 'mailpn_rec_to', 'value' => $user_id, ], ], 'orderby' => 'ID', 'order' => 'ASC', ]))) {
+          if (!empty($mailpn_type) && !empty(get_posts(['fields' => 'ids', 'numberposts' => -1, 'post_type' => 'mailpn_rec', 'post_status' => 'publish', 'meta_query' => ['relation'  => 'AND', ['key' => 'mailpn_rec_type', 'value' => $mailpn_type, ], ['key' => 'mailpn_rec_to', 'value' => $user_id, ], $mailpn_success_clause, ], 'orderby' => 'ID', 'order' => 'ASC', ]))) {
             return true;
           }
         }else{
-          if (((!empty($mail_id) && in_array(get_post_meta($mail_id, 'mailpn_type', true), ['email_one_time', 'email_welcome', 'newsletter_welcome', 'woo_product_buyers'])) || (in_array(get_post_meta($mail_id, 'mailpn_type', true), ['email_coded']) && get_post_meta($mail_id, 'mailpn_email_coded_once', true) == 'on')) && get_posts(['fields' => 'ids', 'numberposts' => -1, 'post_type' => 'mailpn_rec', 'post_status' => 'publish', 'meta_query' => ['relation'  => 'AND', ['key' => 'mailpn_rec_mail_id', 'value' => $mail_id, ], ['key' => 'mailpn_rec_to', 'value' => $user_id, ], ], 'orderby' => 'ID', 'order' => 'ASC', ])) {
+          if (((!empty($mail_id) && in_array(get_post_meta($mail_id, 'mailpn_type', true), ['email_one_time', 'email_welcome', 'newsletter_welcome', 'woo_product_buyers'])) || (in_array(get_post_meta($mail_id, 'mailpn_type', true), ['email_coded']) && get_post_meta($mail_id, 'mailpn_email_coded_once', true) == 'on')) && get_posts(['fields' => 'ids', 'numberposts' => -1, 'post_type' => 'mailpn_rec', 'post_status' => 'publish', 'meta_query' => ['relation'  => 'AND', ['key' => 'mailpn_rec_mail_id', 'value' => $mail_id, ], ['key' => 'mailpn_rec_to', 'value' => $user_id, ], $mailpn_success_clause, ], 'orderby' => 'ID', 'order' => 'ASC', ])) {
             return true;
           }
         }
@@ -2934,7 +3162,7 @@ Site: %4$s', 'mailpn' ),
       }
 
       // Check notification status
-      if (class_exists('USERSPN') && get_user_meta($user_id, 'userspn_notifications', true) != 'on') {
+      if (class_exists('USERSPN') && metadata_exists('user', $user_id, 'userspn_notifications') && get_user_meta($user_id, 'userspn_notifications', true) != 'on') {
         continue;
       }
 

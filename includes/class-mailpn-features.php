@@ -769,6 +769,14 @@ class MAILPN_Features {
       'meta_value' => $mail_id,
     ]);
     foreach ((array) $rec_ids as $rec_id) {
+      // Only a successful send counts as already sent (1.0.217): a record
+      // with a non-empty mailpn_rec_error is a failed attempt, so a held
+      // recipient whose sample send was rejected still gets the winner.
+      // A missing error meta means success (the insert helper skips empty
+      // meta values), which empty() already covers here.
+      if (!empty(get_post_meta($rec_id, 'mailpn_rec_error', true))) {
+        continue;
+      }
       if (get_post_timestamp($rec_id) >= $started - 120) {
         $sent[(string) get_post_meta($rec_id, 'mailpn_rec_to', true)] = true;
       }
@@ -1211,9 +1219,9 @@ class MAILPN_Features {
         )); ?>
       </p>
       <?php if ($state === 'testing' && current_user_can('manage_options')) : ?>
-        <p><a class="button" href="<?php echo esc_url(wp_nonce_url(admin_url('admin-post.php?action=mailpn_ab_action&do=decide&mail_id=' . $mail_id), 'mailpn_ab_action_' . $mail_id)); ?>"><?php esc_html_e('Decide winner now and send the rest', 'mailpn'); ?></a></p>
+        <p><a class="mailpn-btn mailpn-btn-mini" href="<?php echo esc_url(wp_nonce_url(admin_url('admin-post.php?action=mailpn_ab_action&do=decide&mail_id=' . $mail_id), 'mailpn_ab_action_' . $mail_id)); ?>"><?php esc_html_e('Decide winner now and send the rest', 'mailpn'); ?></a></p>
       <?php elseif (in_array($state, ['done', 'skipped'], true) && current_user_can('manage_options')) : ?>
-        <p><a class="button" href="<?php echo esc_url(wp_nonce_url(admin_url('admin-post.php?action=mailpn_ab_action&do=reset&mail_id=' . $mail_id), 'mailpn_ab_action_' . $mail_id)); ?>"><?php esc_html_e('Reset test (allow a new A/B test on next send)', 'mailpn'); ?></a></p>
+        <p><a class="mailpn-btn mailpn-btn-mini mailpn-btn-transparent" href="<?php echo esc_url(wp_nonce_url(admin_url('admin-post.php?action=mailpn_ab_action&do=reset&mail_id=' . $mail_id), 'mailpn_ab_action_' . $mail_id)); ?>"><?php esc_html_e('Reset test (allow a new A/B test on next send)', 'mailpn'); ?></a></p>
       <?php endif; ?>
     <?php endif; ?>
     <?php

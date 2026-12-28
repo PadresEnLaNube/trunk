@@ -40,6 +40,8 @@ foreach ($roles->role_objects as $role) {
 }
 
 // Clear scheduled cron events
+wp_clear_scheduled_hook('mailpn_spam_scan_cron');
+wp_clear_scheduled_hook('mailpn_bounce_process_cron');
 wp_clear_scheduled_hook('mailpn_cron_daily');
 wp_clear_scheduled_hook('mailpn_cron_ten_minutes');
 wp_clear_scheduled_hook('mailpn_cron_weekly');
@@ -70,6 +72,7 @@ foreach ($old_logs as $log) {
 $wpdb->query("DROP TABLE IF EXISTS {$wpdb->prefix}mailpn_click_tracking");
 $wpdb->query("DROP TABLE IF EXISTS {$wpdb->prefix}mailpn_suppression");
 $wpdb->query("DROP TABLE IF EXISTS {$wpdb->prefix}mailpn_notification_queue");
+$wpdb->query("DROP TABLE IF EXISTS {$wpdb->prefix}mailpn_bounce_log");
 
 // Flush rewrite rules
 flush_rewrite_rules();

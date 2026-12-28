@@ -1,0 +1,5592 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Filkers WooCommerce Marketing\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-07-31 14:12+0000\n"
+"PO-Revision-Date: 2026-12-28 07:00+0100\n"
+"Last-Translator: \n"
+"Language-Team: Español\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: filkers\n"
+"X-Generator: PN suite i18n batch (machine first pass) 2026-12-28\n"
+"X-Loco-Version: 2.8.9; wp-7.1.2; php-8.3.33\n"
+
+msgid "\""
+msgstr "\""
+
+msgid "%d click"
+msgid_plural "%d clicks"
+msgstr[0] "%d クリック"
+
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d 日"
+
+msgid "%d day ago"
+msgid_plural "%d days ago"
+msgstr[0] "%d 日前"
+
+msgid "%d days"
+msgstr "%d 日"
+
+msgid "%d emails pending in queue"
+msgstr "%d メールがキューで保留中です"
+
+msgid "%d error occurred during sending."
+msgid_plural "%d errors occurred during sending."
+msgstr[0] "送信中に%dエラーが発生しました。"
+
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d時間"
+
+msgid "%d hour ago"
+msgid_plural "%d hours ago"
+msgstr[0] "%d 時間前"
+
+msgid "%d hours"
+msgstr "%d時間"
+
+msgid "%d min"
+msgstr "%d分"
+
+msgid "%d minute ago"
+msgid_plural "%d minutes ago"
+msgstr[0] "%d 分前"
+
+msgid "%d month"
+msgid_plural "%d months"
+msgstr[0] "%d月"
+
+msgid "%d recipients"
+msgstr "%d 受信者"
+
+msgid "%d sent"
+msgstr "%d が送信されました"
+
+msgid "%d user"
+msgid_plural "%d users"
+msgstr[0] "%d ユーザー"
+
+msgid "%d user(s) have been assigned the %s role."
+msgstr "%d ユーザーには、%s ロールが割り当てられています。"
+
+msgid "%d user(s) have been removed from the %s role."
+msgstr "%d ユーザーが %s ロールから削除されました。"
+
+msgid "%d week"
+msgid_plural "%d weeks"
+msgstr[0] "%d 週間"
+
+msgid "%s hour"
+msgid_plural "%s hours"
+msgstr[0] "%s時間"
+
+msgid "%s minute"
+msgid_plural "%s minutes"
+msgstr[0] "%s分"
+
+msgid "%s slug"
+msgstr "%sナメクジ"
+
+msgid "(dynamic)"
+msgstr "(動的)"
+
+msgid "(from mail template)"
+msgstr "(メールテンプレートより)"
+
+msgid "... and %d more"
+msgstr "...そして %d 詳細"
+
+msgid "1 year"
+msgstr "1年"
+
+msgid "24 h"
+msgstr "24時間"
+
+msgid "30 days"
+msgstr "30日"
+
+msgid "7 days"
+msgstr "7日間"
+
+msgid "[%s] Email sending stopped due to consecutive errors"
+msgstr "[%s] 連続エラーによりメール送信が停止しました"
+
+msgid "Abandoned Cart"
+msgstr "放棄されたカート"
+
+msgid "Abandoned cart email"
+msgstr "カート放棄メール"
+
+msgid "Accept and resend"
+msgstr "受け入れて再送信する"
+
+msgid "Account verification code"
+msgstr "アカウント確認コード"
+
+msgid "Action"
+msgstr "アクション"
+
+msgid "Actions"
+msgstr "アクション"
+
+msgid "Activate"
+msgstr "アクティブ化する"
+
+msgid "Activating..."
+msgstr "アクティブ化中..."
+
+msgid "Active"
+msgstr "アクティブ"
+
+msgid "Active — triggered automatically by events."
+msgstr "アクティブ — イベントによって自動的にトリガーされます。"
+
+msgid ""
+"Add a TXT record to your DNS: \"v=spf1 mx a ~all\" or contact your hosting "
+"provider to configure SPF."
+msgstr ""
+"DNS に TXT レコード「v=spf1 mx a ~all」を追加するか、ホスティング プロバイダーに連絡して SPF を構成してください。"
+
+msgid "Add audio"
+msgstr "音声を追加する"
+
+msgid "Add audios"
+msgstr "音声を追加する"
+
+msgid "Add custom CSS rules for the plugin front-end elements."
+msgstr "プラグインのフロントエンド要素にカスタム CSS ルールを追加します。"
+
+msgid "Add element"
+msgstr "要素の追加"
+
+msgid "Add file"
+msgstr "ファイルを追加"
+
+msgid "Add files"
+msgstr "ファイルを追加する"
+
+msgid "Add image"
+msgstr "画像を追加"
+
+msgid "Add images"
+msgstr "画像を追加する"
+
+msgid "Add legal information and company details"
+msgstr "法的情報と会社の詳細を追加する"
+
+msgid "Add New Mail category"
+msgstr "新しいメールカテゴリを追加"
+
+msgid "Add new Mail record"
+msgstr "新しいメールレコードを追加"
+
+msgid "Add New Mail Record category"
+msgstr "新しいメールレコードカテゴリを追加"
+
+msgid "Add new Mail template"
+msgstr "新しいメールテンプレートを追加"
+
+msgid "Add video"
+msgstr "ビデオを追加"
+
+msgid "Add videos"
+msgstr "動画を追加する"
+
+msgid "Advanced Header Analysis"
+msgstr "高度なヘッダー分析"
+
+msgid "Advanced Header Analysis (Optional)"
+msgstr "高度なヘッダー分析 (オプション)"
+
+msgid "AJAX type not specified"
+msgstr "AJAX タイプが指定されていません"
+
+msgid ""
+"All design changes are reflected instantly in both desktop and mobile views."
+msgstr "すべてのデザイン変更は、デスクトップ ビューとモバイル ビューの両方に即座に反映されます。"
+
+msgid "All done! You have been unsubscribed."
+msgstr "すべて完了しました！購読を解除されました。"
+
+msgid "All Mail categories"
+msgstr "すべてのメールカテゴリ"
+
+msgid "All Mail Record categories"
+msgstr "すべてのメール記録カテゴリ"
+
+msgid "All Mail records"
+msgstr "すべてのメール記録"
+
+msgid "All Mail templates"
+msgstr "すべてのメールテンプレート"
+
+msgid "All mail templates"
+msgstr "すべてのメールテンプレート"
+
+msgid "All mail types"
+msgstr "すべてのメールの種類"
+
+msgid "All rights reserved"
+msgstr "無断転載を禁じます"
+
+msgid "All time"
+msgstr "ずっと"
+
+msgid "All users"
+msgstr "すべてのユーザー"
+
+msgid "All-time trend"
+msgstr "オールタイムトレンド"
+
+msgid ""
+"Allow specific email addresses to receive emails even if their domain is "
+"excluded."
+msgstr "ドメインが除外されている場合でも、特定の電子メール アドレスが電子メールを受信できるようにします。"
+
+msgid ""
+"Also there are new contents to be published in the future and sent by email."
+msgstr "今後公開・メール配信予定の新しいコンテンツもございます。"
+
+msgid "Alternative background color"
+msgstr "代替の背景色"
+
+msgid "Alternative border color"
+msgstr "代替の境界線の色"
+
+msgid "Alternative color"
+msgstr "代替色"
+
+msgid "An error has occurred. Please try again in a few minutes."
+msgstr "エラーが発生しました。数分後にもう一度試してください。"
+
+msgid "An error occurred while checking the Mail."
+msgstr "メールチェック中にエラーが発生しました。"
+
+msgid "An error occurred while getting the errors list."
+msgstr "エラーリストの取得中にエラーが発生しました。"
+
+msgid "An error occurred while resending the errors."
+msgstr "エラーの再送信中にエラーが発生しました。"
+
+msgid "An error occurred while resending the mail."
+msgstr "メールの再送信中にエラーが発生しました。"
+
+msgid "Analyze Headers"
+msgstr "ヘッダーの分析"
+
+msgid ""
+"Analyze your email configuration to ensure maximum deliverability and avoid "
+"spam filters. This tool checks DNS records (SPF, DKIM, DMARC), blacklists, "
+"and email content."
+msgstr ""
+"電子メールの構成を分析して、最大限の到達性を確保し、スパム フィルターを回避します。このツールは、DNS レコード "
+"(SPF、DKIM、DMARC)、ブラックリスト、および電子メールの内容をチェックします。"
+
+msgid "Analyzing email configuration..."
+msgstr "電子メール構成を分析しています..."
+
+msgid "and spacing to match your brand."
+msgstr "ブランドに合わせて間隔をあけます。"
+
+msgid "Any content you publish in the post type selected will be sent."
+msgstr "選択した投稿タイプで公開したコンテンツはすべて送信されます。"
+
+msgid "Are you sure you want to clear the error log?"
+msgstr "エラー ログをクリアしてもよろしいですか?"
+
+msgid ""
+"Are you sure you want to hide the banner image? You can re-enable it in "
+"System settings."
+msgstr "バナー画像を非表示にしてもよろしいですか?システム設定で再度有効にすることができます。"
+
+msgid "Are you sure you want to remove this email from the queue?"
+msgstr "このメールをキューから削除してもよろしいですか?"
+
+msgid ""
+"Are you sure you want to resume the queue? Make sure you have fixed the "
+"issue that caused the errors."
+msgstr "キューを再開してもよろしいですか? Make エラーの原因となった問題は解決しました。"
+
+msgid "Assign %s Role"
+msgstr "%s 役割の割り当て"
+
+msgid "Atleast 8 Character"
+msgstr "少なくとも 8 文字"
+
+msgid "Auto-delete old mail records"
+msgstr "古いメール記録を自動削除する"
+
+msgid ""
+"Automatically checks your email configuration including DNS records (SPF, "
+"DKIM, DMARC, MX), SMTP settings, and sender configuration. Provides a "
+"deliverability score (0-100) and specific recommendations for improving "
+"email delivery and avoiding spam filters."
+msgstr ""
+"DNS レコード (SPF、DKIM、DMARC、MX)、SMTP 設定、送信者の構成などの電子メール構成を自動的にチェックします。到達性スコア (0 "
+"～ 100) と、電子メール配信を改善し、スパム フィルターを回避するための具体的な推奨事項を提供します。"
+
+msgid ""
+"Automatically delete mail records older than the specified number of days to"
+" save database space."
+msgstr "データベーススペースを節約するために、指定した日数より古いメールレコードを自動的に削除します。"
+
+msgid ""
+"Automatically wrap all WooCommerce emails (order confirmations, shipping "
+"notifications, etc.) with the MailPN email template. Requires WooCommerce "
+"plugin to be active. Adds header/footer, applies custom styling, and logs "
+"all sends."
+msgstr ""
+"すべての WooCommerce メール (注文確認、発送通知など) を MailPN メール テンプレートで自動的にラップします。 "
+"WooCommerce プラグインをアクティブにする必要があります。ヘッダー/フッターを追加し、カスタム "
+"スタイルを適用し、すべての送信をログに記録します。"
+
+msgid ""
+"Automatically wrap all WordPress core emails (password change, email change,"
+" admin notifications, etc.) with the MailPN email template. Adds "
+"header/footer, makes links clickable, removes [Site Name] from subjects, and"
+" logs all sends."
+msgstr ""
+"すべての WordPress コア電子メール (パスワード変更、電子メール変更、管理者通知など) を MailPN 電子メール "
+"テンプレートで自動的にラップします。ヘッダー/フッターを追加し、リンクをクリック可能にし、件名から [Site Name] "
+"を削除し、すべての送信をログに記録します。"
+
+msgid "Back"
+msgstr "戻る"
+
+msgid "Background color for buttons in emails. Default: #2271b1"
+msgstr "メール内のボタンの背景色。デフォルト: #2271b1"
+
+msgid "Background color for email footer section. Default: #ffffff (white)"
+msgstr "電子メールのフッターセクションの背景色。デフォルト: #ffffff (白)"
+
+msgid "Background color for email header section. Default: #ffffff (white)"
+msgstr "電子メールのヘッダー セクションの背景色。デフォルト: #ffffff (白)"
+
+msgid "Background color for the email content. Default: #ffffff (white)"
+msgstr "電子メールコンテンツの背景色。デフォルト: #ffffff (白)"
+
+msgid "Base font size for desktop email viewing. Default: 14px"
+msgstr "デスクトップ電子メール表示の基本フォント サイズ。デフォルト: 14ピクセル"
+
+msgid ""
+"Base font size for mobile email viewing (screens under 600px). Default: 14px"
+msgstr "モバイル電子メール表示の基本フォント サイズ (600 ピクセル未満の画面)。デフォルト: 14ピクセル"
+
+msgid "Based on current rate limit:"
+msgstr "現在のレート制限に基づく:"
+
+msgid "Batch"
+msgstr "バッチ"
+
+msgid "Blacklist Check"
+msgstr "ブラックリストチェック"
+
+msgid ""
+"Border radius for buttons. 0 = square, higher values = more rounded. "
+"Default: 4px"
+msgstr "ボタンの境界線の半径。 0 = 正方形、値が大きいほど丸みを帯びます。デフォルト: 4px"
+
+msgid "Button Background Color"
+msgstr "ボタンの背景色"
+
+msgid "Button Border Radius (px)"
+msgstr "ボタンの境界線の半径 (px)"
+
+msgid "Button Example"
+msgstr "ボタンの例"
+
+msgid "Button Text Color"
+msgstr "ボタンのテキストの色"
+
+msgid "Cancel"
+msgstr "キャンセル"
+
+msgid "Changes will be reflected in"
+msgstr "変更は以下に反映されます"
+
+msgid "Check Deliverability"
+msgstr "到達性の確認"
+
+msgid ""
+"Check our documentation or use the tooltips throughout the interface for "
+"guidance."
+msgstr "ドキュメントを確認するか、インターフェース全体のツールチップを使用してガイダンスを取得してください。"
+
+msgid "Clear Log"
+msgstr "ログをクリアする"
+
+msgid "Clearing..."
+msgstr "クリア中..."
+
+msgid "Click \"Open Mail-Tester\" to get a unique test email address"
+msgstr "[Open Mail-Tester] をクリックして、一意のテスト電子メール アドレスを取得します。"
+
+msgid ""
+"Click \"Resend errors\" button below to retry sending to all failed "
+"recipients."
+msgstr "失敗したすべての受信者に送信を再試行するには、下の [エラーを再送信] ボタンをクリックします。"
+
+msgid "Click rate (%s)"
+msgstr "クリック率 (%s)"
+
+msgid "Click Statistics"
+msgstr "クリック統計"
+
+msgid "Click tracking table not available."
+msgstr "クリック追跡テーブルは使用できません。"
+
+msgid "Clicked URL"
+msgstr "クリックされたURL"
+
+msgid "Clicks"
+msgstr "クリック数"
+
+msgid "Clicks (%s)"
+msgstr "クリック数 (%s)"
+
+msgid "Clicks by URL"
+msgstr "URL別のクリック数"
+
+msgid "Clicks Details"
+msgstr "クリック数の詳細"
+
+msgid "Close"
+msgstr "閉じる"
+
+msgid "Color for links in emails. Default: #2271b1"
+msgstr "メール内のリンクの色。デフォルト: #2271b1"
+
+msgid "Color schemes"
+msgstr "配色"
+
+msgid "Colors"
+msgstr "色"
+
+msgid "Configure Email Contents"
+msgstr "メールの内容を設定する"
+
+msgid "Configure Return-Path header for better bounce handling."
+msgstr "バウンス処理を改善するには、Return-Path ヘッダーを構成します。"
+
+msgid "Configure sender name and email address"
+msgstr "送信者名とメールアドレスを設定する"
+
+msgid "Configure SMTP host, port, and security"
+msgstr "SMTP ホスト、ポート、セキュリティを構成する"
+
+msgid ""
+"Configure SMTP in Settings → SMTP Configuration. Use services like Gmail, "
+"SendGrid, or Mailgun for better deliverability."
+msgstr ""
+"「設定」→「SMTP 構成」で SMTP を構成します。配信率を向上させるには、Gmail、SendGrid、Mailgun "
+"などのサービスを使用します。"
+
+msgid ""
+"Configure SMTP settings to ensure reliable email delivery. Connect to Gmail,"
+" Outlook, or any custom SMTP server."
+msgstr ""
+"信頼性の高い電子メール配信を確保するには、SMTP 設定を構成します。 Gmail、Outlook、または任意のカスタム SMTP "
+"サーバーに接続します。"
+
+msgid "Configure the design of the plugin."
+msgstr "プラグインのデザインを設定します。"
+
+msgid ""
+"Configure the URL slugs for the custom post types registered by this plugin."
+msgstr "このプラグインによって登録されたカスタム投稿タイプの URL スラッグを構成します。"
+
+msgid ""
+"Configure your SMTP server settings for sending emails. To set up SMTP: 1) "
+"Enable SMTP by checking the \"Enable SMTP\" checkbox, 2) Enter your SMTP "
+"Host (e.g., smtp.gmail.com for Gmail, smtp.mail.yahoo.com for Yahoo), 3) Set"
+" the SMTP Port (commonly 587 for TLS or 465 for SSL), 4) Select the Security"
+" type (TLS, SSL, or None), 5) If your server requires authentication, enable"
+" \"SMTP Authentication\" and enter your Username and Password (for Gmail, "
+"you must use an App Password, not your regular password), 6) Optionally set "
+"the From Email and From Name that will appear as the sender. After "
+"configuration, test your settings by sending a test email."
+msgstr ""
+"電子メールを送信するための SMTP サーバー設定を構成します。 SMTP を設定するには: 1) [SMTP を有効にする] "
+"チェックボックスをオンにして SMTP を有効にします。 2) SMTP ホストを入力します (例: Gmail の場合は "
+"smtp.gmail.com、Yahoo の場合は smtp.mail.yahoo.com)。 3) SMTP ポートを設定します (通常、TLS "
+"の場合は 587、SSL の場合は 465)。 4) セキュリティの種類を選択します (TLS、SSL、またはなし)。 "
+"5)サーバーで認証が必要な場合は、「SMTP 認証」を有効にして、ユーザー名とパスワードを入力します (Gmail "
+"の場合は、通常のパスワードではなく、アプリ パスワードを使用する必要があります)。 6) "
+"必要に応じて、送信者として表示される差出人電子メールと差出人名を設定します。構成後、テスト電子メールを送信して設定をテストします。"
+
+msgid "Configured"
+msgstr "設定済み"
+
+msgid "Configured: %s"
+msgstr "Configured: %s"
+
+msgid "Consecutive errors"
+msgstr "Consecutive errors"
+
+msgid "Consecutive errors limit"
+msgstr "Consecutive errors limit"
+
+msgid ""
+"Consider adding a text/plain version alongside HTML for better compatibility"
+" and deliverability. Many spam filters prefer multipart emails."
+msgstr ""
+"互換性と配信性を向上させるために、HTML と一緒にテキスト/プレーン バージョンを追加することを検討してください。多くのスパム "
+"フィルターはマルチパート電子メールを好みます。"
+
+msgid ""
+"Consider disabling \"Enable open tracking\" in Settings → Email mechanics to"
+" improve deliverability. Spam filters penalize JavaScript in emails."
+msgstr ""
+"配信性を向上させるために、[設定] → [電子メールの仕組み] で [オープン トラッキングを有効にする] を無効にすることを検討してください。スパム "
+"フィルターは、電子メール内の JavaScript にペナルティを与えます。"
+
+msgid ""
+"Contact your email provider or hosting to enable DKIM signing. They will "
+"provide DNS records to add to your domain."
+msgstr ""
+"DKIM 署名を有効にするには、電子メール プロバイダーまたはホスティングに問い合わせてください。ドメインに追加する DNS レコードが提供されます。"
+
+msgid "Contact your hosting provider to configure MX records for your domain."
+msgstr "ドメインの MX レコードを構成するには、ホスティング プロバイダーに問い合わせてください。"
+
+msgid "Content"
+msgstr "内容"
+
+msgid "Content from mail template"
+msgstr "メールテンプレートの内容"
+
+msgid "Content from mail template (queued)"
+msgstr "メールテンプレートのコンテンツ（キューに入れられている）"
+
+msgid "Control sending rates and daily limits"
+msgstr "送信速度と 1 日あたりの制限を制御する"
+
+msgid "Cookie consent and GDPR compliance."
+msgstr "Cookie の同意と GDPR への準拠。"
+
+msgid "Copy the email address (e.g., test-xxxxx@srv1.mail-tester.com)"
+msgstr "電子メール アドレスをコピーします (例: test-xxxxx@srv1.mail-tester.com)"
+
+msgid ""
+"Could not detect SPF validation in headers. This might indicate the headers "
+"are incomplete."
+msgstr "ヘッダー内の SPF 検証を検出できませんでした。これは、ヘッダーが不完全であることを示している可能性があります。"
+
+msgid "CPT Slugs"
+msgstr "CPTナメクジ"
+
+msgid "Create and manage unlimited email templates"
+msgstr "無制限の電子メール テンプレートを作成および管理する"
+
+msgid "Create email templates under \"Mail\" menu"
+msgstr "「メール」メニューでメールテンプレートを作成します"
+
+msgid "Create new password"
+msgstr "新しいパスワードを作成する"
+
+msgid "Created Date"
+msgstr "作成日"
+
+msgid "CRM with AI-powered WhatsApp and Instagram chat."
+msgstr "AI を活用した WhatsApp および Instagram チャットを備えた CRM。"
+
+msgid "Custom CSS"
+msgstr "カスタムCSS"
+
+msgid "Custom Email"
+msgstr "カスタムメール"
+
+msgid "Custom Password reset email"
+msgstr "カスタムパスワードリセットメール"
+
+msgid "Custom reasons to receive email block"
+msgstr "電子メールをブロックする独自の理由"
+
+msgid "Customize Email Design"
+msgstr "電子メールのデザインをカスタマイズする"
+
+msgid ""
+"Customize the appearance of your emails including fonts, colors, and "
+"formats."
+msgstr "フォント、色、形式などの電子メールの外観をカスタマイズします。"
+
+msgid "Daily"
+msgstr "毎日"
+
+msgid "Date"
+msgstr "日付"
+
+msgid "Date and Time Sent"
+msgstr "送信日時"
+
+msgid "Date and time when email was sent"
+msgstr "メールが送信された日時"
+
+msgid "Date sent"
+msgstr "送信日"
+
+msgid "Date:"
+msgstr "日付:"
+
+msgid "Days"
+msgstr "日数"
+
+msgid "Days to keep mail records"
+msgstr "メール記録の保存日数"
+
+msgid "Default text color for email content. Default: #333333"
+msgstr "電子メールコンテンツのデフォルトのテキストの色。 Default: #333333"
+
+msgid ""
+"Default values are already optimized for good readability on both desktop "
+"and mobile devices."
+msgstr "デフォルト値は、デスクトップとモバイル デバイスの両方で読みやすいようにすでに最適化されています。"
+
+msgid "Delay unit"
+msgstr "Delay unit"
+
+msgid "Delay value"
+msgstr "Delay value"
+
+msgid "Deleted user"
+msgstr "削除されたユーザー"
+
+msgid "Deleted user."
+msgstr "削除されたユーザー。"
+
+msgid "Deliverability Analysis"
+msgstr "到達性分析"
+
+msgid "Deliverability Score"
+msgstr "到達性スコア"
+
+msgid "Deliverability Test from %s"
+msgstr "%s からの到達性テスト"
+
+msgid "Design"
+msgstr "デザイン"
+
+msgid "Desktop"
+msgstr "デスクトップ"
+
+msgid "Desktop Font Size (px)"
+msgstr "デスクトップのフォント サイズ (px)"
+
+msgid "DKIM record found"
+msgstr "DKIMレコードが見つかりました"
+
+msgid "DKIM record not found. DKIM helps prevent email spoofing."
+msgstr "DKIM レコードが見つかりません。 DKIM は電子メールのなりすましを防止します。"
+
+msgid "DKIM result not found in headers"
+msgstr "DKIM 結果がヘッダー内に見つかりません"
+
+msgid "DKIM Result: %s"
+msgstr "DKIM 結果: %s"
+
+msgid ""
+"DKIM signature not detected. Consider enabling DKIM signing for better email"
+" authentication."
+msgstr "DKIM 署名が検出されませんでした。電子メール認証を強化するには、DKIM 署名を有効にすることを検討してください。"
+
+msgid ""
+"DKIM signature verification failed. Ensure DKIM is properly configured on "
+"your email server."
+msgstr "DKIM 署名の検証に失敗しました。 DKIM が電子メール サーバー上で適切に構成されていることを確認してください。"
+
+msgid "DMARC not configured. Recommended for better deliverability."
+msgstr "DMARC が設定されていません。配信効率を向上させるために推奨されます。"
+
+msgid "DMARC policy configured"
+msgstr "DMARCポリシーが構成されました"
+
+msgid "DMARC Result: %s"
+msgstr "DMARC 結果: %s"
+
+msgid "DMARC validation failed. Review your DMARC policy and alignment."
+msgstr "DMARC 検証に失敗しました。 DMARC ポリシーと連携を確認します。"
+
+msgid "DNS Records"
+msgstr "DNSレコード"
+
+msgid "Draft"
+msgstr "草案"
+
+msgid "Dynamic content ($%s)"
+msgstr "動的コンテンツ ($%s)"
+
+msgid "Each day"
+msgstr "毎日"
+
+msgid "Each hour"
+msgstr "毎時間"
+
+msgid "Each month"
+msgstr "毎月"
+
+msgid "Each new content"
+msgstr "それぞれの新しいコンテンツ"
+
+msgid "Each week"
+msgstr "毎週"
+
+msgid "Each year"
+msgstr "毎年"
+
+msgid "Edit audio"
+msgstr "オーディオを編集する"
+
+msgid "Edit audios"
+msgstr "オーディオを編集する"
+
+msgid "Edit file"
+msgstr "ファイルを編集する"
+
+msgid "Edit files"
+msgstr "ファイルを編集する"
+
+msgid "Edit image"
+msgstr "画像の編集"
+
+msgid "Edit images"
+msgstr "画像を編集する"
+
+msgid "Edit Mail category"
+msgstr "メールカテゴリの編集"
+
+msgid "Edit Mail record"
+msgstr "メールレコードの編集"
+
+msgid "Edit Mail Record category"
+msgstr "メールレコードカテゴリの編集"
+
+msgid "Edit Mail template"
+msgstr "メールテンプレートの編集"
+
+msgid "Edit video"
+msgstr "ビデオを編集する"
+
+msgid "Edit videos"
+msgstr "ビデオを編集する"
+
+msgid ""
+"Effortlessly manage your email campaigns with our WordPress Email Management"
+" Plugin. Schedule, send, and track emails directly from your dashboard to "
+"engage your audience like never before."
+msgstr ""
+"WordPress 電子メール管理プラグインを使用すると、電子メール "
+"キャンペーンを簡単に管理できます。ダッシュボードから直接メールをスケジュール、送信、追跡して、これまでにない方法で視聴者を魅了します。"
+
+msgid "Email"
+msgstr "電子メール"
+
+msgid ""
+"Email added to queue for retry. It will be sent at the next processing "
+"cycle."
+msgstr "電子メールが再試行のためにキューに追加されました。次の処理サイクルで送信されます。"
+
+msgid "Email address"
+msgstr "メールアドレス"
+
+msgid "Email after purchase"
+msgstr "購入後のメール"
+
+msgid "Email Background Color"
+msgstr "メールの背景色"
+
+msgid "Email configuration error"
+msgstr "電子メール設定エラー"
+
+msgid "Email Configuration:"
+msgstr "電子メール設定:"
+
+msgid "Email content"
+msgstr "メール内容"
+
+msgid "Email content not available."
+msgstr "電子メールのコンテンツは利用できません。"
+
+msgid "Email contents"
+msgstr "メール内容"
+
+msgid "Email contents after password creation link"
+msgstr "パスワード作成後のメール内容リンク"
+
+msgid "Email contents after reset password link"
+msgstr "パスワードリセット後のメール内容リンク"
+
+msgid "Email contents before password creation link"
+msgstr "パスワード作成前のメール内容リンク"
+
+msgid "Email contents before reset password link"
+msgstr "パスワードリセット前のメール内容リンク"
+
+msgid "Email Deliverability Test"
+msgstr "電子メール到達性テスト"
+
+msgid "Email Design"
+msgstr "電子メールのデザイン"
+
+msgid "Email distribution"
+msgstr "メール配信"
+
+msgid "Email error log cleared successfully"
+msgstr "電子メールエラーログが正常にクリアされました"
+
+msgid "Email Font Family"
+msgstr "電子メールのフォント ファミリー"
+
+msgid "Email Headers"
+msgstr "電子メールのヘッダー"
+
+msgid "Email headers (From, Reply-To, CC, BCC)"
+msgstr "電子メールのヘッダー (差出人、返信先、CC、BCC)"
+
+msgid "Email HTML Content"
+msgstr "HTML コンテンツを電子メールで送信する"
+
+msgid "Email HTML content"
+msgstr "HTMLコンテンツを電子メールで送信する"
+
+msgid "Email legal address"
+msgstr "メールアドレス"
+
+msgid "Email max width (px)"
+msgstr "メールの最大幅 (px)"
+
+msgid "Email mechanics"
+msgstr "電子メールの仕組み"
+
+msgid "Email not found."
+msgstr "電子メールが見つかりません。"
+
+msgid "Email not sent. Errors have been found."
+msgstr "メールは送信されませんでした。エラーが見つかりました。"
+
+msgid "Email Notifications"
+msgstr "電子メール通知"
+
+msgid "Email plain text content"
+msgstr "プレーンテキストコンテンツを電子メールで送信する"
+
+msgid "Email Scanner - Test Email"
+msgstr "電子メール スキャナ - テスト電子メール"
+
+msgid "Email Security & Deliverability"
+msgstr "電子メールのセキュリティと到達性"
+
+msgid "Email sending failed"
+msgstr "メール送信に失敗しました"
+
+msgid "Email sent by email address."
+msgstr "電子メールは電子メールアドレスで送信されます。"
+
+msgid "Email sent from code"
+msgstr "コードから送信されたメール"
+
+msgid "Email Statistics"
+msgstr "電子メール統計"
+
+msgid "Email Subject"
+msgstr "メールの件名"
+
+msgid "Email subject line"
+msgstr "メールの件名"
+
+msgid "Email subtitle"
+msgstr "メールのサブタイトル"
+
+msgid "Email template is not available or not published"
+msgstr "メールテンプレートが利用できないか、公開されていません"
+
+msgid "Email Text Content"
+msgstr "メール本文の内容"
+
+msgid "Email type"
+msgstr "電子メールの種類"
+
+msgid "Email verification code"
+msgstr "メール認証コード"
+
+msgid "emails every 10 min"
+msgstr "10分ごとにメール"
+
+msgid "emails every 10 minutes"
+msgstr "10分ごとにメール"
+
+msgid "emails every ten minutes"
+msgstr "10分ごとにメールを送信する"
+
+msgid "Emails opened"
+msgstr "開封済みメール"
+
+msgid "Emails opened (%s)"
+msgstr "開封済みメール (%s)"
+
+msgid "Emails sent"
+msgstr "送信されたメール"
+
+msgid "emails sent"
+msgstr "送信されたメール"
+
+msgid "Emails sent (%s)"
+msgstr "送信されたメール (%s)"
+
+msgid "Emails sent as HTML only"
+msgstr "HTML としてのみ送信されるメール"
+
+msgid "Emails sent every ten minutes"
+msgstr "10分ごとにメールが送信される"
+
+msgid "emails/day"
+msgstr "メール/日"
+
+msgid "Enable click tracking"
+msgstr "クリック追跡を有効にする"
+
+msgid "Enable delayed sending"
+msgstr "遅延送信を有効にする"
+
+msgid "Enable if your SMTP server requires authentication."
+msgstr "SMTP サーバーが認証を必要とする場合に有効にします。"
+
+msgid "Enable open tracking"
+msgstr "オープントラッキングを有効にする"
+
+msgid "Enable SMTP"
+msgstr "SMTPを有効にする"
+
+msgid ""
+"Enable SMTP for sending emails instead of using the default mail() function."
+msgstr "デフォルトの mail() 関数を使用する代わりに、SMTP を有効にして電子メールを送信します。"
+
+msgid "Enhance your workflow with these companion plugins."
+msgstr "これらのコンパニオン プラグインを使用してワークフローを強化します。"
+
+msgid "Enter delay value"
+msgstr "遅延値を入力してください"
+
+msgid "Enter email or name..."
+msgstr "メールアドレスまたは名前を入力してください..."
+
+msgid "Enterprise legal name"
+msgstr "企業の正式名称"
+
+msgid "Error activating plugin."
+msgstr "プラグインの有効化中にエラーが発生しました。"
+
+msgid "Error Details"
+msgstr "エラーの詳細"
+
+msgid "Error exporting settings."
+msgstr "設定のエクスポート中にエラーが発生しました。"
+
+msgid "Error importing settings."
+msgstr "設定のインポート中にエラーが発生しました。"
+
+msgid "Error installing plugin."
+msgstr "プラグインのインストール中にエラーが発生しました。"
+
+msgid "Error log has been cleared"
+msgstr "エラーログがクリアされました"
+
+msgid "Error Message"
+msgstr "エラーメッセージ"
+
+msgid "Error message if email failed to send"
+msgstr "電子メールの送信に失敗した場合のエラー メッセージ"
+
+msgid "Error saving form."
+msgstr "フォームの保存中にエラーが発生しました。"
+
+msgid "Estimated completion: %s (%s)"
+msgstr "推定完了: %s (%s)"
+
+msgid "Estimated daily capacity"
+msgstr "1日の推定容量"
+
+msgid "Every 10 minutes"
+msgstr "10分ごと"
+
+msgid "Everybody will receive"
+msgstr "全員が受け取ります"
+
+msgid "Exception emails"
+msgstr "例外メール"
+
+msgid "Exception emails addresses"
+msgstr "例外メールアドレス"
+
+msgid "Exception emails addresses list"
+msgstr "例外メールアドレスリスト"
+
+msgid "Exception emails domains"
+msgstr "例外メールドメイン"
+
+msgid "Exception emails domains list"
+msgstr "例外メールドメインリスト"
+
+msgid "Expires: %s"
+msgstr "有効期限: %s"
+
+msgid "Export settings"
+msgstr "設定のエクスポート"
+
+msgid "External Service Test"
+msgstr "外部サービスのテスト"
+
+msgid "External Service Test (Optional)"
+msgstr "外部サービスのテスト (オプション)"
+
+msgid "Failed"
+msgstr "失敗しました"
+
+msgid "Failed to send"
+msgstr "送信に失敗しました"
+
+msgid "Failed to send test email"
+msgstr "テストメールの送信に失敗しました"
+
+msgid "Features included:"
+msgstr "含まれる機能:"
+
+msgid "File"
+msgstr "ファイル"
+
+msgid "Finish Tutorial"
+msgstr "チュートリアルを終了する"
+
+msgid "First of all, access the url below and use any of these credentials:"
+msgstr "まず、以下の URL にアクセスし、次のいずれかの認証情報を使用します。"
+
+msgid "Follow us to keep in touch."
+msgstr "フォローして連絡を取り合いましょう。"
+
+msgid "Font size for H1 headings. Default: 22px"
+msgstr "H1 見出しのフォント サイズ。デフォルト: 22ピクセル"
+
+msgid "Font size for H2 headings. Default: 18px"
+msgstr "H2 見出しのフォント サイズ。デフォルト: 18ピクセル"
+
+msgid "Font size for H3 headings. Default: 16px"
+msgstr "H3 見出しのフォント サイズ。デフォルト: 16ピクセル"
+
+msgid "fonts, sizes, colors"
+msgstr "フォント、サイズ、色"
+
+msgid "Footer Background Color"
+msgstr "フッターの背景色"
+
+msgid "Footer Text Color"
+msgstr "フッターのテキストの色"
+
+msgid "Force send now"
+msgstr "今すぐ強制送信"
+
+msgid "Format all WooCommerce emails"
+msgstr "すべての WooCommerce メールをフォーマットする"
+
+msgid "Format all WordPress emails"
+msgstr "すべての WordPress メールをフォーマットする"
+
+msgid "Found"
+msgstr "見つかりました"
+
+msgid "Found %d email send(s) through mailpn"
+msgstr "mailpn 経由で送信された %d メールが見つかりました"
+
+msgid "From Email (SMTP)"
+msgstr "電子メールから (SMTP)"
+
+msgid "From email not configured or invalid"
+msgstr "送信元メールが設定されていないか無効です"
+
+msgid "From Name (SMTP)"
+msgstr "差出人名 (SMTP)"
+
+msgid "From time to time"
+msgstr "時々"
+
+msgid "From:"
+msgstr "出身:"
+
+msgid "Full SMTP configuration and customization"
+msgstr "完全な SMTP 構成とカスタマイズ"
+
+msgid "General plugin settings, slugs, and user roles."
+msgstr "一般的なプラグイン設定、スラッグ、およびユーザーの役割。"
+
+msgid "Get Started"
+msgstr "始めましょう"
+
+msgid "Global Error Log"
+msgstr "グローバルエラーログ"
+
+msgid "Go back to Mail-Tester and click \"Then check your score\" to see results"
+msgstr "Mail-Tester に戻り、[スコアを確認してください] をクリックして結果を確認します。"
+
+msgid ""
+"Go back to Mail-Tester and click \"Then check your score\" to see your "
+"deliverability report."
+msgstr "Mail-Tester に戻り、「スコアを確認してください」をクリックすると、到達性レポートが表示されます。"
+
+msgid "Go to MailPN templates"
+msgstr "MailPN テンプレートに移動"
+
+msgid "Go to Settings → Email contents and configure \"From Email\" field."
+msgstr "「設定」→「メールの内容」に移動し、「メールから」フィールドを設定します。"
+
+msgid ""
+"Go to Settings → Email contents and configure a valid email address in "
+"\"From Email\" field."
+msgstr "「設定」→「電子メールの内容」に移動し、「電子メールから」フィールドで有効な電子メール アドレスを設定します。"
+
+msgid "Go to templates"
+msgstr "テンプレートに移動"
+
+msgid "H1 Heading Size (px)"
+msgstr "H1 見出しサイズ (px)"
+
+msgid "H2 Heading Size (px)"
+msgstr "H2 見出しサイズ (px)"
+
+msgid "H3 Heading Size (px)"
+msgstr "H3 見出しサイズ (px)"
+
+msgid "Header & Footer"
+msgstr "ヘッダーとフッター"
+
+msgid "Header Background Color"
+msgstr "ヘッダーの背景色"
+
+msgid "Headers"
+msgstr "ヘッダー"
+
+msgid "Hello"
+msgstr "こんにちは"
+
+msgid "Hide image"
+msgstr "画像を隠す"
+
+msgid "History"
+msgstr "歴史"
+
+msgid "Host is empty"
+msgstr "ホストが空です"
+
+msgid "Hourly"
+msgstr "毎時"
+
+msgid "Hours"
+msgstr "営業時間"
+
+msgid "hours"
+msgstr "時間"
+
+msgid "How to get email headers:"
+msgstr "電子メールのヘッダーを取得する方法:"
+
+msgid "How to use Mail-Tester:"
+msgstr "メールテスターの使い方:"
+
+msgid "https://padresenlanube.com/"
+msgstr "https://padresenlanube.com/"
+
+msgid "https://padresenlanube.com/plugins/mailpn/"
+msgstr "https://padresenlanube.com/plugins/mailpn/"
+
+msgid "ID of the post/page where the email was sent from"
+msgstr "メールの送信元の投稿/ページのID"
+
+msgid ""
+"If enabled, the welcome email will be sent after a specified delay instead "
+"of immediately upon user registration."
+msgstr "有効にすると、ウェルカム電子メールはユーザー登録直後ではなく、指定された遅延後に送信されます。"
+
+msgid ""
+"If multiple welcome emails target the same user through different roles, "
+"only the first priority email will be sent. This prevents users with "
+"multiple roles from receiving duplicate welcome sequences."
+msgstr ""
+"複数のウェルカム "
+"メールが異なるロールを通じて同じユーザーをターゲットにしている場合、最優先のメールのみが送信されます。これにより、複数の役割を持つユーザーが重複したウェルカム"
+" シーケンスを受信するのを防ぎます。"
+
+msgid ""
+"If you activate this option the plugin will remove all options on "
+"deactivation. Please, be careful. This process cannot be undone."
+msgstr ""
+"このオプションを有効にすると、プラグインは無効化時にすべてのオプションを削除します。どうか気をつけてください。このプロセスを元に戻すことはできません。"
+
+msgid ""
+"If you complete this field the contents after the password creation link of "
+"the email will be customized with your information."
+msgstr "このフィールドに入力すると、電子メールのパスワード作成リンクの後の内容があなたの情報でカスタマイズされます。"
+
+msgid ""
+"If you complete this field the contents after the reset password link of the"
+" email will be customized with your information."
+msgstr "このフィールドに入力すると、電子メールのパスワード リセット リンクの後の内容があなたの情報でカスタマイズされます。"
+
+msgid ""
+"If you complete this field the contents before the password creation link of"
+" the email will be customized with your information."
+msgstr "このフィールドに入力すると、電子メールのパスワード作成リンクの前の内容があなたの情報でカスタマイズされます。"
+
+msgid ""
+"If you complete this field the contents before the reset password link of "
+"the email will be customized with your information."
+msgstr "このフィールドに入力すると、電子メールのパスワード リセット リンクの前の内容があなたの情報でカスタマイズされます。"
+
+msgid "If you didn't make this request, ignore this email or"
+msgstr "このリクエストを行っていない場合は、このメールを無視するか、"
+
+msgid ""
+"If you select this option, the email will be active only in the temporal "
+"frame selected, after the date and time start, and before the date and time "
+"end."
+msgstr ""
+"このオプションを選択すると、電子メールは、日付と時刻の開始後、および日付と時刻の終了前に、選択した時間フレーム内でのみアクティブになります。"
+
+msgid ""
+"If you turn on this options the system will activate users notifications "
+"automatically on new accounts creation. It implieas that contacts will "
+"receive platform communications from the their user creation. Please, take "
+"into account to add this feature in your policies pages."
+msgstr ""
+"このオプションをオンにすると、システムは新しいアカウントの作成時に自動的にユーザー通知を有効にします。これは、連絡先がユーザー作成からプラットフォーム通信を受け取ることを意味します。ポリシー"
+" ページにこの機能を追加することを考慮してください。"
+
+msgid "Imminent"
+msgstr "差し迫った"
+
+msgid "Import settings"
+msgstr "インポート設定"
+
+msgid "In a specific date"
+msgstr "特定の日付で"
+
+msgid "In a specific day each month"
+msgstr "毎月特定の日に"
+
+msgid "In a specific day each week"
+msgstr "毎週特定の日に"
+
+msgid "In a specific hour each day"
+msgstr "毎日特定の時間に"
+
+msgid "In a specific minute each hour"
+msgstr "毎時特定の分に"
+
+msgid "In a specific month each year"
+msgstr "毎年特定の月に"
+
+msgid "In a specific week each year"
+msgstr "毎年特定の週に"
+
+msgid "In queue"
+msgstr "キュー中"
+
+msgid "Inline HTML content"
+msgstr "インラインHTMLコンテンツ"
+
+msgid "Install"
+msgstr "インストール"
+
+msgid "Installing..."
+msgstr "インストール中..."
+
+msgid "Invalid email template."
+msgstr "無効な電子メール テンプレートです。"
+
+msgid "Invalid JSON file."
+msgstr "無効な JSON ファイルです。"
+
+msgid "Invalid parameters."
+msgstr "パラメータが無効です。"
+
+msgid "Invalid record data"
+msgstr "無効なレコードデータ"
+
+msgid "Invalid role specified."
+msgstr "無効なロールが指定されました。"
+
+msgid "Invalid token."
+msgstr "無効なトークンです。"
+
+msgid "Invalid user."
+msgstr "無効なユーザーです。"
+
+msgid "IP address of originating server"
+msgstr "元のサーバーのIPアドレス"
+
+msgid ""
+"It looks like the link followed has expired. Please, set your notification "
+"preferences."
+msgstr "たどったリンクの有効期限が切れているようです。通知設定を設定してください。"
+
+msgid "Just now"
+msgstr "たった今"
+
+msgid "Last 24 hours"
+msgstr "過去 24 時間"
+
+msgid "Last 24 hours trend"
+msgstr "過去 24 時間の傾向"
+
+msgid "Last 30 days"
+msgstr "過去 30 日間"
+
+msgid "Last 30 days trend"
+msgstr "過去 30 日間の傾向"
+
+msgid "Last 7 days"
+msgstr "過去 7 日間"
+
+msgid "Last 7 days trend"
+msgstr "過去 7 日間の傾向"
+
+msgid "Last scan: %s"
+msgstr "最終スキャン: %s"
+
+msgid "Last sent"
+msgstr "最後に送信されました"
+
+msgid "Last sent: %s"
+msgstr "最終送信日: %s"
+
+msgid "Last year"
+msgstr "昨年"
+
+msgid "Last year trend"
+msgstr "昨年の傾向"
+
+msgid "Legal name"
+msgstr "正式名称"
+
+msgid ""
+"Let us guide you through the main features of this powerful email management"
+" plugin."
+msgstr "この強力な電子メール管理プラグインの主な機能について説明します。"
+
+msgid "Line"
+msgstr "ライン"
+
+msgid "Line Height"
+msgstr "線の高さ"
+
+msgid ""
+"Line height for email content. Use decimals like 1.4 or percentages like "
+"140%. Default: 1.4"
+msgstr "電子メールコンテンツの行の高さ。 1.4 などの小数または 140% などのパーセンテージを使用します。デフォルト: 1.4"
+
+msgid "Link Color"
+msgstr "リンクの色"
+
+msgid "List-Unsubscribe header configured for all emails"
+msgstr "すべての電子メールに構成された List-Unsubscribe ヘッダー"
+
+msgid "Live Preview"
+msgstr "ライブプレビュー"
+
+msgid "Live Preview:"
+msgstr "ライブプレビュー:"
+
+msgid "Load all {count} errors"
+msgstr "すべての {count} エラーをロードする"
+
+msgid "Load more"
+msgstr "さらにロードする"
+
+msgid "Loading"
+msgstr "読み込み中"
+
+msgid "Loading error details..."
+msgstr "エラーの詳細を読み込み中..."
+
+msgid "Loading statistics..."
+msgstr "統計を読み込んでいます..."
+
+msgid "Loading..."
+msgstr "読み込み中..."
+
+msgid "Login"
+msgstr "ログイン"
+
+msgid "Lowercase & Uppercase"
+msgstr "小文字と大文字"
+
+msgid "Mail addressee"
+msgstr "メールアドレス"
+
+msgid "Mail attachments"
+msgstr "メールの添付ファイル"
+
+msgid "Mail categories"
+msgstr "メールのカテゴリ"
+
+msgid "Mail details"
+msgstr "メール詳細"
+
+msgid "Mail HTML content"
+msgstr "HTMLコンテンツをメールで送信する"
+
+msgid "Mail Method:"
+msgstr "メール方法:"
+
+msgid "Mail record"
+msgstr "メール記録"
+
+msgid "Mail Record categories"
+msgstr "メール記録のカテゴリ"
+
+msgid "Mail record description"
+msgstr "メール記録の説明"
+
+msgid "Mail records"
+msgstr "メール記録"
+
+msgid ""
+"Mail records older than this number of days will be permanently deleted. "
+"Minimum: 30 days."
+msgstr "この日数より古いメール記録は完全に削除されます。最短: 30 日。"
+
+msgid "Mail sending end date"
+msgstr "メール送信終了日"
+
+msgid "Mail sending end time"
+msgstr "メール送信終了時刻"
+
+msgid "Mail sending start date"
+msgstr "メール送信開始日"
+
+msgid "Mail sending start time"
+msgstr "メール送信開始時刻"
+
+msgid "Mail subject"
+msgstr "メールの件名"
+
+msgid "Mail Template"
+msgstr "メールテンプレート"
+
+msgid "Mail template"
+msgstr "メールテンプレート"
+
+msgid "Mail template description"
+msgstr "メールテンプレートの説明"
+
+msgid "Mail template details"
+msgstr "メールテンプレートの詳細"
+
+msgid "Mail templates"
+msgstr "メールテンプレート"
+
+msgid "Mail Type"
+msgstr "メールの種類"
+
+msgid "Mailing Manager"
+msgstr "メーリングマネージャー"
+
+msgid "Mailing Manager - MAILPN Settings"
+msgstr "メーリングマネージャー - MAILPN 設定"
+
+msgid "Mailing Manager - PN"
+msgstr "メーリングマネージャー - PN"
+
+msgid "Mailing Manager - PN Role"
+msgstr "メーリングマネージャー - PN ロール"
+
+msgid "Main background color"
+msgstr "メインの背景色"
+
+msgid "Main blue color"
+msgstr "メインカラーはブルー"
+
+msgid "Main border color"
+msgstr "メインの枠線の色"
+
+msgid "Main color"
+msgstr "メインカラー"
+
+msgid "Main green color"
+msgstr "メインカラーのグリーン"
+
+msgid "Manage subscription"
+msgstr "サブスクリプションの管理"
+
+msgid ""
+"Manage users who have email notifications enabled. Search for users, enable "
+"or disable their notifications, and view their sending history."
+msgstr "電子メール通知を有効にしているユーザーを管理します。ユーザーを検索し、通知を有効または無効にし、送信履歴を表示します。"
+
+msgid ""
+"Manage which users have the Mailing Manager role. Users with this role can "
+"manage email campaigns and settings."
+msgstr ""
+"どのユーザーがメーリングマネージャーの役​​割を持つかを管理します。この役割を持つユーザーは、電子メール キャンペーンと設定を管理できます。"
+
+msgid "Maps to --mailpn-bg-color-main"
+msgstr "--mailpn-bg-color-main にマップします"
+
+msgid "Maps to --mailpn-bg-color-main-alt"
+msgstr "--mailpn-bg-color-main-alt にマップします"
+
+msgid "Maps to --mailpn-border-color-main"
+msgstr "--mailpn-border-color-main にマップします"
+
+msgid "Maps to --mailpn-border-color-main-alt"
+msgstr "--mailpn-border-color-main-alt にマップします"
+
+msgid "Maps to --mailpn-color-main"
+msgstr "--mailpn-color-main にマップします"
+
+msgid "Maps to --mailpn-color-main-alt"
+msgstr "--mailpn-color-main-alt にマップします"
+
+msgid "Maps to --mailpn-color-main-blue"
+msgstr "--mailpn-color-main-blue にマップします"
+
+msgid "Maps to --mailpn-color-main-green"
+msgstr "--mailpn-color-main-green にマップします"
+
+msgid "Mark all as read"
+msgstr "すべて既読としてマークする"
+
+msgid "Mark as read"
+msgstr "既読としてマークする"
+
+msgid "Mark as unread"
+msgstr "未読としてマークする"
+
+msgid "Maximum emails sent per day"
+msgstr "1 日に送信されるメールの最大数"
+
+msgid ""
+"Maximum width for the email on large screens. The email will be responsive "
+"and adapt to smaller screens. Default: 700"
+msgstr "大画面での電子メールの最大幅。電子メールは応答性が高く、小さな画面にも適応します。デフォルト: 700"
+
+msgid "Minutes"
+msgstr "分"
+
+msgid "Missing email ID."
+msgstr "メールIDがありません。"
+
+msgid "Missing record ID"
+msgstr "レコードIDがありません"
+
+msgid "Missing required parameters"
+msgstr "必須パラメータが欠落しています"
+
+msgid "Missing required parameters."
+msgstr "必須パラメータが欠落しています。"
+
+msgid "Mobile"
+msgstr "モバイル"
+
+msgid "Mobile Font Size (px)"
+msgstr "モバイルのフォント サイズ (px)"
+
+msgid "Monitor email activity in the Dashboard"
+msgstr "ダッシュボードで電子メールアクティビティを監視する"
+
+msgid "Monthly"
+msgstr "毎月"
+
+msgid "Months"
+msgstr "月"
+
+msgid "MX records configured"
+msgstr "MX レコードが設定されました"
+
+msgid "MX records not found"
+msgstr "MX レコードが見つかりません"
+
+msgid "Need help?"
+msgstr "助けが必要ですか?"
+
+msgid "Network error"
+msgstr "ネットワークエラー"
+
+msgid "New Mail category"
+msgstr "新着メールカテゴリ"
+
+msgid "New Mail Record category"
+msgstr "新規メールレコードカテゴリ"
+
+msgid "New user"
+msgstr "新規ユーザー"
+
+msgid "New user creation welcome email"
+msgstr "新規ユーザー作成のウェルカムメール"
+
+msgid "New users active notifications"
+msgstr "新規ユーザーのアクティブな通知"
+
+msgid "Newsletter"
+msgstr "ニュースレター"
+
+msgid "Newsletter welcome email"
+msgstr "ニュースレターのウェルカムメール"
+
+msgid "Next"
+msgstr "次へ"
+
+msgid "Next Batch"
+msgstr "次のバッチ"
+
+msgid "Next send:"
+msgstr "次に送信します:"
+
+msgid "Next: %s"
+msgstr "次へ: %s"
+
+msgid "No"
+msgstr "いいえ"
+
+msgid "No content available"
+msgstr "利用可能なコンテンツがありません"
+
+msgid "No data for this period."
+msgstr "この期間のデータはありません。"
+
+msgid "No email configured. Configure email in settings first."
+msgstr "電子メールが設定されていません。まず設定でメールを設定します。"
+
+msgid "No email sends found through the mailpn system."
+msgstr "mailpn システムを介した電子メール送信は見つかりませんでした。"
+
+msgid "No emails pending in queue"
+msgstr "キューに保留中のメールはありません"
+
+msgid "No emails sent in the last 7 days."
+msgstr "過去 7 日間にメールは送信されませんでした。"
+
+msgid "No error details available"
+msgstr "エラーの詳細はありません"
+
+msgid "No errors in log"
+msgstr "ログにエラーはありません"
+
+msgid "No file found"
+msgstr "ファイルが見つかりません"
+
+msgid "No file uploaded"
+msgstr "ファイルがアップロードされていません"
+
+msgid "No headers provided"
+msgstr "ヘッダーが提供されていません"
+
+msgid "No images uploaded"
+msgstr "画像がアップロードされていません"
+
+msgid "No mail server configured (sendmail_path or mail() function)"
+msgstr "メールサーバーが設定されていません (sendmail_path または mail() 関数)"
+
+msgid ""
+"No newsletter welcome emails configured in MailPN. Please, create one to "
+"make the newsletter work correctly."
+msgstr "MailPN にはニュースレターのウェルカム メールが設定されていません。ニュースレターが正しく機能するように作成してください。"
+
+msgid "No notifications found."
+msgstr "通知が見つかりませんでした。"
+
+msgid "No pending scheduled emails."
+msgstr "保留中のスケジュールされたメールはありません。"
+
+msgid "No scan results yet. Click the button above to scan."
+msgstr "まだスキャン結果はありません。上のボタンをクリックしてスキャンします。"
+
+msgid ""
+"No scheduled sends at this time. Emails will be sent when new users "
+"register."
+msgstr "現時点ではスケジュールされた送信はありません。新規ユーザー登録時にメールが送信されます。"
+
+msgid "No users currently have the %s role."
+msgstr "現在、%s ロールを持つユーザーはいません。"
+
+msgid "No users selected."
+msgstr "ユーザーが選択されていません。"
+
+msgid "None"
+msgstr "なし"
+
+msgid "Not configured"
+msgstr "未設定"
+
+msgid "Not found"
+msgstr "見つかりません"
+
+msgid "Not Mail record found"
+msgstr "メールレコードが見つかりません"
+
+msgid "Not Mail record found in Trash"
+msgstr "ゴミ箱に「Not Mail」レコードが見つかりました"
+
+msgid "Not Mail template found"
+msgstr "メールテンプレートが見つかりません"
+
+msgid "Not Mail template found in Trash"
+msgstr "メールテンプレートがゴミ箱に見つかりません"
+
+msgid "Not opened"
+msgstr "未開封"
+
+msgid "Notification status updated successfully."
+msgstr "通知ステータスが正常に更新されました。"
+
+msgid "Notifications"
+msgstr "通知"
+
+msgid "Number (0-9)"
+msgstr "数字 (0 ～ 9)"
+
+msgid "of"
+msgstr "の"
+
+msgid "One time email"
+msgstr "ワンタイムメール"
+
+msgid "One-time email"
+msgstr "ワンタイムメール"
+
+msgid "Only send once"
+msgstr "送信は一度だけ"
+
+msgid "Only specific users will receive"
+msgstr "特定のユーザーだけが受け取ることができます"
+
+msgid "Only users with specific role will receive"
+msgstr "特定の役割を持つユーザーのみが受け取ります"
+
+msgid "Open email → Click three dots (⋮) → Show original"
+msgstr "メールを開く → 3 つの点 (⋮) をクリック → 原本を表示"
+
+msgid "Open email → File → Properties → Copy from \"Internet headers\""
+msgstr "メールを開く→ファイル→プロパティ→「インターネットヘッダー」からコピー"
+
+msgid "Open email → More → View raw message"
+msgstr "電子メールを開く → 詳細 → 生のメッセージを表示"
+
+msgid "Open Mail-Tester"
+msgstr "メールテスターを開く"
+
+msgid "Open rate"
+msgstr "開封率"
+
+msgid "Open rate (%s)"
+msgstr "開封率 (%s)"
+
+msgid "Open tracking disabled - no JavaScript in emails"
+msgstr "オープン追跡が無効になっています - メールに JavaScript はありません"
+
+msgid ""
+"Open tracking enabled - uses inline JavaScript which may affect spam score"
+msgstr "オープン トラッキングが有効 - インライン JavaScript を使用するため、スパム スコアに影響を与える可能性があります"
+
+msgid "Opened"
+msgstr "開いた"
+
+msgid "Opened emails"
+msgstr "開封済みメール"
+
+msgid "Oppps! We are not able to unsubscribe your account."
+msgstr "おっと！アカウントの購読を解除することはできません。"
+
+msgid ""
+"Optional subtitle that will be displayed below the title in the email body."
+msgstr "電子メール本文のタイトルの下に表示されるオプションのサブタイトル。"
+
+msgid "Order Complete"
+msgstr "注文完了"
+
+msgid "Order Confirmation"
+msgstr "注文確認"
+
+msgid "Order element"
+msgstr "順序要素"
+
+msgid "Ordered element"
+msgstr "順序付けされた要素"
+
+msgid "Padres en la Nube"
+msgstr "Padres en la Nube"
+
+msgid "Parent Mail category"
+msgstr "親メールカテゴリ"
+
+msgid "Parent Mail category:"
+msgstr "親メールカテゴリ:"
+
+msgid "Parent Mail record"
+msgstr "親メールレコード"
+
+msgid "Parent Mail Record category"
+msgstr "親メールレコードカテゴリ"
+
+msgid "Parent Mail Record category:"
+msgstr "親メールレコードカテゴリ:"
+
+msgid "Parent Mail template"
+msgstr "親メールテンプレート"
+
+msgid "Passed"
+msgstr "合格"
+
+msgid "Password is empty"
+msgstr "パスワードが空です"
+
+msgid "Password Reset"
+msgstr "パスワードのリセット"
+
+msgid "Password reset"
+msgstr "パスワードのリセット"
+
+msgid "Password reset email"
+msgstr "パスワードリセットメール"
+
+msgid "Password strength checker"
+msgstr "パスワード強度チェッカー"
+
+msgid "Paste complete email headers here:"
+msgstr "完全な電子メール ヘッダーをここに貼り付けます。"
+
+msgid "Paste email headers"
+msgstr "メールヘッダーを貼り付ける"
+
+msgid "Paste it below and click \"Send Test Email\""
+msgstr "以下に貼り付けて、「テストメールを送信」をクリックします。"
+
+msgid "Paste the test email address:"
+msgstr "テスト用の電子メール アドレスを貼り付けます。"
+
+msgid "Paused"
+msgstr "一時停止中"
+
+msgid "Paused due to consecutive errors"
+msgstr "連続エラーのため一時停止"
+
+msgid "Paused due to daily limit"
+msgstr "1日の制限により一時停止中"
+
+msgid "Pending Emails"
+msgstr "保留中のメール"
+
+msgid "Pending registrations (%d)"
+msgstr "保留中の登録 (%d)"
+
+msgid "Pending scheduled"
+msgstr "保留中のスケジュール"
+
+msgid "Pending Scheduled Emails"
+msgstr "保留中のスケジュール済みメール"
+
+msgid "per hour"
+msgstr "1時間あたり"
+
+msgid "Period:"
+msgstr "期間："
+
+msgid "Periodic email"
+msgstr "定期メール"
+
+msgid "Periodic time email"
+msgstr "定期的なメール"
+
+msgid ""
+"Personalize the appearance of your emails with fonts, colors, and styles. "
+"See changes in real-time with the live preview."
+msgstr "フォント、色、スタイルを使用してメールの外観をカスタマイズします。ライブ プレビューで変更をリアルタイムで確認できます。"
+
+msgid "Please create a new user or login to save the information."
+msgstr "新しいユーザーを作成するか、ログインして情報を保存してください。"
+
+msgid "Please enter a search term."
+msgstr "検索語を入力してください。"
+
+msgid "Please provide a valid email address"
+msgstr "有効なメールアドレスを入力してください"
+
+msgid "please report it"
+msgstr "報告してください"
+
+msgid "Please, login to edit your preferences."
+msgstr "ログインして設定を編集してください。"
+
+msgid "Plugin"
+msgstr "プラグイン"
+
+msgid "Plugin Email Scanner"
+msgstr "プラグイン電子メールスキャナー"
+
+msgid "Plugin main Banner"
+msgstr "プラグインのメインバナー"
+
+msgid "Port is empty"
+msgstr "ポートが空です"
+
+msgid "Post creation failed, could not find original post:"
+msgstr "投稿の作成に失敗しました。元の投稿が見つかりませんでした:"
+
+msgid "Post not found"
+msgstr "投稿が見つかりません"
+
+msgctxt "Post Type general name"
+msgid "Mail records"
+msgstr "メール記録"
+
+msgctxt "Post Type general name"
+msgid "Mail templates"
+msgstr "メールテンプレート"
+
+msgctxt "Post Type singular name"
+msgid "Mail record"
+msgstr "メール記録"
+
+msgctxt "Post Type singular name"
+msgid "Mail template"
+msgstr "メールテンプレート"
+
+msgid "Priority welcome email"
+msgstr "優先ウェルカムメール"
+
+msgid "Processing queue"
+msgstr "処理キュー"
+
+msgid "Processing..."
+msgstr "処理中..."
+
+msgid "Programmatic email (inline content)"
+msgstr "プログラマティックメール（インラインコンテンツ）"
+
+msgid "Publish or update to begin sending."
+msgstr "送信を開始するには、公開または更新します。"
+
+msgid "Published content email"
+msgstr "公開コンテンツメール"
+
+msgid "Queue Details"
+msgstr "キューの詳細"
+
+msgid "Queue Paused"
+msgstr "キューが一時停止されました"
+
+msgid "Queue resumed successfully"
+msgstr "キューが正常に再開されました"
+
+msgid "Queue Status"
+msgstr "キューのステータス"
+
+msgid "Rate limit"
+msgstr "レート制限"
+
+msgid "Re-scan"
+msgstr "再スキャン"
+
+msgid "Read"
+msgstr "読む"
+
+msgid "Ready"
+msgstr "準備完了"
+
+msgid "real-time"
+msgstr "リアルタイム"
+
+msgid "Recent errors from all email sending attempts"
+msgstr "すべての電子メール送信試行による最近のエラー"
+
+msgid "Recipient"
+msgstr "受信者"
+
+msgid "Recipient Email"
+msgstr "受信者の電子メール"
+
+msgid "Recipient email address"
+msgstr "受信者のメールアドレス"
+
+msgid "Recommended"
+msgstr "おすすめ"
+
+msgid "Recommended Plugins"
+msgstr "推奨プラグイン"
+
+msgid "Recommended plugins"
+msgstr "推奨プラグイン"
+
+msgid "Record ID"
+msgstr "レコードID"
+
+msgid "Remove %s Role"
+msgstr "%s ロールの削除"
+
+msgid "Remove element"
+msgstr "要素の削除"
+
+msgid "Remove from queue"
+msgstr "キューから削除"
+
+msgid "Remove plugin options on deactivation"
+msgstr "非アクティブ化時にプラグイン オプションを削除する"
+
+msgid "Required field"
+msgstr "必須フィールド"
+
+msgid "Resend emails with errors"
+msgstr "エラーのあるメールを再送信する"
+
+msgid "Resend errors"
+msgstr "再送信エラー"
+
+msgid "Resend to all"
+msgstr "全員に再送信"
+
+msgid "Reset your password"
+msgstr "パスワードをリセットする"
+
+msgid "Responsive design"
+msgstr "レスポンシブデザイン"
+
+msgid "Result"
+msgstr "結果"
+
+msgid "Resume Queue"
+msgstr "再開キュー"
+
+msgid "Resuming..."
+msgstr "再開中..."
+
+msgid "Retry"
+msgstr "再試行"
+
+msgid "Return-Path configured: %s"
+msgstr "リターンパスの設定: %s"
+
+msgid "Return-Path not found"
+msgstr "リターンパスが見つかりません"
+
+msgid "Roles receiving the email"
+msgstr "メールを受信する役割"
+
+msgid "Roles receiving this email"
+msgstr "このメールを受信する役割"
+
+msgid "Save options"
+msgstr "保存オプション"
+
+msgid "Saved successfully"
+msgstr "正常に保存されました"
+
+msgid ""
+"Scan all active plugins for wp_mail() calls to identify which plugins send "
+"emails."
+msgstr "すべてのアクティブなプラグインの wp_mail() 呼び出しをスキャンして、電子メールを送信するプラグインを特定します。"
+
+msgid "Scan Plugins for Emails"
+msgstr "電子メールのプラグインをスキャンする"
+
+msgid "Scanner Test: %s (line %d)"
+msgstr "スキャナーテスト: %s (ライン %d)"
+
+msgid "Schedule and queue email delivery"
+msgstr "電子メール配信をスケジュールしてキューに入れる"
+
+msgid "Scheduled"
+msgstr "予定されている"
+
+msgid "Scheduled Date"
+msgstr "予定日"
+
+msgid "Scheduled date"
+msgstr "予定日"
+
+msgid "Scheduled for"
+msgstr "予定されている"
+
+msgid "Scheduled sends (%d)"
+msgstr "スケジュールされた送信 (%d)"
+
+msgid "Scheduled — will be sent on the next cron cycle."
+msgstr "スケジュール済み — 次の cron サイクルで送信されます。"
+
+msgid "Scheduled: %s"
+msgstr "予定: %s"
+
+msgid "Search"
+msgstr "検索"
+
+msgid "Search emails..."
+msgstr "メールを検索..."
+
+msgid "Search Mail categories"
+msgstr "メールカテゴリの検索"
+
+msgid "Search Mail Record categories"
+msgstr "メール記録カテゴリの検索"
+
+msgid "Search Mail records"
+msgstr "メール記録の検索"
+
+msgid "Search Mail templates"
+msgstr "メールテンプレートの検索"
+
+msgid "Search user by email or name:"
+msgstr "電子メールまたは名前でユーザーを検索:"
+
+msgid "Searching users..."
+msgstr "ユーザーを検索しています..."
+
+msgid "Secondary Subtitle (H2)"
+msgstr "副字幕 (H2)"
+
+msgid "Security check failed."
+msgstr "セキュリティチェックに失敗しました。"
+
+msgid "Security check failed: invalid nonce"
+msgstr "セキュリティチェックに失敗しました: 無効なノンス"
+
+msgid "Security check failed: Invalid nonce."
+msgstr "セキュリティチェックに失敗しました: 無効なナンスです。"
+
+msgid "Security check failed: Nonce is required."
+msgstr "セキュリティチェックに失敗しました: Nonce が必要です。"
+
+msgid "Select an option"
+msgstr "オプションを選択してください"
+
+msgid "Select audio"
+msgstr "オーディオを選択する"
+
+msgid "Select audios"
+msgstr "オーディオを選択する"
+
+msgid "Select file"
+msgstr "ファイルを選択"
+
+msgid "Select files"
+msgstr "ファイルの選択"
+
+msgid "Select image"
+msgstr "画像を選択"
+
+msgid "Select images"
+msgstr "画像を選択する"
+
+msgid "Select the font family for email content."
+msgstr "電子メールのコンテンツのフォント ファミリーを選択します。"
+
+msgid "Select time unit"
+msgstr "時間単位を選択してください"
+
+msgid "Select Users"
+msgstr "ユーザーの選択"
+
+msgid "Select video"
+msgstr "ビデオを選択"
+
+msgid "Select videos"
+msgstr "動画を選択する"
+
+msgid "Send"
+msgstr "送信"
+
+msgid "Send a custom Password reset email instead of the WP template."
+msgstr "WP テンプレートの代わりにカスタムのパスワード リセット電子メールを送信します。"
+
+msgid "Send a New user creation welcome email instead of the WP template."
+msgstr "WP テンプレートの代わりに、新しいユーザー作成のウェルカム メールを送信します。"
+
+msgid ""
+"Send a test email to yourself, then copy and paste the complete email "
+"headers here for deep analysis. This will check authentication results, DKIM"
+" signatures, SPF validation, and more."
+msgstr ""
+"テスト電子メールを自分に送信し、完全な電子メール ヘッダーをここにコピーして貼り付けて、詳細な分析を行います。これにより、認証結果、DKIM "
+"署名、SPF 検証などがチェックされます。"
+
+msgid ""
+"Send an email to the administrator account whenever an error is produced on "
+"sending. It can reduce dramatically the number of emails sent to the users."
+msgstr "送信時にエラーが発生するたびに、管理者アカウントに電子メールを送信します。ユーザーに送信される電子メールの数を大幅に減らすことができます。"
+
+msgid "Send errors to admin account"
+msgstr "エラーを管理者アカウントに送信する"
+
+msgid "Send history"
+msgstr "送信履歴"
+
+msgid "Send overview"
+msgstr "送信概要"
+
+msgid "Send Test"
+msgstr "テストの送信"
+
+msgid "Send Test Email"
+msgstr "テストメールを送信する"
+
+msgid "Send test email"
+msgstr "テストメールを送信する"
+
+msgid "Sender email (From) is not configured in plugin settings"
+msgstr "送信者の電子メール (差出人) がプラグイン設定で構成されていません"
+
+msgid "Sending delay"
+msgstr "送信遅延"
+
+msgid "Sending Limits"
+msgstr "送信制限"
+
+msgid "Sending now"
+msgstr "ただいま送信中"
+
+msgid "Sending period"
+msgstr "送付期間"
+
+msgid ""
+"Sending stopped automatically due to %d consecutive errors (limit: %d)."
+msgstr "%d連続エラー（制限：%d）のため、送信が自動停止しました。"
+
+msgid "Sending tomorrow"
+msgstr "明日発送します"
+
+msgid "Sending..."
+msgstr "送信中..."
+
+msgid "Sendings"
+msgstr "送信"
+
+msgid ""
+"sendmail_path is not configured on this server — PHP mail() may not work"
+msgstr "このサーバーでは sendmail_path が構成されていません — PHP mail() が機能しない可能性があります"
+
+msgid "Sends to your email, bypassing queue"
+msgstr "キューをバイパスしてメールに送信します"
+
+msgid "Sent"
+msgstr "送信済み"
+
+msgid "Sent emails"
+msgstr "送信済みメール"
+
+msgid "sent from the MAILPN plugin. You can customize the"
+msgstr "MAILPN プラグインから送信されます。カスタマイズできます"
+
+msgid "Sent from:"
+msgstr "送信元:"
+
+msgid "Sent successfully"
+msgstr "正常に送信されました"
+
+msgid "Sent today"
+msgstr "本日送信されました"
+
+msgid "Sent vs Opened"
+msgstr "送信済みと開封済み"
+
+msgid "Server IP"
+msgstr "サーバーIP"
+
+msgid "Server IP Address"
+msgstr "サーバーのIPアドレス"
+
+msgid "Set authentication credentials"
+msgstr "認証資格情報を設定する"
+
+msgid ""
+"Set the addresses that will be excluded from the email sending. You can set "
+"the addresses separated by commas."
+msgstr "メール送信の対象外とするアドレスを設定します。アドレスはカンマ区切りで設定できます。"
+
+msgid ""
+"Set the domains that will be excluded from the email sending. You can set "
+"the domains separated by commas."
+msgstr "メール送信の対象外となるドメインを設定します。ドメインはカンマ区切りで設定できます。"
+
+msgid ""
+"Set the email addresses or domains that will be excluded from the email "
+"sending."
+msgstr "メール送信の対象から除外するメールアドレスまたはドメインを設定します。"
+
+msgid ""
+"Set the email addresses that will be allowed to receive emails even if their"
+" domain is excluded."
+msgstr "ドメインを除外してもメールの受信を許可するメールアドレスを設定します。"
+
+msgid ""
+"Set the maximum number of consecutive errors allowed before stopping the "
+"sending process. When this limit is reached, the queue will be paused and an"
+" email will be sent to the administrator. Default: 10, Minimum: 1."
+msgstr ""
+"送信プロセスを停止するまでに許容される連続エラーの最大数を設定します。この制限に達すると、キューは一時停止され、管理者に電子メールが送信されます。デフォルト:"
+" 10、最小値: 1。"
+
+msgid ""
+"Set the maximum number of emails that can be sent per day. Check your mail "
+"server settings and the system will automatically be adjusted to this "
+"number. Default is 500."
+msgstr ""
+"1 日に送信できるメールの最大数を設定します。メール サーバーの設定を確認すると、システムはこの番号に自動的に調整されます。デフォルトは 500 です。"
+
+msgid ""
+"Set the number of emails that the system will send every 10 minutes. Default"
+" emails sent will be 5."
+msgstr "システムが 10 分ごとに送信する電子メールの数を設定します。デフォルトの送信メール数は 5 件です。"
+
+msgid "Set the way in which the emails will be sent."
+msgstr "メールの送信方法を設定します。"
+
+msgid ""
+"Set up your email sender information, header and footer images, and legal "
+"details."
+msgstr "電子メールの送信者情報、ヘッダーとフッターの画像、法的詳細を設定します。"
+
+msgid "Settings"
+msgstr "設定"
+
+msgid "Settings imported successfully. Reloading..."
+msgstr "設定が正常にインポートされました。再読み込み中..."
+
+msgid "Shortcodes"
+msgstr "ショートコード"
+
+msgid "Show code context"
+msgstr "コードコンテキストを表示"
+
+msgid "Show settings banner image"
+msgstr "設定バナー画像を表示"
+
+msgid "Show the banner image at the top of the settings page."
+msgstr "設定ページの上部にバナー画像を表示します。"
+
+msgid "Showing"
+msgstr "表示中"
+
+msgid "Showing first 10 of {count}"
+msgstr "{count} の最初の 10 件を表示しています"
+
+msgid "Showing first 30 of {count}"
+msgstr "{count} の最初の 30 件を表示"
+
+msgid "Showing {showing} of {total} errors"
+msgstr "{showing}/{total} エラーを表示しています"
+
+msgid "Site:"
+msgstr "サイト:"
+
+msgid "Skip tutorial"
+msgstr "チュートリアルをスキップする"
+
+msgid "SMTP Authentication"
+msgstr "SMTP認証"
+
+msgid "SMTP Configuration"
+msgstr "SMTP設定"
+
+msgid "SMTP enabled (%s:%s with %s)"
+msgstr "SMTP 有効 (%s:%s と %s)"
+
+msgid "SMTP Host"
+msgstr "SMTPホスト"
+
+msgid "SMTP Host is empty"
+msgstr "SMTP ホストが空です"
+
+msgid "SMTP is disabled, using server PHP mail()"
+msgstr "SMTP は無効になっており、サーバー PHP mail() を使用しています"
+
+msgid ""
+"SMTP is enabled and configured. The server may have rejected the connection "
+"or the credentials may be incorrect"
+msgstr "SMTP が有効化され、構成されています。サーバーが接続を拒否したか、資格情報が間違っている可能性があります"
+
+msgid "SMTP is enabled but has configuration issues"
+msgstr "SMTP は有効になっていますが、構成に問題があります"
+
+msgid ""
+"SMTP not configured. Using PHP mail() function may have lower "
+"deliverability."
+msgstr "SMTP が設定されていません。 PHP mail() 関数を使用すると、到達率が低下する可能性があります。"
+
+msgid "SMTP Password"
+msgstr "SMTPパスワード"
+
+msgid "SMTP Password is empty"
+msgstr "SMTPパスワードが空です"
+
+msgid "SMTP Port"
+msgstr "SMTPポート"
+
+msgid "SMTP Port is empty"
+msgstr "SMTPポートが空です"
+
+msgid "SMTP Security"
+msgstr "SMTPセキュリティ"
+
+msgid "SMTP Username"
+msgstr "SMTP ユーザー名"
+
+msgid "SMTP Username is empty"
+msgstr "SMTP ユーザー名が空です"
+
+msgid "SMTP:"
+msgstr "SMTP:"
+
+msgid "Sorry, you are not allowed to access this endpoint."
+msgstr "申し訳ありませんが、このエンドポイントへのアクセスは許可されていません。"
+
+msgid "Source file not found."
+msgstr "ソースファイルが見つかりません。"
+
+msgid "Source post/page ID"
+msgstr "ソース投稿/ページID"
+
+msgid "Special Character (!@#$%^&*)"
+msgstr "特殊文字 (!@#$%^&*)"
+
+msgid "Specific users"
+msgstr "特定のユーザー"
+
+msgid "SPF record found and configured"
+msgstr "SPF レコードが見つかり、設定されました"
+
+msgid "SPF record not found. Add an SPF record to authorize your server."
+msgstr "SPFレコードが見つかりません。 SPF レコードを追加してサーバーを認証します。"
+
+msgid "SPF result not found in headers"
+msgstr "SPF 結果がヘッダー内に見つかりません"
+
+msgid "SPF Result: %s"
+msgstr "SPF結果: %s"
+
+msgid ""
+"SPF validation failed. Check your SPF records and ensure your sending server"
+" is authorized."
+msgstr "SPF検証に失敗しました。 SPF レコードを確認し、送信サーバーが承認されていることを確認してください。"
+
+msgid "SSL"
+msgstr "SSL"
+
+msgid "Statistics"
+msgstr "統計"
+
+msgid "Status"
+msgstr "状態"
+
+msgid "Step %d of %d"
+msgstr "%d/%dのステップ"
+
+msgid "Subject"
+msgstr "件名"
+
+msgid "Subscribe again"
+msgstr "再度購読する"
+
+msgid "Successfully sent."
+msgstr "正常に送信されました。"
+
+msgid "Suggestion"
+msgstr "提案"
+
+msgid "System"
+msgstr "システム"
+
+msgid "Task and project management."
+msgstr "タスクとプロジェクトの管理。"
+
+msgctxt "Taxonomy general name"
+msgid "Mail categories"
+msgstr "メールのカテゴリ"
+
+msgctxt "Taxonomy general name"
+msgid "Mail Record categories"
+msgstr "メール記録のカテゴリ"
+
+msgctxt "Taxonomy singular name"
+msgid "Mail category"
+msgstr "メールカテゴリー"
+
+msgctxt "Taxonomy singular name"
+msgid "Mail Record category"
+msgstr "メール記録カテゴリ"
+
+msgid "Technical Details"
+msgstr "技術的な詳細"
+
+msgid "Template"
+msgstr "テンプレート"
+
+msgid "Templates"
+msgstr "テンプレート"
+
+msgid "Templates in Queue"
+msgstr "キュー内のテンプレート"
+
+msgid "Tertiary Heading (H3)"
+msgstr "第 3 見出し (H3)"
+
+msgid "Test email"
+msgstr "テストメール"
+
+msgid "test email"
+msgstr "テストメール"
+
+msgid "Test Email - Main Title (H1)"
+msgstr "テストメール - メインタイトル (H1)"
+
+msgid "Test email content"
+msgstr "メールの内容をテストする"
+
+msgid "Test email from MAILPN"
+msgstr "MAILPN からのテストメール"
+
+msgid "Test email sent successfully"
+msgstr "テストメールが正常に送信されました"
+
+msgid "Test email sent successfully to"
+msgstr "テストメールが正常に送信されました"
+
+msgid "Test email sent successfully to %s. Check Mail-Tester for results."
+msgstr "テスト電子メールが %s に正常に送信されました。 Mail-Tester で結果を確認してください。"
+
+msgid "Test with Mail-Tester"
+msgstr "Mail-Tester でテストする"
+
+msgid "Testing"
+msgstr "テスト"
+
+msgid "Text Color"
+msgstr "文字の色"
+
+msgid "Text color for buttons in emails. Default: #ffffff (white)"
+msgstr "メール内のボタンのテキストの色。デフォルト: #ffffff (白)"
+
+msgid "Text color for email footer. Default: #6c757d"
+msgstr "電子メールのフッターのテキストの色。デフォルト: #6c757d"
+
+msgid "Thank you!"
+msgstr "ありがとう！"
+
+msgid "The email address that will be used as the sender when using SMTP."
+msgstr "SMTP を使用するときに送信者として使用される電子メール アドレス。"
+
+msgid ""
+"The email sending process has been automatically paused due to %d consecutive errors.\n"
+"\n"
+"This usually indicates a server capacity issue or SMTP configuration problem.\n"
+"\n"
+"Please check your email server settings and use the 'Resend errors' button to resume sending when the issue is resolved.\n"
+"\n"
+"Template ID: %s\n"
+"Template: %s\n"
+"\n"
+"Site: %s"
+msgstr ""
+"%d 連続エラーのため、メール送信プロセスが自動的に一時停止されました。\n"
+"\n"
+"これは通常、サーバーの容量の問題または SMTP 構成の問題を示します。\n"
+"\n"
+"電子メール サーバーの設定を確認し、問題が解決したら [エラーを再送信] ボタンを使用して送信を再開してください。\n"
+"\n"
+"テンプレートID: %s\n"
+"テンプレート: %s\n"
+"\n"
+"サイト: %s"
+
+msgid ""
+"The following %d email(s) had errors during sending. Click \"Accept\" to "
+"retry sending to these recipients."
+msgstr "次の %d メールの送信中にエラーが発生しました。これらの受信者への送信を再試行するには、[同意する] をクリックします。"
+
+msgid "The hostname of your SMTP server."
+msgstr "SMTP サーバーのホスト名。"
+
+msgid ""
+"The mail queue is paused. This may be due to reaching the daily sending "
+"limit."
+msgstr "メールキューは一時停止されています。これは、1 日あたりの送信制限に達したことが原因である可能性があります。"
+
+msgid "The name that will be used as the sender when using SMTP."
+msgstr "SMTP を使用するときに送信者として使用される名前。"
+
+msgid ""
+"The number of time units to wait before sending the abandoned cart email."
+msgstr "カート放棄メールを送信するまでに待機する時間単位の数。"
+
+msgid ""
+"The number of time units to wait before sending the email after purchase."
+msgstr "購入後に電子メールを送信するまで待機する時間単位の数。"
+
+msgid "The number of time units to wait before sending the welcome email."
+msgstr "ウェルカム電子メールを送信するまでに待機する時間単位の数。"
+
+msgid ""
+"The original email content is generated dynamically and could not be fully "
+"reconstructed for this test."
+msgstr "元の電子メールのコンテンツは動的に生成されるため、このテスト用に完全には再構築できませんでした。"
+
+msgid ""
+"The port number of your SMTP server. Common ports: 587 (TLS), 465 (SSL)."
+msgstr "SMTP サーバーのポート番号。共通ポート: 587 (TLS)、465 (SSL)。"
+
+msgid "The security type for your SMTP connection."
+msgstr "SMTP 接続のセキュリティの種類。"
+
+msgid "The time unit for the delay period."
+msgstr "遅延期間の時間単位。"
+
+msgid "This email content is loaded dynamically from post meta: %s"
+msgstr "この電子メールのコンテンツは投稿メタから動的にロードされます: %s"
+
+msgid "This email is not a periodic email."
+msgstr "このメールは定期的なメールではありません。"
+
+msgid ""
+"This email is triggered automatically by events (new users, purchases, "
+"etc.)."
+msgstr "この電子メールは、イベント (新規ユーザー、購入など) によって自動的にトリガーされます。"
+
+msgid "This email was sent using MailPN plugin for WordPress."
+msgstr "このメールは、WordPress の MailPN プラグインを使用して送信されました。"
+
+msgid "This is a"
+msgstr "これは"
+
+msgid ""
+"This is a one-time email. Use \"Resend All\" from the tools to send it "
+"again."
+msgstr "これは 1 回限りのメールです。ツールの「すべて再送信」を利用して再送信してください。"
+
+msgid ""
+"This is a recurring email. It will be sent again automatically based on the "
+"configured period."
+msgstr "これは定期的なメールです。設定した期間に基づいて自動的に再送信されます。"
+
+msgid "This is a test email sent from %s to verify email deliverability."
+msgstr "これは、電子メールの到達性を確認するために %s から送信されたテスト電子メールです。"
+
+msgid "This is a test of the email found in %s at line %d."
+msgstr "これは、%s の %d 行にある電子メールのテストです。"
+
+msgid "This is a test to verify all formatting styles are applied correctly."
+msgstr "これは、すべての書式設定スタイルが正しく適用されていることを確認するテストです。"
+
+msgid ""
+"This is the theoretical maximum. The actual daily limit below may be lower "
+"based on your email server capacity."
+msgstr "これは理論上の最大値です。以下の実際の 1 日あたりの制限は、電子メール サーバーの容量に応じて低くなる可能性があります。"
+
+msgid "This option sets the slug of the %1$s pages."
+msgstr "このオプションは、%1$s ページのスラッグを設定します。"
+
+msgid "This options section sets information that the email will be showing."
+msgstr "このオプション セクションでは、電子メールに表示される情報を設定します。"
+
+msgid ""
+"This usually indicates a server capacity issue or SMTP configuration "
+"problem."
+msgstr "これは通常、サーバーの容量の問題または SMTP 構成の問題を示します。"
+
+msgid "This will overwrite your current settings. Continue?"
+msgstr "これにより、現在の設定が上書きされます。続く？"
+
+msgid "Time email"
+msgstr "タイムメール"
+
+msgid "Time remaining"
+msgstr "残り時間"
+
+msgid "Timestamp"
+msgstr "タイムスタンプ"
+
+msgid "Tip:"
+msgstr "ヒント:"
+
+msgid "Title"
+msgstr "タイトル"
+
+msgid "TLS"
+msgstr "TLS"
+
+msgid "Total clicks"
+msgstr "合計クリック数"
+
+msgid "Total Clicks:"
+msgstr "合計クリック数:"
+
+msgid "Total emails"
+msgstr "メールの合計"
+
+msgid "Total errors"
+msgstr "合計エラー数"
+
+msgid "Total pending"
+msgstr "合計保留中"
+
+msgid "Total sent"
+msgstr "送信された合計"
+
+msgid ""
+"Track clicks on links in emails to gather statistics about user engagement."
+msgstr "電子メール内のリンクのクリックを追跡して、ユーザー エンゲージメントに関する統計を収集します。"
+
+msgid "Track email opens and clicks"
+msgstr "電子メールの開封とクリックを追跡する"
+
+msgid "Track opens and clicks in email records"
+msgstr "電子メール記録の開封とクリックを追跡する"
+
+msgid ""
+"Track when recipients open emails using a tracking pixel. Warning: Uses "
+"inline JavaScript which may affect spam score. Disable if you prioritize "
+"deliverability over tracking."
+msgstr ""
+"追跡ピクセルを使用して、受信者がいつ電子メールを開いたかを追跡します。警告: インライン JavaScript を使用しているため、スパム "
+"スコアに影響を与える可能性があります。追跡よりも到達性を優先する場合は無効にします。"
+
+msgid "Type"
+msgstr "タイプ"
+
+msgid "Typography"
+msgstr "タイポグラフィー"
+
+msgid "Typography customization"
+msgstr "タイポグラフィのカスタマイズ"
+
+msgid "Unauthorized access"
+msgstr "不正アクセス"
+
+msgid "Unauthorized access."
+msgstr "不正アクセス。"
+
+msgid "Unique URLs:"
+msgstr "固有の URL:"
+
+msgid "Unknown AJAX type"
+msgstr "不明な AJAX タイプ"
+
+msgid "Unknown Email"
+msgstr "不明なメールアドレス"
+
+msgid "Unknown User"
+msgstr "不明なユーザー"
+
+msgid "Unknown user"
+msgstr "不明なユーザー"
+
+msgid "Unread"
+msgstr "未読"
+
+msgid "Unset email type."
+msgstr "電子メールの種類の設定を解除します。"
+
+msgid "Unsubscribe"
+msgstr "購読を解除する"
+
+msgid "Upcoming scheduled sends"
+msgstr "今後のスケジュールされた送信"
+
+msgid "Upcoming sends"
+msgstr "今後の送信"
+
+msgid "Update Mail category"
+msgstr "メールカテゴリの更新"
+
+msgid "Update Mail record"
+msgstr "メールレコードを更新する"
+
+msgid "Update Mail Record category"
+msgstr "メールレコードカテゴリの更新"
+
+msgid "Update Mail template"
+msgstr "メールテンプレートの更新"
+
+msgid "Upload header and footer images for branding"
+msgstr "Upload header and footer images for branding"
+
+msgid "URL"
+msgstr "URL"
+
+msgid ""
+"Use external services like Mail-Tester to get a comprehensive spam score and"
+" detailed deliverability report."
+msgstr "Mail-Tester などの外部サービスを使用して、包括的なスパム スコアと詳細な到達性レポートを取得します。"
+
+msgid "Use SMTP for native WordPress emails"
+msgstr "Use SMTP for native WordPress emails"
+
+msgid ""
+"Use the test email feature to verify your SMTP configuration before sending "
+"to users."
+msgstr "テスト電子メール機能を使用して、ユーザーに送信する前に SMTP 構成を検証します。"
+
+msgid "User"
+msgstr "ユーザー"
+
+msgid "User #%d (deleted)"
+msgstr "ユーザー #%d (削除されました)"
+
+msgid "User management and registration forms."
+msgstr "ユーザー管理および登録フォーム。"
+
+msgid "User not found"
+msgstr "ユーザーが見つかりません"
+
+msgid "User not found."
+msgstr "ユーザーが見つかりません。"
+
+msgid "User Roles"
+msgstr "ユーザーの役割"
+
+msgid "Username"
+msgstr "ユーザー名"
+
+msgid "Username is empty"
+msgstr "ユーザー名が空です"
+
+msgid "Users Receiving Emails"
+msgstr "メールを受信するユーザー"
+
+msgid "Users receiving the email"
+msgstr "メールを受信するユーザー"
+
+msgid "Users with %s Role"
+msgstr "%s ロールを持つユーザー"
+
+msgid "View"
+msgstr "見る"
+
+msgid "View content"
+msgstr "View content"
+
+msgid "View Details"
+msgstr "詳細を見る"
+
+msgid "View Full Log"
+msgstr "完全なログを表示"
+
+msgid "View in browser"
+msgstr "View in browser"
+
+msgid "View Mail record"
+msgstr "メール記録の表示"
+
+msgid "View Mail template"
+msgstr "メールテンプレートの表示"
+
+msgid "View Queue Details"
+msgstr "View Queue Details"
+
+msgid "View Statistics"
+msgstr "統計の表示"
+
+msgid "View submissions"
+msgstr "提出物を見る"
+
+msgid "Waiting for first send"
+msgstr "最初の送信を待っています"
+
+msgid "Waiting for trigger"
+msgstr "トリガー待ち"
+
+msgid "Warning"
+msgstr "警告"
+
+msgid ""
+"We have received a request to reset the password for your account. If you "
+"made this request, click the link below to change your password:"
+msgstr ""
+"あなたのアカウントのパスワードをリセットするリクエストを受け取りました。このリクエストを行った場合は、以下のリンクをクリックしてパスワードを変更してください。"
+
+msgid "Weekly"
+msgstr "毎週"
+
+msgid "Weeks"
+msgstr "週間"
+
+msgid "Welcome Email"
+msgstr "ウェルカムメール"
+
+msgid "Welcome email"
+msgstr "ウェルカムメール"
+
+msgid "Welcome to Mailing Manager - PN"
+msgstr "Welcome to Mailing Manager - PN"
+
+msgid ""
+"When enabled, all native WordPress emails (password recovery, new user "
+"notification, comment notifications, admin notifications, etc.) will be sent"
+" via your SMTP server instead of the default PHP mail(). Requires SMTP to be"
+" enabled and configured above."
+msgstr ""
+"有効にすると、すべてのネイティブ WordPress 電子メール (パスワード回復、新規ユーザー通知、コメント通知、管理者通知など) が、デフォルトの "
+"PHP mail() ではなく SMTP サーバー経由で送信されます。 SMTP を有効にし、上記で構成する必要があります。"
+
+msgid "When will it be sent?"
+msgstr "When will it be sent?"
+
+msgid "Which content will be sent?"
+msgstr "どのような内容が送信されるのでしょうか？"
+
+msgid "while you adjust the options."
+msgstr "オプションを調整しながら。"
+
+msgid "Whitelist addresses from excluded domains"
+msgstr "除外されたドメインのアドレスをホワイトリストに登録する"
+
+msgid "Whitelisted email addresses"
+msgstr "ホワイトリストに登録されたメールアドレス"
+
+msgid "Will resume at"
+msgstr "に再開します"
+
+msgid "WooCommerce abandoned cart email"
+msgstr "WooCommerce カート放棄メール"
+
+msgid "WooCommerce purchase email"
+msgstr "WooCommerce 購入メール"
+
+msgid "Yearly"
+msgstr "毎年"
+
+msgid "Years"
+msgstr "年"
+
+msgid "Yes"
+msgstr "はい"
+
+msgid "You are not authorized to perform this action."
+msgstr "このアクションを実行する権限がありません。"
+
+msgid ""
+"You can include several files to be sent with this email as attachments. To "
+"see the files here, please upload them in the library and then refresh this "
+"page."
+msgstr ""
+"このメールに添付ファイルとして送信する複数のファイルを含めることができます。ここでファイルを表示するには、ファイルをライブラリにアップロードしてから、このページを更新してください。"
+
+msgid ""
+"You can set complete domains that will be excluded from the email sending."
+msgstr "メール送信から除外する完全なドメインを設定できます。"
+
+msgid ""
+"You can set the addresses that will be excluded from the email sending."
+msgstr "メール送信の対象外となるアドレスを設定できます。"
+
+msgid "You do not have permission to access this feature."
+msgstr "この機能にアクセスする権限がありません。"
+
+msgid "You do not have permission to manage user roles."
+msgstr "ユーザーの役割を管理する権限がありません。"
+
+msgid "You do not have permission to perform this action."
+msgstr "このアクションを実行する権限がありません。"
+
+msgid "You do not have permission."
+msgstr "許可がありません。"
+
+msgid "You have %d unread email notification"
+msgid_plural "You have %d unread email notifications"
+msgstr[0] "%d 件の未読メール通知があります"
+
+msgid ""
+"You have a new user created on our platform. Please create a strong password"
+" to login."
+msgstr "私たちのプラットフォームで新しいユーザーが作成されました。ログインするには強力なパスワードを作成してください。"
+
+msgid "You must be logged in to view notifications."
+msgstr "通知を表示するにはログインする必要があります。"
+
+msgid ""
+"You now know the basics of Mailing Manager - PN. Start by creating your "
+"first email template or configuring your SMTP settings."
+msgstr ""
+"これで、メーリング マネージャー - PN の基本が理解できました。まず、最初の電子メール テンプレートを作成するか、SMTP 設定を構成します。"
+
+msgid "You receive this email for your relationship with the project."
+msgstr "このメールは、プロジェクトとの関係を示すものとして受け取られます。"
+
+msgid "You're All Set!"
+msgstr "準備は完了です!"
+
+msgid ""
+"Your email triggered spam filters. Review content for spam keywords, ensure "
+"proper authentication, and check blacklists."
+msgstr ""
+"あなたのメールがスパムフィルターをトリガーしました。コンテンツにスパム キーワードがないか確認し、適切な認証を確認し、ブラックリストをチェックします。"
+
+msgid ""
+"Your SMTP password or app password. For Gmail, you MUST use an App Password "
+"(not your regular password). To create an App Password: 1) Enable 2-Factor "
+"Authentication on your Google Account, 2) Go to Security → App passwords, 3)"
+" Generate a password for \"Mail\"."
+msgstr ""
+"SMTP パスワードまたはアプリのパスワード。 Gmail の場合は、アプリ パスワード (通常のパスワードではない) "
+"を使用する必要があります。アプリパスワードを作成するには: 1) Google アカウントで 2 要素認証を有効にし、2) セキュリティ → "
+"アプリパスワードに移動し、3) 「メール」のパスワードを生成します。"
+
+msgid "Your SMTP username or email address."
+msgstr "SMTP ユーザー名または電子メール アドレス。"
+
+msgid "your@email.com"
+msgstr "your@email.com"
+
+msgid "Every 5 minutes (MailPN notifications)"
+msgstr ""
+
+msgid "Notification channels"
+msgstr "通知チャネル"
+
+msgid "•••••••• (saved, leave blank to keep)"
+msgstr "•••••••（保存済み、空白のままにしておきます）"
+
+msgid "Enter the value"
+msgstr "値を入力してください"
+
+msgid "Remove saved value"
+msgstr "保存された値を削除する"
+
+msgid "You do not have permission to access this page."
+msgstr "このページにアクセスする権限がありません。"
+
+msgid "Telegram"
+msgstr "Telegram"
+
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+msgid "SMS"
+msgstr "SMS"
+
+msgid ""
+"PN suite plugins fire the pn_notification_event action for transactional "
+"notifications. MailPN delivers each event through the channels every user "
+"opted into: email is on by default, Telegram, WhatsApp and SMS are off until"
+" the user enables them and records a destination. Preferences, consent and "
+"per-channel unsubscribes are checked when queueing and again before sending."
+msgstr ""
+"PN スイート プラグインは、トランザクション通知の pn_notification_even アクションを起動します。 MailPN "
+"は、すべてのユーザーがオプトインしたチャネルを通じて各イベントを配信します。電子メールはデフォルトでオンになり、Telegram、WhatsApp、SMS"
+" "
+"は、ユーザーが有効にして宛先を記録するまでオフになります。設定、同意、およびチャネルごとの購読解除は、キューに入れるときにチェックされ、送信前に再度チェックされます。"
+
+msgid ""
+"Provider tokens are stored encrypted in the shared pn_suite_integrations "
+"option, masked here, and never included in settings export or import."
+msgstr ""
+"プロバイダー トークンは、共有 pn_suite_integrations "
+"オプションに暗号化されて保存され、ここでマスクされ、設定のエクスポートまたはインポートには決して含まれません。"
+
+msgid "Notification channel settings saved."
+msgstr "通知チャンネル設定が保存されました。"
+
+msgid ""
+"Test notifications queued for %d channel(s). Check the send log below; in "
+"test mode nothing leaves this site."
+msgstr "%d チャネルのキューに入れられたテスト通知。以下の送信ログを確認してください。テストモードでは、このサイトから何も出ません。"
+
+msgid ""
+"The SMS endpoint was not saved: it must be an https:// URL (http:// is only "
+"accepted for localhost)."
+msgstr ""
+"SMS エンドポイントは保存されませんでした。https:// URL である必要があります (http:// は localhost "
+"でのみ受け入れられます)。"
+
+msgid "General"
+msgstr "一般"
+
+msgid "Test mode"
+msgstr "テストモード"
+
+msgid "Log notifications instead of sending them"
+msgstr "通知を送信する代わりにログに記録する"
+
+msgid ""
+"While test mode is on, no provider is contacted, email included. Every "
+"would-be send is recorded in the log below with status \"test\"."
+msgstr ""
+"テスト "
+"モードがオンになっている間は、電子メールを含め、プロバイダーには接続されません。すべての送信候補は、ステータス「テスト」として以下のログに記録されます。"
+
+msgid "Enabled channels"
+msgstr "有効なチャネル"
+
+msgid ""
+"A disabled channel never sends, whatever the user preferences say. Email "
+"uses your existing MailPN sender, template and SMTP settings."
+msgstr ""
+"無効化されたチャネルは、ユーザーの設定が何であっても、決して送信しません。電子メールでは、既存の MailPN 送信者、テンプレート、SMTP "
+"設定が使用されます。"
+
+msgid "Bot token"
+msgstr "ボットトークン"
+
+msgid ""
+"Create a bot with @BotFather and paste its token. Users must start a chat "
+"with the bot before it can message them."
+msgstr ""
+"@BotFather "
+"を使用してボットを作成し、そのトークンを貼り付けます。ユーザーはボットからメッセージを送信する前に、ボットとのチャットを開始する必要があります。"
+
+msgid "Default chat ID"
+msgstr "デフォルトのチャットID"
+
+msgid ""
+"Optional fallback chat (for example your admin chat or a group) used when a "
+"user has no Telegram destination of their own. A per-user chat ID always "
+"wins."
+msgstr ""
+"ユーザーが独自の Telegram 宛先を持たない場合に使用されるオプションのフォールバック チャット "
+"(管理者チャットやグループなど)。ユーザーごとのチャット ID が常に優先されます。"
+
+msgid "Access token"
+msgstr "アクセストークン"
+
+msgid ""
+"Permanent token of your Meta app / WhatsApp Business account (WhatsApp Cloud"
+" API)."
+msgstr "Meta アプリ / WhatsApp ビジネス アカウントの永久トークン (WhatsApp クラウド API)。"
+
+msgid "Phone number ID"
+msgstr "電話番号ID"
+
+msgid ""
+"The phone number ID from Meta WhatsApp Manager (not the phone number "
+"itself)."
+msgstr "Meta WhatsApp マネージャーからの電話番号 ID (電話番号自体ではありません)。"
+
+msgid "Approved template name"
+msgstr "承認されたテンプレート名"
+
+msgid ""
+"Name of an approved message template. Required to start a conversation "
+"outside the 24-hour customer window; without it, free-form text is sent and "
+"only works inside that window."
+msgstr ""
+"承認されたメッセージ テンプレートの名前。 24 "
+"時間の顧客対応時間外で会話を開始するために必要です。これがないと、自由形式のテキストが送信され、そのウィンドウ内でのみ機能します。"
+
+msgid "Template language"
+msgstr "テンプレート言語"
+
+msgid "Language code of the approved template, for example en_US or es_ES."
+msgstr "承認されたテンプレートの言語コード (例: en_US または es_ES)。"
+
+msgid "Template parameters"
+msgstr "テンプレートパラメータ"
+
+msgid ""
+"Comma-separated body parameters of the template, in order. Placeholders: "
+"{title}, {body}, {url}, {site_name}, {user_name}. Match them to the "
+"variables of your approved template."
+msgstr ""
+"テンプレートのコンマ区切りの本体パラメータを順番に並べます。プレースホルダー: "
+"{title}、{body}、{url}、{site_name}、{user_name}。それらを承認されたテンプレートの変数と一致させます。"
+
+msgid "Graph API version"
+msgstr "グラフAPIのバージョン"
+
+msgid "Meta Graph API version used for the Cloud API endpoint."
+msgstr "Meta Cloud API エンドポイントに使用されるグラフ API バージョン。"
+
+msgid "Account SID"
+msgstr "アカウントSID"
+
+msgid ""
+"Twilio account SID (or the account id of your Twilio-compatible provider)."
+msgstr "Twilio アカウント SID (または Twilio 互換プロバイダーのアカウント ID)。"
+
+msgid "Auth token"
+msgstr "認証トークン"
+
+msgid ""
+"Twilio auth token (or compatible provider token). Sent as HTTP Basic auth "
+"together with the account SID."
+msgstr ""
+"Twilio 認証トークン (または互換性のあるプロバイダー トークン)。アカウント SID とともに HTTP 基本認証として送信されます。"
+
+msgid "From number or Messaging Service SID"
+msgstr "送信元番号またはメッセージング サービス SID"
+
+msgid ""
+"Sender phone number in E.164 format, an alphanumeric sender ID where "
+"supported, or a Messaging Service SID starting with MG."
+msgstr ""
+"E.164 形式の送信者の電話番号、サポートされている場合は英数字の送信者 ID、または MG で始まるメッセージング サービスの SID。"
+
+msgid "Endpoint"
+msgstr "エンドポイント"
+
+msgid ""
+"Leave blank for Twilio. For a Twilio-compatible provider, enter its Messages"
+" endpoint; {account_sid} is replaced with the account SID above."
+msgstr ""
+"Twilio は空白のままにします。 Twilio 互換プロバイダーの場合は、そのメッセージ エンドポイントを入力します。 {account_sid} "
+"は上記のアカウント SID に置き換えられます。"
+
+msgid "Save notification channel settings"
+msgstr "通知チャネル設定を保存する"
+
+msgid "Send a test to yourself"
+msgstr "自分自身にテストを送信する"
+
+msgid ""
+"Queues a test notification for your own account on every enabled, configured"
+" channel, ignoring your per-event preferences but respecting unsubscribes "
+"and test mode. Set your destinations under Users > Profile > Notification "
+"destinations first."
+msgstr ""
+"イベントごとの設定を無視して、登録解除とテスト "
+"モードを考慮して、有効化され構成されたすべてのチャネルで自分のアカウントのテスト通知をキューに入れます。まず、[ユーザー] > [プロフィール] > "
+"[通知先] で宛先を設定します。"
+
+msgid "Send test notification to me"
+msgstr "テスト通知を私に送信する"
+
+msgid "Pending"
+msgstr "保留中"
+
+msgid "Sending"
+msgstr "送信中"
+
+msgid "Skipped"
+msgstr "スキップされました"
+
+msgid "Test (not sent)"
+msgstr "テスト（送信されません）"
+
+msgid "Send log"
+msgstr "ログを送信する"
+
+msgid ""
+"The log keeps no phone numbers, chat IDs or tokens: destinations are stored "
+"as hashes and provider errors as codes. Sent, skipped and test entries are "
+"deleted after 30 days."
+msgstr ""
+"ログには電話番号、チャット "
+"ID、トークンは保存されません。宛先はハッシュとして保存され、プロバイダーのエラーはコードとして保存されます。送信済み、スキップされたエントリ、およびテスト"
+" エントリは 30 日後に削除されます。"
+
+msgid "Plugin / event"
+msgstr "プラグイン/イベント"
+
+msgid "Channel"
+msgstr "チャンネル"
+
+msgid "Attempts"
+msgstr "試み"
+
+msgid "Error code"
+msgstr "エラーコード"
+
+msgid "MailPN test notification"
+msgstr "MailPN テスト通知"
+
+msgid ""
+"This is a test notification from MailPN. If you can read it, this channel is"
+" configured correctly."
+msgstr ""
+
+msgid "Notification destinations"
+msgstr "通知先"
+
+msgid ""
+"Where PN suite notifications can reach you besides email. A channel only "
+"sends when you also enable it for the event in your notification "
+"preferences; unchecking consent unsubscribes you from that channel "
+"immediately."
+msgstr ""
+"電子メール以外に PN "
+"スイート通知が届く場所。チャネルは、通知設定でイベントに対して有効にした場合にのみ送信します。同意のチェックを外すと、そのチャンネルからすぐに登録が解除されます。"
+
+msgid "Telegram chat ID"
+msgstr "Telegram チャット ID"
+
+msgid "I agree to receive notifications by Telegram"
+msgstr "Telegram による通知を受け取ることに同意します"
+
+msgid "Start a chat with the site bot first, then enter your numeric chat ID."
+msgstr "まずサイト ボットとのチャットを開始し、数値のチャット ID を入力します。"
+
+msgid "WhatsApp number"
+msgstr ""
+
+msgid "I agree to receive notifications by WhatsApp"
+msgstr "WhatsApp による通知を受け取ることに同意します"
+
+msgid "International format with country code, for example +34600000000."
+msgstr "国コードを含む国際形式 (例: +34600000000)。"
+
+msgid "SMS number"
+msgstr "SMS番号"
+
+msgid "I agree to receive notifications by SMS"
+msgstr "SMS による通知の受信に同意します"
+
+msgid "International format with country code. Carrier charges may apply."
+msgstr "国コード付きの国際形式。キャリア料金が適用される場合があります。"
+
+msgid "Email notifications"
+msgstr "電子メール通知"
+
+msgid "I agree to receive transactional notifications by email"
+msgstr "取引通知を電子メールで受け取ることに同意します"
+
+msgid ""
+"Unchecking unsubscribes you from transactional suite notifications by email."
+" Newsletter preferences are managed separately."
+msgstr ""
+"チェックを外すと、電子メールによるトランザクション スイート通知の購読が解除されます。 Newsletter preferences are "
+"managed separately."
+
+msgid ""
+"PN suite plugins fire the pn_notification_event action for transactional "
+"notifications. Preferences are per channel and per event, and they live in "
+"one place only: the UsersPN profile popup and settings, kept in sync. MailPN"
+" respects that single source and only sends; preferences, consent and per-"
+"channel unsubscribes are checked when queueing and again before sending."
+msgstr ""
+"PN スイート プラグインは、トランザクション通知の pn_notification_even "
+"アクションを起動します。環境設定はチャンネルごと、イベントごとにあり、UsersPN プロファイルのポップアップと設定という 1 "
+"か所にのみ存在し、同期が保たれます。 MailPN "
+"はその単一のソースを尊重し、送信のみを行います。設定、同意、チャネルごとの購読解除は、キューに入れるときと送信前に再度チェックされます。"
+
+msgid ""
+"UsersPN is active, so channel credentials, channel switches and the per-"
+"plugin matrix are managed in UsersPN settings and are not duplicated here. "
+"This page only keeps the MailPN sending extras: test mode, Telegram default "
+"chat, WhatsApp template and SMS endpoint."
+msgstr ""
+"UsersPN はアクティブであるため、チャネル認証情報、チャネル スイッチ、およびプラグインごとのマトリックスは UsersPN "
+"設定で管理され、ここでは複製されません。このページには、MailPN 送信追加機能 (テスト モード、Telegram デフォルト "
+"チャット、WhatsApp テンプレート、SMS エンドポイント) のみが保持されます。"
+
+msgid "Open UsersPN settings"
+msgstr ""
+
+msgid ""
+"UsersPN is not active, so the fallback credentials below are used. They are "
+"stored encrypted in the shared pn_suite_integrations option, masked here, "
+"and never included in settings export or import. When UsersPN is active, its"
+" suite integrations take precedence and these fields are hidden."
+msgstr ""
+"UsersPN はアクティブではないため、以下のフォールバック資格情報が使用されます。これらは共有の pn_suite_integrations "
+"オプションに暗号化されて保存され、ここでマスクされ、設定のエクスポートまたはインポートには決して含まれません。 UsersPN "
+"がアクティブな場合、そのスイートの統合が優先され、これらのフィールドは非表示になります。"
+
+msgid ""
+"Leave blank for Twilio. For a Twilio-compatible provider, enter its Messages"
+" endpoint; {account_sid} is replaced with the configured account SID."
+msgstr ""
+"Twilio は空白のままにします。 Twilio 互換プロバイダーの場合は、そのメッセージ エンドポイントを入力します。 {account_sid} "
+"は、構成されたアカウント SID に置き換えられます。"
+
+msgid ""
+"Queues a test notification for your own account on every enabled, configured"
+" channel, ignoring your per-event preferences but respecting consent, "
+"unsubscribes and test mode. Set your destinations and consent in the UsersPN"
+" profile popup first."
+msgstr ""
+"イベントごとの設定を無視して、同意、登録解除、テスト "
+"モードを尊重して、有効化され構成されたすべてのチャネルで自分のアカウントのテスト通知をキューに入れます。最初に、UsersPN プロフィール "
+"ポップアップで目的地と同意を設定します。"
+
+msgctxt "Post Type general name"
+msgid "Campaigns"
+msgstr "キャンペーン"
+
+msgctxt "Post Type singular name"
+msgid "Campaign"
+msgstr "キャンペーン"
+
+msgctxt "Post Type general name"
+msgid "Sendings"
+msgstr "送信"
+
+msgctxt "Post Type singular name"
+msgid "Sending"
+msgstr "送信中"
+
+msgid "WooCommerce product buyers"
+msgstr "WooCommerce 製品購入者"
+
+msgid "Content shortcodes"
+msgstr "コンテンツのショートコード"
+
+msgid "Product whose buyers will receive the email"
+msgstr "購入者が電子メールを受け取る製品"
+
+msgid ""
+"The email is sent once to everyone who has bought this product, registered "
+"customers and guest checkouts alike. Unsubscribed and suppressed addresses "
+"are always excluded."
+msgstr ""
+"この電子メールは、この製品を購入したすべてのユーザー、登録顧客、ゲスト チェックアウト者に同様に 1 "
+"回送信されます。購読されていないアドレスや抑制されたアドレスは常に除外されます。"
+
+msgid "Users who bought a product"
+msgstr "商品を購入したユーザー"
+
+msgid "Users who bought from a category"
+msgstr "カテゴリから購入したユーザー"
+
+msgid "Category whose buyers will receive the email"
+msgstr "購入者がメールを受け取るカテゴリ"
+
+msgid ""
+"Every registered user who has bought this product will receive the email. "
+"Guest checkouts without an account are not included. Unsubscribed and "
+"suppressed addresses are always excluded."
+msgstr ""
+"この製品を購入したすべての登録ユーザーに電子メールが届きます。アカウントを持たないゲストのチェックアウトは含まれません。購読されていないアドレスや抑制されたアドレスは常に除外されます。"
+
+msgid ""
+"Every registered user who has bought any product from this category will "
+"receive the email. Guest checkouts without an account are not included. "
+"Unsubscribed and suppressed addresses are always excluded."
+msgstr ""
+"このカテゴリの製品を購入したすべての登録ユーザーが電子メールを受け取ります。アカウントを持たないゲストのチェックアウトは含まれません。購読されていないアドレスや抑制されたアドレスは常に除外されます。"
+
+msgid ""
+"Membership is recalculated when the campaign is sent. Pick a saved segment "
+"or create a new one below without leaving this screen."
+msgstr ""
+"メンバーシップはキャンペーンの送信時に再計算されます。保存されているセグメントを選択するか、この画面を離れずに下に新しいセグメントを作成します。"
+
+msgid ""
+"When you are ready, send the email from here or with the publish button: you"
+" will first see a summary of who receives it, when and with what settings, "
+"and nothing is sent until you confirm."
+msgstr ""
+"準備ができたら、ここから、または公開ボタンを使用して電子メールを送信します。最初に、誰がいつ、どのような設定で受信したかの概要が表示され、確認するまで何も送信されません。"
+
+msgid "Send the email"
+msgstr "メールを送信する"
+
+msgid "Review before sending"
+msgstr "送信する前に確認してください"
+
+msgid "Preparing the summary…"
+msgstr "概要を準備しています…"
+
+msgid "Confirm and send"
+msgstr "Confirm and send"
+
+msgid ""
+"The summary could not be prepared, so nothing has been sent. Please try "
+"again."
+msgstr "概要を作成できなかったため、何も送信されませんでした。もう一度試してください。"
+
+msgid "Recipients"
+msgstr "受信者"
+
+msgid "No recipients match this campaign right now."
+msgstr "現在、このキャンペーンに一致する受信者はいません。"
+
+msgid "… and %d more"
+msgstr "…そして %d 詳細"
+
+msgid "Reply to"
+msgstr "に返信する"
+
+msgid "Total recipients"
+msgstr "受信者の総数"
+
+msgid "From"
+msgstr "から"
+
+msgid "Distribution"
+msgstr "配布"
+
+msgid "%d user selected"
+msgid_plural "%d users selected"
+msgstr[0] "%d ユーザーが選択されました"
+
+msgid "Scheduled for %s."
+msgstr "%s予定。"
+
+msgid "Only inside the campaign time window: from %1$s to %2$s."
+msgstr "キャンペーン期間内のみ: %1$s から %2$s。"
+
+msgid ""
+"This campaign was already sent: publishing it again will not send it a "
+"second time."
+msgstr "このキャンペーンはすでに送信されています。再度公開しても、2 回目は送信されません。"
+
+msgid "This campaign is already in the sending queue."
+msgstr "このキャンペーンはすでに送信キューに入っています。"
+
+msgid "Immediately, as soon as you confirm."
+msgstr "確認次第すぐに。"
+
+msgid "It joins the sending queue as soon as you confirm."
+msgstr "確認するとすぐに送信キューに追加されます。"
+
+msgid "It joins the sending queue at the scheduled time, %s."
+msgstr "スケジュールされた時間 %s に送信キューに参加します。"
+
+msgid ""
+"The sending queue is currently paused; it is projected to resume on %s."
+msgstr "送信キューは現在一時停止されています。 %sに再開される予定です。"
+
+msgid "Projected sending: all emails in the first queue run, at %s."
+msgstr "予測送信: 最初のキュー内のすべての電子メールが %s で実行されます。"
+
+msgid "Projected sending: first email (%1$s), last email (%2$s)."
+msgstr "送信予定: 最初のメール (%1$s)、最後のメール (%2$s)。"
+
+msgid "%d email is already waiting in the queue ahead of this campaign."
+msgid_plural ""
+"%d emails are already waiting in the queue ahead of this campaign."
+msgstr[0] "%d のメールは、このキャンペーンに先立ってすでにキューで待機しています。"
+
+msgid ""
+"Sending limits applied: at most %1$d emails every 10 minutes and %2$d per "
+"day."
+msgstr "送信制限が適用されます: 電子メールは 10 分ごとに最大 %1$d 件、1 日あたり %2$d 件です。"
+
+msgid ""
+"A/B test: a sample of %1$d recipients is sent first; the remaining %2$d "
+"recipients are queued after a %3$d-hour wait once the sample has been sent."
+msgid_plural ""
+"A/B test: a sample of %1$d recipients is sent first; the remaining %2$d "
+"recipients are queued after a %3$d-hour wait once the sample has been sent."
+msgstr[0] ""
+"A/B テスト: %1$d 受信者のサンプルが最初に送信されます。残りの %2$d 受信者は、サンプルが送信されてから %3$d "
+"時間待機した後、キューに入れられます。"
+
+msgid ""
+"%d recipient falls outside the campaign time window and would not receive "
+"the email."
+msgid_plural ""
+"%d recipients fall outside the campaign time window and would not receive "
+"the email."
+msgstr[0] "%d の受信者はキャンペーンの期間外であるため、電子メールを受信できません。"
+
+msgid "Outside the time window"
+msgstr "時間枠の外で"
+
+msgid "Repeatedly: %s."
+msgstr "繰り返し：%s。"
+
+msgid "Each time new content is published."
+msgstr "新しいコンテンツが公開されるたびに。"
+
+msgid "From time to time: %s."
+msgstr "時々：%s。"
+
+msgid "On the specific date pattern chosen in the campaign settings."
+msgstr "キャンペーン設定で選択された特定の日付パターン。"
+
+msgid "When new content is published, as configured in the campaign settings."
+msgstr "キャンペーン設定での構成に従って、新しいコンテンツが公開されたとき。"
+
+msgid "When a new user registers, after a delay of %1$s %2$s."
+msgstr "新しいユーザーが登録すると、%1$s %2$s の遅延が発生します。"
+
+msgid "When a new user registers."
+msgstr "新規ユーザー登録時。"
+
+msgid "When a visitor subscribes to the newsletter."
+msgstr "訪問者がニュースレターを購読したとき。"
+
+msgid "After each purchase, with a delay of %1$s %2$s."
+msgstr "各購入後、%1$s %2$s の遅延が発生します。"
+
+msgid "After each purchase."
+msgstr "各購入後。"
+
+msgid "After a cart is abandoned, with a delay of %1$s %2$s."
+msgstr "カートが放棄された後、%1$s %2$s の遅延が発生します。"
+
+msgid "After a cart is abandoned."
+msgstr "カートが放棄された後。"
+
+msgid "When it is triggered from code, once per recipient."
+msgstr "コードからトリガーされる場合、受信者ごとに 1 回。"
+
+msgid "When it is triggered from code."
+msgstr "コードからトリガーされた場合。"
+
+msgid "When a user requests it."
+msgstr "ユーザーがリクエストしたとき。"
+
+msgid "According to the campaign type settings."
+msgstr "キャンペーンタイプの設定による。"
+
+msgid "MailPN email template"
+msgstr "MailPN メール テンプレート"
+
+msgid "Segment created and selected."
+msgstr "セグメントが作成および選択されました。"
+
+msgid ""
+"The segment could not be created. Please review the conditions and try "
+"again."
+msgstr "セグメントを作成できませんでした。条件を見直して再度お試しください。"
+
+msgid "The segment could not be saved. Please try again."
+msgstr "セグメントを保存できませんでした。もう一度試してください。"
+
+msgid "Create new segment"
+msgstr "新しいセグメントを作成する"
+
+msgid "Enabled"
+msgstr "有効"
+
+msgid "Disabled"
+msgstr "障害者"
+
+msgid "Managed in UsersPN settings"
+msgstr ""
+
+msgid ""
+"While test mode is on, no provider is contacted, email included. Every "
+"would-be send is recorded in the send log of the Notification channels page "
+"with status \"test\"."
+msgstr ""
+"テスト モードがオンになっている間は、電子メールを含め、プロバイダーには接続されません。すべての送信候補は、通知チャネル "
+"ページの送信ログにステータス「テスト」で記録されます。"
+
+msgid ""
+"Channels the PN suite uses for transactional notifications. Per-user "
+"preferences and destinations stay in UsersPN; this section holds the channel"
+" switches, the test mode, the MailPN sending extras and, while UsersPN is "
+"not active, the fallback credentials."
+msgstr ""
+"PN スイートがトランザクション通知に使用するチャネル。ユーザーごとの設定と宛先は UsersPN に残ります。このセクションには、チャネル "
+"スイッチ、テスト モード、追加機能を送信する MailPN、および UsersPN がアクティブでない間のフォールバック資格情報が保持されます。"
+
+msgid "Create segment"
+msgstr "セグメントの作成"
+
+msgid "Add condition"
+msgstr "条件の追加"
+
+msgid "Subscribers now:"
+msgstr "現在の購読者:"
+
+msgid "All conditions (AND)"
+msgstr "すべての条件 (AND)"
+
+msgid "Any condition (OR)"
+msgstr "任意の条件 (OR)"
+
+msgid "Match"
+msgstr "一致"
+
+msgid "Segment name"
+msgstr "セグメント名"
+
+msgid "When"
+msgstr "いつ"
+
+msgid "utm_campaign (optional)"
+msgstr "utm_campaign (オプション)"
+
+msgid ""
+"Leave empty to use the campaign title slug. Global UTM and attribution "
+"settings live under MailPN > Campaign features."
+msgstr ""
+"キャンペーン タイトルのスラッグを使用するには、空のままにします。グローバル UTM とアトリビューション設定は、[MailPN] > "
+"[キャンペーン機能] にあります。"
+
+msgid "A/B test the subject line"
+msgstr "件名行の A/B テスト"
+
+msgid ""
+"One-time campaigns only. Subject A is the campaign subject (or its title "
+"when no subject is set). A sample of recipients receives A or B first; after"
+" the wait window the rest automatically receives the winner. Suppression, "
+"unsubscribe and sending limits apply as in a normal send."
+msgstr ""
+"1回限りのキャンペーンとなります。件名 A は、キャンペーンの件名 (件名が設定されていない場合はそのタイトル) です。受信者のサンプルは最初に A "
+"または B を受信します。待機ウィンドウの後、残りは自動的に勝者を受け取ります。抑制、購読解除、および送信制限は、通常の送信と同様に適用されます。"
+
+msgid "Subject B"
+msgstr "被験者B"
+
+msgid "Test sample (%)"
+msgstr "試験サンプル (%)"
+
+msgid "Winning metric"
+msgstr "勝利の指標"
+
+msgid "Click rate"
+msgstr "クリック率"
+
+msgid "Wait (hours)"
+msgstr "待ちます (時間)"
+
+msgid "Test state:"
+msgstr "テスト状態:"
+
+msgid "too few recipients for a split, sent with subject A."
+msgstr "分割するには受信者が少なすぎます。件名 A で送信されました。"
+
+msgid "winner: %s"
+msgstr "勝者: %s"
+
+msgid ""
+"A: %1$d sent, %2$d opens, %3$d clicks. B: %4$d sent, %5$d opens, %6$d "
+"clicks."
+msgstr ""
+"A: %1$d が送信され、%2$d が開き、%3$d がクリックされます。 B: %4$d が送信され、%5$d が開き、%6$d "
+"がクリックされます。"
+
+msgid "Decide winner now and send the rest"
+msgstr "今すぐ勝者を決定し、残りを送信してください"
+
+msgid "Reset test (allow a new A/B test on next send)"
+msgstr "テストをリセット (次回の送信時に新しい A/B テストを許可)"
+
+msgid "Global UTM and attribution settings"
+msgstr "グローバル UTM とアトリビューション設定"
+
+msgid ""
+"Alternative subject for the A/B test. A sample of the recipients (the test "
+"sample percentage below) is split evenly between subject A — the campaign "
+"subject in Campaign details, or the campaign title when you leave it empty —"
+" and this subject B. After the wait, the subject with the better rate for "
+"the winning metric (opens or clicks) is automatically sent to the remaining "
+"recipients."
+msgstr ""
+"A/B テストの代替科目。受信者のサンプル (以下のテスト サンプルの割合) は、件名 A "
+"(キャンペーンの詳細のキャンペーン件名、または空白のままにした場合のキャンペーン タイトル) とこの件名 B の間で均等に分割されます。待機後、勝利指標"
+" (開封またはクリック) のより良い割合を持つ件名が残りの受信者に自動的に送信されます。"
+
+msgid "Simulate send"
+msgstr "送信をシミュレートする"
+
+msgid "This is a simulation: nothing will be sent."
+msgstr "これはシミュレーションです。何も送信されません。"
+
+msgid ""
+"Leave empty to use the campaign title slug. Global UTM and attribution "
+"settings live in the Campaign features section of MailPN Settings."
+msgstr ""
+"キャンペーン タイトルのスラッグを使用するには、空のままにします。グローバル UTM とアトリビューション設定は、MailPN "
+"設定のキャンペーン機能セクションにあります。"
+
+msgid "%1$d user(s) have been assigned the %2$s role."
+msgstr "%1$d ユーザーには、%2$s ロールが割り当てられています。"
+
+msgid "%1$d user(s) have been removed from the %2$s role."
+msgstr "%1$d ユーザーが %2$s ロールから削除されました。"
+
+msgid "%d items"
+msgstr "%d アイテム"
+
+msgid "%s decoration"
+msgstr "%s装飾"
+
+msgid "@%s"
+msgstr "@%s"
+
+msgid ""
+"A campaign click stores a signed first-party cookie (mailpn_attr, campaign "
+"id only, no personal data; last click wins). Checkout copies the campaign to"
+" the order. Disclose this cookie in your cookie policy."
+msgstr ""
+"キャンペーンのクリックでは、署名付きファーストパーティ Cookie (mailpn_attr、キャンペーン ID "
+"のみ、個人データはなし、最後のクリックが勝ち) が保存されます。チェックアウトすると、キャンペーンが注文にコピーされます。この Cookie を "
+"Cookie ポリシーで開示してください。"
+
+msgid ""
+"A consent source is required (where consent was captured, e.g. \"checkout-"
+"form\")."
+msgstr "同意ソースが必要です (同意が取得された場合、例: 「チェックアウトフォーム」)。"
+
+msgid "A valid email address is required."
+msgstr "有効な電子メール アドレスが必要です。"
+
+msgid "A/B subject tests"
+msgstr "A/B 科目テスト"
+
+msgid "AC List #%d"
+msgstr "AC リスト #%d"
+
+msgid ""
+"AI crawlers are not blocked by default. To opt out, block them in "
+"robots.txt, for example:"
+msgstr "AI クローラーはデフォルトではブロックされません。オプトアウトするには、たとえば次のように robots.txt でブロックします。"
+
+msgid "AI integration settings saved."
+msgstr "AI統合設定が保存されました。"
+
+msgid "AI integrations"
+msgstr "AIの統合"
+
+msgid "AI search summary"
+msgstr "AI検索概要"
+
+msgid "API Key: %s"
+msgstr "APIキー: %s"
+
+msgid "API URL must use HTTPS."
+msgstr "API URL は HTTPS を使用する必要があります。"
+
+msgid "API credentials not configured."
+msgstr "API 認証情報が設定されていません。"
+
+msgid "API key is not configured."
+msgstr "APIキーが設定されていません。"
+
+msgid "Abilities and endpoints"
+msgstr "機能とエンドポイント"
+
+msgid ""
+"Abilities provided by the PN Suite plugins (MailPN, PN Customers Manager, "
+"UsersPN, PN Tasks Manager, PN Cookies Manager, PN Learning Manager)."
+msgstr ""
+"PN Suite プラグインによって提供される機能 (MailPN、PN Customers Manager、UsersPN、PN Tasks "
+"Manager、PN Cookies Manager、PN Learning Manager)。"
+
+msgid "Ability"
+msgstr "能力"
+
+msgid ""
+"Activate WooCommerce to see orders and revenue attributed to campaigns."
+msgstr "WooCommerce をアクティブ化すると、キャンペーンに起因する注文と収益が表示されます。"
+
+msgid "ActiveCampaign"
+msgstr "ActiveCampaign"
+
+msgid "ActiveCampaign API Key"
+msgstr "ActiveCampaign APIキー"
+
+msgid "ActiveCampaign API URL"
+msgstr "ActiveCampaign API URL"
+
+msgid "ActiveCampaign API error %1$d: %2$s"
+msgstr "ActiveCampaign API エラー %1$d: %2$s"
+
+msgid "ActiveCampaign Connection"
+msgstr ""
+
+msgid "ActiveCampaign List"
+msgstr "ActiveCampaign リスト"
+
+msgid "Add MailPN subscriber"
+msgstr "MailPN サブスクライバーを追加"
+
+msgid ""
+"Add a TXT record at \"_dmarc.%1$s\" with value: \"v=DMARC1; p=none; "
+"rua=mailto:%2$s\""
+msgstr "TXT レコードを「_dmarc.%1$s」に値「v=DMARC1; p=none; rua=mailto:%2$s」で追加します。"
+
+msgid "Add new Campaign"
+msgstr "新しいキャンペーンを追加"
+
+msgid "Add new Sending"
+msgstr "新しい送信を追加"
+
+msgid ""
+"Add utm_source, utm_medium and utm_campaign to campaign links when sending"
+msgstr "送信時にキャンペーンリンクにutm_source、utm_medium、utm_campaignを追加します。"
+
+msgid "Address (for example: comercial@%s)"
+msgstr "アドレス（例：comercial@%s）"
+
+msgid "Address (for example: info@%s)"
+msgstr "アドレス (例: info@%s)"
+
+msgid ""
+"Agency reports: branded printable HTML (Print to PDF) with cookie-consent "
+"aggregates and the CRM pipeline"
+msgstr "代理店レポート: Cookie 同意集計および CRM パイプラインを使用したブランド化された印刷可能な HTML (PDF への印刷)"
+
+msgid "All Campaigns"
+msgstr "すべてのキャンペーン"
+
+msgid "All Sendings"
+msgstr "すべての送信"
+
+msgid "All http(s) links"
+msgstr "すべての http リンク"
+
+msgid "All source plugins"
+msgstr "すべてのソースプラグイン"
+
+msgid "Almost done: check your inbox and confirm your subscription."
+msgstr "もうすぐ完了です。受信箱をチェックして、サブスクリプションを確認してください。"
+
+msgid "Always on"
+msgstr "常時オン"
+
+msgid "Always require PN Cookies Manager consent"
+msgstr "常に PN Cookie マネージャーの同意を必要とする"
+
+msgid "Amount"
+msgstr "金額"
+
+msgid "Apply to"
+msgstr "申請先"
+
+msgid "Are you sure you want to delete this list? Members will be unlinked."
+msgstr "このリストを削除してもよろしいですか?メンバーのリンクが解除されます。"
+
+msgid "Ascending"
+msgstr "昇順"
+
+msgid "At most once a month"
+msgstr "多くても月に1回"
+
+msgid "At most once a week"
+msgstr "多くても週に1回"
+
+msgid "Attribute WooCommerce orders to the campaign that brought the buyer"
+msgstr "WooCommerce の注文を購入者をもたらしたキャンペーンに関連付けます"
+
+msgid "Attributes found in Brevo"
+msgstr "Brevo で見つかった属性"
+
+msgid "Attribution"
+msgstr "帰属"
+
+msgid "Attribution window (days)"
+msgstr "アトリビューションウィンドウ (日)"
+
+msgid ""
+"Auto: require PN Cookies Manager analytics/advertising consent when "
+"available"
+msgstr "自動: 利用可能な場合、PN Cookies Manager 分析/広告の同意が必要です"
+
+msgid "Automatic (in season)"
+msgstr "自動（シーズン中）"
+
+msgid "Automatic UTM"
+msgstr "自動UTM"
+
+msgid ""
+"Automatic UTM parameters on campaign links, WooCommerce revenue attribution "
+"per campaign, and A/B subject testing (configured per campaign in the "
+"campaign editor)."
+msgstr ""
+"キャンペーン リンクの自動 UTM パラメータ、キャンペーンごとの WooCommerce 収益帰属、および A/B 主題テスト (キャンペーン "
+"エディターでキャンペーンごとに構成)。"
+
+msgid ""
+"Automatic shows it from %1$s to %2$s. Always on shows it all year. Off never"
+" shows it."
+msgstr "自動では %1$s から %2$s まで表示されます。 「常にオン」では、一年中表示されます。オフでは表示されません。"
+
+msgid ""
+"Automation hooks for the PN suite: pn_automation_trigger fires with "
+"mailpn.campaign_opened, mailpn.campaign_clicked and "
+"mailpn.subscriber_confirmed (IDs and timestamps only, no personal data)."
+msgstr ""
+"PN スイートのオートメーション フック: pn_automation_trigger "
+"は、mailpn.campaign_opened、mailpn.campaign_clicked、および "
+"mailpn.subscriber_confirmed で起動します (ID とタイムスタンプのみ、個人データは含まれません)。"
+
+msgid "Bought from category"
+msgstr "カテゴリから購入しました"
+
+msgid "Bought product"
+msgstr "購入した商品"
+
+msgid "Bounce rate (%s)"
+msgstr "直帰率 (%s)"
+
+msgid "Bounced"
+msgstr "跳ね返った"
+
+msgid "Bounced (%s)"
+msgstr "バウンスしました (%s)"
+
+msgid "Brevo"
+msgstr "Brevo"
+
+msgid "Brevo API Key"
+msgstr "Brevo APIキー"
+
+msgid "Brevo API error %1$d: %2$s"
+msgstr "Brevo API エラー %1$d: %2$s"
+
+msgid "Brevo Connection"
+msgstr ""
+
+msgid "Brevo List"
+msgstr "Brevo リスト"
+
+msgid "Brevo List %s"
+msgstr "Brevo リスト %s"
+
+msgid "Button text"
+msgstr "ボタンのテキスト"
+
+msgid "Campaign"
+msgstr "キャンペーン"
+
+msgid "Campaign already imported: %s"
+msgstr "キャンペーンはすでにインポートされています: %s"
+
+msgid "Campaign details"
+msgstr "キャンペーン詳細"
+
+msgid "Campaign feature settings saved."
+msgstr "キャンペーン機能の設定が保存されました。"
+
+msgid "Campaign features"
+msgstr "キャンペーンの特徴"
+
+msgid "Campaign features: UTM & A/B subject test"
+msgstr "キャンペーンの特徴：UTM＆A/B科目テスト"
+
+msgid "Campaign has no ID."
+msgstr "キャンペーンにはIDがありません。"
+
+msgid "Campaigns"
+msgstr "キャンペーン"
+
+msgid "Category"
+msgstr "カテゴリ"
+
+msgid "Check MailPN suppression list"
+msgstr ""
+
+msgid "Checking MailPoet..."
+msgstr "MailPoet をチェック中..."
+
+msgid "Checking connection..."
+msgstr "接続を確認中..."
+
+msgid "Christmas"
+msgstr "クリスマス"
+
+msgid "Click to choose or drag and drop the file here"
+msgstr "ここをクリックしてファイルを選択するか、ドラッグ アンド ドロップします。"
+
+msgid "Click to choose or drag and drop the files here"
+msgstr "ここをクリックしてファイルを選択するか、ドラッグ アンド ドロップします。"
+
+msgid "Clicked"
+msgstr "クリックされました"
+
+msgid "Condition"
+msgstr "状態"
+
+msgid ""
+"Conditional automations for the CRM (field/operator/value conditions and "
+"trigger-wide gates) alongside your email journeys"
+msgstr "電子メールの操作に伴う CRM の条件付き自動化 (フィールド/演算子/値の条件とトリガー全体のゲート)"
+
+msgid "Conditions"
+msgstr "条件"
+
+msgid "Configure Mapping"
+msgstr "マッピングの構成"
+
+msgid "Configure your ActiveCampaign API URL and Key in %s first."
+msgstr "まず、ActiveCampaign API URL と %s のキーを設定します。"
+
+msgid "Configure your Brevo API Key in %s first."
+msgstr "まず、%s で Brevo API キーを設定します。"
+
+msgid "Configure your Klaviyo API Key in %s first."
+msgstr "まず、%s で Klaviyo API キーを設定します。"
+
+msgid "Configure your Mailchimp API Key in %s first."
+msgstr "まず、%s で Mailchimp API キーを設定します。"
+
+msgid "Confirm subscription"
+msgstr "Confirm subscription"
+
+msgid "Confirm that you want to receive our emails."
+msgstr "Confirm that you want to receive our emails."
+
+msgid "Confirm your subscription to %s"
+msgstr "Confirm your subscription to %s"
+
+msgid "Confirmation link expiry (hours)"
+msgstr "Confirmation link expiry (hours)"
+
+msgid "Connected"
+msgstr "接続済み"
+
+msgid "Connection failed."
+msgstr "接続に失敗しました。"
+
+msgid "Connection successful!"
+msgstr "接続成功！"
+
+msgid "Connection successful."
+msgstr "Connection successful."
+
+msgid "Consent"
+msgstr "同意"
+
+msgid "Consent source"
+msgstr "Consent source"
+
+msgid "Contacts"
+msgstr "連絡先"
+
+msgid "Cookie category"
+msgstr "クッキーのカテゴリ"
+
+msgid ""
+"Cookie consent is recorded per user when a logged-in visitor has given it in"
+" the PN Cookies Manager banner; subscribers with no record count as not "
+"granted."
+msgstr ""
+"Cookie への同意は、ログインしている訪問者が PN Cookies Manager "
+"バナーで同意した場合にユーザーごとに記録されます。レコード数のないサブスクライバーは付与されません。"
+
+msgid "Cookies Manager"
+msgstr "クッキーマネージャー"
+
+msgid "Copy %s shortcode"
+msgstr "%s ショートコードをコピー"
+
+msgid "Could not connect to MailPoet."
+msgstr "MailPoet に接続できませんでした。"
+
+msgid "Could not parse ActiveCampaign API response."
+msgstr "ActiveCampaign API 応答を解析できませんでした。"
+
+msgid "Could not parse Brevo API response."
+msgstr "Brevo API 応答を解析できませんでした。"
+
+msgid "Could not parse Klaviyo API response."
+msgstr "Klaviyo API 応答を解析できませんでした。"
+
+msgid "Could not parse Mailchimp API response."
+msgstr "Mailchimp API 応答を解析できませんでした。"
+
+msgid "Create Distribution List"
+msgstr "配布リストの作成"
+
+msgid "Create List"
+msgstr "リストの作成"
+
+msgid "Create a new segment instead"
+msgstr "代わりに新しいセグメントを作成してください"
+
+msgid ""
+"Create credentials for agents under %s and send them as HTTP Basic auth."
+msgstr "%s の下にエージェントの資格情報を作成し、HTTP 基本認証として送信します。"
+
+msgid "Create your first campaign"
+msgstr "最初のキャンペーンを作成する"
+
+msgid "Create your first campaign (MailPN > Campaigns > Add new)"
+msgstr "最初のキャンペーンを作成します (MailPN > キャンペーン > 新規追加)"
+
+msgid "Create your first segment"
+msgstr "最初のセグメントを作成する"
+
+msgid "Created"
+msgstr "作成されました"
+
+msgid "Created new user: %s"
+msgstr "新しいユーザーを作成しました: %s"
+
+msgid "Customers Manager"
+msgstr "顧客マネージャー"
+
+msgid "Decoration scope"
+msgstr "Decoration scope"
+
+msgid "Default content"
+msgstr "デフォルトのコンテンツ"
+
+msgid "Default title"
+msgstr "Default title"
+
+msgid "Delete"
+msgstr "削除"
+
+msgid "Delete this segment?"
+msgstr "このセグメントを削除しますか?"
+
+msgid "Descending"
+msgstr "降順"
+
+msgid "Discovery index (public, schemas only)"
+msgstr "検出インデックス (パブリック、スキーマのみ)"
+
+msgid "Distribution Lists"
+msgstr "配布リスト"
+
+msgid "Do you want to unsubscribe from our emails?"
+msgstr "私たちの電子メールの購読を解除しますか?"
+
+msgid "Domain (for example: @%s)"
+msgstr "ドメイン (例: @%s)"
+
+msgid "Done"
+msgstr "完了"
+
+msgid "Double opt-in"
+msgstr "ダブルオプトイン"
+
+msgid "Dynamic segment receiving the email"
+msgstr "電子メールを受信する動的セグメント"
+
+msgid ""
+"Dynamic segments store only their conditions: membership is recalculated "
+"when a campaign is sent, so it always reflects current lists, tags, "
+"activity, purchases and consent. Suppressed addresses, pending double opt-in"
+" subscribers and users who turned notifications off are never included. Use "
+"a segment as a campaign destination with Email distribution = Dynamic "
+"segment in the campaign editor."
+msgstr ""
+"動的セグメントには条件のみが保存されます。メンバーシップはキャンペーンの送信時に再計算されるため、常に現在のリスト、タグ、アクティビティ、購入、同意が反映されます。抑制されたアドレス、保留中のダブル"
+" オプトイン購読者、通知をオフにしたユーザーは含まれません。キャンペーン エディターで [電子メール配信] = [動的セグメント] "
+"を使用して、セグメントをキャンペーンの宛先として使用します。"
+
+msgid "Edit"
+msgstr "編集"
+
+msgid "Edit Campaign"
+msgstr "キャンペーンの編集"
+
+msgid "Edit Sending"
+msgstr "送信の編集"
+
+msgid "Edit segment"
+msgstr "セグメントの編集"
+
+msgid "Email activity"
+msgstr "電子メール活動"
+
+msgid "Email address is on the suppression list."
+msgstr "メールアドレスが抑制リストに載っています。"
+
+msgid "Email preferences"
+msgstr "電子メールの設定"
+
+msgid "Email preferences for %s"
+msgstr "%s の電子メール設定"
+
+msgid "Email subject"
+msgstr "メールの件名"
+
+msgid "Enable ActiveCampaign integration to import contacts and campaigns."
+msgstr "ActiveCampaign 統合を有効にして連絡先とキャンペーンをインポートします。"
+
+msgid ""
+"Enable Brevo (formerly Sendinblue) integration to import contacts and "
+"campaigns."
+msgstr "Brevo (旧 Sendinblue) 統合を有効にして、連絡先とキャンペーンをインポートします。"
+
+msgid "Enable Klaviyo integration to import contacts and campaigns."
+msgstr "Klaviyo 統合を有効にして連絡先とキャンペーンをインポートします。"
+
+msgid ""
+"Enable MailPoet integration to import subscribers and newsletters. Requires "
+"the MailPoet plugin to be active."
+msgstr ""
+"MailPoet 統合を有効にして購読者とニュースレターをインポートします。 MailPoet プラグインがアクティブである必要があります。"
+
+msgid "Enable Mailchimp integration to import contacts and campaigns."
+msgstr "Mailchimp 統合を有効にして連絡先とキャンペーンをインポートします。"
+
+msgid "Enable abilities, REST endpoints, webhooks and llms.txt"
+msgstr "機能、REST エンドポイント、Webhook、llms.txt を有効にする"
+
+msgid "Enable the MailPoet integration in %s first."
+msgstr "まず、%s で MailPoet 統合を有効にします。"
+
+msgid "Enter a secret"
+msgstr "シークレットを入力してください"
+
+msgid "Enter list name..."
+msgstr "リスト名を入力してください..."
+
+msgid "Errors"
+msgstr "エラー"
+
+msgid "Estimated completion: %1$s (%2$s)"
+msgstr "推定完了: %1$s (%2$s)"
+
+msgid "Event"
+msgstr "イベント"
+
+msgid "Every campaign"
+msgstr "各キャンペーン"
+
+msgid ""
+"Explicit consent is required: pass consent as boolean true only when the "
+"person consented to receive newsletters."
+msgstr "明示的な同意が必要です。ニュースレターの受信に同意した場合にのみ、同意をブール値 true として渡します。"
+
+msgid "Filter"
+msgstr "フィルター"
+
+msgid "Filter by recipient"
+msgstr "受信者によるフィルター"
+
+msgid "Filter by source plugin"
+msgstr "ソースプラグインによるフィルター"
+
+msgid "Filter by template"
+msgstr "テンプレートでフィルタリングする"
+
+msgid "Filter by type"
+msgstr "タイプでフィルタリングする"
+
+msgid "From email address"
+msgstr "メールアドレスから"
+
+msgid "From name"
+msgstr "名前から"
+
+msgid "Go to Imports page"
+msgstr "輸入ページに移動"
+
+msgid "Granted"
+msgstr "確かに"
+
+msgid "Halloween"
+msgstr "ハロウィン"
+
+msgid "Has bought anything"
+msgstr "何でも買った"
+
+msgid "Has role"
+msgstr "役割がある"
+
+msgid "Has tag"
+msgstr "タグあり"
+
+msgid "How often"
+msgstr "どのくらいの頻度で"
+
+msgid "Import Complete"
+msgstr "インポートが完了しました"
+
+msgid "Import History"
+msgstr "インポート履歴"
+
+msgid "Import contacts and campaigns from external email marketing platforms."
+msgstr "外部の電子メール マーケティング プラットフォームから連絡先とキャンペーンをインポートします。"
+
+msgid "Import contacts and campaigns from your ActiveCampaign account."
+msgstr "ActiveCampaign アカウントから連絡先とキャンペーンをインポートします。"
+
+msgid "Import contacts and campaigns from your Brevo account."
+msgstr "Brevo アカウントから連絡先とキャンペーンをインポートします。"
+
+msgid "Import contacts and campaigns from your Klaviyo account."
+msgstr "Klaviyo アカウントから連絡先とキャンペーンをインポートします。"
+
+msgid "Import contacts and campaigns from your Mailchimp account."
+msgstr "Mailchimp アカウントから連絡先とキャンペーンをインポートします。"
+
+msgid "Import settings file"
+msgstr "設定ファイルのインポート"
+
+msgid "Import subscribers and newsletters from your MailPoet plugin."
+msgstr "MailPoet プラグインから購読者とニュースレターをインポートします。"
+
+msgid "Imported Campaign"
+msgstr "輸入キャンペーン"
+
+msgid "Imported Newsletter"
+msgstr "輸入されたニュースレター"
+
+msgid "Imported campaign: %s"
+msgstr "インポートされたキャンペーン: %s"
+
+msgid "Imported campaigns"
+msgstr "インポートされたキャンペーン"
+
+msgid "Imported contacts"
+msgstr "インポートされた連絡先"
+
+msgid "Imported newsletter: %s"
+msgstr "インポートされたニュースレター: %s"
+
+msgid "Imported newsletters"
+msgstr "輸入ニュースレター"
+
+msgid "Imported subscribers"
+msgstr "インポートされた加入者"
+
+msgid "Importing campaigns..."
+msgstr "キャンペーンをインポートしています..."
+
+msgid "Importing contacts..."
+msgstr "連絡先をインポートしています..."
+
+msgid "Importing newsletters..."
+msgstr "ニュースレターをインポートしています..."
+
+msgid "Importing subscribers..."
+msgstr "購読者をインポートしています..."
+
+msgid "Importing..."
+msgstr "インポート中..."
+
+msgid "Imports"
+msgstr "輸入品"
+
+msgid "In distribution list"
+msgstr "配布リスト内"
+
+msgid "Invalid ActiveCampaign API URL."
+msgstr "ActiveCampaign API URLが無効です。"
+
+msgid "Invalid Mailchimp API key format."
+msgstr "Mailchimp API キーの形式が無効です。"
+
+msgid "Invalid email address."
+msgstr "メールアドレスが無効です。"
+
+msgid "Invalid import type."
+msgstr "インポートタイプが無効です。"
+
+msgid "Invalid list."
+msgstr "無効なリストです。"
+
+msgid "Invalid preferences link."
+msgstr "無効な設定リンクです。"
+
+msgid "Invalid tracking link."
+msgstr "トラッキングリンクが無効です。"
+
+msgid "Invalid unsubscribe link."
+msgstr "無効な購読解除リンクです。"
+
+msgid "Klaviyo"
+msgstr "Klaviyo"
+
+msgid "Klaviyo API error %1$d: %2$s"
+msgstr "Klaviyo API エラー %1$d: %2$s"
+
+msgid "Klaviyo Connection"
+msgstr ""
+
+msgid "Klaviyo List"
+msgstr "Klaviyo リスト"
+
+msgid "Klaviyo List %s"
+msgstr "Klaviyo リスト %s"
+
+msgid "Klaviyo Private API Key"
+msgstr "Klaviyo プライベート API キー"
+
+msgid "LMS with online courses, quizzes and certificates."
+msgstr "オンライン コース、クイズ、認定証を備えた LMS。"
+
+msgid "Last import"
+msgstr "最後のインポート"
+
+msgid "Learning Manager"
+msgstr "ラーニングマネージャー"
+
+msgid ""
+"Let AI search engines and user agents discover and safely operate MailPN: "
+"WordPress Abilities, REST endpoints with OpenAPI discovery, signed outgoing "
+"webhooks and a virtual llms.txt. Authenticate agents with WordPress "
+"Application Passwords; write abilities always require an authenticated user "
+"with the right capability, and no personal data is exposed anonymously."
+msgstr ""
+"AI 検索エンジンとユーザー エージェントが MailPN を検出し、安全に操作できるようにします。WordPress 機能、OpenAPI "
+"検出を備えた REST エンドポイント、署名された送信 Webhook、仮想 llms.txt を使用します。 WordPress アプリケーション "
+"パスワードを使用してエージェントを認証します。書き込み機能には常に適切な機能を持つ認証されたユーザーが必要であり、個人データが匿名で公開されることはありません。"
+
+msgid ""
+"Links that already carry a utm_* parameter keep their own value for that "
+"parameter. Unsubscribe, view-in-browser and tracking links are never "
+"decorated; with click tracking on, the UTM parameters travel inside the "
+"signed destination URL."
+msgstr ""
+"すでに utm_* "
+"パラメータを持っているリンクは、そのパラメータの独自の値を保持します。購読解除、ブラウザ内表示、および追跡リンクは決して装飾されません。クリック追跡がオンの場合、UTM"
+" パラメータは署名されたリンク先 URL 内を移動します。"
+
+msgid "Links to this site only"
+msgstr "このサイトへのリンクのみ"
+
+msgid "List Name"
+msgstr "リスト名"
+
+msgid "List name is required."
+msgstr "リスト名は必須です。"
+
+msgid "Lists"
+msgstr "リスト"
+
+msgid "Lists and topics"
+msgstr "リストとトピック"
+
+msgid "Loading data from ActiveCampaign..."
+msgstr "ActiveCampaign からデータをロードしています..."
+
+msgid "Loading data from Brevo..."
+msgstr "Brevo からデータをロードしています..."
+
+msgid "Loading data from Klaviyo..."
+msgstr "Klaviyo からデータをロードしています..."
+
+msgid "Loading data from MailPoet..."
+msgstr "MailPoet からデータをロードしています..."
+
+msgid "Loading data from Mailchimp..."
+msgstr "Mailchimp からデータをロードしています..."
+
+msgid "Loading history..."
+msgstr "履歴を読み込んでいます..."
+
+msgid "Loading lists and tags..."
+msgstr "リストとタグを読み込んでいます..."
+
+msgid "Loading lists..."
+msgstr "リストを読み込んでいます..."
+
+msgid "Loading members..."
+msgstr "メンバーを読み込んでいます..."
+
+msgid "MC List %s"
+msgstr "MCリスト %s"
+
+msgid "MP List #%d"
+msgstr "MP リスト #%d"
+
+msgid "Mail Manager"
+msgstr "メールマネージャー"
+
+msgid "Mail Manager Settings"
+msgstr "メールマネージャーの設定"
+
+msgid "MailPN"
+msgstr "MailPN"
+
+msgid "MailPN Role"
+msgstr "MailPN 役割"
+
+msgid "MailPN campaign or automation"
+msgstr "MailPN キャンペーンまたは自動化"
+
+msgid "MailPN campaign statistics"
+msgstr "MailPN キャンペーン統計"
+
+msgid "MailPN campaign:"
+msgstr "MailPN キャンペーン:"
+
+msgid ""
+"MailPN free stays complete: every current feature keeps working without Pro,"
+" with nothing locked, time-limited or quota-limited."
+msgstr ""
+"MailPN の無料版は完全なままです。現在のすべての機能は Pro なしでも動作し続け、何もロックされず、時間制限や割り当て制限もありません。"
+
+msgid "MailPN newsletter"
+msgstr "MailPN ニュースレター"
+
+msgid "MailPN sending record"
+msgstr "MailPN 送信レコード"
+
+msgid "MailPoet"
+msgstr "MailPoet"
+
+msgid "MailPoet Connection"
+msgstr ""
+
+msgid "MailPoet List"
+msgstr "MailPoet リスト"
+
+msgid "MailPoet active"
+msgstr "MailPoet アクティブ"
+
+msgid "MailPoet integration not enabled."
+msgstr "MailPoet 統合が有効になっていません。"
+
+msgid "MailPoet is active and responding!"
+msgstr "MailPoet はアクティブで応答しています。"
+
+msgid "MailPoet newsletters table not found."
+msgstr "MailPoet ニュースレター テーブルが見つかりません。"
+
+msgid "MailPoet plugin is not active."
+msgstr "MailPoet プラグインはアクティブではありません。"
+
+msgid "Mailchimp"
+msgstr "Mailchimp"
+
+msgid "Mailchimp API Key"
+msgstr "Mailchimp APIキー"
+
+msgid "Mailchimp API error %1$d: %2$s"
+msgstr "Mailchimp API エラー %1$d: %2$s"
+
+msgid "Mailchimp Audience"
+msgstr "Mailchimp 視聴者"
+
+msgid "Mailchimp Connection"
+msgstr ""
+
+msgid "Manage email preferences"
+msgstr "電子メールの設定を管理する"
+
+msgid ""
+"Manage which users have the MailPN role. Users with this role can manage "
+"email campaigns and settings."
+msgstr "どのユーザーが MailPN ロールを持つかを管理します。この役割を持つユーザーは、電子メール キャンペーンと設定を管理できます。"
+
+msgid "Manage your email preferences"
+msgstr "メール設定を管理する"
+
+msgid "Manual"
+msgstr "マニュアル"
+
+msgid "Map ActiveCampaign Lists to WordPress Roles"
+msgstr "ActiveCampaign リストを WordPress ロールにマップする"
+
+msgid "Map Brevo Lists to WordPress Roles"
+msgstr "Brevo リストを WordPress ロールにマップする"
+
+msgid "Map Klaviyo Lists to WordPress Roles"
+msgstr "Klaviyo リストを WordPress ロールにマップする"
+
+msgid "Map MailPoet Lists to WordPress Roles"
+msgstr "MailPoet リストを WordPress ロールにマップする"
+
+msgid "Map Mailchimp Audiences to WordPress Roles"
+msgstr "Mailchimp オーディエンスを WordPress ロールにマッピング"
+
+msgid ""
+"Master switch for this plugin's seasonal decorations. When it is on, the "
+"decoration of the current period is applied automatically on its dates. "
+"Below you can also force one decoration all year or turn a period off."
+msgstr ""
+"このプラグインの季節の装飾のマスター スイッチ。オンにすると、現在の期間の装飾が日付に自動的に適用されます。以下では、1 年を通して 1 "
+"つの装飾を強制したり、期間をオフにしたりすることもできます。"
+
+msgid "Members"
+msgstr "メンバー"
+
+msgid ""
+"Membership is recalculated when the campaign is sent. Create segments under "
+"MailPN > Segments & preferences."
+msgstr "メンバーシップはキャンペーンの送信時に再計算されます。 [MailPN] > [セグメントと設定] でセグメントを作成します。"
+
+msgid "Monitor email activity under MailPN > Statistics"
+msgstr "[MailPN] > [統計] で電子メール アクティビティを監視します。"
+
+msgid "More coming soon"
+msgstr "さらに近日公開予定"
+
+msgid "More import sources will be available in future updates."
+msgstr "今後のアップデートでは、より多くのインポート ソースが利用可能になる予定です。"
+
+msgid "Name"
+msgstr "名前"
+
+msgid "Network error. Please try again."
+msgstr "ネットワークエラー。もう一度試してください。"
+
+msgid "Never require consent (first-party cookie)"
+msgstr "同意を必要としません (ファーストパーティ Cookie)"
+
+msgid "New Import"
+msgstr "新規インポート"
+
+msgid "New segment"
+msgstr "新しいセグメント"
+
+msgid "Newsletter already imported: %s"
+msgstr "ニュースレターはすでにインポートされています: %s"
+
+msgid "Newsletter and email marketing with SMTP delivery."
+msgstr "SMTP 配信によるニュースレターと電子メール マーケティング。"
+
+msgid "Newsletter has no ID."
+msgstr "ニュースレターにはIDがありません。"
+
+msgid "Newsletters"
+msgstr "ニュースレター"
+
+msgid ""
+"No A/B tests yet. Enable one in a one-time campaign editor: subject B, "
+"sample percentage, winning metric and wait window. The sample is sent first "
+"and the rest automatically receives the winning subject."
+msgstr ""
+"A/B テストはまだありません。ワンタイムキャンペーンエディターで 1 つを有効にします: 件名 "
+"B、サンプル割合、勝利指標、待機ウィンドウ。サンプルが最初に送信され、残りは自動的に受賞対象を受け取ります。"
+
+msgid "No Campaign found"
+msgstr "キャンペーンが見つかりませんでした"
+
+msgid "No Campaign found in Trash"
+msgstr "ゴミ箱にキャンペーンが見つかりませんでした"
+
+msgid "No MailPN campaign (mailpn_mail) exists with that ID."
+msgstr "その ID を持つ MailPN キャンペーン (mailpn_mail) は存在しません。"
+
+msgid "No Sending found"
+msgstr "送信が見つかりませんでした"
+
+msgid "No Sending found in Trash"
+msgstr "ゴミ箱に送信が見つかりません"
+
+msgid ""
+"No attributed orders yet. Orders placed within the attribution window after "
+"a campaign click will appear here."
+msgstr "属性のある注文はまだありません。キャンペーンのクリック後にアトリビューション ウィンドウ内で行われた注文がここに表示されます。"
+
+msgid "No conditions (all reachable subscribers)"
+msgstr "条件なし (到達可能なすべての加入者)"
+
+msgid "No data for this period yet."
+msgstr "この期間のデータはまだありません。"
+
+msgid "No distribution lists found. Create one to get started."
+msgstr "配布リストが見つかりません。まずは作成してください。"
+
+msgid ""
+"No distribution lists yet: create them under MailPN > Distribution Lists."
+msgstr "配布リストはまだありません。MailPN > 配布リストで作成します。"
+
+msgid "No imports have been performed yet."
+msgstr "インポートはまだ実行されていません。"
+
+msgid "No lists found. Contacts will be imported as subscribers."
+msgstr "リストが見つかりません。連絡先は購読者としてインポートされます。"
+
+msgid "No lists or tags found. Contacts will be imported as subscribers."
+msgstr "リストまたはタグが見つかりません。連絡先は購読者としてインポートされます。"
+
+msgid "No lists or tags found. Subscribers will be imported as subscribers."
+msgstr "リストまたはタグが見つかりません。購読者は購読者としてインポートされます。"
+
+msgid "No members in this list."
+msgstr "このリストにはメンバーがいません。"
+
+msgid "No page: use the built-in signed link page"
+msgstr "ページなし: 組み込みの署名付きリンク ページを使用します。"
+
+msgid "No segments yet. Create the first one below."
+msgstr "まだセグメントはありません。以下の最初のものを作成します。"
+
+msgid "No unread email notifications."
+msgstr "未読メール通知はありません。"
+
+msgid "Not granted / unknown"
+msgstr "付与されていない/不明"
+
+msgid "Off"
+msgstr "オフ"
+
+msgid ""
+"One licence for the whole suite (1, 5 or unlimited sites), with signed "
+"updates from padresenlanube.com"
+msgstr ""
+"スイート全体 (1、5、または無制限のサイト) に対して 1 つのライセンス、padresenlanube.com "
+"からの署名付きアップデートが含まれます"
+
+msgid "Only a dynamic segment will receive"
+msgstr "動的セグメントのみが受信します"
+
+msgid "Open email queue status, %d pending"
+msgstr "オープンメールキューのステータス、%d 保留中"
+
+msgid "OpenAPI document (public, schemas only)"
+msgstr "OpenAPI ドキュメント (パブリック、スキーマのみ)"
+
+msgid "Opened or clicked"
+msgstr "開かれた、またはクリックされた"
+
+msgid "Operator"
+msgstr "オペレーター"
+
+msgid ""
+"Optional. Put the [mailpn-preferences] shortcode on that page; signed links "
+"from emails will land there. Without a page, the signed link renders the "
+"form by itself. Subscribers choose lists/topics and frequency (every "
+"campaign, weekly or monthly) without logging in; every change is audited on "
+"their user record."
+msgstr ""
+"オプション。そのページに [mailpn-preferences] "
+"ショートコードを配置します。電子メールからの署名付きリンクがそこに到達します。ページがない場合、署名付きリンクはそれ自体でフォームをレンダリングします。購読者は、ログインせずにリスト/トピックと頻度"
+" (キャンペーンごと、毎週または毎月) を選択します。すべての変更はユーザー レコードで監査されます。"
+
+msgid "Orders"
+msgstr "注文"
+
+msgid "PN Analytics"
+msgstr "PN アナリティクス"
+
+msgid "PN Code Bridge"
+msgstr "PNコードブリッジ"
+
+msgid "PN Cookies Manager"
+msgstr "PN クッキーマネージャー"
+
+msgid "PN Customers Manager"
+msgstr "PN顧客マネージャー"
+
+msgid "PN Learning Manager"
+msgstr "PN ラーニング マネージャー"
+
+msgid "PN Plugins Manager"
+msgstr "PN プラグイン マネージャー"
+
+msgid "PN Suite"
+msgstr "PN スイート"
+
+msgid "PN Suite Pro"
+msgstr "PN Suite Pro"
+
+msgid ""
+"PN Suite Pro is a separate add-on for the whole PN suite, sold and installed"
+" outside WordPress.org. For MailPN it adds:"
+msgstr ""
+"PN Suite Pro は、PN スイート全体の個別のアドオンであり、WordPress.org の外部で販売およびインストールされます。 "
+"MailPN の場合、次のように追加されます。"
+
+msgid ""
+"PN Suite Pro is active on this site, so there is nothing to upgrade here."
+msgstr "PN Suite Pro はこのサイトでアクティブであるため、ここでアップグレードするものは何もありません。"
+
+msgid "PN Tasks Manager"
+msgstr "PNタスクマネージャー"
+
+msgid "Parent Campaign"
+msgstr "親キャンペーン"
+
+msgid "Parent Sending"
+msgstr "親の送信"
+
+msgid ""
+"Pending subscribers receive no campaigns or welcome emails until they "
+"confirm. Confirmation links are signed, expire, and only confirm on POST so "
+"mail scanners cannot confirm by following the link."
+msgstr ""
+"保留中の購読者には、確認するまでキャンペーンやウェルカムメールは届きません。確認リンクは署名され、有効期限が切れ、POST でのみ確認されるため、メール"
+" スキャナはリンクをたどることによって確認できません。"
+
+msgid "Permission"
+msgstr "許可"
+
+msgid "Please confirm that you want to receive our emails."
+msgstr "弊社からのメールの受信を希望することを確認してください。"
+
+msgid "Please enter a list name."
+msgstr "リスト名を入力してください。"
+
+msgid ""
+"Please install and activate the MailPoet plugin to use this import source."
+msgstr "このインポート ソースを使用するには、MailPoet プラグインをインストールして有効化してください。"
+
+msgid "Preference center page"
+msgstr "プリファレンスセンターページ"
+
+msgid ""
+"Pricing placeholder: plans and pricing will be published at "
+"padresenlanube.com."
+msgstr "価格のプレースホルダー: プランと価格は、padresenlanube.com で公開されます。"
+
+msgid "Priority support"
+msgstr "優先サポート"
+
+msgid "Pro active"
+msgstr "プロアクティブ"
+
+msgid ""
+"Processing and completed orders, most recent 1000 attributed orders. Revenue"
+" is the order total at purchase time."
+msgstr "処理および完了した注文、最近の 1000 件の属性付き注文。収益は購入時の注文合計です。"
+
+msgid ""
+"Processing and completed orders. Product/category/amount fields only apply "
+"to the matching purchase type."
+msgstr "注文の処理と完了。製品/カテゴリ/金額フィールドは、一致する購入タイプにのみ適用されます。"
+
+msgid "Product ID"
+msgstr "プロダクトID"
+
+msgid "Public"
+msgstr "公共"
+
+msgid ""
+"Public read (discovery index, OpenAPI, llms.txt) is on by default and "
+"contains schemas only. Turning this off disables the whole AI layer for "
+"MailPN."
+msgstr ""
+"パブリック読み取り (ディスカバリー インデックス、OpenAPI、llms.txt) "
+"はデフォルトでオンになっており、スキーマのみが含まれます。これをオフにすると、MailPN の AI レイヤー全体が無効になります。"
+
+msgid "Public, disableable above"
+msgstr "パブリック、上記で無効化可能"
+
+msgid "Purchase"
+msgstr "購入する"
+
+msgid "REST endpoint"
+msgstr "RESTエンドポイント"
+
+msgid "Read the documentation"
+msgstr "ドキュメントを読む"
+
+msgid ""
+"Receives subscriber.unsubscribed and email.bounced events as signed JSON "
+"POSTs. Both URL and secret are required; unsigned deliveries are never sent."
+msgstr ""
+"subscriptionr.unsubscribed および email.bounced イベントを署名付き JSON POST として受信します。 "
+"URL とシークレットの両方が必要です。署名のない配信は決して送信されません。"
+
+msgid "Recent subscription changes (audit)"
+msgstr "最近のサブスクリプションの変更 (監査)"
+
+msgid "Remove"
+msgstr "削除"
+
+msgid "Remove %s"
+msgstr "%sを削除"
+
+msgid "Remove saved secret"
+msgstr "保存されたシークレットを削除する"
+
+msgid "Remove this member from the list?"
+msgstr "このメンバーをリストから削除しますか?"
+
+msgid "Replace file"
+msgstr "ファイルを置き換える"
+
+msgid "Replay the onboarding tutorial"
+msgstr "Replay the onboarding tutorial"
+
+msgid "Require email confirmation for new subscribers from the subscribe form"
+msgstr "購読フォームからの新規購読者に電子メール確認を要求する"
+
+msgid "Revenue"
+msgstr "収益"
+
+msgid "Revenue by campaign"
+msgstr "キャンペーン別収益"
+
+msgid "Roles"
+msgstr "役割"
+
+msgid "SMTP enabled (%1$s:%2$s with %3$s)"
+msgstr "SMTP 有効 (%1$s:%2$s と %3$s)"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Save AI integration settings"
+msgstr "AI連携設定の保存"
+
+msgid "Save campaign feature settings"
+msgstr "キャンペーン機能の設定を保存する"
+
+msgid "Save preferences"
+msgstr "設定を保存する"
+
+msgid "Save segment"
+msgstr "セグメントの保存"
+
+msgid "Save subscription settings"
+msgstr "サブスクリプション設定を保存する"
+
+msgid "Saved."
+msgstr "保存されました。"
+
+msgid "Scanner Test: %1$s (line %2$d)"
+msgstr "スキャナーテスト: %1$s (ライン %2$d)"
+
+msgid "Search Campaigns"
+msgstr "検索キャンペーン"
+
+msgid "Search Sendings"
+msgstr "送信の検索"
+
+msgid "Search…"
+msgstr "検索…"
+
+msgid "Seasonal decorations"
+msgstr "季節の飾り"
+
+msgid "See less"
+msgstr "もっと見る"
+
+msgid "See more"
+msgstr "もっと見る"
+
+msgid "See PN Suite Pro at padresenlanube.com"
+msgstr "Padresenlanube.com で PN Suite Pro を参照してください。"
+
+msgid ""
+"Segment deleted. Campaigns pointing to it will reach nobody until you pick "
+"another destination."
+msgstr "セグメントが削除されました。それを指すキャンペーンは、別の目的地を選択するまで誰にも届きません。"
+
+msgid "Segments"
+msgstr "セグメント"
+
+msgid "Segments & preferences"
+msgstr "セグメントと設定"
+
+msgid "Select What to Import"
+msgstr "インポートするものを選択してください"
+
+msgid "Select category"
+msgstr "カテゴリを選択してください"
+
+msgid "Send me the newsletter"
+msgstr "ニュースレターを送ってください"
+
+msgid ""
+"Sending stopped automatically due to %1$d consecutive errors (limit: %2$d)."
+msgstr "%1$d連続エラー（制限：%2$d）のため、送信が自動停止しました。"
+
+msgid "Serve a virtual /llms.txt for AI search engines"
+msgstr "AI 検索エンジン用の仮想 /llms.txt を提供する"
+
+msgid ""
+"Settings imported. API keys and passwords are not imported for security: "
+"please re-enter them manually. Reloading..."
+msgstr ""
+"設定がインポートされました。 API キーとパスワードはセキュリティのためにインポートされません。手動で再入力してください。再読み込み中..."
+
+msgid ""
+"Show the interactive onboarding tutorial when loading the plugin settings "
+"page."
+msgstr "プラグイン設定ページをロードするときに、インタラクティブなオンボーディング チュートリアルを表示します。"
+
+msgid "Show tutorial on settings page load"
+msgstr "設定ページの読み込みに関するチュートリアルを表示する"
+
+msgid "Showing %1$d–%2$d of %3$d"
+msgstr "%1$d～%2$d/%3$dを表示中"
+
+msgid "Sort"
+msgstr "並べ替え"
+
+msgid "Sort by"
+msgstr "並べ替え順"
+
+msgid "Sort direction"
+msgstr "ソート方向"
+
+msgid "Source"
+msgstr "ソース"
+
+msgid "Source plugin"
+msgstr "ソースプラグイン"
+
+msgid "Start Import"
+msgstr "インポートの開始"
+
+msgid "Start New Import"
+msgstr "新しいインポートを開始する"
+
+msgid "State"
+msgstr "州"
+
+msgid "Step %1$d of %2$d"
+msgstr "%1$d/%2$dのステップ"
+
+msgid ""
+"Stored encrypted, masked here, and excluded from settings export/import. "
+"Deliveries carry an X-PN-Signature: sha256=<hex> header (HMAC SHA-256 of the"
+" raw JSON body)."
+msgstr ""
+"暗号化して保存され、ここでマスクされ、設定のエクスポート/インポートから除外されます。配信には、X-PN-Signature: sha256=<hex>"
+" ヘッダー (生の JSON 本文の HMAC SHA-256) が含まれます。"
+
+msgid "Subject A"
+msgstr "被験者A"
+
+msgid "Subject B:"
+msgstr "被験者B:"
+
+msgid ""
+"Subject line recipients see. Leave empty to use the campaign title as the "
+"subject."
+msgstr "件名の受信者には「件名」が表示されます。キャンペーン タイトルを件名として使用する場合は、空白のままにします。"
+
+msgid "Subscribe"
+msgstr "購読する"
+
+msgid "Subscribe form shortcode:"
+msgstr "購読フォームのショートコード:"
+
+msgid "Subscriber"
+msgstr "購読者"
+
+msgid "Subscribers"
+msgstr "購読者"
+
+msgid "Subscribers now"
+msgstr "現在の購読者"
+
+msgid "Subscription confirmed"
+msgstr "購読が確認されました"
+
+msgid "Subscription, double opt-in and preference center"
+msgstr "サブスクリプション、ダブルオプトイン、プリファレンスセンター"
+
+msgid "Suite Pro"
+msgstr "Suite Pro"
+
+msgid "Suite pages only"
+msgstr "スイートページのみ"
+
+msgid ""
+"Suite pages only applies the decorations where this suite shows its own "
+"interface. Whole platform applies them on every front-end and administration"
+" page of the site, theme buttons included. Turning it on in any one suite "
+"plugin turns it on for the whole platform."
+msgstr ""
+"スイート ページには、このスイートが独自のインターフェイスを表示する装飾のみが適用されます。プラットフォーム全体が、テーマ "
+"ボタンを含む、サイトのすべてのフロントエンドと管理ページにそれらを適用します。いずれかのスイート "
+"プラグインでこれをオンにすると、プラットフォーム全体でオンになります。"
+
+msgid "Tags"
+msgstr "タグ"
+
+msgid "Tags (comma separated)"
+msgstr "タグ (カンマ区切り)"
+
+msgid "Tags found in ActiveCampaign"
+msgstr "ActiveCampaign で見つかったタグ"
+
+msgid "Tags found in Klaviyo"
+msgstr "Klaviyo で見つかったタグ"
+
+msgid "Tags found in MailPoet"
+msgstr "MailPoet で見つかったタグ"
+
+msgid "Tags found in Mailchimp"
+msgstr "Mailchimp で見つかったタグ"
+
+msgid "Tasks Manager"
+msgstr "タスクマネージャー"
+
+msgid "Test Connection"
+msgstr "テスト接続"
+
+msgid "Testing connection..."
+msgstr "接続をテストしています..."
+
+msgid "Thanks for subscribing."
+msgstr "ご購読いただきありがとうございます。"
+
+msgid "Thanks, your subscription is confirmed."
+msgstr "ありがとうございます。サブスクリプションが確認されました。"
+
+msgid ""
+"The email sending process has been automatically paused due to %1$d consecutive errors.\n"
+"\n"
+"This usually indicates a server capacity issue or SMTP configuration problem.\n"
+"\n"
+"Please check your email server settings and use the Resend errors button to resume sending when the issue is resolved.\n"
+"\n"
+"Template ID: %2$s\n"
+"Template: %3$s\n"
+"\n"
+"Site: %4$s"
+msgstr ""
+"%1$d 連続エラーのため、メール送信プロセスが自動的に一時停止されました。\n"
+"\n"
+"これは通常、サーバーの容量の問題または SMTP 構成の問題を示します。\n"
+"\n"
+"電子メール サーバーの設定を確認し、問題が解決したら [エラーを再送信] ボタンを使用して送信を再開してください。\n"
+"\n"
+"テンプレートID: %2$s\n"
+"テンプレート: %3$s\n"
+"\n"
+"サイト: %4$s"
+
+msgid "The requested settings section could not be found."
+msgstr "要求された設定セクションが見つかりませんでした。"
+
+msgid ""
+"The segment was not saved: add at least one complete condition (for example "
+"a selected list, tag or product)."
+msgstr "セグメントは保存されませんでした。少なくとも 1 つの完全な条件 (選択されたリスト、タグ、製品など) を追加してください。"
+
+msgid ""
+"The webhook URL was not saved: it must be a valid http:// or https:// URL."
+msgstr "Webhook URL は保存されませんでした。有効な http:// または https:// URL である必要があります。"
+
+msgid ""
+"This address is on the suppression list and was not subscribed. Suppressed "
+"addresses are never reactivated through this ability."
+msgstr "このアドレスは抑制リストに登録されており、登録されていません。抑制されたアドレスは、この機能によって再アクティブ化されることはありません。"
+
+msgid ""
+"This confirmation link is invalid or has expired. Please subscribe again to "
+"get a new one."
+msgstr "この確認リンクは無効であるか、有効期限が切れています。新しいものを入手するには、再度購読してください。"
+
+msgid "This email view link has expired."
+msgstr "この電子メール表示リンクの有効期限が切れています。"
+
+msgid "This is a test of the email found in %1$s at line %2$d."
+msgstr "これは、%1$s の %2$d 行にある電子メールのテストです。"
+
+msgid ""
+"This link expires in %d hours. If you did not request this, ignore this "
+"email and nothing will happen."
+msgstr "このリンクは %d 時間後に期限切れになります。これを要求していない場合は、このメールを無視しても何も起こりません。"
+
+msgid ""
+"This option sets the sender email that will appear in the emails that the "
+"system sends. Defaults to your site admin email."
+msgstr "このオプションは、システムが送信する電子メールに表示される送信者の電子メールを設定します。デフォルトはサイト管理者のメールアドレスです。"
+
+msgid ""
+"This option sets the sender name that will appear in the emails that the "
+"system sends. Defaults to your site name."
+msgstr "このオプションは、システムが送信する電子メールに表示される送信者名を設定します。デフォルトはサイト名です。"
+
+msgid "Too many attempts. Please try again later."
+msgstr "試行回数が多すぎます。後でもう一度試してください。"
+
+msgid "Total spent at least"
+msgstr "少なくとも支出総額"
+
+msgid "Track opens and clicks under MailPN > Sendings"
+msgstr "トラックが開き、「MailPN」>「送信」の下をクリックします。"
+
+msgid "UTM parameters"
+msgstr "UTMパラメータ"
+
+msgid "Unattributed"
+msgstr "帰属不明"
+
+msgid "Unexpected response from Brevo."
+msgstr "Brevo からの予期しない応答。"
+
+msgid "Unexpected response from Klaviyo."
+msgstr "Klaviyo からの予期しない応答。"
+
+msgid "Unexpected response from Mailchimp."
+msgstr "Mailchimp からの予期しない応答。"
+
+msgid "Unsubscribe from all emails"
+msgstr "すべてのメールの購読を解除する"
+
+msgid "Unsubscribe from all emails?"
+msgstr "すべてのメールの購読を解除しますか?"
+
+msgid "Unsubscribe rate (%s)"
+msgstr "購読解除率 (%s)"
+
+msgid "Unsubscribed"
+msgstr "購読解除済み"
+
+msgid "Unsubscribed (%s)"
+msgstr "購読解除済み (%s)"
+
+msgid "Untitled segment"
+msgstr "無題のセグメント"
+
+msgid "Update Campaign"
+msgstr "アップデートキャンペーン"
+
+msgid "Update Sending"
+msgstr "更新の送信"
+
+msgid "Updated"
+msgstr "更新されました"
+
+msgid "Updated existing user: %s"
+msgstr "既存のユーザーを更新しました: %s"
+
+msgid "Upload a file"
+msgstr "ファイルをアップロードする"
+
+msgid "Upload a video"
+msgstr "動画をアップロードする"
+
+msgid "Upload an audio file"
+msgstr "音声ファイルをアップロードする"
+
+msgid "Upload an image"
+msgstr "画像をアップロードする"
+
+msgid "Upload audio files"
+msgstr "音声ファイルをアップロードする"
+
+msgid "Upload files"
+msgstr "ファイルをアップロードする"
+
+msgid "Upload images"
+msgstr "画像をアップロードする"
+
+msgid "Upload videos"
+msgstr "Upload videos"
+
+msgid ""
+"Use the personal preferences link from one of our emails to manage your "
+"subscription."
+msgstr "メールのいずれかにある個人設定リンクを使用して、サブスクリプションを管理します。"
+
+msgid "Users > Profile > Application Passwords"
+msgstr "ユーザー > プロファイル > アプリケーション パスワード"
+
+msgid "UsersPN"
+msgstr "UsersPN"
+
+msgid ""
+"UsersPN is active, so channel credentials, channel switches and the per-"
+"plugin matrix are managed in UsersPN settings and are not duplicated here. "
+"This section only keeps the MailPN sending extras: test mode, Telegram "
+"default chat, WhatsApp template and SMS endpoint."
+msgstr ""
+"UsersPN はアクティブであるため、チャネル認証情報、チャネル スイッチ、およびプラグインごとのマトリックスは UsersPN "
+"設定で管理され、ここでは複製されません。このセクションでは、MailPN の追加送信機能 (テスト モード、Telegram のデフォルト "
+"チャット、WhatsApp テンプレート、SMS エンドポイント) のみを保持します。"
+
+msgid "Using local MailPoet plugin data."
+msgstr "ローカルの MailPoet プラグイン データを使用します。"
+
+msgid "View Campaign"
+msgstr "キャンペーンを見る"
+
+msgid "View Sending"
+msgstr "送信を見る"
+
+msgid "View campaigns"
+msgstr "View campaigns"
+
+msgid ""
+"We could not process that subscription. Please check the email address and "
+"try again."
+msgstr "そのサブスクリプションを処理できませんでした。メールアドレスを確認して、もう一度お試しください。"
+
+msgid "Webhook URL"
+msgstr "Webhook URL"
+
+msgid "Webhook secret"
+msgstr "Webhook シークレット"
+
+msgid "Welcome to MailPN"
+msgstr ""
+
+msgid ""
+"When unchecked, imported users will not receive emails until manually "
+"enabled."
+msgstr "チェックを外すと、インポートされたユーザーは手動で有効にするまで電子メールを受信しません。"
+
+msgid "Whole platform"
+msgstr "プラットフォーム全体"
+
+msgid "Winner"
+msgstr "勝者"
+
+msgid ""
+"With PN Cookies Manager active and consent not yet given, the cookie is set "
+"as soon as the visitor accepts analytics or advertising on the landing page."
+" Developers can override with the mailpn_attribution_consent filter."
+msgstr ""
+"PN Cookie マネージャーがアクティブで同意がまだ与えられていない場合、訪問者がランディング ページ上の分析または広告を受け入れるとすぐに "
+"Cookie が設定されます。開発者は mailpn_attribution_consent フィルターでオーバーライドできます。"
+
+msgid "Within days (0 = all time)"
+msgstr "日以内 (0 = 常時)"
+
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+msgid ""
+"WooCommerce is not active: attribution stays inactive and no order data is "
+"recorded. The settings below apply as soon as WooCommerce is activated."
+msgstr ""
+"WooCommerce "
+"はアクティブではありません。アトリビューションは非アクティブなままであり、注文データは記録されません。以下の設定は、WooCommerce "
+"がアクティブ化されるとすぐに適用されます。"
+
+msgid "WooCommerce is not active: this condition matches nobody until it is."
+msgstr "WooCommerce はアクティブではありません。アクティブになるまで、この条件は誰とも一致しません。"
+
+msgid "WooCommerce purchase"
+msgstr ""
+
+msgid "WooCommerce revenue attribution"
+msgstr "WooCommerce 収益帰属"
+
+msgid "WordPress Role"
+msgstr "WordPress 役割"
+
+msgid ""
+"You can replay this tutorial anytime with the \"Replay tutorial\" button at "
+"the bottom of this page."
+msgstr "このページの下部にある [チュートリアルを再生] ボタンを使用すると、いつでもこのチュートリアルを再生できます。"
+
+msgid "You have been unsubscribed from all emails."
+msgstr "すべてのメールの購読が解除されました。"
+
+msgid "You have been unsubscribed."
+msgstr "購読を解除されました。"
+
+msgid ""
+"You now know the basics of MailPN. Create your first campaign from the "
+"MailPN > Campaigns menu, then check results under MailPN > Statistics."
+msgstr ""
+"これで、MailPN の基本がわかりました。 [MailPN] > [キャンペーン] メニューから最初のキャンペーンを作成し、[MailPN] > "
+"[統計] で結果を確認します。"
+
+msgid "Your ActiveCampaign account API URL. Found in Settings > Developer."
+msgstr "ActiveCampaign アカウントの API URL。 [設定] > [開発者] にあります。"
+
+msgid "Your ActiveCampaign account API key. Found in Settings > Developer."
+msgstr "ActiveCampaign アカウントの API キー。 [設定] > [開発者] にあります。"
+
+msgid "Your Brevo API key. Found in SMTP & API > API Keys."
+msgstr "Brevo API キー。 [SMTP と API] > [API キー] にあります。"
+
+msgid "Your Klaviyo private API key. Found in Account > Settings > API Keys."
+msgstr "Klaviyo プライベート API キー。 [アカウント] > [設定] > [API キー] にあります。"
+
+msgid "Your Mailchimp API key. Found in Account > Extras > API keys."
+msgstr "Mailchimp API キー。 [アカウント] > [追加] > [API キー] にあります。"
+
+msgid "Your email address"
+msgstr "あなたのメールアドレス"
+
+msgid "Your name"
+msgstr "あなたの名前"
+
+msgid "Your preferences have been saved."
+msgstr "設定が保存されました。"
+
+msgid "activity"
+msgstr "活動"
+
+msgid "ask in the support forum"
+msgstr "サポートフォーラムで質問してください"
+
+msgid "comercial@%s"
+msgstr "コマーシャル@%s"
+
+msgid "consent"
+msgstr "同意"
+
+msgid "days"
+msgstr "日"
+
+msgid "has"
+msgstr "持っています"
+
+msgid "has not"
+msgstr "していない"
+
+msgid "info@%s"
+msgstr "info@%s"
+
+msgid "is in / has"
+msgstr "中にあります/持っています"
+
+msgid "is not in / has not"
+msgstr "入っていない/入っていない"
+
+msgid "list"
+msgstr "リスト"
+
+msgid "llms.txt"
+msgstr "llms.txt"
+
+msgid "manage_options"
+msgstr "オプションの管理"
+
+msgid "manage_options or edit_mailpn_mail"
+msgstr "manage_options または edit_mailpn_mail"
+
+msgid "manage_options, explicit consent required"
+msgstr "manage_options、明示的な同意が必要です"
+
+msgid "not within the last"
+msgstr "最後以内ではない"
+
+msgid "optionally with list IDs and a name field:"
+msgstr "オプションでリスト ID と名前フィールドを使用します。"
+
+msgid "or"
+msgstr "または"
+
+msgid "role"
+msgstr "役割"
+
+msgid "tag"
+msgstr "タグ"
+
+msgid "text"
+msgstr "テキスト"
+
+msgid ""
+"utm_campaign is the campaign title slug, overridable per campaign in the "
+"campaign editor."
+msgstr "utm_campaign はキャンペーン タイトルのスラッグで、キャンペーン エディターでキャンペーンごとに上書きできます。"
+
+msgid "utm_medium"
+msgstr "utm_medium"
+
+msgid "utm_source"
+msgstr "utm_source"
+
+msgid "within the last"
+msgstr "最後のうちに"
+
+msgid "In grace period"
+msgstr "猶予期間中"
+
+msgid "Suspended"
+msgstr "一時停止中"
+
+msgid "Invalid licence"
+msgstr "無効なライセンス"
+
+msgid "Not activated"
+msgstr "アクティブ化されていません"
+
+msgid "Licence status: %s"
+msgstr "ライセンスステータス: %s"
+
+msgid "Plan: %s"
+msgstr "プラン: %s"
+
+msgid ""
+"No licence has been activated on this site yet, so there is no expiry date "
+"to count down."
+msgstr "このサイトではまだライセンスがアクティベートされていないため、カウントダウンする有効期限はありません。"
+
+msgid "The licence expired on %s."
+msgstr "ライセンスは %s に期限切れになりました。"
+
+msgid "Grace period ends on %s."
+msgstr "猶予期間は %s に終了します。"
+
+msgid "Licence expires on %s."
+msgstr "ライセンスは %s に期限切れになります。"
+
+msgid "Licence expired on %s."
+msgstr "ライセンスは%sに期限切れになりました。"
+
+msgid "Lifetime licence: it does not expire."
+msgstr "生涯ライセンス: 有効期限はありません。"
+
+msgid "Sites in use: %1$d of %2$d"
+msgstr "使用中のサイト: %1$d/%2$d"
+
+msgid "Sites in use: %d (unlimited plan)"
+msgstr "使用サイト：%d（無制限プラン）"
+
+msgid "Expired"
+msgstr "期限切れ"
+
+msgid "Cancelled"
+msgstr "キャンセルされました"
+
+msgid "Revoked"
+msgstr "取り消されました"
+
+msgid "day remaining"
+msgid_plural "days remaining"
+msgstr[0] "残り日数"
+
+msgid "day of grace remaining"
+msgid_plural "days of grace remaining"
+msgstr[0] "残された猶予の日々"

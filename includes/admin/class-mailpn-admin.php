@@ -56,12 +56,15 @@ class MAILPN_Admin {
 		// Load tutorial styles on settings page
 		if (isset($_GET['page']) && is_string($_GET['page']) && sanitize_key(wp_unslash($_GET['page'])) === 'mailpn_options') { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only admin page routing flag.
 			MAILPN_Tutorial::enqueue_assets();
+			MAILPN_Tutorial::enqueue_setup_hub();
 		}
 
 		// Load dashboard styles if on dashboard page
 		if (isset($_GET['page']) && is_string($_GET['page']) && sanitize_key(wp_unslash($_GET['page'])) === 'mailpn_dashboard') { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only admin page routing flag.
 			wp_enqueue_style($this->plugin_name . '-popups', MAILPN_URL . 'assets/css/mailpn-popups.css', [], $this->version, 'all');
 			wp_enqueue_style($this->plugin_name . '-dashboard', MAILPN_URL . 'assets/css/admin/mailpn-dashboard.css', [], $this->version, 'all');
+			// Shared BasePN table component styles (statistics popups).
+			wp_enqueue_style($this->plugin_name . '-basepn-tables', MAILPN_URL . 'assets/css/basepn-tables.css', [], $this->version, 'all');
 		}
 		
 		// Load statistics styles if on mail records page
@@ -89,7 +92,7 @@ class MAILPN_Admin {
 		wp_enqueue_media();
 		
 		// Load admin script on admin pages
-		wp_enqueue_script($this->plugin_name . '-admin', MAILPN_URL . 'assets/js/admin/mailpn-admin.js', ['jquery'], $this->version, false);
+		wp_enqueue_script($this->plugin_name . '-admin', MAILPN_URL . 'assets/js/admin/mailpn-admin.js', ['jquery'], $this->version, true);
 		
 		// Localize script for AJAX functionality
 		wp_localize_script($this->plugin_name . '-admin', 'mailpn_ajax', array(
@@ -103,10 +106,13 @@ class MAILPN_Admin {
 			wp_enqueue_script('chartjs', MAILPN_URL . 'assets/js/vendor/chart-4.min.js', [], '4.4.7', true);
 
 			// Load popups script first (dependency)
-			wp_enqueue_script($this->plugin_name . '-popups', MAILPN_URL . 'assets/js/mailpn-popups.js', ['jquery'], $this->version, false);
+			wp_enqueue_script($this->plugin_name . '-popups', MAILPN_URL . 'assets/js/mailpn-popups.js', ['jquery'], $this->version, true);
+
+			// Shared BasePN table component script (statistics popups).
+			wp_enqueue_script($this->plugin_name . '-basepn-tables', MAILPN_URL . 'assets/js/basepn-tables.js', ['jquery'], $this->version, true);
 
 			// Load dashboard script (now depends on Chart.js too)
-			wp_enqueue_script($this->plugin_name . '-dashboard', MAILPN_URL . 'assets/js/admin/mailpn-dashboard.js', ['jquery', $this->plugin_name . '-popups', 'chartjs'], $this->version, true);
+			wp_enqueue_script($this->plugin_name . '-dashboard', MAILPN_URL . 'assets/js/admin/mailpn-dashboard.js', ['jquery', $this->plugin_name . '-popups', 'chartjs', $this->plugin_name . '-basepn-tables'], $this->version, true);
 
 			// Localize script for translations and data
 			wp_localize_script($this->plugin_name . '-dashboard', 'mailpn_dashboard', array(
@@ -165,7 +171,7 @@ class MAILPN_Admin {
 		// Load popup scripts on mail template listing page
 		global $typenow;
 		if ($typenow === 'mailpn_mail') {
-			wp_enqueue_script($this->plugin_name . '-popups', MAILPN_URL . 'assets/js/mailpn-popups.js', ['jquery'], $this->version, false);
+			wp_enqueue_script($this->plugin_name . '-popups', MAILPN_URL . 'assets/js/mailpn-popups.js', ['jquery'], $this->version, true);
 
 			$status_popup_js = "
 				jQuery(document).ready(function($) {
@@ -214,18 +220,27 @@ class MAILPN_Admin {
 		// Load statistics scripts if on mail records page
 		if ($typenow === 'mailpn_rec') {
 			// Load Chart.js for charts
-			wp_enqueue_script('chartjs', MAILPN_URL . 'assets/js/vendor/chart-3.min.js', [], '3.9.1', false);
+			wp_enqueue_script('chartjs', MAILPN_URL . 'assets/js/vendor/chart-3.min.js', [], '3.9.1', true);
 			
 			// Load popups script first (dependency)
-			wp_enqueue_script($this->plugin_name . '-popups', MAILPN_URL . 'assets/js/mailpn-popups.js', ['jquery'], $this->version, false);
+			wp_enqueue_script($this->plugin_name . '-popups', MAILPN_URL . 'assets/js/mailpn-popups.js', ['jquery'], $this->version, true);
 			
 			// Load statistics script
-			wp_enqueue_script($this->plugin_name . '-statistics', MAILPN_URL . 'assets/js/mailpn-statistics.js', ['jquery', $this->plugin_name . '-popups', 'chartjs'], $this->version, false);
+			wp_enqueue_script($this->plugin_name . '-statistics', MAILPN_URL . 'assets/js/mailpn-statistics.js', ['jquery', $this->plugin_name . '-popups', 'chartjs'], $this->version, true);
 			
 			// Localize script for translations and AJAX
 			wp_localize_script($this->plugin_name . '-statistics', 'mailpn_statistics_ajax', array(
 				'ajax_url' => admin_url('admin-ajax.php'),
 				'nonce' => wp_create_nonce('mailpn_statistics_nonce'),
+				// Corporate colors configured in Settings > Design, so the
+				// statistics cards and charts follow the plugin palette
+				// instead of the default WordPress blue/green.
+				'colors' => array(
+					'main' => sanitize_hex_color(get_option('mailpn_color_main')) ?: '#86b3ac',
+					'alt' => sanitize_hex_color(get_option('mailpn_color_main_alt')) ?: '#6a9a94',
+					'blue' => sanitize_hex_color(get_option('mailpn_color_main_blue')) ?: '#86b3ac',
+					'green' => sanitize_hex_color(get_option('mailpn_color_main_green')) ?: '#86b3ac',
+				),
 				'i18n' => array(
 					'total_emails' => __('Total emails', 'mailpn'),
 					'opened_emails' => __('Opened emails', 'mailpn'),

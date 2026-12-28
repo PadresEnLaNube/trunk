@@ -657,7 +657,26 @@ class MAILPN_Ajax {
           }
 
           if ($result) {
-            echo wp_json_encode(['error_key' => '', 'error_content' => esc_html__('Test email sent successfully to', 'mailpn') . ' ' . $user_email]);exit();
+            $success_message = esc_html__('Test email sent successfully to', 'mailpn') . ' ' . $user_email;
+            // Pre-send accessibility check: warn about campaign images
+            // without alternative text (the decorative tracking pixel is
+            // added later by the mailing template and is not counted).
+            $mailpn_images_without_alt = 0;
+            if (preg_match_all('/<img\b[^>]*>/i', (string) $content, $mailpn_img_tags)) {
+              foreach ($mailpn_img_tags[0] as $mailpn_img_tag) {
+                if (!preg_match('/\balt\s*=\s*"[^"]+"/i', $mailpn_img_tag) && !preg_match("/\balt\s*=\s*'[^']+'/i", $mailpn_img_tag)) {
+                  $mailpn_images_without_alt++;
+                }
+              }
+            }
+            if ($mailpn_images_without_alt > 0) {
+              $success_message .= ' ' . sprintf(
+                /* translators: %d: number of images without alternative text */
+                esc_html__('Warning: %d image(s) in this campaign have no alternative text; add alt text so the email stays accessible when images are blocked.', 'mailpn'),
+                $mailpn_images_without_alt
+              );
+            }
+            echo wp_json_encode(['error_key' => '', 'error_content' => $success_message]);exit();
           } else {
             // Build detailed error message
             $error_message = esc_html__('Failed to send test email', 'mailpn');
@@ -772,6 +791,15 @@ class MAILPN_Ajax {
             exit();
           }
           MAILPN_Dashboard::ajax_dashboard_stats_period();
+          exit();
+          break;
+
+        case 'mailpn_dashboard_stats_table':
+          if (!current_user_can('manage_options')) {
+            echo wp_json_encode(['error_key' => 'no_permission', 'error_content' => esc_html__('You do not have permission.', 'mailpn')]);
+            exit();
+          }
+          MAILPN_Dashboard::ajax_dashboard_stats_table();
           exit();
           break;
 
@@ -1022,6 +1050,7 @@ class MAILPN_Ajax {
           // Resume queue by removing pause flags
           delete_option('mailpn_queue_paused');
           delete_option('mailpn_queue_paused_by_errors');
+          delete_option('mailpn_queue_paused_manual');
           delete_option('mailpn_consecutive_errors_count');
 
           echo wp_json_encode(['error_key' => '']);
@@ -1033,11 +1062,45 @@ class MAILPN_Ajax {
             exit;
           }
 
-          // Pause queue by setting pause flag
+          // Pause queue by setting pause flag. A manual pause is
+          // flagged as such: it never auto-expires and only an
+          // explicit resume lifts it (see mailpn_queue_process()).
           update_option('mailpn_queue_paused', time());
+          update_option('mailpn_queue_paused_manual', time());
           // Don't set paused_by_errors flag as this is a manual pause
 
           echo wp_json_encode(['error_key' => '']);
+          exit;
+          break;
+        case 'mailpn_stop_queue':
+          if (!current_user_can('manage_options')) {
+            echo wp_json_encode(['error_key' => 'permission_denied']);
+            exit;
+          }
+
+          // Stop is the transport's hard stop, unlike pause: sending
+          // halts AND every pending email is cancelled, so the queue
+          // is emptied. The pause flag is set as well, leaving the
+          // transport halted; a later resume only re-arms an empty
+          // queue, and anything enqueued afterwards still waits for
+          // an explicit resume.
+          $queue_data = get_option('mailpn_queue', []);
+          $stopped_count = 0;
+          if (is_array($queue_data)) {
+            foreach ($queue_data as $mail_users) {
+              if (is_array($mail_users)) {
+                $stopped_count += count($mail_users);
+              }
+            }
+          }
+
+          update_option('mailpn_queue', []);
+          update_option('mailpn_queue_paused', time());
+          update_option('mailpn_queue_paused_manual', time());
+          // Don't keep the paused-by-errors flag: this is a manual stop
+          delete_option('mailpn_queue_paused_by_errors');
+
+          echo wp_json_encode(['error_key' => '', 'success' => true, 'stopped_count' => $stopped_count]);
           exit;
           break;
         case 'mailpn_get_error_details':
@@ -1372,14 +1435,50 @@ class MAILPN_Ajax {
 
           // Check 2: DKIM Record
           if (!empty($domain)) {
-            $dkim_selectors = ['default', 'selector1', 'selector2', 'mail', 'k1'];
+            // Direct TXT selectors plus delegated DKIM: many providers
+            // (e.g. Hostinger) publish the key behind a CNAME at
+            // <selector>._domainkey, so checking only a few selectors
+            // for a TXT record reports healthy domains as missing DKIM.
+            $dkim_selectors = ['default', 'selector1', 'selector2', 'mail', 'k1', 'google', 'hostingermail-a', 'hostingermail-b', 'hostingermail-c'];
             $has_dkim = false;
+            $dkim_txt_has_key = function ($records) {
+              if (empty($records) || !is_array($records)) {
+                return false;
+              }
+              foreach ($records as $record) {
+                $txt = isset($record['txt']) ? (string) $record['txt'] : '';
+                if ($txt === '' && !empty($record['entries']) && is_array($record['entries'])) {
+                  $txt = implode('', $record['entries']);
+                }
+                if (strpos($txt, 'v=DKIM1') !== false) {
+                  return true;
+                }
+              }
+              return false;
+            };
             foreach ($dkim_selectors as $selector) {
               $dkim_domain = $selector . '._domainkey.' . $domain;
-              $dkim_record = @dns_get_record($dkim_domain, DNS_TXT);
-              if (!empty($dkim_record)) {
-                foreach ($dkim_record as $record) {
-                  if (isset($record['txt']) && strpos($record['txt'], 'v=DKIM1') !== false) {
+              if ($dkim_txt_has_key(@dns_get_record($dkim_domain, DNS_TXT))) {
+                $has_dkim = true;
+                break;
+              }
+              // Delegated DKIM: follow the CNAME to the provider's
+              // DKIM host and read the key published there.
+              $dkim_cname = @dns_get_record($dkim_domain, DNS_CNAME);
+              if (!empty($dkim_cname) && is_array($dkim_cname)) {
+                foreach ($dkim_cname as $cname_record) {
+                  $dkim_target = isset($cname_record['target']) ? rtrim((string) $cname_record['target'], '.') : '';
+                  if ($dkim_target === '') {
+                    continue;
+                  }
+                  if ($dkim_txt_has_key(@dns_get_record($dkim_target, DNS_TXT))) {
+                    $has_dkim = true;
+                    break 2;
+                  }
+                  // A CNAME into a provider DKIM host means signing is
+                  // delegated there even when the key lookup comes
+                  // back empty.
+                  if (strpos($dkim_target, '.dkim.') !== false) {
                     $has_dkim = true;
                     break 2;
                   }
@@ -1503,14 +1602,15 @@ class MAILPN_Ajax {
           ];
 
           // Check 9: Text/Plain Version
-          // Note: Currently only sends HTML. Adding text/plain would improve score
+          // Every HTML email is sent as multipart/alternative with a
+          // generated plain-text part (see mailpn_add_plain_text_part),
+          // so this check is satisfied by the sending path itself.
           $checks['text_version'] = [
             'name' => 'Text/Plain Version',
-            'status' => 'warning',
-            'message' => __('Emails sent as HTML only', 'mailpn'),
-            'suggestion' => __('Consider adding a text/plain version alongside HTML for better compatibility and deliverability. Many spam filters prefer multipart emails.', 'mailpn'),
+            'status' => 'passed',
+            'message' => __('Emails are sent as multipart (HTML + text/plain)', 'mailpn'),
+            'suggestion' => '',
           ];
-          $score -= 5;
 
           $score = max(0, $score);
 
@@ -1519,6 +1619,153 @@ class MAILPN_Ajax {
             'score' => $score,
             'checks' => $checks,
             'domain' => $domain,
+          ]);
+          exit;
+          break;
+        case 'mailpn_spam_scan_run':
+          // "Run now" for the scheduled spam & deliverability scan
+          // (1.0.241). The dispatcher already required manage_options;
+          // the check stays as defense in depth. Runs the full scan,
+          // stores it in the history and returns the re-rendered panel
+          // body (status line + latest result + history).
+          if (!current_user_can('manage_options')) {
+            echo wp_json_encode(['error_key' => 'permission_denied']);
+            exit;
+          }
+
+          if (!class_exists('MAILPN_Spam_Scan')) {
+            echo wp_json_encode(['error_key' => 'spam_scan_unavailable']);
+            exit;
+          }
+
+          $spam_scan_result = MAILPN_Spam_Scan::run_scan('manual');
+
+          ob_start();
+          MAILPN_Spam_Scan::render_panel_body();
+          $spam_scan_panel_html = ob_get_clean();
+
+          echo wp_json_encode([
+            'error_key' => '',
+            'status' => $spam_scan_result['status'],
+            'panel_html' => $spam_scan_panel_html,
+          ]);
+          exit;
+          break;
+        case 'mailpn_mail_audit_run':
+          // "Run audit" for the email audit (1.0.242). The
+          // dispatcher already required manage_options; the check
+          // stays as defense in depth. Runs the full audit, stores
+          // it in the review history and returns the re-rendered
+          // panel body (status line + latest audit + comparison +
+          // history).
+          if (!current_user_can('manage_options')) {
+            echo wp_json_encode(['error_key' => 'permission_denied']);
+            exit;
+          }
+
+          if (!class_exists('MAILPN_Mail_Audit')) {
+            echo wp_json_encode(['error_key' => 'mail_audit_unavailable']);
+            exit;
+          }
+
+          $mail_audit_result = MAILPN_Mail_Audit::run_audit('manual');
+
+          ob_start();
+          MAILPN_Mail_Audit::render_panel_body();
+          $mail_audit_panel_html = ob_get_clean();
+
+          echo wp_json_encode([
+            'error_key' => '',
+            'status' => $mail_audit_result['status'],
+            'score' => $mail_audit_result['score'],
+            'panel_html' => $mail_audit_panel_html,
+          ]);
+          exit;
+          break;
+        case 'mailpn_bounce_test':
+          // "Test connection" for the automatic bounce processing
+          // mailbox (1.0.248). Validates the IMAP login and folder
+          // only: it never processes a message. The dispatcher
+          // already required manage_options; the check stays as
+          // defense in depth.
+          if (!current_user_can('manage_options')) {
+            echo wp_json_encode(['error_key' => 'permission_denied']);
+            exit;
+          }
+
+          if (!class_exists('MAILPN_Bounce_Processor')) {
+            echo wp_json_encode(['error_key' => 'bounce_processing_unavailable']);
+            exit;
+          }
+
+          $bounce_test_result = MAILPN_Bounce_Processor::test_connection();
+
+          echo wp_json_encode([
+            'error_key' => '',
+            'ok' => $bounce_test_result['ok'],
+            'message' => $bounce_test_result['message'],
+          ]);
+          exit;
+          break;
+        case 'mailpn_bounce_run':
+          // "Process now" for the automatic bounce processing
+          // (1.0.248). Runs one full pass over the bounce mailbox,
+          // stores the run and returns the re-rendered panel body
+          // (status line + rates + last run + recent bounces). A
+          // failed pass is reported in the run itself, never as a
+          // sending failure: the queue is not involved here.
+          if (!current_user_can('manage_options')) {
+            echo wp_json_encode(['error_key' => 'permission_denied']);
+            exit;
+          }
+
+          if (!class_exists('MAILPN_Bounce_Processor')) {
+            echo wp_json_encode(['error_key' => 'bounce_processing_unavailable']);
+            exit;
+          }
+
+          $bounce_run_result = MAILPN_Bounce_Processor::run_process('manual');
+
+          ob_start();
+          MAILPN_Bounce_Processor::render_panel_body();
+          $bounce_panel_html = ob_get_clean();
+
+          echo wp_json_encode([
+            'error_key' => '',
+            'status' => $bounce_run_result['status'],
+            'panel_html' => $bounce_panel_html,
+          ]);
+          exit;
+          break;
+        case 'mailpn_review_history_detail':
+          // Full detail of one stored review run (spam scan or email
+          // audit), loaded by the "Details" buttons of the history
+          // lists in both panels (1.0.242).
+          if (!current_user_can('manage_options')) {
+            echo wp_json_encode(['error_key' => 'permission_denied']);
+            exit;
+          }
+
+          if (!class_exists('MAILPN_Review_History')) {
+            echo wp_json_encode(['error_key' => 'review_history_unavailable']);
+            exit;
+          }
+
+          $review_run_id = !empty($_POST['run_id']) ? absint(wp_unslash($_POST['run_id'])) : 0; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotValidated -- absint() sanitizes the value.
+          $review_run = $review_run_id ? MAILPN_Review_History::get_run($review_run_id) : null;
+
+          if (!$review_run) {
+            echo wp_json_encode(['error_key' => 'review_run_not_found']);
+            exit;
+          }
+
+          ob_start();
+          MAILPN_Review_History::render_run_detail($review_run);
+          $review_detail_html = ob_get_clean();
+
+          echo wp_json_encode([
+            'error_key' => '',
+            'detail_html' => $review_detail_html,
           ]);
           exit;
           break;
@@ -1965,6 +2212,24 @@ class MAILPN_Ajax {
           exit;
           break;
 
+        case 'mailpn_activity_history_table':
+          echo wp_json_encode(MAILPN_Activity_History::ajax_table());
+          exit;
+        case 'mailpn_onboarding_state':
+          MAILPN_Tutorial::ajax_onboarding_state();
+          break;
+        case 'mailpn_onboarding_config':
+          MAILPN_Tutorial::ajax_onboarding_config();
+          break;
+        case 'mailpn_auto_configure':
+          MAILPN_Tutorial::ajax_auto_configure();
+          break;
+        case 'mailpn_quick_setup_dismiss':
+          MAILPN_Tutorial::ajax_quick_setup_dismiss();
+          break;
+        case 'mailpn_rating_submit':
+          MAILPN_Tutorial::ajax_rating_submit();
+          break;
         case 'mailpn_complete_tutorial':
           if (!current_user_can('manage_options')) {
             echo wp_json_encode(['error_key' => 'permission_denied']);

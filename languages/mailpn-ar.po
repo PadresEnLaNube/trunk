@@ -1,0 +1,6004 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Filkers WooCommerce Marketing\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-07-31 14:12+0000\n"
+"PO-Revision-Date: 2026-12-28 07:00+0100\n"
+"Last-Translator: \n"
+"Language-Team: Español\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+"X-Domain: filkers\n"
+"X-Generator: PN suite i18n batch (machine first pass) 2026-12-28\n"
+"X-Loco-Version: 2.8.9; wp-7.1.2; php-8.3.33\n"
+
+msgid "\""
+msgstr "\""
+
+msgid "%d click"
+msgid_plural "%d clicks"
+msgstr[0] "نقرات %d"
+msgstr[1] "انقر فوق %d"
+msgstr[2] "نقرات %d"
+msgstr[3] "نقرات %d"
+msgstr[4] "نقرات %d"
+msgstr[5] "نقرات %d"
+
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "أيام %d"
+msgstr[1] "يوم %d"
+msgstr[2] "أيام %d"
+msgstr[3] "أيام %d"
+msgstr[4] "أيام %d"
+msgstr[5] "أيام %d"
+
+msgid "%d day ago"
+msgid_plural "%d days ago"
+msgstr[0] "منذ أيام %d"
+msgstr[1] "%d منذ يوم واحد"
+msgstr[2] "منذ أيام %d"
+msgstr[3] "منذ أيام %d"
+msgstr[4] "منذ أيام %d"
+msgstr[5] "منذ أيام %d"
+
+msgid "%d days"
+msgstr "أيام %d"
+
+msgid "%d emails pending in queue"
+msgstr "رسائل البريد الإلكتروني %d معلقة في قائمة الانتظار"
+
+msgid "%d error occurred during sending."
+msgid_plural "%d errors occurred during sending."
+msgstr[0] "حدثت أخطاء %d أثناء الإرسال."
+msgstr[1] "حدث خطأ %d أثناء الإرسال."
+msgstr[2] "حدثت أخطاء %d أثناء الإرسال."
+msgstr[3] "حدثت أخطاء %d أثناء الإرسال."
+msgstr[4] "حدثت أخطاء %d أثناء الإرسال."
+msgstr[5] "حدثت أخطاء %d أثناء الإرسال."
+
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "ساعات %d"
+msgstr[1] "ساعة %d"
+msgstr[2] "ساعات %d"
+msgstr[3] "ساعات %d"
+msgstr[4] "ساعات %d"
+msgstr[5] "ساعات %d"
+
+msgid "%d hour ago"
+msgid_plural "%d hours ago"
+msgstr[0] "%d منذ ساعات"
+msgstr[1] "%d قبل ساعة"
+msgstr[2] "%d منذ ساعات"
+msgstr[3] "%d منذ ساعات"
+msgstr[4] "%d منذ ساعات"
+msgstr[5] "%d منذ ساعات"
+
+msgid "%d hours"
+msgstr "ساعات %d"
+
+msgid "%d min"
+msgstr "%d دقيقة"
+
+msgid "%d minute ago"
+msgid_plural "%d minutes ago"
+msgstr[0] "منذ دقائق %d"
+msgstr[1] "%d قبل دقيقة"
+msgstr[2] "منذ دقائق %d"
+msgstr[3] "منذ دقائق %d"
+msgstr[4] "منذ دقائق %d"
+msgstr[5] "منذ دقائق %d"
+
+msgid "%d month"
+msgid_plural "%d months"
+msgstr[0] "%d أشهر"
+msgstr[1] "%d الشهر"
+msgstr[2] "%d أشهر"
+msgstr[3] "%d أشهر"
+msgstr[4] "%d أشهر"
+msgstr[5] "%d أشهر"
+
+msgid "%d recipients"
+msgstr "مستلمو %d"
+
+msgid "%d sent"
+msgstr "تم إرسال %d"
+
+msgid "%d user"
+msgid_plural "%d users"
+msgstr[0] "مستخدمي %d"
+msgstr[1] "المستخدم %d"
+msgstr[2] "مستخدمي %d"
+msgstr[3] "مستخدمي %d"
+msgstr[4] "مستخدمي %d"
+msgstr[5] "مستخدمي %d"
+
+msgid "%d user(s) have been assigned the %s role."
+msgstr "تم تعيين مستخدم (مستخدمي) %d لدور %s."
+
+msgid "%d user(s) have been removed from the %s role."
+msgstr "تمت إزالة مستخدم (مستخدمي) %d من دور %s."
+
+msgid "%d week"
+msgid_plural "%d weeks"
+msgstr[0] "أسابيع %d"
+msgstr[1] "أسبوع %d"
+msgstr[2] "أسابيع %d"
+msgstr[3] "أسابيع %d"
+msgstr[4] "أسابيع %d"
+msgstr[5] "أسابيع %d"
+
+msgid "%s hour"
+msgid_plural "%s hours"
+msgstr[0] "ساعات %s"
+msgstr[1] "ساعة %s"
+msgstr[2] "ساعات %s"
+msgstr[3] "ساعات %s"
+msgstr[4] "ساعات %s"
+msgstr[5] "ساعات %s"
+
+msgid "%s minute"
+msgid_plural "%s minutes"
+msgstr[0] "دقائق %s"
+msgstr[1] "دقيقة %s"
+msgstr[2] "دقائق %s"
+msgstr[3] "دقائق %s"
+msgstr[4] "دقائق %s"
+msgstr[5] "دقائق %s"
+
+msgid "%s slug"
+msgstr "سبيكة %s"
+
+msgid "(dynamic)"
+msgstr "(ديناميكي)"
+
+msgid "(from mail template)"
+msgstr "(من قالب البريد)"
+
+msgid "... and %d more"
+msgstr "... و%d المزيد"
+
+msgid "1 year"
+msgstr "1 سنة"
+
+msgid "24 h"
+msgstr "24 ساعة"
+
+msgid "30 days"
+msgstr "30 يوما"
+
+msgid "7 days"
+msgstr "7 أيام"
+
+msgid "[%s] Email sending stopped due to consecutive errors"
+msgstr "[%s] توقف إرسال البريد الإلكتروني بسبب حدوث أخطاء متتالية"
+
+msgid "Abandoned Cart"
+msgstr "العربة المهجورة"
+
+msgid "Abandoned cart email"
+msgstr "البريد الإلكتروني سلة المهجورة"
+
+msgid "Accept and resend"
+msgstr "قبول وإعادة الإرسال"
+
+msgid "Account verification code"
+msgstr "رمز التحقق من الحساب"
+
+msgid "Action"
+msgstr "العمل"
+
+msgid "Actions"
+msgstr "الإجراءات"
+
+msgid "Activate"
+msgstr "تفعيل"
+
+msgid "Activating..."
+msgstr "جارٍ التنشيط..."
+
+msgid "Active"
+msgstr "نشط"
+
+msgid "Active — triggered automatically by events."
+msgstr "نشط - يتم تشغيله تلقائيًا بواسطة الأحداث."
+
+msgid ""
+"Add a TXT record to your DNS: \"v=spf1 mx a ~all\" or contact your hosting "
+"provider to configure SPF."
+msgstr ""
+"أضف سجل TXT إلى DNS الخاص بك: \"v=spf1 mx a ~all\" أو اتصل بموفر الاستضافة "
+"الخاص بك لتكوين نظام التعرف على هوية المرسل (SPF)."
+
+msgid "Add audio"
+msgstr "أضف الصوت"
+
+msgid "Add audios"
+msgstr "إضافة صوتيات"
+
+msgid "Add custom CSS rules for the plugin front-end elements."
+msgstr "أضف قواعد CSS مخصصة لعناصر الواجهة الأمامية للمكون الإضافي."
+
+msgid "Add element"
+msgstr "إضافة عنصر"
+
+msgid "Add file"
+msgstr "إضافة ملف"
+
+msgid "Add files"
+msgstr "إضافة ملفات"
+
+msgid "Add image"
+msgstr "أضف صورة"
+
+msgid "Add images"
+msgstr "إضافة الصور"
+
+msgid "Add legal information and company details"
+msgstr "إضافة المعلومات القانونية وتفاصيل الشركة"
+
+msgid "Add New Mail category"
+msgstr "إضافة فئة بريد جديدة"
+
+msgid "Add new Mail record"
+msgstr "إضافة سجل بريد جديد"
+
+msgid "Add New Mail Record category"
+msgstr "إضافة فئة سجل بريد جديدة"
+
+msgid "Add new Mail template"
+msgstr "إضافة قالب بريد جديد"
+
+msgid "Add video"
+msgstr "أضف فيديو"
+
+msgid "Add videos"
+msgstr "أضف مقاطع فيديو"
+
+msgid "Advanced Header Analysis"
+msgstr "تحليل الرأس المتقدم"
+
+msgid "Advanced Header Analysis (Optional)"
+msgstr "تحليل الرأس المتقدم (اختياري)"
+
+msgid "AJAX type not specified"
+msgstr "نوع AJAX غير محدد"
+
+msgid ""
+"All design changes are reflected instantly in both desktop and mobile views."
+msgstr "تنعكس جميع تغييرات التصميم على الفور في طرق عرض سطح المكتب والجوال."
+
+msgid "All done! You have been unsubscribed."
+msgstr "تم كل شيء! لقد تم إلغاء اشتراكك."
+
+msgid "All Mail categories"
+msgstr "جميع فئات البريد"
+
+msgid "All Mail Record categories"
+msgstr "جميع فئات سجل البريد"
+
+msgid "All Mail records"
+msgstr "كافة سجلات البريد"
+
+msgid "All Mail templates"
+msgstr "جميع قوالب البريد"
+
+msgid "All mail templates"
+msgstr "جميع قوالب البريد"
+
+msgid "All mail types"
+msgstr "جميع أنواع البريد"
+
+msgid "All rights reserved"
+msgstr "جميع الحقوق محفوظة"
+
+msgid "All time"
+msgstr "كل الوقت"
+
+msgid "All users"
+msgstr "كافة المستخدمين"
+
+msgid "All-time trend"
+msgstr "الاتجاه في كل العصور"
+
+msgid ""
+"Allow specific email addresses to receive emails even if their domain is "
+"excluded."
+msgstr ""
+"السماح لعناوين بريد إلكتروني محددة بتلقي رسائل البريد الإلكتروني حتى لو تم "
+"استبعاد نطاقها."
+
+msgid ""
+"Also there are new contents to be published in the future and sent by email."
+msgstr ""
+"كما أن هناك محتويات جديدة سيتم نشرها في المستقبل وإرسالها عبر البريد "
+"الإلكتروني."
+
+msgid "Alternative background color"
+msgstr "لون الخلفية البديل"
+
+msgid "Alternative border color"
+msgstr "لون الحدود البديل"
+
+msgid "Alternative color"
+msgstr "اللون البديل"
+
+msgid "An error has occurred. Please try again in a few minutes."
+msgstr "لقد حدث خطأ. يرجى المحاولة مرة أخرى خلال بضع دقائق."
+
+msgid "An error occurred while checking the Mail."
+msgstr "حدث خطأ أثناء التحقق من البريد."
+
+msgid "An error occurred while getting the errors list."
+msgstr "حدث خطأ أثناء الحصول على قائمة الأخطاء."
+
+msgid "An error occurred while resending the errors."
+msgstr "حدث خطأ أثناء إعادة إرسال الأخطاء."
+
+msgid "An error occurred while resending the mail."
+msgstr "حدث خطأ أثناء إعادة إرسال البريد."
+
+msgid "Analyze Headers"
+msgstr "تحليل الرؤوس"
+
+msgid ""
+"Analyze your email configuration to ensure maximum deliverability and avoid "
+"spam filters. This tool checks DNS records (SPF, DKIM, DMARC), blacklists, "
+"and email content."
+msgstr ""
+"قم بتحليل تكوين البريد الإلكتروني الخاص بك لضمان أقصى قدر من إمكانية التسليم"
+" وتجنب مرشحات البريد العشوائي. تتحقق هذه الأداة من سجلات DNS (SPF، وDKIM، "
+"وDMARC)، والقوائم السوداء، ومحتوى البريد الإلكتروني."
+
+msgid "Analyzing email configuration..."
+msgstr "جارٍ تحليل تكوين البريد الإلكتروني..."
+
+msgid "and spacing to match your brand."
+msgstr "والمسافات لتتناسب مع علامتك التجارية."
+
+msgid "Any content you publish in the post type selected will be sent."
+msgstr "سيتم إرسال أي محتوى تنشره في نوع المنشور المحدد."
+
+msgid "Are you sure you want to clear the error log?"
+msgstr "هل أنت متأكد أنك تريد مسح سجل الأخطاء؟"
+
+msgid ""
+"Are you sure you want to hide the banner image? You can re-enable it in "
+"System settings."
+msgstr ""
+"هل أنت متأكد أنك تريد إخفاء صورة البانر؟ يمكنك إعادة تمكينه في إعدادات "
+"النظام."
+
+msgid "Are you sure you want to remove this email from the queue?"
+msgstr "هل أنت متأكد أنك تريد إزالة هذا البريد الإلكتروني من قائمة الانتظار؟"
+
+msgid ""
+"Are you sure you want to resume the queue? Make sure you have fixed the "
+"issue that caused the errors."
+msgstr ""
+"هل أنت متأكد أنك تريد استئناف قائمة الانتظار؟ Make تأكد من أنك قمت بإصلاح "
+"المشكلة التي تسببت في حدوث الأخطاء."
+
+msgid "Assign %s Role"
+msgstr "تعيين دور %s"
+
+msgid "Atleast 8 Character"
+msgstr "على الأقل 8 أحرف"
+
+msgid "Auto-delete old mail records"
+msgstr "الحذف التلقائي لسجلات البريد القديمة"
+
+msgid ""
+"Automatically checks your email configuration including DNS records (SPF, "
+"DKIM, DMARC, MX), SMTP settings, and sender configuration. Provides a "
+"deliverability score (0-100) and specific recommendations for improving "
+"email delivery and avoiding spam filters."
+msgstr ""
+"يتحقق تلقائيًا من تكوين بريدك الإلكتروني بما في ذلك سجلات DNS (SPF، وDKIM، "
+"وDMARC، وMX)، وإعدادات SMTP، وتكوين المرسل. يوفر درجة قابلية التسليم (0-100)"
+" وتوصيات محددة لتحسين تسليم البريد الإلكتروني وتجنب عوامل تصفية البريد "
+"العشوائي."
+
+msgid ""
+"Automatically delete mail records older than the specified number of days to"
+" save database space."
+msgstr ""
+"حذف سجلات البريد الأقدم من عدد الأيام المحدد تلقائيًا لتوفير مساحة قاعدة "
+"البيانات."
+
+msgid ""
+"Automatically wrap all WooCommerce emails (order confirmations, shipping "
+"notifications, etc.) with the MailPN email template. Requires WooCommerce "
+"plugin to be active. Adds header/footer, applies custom styling, and logs "
+"all sends."
+msgstr ""
+"قم بلف جميع رسائل البريد الإلكتروني WooCommerce تلقائيًا (تأكيدات الطلب، "
+"وإشعارات الشحن، وما إلى ذلك) باستخدام قالب البريد الإلكتروني MailPN. يتطلب "
+"البرنامج المساعد WooCommerce ليكون نشطا. يضيف رأسًا/تذييلًا، ويطبق تصميمًا "
+"مخصصًا، ويسجل جميع عمليات الإرسال."
+
+msgid ""
+"Automatically wrap all WordPress core emails (password change, email change,"
+" admin notifications, etc.) with the MailPN email template. Adds "
+"header/footer, makes links clickable, removes [Site Name] from subjects, and"
+" logs all sends."
+msgstr ""
+"قم بلف جميع رسائل البريد الإلكتروني الأساسية WordPress تلقائيًا (تغيير كلمة "
+"المرور، تغيير البريد الإلكتروني، إشعارات المسؤول، وما إلى ذلك) باستخدام قالب"
+" البريد الإلكتروني MailPN. يضيف رأسًا/تذييلًا، ويجعل الروابط قابلة للنقر "
+"عليها، ويزيل [Site Name] من المواضيع، ويسجل جميع عمليات الإرسال."
+
+msgid "Back"
+msgstr "العودة"
+
+msgid "Background color for buttons in emails. Default: #2271b1"
+msgstr "لون الخلفية للأزرار في رسائل البريد الإلكتروني. الافتراضي: #2271b1"
+
+msgid "Background color for email footer section. Default: #ffffff (white)"
+msgstr "لون الخلفية لقسم تذييل البريد الإلكتروني. الافتراضي: #ffffff (أبيض)"
+
+msgid "Background color for email header section. Default: #ffffff (white)"
+msgstr "لون الخلفية لقسم رأس البريد الإلكتروني. الافتراضي: #ffffff (أبيض)"
+
+msgid "Background color for the email content. Default: #ffffff (white)"
+msgstr "لون الخلفية لمحتوى البريد الإلكتروني. الافتراضي: #ffffff (أبيض)"
+
+msgid "Base font size for desktop email viewing. Default: 14px"
+msgstr ""
+"حجم الخط الأساسي لعرض البريد الإلكتروني لسطح المكتب. الافتراضي: 14 بكسل"
+
+msgid ""
+"Base font size for mobile email viewing (screens under 600px). Default: 14px"
+msgstr ""
+"حجم الخط الأساسي لعرض البريد الإلكتروني على الهاتف المحمول (الشاشات التي يقل"
+" حجمها عن 600 بكسل). الافتراضي: 14 بكسل"
+
+msgid "Based on current rate limit:"
+msgstr "بناءً على حد السعر الحالي:"
+
+msgid "Batch"
+msgstr "دفعة"
+
+msgid "Blacklist Check"
+msgstr "فحص القائمة السوداء"
+
+msgid ""
+"Border radius for buttons. 0 = square, higher values = more rounded. "
+"Default: 4px"
+msgstr ""
+"نصف قطر الحدود للأزرار. 0 = مربع، القيم الأعلى = أكثر تقريبًا. الافتراضي: 4 "
+"بكسل"
+
+msgid "Button Background Color"
+msgstr "لون خلفية الزر"
+
+msgid "Button Border Radius (px)"
+msgstr "نصف قطر حدود الزر (px)"
+
+msgid "Button Example"
+msgstr "مثال الزر"
+
+msgid "Button Text Color"
+msgstr "لون نص الزر"
+
+msgid "Cancel"
+msgstr "إلغاء"
+
+msgid "Changes will be reflected in"
+msgstr "سوف تنعكس التغييرات في"
+
+msgid "Check Deliverability"
+msgstr "التحقق من إمكانية التسليم"
+
+msgid ""
+"Check our documentation or use the tooltips throughout the interface for "
+"guidance."
+msgstr ""
+"تحقق من وثائقنا أو استخدم تلميحات الأدوات عبر الواجهة للحصول على إرشادات."
+
+msgid "Clear Log"
+msgstr "مسح السجل"
+
+msgid "Clearing..."
+msgstr "المقاصة..."
+
+msgid "Click \"Open Mail-Tester\" to get a unique test email address"
+msgstr ""
+"انقر فوق \"فتح اختبار البريد\" للحصول على عنوان بريد إلكتروني فريد للاختبار"
+
+msgid ""
+"Click \"Resend errors\" button below to retry sending to all failed "
+"recipients."
+msgstr ""
+"انقر فوق الزر \"إعادة إرسال الأخطاء\" أدناه لإعادة محاولة الإرسال إلى جميع "
+"المستلمين الفاشلين."
+
+msgid "Click rate (%s)"
+msgstr "معدل النقر (%s)"
+
+msgid "Click Statistics"
+msgstr "انقر فوق الإحصائيات"
+
+msgid "Click tracking table not available."
+msgstr "انقر فوق جدول التتبع غير متوفر."
+
+msgid "Clicked URL"
+msgstr "عنوان URL الذي تم النقر عليه"
+
+msgid "Clicks"
+msgstr "النقرات"
+
+msgid "Clicks (%s)"
+msgstr "النقرات (%s)"
+
+msgid "Clicks by URL"
+msgstr "النقرات حسب عنوان URL"
+
+msgid "Clicks Details"
+msgstr "تفاصيل النقرات"
+
+msgid "Close"
+msgstr "إغلاق"
+
+msgid "Color for links in emails. Default: #2271b1"
+msgstr "لون الروابط في رسائل البريد الإلكتروني. الافتراضي: #2271b1"
+
+msgid "Color schemes"
+msgstr "مخططات الألوان"
+
+msgid "Colors"
+msgstr "الألوان"
+
+msgid "Configure Email Contents"
+msgstr "تكوين محتويات البريد الإلكتروني"
+
+msgid "Configure Return-Path header for better bounce handling."
+msgstr "قم بتكوين رأس مسار العودة للتعامل بشكل أفضل مع الارتداد."
+
+msgid "Configure sender name and email address"
+msgstr "تكوين اسم المرسل وعنوان البريد الإلكتروني"
+
+msgid "Configure SMTP host, port, and security"
+msgstr "قم بتكوين مضيف SMTP والمنفذ والأمان"
+
+msgid ""
+"Configure SMTP in Settings → SMTP Configuration. Use services like Gmail, "
+"SendGrid, or Mailgun for better deliverability."
+msgstr ""
+"قم بتكوين SMTP في الإعدادات → تكوين SMTP. استخدم خدمات مثل Gmail أو SendGrid"
+" أو Mailgun لتحسين إمكانية التسليم."
+
+msgid ""
+"Configure SMTP settings to ensure reliable email delivery. Connect to Gmail,"
+" Outlook, or any custom SMTP server."
+msgstr ""
+"قم بتكوين إعدادات SMTP لضمان تسليم البريد الإلكتروني بشكل موثوق. اتصل بـ "
+"Gmail أو Outlook أو أي خادم SMTP مخصص."
+
+msgid "Configure the design of the plugin."
+msgstr "تكوين تصميم البرنامج المساعد."
+
+msgid ""
+"Configure the URL slugs for the custom post types registered by this plugin."
+msgstr ""
+"قم بتكوين الارتباطات الثابتة لعناوين URL لأنواع المنشورات المخصصة المسجلة "
+"بواسطة هذا البرنامج الإضافي."
+
+msgid ""
+"Configure your SMTP server settings for sending emails. To set up SMTP: 1) "
+"Enable SMTP by checking the \"Enable SMTP\" checkbox, 2) Enter your SMTP "
+"Host (e.g., smtp.gmail.com for Gmail, smtp.mail.yahoo.com for Yahoo), 3) Set"
+" the SMTP Port (commonly 587 for TLS or 465 for SSL), 4) Select the Security"
+" type (TLS, SSL, or None), 5) If your server requires authentication, enable"
+" \"SMTP Authentication\" and enter your Username and Password (for Gmail, "
+"you must use an App Password, not your regular password), 6) Optionally set "
+"the From Email and From Name that will appear as the sender. After "
+"configuration, test your settings by sending a test email."
+msgstr ""
+"قم بتكوين إعدادات خادم SMTP لإرسال رسائل البريد الإلكتروني. لإعداد SMTP: 1) "
+"تمكين SMTP عن طريق تحديد مربع الاختيار \"تمكين SMTP\"، 2) أدخل مضيف SMTP "
+"الخاص بك (على سبيل المثال، smtp.gmail.com لـ Gmail، smtp.mail.yahoo.com لـ "
+"Yahoo)، 3) قم بتعيين منفذ SMTP (عادةً 587 لـ TLS أو 465 لـ SSL)، 4) حدد نوع "
+"الأمان (TLS أو SSL أو لا شيء)، 5) إذا كان الخادم الخاص بك يتطلب المصادقة، "
+"فقم بتمكين \"مصادقة SMTP\" وأدخل اسم المستخدم وكلمة المرور (بالنسبة إلى "
+"Gmail، يجب عليك استخدام كلمة مرور التطبيق، وليس كلمة المرور العادية)، 6) قم "
+"بشكل اختياري بتعيين \"من البريد الإلكتروني\" و\"من الاسم\" الذي سيظهر كمرسل."
+" بعد التكوين، اختبر إعداداتك عن طريق إرسال بريد إلكتروني تجريبي."
+
+msgid "Configured"
+msgstr "تم تكوينه"
+
+msgid "Configured: %s"
+msgstr "تكوين: %s"
+
+msgid "Consecutive errors"
+msgstr "أخطاء متتالية"
+
+msgid "Consecutive errors limit"
+msgstr "الحد من الأخطاء المتتالية"
+
+msgid ""
+"Consider adding a text/plain version alongside HTML for better compatibility"
+" and deliverability. Many spam filters prefer multipart emails."
+msgstr ""
+"فكر في إضافة إصدار نصي/عادي إلى جانب HTML لتحسين التوافق وإمكانية التسليم. "
+"تفضل العديد من مرشحات البريد العشوائي رسائل البريد الإلكتروني متعددة "
+"الأجزاء."
+
+msgid ""
+"Consider disabling \"Enable open tracking\" in Settings → Email mechanics to"
+" improve deliverability. Spam filters penalize JavaScript in emails."
+msgstr ""
+"فكر في تعطيل \"تمكين التتبع المفتوح\" في الإعدادات ← آليات البريد الإلكتروني"
+" لتحسين إمكانية التسليم. عوامل تصفية البريد العشوائي تعاقب JavaScript في "
+"رسائل البريد الإلكتروني."
+
+msgid ""
+"Contact your email provider or hosting to enable DKIM signing. They will "
+"provide DNS records to add to your domain."
+msgstr ""
+"اتصل بمزود البريد الإلكتروني أو الاستضافة لتمكين توقيع DKIM. سيوفرون سجلات "
+"DNS لإضافتها إلى المجال الخاص بك."
+
+msgid "Contact your hosting provider to configure MX records for your domain."
+msgstr "اتصل بموفر الاستضافة الخاص بك لتكوين سجلات MX لنطاقك."
+
+msgid "Content"
+msgstr "المحتوى"
+
+msgid "Content from mail template"
+msgstr "المحتوى من قالب البريد"
+
+msgid "Content from mail template (queued)"
+msgstr "المحتوى من قالب البريد (في قائمة الانتظار)"
+
+msgid "Control sending rates and daily limits"
+msgstr "التحكم في معدلات الإرسال والحدود اليومية"
+
+msgid "Cookie consent and GDPR compliance."
+msgstr "موافقة ملفات تعريف الارتباط والامتثال للقانون العام لحماية البيانات."
+
+msgid "Copy the email address (e.g., test-xxxxx@srv1.mail-tester.com)"
+msgstr ""
+"انسخ عنوان البريد الإلكتروني (على سبيل المثال، test-xxxxxx@srv1.mail-"
+"tester.com)"
+
+msgid ""
+"Could not detect SPF validation in headers. This might indicate the headers "
+"are incomplete."
+msgstr ""
+"تعذر اكتشاف التحقق من صحة نظام التعرف على هوية المرسل (SPF) في الرؤوس. قد "
+"يشير هذا إلى أن الرؤوس غير مكتملة."
+
+msgid "CPT Slugs"
+msgstr "الرخويات CPT"
+
+msgid "Create and manage unlimited email templates"
+msgstr "إنشاء وإدارة قوالب بريد إلكتروني غير محدودة"
+
+msgid "Create email templates under \"Mail\" menu"
+msgstr "قم بإنشاء قوالب البريد الإلكتروني ضمن قائمة \"البريد\"."
+
+msgid "Create new password"
+msgstr "إنشاء كلمة مرور جديدة"
+
+msgid "Created Date"
+msgstr "تاريخ الإنشاء"
+
+msgid "CRM with AI-powered WhatsApp and Instagram chat."
+msgstr ""
+
+msgid "Custom CSS"
+msgstr "CSS مخصص"
+
+msgid "Custom Email"
+msgstr "البريد الإلكتروني المخصص"
+
+msgid "Custom Password reset email"
+msgstr "البريد الإلكتروني المخصص لإعادة تعيين كلمة المرور"
+
+msgid "Custom reasons to receive email block"
+msgstr "أسباب مخصصة لتلقي كتلة البريد الإلكتروني"
+
+msgid "Customize Email Design"
+msgstr "تخصيص تصميم البريد الإلكتروني"
+
+msgid ""
+"Customize the appearance of your emails including fonts, colors, and "
+"formats."
+msgstr ""
+"قم بتخصيص مظهر رسائل البريد الإلكتروني الخاصة بك بما في ذلك الخطوط والألوان "
+"والتنسيقات."
+
+msgid "Daily"
+msgstr "يوميا"
+
+msgid "Date"
+msgstr "التاريخ"
+
+msgid "Date and Time Sent"
+msgstr "تاريخ ووقت الإرسال"
+
+msgid "Date and time when email was sent"
+msgstr "التاريخ والوقت الذي تم فيه إرسال البريد الإلكتروني"
+
+msgid "Date sent"
+msgstr "تاريخ الإرسال"
+
+msgid "Date:"
+msgstr "التاريخ:"
+
+msgid "Days"
+msgstr "أيام"
+
+msgid "Days to keep mail records"
+msgstr "أيام للاحتفاظ بسجلات البريد"
+
+msgid "Default text color for email content. Default: #333333"
+msgstr "لون النص الافتراضي لمحتوى البريد الإلكتروني. الافتراضي: #333333"
+
+msgid ""
+"Default values are already optimized for good readability on both desktop "
+"and mobile devices."
+msgstr ""
+"تم بالفعل تحسين القيم الافتراضية لضمان سهولة القراءة على كل من أجهزة سطح "
+"المكتب والأجهزة المحمولة."
+
+msgid "Delay unit"
+msgstr "وحدة التأخير"
+
+msgid "Delay value"
+msgstr "قيمة التأخير"
+
+msgid "Deleted user"
+msgstr "المستخدم المحذوف"
+
+msgid "Deleted user."
+msgstr "المستخدم المحذوف."
+
+msgid "Deliverability Analysis"
+msgstr "تحليل إمكانية التسليم"
+
+msgid "Deliverability Score"
+msgstr "درجة التسليم"
+
+msgid "Deliverability Test from %s"
+msgstr "اختبار قابلية التسليم من %s"
+
+msgid "Design"
+msgstr "التصميم"
+
+msgid "Desktop"
+msgstr "سطح المكتب"
+
+msgid "Desktop Font Size (px)"
+msgstr "حجم خط سطح المكتب (بيكسل)"
+
+msgid "DKIM record found"
+msgstr "تم العثور على سجل DKIM"
+
+msgid "DKIM record not found. DKIM helps prevent email spoofing."
+msgstr ""
+"لم يتم العثور على سجل DKIM. يساعد DKIM على منع انتحال البريد الإلكتروني."
+
+msgid "DKIM result not found in headers"
+msgstr "لم يتم العثور على نتيجة DKIM في الرؤوس"
+
+msgid "DKIM Result: %s"
+msgstr "نتيجة DKIM: %s"
+
+msgid ""
+"DKIM signature not detected. Consider enabling DKIM signing for better email"
+" authentication."
+msgstr ""
+"لم يتم اكتشاف توقيع DKIM. فكر في تمكين توقيع DKIM لتحسين مصادقة البريد "
+"الإلكتروني."
+
+msgid ""
+"DKIM signature verification failed. Ensure DKIM is properly configured on "
+"your email server."
+msgstr ""
+"فشل التحقق من توقيع DKIM. تأكد من تكوين DKIM بشكل صحيح على خادم البريد "
+"الإلكتروني الخاص بك."
+
+msgid "DMARC not configured. Recommended for better deliverability."
+msgstr "لم يتم تكوين DMARC. يوصى به لتحسين إمكانية التسليم."
+
+msgid "DMARC policy configured"
+msgstr "تم تكوين سياسة DMARC"
+
+msgid "DMARC Result: %s"
+msgstr "نتيجة DMARC: %s"
+
+msgid "DMARC validation failed. Review your DMARC policy and alignment."
+msgstr "فشل التحقق من صحة DMARC. راجع سياسة DMARC ومواءمتها."
+
+msgid "DNS Records"
+msgstr "سجلات DNS"
+
+msgid "Draft"
+msgstr "مسودة"
+
+msgid "Dynamic content ($%s)"
+msgstr "المحتوى الديناميكي ($%s)"
+
+msgid "Each day"
+msgstr "كل يوم"
+
+msgid "Each hour"
+msgstr "كل ساعة"
+
+msgid "Each month"
+msgstr "كل شهر"
+
+msgid "Each new content"
+msgstr "كل محتوى جديد"
+
+msgid "Each week"
+msgstr "كل أسبوع"
+
+msgid "Each year"
+msgstr "كل عام"
+
+msgid "Edit audio"
+msgstr "تحرير الصوت"
+
+msgid "Edit audios"
+msgstr "تحرير صوتيات"
+
+msgid "Edit file"
+msgstr "تحرير الملف"
+
+msgid "Edit files"
+msgstr "تحرير الملفات"
+
+msgid "Edit image"
+msgstr "تحرير الصورة"
+
+msgid "Edit images"
+msgstr "تحرير الصور"
+
+msgid "Edit Mail category"
+msgstr "تحرير فئة البريد"
+
+msgid "Edit Mail record"
+msgstr "تحرير سجل البريد"
+
+msgid "Edit Mail Record category"
+msgstr "تحرير فئة سجل البريد"
+
+msgid "Edit Mail template"
+msgstr "تحرير قالب البريد"
+
+msgid "Edit video"
+msgstr "تحرير الفيديو"
+
+msgid "Edit videos"
+msgstr "تحرير مقاطع الفيديو"
+
+msgid ""
+"Effortlessly manage your email campaigns with our WordPress Email Management"
+" Plugin. Schedule, send, and track emails directly from your dashboard to "
+"engage your audience like never before."
+msgstr ""
+"قم بإدارة حملات البريد الإلكتروني الخاصة بك بسهولة من خلال البرنامج الإضافي "
+"لإدارة البريد الإلكتروني WordPress. قم بجدولة رسائل البريد الإلكتروني "
+"وإرسالها وتتبعها مباشرة من لوحة التحكم الخاصة بك لإشراك جمهورك بشكل لم يسبق "
+"له مثيل."
+
+msgid "Email"
+msgstr "البريد الإلكتروني"
+
+msgid ""
+"Email added to queue for retry. It will be sent at the next processing "
+"cycle."
+msgstr ""
+"تمت إضافة البريد الإلكتروني إلى قائمة الانتظار لإعادة المحاولة. سيتم إرساله "
+"في دورة المعالجة التالية."
+
+msgid "Email address"
+msgstr "عنوان البريد الإلكتروني"
+
+msgid "Email after purchase"
+msgstr "البريد الإلكتروني بعد الشراء"
+
+msgid "Email Background Color"
+msgstr "لون خلفية البريد الإلكتروني"
+
+msgid "Email configuration error"
+msgstr "خطأ في تكوين البريد الإلكتروني"
+
+msgid "Email Configuration:"
+msgstr "تكوين البريد الإلكتروني:"
+
+msgid "Email content"
+msgstr "محتوى البريد الإلكتروني"
+
+msgid "Email content not available."
+msgstr "محتوى البريد الإلكتروني غير متوفر."
+
+msgid "Email contents"
+msgstr "محتويات البريد الإلكتروني"
+
+msgid "Email contents after password creation link"
+msgstr "محتويات البريد الإلكتروني بعد رابط إنشاء كلمة المرور"
+
+msgid "Email contents after reset password link"
+msgstr "محتويات البريد الإلكتروني بعد رابط إعادة تعيين كلمة المرور"
+
+msgid "Email contents before password creation link"
+msgstr "محتويات البريد الإلكتروني قبل رابط إنشاء كلمة المرور"
+
+msgid "Email contents before reset password link"
+msgstr "محتويات البريد الإلكتروني قبل رابط إعادة تعيين كلمة المرور"
+
+msgid "Email Deliverability Test"
+msgstr "اختبار تسليم البريد الإلكتروني"
+
+msgid "Email Design"
+msgstr "تصميم البريد الإلكتروني"
+
+msgid "Email distribution"
+msgstr "توزيع البريد الإلكتروني"
+
+msgid "Email error log cleared successfully"
+msgstr "تم مسح سجل أخطاء البريد الإلكتروني بنجاح"
+
+msgid "Email Font Family"
+msgstr "البريد الإلكتروني عائلة الخط"
+
+msgid "Email Headers"
+msgstr "رؤوس البريد الإلكتروني"
+
+msgid "Email headers (From, Reply-To, CC, BCC)"
+msgstr "رؤوس البريد الإلكتروني (من، رد إلى، نسخة مخفية الوجهة)"
+
+msgid "Email HTML Content"
+msgstr "إرسال محتوى HTML بالبريد الإلكتروني"
+
+msgid "Email HTML content"
+msgstr "إرسال محتوى HTML بالبريد الإلكتروني"
+
+msgid "Email legal address"
+msgstr "البريد الإلكتروني العنوان القانوني"
+
+msgid "Email max width (px)"
+msgstr "أقصى عرض للبريد الإلكتروني (بكسل)"
+
+msgid "Email mechanics"
+msgstr "ميكانيكا البريد الإلكتروني"
+
+msgid "Email not found."
+msgstr "لم يتم العثور على البريد الإلكتروني."
+
+msgid "Email not sent. Errors have been found."
+msgstr "لم يتم إرسال البريد الإلكتروني. تم العثور على أخطاء."
+
+msgid "Email Notifications"
+msgstr "إشعارات البريد الإلكتروني"
+
+msgid "Email plain text content"
+msgstr "إرسال محتوى النص العادي بالبريد الإلكتروني"
+
+msgid "Email Scanner - Test Email"
+msgstr "ماسح البريد الإلكتروني - اختبار البريد الإلكتروني"
+
+msgid "Email Security & Deliverability"
+msgstr "أمن البريد الإلكتروني وإمكانية التسليم"
+
+msgid "Email sending failed"
+msgstr "فشل إرسال البريد الإلكتروني"
+
+msgid "Email sent by email address."
+msgstr "البريد الإلكتروني المرسل عن طريق عنوان البريد الإلكتروني."
+
+msgid "Email sent from code"
+msgstr "البريد الإلكتروني المرسل من الرمز"
+
+msgid "Email Statistics"
+msgstr "إحصائيات البريد الإلكتروني"
+
+msgid "Email Subject"
+msgstr "موضوع البريد الإلكتروني"
+
+msgid "Email subject line"
+msgstr "سطر موضوع البريد الإلكتروني"
+
+msgid "Email subtitle"
+msgstr "العنوان الفرعي للبريد الإلكتروني"
+
+msgid "Email template is not available or not published"
+msgstr "قالب البريد الإلكتروني غير متوفر أو لم يتم نشره"
+
+msgid "Email Text Content"
+msgstr "محتوى نص البريد الإلكتروني"
+
+msgid "Email type"
+msgstr "نوع البريد الإلكتروني"
+
+msgid "Email verification code"
+msgstr "رمز التحقق من البريد الإلكتروني"
+
+msgid "emails every 10 min"
+msgstr "رسائل البريد الإلكتروني كل 10 دقيقة"
+
+msgid "emails every 10 minutes"
+msgstr "رسائل البريد الإلكتروني كل 10 دقائق"
+
+msgid "emails every ten minutes"
+msgstr "رسائل البريد الإلكتروني كل عشر دقائق"
+
+msgid "Emails opened"
+msgstr "تم فتح رسائل البريد الإلكتروني"
+
+msgid "Emails opened (%s)"
+msgstr "رسائل البريد الإلكتروني المفتوحة (%s)"
+
+msgid "Emails sent"
+msgstr "تم إرسال رسائل البريد الإلكتروني"
+
+msgid "emails sent"
+msgstr "رسائل البريد الإلكتروني المرسلة"
+
+msgid "Emails sent (%s)"
+msgstr "رسائل البريد الإلكتروني المرسلة (%s)"
+
+msgid "Emails sent as HTML only"
+msgstr "يتم إرسال رسائل البريد الإلكتروني بتنسيق HTML فقط"
+
+msgid "Emails sent every ten minutes"
+msgstr "يتم إرسال رسائل البريد الإلكتروني كل عشر دقائق"
+
+msgid "emails/day"
+msgstr "رسائل البريد الإلكتروني / اليوم"
+
+msgid "Enable click tracking"
+msgstr "تمكين تتبع النقرات"
+
+msgid "Enable delayed sending"
+msgstr "تمكين الإرسال المؤجل"
+
+msgid "Enable if your SMTP server requires authentication."
+msgstr "قم بالتمكين إذا كان خادم SMTP الخاص بك يتطلب المصادقة."
+
+msgid "Enable open tracking"
+msgstr "تمكين التتبع المفتوح"
+
+msgid "Enable SMTP"
+msgstr "تمكين SMTP"
+
+msgid ""
+"Enable SMTP for sending emails instead of using the default mail() function."
+msgstr ""
+"قم بتمكين SMTP لإرسال رسائل البريد الإلكتروني بدلاً من استخدام وظيفة mail() "
+"الافتراضية."
+
+msgid "Enhance your workflow with these companion plugins."
+msgstr "عزز سير عملك باستخدام هذه المكونات الإضافية المصاحبة."
+
+msgid "Enter delay value"
+msgstr "أدخل قيمة التأخير"
+
+msgid "Enter email or name..."
+msgstr "أدخل البريد الإلكتروني أو الاسم..."
+
+msgid "Enterprise legal name"
+msgstr "الاسم القانوني للمؤسسة"
+
+msgid "Error activating plugin."
+msgstr "خطأ في تفعيل البرنامج المساعد."
+
+msgid "Error Details"
+msgstr "تفاصيل الخطأ"
+
+msgid "Error exporting settings."
+msgstr "حدث خطأ أثناء تصدير الإعدادات."
+
+msgid "Error importing settings."
+msgstr "حدث خطأ أثناء استيراد الإعدادات."
+
+msgid "Error installing plugin."
+msgstr "خطأ في تثبيت البرنامج المساعد."
+
+msgid "Error log has been cleared"
+msgstr "تم مسح سجل الأخطاء"
+
+msgid "Error Message"
+msgstr "رسالة خطأ"
+
+msgid "Error message if email failed to send"
+msgstr "رسالة خطأ في حالة فشل إرسال البريد الإلكتروني"
+
+msgid "Error saving form."
+msgstr "حدث خطأ أثناء حفظ النموذج."
+
+msgid "Estimated completion: %s (%s)"
+msgstr "الاكتمال المقدر: %s (%s)"
+
+msgid "Estimated daily capacity"
+msgstr "القدرة اليومية المقدرة"
+
+msgid "Every 10 minutes"
+msgstr "كل 10 دقائق"
+
+msgid "Everybody will receive"
+msgstr "سوف يحصل الجميع"
+
+msgid "Exception emails"
+msgstr "رسائل البريد الإلكتروني الاستثناء"
+
+msgid "Exception emails addresses"
+msgstr "عناوين البريد الإلكتروني الاستثناء"
+
+msgid "Exception emails addresses list"
+msgstr "قائمة عناوين البريد الإلكتروني الاستثناء"
+
+msgid "Exception emails domains"
+msgstr "مجالات رسائل البريد الإلكتروني الاستثناء"
+
+msgid "Exception emails domains list"
+msgstr "قائمة مجالات رسائل البريد الإلكتروني الاستثناء"
+
+msgid "Expires: %s"
+msgstr "تنتهي: %s"
+
+msgid "Export settings"
+msgstr "إعدادات التصدير"
+
+msgid "External Service Test"
+msgstr "اختبار الخدمة الخارجية"
+
+msgid "External Service Test (Optional)"
+msgstr "اختبار الخدمة الخارجية (اختياري)"
+
+msgid "Failed"
+msgstr "فشل"
+
+msgid "Failed to send"
+msgstr "فشل الإرسال"
+
+msgid "Failed to send test email"
+msgstr "فشل في إرسال البريد الإلكتروني التجريبي"
+
+msgid "Features included:"
+msgstr "الميزات المدرجة:"
+
+msgid "File"
+msgstr "ملف"
+
+msgid "Finish Tutorial"
+msgstr "إنهاء البرنامج التعليمي"
+
+msgid "First of all, access the url below and use any of these credentials:"
+msgstr ""
+"أولاً، قم بالوصول إلى عنوان URL أدناه واستخدم أيًا من بيانات الاعتماد هذه:"
+
+msgid "Follow us to keep in touch."
+msgstr "تابعونا لتبقى على تواصل."
+
+msgid "Font size for H1 headings. Default: 22px"
+msgstr "حجم الخط لعناوين H1. الافتراضي: 22 بكسل"
+
+msgid "Font size for H2 headings. Default: 18px"
+msgstr "حجم الخط لعناوين H2. الافتراضي: 18 بكسل"
+
+msgid "Font size for H3 headings. Default: 16px"
+msgstr "حجم الخط لعناوين H3. الافتراضي: 16 بكسل"
+
+msgid "fonts, sizes, colors"
+msgstr "الخطوط والأحجام والألوان"
+
+msgid "Footer Background Color"
+msgstr "لون خلفية التذييل"
+
+msgid "Footer Text Color"
+msgstr "لون نص التذييل"
+
+msgid "Force send now"
+msgstr "قوة إرسال الآن"
+
+msgid "Format all WooCommerce emails"
+msgstr "تنسيق كافة رسائل البريد الإلكتروني WooCommerce"
+
+msgid "Format all WordPress emails"
+msgstr "تنسيق كافة رسائل البريد الإلكتروني WordPress"
+
+msgid "Found"
+msgstr "وجدت"
+
+msgid "Found %d email send(s) through mailpn"
+msgstr "تم العثور على إرسال (رسائل) بريد إلكتروني %d عبر mailpn"
+
+msgid "From Email (SMTP)"
+msgstr "من البريد الإلكتروني (SMTP)"
+
+msgid "From email not configured or invalid"
+msgstr "من البريد الإلكتروني لم يتم تكوينه أو غير صالح"
+
+msgid "From Name (SMTP)"
+msgstr "من الاسم (SMTP)"
+
+msgid "From time to time"
+msgstr "من وقت لآخر"
+
+msgid "From:"
+msgstr "من:"
+
+msgid "Full SMTP configuration and customization"
+msgstr "التكوين والتخصيص الكامل لـ SMTP"
+
+msgid "General plugin settings, slugs, and user roles."
+msgstr "إعدادات البرنامج المساعد العامة، والارتباطات، وأدوار المستخدم."
+
+msgid "Get Started"
+msgstr "ابدأ"
+
+msgid "Global Error Log"
+msgstr "سجل الأخطاء العالمي"
+
+msgid "Go back to Mail-Tester and click \"Then check your score\" to see results"
+msgstr "ارجع إلى Mail-Tester وانقر على \"ثم تحقق من درجاتك\" لرؤية النتائج"
+
+msgid ""
+"Go back to Mail-Tester and click \"Then check your score\" to see your "
+"deliverability report."
+msgstr ""
+"ارجع إلى Mail-Tester وانقر على \"ثم تحقق من درجاتك\" لرؤية تقرير إمكانية "
+"التسليم الخاص بك."
+
+msgid "Go to MailPN templates"
+msgstr "انتقل إلى قوالب MailPN"
+
+msgid "Go to Settings → Email contents and configure \"From Email\" field."
+msgstr ""
+"انتقل إلى الإعدادات → محتويات البريد الإلكتروني وقم بتكوين حقل \"من البريد "
+"الإلكتروني\"."
+
+msgid ""
+"Go to Settings → Email contents and configure a valid email address in "
+"\"From Email\" field."
+msgstr ""
+"انتقل إلى الإعدادات → محتويات البريد الإلكتروني وقم بتكوين عنوان بريد "
+"إلكتروني صالح في حقل \"من البريد الإلكتروني\"."
+
+msgid "Go to templates"
+msgstr "اذهب إلى القوالب"
+
+msgid "H1 Heading Size (px)"
+msgstr "حجم عنوان H1 (بكسل)"
+
+msgid "H2 Heading Size (px)"
+msgstr "حجم عنوان H2 (بكسل)"
+
+msgid "H3 Heading Size (px)"
+msgstr "حجم عنوان H3 (بكسل)"
+
+msgid "Header & Footer"
+msgstr "رأس وتذييل الصفحة"
+
+msgid "Header Background Color"
+msgstr "لون خلفية الرأس"
+
+msgid "Headers"
+msgstr "الرؤوس"
+
+msgid "Hello"
+msgstr "مرحبا"
+
+msgid "Hide image"
+msgstr "إخفاء الصورة"
+
+msgid "History"
+msgstr "التاريخ"
+
+msgid "Host is empty"
+msgstr "المضيف فارغ"
+
+msgid "Hourly"
+msgstr "كل ساعة"
+
+msgid "Hours"
+msgstr "ساعات"
+
+msgid "hours"
+msgstr "ساعات"
+
+msgid "How to get email headers:"
+msgstr "كيفية الحصول على رؤوس البريد الإلكتروني:"
+
+msgid "How to use Mail-Tester:"
+msgstr "كيفية استخدام اختبار البريد:"
+
+msgid "https://padresenlanube.com/"
+msgstr "https://padresenlanube.com/"
+
+msgid "https://padresenlanube.com/plugins/mailpn/"
+msgstr "https://padresenlanube.com/plugins/mailpn/"
+
+msgid "ID of the post/page where the email was sent from"
+msgstr "معرف المنشور/الصفحة التي تم إرسال البريد الإلكتروني منها"
+
+msgid ""
+"If enabled, the welcome email will be sent after a specified delay instead "
+"of immediately upon user registration."
+msgstr ""
+"إذا تم تمكينه، فسيتم إرسال البريد الإلكتروني الترحيبي بعد فترة تأخير محددة "
+"بدلاً من إرساله فور تسجيل المستخدم."
+
+msgid ""
+"If multiple welcome emails target the same user through different roles, "
+"only the first priority email will be sent. This prevents users with "
+"multiple roles from receiving duplicate welcome sequences."
+msgstr ""
+"إذا كانت رسائل البريد الإلكتروني الترحيبية المتعددة تستهدف نفس المستخدم من "
+"خلال أدوار مختلفة، فسيتم إرسال البريد الإلكتروني ذي الأولوية الأولى فقط. "
+"وهذا يمنع المستخدمين الذين لديهم أدوار متعددة من تلقي تسلسلات ترحيب مكررة."
+
+msgid ""
+"If you activate this option the plugin will remove all options on "
+"deactivation. Please, be careful. This process cannot be undone."
+msgstr ""
+"إذا قمت بتنشيط هذا الخيار، فسيقوم البرنامج الإضافي بإزالة جميع الخيارات عند "
+"إلغاء التنشيط. من فضلك كن حذرا. لا يمكن التراجع عن هذه العملية."
+
+msgid ""
+"If you complete this field the contents after the password creation link of "
+"the email will be customized with your information."
+msgstr ""
+"إذا أكملت هذا الحقل، فسيتم تخصيص المحتويات بعد رابط إنشاء كلمة المرور للبريد"
+" الإلكتروني مع معلوماتك."
+
+msgid ""
+"If you complete this field the contents after the reset password link of the"
+" email will be customized with your information."
+msgstr ""
+"إذا أكملت هذا الحقل، فسيتم تخصيص المحتويات بعد رابط إعادة تعيين كلمة المرور "
+"الخاص بالبريد الإلكتروني مع معلوماتك."
+
+msgid ""
+"If you complete this field the contents before the password creation link of"
+" the email will be customized with your information."
+msgstr ""
+"إذا أكملت هذا الحقل، فسيتم تخصيص المحتويات قبل رابط إنشاء كلمة المرور للبريد"
+" الإلكتروني مع معلوماتك."
+
+msgid ""
+"If you complete this field the contents before the reset password link of "
+"the email will be customized with your information."
+msgstr ""
+"إذا أكملت هذا الحقل، فسيتم تخصيص المحتويات قبل رابط إعادة تعيين كلمة المرور "
+"الخاص بالبريد الإلكتروني مع معلوماتك."
+
+msgid "If you didn't make this request, ignore this email or"
+msgstr "إذا لم تكن قد قدمت هذا الطلب، فتجاهل هذه الرسالة الإلكترونية أو"
+
+msgid ""
+"If you select this option, the email will be active only in the temporal "
+"frame selected, after the date and time start, and before the date and time "
+"end."
+msgstr ""
+"إذا حددت هذا الخيار، فسيكون البريد الإلكتروني نشطًا فقط في الإطار الزمني "
+"المحدد، بعد بدء التاريخ والوقت، وقبل انتهاء التاريخ والوقت."
+
+msgid ""
+"If you turn on this options the system will activate users notifications "
+"automatically on new accounts creation. It implieas that contacts will "
+"receive platform communications from the their user creation. Please, take "
+"into account to add this feature in your policies pages."
+msgstr ""
+"إذا قمت بتشغيل هذه الخيارات، فسيقوم النظام بتنشيط إشعارات المستخدمين "
+"تلقائيًا عند إنشاء حسابات جديدة. وهذا يعني ضمنيًا أن جهات الاتصال ستتلقى "
+"اتصالات النظام الأساسي من إنشاء المستخدم الخاص بها. يرجى مراعاة إضافة هذه "
+"الميزة في صفحات السياسات الخاصة بك."
+
+msgid "Imminent"
+msgstr "وشيك"
+
+msgid "Import settings"
+msgstr "إعدادات الاستيراد"
+
+msgid "In a specific date"
+msgstr "في تاريخ محدد"
+
+msgid "In a specific day each month"
+msgstr "في يوم محدد من كل شهر"
+
+msgid "In a specific day each week"
+msgstr "في يوم محدد من كل أسبوع"
+
+msgid "In a specific hour each day"
+msgstr "في ساعة محددة كل يوم"
+
+msgid "In a specific minute each hour"
+msgstr "في دقيقة محددة كل ساعة"
+
+msgid "In a specific month each year"
+msgstr "في شهر محدد من كل عام"
+
+msgid "In a specific week each year"
+msgstr "في أسبوع محدد من كل عام"
+
+msgid "In queue"
+msgstr "في قائمة الانتظار"
+
+msgid "Inline HTML content"
+msgstr "محتوى HTML مضمن"
+
+msgid "Install"
+msgstr "تثبيت"
+
+msgid "Installing..."
+msgstr "جارٍ التثبيت..."
+
+msgid "Invalid email template."
+msgstr "قالب البريد الإلكتروني غير صالح."
+
+msgid "Invalid JSON file."
+msgstr "ملف JSON غير صالح."
+
+msgid "Invalid parameters."
+msgstr "المعلمات غير صالحة."
+
+msgid "Invalid record data"
+msgstr "بيانات السجل غير صالحة"
+
+msgid "Invalid role specified."
+msgstr "تم تحديد دور غير صالح."
+
+msgid "Invalid token."
+msgstr "رمز مميز غير صالح."
+
+msgid "Invalid user."
+msgstr "مستخدم غير صالح."
+
+msgid "IP address of originating server"
+msgstr "عنوان IP للخادم الأصلي"
+
+msgid ""
+"It looks like the link followed has expired. Please, set your notification "
+"preferences."
+msgstr ""
+"يبدو أن الرابط المتبع قد انتهت صلاحيته. من فضلك، قم بتعيين تفضيلات الإخطار "
+"الخاصة بك."
+
+msgid "Just now"
+msgstr "الآن فقط"
+
+msgid "Last 24 hours"
+msgstr "آخر 24 ساعة"
+
+msgid "Last 24 hours trend"
+msgstr "آخر 24 ساعة الاتجاه"
+
+msgid "Last 30 days"
+msgstr "آخر 30 يومًا"
+
+msgid "Last 30 days trend"
+msgstr "اتجاه آخر 30 يومًا"
+
+msgid "Last 7 days"
+msgstr "آخر 7 أيام"
+
+msgid "Last 7 days trend"
+msgstr "اتجاه آخر 7 أيام"
+
+msgid "Last scan: %s"
+msgstr "المسح الأخير: %s"
+
+msgid "Last sent"
+msgstr "آخر إرسال"
+
+msgid "Last sent: %s"
+msgstr "آخر إرسال: %s"
+
+msgid "Last year"
+msgstr "العام الماضي"
+
+msgid "Last year trend"
+msgstr "اتجاه العام الماضي"
+
+msgid "Legal name"
+msgstr "الاسم القانوني"
+
+msgid ""
+"Let us guide you through the main features of this powerful email management"
+" plugin."
+msgstr ""
+"اسمح لنا بإرشادك عبر الميزات الرئيسية لهذا البرنامج الإضافي القوي لإدارة "
+"البريد الإلكتروني."
+
+msgid "Line"
+msgstr "الخط"
+
+msgid "Line Height"
+msgstr "ارتفاع الخط"
+
+msgid ""
+"Line height for email content. Use decimals like 1.4 or percentages like "
+"140%. Default: 1.4"
+msgstr ""
+"ارتفاع الخط لمحتوى البريد الإلكتروني. استخدم الكسور العشرية مثل 1.4 أو النسب"
+" المئوية مثل 140%. الافتراضي: 1.4"
+
+msgid "Link Color"
+msgstr "لون الرابط"
+
+msgid "List-Unsubscribe header configured for all emails"
+msgstr "تم تكوين رأس قائمة إلغاء الاشتراك لجميع رسائل البريد الإلكتروني"
+
+msgid "Live Preview"
+msgstr "المعاينة المباشرة"
+
+msgid "Live Preview:"
+msgstr "المعاينة المباشرة:"
+
+msgid "Load all {count} errors"
+msgstr "تحميل كافة أخطاء {count}"
+
+msgid "Load more"
+msgstr "تحميل المزيد"
+
+msgid "Loading"
+msgstr "جاري التحميل"
+
+msgid "Loading error details..."
+msgstr "جارٍ تحميل تفاصيل الخطأ..."
+
+msgid "Loading statistics..."
+msgstr "جارٍ تحميل الإحصائيات..."
+
+msgid "Loading..."
+msgstr "جار التحميل..."
+
+msgid "Login"
+msgstr "تسجيل الدخول"
+
+msgid "Lowercase & Uppercase"
+msgstr "أحرف صغيرة وأحرف كبيرة"
+
+msgid "Mail addressee"
+msgstr "المرسل إليه البريد"
+
+msgid "Mail attachments"
+msgstr "مرفقات البريد"
+
+msgid "Mail categories"
+msgstr "فئات البريد"
+
+msgid "Mail details"
+msgstr "تفاصيل البريد"
+
+msgid "Mail HTML content"
+msgstr "محتوى HTML للبريد"
+
+msgid "Mail Method:"
+msgstr "طريقة البريد:"
+
+msgid "Mail record"
+msgstr "سجل البريد"
+
+msgid "Mail Record categories"
+msgstr "فئات سجل البريد"
+
+msgid "Mail record description"
+msgstr "وصف سجل البريد"
+
+msgid "Mail records"
+msgstr "سجلات البريد"
+
+msgid ""
+"Mail records older than this number of days will be permanently deleted. "
+"Minimum: 30 days."
+msgstr ""
+"سيتم حذف سجلات البريد الأقدم من هذا العدد من الأيام نهائيًا. الحد الأدنى: 30"
+" يومًا."
+
+msgid "Mail sending end date"
+msgstr "تاريخ انتهاء إرسال البريد"
+
+msgid "Mail sending end time"
+msgstr "وقت انتهاء إرسال البريد"
+
+msgid "Mail sending start date"
+msgstr "تاريخ بدء إرسال البريد"
+
+msgid "Mail sending start time"
+msgstr "وقت بدء إرسال البريد"
+
+msgid "Mail subject"
+msgstr "موضوع البريد"
+
+msgid "Mail Template"
+msgstr "قالب البريد"
+
+msgid "Mail template"
+msgstr "قالب البريد"
+
+msgid "Mail template description"
+msgstr "وصف قالب البريد"
+
+msgid "Mail template details"
+msgstr "تفاصيل قالب البريد"
+
+msgid "Mail templates"
+msgstr "قوالب البريد"
+
+msgid "Mail Type"
+msgstr "نوع البريد"
+
+msgid "Mailing Manager"
+msgstr "مدير البريد"
+
+msgid "Mailing Manager - MAILPN Settings"
+msgstr "مدير البريد - إعدادات MAILPN"
+
+msgid "Mailing Manager - PN"
+msgstr "مدير البريد - PN"
+
+msgid "Mailing Manager - PN Role"
+msgstr "مدير البريد - دور PN"
+
+msgid "Main background color"
+msgstr "لون الخلفية الرئيسي"
+
+msgid "Main blue color"
+msgstr "اللون الأزرق الرئيسي"
+
+msgid "Main border color"
+msgstr "لون الحدود الرئيسي"
+
+msgid "Main color"
+msgstr "اللون الرئيسي"
+
+msgid "Main green color"
+msgstr "اللون الأخضر الرئيسي"
+
+msgid "Manage subscription"
+msgstr "إدارة الاشتراك"
+
+msgid ""
+"Manage users who have email notifications enabled. Search for users, enable "
+"or disable their notifications, and view their sending history."
+msgstr ""
+"إدارة المستخدمين الذين قاموا بتمكين إشعارات البريد الإلكتروني. ابحث عن "
+"المستخدمين، وقم بتمكين إشعاراتهم أو تعطيلها، واعرض سجل الإرسال الخاص بهم."
+
+msgid ""
+"Manage which users have the Mailing Manager role. Users with this role can "
+"manage email campaigns and settings."
+msgstr ""
+"إدارة المستخدمين الذين لديهم دور مدير البريد. يمكن للمستخدمين الذين لديهم "
+"هذا الدور إدارة حملات البريد الإلكتروني وإعداداته."
+
+msgid "Maps to --mailpn-bg-color-main"
+msgstr "خرائط إلى --mailpn-bg-color-main"
+
+msgid "Maps to --mailpn-bg-color-main-alt"
+msgstr "خرائط إلى --mailpn-bg-color-main-alt"
+
+msgid "Maps to --mailpn-border-color-main"
+msgstr "خرائط إلى --mailpn-border-color-main"
+
+msgid "Maps to --mailpn-border-color-main-alt"
+msgstr "خرائط إلى --mailpn-border-color-main-alt"
+
+msgid "Maps to --mailpn-color-main"
+msgstr "خرائط إلى --mailpn-color-main"
+
+msgid "Maps to --mailpn-color-main-alt"
+msgstr "خرائط إلى --mailpn-color-main-alt"
+
+msgid "Maps to --mailpn-color-main-blue"
+msgstr "خرائط إلى --mailpn-color-main-blue"
+
+msgid "Maps to --mailpn-color-main-green"
+msgstr "خرائط إلى --mailpn-color-main-green"
+
+msgid "Mark all as read"
+msgstr "وضع علامة على الكل كمقروءة"
+
+msgid "Mark as read"
+msgstr "وضع علامة كمقروءة"
+
+msgid "Mark as unread"
+msgstr "وضع علامة كغير مقروءة"
+
+msgid "Maximum emails sent per day"
+msgstr "الحد الأقصى لرسائل البريد الإلكتروني المرسلة يوميًا"
+
+msgid ""
+"Maximum width for the email on large screens. The email will be responsive "
+"and adapt to smaller screens. Default: 700"
+msgstr ""
+"أقصى عرض للبريد الإلكتروني على الشاشات الكبيرة. سيكون البريد الإلكتروني سريع"
+" الاستجابة ويتكيف مع الشاشات الصغيرة. الافتراضي: 700"
+
+msgid "Minutes"
+msgstr "دقائق"
+
+msgid "Missing email ID."
+msgstr "معرف البريد الإلكتروني مفقود."
+
+msgid "Missing record ID"
+msgstr "معرف السجل مفقود"
+
+msgid "Missing required parameters"
+msgstr "المعلمات المطلوبة مفقودة"
+
+msgid "Missing required parameters."
+msgstr "المعلمات المطلوبة مفقودة."
+
+msgid "Mobile"
+msgstr "الجوال"
+
+msgid "Mobile Font Size (px)"
+msgstr "حجم خط الهاتف المحمول (بيكسل)"
+
+msgid "Monitor email activity in the Dashboard"
+msgstr "مراقبة نشاط البريد الإلكتروني في لوحة المعلومات"
+
+msgid "Monthly"
+msgstr "شهريا"
+
+msgid "Months"
+msgstr "أشهر"
+
+msgid "MX records configured"
+msgstr "تم تكوين سجلات MX"
+
+msgid "MX records not found"
+msgstr "لم يتم العثور على سجلات MX"
+
+msgid "Need help?"
+msgstr "بحاجة الى مساعدة؟"
+
+msgid "Network error"
+msgstr "خطأ في الشبكة"
+
+msgid "New Mail category"
+msgstr "فئة البريد الجديدة"
+
+msgid "New Mail Record category"
+msgstr "فئة سجل البريد الجديد"
+
+msgid "New user"
+msgstr "مستخدم جديد"
+
+msgid "New user creation welcome email"
+msgstr "بريد إلكتروني ترحيبي لإنشاء مستخدم جديد"
+
+msgid "New users active notifications"
+msgstr "إشعارات المستخدمين الجدد النشطة"
+
+msgid "Newsletter"
+msgstr "النشرة الإخبارية"
+
+msgid "Newsletter welcome email"
+msgstr "النشرة الإخبارية ترحيب البريد الإلكتروني"
+
+msgid "Next"
+msgstr "التالي"
+
+msgid "Next Batch"
+msgstr "الدفعة القادمة"
+
+msgid "Next send:"
+msgstr "الإرسال التالي:"
+
+msgid "Next: %s"
+msgstr "التالي: %s"
+
+msgid "No"
+msgstr "لا"
+
+msgid "No content available"
+msgstr "لا يوجد محتوى متاح"
+
+msgid "No data for this period."
+msgstr "لا توجد بيانات لهذه الفترة."
+
+msgid "No email configured. Configure email in settings first."
+msgstr ""
+"لم يتم تكوين أي بريد إلكتروني. قم بتكوين البريد الإلكتروني في الإعدادات "
+"أولاً."
+
+msgid "No email sends found through the mailpn system."
+msgstr ""
+"لم يتم العثور على أي رسائل بريد إلكتروني يتم إرسالها من خلال نظام mailpn."
+
+msgid "No emails pending in queue"
+msgstr "لا توجد رسائل بريد إلكتروني معلقة في قائمة الانتظار"
+
+msgid "No emails sent in the last 7 days."
+msgstr "لم يتم إرسال أي رسائل بريد إلكتروني في آخر 7 أيام."
+
+msgid "No error details available"
+msgstr "لا توجد تفاصيل خطأ متاحة"
+
+msgid "No errors in log"
+msgstr "لا توجد أخطاء في السجل"
+
+msgid "No file found"
+msgstr "لم يتم العثور على ملف"
+
+msgid "No file uploaded"
+msgstr "لم يتم تحميل أي ملف"
+
+msgid "No headers provided"
+msgstr "لم يتم توفير رؤوس"
+
+msgid "No images uploaded"
+msgstr "لم يتم تحميل أي صور"
+
+msgid "No mail server configured (sendmail_path or mail() function)"
+msgstr "لم يتم تكوين خادم بريد (وظيفة sendmail_path أو mail())"
+
+msgid ""
+"No newsletter welcome emails configured in MailPN. Please, create one to "
+"make the newsletter work correctly."
+msgstr ""
+"لم يتم تكوين رسائل بريد إلكتروني ترحيبية للرسائل الإخبارية في MailPN. من "
+"فضلك، قم بإنشاء واحدة لجعل النشرة الإخبارية تعمل بشكل صحيح."
+
+msgid "No notifications found."
+msgstr "لم يتم العثور على أي إشعارات."
+
+msgid "No pending scheduled emails."
+msgstr "لا توجد رسائل بريد إلكتروني مجدولة في انتظار المراجعة."
+
+msgid "No scan results yet. Click the button above to scan."
+msgstr "لا توجد نتائج المسح حتى الآن. انقر فوق الزر أعلاه للمسح الضوئي."
+
+msgid ""
+"No scheduled sends at this time. Emails will be sent when new users "
+"register."
+msgstr ""
+"لا توجد عمليات إرسال مجدولة في هذا الوقت. سيتم إرسال رسائل البريد الإلكتروني"
+" عند تسجيل المستخدمين الجدد."
+
+msgid "No users currently have the %s role."
+msgstr "لا يوجد أي مستخدم لديه دور %s حاليًا."
+
+msgid "No users selected."
+msgstr "لم يتم تحديد أي مستخدمين."
+
+msgid "None"
+msgstr "لا شيء"
+
+msgid "Not configured"
+msgstr "لم يتم تكوينه"
+
+msgid "Not found"
+msgstr "لم يتم العثور عليه"
+
+msgid "Not Mail record found"
+msgstr "لم يتم العثور على سجل البريد"
+
+msgid "Not Mail record found in Trash"
+msgstr "لم يتم العثور على سجل البريد في سلة المهملات"
+
+msgid "Not Mail template found"
+msgstr "لم يتم العثور على قالب البريد"
+
+msgid "Not Mail template found in Trash"
+msgstr "لم يتم العثور على قالب البريد في سلة المهملات"
+
+msgid "Not opened"
+msgstr "لم يفتح"
+
+msgid "Notification status updated successfully."
+msgstr "تم تحديث حالة الإخطار بنجاح."
+
+msgid "Notifications"
+msgstr "الإخطارات"
+
+msgid "Number (0-9)"
+msgstr "الرقم (0-9)"
+
+msgid "of"
+msgstr "من"
+
+msgid "One time email"
+msgstr "البريد الإلكتروني لمرة واحدة"
+
+msgid "One-time email"
+msgstr "البريد الإلكتروني لمرة واحدة"
+
+msgid "Only send once"
+msgstr "أرسل مرة واحدة فقط"
+
+msgid "Only specific users will receive"
+msgstr "سوف يتلقى مستخدمين محددين فقط"
+
+msgid "Only users with specific role will receive"
+msgstr "سوف يتلقى فقط المستخدمين الذين لديهم دور محدد"
+
+msgid "Open email → Click three dots (⋮) → Show original"
+msgstr ""
+"افتح البريد الإلكتروني ← انقر على النقاط الثلاث (⋮) ← إظهار الرسالة الأصلية"
+
+msgid "Open email → File → Properties → Copy from \"Internet headers\""
+msgstr "افتح البريد الإلكتروني ← ملف ← خصائص ← نسخ من \"رؤوس الإنترنت\""
+
+msgid "Open email → More → View raw message"
+msgstr "افتح البريد الإلكتروني → المزيد → عرض الرسالة الأولية"
+
+msgid "Open Mail-Tester"
+msgstr "افتح اختبار البريد"
+
+msgid "Open rate"
+msgstr "معدل مفتوح"
+
+msgid "Open rate (%s)"
+msgstr "سعر الفتح (%s)"
+
+msgid "Open tracking disabled - no JavaScript in emails"
+msgstr ""
+"تم تعطيل التتبع المفتوح - لا يوجد JavaScript في رسائل البريد الإلكتروني"
+
+msgid ""
+"Open tracking enabled - uses inline JavaScript which may affect spam score"
+msgstr ""
+"تم تمكين التتبع المفتوح - يستخدم JavaScript المضمن مما قد يؤثر على نقاط "
+"البريد العشوائي"
+
+msgid "Opened"
+msgstr "مفتوح"
+
+msgid "Opened emails"
+msgstr "رسائل البريد الإلكتروني المفتوحة"
+
+msgid "Oppps! We are not able to unsubscribe your account."
+msgstr "انتبه! لا يمكننا إلغاء الاشتراك في حسابك."
+
+msgid ""
+"Optional subtitle that will be displayed below the title in the email body."
+msgstr "عنوان فرعي اختياري سيتم عرضه أسفل العنوان في نص البريد الإلكتروني."
+
+msgid "Order Complete"
+msgstr "اكتمل الطلب"
+
+msgid "Order Confirmation"
+msgstr "تأكيد الطلب"
+
+msgid "Order element"
+msgstr "عنصر الطلب"
+
+msgid "Ordered element"
+msgstr "عنصر مرتب"
+
+msgid "Padres en la Nube"
+msgstr "Padres en la Nube"
+
+msgid "Parent Mail category"
+msgstr "فئة بريد الوالدين"
+
+msgid "Parent Mail category:"
+msgstr "فئة بريد الوالدين:"
+
+msgid "Parent Mail record"
+msgstr "سجل بريد الوالدين"
+
+msgid "Parent Mail Record category"
+msgstr "فئة سجل بريد الوالدين"
+
+msgid "Parent Mail Record category:"
+msgstr "فئة سجل بريد الوالدين:"
+
+msgid "Parent Mail template"
+msgstr "قالب بريد الوالدين"
+
+msgid "Passed"
+msgstr "مرت"
+
+msgid "Password is empty"
+msgstr "كلمة المرور فارغة"
+
+msgid "Password Reset"
+msgstr "إعادة تعيين كلمة المرور"
+
+msgid "Password reset"
+msgstr "إعادة تعيين كلمة المرور"
+
+msgid "Password reset email"
+msgstr "البريد الإلكتروني لإعادة تعيين كلمة المرور"
+
+msgid "Password strength checker"
+msgstr "مدقق قوة كلمة المرور"
+
+msgid "Paste complete email headers here:"
+msgstr "الصق رؤوس البريد الإلكتروني الكاملة هنا:"
+
+msgid "Paste email headers"
+msgstr "لصق رؤوس البريد الإلكتروني"
+
+msgid "Paste it below and click \"Send Test Email\""
+msgstr "الصقها أدناه وانقر على \"إرسال بريد إلكتروني للاختبار\""
+
+msgid "Paste the test email address:"
+msgstr "الصق عنوان البريد الإلكتروني التجريبي:"
+
+msgid "Paused"
+msgstr "متوقف مؤقتًا"
+
+msgid "Paused due to consecutive errors"
+msgstr "تم الإيقاف مؤقتًا بسبب أخطاء متتالية"
+
+msgid "Paused due to daily limit"
+msgstr "تم الإيقاف مؤقتًا بسبب الحد اليومي"
+
+msgid "Pending Emails"
+msgstr "رسائل البريد الإلكتروني المعلقة"
+
+msgid "Pending registrations (%d)"
+msgstr "التسجيلات المعلقة (%d)"
+
+msgid "Pending scheduled"
+msgstr "في انتظار المقرر"
+
+msgid "Pending Scheduled Emails"
+msgstr "في انتظار رسائل البريد الإلكتروني المجدولة"
+
+msgid "per hour"
+msgstr "في الساعة"
+
+msgid "Period:"
+msgstr "الفترة:"
+
+msgid "Periodic email"
+msgstr "البريد الإلكتروني الدوري"
+
+msgid "Periodic time email"
+msgstr "البريد الإلكتروني الدوري"
+
+msgid ""
+"Personalize the appearance of your emails with fonts, colors, and styles. "
+"See changes in real-time with the live preview."
+msgstr ""
+"قم بتخصيص مظهر رسائل البريد الإلكتروني الخاصة بك باستخدام الخطوط والألوان "
+"والأنماط. شاهد التغييرات في الوقت الفعلي من خلال المعاينة المباشرة."
+
+msgid "Please create a new user or login to save the information."
+msgstr "الرجاء إنشاء مستخدم جديد أو تسجيل الدخول لحفظ المعلومات."
+
+msgid "Please enter a search term."
+msgstr "الرجاء إدخال مصطلح البحث."
+
+msgid "Please provide a valid email address"
+msgstr "يرجى تقديم عنوان بريد إلكتروني صالح"
+
+msgid "please report it"
+msgstr "يرجى الإبلاغ عنه"
+
+msgid "Please, login to edit your preferences."
+msgstr "من فضلك قم بتسجيل الدخول لتعديل تفضيلاتك."
+
+msgid "Plugin"
+msgstr "البرنامج المساعد"
+
+msgid "Plugin Email Scanner"
+msgstr "البرنامج المساعد البريد الإلكتروني الماسح الضوئي"
+
+msgid "Plugin main Banner"
+msgstr "البرنامج المساعد راية الرئيسية"
+
+msgid "Port is empty"
+msgstr "المنفذ فارغ"
+
+msgid "Post creation failed, could not find original post:"
+msgstr "فشل إنشاء المشاركة، وتعذر العثور على المشاركة الأصلية:"
+
+msgid "Post not found"
+msgstr "لم يتم العثور على آخر"
+
+msgctxt "Post Type general name"
+msgid "Mail records"
+msgstr "سجلات البريد"
+
+msgctxt "Post Type general name"
+msgid "Mail templates"
+msgstr "قوالب البريد"
+
+msgctxt "Post Type singular name"
+msgid "Mail record"
+msgstr "سجل البريد"
+
+msgctxt "Post Type singular name"
+msgid "Mail template"
+msgstr "قالب البريد"
+
+msgid "Priority welcome email"
+msgstr "البريد الإلكتروني الترحيبي ذو الأولوية"
+
+msgid "Processing queue"
+msgstr "قائمة انتظار المعالجة"
+
+msgid "Processing..."
+msgstr "جارٍ المعالجة..."
+
+msgid "Programmatic email (inline content)"
+msgstr "البريد الإلكتروني الآلي (المحتوى المضمن)"
+
+msgid "Publish or update to begin sending."
+msgstr "قم بالنشر أو التحديث لبدء الإرسال."
+
+msgid "Published content email"
+msgstr "البريد الإلكتروني للمحتوى المنشور"
+
+msgid "Queue Details"
+msgstr "تفاصيل قائمة الانتظار"
+
+msgid "Queue Paused"
+msgstr "قائمة الانتظار متوقفة مؤقتًا"
+
+msgid "Queue resumed successfully"
+msgstr "تم استئناف قائمة الانتظار بنجاح"
+
+msgid "Queue Status"
+msgstr "حالة قائمة الانتظار"
+
+msgid "Rate limit"
+msgstr "حد المعدل"
+
+msgid "Re-scan"
+msgstr "إعادة المسح"
+
+msgid "Read"
+msgstr "اقرأ"
+
+msgid "Ready"
+msgstr "جاهز"
+
+msgid "real-time"
+msgstr "في الوقت الحقيقي"
+
+msgid "Recent errors from all email sending attempts"
+msgstr "الأخطاء الأخيرة من جميع محاولات إرسال البريد الإلكتروني"
+
+msgid "Recipient"
+msgstr "المستلم"
+
+msgid "Recipient Email"
+msgstr "البريد الإلكتروني للمستلم"
+
+msgid "Recipient email address"
+msgstr "عنوان البريد الإلكتروني للمستلم"
+
+msgid "Recommended"
+msgstr "موصى به"
+
+msgid "Recommended Plugins"
+msgstr "الإضافات الموصى بها"
+
+msgid "Recommended plugins"
+msgstr "الإضافات الموصى بها"
+
+msgid "Record ID"
+msgstr "معرف السجل"
+
+msgid "Remove %s Role"
+msgstr "إزالة دور %s"
+
+msgid "Remove element"
+msgstr "إزالة العنصر"
+
+msgid "Remove from queue"
+msgstr "إزالة من قائمة الانتظار"
+
+msgid "Remove plugin options on deactivation"
+msgstr "إزالة خيارات البرنامج المساعد عند التعطيل"
+
+msgid "Required field"
+msgstr "الحقل المطلوب"
+
+msgid "Resend emails with errors"
+msgstr "إعادة إرسال رسائل البريد الإلكتروني التي تحتوي على أخطاء"
+
+msgid "Resend errors"
+msgstr "إعادة إرسال الأخطاء"
+
+msgid "Resend to all"
+msgstr "إعادة إرسال للجميع"
+
+msgid "Reset your password"
+msgstr "إعادة تعيين كلمة المرور الخاصة بك"
+
+msgid "Responsive design"
+msgstr "تصميم سريع الاستجابة"
+
+msgid "Result"
+msgstr "النتيجة"
+
+msgid "Resume Queue"
+msgstr "استئناف قائمة الانتظار"
+
+msgid "Resuming..."
+msgstr "جارٍ الاستئناف..."
+
+msgid "Retry"
+msgstr "أعد المحاولة"
+
+msgid "Return-Path configured: %s"
+msgstr "تكوين مسار العودة: %s"
+
+msgid "Return-Path not found"
+msgstr "لم يتم العثور على مسار العودة"
+
+msgid "Roles receiving the email"
+msgstr "أدوار تلقي البريد الإلكتروني"
+
+msgid "Roles receiving this email"
+msgstr "الأدوار التي تتلقى هذا البريد الإلكتروني"
+
+msgid "Save options"
+msgstr "حفظ الخيارات"
+
+msgid "Saved successfully"
+msgstr "تم الحفظ بنجاح"
+
+msgid ""
+"Scan all active plugins for wp_mail() calls to identify which plugins send "
+"emails."
+msgstr ""
+"قم بمسح جميع المكونات الإضافية النشطة بحثًا عن مكالمات wp_mail() لتحديد "
+"المكونات الإضافية التي ترسل رسائل البريد الإلكتروني."
+
+msgid "Scan Plugins for Emails"
+msgstr "مسح المكونات الإضافية لرسائل البريد الإلكتروني"
+
+msgid "Scanner Test: %s (line %d)"
+msgstr "اختبار الماسح الضوئي: %s (الخط %d)"
+
+msgid "Schedule and queue email delivery"
+msgstr "جدولة وانتظار تسليم البريد الإلكتروني"
+
+msgid "Scheduled"
+msgstr "المقرر"
+
+msgid "Scheduled Date"
+msgstr "التاريخ المقرر"
+
+msgid "Scheduled date"
+msgstr "التاريخ المقرر"
+
+msgid "Scheduled for"
+msgstr "المقرر ل"
+
+msgid "Scheduled sends (%d)"
+msgstr "عمليات الإرسال المجدولة (%d)"
+
+msgid "Scheduled — will be sent on the next cron cycle."
+msgstr "مجدولة - سيتم إرسالها في دورة cron التالية."
+
+msgid "Scheduled: %s"
+msgstr "المقرر: %s"
+
+msgid "Search"
+msgstr "بحث"
+
+msgid "Search emails..."
+msgstr "البحث في رسائل البريد الإلكتروني..."
+
+msgid "Search Mail categories"
+msgstr "بحث في فئات البريد"
+
+msgid "Search Mail Record categories"
+msgstr "البحث في فئات سجل البريد"
+
+msgid "Search Mail records"
+msgstr "البحث في سجلات البريد"
+
+msgid "Search Mail templates"
+msgstr "البحث في قوالب البريد"
+
+msgid "Search user by email or name:"
+msgstr "بحث المستخدم عن طريق البريد الإلكتروني أو الاسم:"
+
+msgid "Searching users..."
+msgstr "جارٍ البحث عن المستخدمين..."
+
+msgid "Secondary Subtitle (H2)"
+msgstr "الترجمة الثانوية (H2)"
+
+msgid "Security check failed."
+msgstr "فشل فحص الأمان."
+
+msgid "Security check failed: invalid nonce"
+msgstr "فشل فحص الأمان: رقم غير صالح"
+
+msgid "Security check failed: Invalid nonce."
+msgstr "فشل فحص الأمان: رقم غير صالح."
+
+msgid "Security check failed: Nonce is required."
+msgstr "فشل فحص الأمان: مطلوب Nonce."
+
+msgid "Select an option"
+msgstr "حدد خيارًا"
+
+msgid "Select audio"
+msgstr "حدد الصوت"
+
+msgid "Select audios"
+msgstr "حدد صوتيات"
+
+msgid "Select file"
+msgstr "حدد الملف"
+
+msgid "Select files"
+msgstr "حدد الملفات"
+
+msgid "Select image"
+msgstr "حدد الصورة"
+
+msgid "Select images"
+msgstr "حدد الصور"
+
+msgid "Select the font family for email content."
+msgstr "حدد عائلة الخطوط لمحتوى البريد الإلكتروني."
+
+msgid "Select time unit"
+msgstr "اختر وحدة زمنية"
+
+msgid "Select Users"
+msgstr "حدد المستخدمين"
+
+msgid "Select video"
+msgstr "حدد الفيديو"
+
+msgid "Select videos"
+msgstr "حدد مقاطع الفيديو"
+
+msgid "Send"
+msgstr "أرسل"
+
+msgid "Send a custom Password reset email instead of the WP template."
+msgstr ""
+"أرسل بريدًا إلكترونيًا مخصصًا لإعادة تعيين كلمة المرور بدلاً من قالب WP."
+
+msgid "Send a New user creation welcome email instead of the WP template."
+msgstr "أرسل بريدًا إلكترونيًا ترحيبيًا بإنشاء مستخدم جديد بدلاً من قالب WP."
+
+msgid ""
+"Send a test email to yourself, then copy and paste the complete email "
+"headers here for deep analysis. This will check authentication results, DKIM"
+" signatures, SPF validation, and more."
+msgstr ""
+"أرسل بريدًا إلكترونيًا تجريبيًا إلى نفسك، ثم انسخ رؤوس البريد الإلكتروني "
+"الكاملة والصقها هنا لإجراء تحليل عميق. سيؤدي هذا إلى التحقق من نتائج "
+"المصادقة وتوقيعات DKIM والتحقق من صحة نظام التعرف على هوية المرسل (SPF) "
+"والمزيد."
+
+msgid ""
+"Send an email to the administrator account whenever an error is produced on "
+"sending. It can reduce dramatically the number of emails sent to the users."
+msgstr ""
+"أرسل بريدًا إلكترونيًا إلى حساب المسؤول كلما ظهر خطأ عند الإرسال. يمكن أن "
+"يقلل بشكل كبير من عدد رسائل البريد الإلكتروني المرسلة إلى المستخدمين."
+
+msgid "Send errors to admin account"
+msgstr "إرسال الأخطاء إلى حساب المسؤول"
+
+msgid "Send history"
+msgstr "إرسال التاريخ"
+
+msgid "Send overview"
+msgstr "إرسال نظرة عامة"
+
+msgid "Send Test"
+msgstr "إرسال الاختبار"
+
+msgid "Send Test Email"
+msgstr "إرسال البريد الإلكتروني للاختبار"
+
+msgid "Send test email"
+msgstr "أرسل بريدًا إلكترونيًا للاختبار"
+
+msgid "Sender email (From) is not configured in plugin settings"
+msgstr ""
+"لم يتم تكوين البريد الإلكتروني للمرسل (من) في إعدادات البرنامج المساعد"
+
+msgid "Sending delay"
+msgstr "تأخير الإرسال"
+
+msgid "Sending Limits"
+msgstr "حدود الإرسال"
+
+msgid "Sending now"
+msgstr "إرسال الآن"
+
+msgid "Sending period"
+msgstr "فترة الإرسال"
+
+msgid ""
+"Sending stopped automatically due to %d consecutive errors (limit: %d)."
+msgstr "توقف الإرسال تلقائيًا بسبب أخطاء %d المتتالية (الحد: %d)."
+
+msgid "Sending tomorrow"
+msgstr "إرسال غدا"
+
+msgid "Sending..."
+msgstr "جارٍ الإرسال..."
+
+msgid "Sendings"
+msgstr "الإرساليات"
+
+msgid ""
+"sendmail_path is not configured on this server — PHP mail() may not work"
+msgstr "لم يتم تكوين sendmail_path على هذا الخادم — قد لا يعمل بريد PHP ()."
+
+msgid "Sends to your email, bypassing queue"
+msgstr "يرسل إلى البريد الإلكتروني الخاص بك، وتجاوز قائمة الانتظار"
+
+msgid "Sent"
+msgstr "تم الإرسال"
+
+msgid "Sent emails"
+msgstr "رسائل البريد الإلكتروني المرسلة"
+
+msgid "sent from the MAILPN plugin. You can customize the"
+msgstr "تم إرسالها من البرنامج المساعد MAILPN. يمكنك تخصيص"
+
+msgid "Sent from:"
+msgstr "تم الإرسال من:"
+
+msgid "Sent successfully"
+msgstr "تم الإرسال بنجاح"
+
+msgid "Sent today"
+msgstr "أرسلت اليوم"
+
+msgid "Sent vs Opened"
+msgstr "المرسلة مقابل المفتوحة"
+
+msgid "Server IP"
+msgstr "عنوان IP الخاص بالخادم"
+
+msgid "Server IP Address"
+msgstr "عنوان IP للخادم"
+
+msgid "Set authentication credentials"
+msgstr "تعيين بيانات اعتماد المصادقة"
+
+msgid ""
+"Set the addresses that will be excluded from the email sending. You can set "
+"the addresses separated by commas."
+msgstr ""
+"قم بتعيين العناوين التي سيتم استبعادها من إرسال البريد الإلكتروني. يمكنك ضبط"
+" العناوين مفصولة بفواصل."
+
+msgid ""
+"Set the domains that will be excluded from the email sending. You can set "
+"the domains separated by commas."
+msgstr ""
+"قم بتعيين المجالات التي سيتم استبعادها من إرسال البريد الإلكتروني. يمكنك "
+"تعيين المجالات مفصولة بفواصل."
+
+msgid ""
+"Set the email addresses or domains that will be excluded from the email "
+"sending."
+msgstr ""
+"قم بتعيين عناوين البريد الإلكتروني أو المجالات التي سيتم استبعادها من إرسال "
+"البريد الإلكتروني."
+
+msgid ""
+"Set the email addresses that will be allowed to receive emails even if their"
+" domain is excluded."
+msgstr ""
+"قم بتعيين عناوين البريد الإلكتروني التي سيتم السماح لها بتلقي رسائل البريد "
+"الإلكتروني حتى لو تم استبعاد المجال الخاص بها."
+
+msgid ""
+"Set the maximum number of consecutive errors allowed before stopping the "
+"sending process. When this limit is reached, the queue will be paused and an"
+" email will be sent to the administrator. Default: 10, Minimum: 1."
+msgstr ""
+"قم بتعيين الحد الأقصى لعدد الأخطاء المتتالية المسموح بها قبل إيقاف عملية "
+"الإرسال. عند الوصول إلى هذا الحد، سيتم إيقاف قائمة الانتظار مؤقتًا وسيتم "
+"إرسال بريد إلكتروني إلى المسؤول. الافتراضي: 10، الحد الأدنى: 1."
+
+msgid ""
+"Set the maximum number of emails that can be sent per day. Check your mail "
+"server settings and the system will automatically be adjusted to this "
+"number. Default is 500."
+msgstr ""
+"قم بتعيين الحد الأقصى لعدد رسائل البريد الإلكتروني التي يمكن إرسالها يوميًا."
+" تحقق من إعدادات خادم البريد الخاص بك وسيتم ضبط النظام تلقائيًا على هذا "
+"الرقم. الافتراضي هو 500."
+
+msgid ""
+"Set the number of emails that the system will send every 10 minutes. Default"
+" emails sent will be 5."
+msgstr ""
+"قم بتعيين عدد رسائل البريد الإلكتروني التي سيرسلها النظام كل 10 دقائق. رسائل"
+" البريد الإلكتروني الافتراضية المرسلة ستكون 5."
+
+msgid "Set the way in which the emails will be sent."
+msgstr "قم بتعيين الطريقة التي سيتم بها إرسال رسائل البريد الإلكتروني."
+
+msgid ""
+"Set up your email sender information, header and footer images, and legal "
+"details."
+msgstr ""
+"قم بإعداد معلومات مرسل البريد الإلكتروني وصور الرأس والتذييل والتفاصيل "
+"القانونية."
+
+msgid "Settings"
+msgstr "الإعدادات"
+
+msgid "Settings imported successfully. Reloading..."
+msgstr "تم استيراد الإعدادات بنجاح. جارٍ إعادة التحميل..."
+
+msgid "Shortcodes"
+msgstr "الرموز المختصرة"
+
+msgid "Show code context"
+msgstr "عرض سياق التعليمات البرمجية"
+
+msgid "Show settings banner image"
+msgstr "عرض صورة شعار الإعدادات"
+
+msgid "Show the banner image at the top of the settings page."
+msgstr "اعرض صورة الشعار في أعلى صفحة الإعدادات."
+
+msgid "Showing"
+msgstr "عرض"
+
+msgid "Showing first 10 of {count}"
+msgstr "عرض أول 10 من {count}"
+
+msgid "Showing first 30 of {count}"
+msgstr "عرض أول 30 من {count}"
+
+msgid "Showing {showing} of {total} errors"
+msgstr "عرض أخطاء {showing} لـ {total}"
+
+msgid "Site:"
+msgstr "الموقع:"
+
+msgid "Skip tutorial"
+msgstr "تخطي البرنامج التعليمي"
+
+msgid "SMTP Authentication"
+msgstr "مصادقة SMTP"
+
+msgid "SMTP Configuration"
+msgstr "تكوين SMTP"
+
+msgid "SMTP enabled (%s:%s with %s)"
+msgstr "تم تمكين SMTP (%s:%s مع %s)"
+
+msgid "SMTP Host"
+msgstr "مضيف SMTP"
+
+msgid "SMTP Host is empty"
+msgstr "مضيف SMTP فارغ"
+
+msgid "SMTP is disabled, using server PHP mail()"
+msgstr "تم تعطيل SMTP، باستخدام بريد الخادم PHP ()"
+
+msgid ""
+"SMTP is enabled and configured. The server may have rejected the connection "
+"or the credentials may be incorrect"
+msgstr ""
+"تم تمكين SMTP وتكوينه. ربما رفض الخادم الاتصال أو قد تكون بيانات الاعتماد "
+"غير صحيحة"
+
+msgid "SMTP is enabled but has configuration issues"
+msgstr "تم تمكين SMTP ولكن هناك مشكلات في التكوين"
+
+msgid ""
+"SMTP not configured. Using PHP mail() function may have lower "
+"deliverability."
+msgstr ""
+"لم يتم تكوين SMTP. قد يكون لاستخدام وظيفة البريد PHP إمكانية تسليم أقل."
+
+msgid "SMTP Password"
+msgstr "كلمة مرور SMTP"
+
+msgid "SMTP Password is empty"
+msgstr "كلمة مرور SMTP فارغة"
+
+msgid "SMTP Port"
+msgstr "منفذ SMTP"
+
+msgid "SMTP Port is empty"
+msgstr "منفذ SMTP فارغ"
+
+msgid "SMTP Security"
+msgstr "أمان SMTP"
+
+msgid "SMTP Username"
+msgstr "اسم مستخدم SMTP"
+
+msgid "SMTP Username is empty"
+msgstr "اسم مستخدم SMTP فارغ"
+
+msgid "SMTP:"
+msgstr "SMTP:"
+
+msgid "Sorry, you are not allowed to access this endpoint."
+msgstr "عذرًا، غير مسموح لك بالوصول إلى نقطة النهاية هذه."
+
+msgid "Source file not found."
+msgstr "لم يتم العثور على الملف المصدر."
+
+msgid "Source post/page ID"
+msgstr "مصدر المنشور/معرف الصفحة"
+
+msgid "Special Character (!@#$%^&*)"
+msgstr "حرف خاص (!@#$%^&*)"
+
+msgid "Specific users"
+msgstr "مستخدمين محددين"
+
+msgid "SPF record found and configured"
+msgstr "تم العثور على سجل SPF وتكوينه"
+
+msgid "SPF record not found. Add an SPF record to authorize your server."
+msgstr "لم يتم العثور على سجل SPF. أضف سجل SPF لتخويل الخادم الخاص بك."
+
+msgid "SPF result not found in headers"
+msgstr "لم يتم العثور على نتيجة نظام التعرف على هوية المرسل (SPF) في الرؤوس"
+
+msgid "SPF Result: %s"
+msgstr "نتيجة SPF: %s"
+
+msgid ""
+"SPF validation failed. Check your SPF records and ensure your sending server"
+" is authorized."
+msgstr ""
+"فشل التحقق من صحة نظام التعرف على هوية المرسل (SPF). تحقق من سجلات SPF "
+"الخاصة بك وتأكد من أن خادم الإرسال الخاص بك معتمد."
+
+msgid "SSL"
+msgstr "طبقة المقابس الآمنة"
+
+msgid "Statistics"
+msgstr "الإحصائيات"
+
+msgid "Status"
+msgstr "حالة"
+
+msgid "Step %d of %d"
+msgstr "الخطوة %d من %d"
+
+msgid "Subject"
+msgstr "الموضوع"
+
+msgid "Subscribe again"
+msgstr "اشترك مرة أخرى"
+
+msgid "Successfully sent."
+msgstr "تم الإرسال بنجاح."
+
+msgid "Suggestion"
+msgstr "اقتراح"
+
+msgid "System"
+msgstr "النظام"
+
+msgid "Task and project management."
+msgstr "إدارة المهام والمشاريع."
+
+msgctxt "Taxonomy general name"
+msgid "Mail categories"
+msgstr "فئات البريد"
+
+msgctxt "Taxonomy general name"
+msgid "Mail Record categories"
+msgstr "فئات سجل البريد"
+
+msgctxt "Taxonomy singular name"
+msgid "Mail category"
+msgstr "فئة البريد"
+
+msgctxt "Taxonomy singular name"
+msgid "Mail Record category"
+msgstr "فئة سجل البريد"
+
+msgid "Technical Details"
+msgstr "التفاصيل الفنية"
+
+msgid "Template"
+msgstr "القالب"
+
+msgid "Templates"
+msgstr "قوالب"
+
+msgid "Templates in Queue"
+msgstr "القوالب في قائمة الانتظار"
+
+msgid "Tertiary Heading (H3)"
+msgstr "العنوان الثالث (H3)"
+
+msgid "Test email"
+msgstr "اختبار البريد الإلكتروني"
+
+msgid "test email"
+msgstr "اختبار البريد الإلكتروني"
+
+msgid "Test Email - Main Title (H1)"
+msgstr "البريد الإلكتروني التجريبي - العنوان الرئيسي (H1)"
+
+msgid "Test email content"
+msgstr "اختبار محتوى البريد الإلكتروني"
+
+msgid "Test email from MAILPN"
+msgstr "اختبار البريد الإلكتروني من MAILPN"
+
+msgid "Test email sent successfully"
+msgstr "تم إرسال البريد الإلكتروني التجريبي بنجاح"
+
+msgid "Test email sent successfully to"
+msgstr "تم إرسال البريد الإلكتروني التجريبي بنجاح إلى"
+
+msgid "Test email sent successfully to %s. Check Mail-Tester for results."
+msgstr ""
+"تم إرسال البريد الإلكتروني التجريبي بنجاح إلى %s. تحقق من اختبار البريد "
+"للحصول على النتائج."
+
+msgid "Test with Mail-Tester"
+msgstr "اختبار مع اختبار البريد"
+
+msgid "Testing"
+msgstr "اختبار"
+
+msgid "Text Color"
+msgstr "لون النص"
+
+msgid "Text color for buttons in emails. Default: #ffffff (white)"
+msgstr ""
+"لون النص للأزرار في رسائل البريد الإلكتروني. الافتراضي: #ffffff (أبيض)"
+
+msgid "Text color for email footer. Default: #6c757d"
+msgstr "لون النص لتذييل البريد الإلكتروني. الافتراضي: #6c757d"
+
+msgid "Thank you!"
+msgstr "شكرًا لك!"
+
+msgid "The email address that will be used as the sender when using SMTP."
+msgstr "عنوان البريد الإلكتروني الذي سيتم استخدامه كمرسل عند استخدام SMTP."
+
+msgid ""
+"The email sending process has been automatically paused due to %d consecutive errors.\n"
+"\n"
+"This usually indicates a server capacity issue or SMTP configuration problem.\n"
+"\n"
+"Please check your email server settings and use the 'Resend errors' button to resume sending when the issue is resolved.\n"
+"\n"
+"Template ID: %s\n"
+"Template: %s\n"
+"\n"
+"Site: %s"
+msgstr ""
+"تم إيقاف عملية إرسال البريد الإلكتروني مؤقتًا تلقائيًا بسبب حدوث أخطاء متتالية في %d.\n"
+"\n"
+"يشير هذا عادةً إلى وجود مشكلة في سعة الخادم أو مشكلة في تكوين SMTP.\n"
+"\n"
+"يرجى التحقق من إعدادات خادم البريد الإلكتروني الخاص بك واستخدام زر \"إعادة إرسال الأخطاء\" لاستئناف الإرسال عند حل المشكلة.\n"
+"\n"
+"معرف القالب: %s\n"
+"القالب: %s\n"
+"\n"
+"الموقع: %s"
+
+msgid ""
+"The following %d email(s) had errors during sending. Click \"Accept\" to "
+"retry sending to these recipients."
+msgstr ""
+"تحتوي رسائل البريد الإلكتروني %d التالية على أخطاء أثناء الإرسال. انقر فوق "
+"\"قبول\" لإعادة محاولة الإرسال إلى هؤلاء المستلمين."
+
+msgid "The hostname of your SMTP server."
+msgstr "اسم المضيف لخادم SMTP الخاص بك."
+
+msgid ""
+"The mail queue is paused. This may be due to reaching the daily sending "
+"limit."
+msgstr ""
+"تم إيقاف قائمة انتظار البريد مؤقتًا. قد يكون هذا بسبب الوصول إلى حد الإرسال "
+"اليومي."
+
+msgid "The name that will be used as the sender when using SMTP."
+msgstr "الاسم الذي سيتم استخدامه كمرسل عند استخدام SMTP."
+
+msgid ""
+"The number of time units to wait before sending the abandoned cart email."
+msgstr ""
+"عدد الوحدات الزمنية التي يجب الانتظار قبل إرسال البريد الإلكتروني لسلة "
+"التسوق المهجورة."
+
+msgid ""
+"The number of time units to wait before sending the email after purchase."
+msgstr ""
+"عدد الوحدات الزمنية التي يجب الانتظار قبل إرسال البريد الإلكتروني بعد "
+"الشراء."
+
+msgid "The number of time units to wait before sending the welcome email."
+msgstr ""
+"عدد الوحدات الزمنية التي يجب الانتظار قبل إرسال البريد الإلكتروني الترحيبي."
+
+msgid ""
+"The original email content is generated dynamically and could not be fully "
+"reconstructed for this test."
+msgstr ""
+"يتم إنشاء محتوى البريد الإلكتروني الأصلي ديناميكيًا ولا يمكن إعادة بنائه "
+"بالكامل لهذا الاختبار."
+
+msgid ""
+"The port number of your SMTP server. Common ports: 587 (TLS), 465 (SSL)."
+msgstr ""
+"رقم المنفذ لخادم SMTP الخاص بك. المنافذ المشتركة: 587 (TLS)، 465 (SSL)."
+
+msgid "The security type for your SMTP connection."
+msgstr "نوع الأمان لاتصال SMTP الخاص بك."
+
+msgid "The time unit for the delay period."
+msgstr "الوحدة الزمنية لفترة التأخير."
+
+msgid "This email content is loaded dynamically from post meta: %s"
+msgstr "يتم تحميل محتوى البريد الإلكتروني هذا ديناميكيًا من تعريف النشر: %s"
+
+msgid "This email is not a periodic email."
+msgstr "هذا البريد الإلكتروني ليس بريدًا إلكترونيًا دوريًا."
+
+msgid ""
+"This email is triggered automatically by events (new users, purchases, "
+"etc.)."
+msgstr ""
+"يتم تشغيل هذا البريد الإلكتروني تلقائيًا من خلال الأحداث (المستخدمون الجدد، "
+"عمليات الشراء، وما إلى ذلك)."
+
+msgid "This email was sent using MailPN plugin for WordPress."
+msgstr ""
+"تم إرسال هذا البريد الإلكتروني باستخدام البرنامج المساعد MailPN لـ "
+"WordPress."
+
+msgid "This is a"
+msgstr "هذا هو"
+
+msgid ""
+"This is a one-time email. Use \"Resend All\" from the tools to send it "
+"again."
+msgstr ""
+"هذه رسالة بريد إلكتروني لمرة واحدة. استخدم \"إعادة إرسال الكل\" من الأدوات "
+"لإرساله مرة أخرى."
+
+msgid ""
+"This is a recurring email. It will be sent again automatically based on the "
+"configured period."
+msgstr ""
+"هذا بريد إلكتروني متكرر. سيتم إرساله مرة أخرى تلقائيًا بناءً على الفترة التي"
+" تم تكوينها."
+
+msgid "This is a test email sent from %s to verify email deliverability."
+msgstr ""
+"هذه رسالة بريد إلكتروني اختبارية مرسلة من %s للتحقق من إمكانية تسليم البريد "
+"الإلكتروني."
+
+msgid "This is a test of the email found in %s at line %d."
+msgstr "هذا اختبار للبريد الإلكتروني الموجود في %s في السطر %d."
+
+msgid "This is a test to verify all formatting styles are applied correctly."
+msgstr "يعد هذا اختبارًا للتحقق من تطبيق كافة أنماط التنسيق بشكل صحيح."
+
+msgid ""
+"This is the theoretical maximum. The actual daily limit below may be lower "
+"based on your email server capacity."
+msgstr ""
+"هذا هو الحد الأقصى النظري. قد يكون الحد اليومي الفعلي أدناه أقل بناءً على "
+"سعة خادم البريد الإلكتروني لديك."
+
+msgid "This option sets the slug of the %1$s pages."
+msgstr "يقوم هذا الخيار بتعيين الارتفاع الثابت لصفحات %1$s."
+
+msgid "This options section sets information that the email will be showing."
+msgstr ""
+"يقوم قسم الخيارات هذا بتعيين المعلومات التي سيظهرها البريد الإلكتروني."
+
+msgid ""
+"This usually indicates a server capacity issue or SMTP configuration "
+"problem."
+msgstr "يشير هذا عادةً إلى وجود مشكلة في سعة الخادم أو مشكلة في تكوين SMTP."
+
+msgid "This will overwrite your current settings. Continue?"
+msgstr "سيؤدي هذا إلى استبدال إعداداتك الحالية. يكمل؟"
+
+msgid "Time email"
+msgstr "البريد الإلكتروني الوقت"
+
+msgid "Time remaining"
+msgstr "الوقت المتبقي"
+
+msgid "Timestamp"
+msgstr "الطابع الزمني"
+
+msgid "Tip:"
+msgstr "نصيحة:"
+
+msgid "Title"
+msgstr "العنوان"
+
+msgid "TLS"
+msgstr "TLS"
+
+msgid "Total clicks"
+msgstr "إجمالي النقرات"
+
+msgid "Total Clicks:"
+msgstr "إجمالي النقرات:"
+
+msgid "Total emails"
+msgstr "إجمالي رسائل البريد الإلكتروني"
+
+msgid "Total errors"
+msgstr "مجموع الأخطاء"
+
+msgid "Total pending"
+msgstr "المجموع معلق"
+
+msgid "Total sent"
+msgstr "إجمالي المرسلة"
+
+msgid ""
+"Track clicks on links in emails to gather statistics about user engagement."
+msgstr ""
+"تتبع النقرات على الروابط الموجودة في رسائل البريد الإلكتروني لجمع إحصائيات "
+"حول تفاعل المستخدم."
+
+msgid "Track email opens and clicks"
+msgstr "تتبع فتح البريد الإلكتروني والنقرات"
+
+msgid "Track opens and clicks in email records"
+msgstr "تتبع عمليات الفتح والنقرات في سجلات البريد الإلكتروني"
+
+msgid ""
+"Track when recipients open emails using a tracking pixel. Warning: Uses "
+"inline JavaScript which may affect spam score. Disable if you prioritize "
+"deliverability over tracking."
+msgstr ""
+"تتبع متى يفتح المستلمون رسائل البريد الإلكتروني باستخدام بكسل التتبع. تحذير:"
+" يستخدم JavaScript المضمن مما قد يؤثر على نقاط البريد العشوائي. قم بالتعطيل "
+"إذا كنت تعطي الأولوية لقابلية التسليم على التتبع."
+
+msgid "Type"
+msgstr "اكتب"
+
+msgid "Typography"
+msgstr "الطباعة"
+
+msgid "Typography customization"
+msgstr "تخصيص الطباعة"
+
+msgid "Unauthorized access"
+msgstr "الوصول غير المصرح به"
+
+msgid "Unauthorized access."
+msgstr "الوصول غير المصرح به."
+
+msgid "Unique URLs:"
+msgstr "عناوين URL الفريدة:"
+
+msgid "Unknown AJAX type"
+msgstr "نوع AJAX غير معروف"
+
+msgid "Unknown Email"
+msgstr "البريد الإلكتروني غير معروف"
+
+msgid "Unknown User"
+msgstr "مستخدم غير معروف"
+
+msgid "Unknown user"
+msgstr "مستخدم غير معروف"
+
+msgid "Unread"
+msgstr "غير مقروءة"
+
+msgid "Unset email type."
+msgstr "إلغاء تحديد نوع البريد الإلكتروني."
+
+msgid "Unsubscribe"
+msgstr "إلغاء الاشتراك"
+
+msgid "Upcoming scheduled sends"
+msgstr "عمليات الإرسال المجدولة القادمة"
+
+msgid "Upcoming sends"
+msgstr "يرسل القادمة"
+
+msgid "Update Mail category"
+msgstr "تحديث فئة البريد"
+
+msgid "Update Mail record"
+msgstr "تحديث سجل البريد"
+
+msgid "Update Mail Record category"
+msgstr "تحديث فئة سجل البريد"
+
+msgid "Update Mail template"
+msgstr "تحديث قالب البريد"
+
+msgid "Upload header and footer images for branding"
+msgstr "قم بتحميل صور الرأس والتذييل للعلامة التجارية"
+
+msgid "URL"
+msgstr "عنوان URL"
+
+msgid ""
+"Use external services like Mail-Tester to get a comprehensive spam score and"
+" detailed deliverability report."
+msgstr ""
+"استخدم خدمات خارجية مثل Mail-Tester للحصول على نتيجة شاملة للبريد العشوائي "
+"وتقرير تفصيلي عن إمكانية التسليم."
+
+msgid "Use SMTP for native WordPress emails"
+msgstr "استخدم SMTP لرسائل البريد الإلكتروني WordPress الأصلية"
+
+msgid ""
+"Use the test email feature to verify your SMTP configuration before sending "
+"to users."
+msgstr ""
+"استخدم ميزة اختبار البريد الإلكتروني للتحقق من تكوين SMTP الخاص بك قبل "
+"إرساله إلى المستخدمين."
+
+msgid "User"
+msgstr "المستخدم"
+
+msgid "User #%d (deleted)"
+msgstr "المستخدم #%d (محذوف)"
+
+msgid "User management and registration forms."
+msgstr "إدارة المستخدمين ونماذج التسجيل."
+
+msgid "User not found"
+msgstr "لم يتم العثور على المستخدم"
+
+msgid "User not found."
+msgstr "لم يتم العثور على المستخدم."
+
+msgid "User Roles"
+msgstr "أدوار المستخدم"
+
+msgid "Username"
+msgstr "اسم المستخدم"
+
+msgid "Username is empty"
+msgstr "اسم المستخدم فارغ"
+
+msgid "Users Receiving Emails"
+msgstr "المستخدمون الذين يتلقون رسائل البريد الإلكتروني"
+
+msgid "Users receiving the email"
+msgstr "المستخدمون الذين يتلقون البريد الإلكتروني"
+
+msgid "Users with %s Role"
+msgstr "المستخدمون الذين لديهم دور %s"
+
+msgid "View"
+msgstr "عرض"
+
+msgid "View content"
+msgstr "عرض المحتوى"
+
+msgid "View Details"
+msgstr "عرض التفاصيل"
+
+msgid "View Full Log"
+msgstr "عرض السجل الكامل"
+
+msgid "View in browser"
+msgstr "عرض في المتصفح"
+
+msgid "View Mail record"
+msgstr "عرض سجل البريد"
+
+msgid "View Mail template"
+msgstr "عرض قالب البريد"
+
+msgid "View Queue Details"
+msgstr "عرض تفاصيل قائمة الانتظار"
+
+msgid "View Statistics"
+msgstr "عرض الإحصائيات"
+
+msgid "View submissions"
+msgstr "عرض التقديمات"
+
+msgid "Waiting for first send"
+msgstr "في انتظار الإرسال الأول"
+
+msgid "Waiting for trigger"
+msgstr "في انتظار الزناد"
+
+msgid "Warning"
+msgstr "تحذير"
+
+msgid ""
+"We have received a request to reset the password for your account. If you "
+"made this request, click the link below to change your password:"
+msgstr ""
+"لقد تلقينا طلبًا لإعادة تعيين كلمة المرور لحسابك. إذا قمت بتقديم هذا الطلب، "
+"فانقر على الرابط أدناه لتغيير كلمة المرور الخاصة بك:"
+
+msgid "Weekly"
+msgstr "أسبوعيا"
+
+msgid "Weeks"
+msgstr "أسابيع"
+
+msgid "Welcome Email"
+msgstr "ترحيب البريد الإلكتروني"
+
+msgid "Welcome email"
+msgstr "ترحيب البريد الإلكتروني"
+
+msgid "Welcome to Mailing Manager - PN"
+msgstr "مرحبًا بك في مدير البريد - PN"
+
+msgid ""
+"When enabled, all native WordPress emails (password recovery, new user "
+"notification, comment notifications, admin notifications, etc.) will be sent"
+" via your SMTP server instead of the default PHP mail(). Requires SMTP to be"
+" enabled and configured above."
+msgstr ""
+"عند التمكين، سيتم إرسال جميع رسائل البريد الإلكتروني WordPress الأصلية "
+"(استعادة كلمة المرور، وإشعار المستخدم الجديد، وإشعارات التعليقات، وإشعارات "
+"المسؤول، وما إلى ذلك) عبر خادم SMTP الخاص بك بدلاً من بريد PHP الافتراضي ()."
+" يتطلب تمكين SMTP وتكوينه أعلاه."
+
+msgid "When will it be sent?"
+msgstr "متى سيتم إرسالها؟"
+
+msgid "Which content will be sent?"
+msgstr "ما المحتوى الذي سيتم إرساله؟"
+
+msgid "while you adjust the options."
+msgstr "أثناء ضبط الخيارات."
+
+msgid "Whitelist addresses from excluded domains"
+msgstr "عناوين القائمة البيضاء من المجالات المستبعدة"
+
+msgid "Whitelisted email addresses"
+msgstr "عناوين البريد الإلكتروني المدرجة في القائمة البيضاء"
+
+msgid "Will resume at"
+msgstr "سوف تستأنف في"
+
+msgid "WooCommerce abandoned cart email"
+msgstr "WooCommerce البريد الإلكتروني لعربة التسوق المهجورة"
+
+msgid "WooCommerce purchase email"
+msgstr "WooCommerce شراء البريد الإلكتروني"
+
+msgid "Yearly"
+msgstr "سنويا"
+
+msgid "Years"
+msgstr "سنوات"
+
+msgid "Yes"
+msgstr "نعم"
+
+msgid "You are not authorized to perform this action."
+msgstr "غير مصرح لك بتنفيذ هذا الإجراء."
+
+msgid ""
+"You can include several files to be sent with this email as attachments. To "
+"see the files here, please upload them in the library and then refresh this "
+"page."
+msgstr ""
+"يمكنك تضمين عدة ملفات لإرسالها مع هذا البريد الإلكتروني كمرفقات. لرؤية "
+"الملفات هنا، يرجى تحميلها في المكتبة ثم تحديث هذه الصفحة."
+
+msgid ""
+"You can set complete domains that will be excluded from the email sending."
+msgstr ""
+"يمكنك تعيين المجالات الكاملة التي سيتم استبعادها من إرسال البريد الإلكتروني."
+
+msgid ""
+"You can set the addresses that will be excluded from the email sending."
+msgstr "يمكنك ضبط العناوين التي سيتم استبعادها من إرسال البريد الإلكتروني."
+
+msgid "You do not have permission to access this feature."
+msgstr "ليس لديك إذن للوصول إلى هذه الميزة."
+
+msgid "You do not have permission to manage user roles."
+msgstr "ليس لديك إذن لإدارة أدوار المستخدم."
+
+msgid "You do not have permission to perform this action."
+msgstr "ليس لديك الإذن للقيام بهذا الإجراء."
+
+msgid "You do not have permission."
+msgstr "ليس لديك إذن."
+
+msgid "You have %d unread email notification"
+msgid_plural "You have %d unread email notifications"
+msgstr[0] "لديك إشعارات البريد الإلكتروني غير المقروءة %d"
+msgstr[1] "لديك إشعار بريد إلكتروني غير مقروء %d"
+msgstr[2] "لديك إشعارات البريد الإلكتروني غير المقروءة %d"
+msgstr[3] "لديك إشعارات البريد الإلكتروني غير المقروءة %d"
+msgstr[4] "لديك إشعارات البريد الإلكتروني غير المقروءة %d"
+msgstr[5] "لديك إشعارات البريد الإلكتروني غير المقروءة %d"
+
+msgid ""
+"You have a new user created on our platform. Please create a strong password"
+" to login."
+msgstr ""
+"لديك مستخدم جديد تم إنشاؤه على منصتنا. الرجاء إنشاء كلمة مرور قوية لتسجيل "
+"الدخول."
+
+msgid "You must be logged in to view notifications."
+msgstr "يجب عليك تسجيل الدخول لعرض الإخطارات."
+
+msgid ""
+"You now know the basics of Mailing Manager - PN. Start by creating your "
+"first email template or configuring your SMTP settings."
+msgstr ""
+"أنت الآن تعرف أساسيات Mailing Manager - PN. ابدأ بإنشاء أول قالب بريد "
+"إلكتروني لك أو تكوين إعدادات SMTP الخاصة بك."
+
+msgid "You receive this email for your relationship with the project."
+msgstr "تتلقى هذا البريد الإلكتروني لعلاقتك مع المشروع."
+
+msgid "You're All Set!"
+msgstr "أنت جاهز تمامًا!"
+
+msgid ""
+"Your email triggered spam filters. Review content for spam keywords, ensure "
+"proper authentication, and check blacklists."
+msgstr ""
+"أدى بريدك الإلكتروني إلى تشغيل مرشحات البريد العشوائي. قم بمراجعة المحتوى "
+"بحثًا عن الكلمات الرئيسية غير المرغوب فيها، وتأكد من المصادقة المناسبة، "
+"وتحقق من القوائم السوداء."
+
+msgid ""
+"Your SMTP password or app password. For Gmail, you MUST use an App Password "
+"(not your regular password). To create an App Password: 1) Enable 2-Factor "
+"Authentication on your Google Account, 2) Go to Security → App passwords, 3)"
+" Generate a password for \"Mail\"."
+msgstr ""
+"كلمة مرور SMTP أو كلمة مرور التطبيق. بالنسبة إلى Gmail، يجب عليك استخدام "
+"كلمة مرور التطبيق (وليس كلمة المرور العادية). لإنشاء كلمة مرور التطبيق: 1) "
+"قم بتمكين المصادقة الثنائية على حساب Google الخاص بك، 2) انتقل إلى الأمان → "
+"كلمات مرور التطبيقات، 3) قم بإنشاء كلمة مرور لـ \"البريد\"."
+
+msgid "Your SMTP username or email address."
+msgstr "اسم مستخدم SMTP أو عنوان البريد الإلكتروني الخاص بك."
+
+msgid "your@email.com"
+msgstr "your@email.com"
+
+msgid "Every 5 minutes (MailPN notifications)"
+msgstr "كل 5 دقائق (إشعارات MailPN)"
+
+msgid "Notification channels"
+msgstr "قنوات الإخطار"
+
+msgid "•••••••• (saved, leave blank to keep)"
+msgstr "•••••••• (تم الحفظ، اتركه فارغًا للاحتفاظ به)"
+
+msgid "Enter the value"
+msgstr "أدخل القيمة"
+
+msgid "Remove saved value"
+msgstr "إزالة القيمة المحفوظة"
+
+msgid "You do not have permission to access this page."
+msgstr "ليس لديك إذن للوصول إلى هذه الصفحة."
+
+msgid "Telegram"
+msgstr "Telegram"
+
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+msgid "SMS"
+msgstr "الرسائل القصيرة"
+
+msgid ""
+"PN suite plugins fire the pn_notification_event action for transactional "
+"notifications. MailPN delivers each event through the channels every user "
+"opted into: email is on by default, Telegram, WhatsApp and SMS are off until"
+" the user enables them and records a destination. Preferences, consent and "
+"per-channel unsubscribes are checked when queueing and again before sending."
+msgstr ""
+
+msgid ""
+"Provider tokens are stored encrypted in the shared pn_suite_integrations "
+"option, masked here, and never included in settings export or import."
+msgstr ""
+"يتم تخزين الرموز المميزة للموفر مشفرة في خيار pn_suite_integrations المشترك،"
+" ويتم إخفاؤها هنا، ولا يتم تضمينها مطلقًا في إعدادات التصدير أو الاستيراد."
+
+msgid "Notification channel settings saved."
+msgstr "تم حفظ إعدادات قناة الإعلام."
+
+msgid ""
+"Test notifications queued for %d channel(s). Check the send log below; in "
+"test mode nothing leaves this site."
+msgstr ""
+"تم وضع إشعارات الاختبار في قائمة الانتظار لقناة (قنوات) %d. تحقق من سجل "
+"الإرسال أدناه؛ في وضع الاختبار لا شيء يترك هذا الموقع."
+
+msgid ""
+"The SMS endpoint was not saved: it must be an https:// URL (http:// is only "
+"accepted for localhost)."
+msgstr ""
+"لم يتم حفظ نقطة نهاية SMS: يجب أن يكون عنوان URL https:// (يتم قبول http:// "
+"فقط للمضيف المحلي)."
+
+msgid "General"
+msgstr "عام"
+
+msgid "Test mode"
+msgstr "وضع الاختبار"
+
+msgid "Log notifications instead of sending them"
+msgstr "سجل الإشعارات بدلاً من إرسالها"
+
+msgid ""
+"While test mode is on, no provider is contacted, email included. Every "
+"would-be send is recorded in the log below with status \"test\"."
+msgstr ""
+"أثناء تشغيل وضع الاختبار، لا يتم الاتصال بموفر الخدمة، بما في ذلك البريد "
+"الإلكتروني. يتم تسجيل كل إرسال محتمل في السجل أدناه بالحالة \"اختبار\"."
+
+msgid "Enabled channels"
+msgstr "القنوات الممكنة"
+
+msgid ""
+"A disabled channel never sends, whatever the user preferences say. Email "
+"uses your existing MailPN sender, template and SMTP settings."
+msgstr ""
+"لا ترسل القناة المعطلة مطلقًا أيًا كانت تفضيلات المستخدم. يستخدم البريد "
+"الإلكتروني إعدادات مرسل MailPN والقالب وإعدادات SMTP الموجودة لديك."
+
+msgid "Bot token"
+msgstr "رمز بوت"
+
+msgid ""
+"Create a bot with @BotFather and paste its token. Users must start a chat "
+"with the bot before it can message them."
+msgstr ""
+"أنشئ روبوتًا باستخدام @BotFather والصق رمزه المميز. يجب على المستخدمين بدء "
+"محادثة مع الروبوت قبل أن يتمكن من مراسلتهم."
+
+msgid "Default chat ID"
+msgstr "معرف الدردشة الافتراضي"
+
+msgid ""
+"Optional fallback chat (for example your admin chat or a group) used when a "
+"user has no Telegram destination of their own. A per-user chat ID always "
+"wins."
+msgstr ""
+"يتم استخدام الدردشة الاحتياطية الاختيارية (على سبيل المثال، دردشة المسؤول أو"
+" المجموعة) عندما لا يكون لدى المستخدم وجهة Telegram خاصة به. معرف الدردشة "
+"لكل مستخدم يفوز دائمًا."
+
+msgid "Access token"
+msgstr "رمز الوصول"
+
+msgid ""
+"Permanent token of your Meta app / WhatsApp Business account (WhatsApp Cloud"
+" API)."
+msgstr "رمز دائم لتطبيق Meta / حساب WhatsApp للأعمال (WhatsApp Cloud API)."
+
+msgid "Phone number ID"
+msgstr "معرف رقم الهاتف"
+
+msgid ""
+"The phone number ID from Meta WhatsApp Manager (not the phone number "
+"itself)."
+msgstr "معرف رقم الهاتف من Meta WhatsApp Manager (وليس رقم الهاتف نفسه)."
+
+msgid "Approved template name"
+msgstr "اسم القالب المعتمد"
+
+msgid ""
+"Name of an approved message template. Required to start a conversation "
+"outside the 24-hour customer window; without it, free-form text is sent and "
+"only works inside that window."
+msgstr ""
+"اسم قالب الرسالة المعتمد. مطلوب لبدء محادثة خارج نافذة العميل على مدار 24 "
+"ساعة؛ وبدون ذلك، يتم إرسال نص حر ويعمل فقط داخل تلك النافذة."
+
+msgid "Template language"
+msgstr "لغة القالب"
+
+msgid "Language code of the approved template, for example en_US or es_ES."
+msgstr "رمز اللغة للنموذج المعتمد، على سبيل المثال en_US أو es_ES."
+
+msgid "Template parameters"
+msgstr "معلمات القالب"
+
+msgid ""
+"Comma-separated body parameters of the template, in order. Placeholders: "
+"{title}, {body}, {url}, {site_name}, {user_name}. Match them to the "
+"variables of your approved template."
+msgstr ""
+"معلمات نص القالب مفصولة بفواصل، بالترتيب. العناصر النائبة: {title}، {body}، "
+"{url}، {site_name}، {user_name}. قم بمطابقتها مع متغيرات القالب المعتمد "
+"الخاص بك."
+
+msgid "Graph API version"
+msgstr "إصدار واجهة برمجة التطبيقات للرسم البياني"
+
+msgid "Meta Graph API version used for the Cloud API endpoint."
+msgstr "إصدار Meta Graph API المستخدم لنقطة نهاية Cloud API."
+
+msgid "Account SID"
+msgstr "معرف معرف الحساب (SID) للحساب"
+
+msgid ""
+"Twilio account SID (or the account id of your Twilio-compatible provider)."
+msgstr ""
+"معرف SID لحساب Twilio (أو معرف الحساب الخاص بالموفر المتوافق مع Twilio)."
+
+msgid "Auth token"
+msgstr "رمز المصادقة"
+
+msgid ""
+"Twilio auth token (or compatible provider token). Sent as HTTP Basic auth "
+"together with the account SID."
+msgstr ""
+"رمز المصادقة Twilio (أو رمز الموفر المتوافق). تم إرساله كمصادقة HTTP أساسية "
+"مع معرف SID للحساب."
+
+msgid "From number or Messaging Service SID"
+msgstr "من الرقم أو SID لخدمة الرسائل"
+
+msgid ""
+"Sender phone number in E.164 format, an alphanumeric sender ID where "
+"supported, or a Messaging Service SID starting with MG."
+msgstr ""
+"رقم هاتف المرسل بتنسيق E.164، أو معرف المرسل الأبجدي الرقمي حيثما يكون "
+"مدعومًا، أو معرف خدمة الرسائل (SID) الذي يبدأ بـ MG."
+
+msgid "Endpoint"
+msgstr "نقطة النهاية"
+
+msgid ""
+"Leave blank for Twilio. For a Twilio-compatible provider, enter its Messages"
+" endpoint; {account_sid} is replaced with the account SID above."
+msgstr ""
+"اتركه فارغًا لـ Twilio. بالنسبة للموفر المتوافق مع Twilio، أدخل نقطة نهاية "
+"الرسائل الخاصة به؛ يتم استبدال {account_sid} بـ SID للحساب أعلاه."
+
+msgid "Save notification channel settings"
+msgstr "حفظ إعدادات قناة الإعلام"
+
+msgid "Send a test to yourself"
+msgstr "إرسال اختبار لنفسك"
+
+msgid ""
+"Queues a test notification for your own account on every enabled, configured"
+" channel, ignoring your per-event preferences but respecting unsubscribes "
+"and test mode. Set your destinations under Users > Profile > Notification "
+"destinations first."
+msgstr ""
+"يقوم بوضع إشعار اختبار لحسابك الخاص في قائمة الانتظار على كل قناة ممكّنة "
+"ومُهيأة، متجاهلاً تفضيلاتك لكل حدث ولكن مع احترام إلغاء الاشتراك ووضع "
+"الاختبار. قم بتعيين وجهاتك ضمن المستخدمون > الملف الشخصي > وجهات الإشعارات "
+"أولاً."
+
+msgid "Send test notification to me"
+msgstr "أرسل لي إشعار الاختبار"
+
+msgid "Pending"
+msgstr "في انتظار"
+
+msgid "Sending"
+msgstr "إرسال"
+
+msgid "Skipped"
+msgstr "تم تخطيه"
+
+msgid "Test (not sent)"
+msgstr "اختبار (لم يتم الإرسال)"
+
+msgid "Send log"
+msgstr "إرسال السجل"
+
+msgid ""
+"The log keeps no phone numbers, chat IDs or tokens: destinations are stored "
+"as hashes and provider errors as codes. Sent, skipped and test entries are "
+"deleted after 30 days."
+msgstr ""
+"لا يحتفظ السجل بأرقام هواتف أو معرفات دردشة أو رموز مميزة: يتم تخزين الوجهات"
+" كتجزئة وأخطاء الموفر كرموز. يتم حذف الإدخالات المرسلة والمتخطية والإدخالات "
+"الاختبارية بعد 30 يومًا."
+
+msgid "Plugin / event"
+msgstr "البرنامج المساعد / الحدث"
+
+msgid "Channel"
+msgstr "قناة"
+
+msgid "Attempts"
+msgstr "محاولات"
+
+msgid "Error code"
+msgstr "رمز الخطأ"
+
+msgid "MailPN test notification"
+msgstr "إشعار اختبار MailPN"
+
+msgid ""
+"This is a test notification from MailPN. If you can read it, this channel is"
+" configured correctly."
+msgstr ""
+"هذا إشعار اختباري من MailPN. إذا كنت تستطيع قراءتها، فقد تم تكوين هذه القناة"
+" بشكل صحيح."
+
+msgid "Notification destinations"
+msgstr "وجهات الإخطار"
+
+msgid ""
+"Where PN suite notifications can reach you besides email. A channel only "
+"sends when you also enable it for the event in your notification "
+"preferences; unchecking consent unsubscribes you from that channel "
+"immediately."
+msgstr ""
+"حيث يمكن أن تصل إليك إشعارات PN suite بالإضافة إلى البريد الإلكتروني. يتم "
+"إرسال القناة فقط عندما تقوم بتمكينها أيضًا للحدث في تفضيلات الإشعارات الخاصة"
+" بك؛ يؤدي إلغاء تحديد الموافقة إلى إلغاء اشتراكك من تلك القناة على الفور."
+
+msgid "Telegram chat ID"
+msgstr "معرف الدردشة Telegram"
+
+msgid "I agree to receive notifications by Telegram"
+msgstr "أوافق على تلقي الإخطارات عن طريق Telegram"
+
+msgid "Start a chat with the site bot first, then enter your numeric chat ID."
+msgstr ""
+"ابدأ محادثة مع روبوت الموقع أولاً، ثم أدخل معرف الدردشة الرقمي الخاص بك."
+
+msgid "WhatsApp number"
+msgstr "رقم WhatsApp"
+
+msgid "I agree to receive notifications by WhatsApp"
+msgstr "أوافق على تلقي الإخطارات عن طريق WhatsApp"
+
+msgid "International format with country code, for example +34600000000."
+msgstr "التنسيق الدولي مع رمز البلد، على سبيل المثال +34600000000."
+
+msgid "SMS number"
+msgstr "رقم الرسائل القصيرة"
+
+msgid "I agree to receive notifications by SMS"
+msgstr "أوافق على تلقي الإخطارات عبر الرسائل القصيرة"
+
+msgid "International format with country code. Carrier charges may apply."
+msgstr "التنسيق الدولي مع رمز البلد. قد يتم تطبيق رسوم الناقل."
+
+msgid "Email notifications"
+msgstr "إشعارات البريد الإلكتروني"
+
+msgid "I agree to receive transactional notifications by email"
+msgstr "أوافق على تلقي إشعارات المعاملات عبر البريد الإلكتروني"
+
+msgid ""
+"Unchecking unsubscribes you from transactional suite notifications by email."
+" Newsletter preferences are managed separately."
+msgstr ""
+"يؤدي إلغاء التحديد إلى إلغاء اشتراكك من إشعارات مجموعة المعاملات عبر البريد "
+"الإلكتروني. تتم إدارة تفضيلات النشرة الإخبارية بشكل منفصل."
+
+msgid ""
+"PN suite plugins fire the pn_notification_event action for transactional "
+"notifications. Preferences are per channel and per event, and they live in "
+"one place only: the UsersPN profile popup and settings, kept in sync. MailPN"
+" respects that single source and only sends; preferences, consent and per-"
+"channel unsubscribes are checked when queueing and again before sending."
+msgstr ""
+"تقوم المكونات الإضافية لـ PN suite بإطلاق الإجراء pn_notification_event "
+"لإشعارات المعاملات. تكون التفضيلات لكل قناة ولكل حدث، وهي موجودة في مكان "
+"واحد فقط: نافذة وإعدادات ملف التعريف UsersPN، التي تظل متزامنة. MailPN يحترم"
+" هذا المصدر الفردي ويرسل فقط؛ يتم التحقق من التفضيلات والموافقة وعمليات "
+"إلغاء الاشتراك لكل قناة عند الوقوف في قائمة الانتظار ومرة ​​أخرى قبل "
+"الإرسال."
+
+msgid ""
+"UsersPN is active, so channel credentials, channel switches and the per-"
+"plugin matrix are managed in UsersPN settings and are not duplicated here. "
+"This page only keeps the MailPN sending extras: test mode, Telegram default "
+"chat, WhatsApp template and SMS endpoint."
+msgstr ""
+"UsersPN نشط، لذا تتم إدارة بيانات اعتماد القناة ومفاتيح القناة ومصفوفة كل "
+"مكون إضافي في إعدادات UsersPN ولا يتم تكرارها هنا. تحتفظ هذه الصفحة فقط "
+"بإضافات إرسال MailPN: وضع الاختبار والدردشة الافتراضية Telegram وقالب "
+"WhatsApp ونقطة نهاية الرسائل القصيرة."
+
+msgid "Open UsersPN settings"
+msgstr "افتح إعدادات UsersPN"
+
+msgid ""
+"UsersPN is not active, so the fallback credentials below are used. They are "
+"stored encrypted in the shared pn_suite_integrations option, masked here, "
+"and never included in settings export or import. When UsersPN is active, its"
+" suite integrations take precedence and these fields are hidden."
+msgstr ""
+"UsersPN غير نشط، لذلك يتم استخدام بيانات الاعتماد الاحتياطية أدناه. يتم "
+"تخزينها مشفرة في خيار pn_suite_integrations المشترك، ويتم إخفاؤها هنا، ولا "
+"يتم تضمينها مطلقًا في إعدادات التصدير أو الاستيراد. عندما يكون UsersPN "
+"نشطًا، تكون الأولوية لعمليات تكامل المجموعة الخاصة به ويتم إخفاء هذه الحقول."
+
+msgid ""
+"Leave blank for Twilio. For a Twilio-compatible provider, enter its Messages"
+" endpoint; {account_sid} is replaced with the configured account SID."
+msgstr ""
+"اتركه فارغًا لـ Twilio. بالنسبة للموفر المتوافق مع Twilio، أدخل نقطة نهاية "
+"الرسائل الخاصة به؛ يتم استبدال {account_sid} بمعرف SID للحساب الذي تم "
+"تكوينه."
+
+msgid ""
+"Queues a test notification for your own account on every enabled, configured"
+" channel, ignoring your per-event preferences but respecting consent, "
+"unsubscribes and test mode. Set your destinations and consent in the UsersPN"
+" profile popup first."
+msgstr ""
+"قم بوضع إشعار اختبار لحسابك الخاص في قائمة الانتظار على كل قناة ممكّنة "
+"ومُهيأة، متجاهلاً تفضيلاتك لكل حدث ولكن مع احترام الموافقة وإلغاء الاشتراك "
+"ووضع الاختبار. قم بتعيين وجهاتك وموافقتك في نافذة ملف التعريف UsersPN "
+"المنبثقة أولاً."
+
+msgctxt "Post Type general name"
+msgid "Campaigns"
+msgstr "الحملات"
+
+msgctxt "Post Type singular name"
+msgid "Campaign"
+msgstr "حملة"
+
+msgctxt "Post Type general name"
+msgid "Sendings"
+msgstr "الإرساليات"
+
+msgctxt "Post Type singular name"
+msgid "Sending"
+msgstr "إرسال"
+
+msgid "WooCommerce product buyers"
+msgstr "مشتري المنتجات WooCommerce"
+
+msgid "Content shortcodes"
+msgstr "الرموز المختصرة للمحتوى"
+
+msgid "Product whose buyers will receive the email"
+msgstr "المنتج الذي سيتلقى مشتروه البريد الإلكتروني"
+
+msgid ""
+"The email is sent once to everyone who has bought this product, registered "
+"customers and guest checkouts alike. Unsubscribed and suppressed addresses "
+"are always excluded."
+msgstr ""
+"يتم إرسال البريد الإلكتروني مرة واحدة إلى كل من اشترى هذا المنتج والعملاء "
+"المسجلين والضيوف على حد سواء. يتم دائمًا استبعاد العناوين غير المشتركة "
+"والمحظورة."
+
+msgid "Users who bought a product"
+msgstr "المستخدمون الذين اشتروا منتجًا"
+
+msgid "Users who bought from a category"
+msgstr "المستخدمون الذين اشتروا من إحدى الفئات"
+
+msgid "Category whose buyers will receive the email"
+msgstr "الفئة التي سيتلقى مشتروها البريد الإلكتروني"
+
+msgid ""
+"Every registered user who has bought this product will receive the email. "
+"Guest checkouts without an account are not included. Unsubscribed and "
+"suppressed addresses are always excluded."
+msgstr ""
+"سيتلقى كل مستخدم مسجل قام بشراء هذا المنتج البريد الإلكتروني. لا يتم تضمين "
+"عمليات تسجيل خروج الضيوف بدون حساب. يتم دائمًا استبعاد العناوين غير المشتركة"
+" والمحظورة."
+
+msgid ""
+"Every registered user who has bought any product from this category will "
+"receive the email. Guest checkouts without an account are not included. "
+"Unsubscribed and suppressed addresses are always excluded."
+msgstr ""
+"كل مستخدم مسجل قام بشراء أي منتج من هذه الفئة سيتلقى البريد الإلكتروني. لا "
+"يتم تضمين عمليات تسجيل خروج الضيوف بدون حساب. يتم دائمًا استبعاد العناوين "
+"غير المشتركة والمحظورة."
+
+msgid ""
+"Membership is recalculated when the campaign is sent. Pick a saved segment "
+"or create a new one below without leaving this screen."
+msgstr ""
+"يتم إعادة حساب العضوية عند إرسال الحملة. اختر شريحة محفوظة أو قم بإنشاء "
+"شريحة جديدة أدناه دون مغادرة هذه الشاشة."
+
+msgid ""
+"When you are ready, send the email from here or with the publish button: you"
+" will first see a summary of who receives it, when and with what settings, "
+"and nothing is sent until you confirm."
+msgstr ""
+"عندما تكون جاهزًا، أرسل البريد الإلكتروني من هنا أو باستخدام زر النشر: سترى "
+"أولاً ملخصًا لمن يستقبله ومتى وبأي إعدادات، ولن يتم إرسال أي شيء حتى تؤكد "
+"ذلك."
+
+msgid "Send the email"
+msgstr "أرسل البريد الإلكتروني"
+
+msgid "Review before sending"
+msgstr "المراجعة قبل الإرسال"
+
+msgid "Preparing the summary…"
+msgstr "تحضير الملخص..."
+
+msgid "Confirm and send"
+msgstr "تأكيد وإرسال"
+
+msgid ""
+"The summary could not be prepared, so nothing has been sent. Please try "
+"again."
+msgstr "تعذر إعداد الملخص، لذلك لم يتم إرسال أي شيء. يرجى المحاولة مرة أخرى."
+
+msgid "Recipients"
+msgstr "المستلمون"
+
+msgid "No recipients match this campaign right now."
+msgstr "لا يوجد مستلمون يطابقون هذه الحملة الآن."
+
+msgid "… and %d more"
+msgstr "... و%d المزيد"
+
+msgid "Reply to"
+msgstr "الرد على"
+
+msgid "Total recipients"
+msgstr "إجمالي المستلمين"
+
+msgid "From"
+msgstr "من"
+
+msgid "Distribution"
+msgstr "التوزيع"
+
+msgid "%d user selected"
+msgid_plural "%d users selected"
+msgstr[0] "تم تحديد مستخدمي %d"
+msgstr[1] "تم تحديد مستخدم %d"
+msgstr[2] "تم تحديد مستخدمي %d"
+msgstr[3] "تم تحديد مستخدمي %d"
+msgstr[4] "تم تحديد مستخدمي %d"
+msgstr[5] "تم تحديد مستخدمي %d"
+
+msgid "Scheduled for %s."
+msgstr "المقرر ل%s."
+
+msgid "Only inside the campaign time window: from %1$s to %2$s."
+msgstr "فقط داخل النافذة الزمنية للحملة: من %1$s إلى %2$s."
+
+msgid ""
+"This campaign was already sent: publishing it again will not send it a "
+"second time."
+msgstr ""
+"تم إرسال هذه الحملة بالفعل: نشرها مرة أخرى لن يؤدي إلى إرسالها مرة أخرى."
+
+msgid "This campaign is already in the sending queue."
+msgstr "هذه الحملة موجودة بالفعل في قائمة انتظار الإرسال."
+
+msgid "Immediately, as soon as you confirm."
+msgstr "على الفور، بمجرد التأكد."
+
+msgid "It joins the sending queue as soon as you confirm."
+msgstr "ينضم إلى قائمة انتظار الإرسال بمجرد التأكيد."
+
+msgid "It joins the sending queue at the scheduled time, %s."
+msgstr "فإنه ينضم إلى قائمة انتظار الإرسال في الوقت المحدد، %s."
+
+msgid ""
+"The sending queue is currently paused; it is projected to resume on %s."
+msgstr ""
+"قائمة انتظار الإرسال متوقفة مؤقتًا حاليًا؛ ومن المتوقع أن يتم استئنافه على "
+"%s."
+
+msgid "Projected sending: all emails in the first queue run, at %s."
+msgstr ""
+"الإرسال المتوقع: يتم تشغيل كافة رسائل البريد الإلكتروني الموجودة في قائمة "
+"الانتظار الأولى، على %s."
+
+msgid "Projected sending: first email (%1$s), last email (%2$s)."
+msgstr ""
+"الإرسال المتوقع: البريد الإلكتروني الأول (%1$s)، البريد الإلكتروني الأخير "
+"(%2$s)."
+
+msgid "%d email is already waiting in the queue ahead of this campaign."
+msgid_plural ""
+"%d emails are already waiting in the queue ahead of this campaign."
+msgstr[0] ""
+"رسائل البريد الإلكتروني %d تنتظر بالفعل في قائمة الانتظار قبل هذه الحملة."
+msgstr[1] ""
+"البريد الإلكتروني %d ينتظر بالفعل في قائمة الانتظار قبل هذه الحملة."
+msgstr[2] ""
+"رسائل البريد الإلكتروني %d تنتظر بالفعل في قائمة الانتظار قبل هذه الحملة."
+msgstr[3] ""
+"رسائل البريد الإلكتروني %d تنتظر بالفعل في قائمة الانتظار قبل هذه الحملة."
+msgstr[4] ""
+"رسائل البريد الإلكتروني %d تنتظر بالفعل في قائمة الانتظار قبل هذه الحملة."
+msgstr[5] ""
+"رسائل البريد الإلكتروني %d تنتظر بالفعل في قائمة الانتظار قبل هذه الحملة."
+
+msgid ""
+"Sending limits applied: at most %1$d emails every 10 minutes and %2$d per "
+"day."
+msgstr ""
+"تم تطبيق حدود الإرسال: على الأكثر رسائل البريد الإلكتروني %1$d كل 10 دقائق "
+"و%2$d يوميًا."
+
+msgid ""
+"A/B test: a sample of %1$d recipients is sent first; the remaining %2$d "
+"recipients are queued after a %3$d-hour wait once the sample has been sent."
+msgid_plural ""
+"A/B test: a sample of %1$d recipients is sent first; the remaining %2$d "
+"recipients are queued after a %3$d-hour wait once the sample has been sent."
+msgstr[0] ""
+"اختبار A/B: يتم إرسال عينة من مستلمي %1$d أولاً؛ يتم وضع مستلمي %2$d "
+"المتبقين في قائمة الانتظار بعد انتظار %3$d لمدة ساعة بمجرد إرسال العينة."
+msgstr[1] ""
+"اختبار A/B: يتم إرسال عينة من مستلمي %1$d أولاً؛ يتم وضع مستلمي %2$d "
+"المتبقين في قائمة الانتظار بعد انتظار %3$d لمدة ساعة بمجرد إرسال العينة."
+msgstr[2] ""
+"اختبار A/B: يتم إرسال عينة من مستلمي %1$d أولاً؛ يتم وضع مستلمي %2$d "
+"المتبقين في قائمة الانتظار بعد انتظار %3$d لمدة ساعة بمجرد إرسال العينة."
+msgstr[3] ""
+"اختبار A/B: يتم إرسال عينة من مستلمي %1$d أولاً؛ يتم وضع مستلمي %2$d "
+"المتبقين في قائمة الانتظار بعد انتظار %3$d لمدة ساعة بمجرد إرسال العينة."
+msgstr[4] ""
+"اختبار A/B: يتم إرسال عينة من مستلمي %1$d أولاً؛ يتم وضع مستلمي %2$d "
+"المتبقين في قائمة الانتظار بعد انتظار %3$d لمدة ساعة بمجرد إرسال العينة."
+msgstr[5] ""
+"اختبار A/B: يتم إرسال عينة من مستلمي %1$d أولاً؛ يتم وضع مستلمي %2$d "
+"المتبقين في قائمة الانتظار بعد انتظار %3$d لمدة ساعة بمجرد إرسال العينة."
+
+msgid ""
+"%d recipient falls outside the campaign time window and would not receive "
+"the email."
+msgid_plural ""
+"%d recipients fall outside the campaign time window and would not receive "
+"the email."
+msgstr[0] ""
+"يقع مستلمو %d خارج الإطار الزمني للحملة ولن يتلقوا البريد الإلكتروني."
+msgstr[1] ""
+"يقع مستلم %d خارج الإطار الزمني للحملة ولن يتلقى البريد الإلكتروني."
+msgstr[2] ""
+"يقع مستلمو %d خارج الإطار الزمني للحملة ولن يتلقوا البريد الإلكتروني."
+msgstr[3] ""
+"يقع مستلمو %d خارج الإطار الزمني للحملة ولن يتلقوا البريد الإلكتروني."
+msgstr[4] ""
+"يقع مستلمو %d خارج الإطار الزمني للحملة ولن يتلقوا البريد الإلكتروني."
+msgstr[5] ""
+"يقع مستلمو %d خارج الإطار الزمني للحملة ولن يتلقوا البريد الإلكتروني."
+
+msgid "Outside the time window"
+msgstr "خارج نافذة الوقت"
+
+msgid "Repeatedly: %s."
+msgstr "مرارا وتكرارا: %s."
+
+msgid "Each time new content is published."
+msgstr "في كل مرة يتم نشر محتوى جديد."
+
+msgid "From time to time: %s."
+msgstr "من وقت لآخر: %s."
+
+msgid "On the specific date pattern chosen in the campaign settings."
+msgstr "على نمط التاريخ المحدد الذي تم اختياره في إعدادات الحملة."
+
+msgid "When new content is published, as configured in the campaign settings."
+msgstr "عند نشر محتوى جديد، كما تم تكوينه في إعدادات الحملة."
+
+msgid "When a new user registers, after a delay of %1$s %2$s."
+msgstr "عندما يقوم مستخدم جديد بالتسجيل، بعد تأخير %1$s %2$s."
+
+msgid "When a new user registers."
+msgstr "عندما يسجل مستخدم جديد."
+
+msgid "When a visitor subscribes to the newsletter."
+msgstr "عندما يشترك الزائر في النشرة الإخبارية."
+
+msgid "After each purchase, with a delay of %1$s %2$s."
+msgstr "بعد كل عملية شراء، مع تأخير %1$s %2$s."
+
+msgid "After each purchase."
+msgstr "بعد كل عملية شراء."
+
+msgid "After a cart is abandoned, with a delay of %1$s %2$s."
+msgstr "بعد ترك العربة، مع تأخير %1$s %2$s."
+
+msgid "After a cart is abandoned."
+msgstr "بعد ترك العربة."
+
+msgid "When it is triggered from code, once per recipient."
+msgstr "عندما يتم تشغيله من التعليمات البرمجية، مرة واحدة لكل مستلم."
+
+msgid "When it is triggered from code."
+msgstr "عندما يتم تشغيله من التعليمات البرمجية."
+
+msgid "When a user requests it."
+msgstr "عندما يطلب المستخدم ذلك."
+
+msgid "According to the campaign type settings."
+msgstr "وفقًا لإعدادات نوع الحملة."
+
+msgid "MailPN email template"
+msgstr "قالب البريد الإلكتروني MailPN"
+
+msgid "Segment created and selected."
+msgstr "تم إنشاء المقطع واختياره."
+
+msgid ""
+"The segment could not be created. Please review the conditions and try "
+"again."
+msgstr "لا يمكن إنشاء المقطع. يرجى مراجعة الشروط والمحاولة مرة أخرى."
+
+msgid "The segment could not be saved. Please try again."
+msgstr "لا يمكن حفظ المقطع. يرجى المحاولة مرة أخرى."
+
+msgid "Create new segment"
+msgstr "إنشاء شريحة جديدة"
+
+msgid "Enabled"
+msgstr "ممكّن"
+
+msgid "Disabled"
+msgstr "معطل"
+
+msgid "Managed in UsersPN settings"
+msgstr "تدار في إعدادات UsersPN"
+
+msgid ""
+"While test mode is on, no provider is contacted, email included. Every "
+"would-be send is recorded in the send log of the Notification channels page "
+"with status \"test\"."
+msgstr ""
+"أثناء تشغيل وضع الاختبار، لا يتم الاتصال بموفر الخدمة، بما في ذلك البريد "
+"الإلكتروني. يتم تسجيل كل إرسال محتمل في سجل الإرسال الخاص بصفحة قنوات "
+"الإشعارات بالحالة \"اختبار\"."
+
+msgid ""
+"Channels the PN suite uses for transactional notifications. Per-user "
+"preferences and destinations stay in UsersPN; this section holds the channel"
+" switches, the test mode, the MailPN sending extras and, while UsersPN is "
+"not active, the fallback credentials."
+msgstr ""
+"القنوات التي يستخدمها جناح PN لإشعارات المعاملات. تبقى التفضيلات والوجهات "
+"لكل مستخدم في UsersPN؛ يحتوي هذا القسم على مفاتيح القناة، ووضع الاختبار، "
+"وإضافات إرسال MailPN، وبيانات الاعتماد الاحتياطية، عندما لا يكون UsersPN "
+"نشطًا."
+
+msgid "Create segment"
+msgstr "إنشاء شريحة"
+
+msgid "Add condition"
+msgstr "إضافة شرط"
+
+msgid "Subscribers now:"
+msgstr "المشتركون الآن:"
+
+msgid "All conditions (AND)"
+msgstr "جميع الشروط (و)"
+
+msgid "Any condition (OR)"
+msgstr "أي شرط (أو)"
+
+msgid "Match"
+msgstr "مباراة"
+
+msgid "Segment name"
+msgstr "اسم الجزء"
+
+msgid "When"
+msgstr "متى"
+
+msgid "utm_campaign (optional)"
+msgstr "utm_campaign (اختياري)"
+
+msgid ""
+"Leave empty to use the campaign title slug. Global UTM and attribution "
+"settings live under MailPN > Campaign features."
+msgstr ""
+"اتركه فارغًا لاستخدام سبيكة عنوان الحملة. توجد إعدادات UTM العالمية والإحالة"
+" ضمن MailPN > ميزات الحملة."
+
+msgid "A/B test the subject line"
+msgstr "اختبار أ/ب في سطر الموضوع"
+
+msgid ""
+"One-time campaigns only. Subject A is the campaign subject (or its title "
+"when no subject is set). A sample of recipients receives A or B first; after"
+" the wait window the rest automatically receives the winner. Suppression, "
+"unsubscribe and sending limits apply as in a normal send."
+msgstr ""
+"حملات لمرة واحدة فقط. الموضوع أ هو موضوع الحملة (أو عنوانها في حالة عدم "
+"تحديد أي موضوع). عينة من المستلمين تتلقى A أو B أولاً؛ بعد نافذة الانتظار، "
+"يتلقى الباقي الفائز تلقائيًا. يتم تطبيق حدود القمع وإلغاء الاشتراك والإرسال "
+"كما هو الحال في الإرسال العادي."
+
+msgid "Subject B"
+msgstr "الموضوع ب"
+
+msgid "Test sample (%)"
+msgstr "عينة الاختبار (٪)"
+
+msgid "Winning metric"
+msgstr "مقياس الفوز"
+
+msgid "Click rate"
+msgstr "معدل النقر"
+
+msgid "Wait (hours)"
+msgstr "الانتظار (ساعات)"
+
+msgid "Test state:"
+msgstr "حالة الاختبار:"
+
+msgid "too few recipients for a split, sent with subject A."
+msgstr "عدد قليل جدًا من المستلمين للتقسيم، تم إرسالهم مع الموضوع أ."
+
+msgid "winner: %s"
+msgstr "الفائز: %s"
+
+msgid ""
+"A: %1$d sent, %2$d opens, %3$d clicks. B: %4$d sent, %5$d opens, %6$d "
+"clicks."
+msgstr ""
+"ج: تم إرسال %1$d، وفتح %2$d، ونقرات %3$d. ب: تم ​​إرسال %4$d، ويفتح %5$d، "
+"وينقر %6$d."
+
+msgid "Decide winner now and send the rest"
+msgstr "قرر الفائز الآن وأرسل الباقي"
+
+msgid "Reset test (allow a new A/B test on next send)"
+msgstr ""
+"إعادة تعيين الاختبار (السماح بإجراء اختبار A/B جديد عند الإرسال التالي)"
+
+msgid "Global UTM and attribution settings"
+msgstr "إعدادات UTM العالمية والإسناد"
+
+msgid ""
+"Alternative subject for the A/B test. A sample of the recipients (the test "
+"sample percentage below) is split evenly between subject A — the campaign "
+"subject in Campaign details, or the campaign title when you leave it empty —"
+" and this subject B. After the wait, the subject with the better rate for "
+"the winning metric (opens or clicks) is automatically sent to the remaining "
+"recipients."
+msgstr ""
+"موضوع بديل لاختبار A/B. يتم تقسيم عينة من المستلمين (النسبة المئوية لعينة "
+"الاختبار أدناه) بالتساوي بين الموضوع أ — موضوع الحملة في تفاصيل الحملة، أو "
+"عنوان الحملة عندما تتركه فارغًا — وهذا الموضوع ب. بعد الانتظار، يتم إرسال "
+"الموضوع ذو المعدل الأفضل للمقياس الفائز (الفتح أو النقرات) تلقائيًا إلى "
+"المستلمين المتبقين."
+
+msgid "Simulate send"
+msgstr "محاكاة الإرسال"
+
+msgid "This is a simulation: nothing will be sent."
+msgstr "هذه محاكاة: لن يتم إرسال أي شيء."
+
+msgid ""
+"Leave empty to use the campaign title slug. Global UTM and attribution "
+"settings live in the Campaign features section of MailPN Settings."
+msgstr ""
+"اتركه فارغًا لاستخدام سبيكة عنوان الحملة. توجد إعدادات UTM العالمية والإحالة"
+" في قسم ميزات الحملة في إعدادات MailPN."
+
+msgid "%1$d user(s) have been assigned the %2$s role."
+msgstr "تم تعيين مستخدم (مستخدمي) %1$d لدور %2$s."
+
+msgid "%1$d user(s) have been removed from the %2$s role."
+msgstr "تمت إزالة مستخدم (مستخدمي) %1$d من دور %2$s."
+
+msgid "%d items"
+msgstr "عناصر %d"
+
+msgid "%s decoration"
+msgstr "زخرفة %s"
+
+msgid "@%s"
+msgstr "@%s"
+
+msgid ""
+"A campaign click stores a signed first-party cookie (mailpn_attr, campaign "
+"id only, no personal data; last click wins). Checkout copies the campaign to"
+" the order. Disclose this cookie in your cookie policy."
+msgstr ""
+"تقوم نقرة الحملة بتخزين ملف تعريف ارتباط الطرف الأول الموقع (mailpn_attr، "
+"معرف الحملة فقط، لا توجد بيانات شخصية؛ النقرة الأخيرة هي التي تفوز). يقوم "
+"Checkout بنسخ الحملة حسب الطلب. قم بالكشف عن ملف تعريف الارتباط هذا في سياسة"
+" ملفات تعريف الارتباط الخاصة بك."
+
+msgid ""
+"A consent source is required (where consent was captured, e.g. \"checkout-"
+"form\")."
+msgstr ""
+"مطلوب مصدر موافقة (حيث تم الحصول على الموافقة، على سبيل المثال، \"نموذج "
+"الخروج\")."
+
+msgid "A valid email address is required."
+msgstr "مطلوب عنوان بريد إلكتروني صالح."
+
+msgid "A/B subject tests"
+msgstr "اختبارات الموضوع أ/ب"
+
+msgid "AC List #%d"
+msgstr "قائمة التيار المتردد #%d"
+
+msgid ""
+"AI crawlers are not blocked by default. To opt out, block them in "
+"robots.txt, for example:"
+msgstr ""
+"لا يتم حظر برامج زحف الذكاء الاصطناعي بشكل افتراضي. لإلغاء الاشتراك، قم "
+"بحظرها في ملف robots.txt، على سبيل المثال:"
+
+msgid "AI integration settings saved."
+msgstr "تم حفظ إعدادات تكامل الذكاء الاصطناعي."
+
+msgid "AI integrations"
+msgstr "تكاملات الذكاء الاصطناعي"
+
+msgid "AI search summary"
+msgstr "ملخص بحث الذكاء الاصطناعي"
+
+msgid "API Key: %s"
+msgstr "مفتاح API: %s"
+
+msgid "API URL must use HTTPS."
+msgstr "يجب أن يستخدم عنوان URL لواجهة برمجة التطبيقات HTTPS."
+
+msgid "API credentials not configured."
+msgstr "لم يتم تكوين بيانات اعتماد API."
+
+msgid "API key is not configured."
+msgstr "لم يتم تكوين مفتاح API."
+
+msgid "Abilities and endpoints"
+msgstr "القدرات ونقاط النهاية"
+
+msgid ""
+"Abilities provided by the PN Suite plugins (MailPN, PN Customers Manager, "
+"UsersPN, PN Tasks Manager, PN Cookies Manager, PN Learning Manager)."
+msgstr ""
+"القدرات التي توفرها مكونات PN Suite الإضافية (MailPN، PN Customers Manager، "
+"UsersPN، PN Tasks Manager، PN Cookies Manager، PN Learning Manager)."
+
+msgid "Ability"
+msgstr "القدرة"
+
+msgid ""
+"Activate WooCommerce to see orders and revenue attributed to campaigns."
+msgstr "قم بتنشيط WooCommerce لرؤية الطلبات والإيرادات المنسوبة إلى الحملات."
+
+msgid "ActiveCampaign"
+msgstr "ActiveCampaign"
+
+msgid "ActiveCampaign API Key"
+msgstr "مفتاح ActiveCampaign API"
+
+msgid "ActiveCampaign API URL"
+msgstr "عنوان URL لواجهة برمجة التطبيقات ActiveCampaign"
+
+msgid "ActiveCampaign API error %1$d: %2$s"
+msgstr "خطأ واجهة برمجة التطبيقات ActiveCampaign %1$d: %2$s"
+
+msgid "ActiveCampaign Connection"
+msgstr "اتصال ActiveCampaign"
+
+msgid "ActiveCampaign List"
+msgstr "قائمة ActiveCampaign"
+
+msgid "Add MailPN subscriber"
+msgstr "إضافة مشترك MailPN"
+
+msgid ""
+"Add a TXT record at \"_dmarc.%1$s\" with value: \"v=DMARC1; p=none; "
+"rua=mailto:%2$s\""
+msgstr "أضف سجل TXT في \"_dmarc.%1$s\" بالقيمة: \"v=DMARC1; p=none; rua=mailto:%2$s\""
+
+msgid "Add new Campaign"
+msgstr "إضافة حملة جديدة"
+
+msgid "Add new Sending"
+msgstr "إضافة إرسال جديد"
+
+msgid ""
+"Add utm_source, utm_medium and utm_campaign to campaign links when sending"
+msgstr "أضف utm_source وutm_medium وutm_campaign إلى روابط الحملة عند الإرسال"
+
+msgid "Address (for example: comercial@%s)"
+msgstr "العنوان (على سبيل المثال: comercial@%s)"
+
+msgid "Address (for example: info@%s)"
+msgstr "العنوان (على سبيل المثال: info@%s)"
+
+msgid ""
+"Agency reports: branded printable HTML (Print to PDF) with cookie-consent "
+"aggregates and the CRM pipeline"
+msgstr ""
+"تقارير الوكالة: HTML قابل للطباعة يحمل علامة تجارية (طباعة إلى PDF) مع "
+"مجاميع الموافقة على ملفات تعريف الارتباط وخط أنابيب CRM"
+
+msgid "All Campaigns"
+msgstr "جميع الحملات"
+
+msgid "All Sendings"
+msgstr "جميع الإرساليات"
+
+msgid "All http(s) links"
+msgstr "جميع روابط http(s)."
+
+msgid "All source plugins"
+msgstr "جميع الإضافات المصدر"
+
+msgid "Almost done: check your inbox and confirm your subscription."
+msgstr "لقد أوشكت على الانتهاء: تحقق من بريدك الوارد وأكد اشتراكك."
+
+msgid "Always on"
+msgstr "دائما على"
+
+msgid "Always require PN Cookies Manager consent"
+msgstr "اطلب دائمًا موافقة PN Cookies Manager"
+
+msgid "Amount"
+msgstr "المبلغ"
+
+msgid "Apply to"
+msgstr "تنطبق على"
+
+msgid "Are you sure you want to delete this list? Members will be unlinked."
+msgstr "هل أنت متأكد أنك تريد حذف هذه القائمة؟ سيتم إلغاء ربط الأعضاء."
+
+msgid "Ascending"
+msgstr "تصاعدي"
+
+msgid "At most once a month"
+msgstr "على الأكثر مرة واحدة في الشهر"
+
+msgid "At most once a week"
+msgstr "على الأكثر مرة واحدة في الأسبوع"
+
+msgid "Attribute WooCommerce orders to the campaign that brought the buyer"
+msgstr "قم بإسناد أوامر WooCommerce إلى الحملة التي جلبت المشتري"
+
+msgid "Attributes found in Brevo"
+msgstr "السمات الموجودة في Brevo"
+
+msgid "Attribution"
+msgstr "الإسناد"
+
+msgid "Attribution window (days)"
+msgstr "فترة الإحالة (بالأيام)"
+
+msgid ""
+"Auto: require PN Cookies Manager analytics/advertising consent when "
+"available"
+msgstr ""
+"تلقائي: يتطلب موافقة على تحليلات/إعلانات PN Cookies Manager عندما تكون متاحة"
+
+msgid "Automatic (in season)"
+msgstr "تلقائي (في الموسم)"
+
+msgid "Automatic UTM"
+msgstr "UTM التلقائي"
+
+msgid ""
+"Automatic UTM parameters on campaign links, WooCommerce revenue attribution "
+"per campaign, and A/B subject testing (configured per campaign in the "
+"campaign editor)."
+msgstr ""
+"معلمات UTM التلقائية على روابط الحملة، وإحالة إيرادات WooCommerce لكل حملة، "
+"واختبار موضوع A/B (يتم تكوينه لكل حملة في محرر الحملة)."
+
+msgid ""
+"Automatic shows it from %1$s to %2$s. Always on shows it all year. Off never"
+" shows it."
+msgstr ""
+"يعرضها تلقائيًا من %1$s إلى %2$s. دائما يظهر ذلك طوال العام. إيقاف لا يظهر "
+"ذلك أبدًا."
+
+msgid ""
+"Automation hooks for the PN suite: pn_automation_trigger fires with "
+"mailpn.campaign_opened, mailpn.campaign_clicked and "
+"mailpn.subscriber_confirmed (IDs and timestamps only, no personal data)."
+msgstr ""
+"خطافات الأتمتة لمجموعة PN: يتم تشغيل pn_automation_trigger مع "
+"mailpn.campaign_opened وmailpn.campaign_clicked وmailpn.subscriber_confirmed"
+" (المعرفات والطوابع الزمنية فقط، لا توجد بيانات شخصية)."
+
+msgid "Bought from category"
+msgstr "تم شراؤها من الفئة"
+
+msgid "Bought product"
+msgstr "اشترى المنتج"
+
+msgid "Bounce rate (%s)"
+msgstr "معدل الارتداد (%s)"
+
+msgid "Bounced"
+msgstr "ارتد"
+
+msgid "Bounced (%s)"
+msgstr "ارتدت (%s)"
+
+msgid "Brevo"
+msgstr "Brevo"
+
+msgid "Brevo API Key"
+msgstr "مفتاح Brevo API"
+
+msgid "Brevo API error %1$d: %2$s"
+msgstr "خطأ واجهة برمجة التطبيقات Brevo %1$d: %2$s"
+
+msgid "Brevo Connection"
+msgstr "اتصال Brevo"
+
+msgid "Brevo List"
+msgstr "قائمة Brevo"
+
+msgid "Brevo List %s"
+msgstr "قائمة Brevo %s"
+
+msgid "Button text"
+msgstr "نص الزر"
+
+msgid "Campaign"
+msgstr "حملة"
+
+msgid "Campaign already imported: %s"
+msgstr "تم استيراد الحملة بالفعل: %s"
+
+msgid "Campaign details"
+msgstr "تفاصيل الحملة"
+
+msgid "Campaign feature settings saved."
+msgstr "تم حفظ إعدادات ميزات الحملة."
+
+msgid "Campaign features"
+msgstr "مميزات الحملة"
+
+msgid "Campaign features: UTM & A/B subject test"
+msgstr "ميزات الحملة: اختبار موضوع UTM وA/B"
+
+msgid "Campaign has no ID."
+msgstr "الحملة ليس لها معرف."
+
+msgid "Campaigns"
+msgstr "الحملات"
+
+msgid "Category"
+msgstr "الفئة"
+
+msgid "Check MailPN suppression list"
+msgstr "تحقق من قائمة القمع MailPN"
+
+msgid "Checking MailPoet..."
+msgstr "جارٍ التحقق من MailPoet..."
+
+msgid "Checking connection..."
+msgstr "جارٍ التحقق من الاتصال..."
+
+msgid "Christmas"
+msgstr "عيد الميلاد"
+
+msgid "Click to choose or drag and drop the file here"
+msgstr "انقر للاختيار أو اسحب الملف وأفلته هنا"
+
+msgid "Click to choose or drag and drop the files here"
+msgstr "انقر لاختيار الملفات أو سحبها وإسقاطها هنا"
+
+msgid "Clicked"
+msgstr "تم النقر عليه"
+
+msgid "Condition"
+msgstr "الحالة"
+
+msgid ""
+"Conditional automations for the CRM (field/operator/value conditions and "
+"trigger-wide gates) alongside your email journeys"
+msgstr ""
+"الأتمتة المشروطة لإدارة علاقات العملاء (شروط الحقل/المشغل/القيمة والبوابات "
+"على مستوى المشغل) جنبًا إلى جنب مع رحلات البريد الإلكتروني الخاصة بك"
+
+msgid "Conditions"
+msgstr "الشروط"
+
+msgid "Configure Mapping"
+msgstr "تكوين رسم الخرائط"
+
+msgid "Configure your ActiveCampaign API URL and Key in %s first."
+msgstr ""
+"قم بتكوين عنوان URL الخاص بواجهة برمجة التطبيقات ActiveCampaign والمفتاح في "
+"%s أولاً."
+
+msgid "Configure your Brevo API Key in %s first."
+msgstr "قم بتكوين مفتاح Brevo API الخاص بك في %s أولاً."
+
+msgid "Configure your Klaviyo API Key in %s first."
+msgstr "قم بتكوين مفتاح Klaviyo API الخاص بك في %s أولاً."
+
+msgid "Configure your Mailchimp API Key in %s first."
+msgstr "قم بتكوين مفتاح Mailchimp API الخاص بك في %s أولاً."
+
+msgid "Confirm subscription"
+msgstr "تأكيد الاشتراك"
+
+msgid "Confirm that you want to receive our emails."
+msgstr "أكد أنك تريد تلقي رسائل البريد الإلكتروني لدينا."
+
+msgid "Confirm your subscription to %s"
+msgstr "قم بتأكيد اشتراكك في %s"
+
+msgid "Confirmation link expiry (hours)"
+msgstr "انتهاء صلاحية رابط التأكيد (ساعات)"
+
+msgid "Connected"
+msgstr "متصل"
+
+msgid "Connection failed."
+msgstr "فشل الاتصال."
+
+msgid "Connection successful!"
+msgstr "تم الاتصال بنجاح!"
+
+msgid "Connection successful."
+msgstr "تم الاتصال بنجاح."
+
+msgid "Consent"
+msgstr "موافقة"
+
+msgid "Consent source"
+msgstr "مصدر الموافقة"
+
+msgid "Contacts"
+msgstr "اتصالات"
+
+msgid "Cookie category"
+msgstr "فئة ملفات تعريف الارتباط"
+
+msgid ""
+"Cookie consent is recorded per user when a logged-in visitor has given it in"
+" the PN Cookies Manager banner; subscribers with no record count as not "
+"granted."
+msgstr ""
+"يتم تسجيل موافقة ملفات تعريف الارتباط لكل مستخدم عندما يقدمها زائر مسجل "
+"الدخول في شعار PN Cookies Manager؛ المشتركون الذين ليس لديهم سجل يعتبرون غير"
+" ممنوحين."
+
+msgid "Cookies Manager"
+msgstr "مدير ملفات تعريف الارتباط"
+
+msgid "Copy %s shortcode"
+msgstr "انسخ الرمز القصير %s"
+
+msgid "Could not connect to MailPoet."
+msgstr "تعذر الاتصال بـ MailPoet."
+
+msgid "Could not parse ActiveCampaign API response."
+msgstr "تعذر تحليل استجابة ActiveCampaign API."
+
+msgid "Could not parse Brevo API response."
+msgstr "تعذر تحليل استجابة Brevo API."
+
+msgid "Could not parse Klaviyo API response."
+msgstr "تعذر تحليل استجابة Klaviyo API."
+
+msgid "Could not parse Mailchimp API response."
+msgstr "تعذر تحليل استجابة Mailchimp API."
+
+msgid "Create Distribution List"
+msgstr "إنشاء قائمة التوزيع"
+
+msgid "Create List"
+msgstr "إنشاء قائمة"
+
+msgid "Create a new segment instead"
+msgstr "أنشئ شريحة جديدة بدلاً من ذلك"
+
+msgid ""
+"Create credentials for agents under %s and send them as HTTP Basic auth."
+msgstr "أنشئ بيانات اعتماد للوكلاء ضمن %s وأرسلهم كمصادقة HTTP الأساسية."
+
+msgid "Create your first campaign"
+msgstr "أنشئ حملتك الأولى"
+
+msgid "Create your first campaign (MailPN > Campaigns > Add new)"
+msgstr "قم بإنشاء حملتك الأولى (MailPN > الحملات > إضافة جديد)"
+
+msgid "Create your first segment"
+msgstr "قم بإنشاء الجزء الأول الخاص بك"
+
+msgid "Created"
+msgstr "تم إنشاؤها"
+
+msgid "Created new user: %s"
+msgstr "تم إنشاء مستخدم جديد: %s"
+
+msgid "Customers Manager"
+msgstr "مدير العملاء"
+
+msgid "Decoration scope"
+msgstr "نطاق الديكور"
+
+msgid "Default content"
+msgstr "المحتوى الافتراضي"
+
+msgid "Default title"
+msgstr "العنوان الافتراضي"
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "Delete this segment?"
+msgstr "هل تريد حذف هذا المقطع؟"
+
+msgid "Descending"
+msgstr "تنازلي"
+
+msgid "Discovery index (public, schemas only)"
+msgstr "فهرس الاكتشاف (عام، المخططات فقط)"
+
+msgid "Distribution Lists"
+msgstr "قوائم التوزيع"
+
+msgid "Do you want to unsubscribe from our emails?"
+msgstr "هل تريد إلغاء الاشتراك من رسائل البريد الإلكتروني لدينا؟"
+
+msgid "Domain (for example: @%s)"
+msgstr "المجال (على سبيل المثال: @%s)"
+
+msgid "Done"
+msgstr "تم"
+
+msgid "Double opt-in"
+msgstr "الاشتراك المزدوج"
+
+msgid "Dynamic segment receiving the email"
+msgstr "شريحة ديناميكية تتلقى البريد الإلكتروني"
+
+msgid ""
+"Dynamic segments store only their conditions: membership is recalculated "
+"when a campaign is sent, so it always reflects current lists, tags, "
+"activity, purchases and consent. Suppressed addresses, pending double opt-in"
+" subscribers and users who turned notifications off are never included. Use "
+"a segment as a campaign destination with Email distribution = Dynamic "
+"segment in the campaign editor."
+msgstr ""
+"تقوم الشرائح الديناميكية بتخزين شروطها فقط: تتم إعادة حساب العضوية عند إرسال"
+" حملة، بحيث تعكس دائمًا القوائم والعلامات والأنشطة والمشتريات والموافقات "
+"الحالية. لا يتم أبدًا تضمين العناوين المحظورة والمشتركين في الاشتراك المزدوج"
+" والمستخدمين الذين قاموا بإيقاف تشغيل الإشعارات. استخدم شريحة كوجهة للحملة "
+"مع توزيع البريد الإلكتروني = الشريحة الديناميكية في محرر الحملة."
+
+msgid "Edit"
+msgstr "تحرير"
+
+msgid "Edit Campaign"
+msgstr "تحرير الحملة"
+
+msgid "Edit Sending"
+msgstr "تحرير الإرسال"
+
+msgid "Edit segment"
+msgstr "تحرير المقطع"
+
+msgid "Email activity"
+msgstr "نشاط البريد الإلكتروني"
+
+msgid "Email address is on the suppression list."
+msgstr "عنوان البريد الإلكتروني موجود في قائمة المنع."
+
+msgid "Email preferences"
+msgstr "تفضيلات البريد الإلكتروني"
+
+msgid "Email preferences for %s"
+msgstr "تفضيلات البريد الإلكتروني لـ %s"
+
+msgid "Email subject"
+msgstr "موضوع البريد الإلكتروني"
+
+msgid "Enable ActiveCampaign integration to import contacts and campaigns."
+msgstr "تمكين تكامل ActiveCampaign لاستيراد جهات الاتصال والحملات."
+
+msgid ""
+"Enable Brevo (formerly Sendinblue) integration to import contacts and "
+"campaigns."
+msgstr "تمكين تكامل Brevo (Sendinblue سابقًا) لاستيراد جهات الاتصال والحملات."
+
+msgid "Enable Klaviyo integration to import contacts and campaigns."
+msgstr "تمكين تكامل Klaviyo لاستيراد جهات الاتصال والحملات."
+
+msgid ""
+"Enable MailPoet integration to import subscribers and newsletters. Requires "
+"the MailPoet plugin to be active."
+msgstr ""
+"تمكين تكامل MailPoet لاستيراد المشتركين والنشرات الإخبارية. يتطلب أن يكون "
+"البرنامج المساعد MailPoet نشطًا."
+
+msgid "Enable Mailchimp integration to import contacts and campaigns."
+msgstr "تمكين تكامل Mailchimp لاستيراد جهات الاتصال والحملات."
+
+msgid "Enable abilities, REST endpoints, webhooks and llms.txt"
+msgstr "تمكين القدرات ونقاط نهاية REST وخطافات الويب وllms.txt"
+
+msgid "Enable the MailPoet integration in %s first."
+msgstr "قم بتمكين تكامل MailPoet في %s أولاً."
+
+msgid "Enter a secret"
+msgstr "أدخل سرا"
+
+msgid "Enter list name..."
+msgstr "أدخل اسم القائمة..."
+
+msgid "Errors"
+msgstr "أخطاء"
+
+msgid "Estimated completion: %1$s (%2$s)"
+msgstr "الاكتمال المقدر: %1$s (%2$s)"
+
+msgid "Event"
+msgstr "حدث"
+
+msgid "Every campaign"
+msgstr "كل حملة"
+
+msgid ""
+"Explicit consent is required: pass consent as boolean true only when the "
+"person consented to receive newsletters."
+msgstr ""
+"مطلوب موافقة صريحة: قم بتمرير الموافقة على أنها صحيحة منطقية فقط عندما يوافق"
+" الشخص على تلقي الرسائل الإخبارية."
+
+msgid "Filter"
+msgstr "تصفية"
+
+msgid "Filter by recipient"
+msgstr "التصفية حسب المستلم"
+
+msgid "Filter by source plugin"
+msgstr "التصفية حسب البرنامج المساعد المصدر"
+
+msgid "Filter by template"
+msgstr "التصفية حسب القالب"
+
+msgid "Filter by type"
+msgstr "تصفية حسب النوع"
+
+msgid "From email address"
+msgstr "من عنوان البريد الإلكتروني"
+
+msgid "From name"
+msgstr "من الاسم"
+
+msgid "Go to Imports page"
+msgstr "انتقل إلى صفحة الواردات"
+
+msgid "Granted"
+msgstr "منح"
+
+msgid "Halloween"
+msgstr "عيد الهالوين"
+
+msgid "Has bought anything"
+msgstr "لقد اشترى أي شيء"
+
+msgid "Has role"
+msgstr "له دور"
+
+msgid "Has tag"
+msgstr "لديه علامة"
+
+msgid "How often"
+msgstr "كم مرة"
+
+msgid "Import Complete"
+msgstr "اكتمل الاستيراد"
+
+msgid "Import History"
+msgstr "تاريخ الاستيراد"
+
+msgid "Import contacts and campaigns from external email marketing platforms."
+msgstr ""
+"استيراد جهات الاتصال والحملات من منصات التسويق عبر البريد الإلكتروني "
+"الخارجية."
+
+msgid "Import contacts and campaigns from your ActiveCampaign account."
+msgstr "استيراد جهات الاتصال والحملات من حساب ActiveCampaign الخاص بك."
+
+msgid "Import contacts and campaigns from your Brevo account."
+msgstr "استيراد جهات الاتصال والحملات من حساب Brevo الخاص بك."
+
+msgid "Import contacts and campaigns from your Klaviyo account."
+msgstr "استيراد جهات الاتصال والحملات من حساب Klaviyo الخاص بك."
+
+msgid "Import contacts and campaigns from your Mailchimp account."
+msgstr "استيراد جهات الاتصال والحملات من حساب Mailchimp الخاص بك."
+
+msgid "Import settings file"
+msgstr "استيراد ملف الإعدادات"
+
+msgid "Import subscribers and newsletters from your MailPoet plugin."
+msgstr ""
+"قم باستيراد المشتركين والنشرات الإخبارية من البرنامج المساعد MailPoet الخاص "
+"بك."
+
+msgid "Imported Campaign"
+msgstr "الحملة المستوردة"
+
+msgid "Imported Newsletter"
+msgstr "النشرة المستوردة"
+
+msgid "Imported campaign: %s"
+msgstr "الحملة المستوردة: %s"
+
+msgid "Imported campaigns"
+msgstr "الحملات المستوردة"
+
+msgid "Imported contacts"
+msgstr "جهات الاتصال المستوردة"
+
+msgid "Imported newsletter: %s"
+msgstr "النشرة الإخبارية المستوردة: %s"
+
+msgid "Imported newsletters"
+msgstr "النشرات الإخبارية المستوردة"
+
+msgid "Imported subscribers"
+msgstr "المشتركين المستوردين"
+
+msgid "Importing campaigns..."
+msgstr "جارٍ استيراد الحملات..."
+
+msgid "Importing contacts..."
+msgstr "جارٍ استيراد جهات الاتصال..."
+
+msgid "Importing newsletters..."
+msgstr "جارٍ استيراد الرسائل الإخبارية..."
+
+msgid "Importing subscribers..."
+msgstr "جارٍ استيراد المشتركين..."
+
+msgid "Importing..."
+msgstr "جارٍ الاستيراد..."
+
+msgid "Imports"
+msgstr "الواردات"
+
+msgid "In distribution list"
+msgstr "في قائمة التوزيع"
+
+msgid "Invalid ActiveCampaign API URL."
+msgstr "عنوان URL لواجهة برمجة التطبيقات ActiveCampaign غير صالح."
+
+msgid "Invalid Mailchimp API key format."
+msgstr "تنسيق مفتاح Mailchimp API غير صالح."
+
+msgid "Invalid email address."
+msgstr "عنوان البريد الإلكتروني غير صالح."
+
+msgid "Invalid import type."
+msgstr "نوع الاستيراد غير صالح."
+
+msgid "Invalid list."
+msgstr "قائمة غير صالحة."
+
+msgid "Invalid preferences link."
+msgstr "رابط التفضيلات غير صالح."
+
+msgid "Invalid tracking link."
+msgstr "رابط التتبع غير صالح."
+
+msgid "Invalid unsubscribe link."
+msgstr "رابط إلغاء الاشتراك غير صالح."
+
+msgid "Klaviyo"
+msgstr "Klaviyo"
+
+msgid "Klaviyo API error %1$d: %2$s"
+msgstr "خطأ واجهة برمجة التطبيقات Klaviyo %1$d: %2$s"
+
+msgid "Klaviyo Connection"
+msgstr "اتصال Klaviyo"
+
+msgid "Klaviyo List"
+msgstr "قائمة Klaviyo"
+
+msgid "Klaviyo List %s"
+msgstr "قائمة Klaviyo %s"
+
+msgid "Klaviyo Private API Key"
+msgstr "Klaviyo مفتاح API الخاص"
+
+msgid "LMS with online courses, quizzes and certificates."
+msgstr "LMS مع دورات واختبارات وشهادات عبر الإنترنت."
+
+msgid "Last import"
+msgstr "آخر استيراد"
+
+msgid "Learning Manager"
+msgstr "مدير التعلم"
+
+msgid ""
+"Let AI search engines and user agents discover and safely operate MailPN: "
+"WordPress Abilities, REST endpoints with OpenAPI discovery, signed outgoing "
+"webhooks and a virtual llms.txt. Authenticate agents with WordPress "
+"Application Passwords; write abilities always require an authenticated user "
+"with the right capability, and no personal data is exposed anonymously."
+msgstr ""
+"اسمح لمحركات بحث الذكاء الاصطناعي ووكلاء المستخدم باكتشاف MailPN وتشغيلها "
+"بأمان: قدرات WordPress ونقاط نهاية REST مع اكتشاف OpenAPI وخطافات الويب "
+"الصادرة الموقعة وملف llms.txt الافتراضي. مصادقة الوكلاء باستخدام كلمات مرور "
+"التطبيق WordPress؛ تتطلب قدرات الكتابة دائمًا مستخدمًا معتمدًا يتمتع بالقدرة"
+" المناسبة، ولا يتم الكشف عن أي بيانات شخصية بشكل مجهول."
+
+msgid ""
+"Links that already carry a utm_* parameter keep their own value for that "
+"parameter. Unsubscribe, view-in-browser and tracking links are never "
+"decorated; with click tracking on, the UTM parameters travel inside the "
+"signed destination URL."
+msgstr ""
+"الروابط التي تحمل بالفعل معلمة utm_* تحتفظ بقيمتها الخاصة لتلك المعلمة. لا "
+"يتم تزيين روابط إلغاء الاشتراك والعرض في المتصفح والتتبع أبدًا؛ مع تشغيل "
+"تتبع النقرات، تنتقل معلمات UTM داخل عنوان URL المقصود الموقع."
+
+msgid "Links to this site only"
+msgstr "روابط لهذا الموقع فقط"
+
+msgid "List Name"
+msgstr "اسم القائمة"
+
+msgid "List name is required."
+msgstr "اسم القائمة مطلوب."
+
+msgid "Lists"
+msgstr "القوائم"
+
+msgid "Lists and topics"
+msgstr "القوائم والمواضيع"
+
+msgid "Loading data from ActiveCampaign..."
+msgstr "جارٍ تحميل البيانات من ActiveCampaign..."
+
+msgid "Loading data from Brevo..."
+msgstr "جارٍ تحميل البيانات من Brevo..."
+
+msgid "Loading data from Klaviyo..."
+msgstr "جارٍ تحميل البيانات من Klaviyo..."
+
+msgid "Loading data from MailPoet..."
+msgstr "جارٍ تحميل البيانات من MailPoet..."
+
+msgid "Loading data from Mailchimp..."
+msgstr "جارٍ تحميل البيانات من Mailchimp..."
+
+msgid "Loading history..."
+msgstr "جارٍ تحميل السجل..."
+
+msgid "Loading lists and tags..."
+msgstr "جارٍ تحميل القوائم والعلامات..."
+
+msgid "Loading lists..."
+msgstr "جارٍ تحميل القوائم..."
+
+msgid "Loading members..."
+msgstr "جارٍ تحميل الأعضاء..."
+
+msgid "MC List %s"
+msgstr "قائمة MC %s"
+
+msgid "MP List #%d"
+msgstr "قائمة النائب #%d"
+
+msgid "Mail Manager"
+msgstr "مدير البريد"
+
+msgid "Mail Manager Settings"
+msgstr "إعدادات مدير البريد"
+
+msgid "MailPN"
+msgstr "MailPN"
+
+msgid "MailPN Role"
+msgstr "دور MailPN"
+
+msgid "MailPN campaign or automation"
+msgstr "حملة MailPN أو الأتمتة"
+
+msgid "MailPN campaign statistics"
+msgstr "إحصائيات حملة MailPN"
+
+msgid "MailPN campaign:"
+msgstr "حملة MailPN:"
+
+msgid ""
+"MailPN free stays complete: every current feature keeps working without Pro,"
+" with nothing locked, time-limited or quota-limited."
+msgstr ""
+"يظل MailPN المجاني مكتملًا: تستمر كل ميزة حالية في العمل بدون Pro، مع عدم "
+"وجود أي شيء مقفل أو محدد المدة أو الحصص المحدودة."
+
+msgid "MailPN newsletter"
+msgstr "النشرة الإخبارية MailPN"
+
+msgid "MailPN sending record"
+msgstr "MailPN إرسال السجل"
+
+msgid "MailPoet"
+msgstr "MailPoet"
+
+msgid "MailPoet Connection"
+msgstr "اتصال MailPoet"
+
+msgid "MailPoet List"
+msgstr "قائمة MailPoet"
+
+msgid "MailPoet active"
+msgstr "MailPoet نشط"
+
+msgid "MailPoet integration not enabled."
+msgstr "لم يتم تمكين تكامل MailPoet."
+
+msgid "MailPoet is active and responding!"
+msgstr "MailPoet نشط ومستجيب!"
+
+msgid "MailPoet newsletters table not found."
+msgstr "لم يتم العثور على جدول الرسائل الإخبارية MailPoet."
+
+msgid "MailPoet plugin is not active."
+msgstr "البرنامج المساعد MailPoet غير نشط."
+
+msgid "Mailchimp"
+msgstr "Mailchimp"
+
+msgid "Mailchimp API Key"
+msgstr "مفتاح Mailchimp API"
+
+msgid "Mailchimp API error %1$d: %2$s"
+msgstr "خطأ واجهة برمجة التطبيقات Mailchimp %1$d: %2$s"
+
+msgid "Mailchimp Audience"
+msgstr "الجمهور Mailchimp"
+
+msgid "Mailchimp Connection"
+msgstr "اتصال Mailchimp"
+
+msgid "Manage email preferences"
+msgstr "إدارة تفضيلات البريد الإلكتروني"
+
+msgid ""
+"Manage which users have the MailPN role. Users with this role can manage "
+"email campaigns and settings."
+msgstr ""
+"إدارة المستخدمين الذين لديهم دور MailPN. يمكن للمستخدمين الذين لديهم هذا "
+"الدور إدارة حملات البريد الإلكتروني وإعداداته."
+
+msgid "Manage your email preferences"
+msgstr "إدارة تفضيلات البريد الإلكتروني الخاصة بك"
+
+msgid "Manual"
+msgstr "دليل"
+
+msgid "Map ActiveCampaign Lists to WordPress Roles"
+msgstr "قم بتعيين قوائم ActiveCampaign إلى أدوار WordPress"
+
+msgid "Map Brevo Lists to WordPress Roles"
+msgstr "قم بتعيين قوائم Brevo إلى أدوار WordPress"
+
+msgid "Map Klaviyo Lists to WordPress Roles"
+msgstr "قم بتعيين قوائم Klaviyo إلى أدوار WordPress"
+
+msgid "Map MailPoet Lists to WordPress Roles"
+msgstr "قم بتعيين قوائم MailPoet إلى أدوار WordPress"
+
+msgid "Map Mailchimp Audiences to WordPress Roles"
+msgstr "قم بتعيين جماهير Mailchimp إلى أدوار WordPress"
+
+msgid ""
+"Master switch for this plugin's seasonal decorations. When it is on, the "
+"decoration of the current period is applied automatically on its dates. "
+"Below you can also force one decoration all year or turn a period off."
+msgstr ""
+"مفتاح رئيسي للزينة الموسمية لهذا البرنامج المساعد. عند تشغيله، يتم تطبيق "
+"زخرفة الفترة الحالية تلقائيًا على تواريخها. أدناه يمكنك أيضًا فرض زخرفة "
+"واحدة طوال العام أو إيقاف فترة."
+
+msgid "Members"
+msgstr "الأعضاء"
+
+msgid ""
+"Membership is recalculated when the campaign is sent. Create segments under "
+"MailPN > Segments & preferences."
+msgstr ""
+"يتم إعادة حساب العضوية عند إرسال الحملة. أنشئ شرائح ضمن MailPN > الشرائح "
+"والتفضيلات."
+
+msgid "Monitor email activity under MailPN > Statistics"
+msgstr "مراقبة نشاط البريد الإلكتروني ضمن MailPN > الإحصائيات"
+
+msgid "More coming soon"
+msgstr "المزيد قريبا"
+
+msgid "More import sources will be available in future updates."
+msgstr "المزيد من مصادر الاستيراد ستكون متاحة في التحديثات المستقبلية."
+
+msgid "Name"
+msgstr "الاسم"
+
+msgid "Network error. Please try again."
+msgstr "خطأ في الشبكة. يرجى المحاولة مرة أخرى."
+
+msgid "Never require consent (first-party cookie)"
+msgstr "لا تطلب الموافقة مطلقًا (ملف تعريف ارتباط الطرف الأول)"
+
+msgid "New Import"
+msgstr "استيراد جديد"
+
+msgid "New segment"
+msgstr "شريحة جديدة"
+
+msgid "Newsletter already imported: %s"
+msgstr "الرسالة الإخبارية التي تم استيرادها بالفعل: %s"
+
+msgid "Newsletter and email marketing with SMTP delivery."
+msgstr "النشرة الإخبارية والتسويق عبر البريد الإلكتروني مع تسليم SMTP."
+
+msgid "Newsletter has no ID."
+msgstr "النشرة الإخبارية ليس لها معرف."
+
+msgid "Newsletters"
+msgstr "النشرات الإخبارية"
+
+msgid ""
+"No A/B tests yet. Enable one in a one-time campaign editor: subject B, "
+"sample percentage, winning metric and wait window. The sample is sent first "
+"and the rest automatically receives the winning subject."
+msgstr ""
+"لا توجد اختبارات أ/ب حتى الآن. قم بتمكين واحد في محرر الحملة لمرة واحدة: "
+"الموضوع ب، والنسبة المئوية للعينة، ومقياس الفوز، ونافذة الانتظار. يتم إرسال "
+"العينة أولاً ويتلقى الباقي تلقائيًا الموضوع الفائز."
+
+msgid "No Campaign found"
+msgstr "لم يتم العثور على أي حملة"
+
+msgid "No Campaign found in Trash"
+msgstr "لم يتم العثور على حملة في سلة المهملات"
+
+msgid "No MailPN campaign (mailpn_mail) exists with that ID."
+msgstr "لا توجد حملة MailPN (mailpn_mail) بهذا المعرف."
+
+msgid "No Sending found"
+msgstr "لم يتم العثور على إرسال"
+
+msgid "No Sending found in Trash"
+msgstr "لم يتم العثور على إرسال في سلة المهملات"
+
+msgid ""
+"No attributed orders yet. Orders placed within the attribution window after "
+"a campaign click will appear here."
+msgstr ""
+"لا توجد أوامر المنسوبة حتى الآن. ستظهر هنا الطلبات المقدمة خلال فترة الإسناد"
+" بعد نقرة الحملة."
+
+msgid "No conditions (all reachable subscribers)"
+msgstr "لا توجد شروط (جميع المشتركين الذين يمكن الوصول إليهم)"
+
+msgid "No data for this period yet."
+msgstr "لا توجد بيانات لهذه الفترة حتى الآن."
+
+msgid "No distribution lists found. Create one to get started."
+msgstr "لم يتم العثور على قوائم التوزيع. قم بإنشاء واحدة للبدء."
+
+msgid ""
+"No distribution lists yet: create them under MailPN > Distribution Lists."
+msgstr "لا توجد قوائم توزيع حتى الآن: قم بإنشائها ضمن MailPN > قوائم التوزيع."
+
+msgid "No imports have been performed yet."
+msgstr "لم يتم تنفيذ أي واردات حتى الآن."
+
+msgid "No lists found. Contacts will be imported as subscribers."
+msgstr "لم يتم العثور على قوائم. سيتم استيراد جهات الاتصال كمشتركين."
+
+msgid "No lists or tags found. Contacts will be imported as subscribers."
+msgstr ""
+"لم يتم العثور على قوائم أو علامات. سيتم استيراد جهات الاتصال كمشتركين."
+
+msgid "No lists or tags found. Subscribers will be imported as subscribers."
+msgstr "لم يتم العثور على قوائم أو علامات. سيتم استيراد المشتركين كمشتركين."
+
+msgid "No members in this list."
+msgstr "لا يوجد أعضاء في هذه القائمة."
+
+msgid "No page: use the built-in signed link page"
+msgstr "لا توجد صفحة: استخدم صفحة الارتباط الموقعة المضمنة"
+
+msgid "No segments yet. Create the first one below."
+msgstr "لا توجد قطاعات بعد. قم بإنشاء أول واحد أدناه."
+
+msgid "No unread email notifications."
+msgstr "لا توجد إشعارات البريد الإلكتروني غير المقروءة."
+
+msgid "Not granted / unknown"
+msgstr "غير ممنوح / غير معروف"
+
+msgid "Off"
+msgstr "إيقاف"
+
+msgid ""
+"One licence for the whole suite (1, 5 or unlimited sites), with signed "
+"updates from padresenlanube.com"
+msgstr ""
+"ترخيص واحد للمجموعة بأكملها (1، 5 مواقع أو عدد غير محدود)، مع تحديثات موقعة "
+"من Padresenlanube.com"
+
+msgid "Only a dynamic segment will receive"
+msgstr "سيتم تلقي شريحة ديناميكية فقط"
+
+msgid "Open email queue status, %d pending"
+msgstr "فتح حالة قائمة انتظار البريد الإلكتروني، %d معلقة"
+
+msgid "OpenAPI document (public, schemas only)"
+msgstr "مستند OpenAPI (عام، مخططات فقط)"
+
+msgid "Opened or clicked"
+msgstr "تم فتحه أو النقر عليه"
+
+msgid "Operator"
+msgstr "المشغل"
+
+msgid ""
+"Optional. Put the [mailpn-preferences] shortcode on that page; signed links "
+"from emails will land there. Without a page, the signed link renders the "
+"form by itself. Subscribers choose lists/topics and frequency (every "
+"campaign, weekly or monthly) without logging in; every change is audited on "
+"their user record."
+msgstr ""
+"خياري. ضع الرمز القصير [mailpn-preferences] على تلك الصفحة؛ الروابط الموقعة "
+"من رسائل البريد الإلكتروني ستهبط هناك. وبدون صفحة، يعرض الارتباط الموقع "
+"النموذج بنفسه. يختار المشتركون القوائم/الموضوعات والتكرار (كل حملة، أسبوعية "
+"أو شهرية) دون تسجيل الدخول؛ يتم تدقيق كل تغيير في سجل المستخدم الخاص بهم."
+
+msgid "Orders"
+msgstr "أوامر"
+
+msgid "PN Analytics"
+msgstr "تحليلات PN"
+
+msgid "PN Code Bridge"
+msgstr "جسر كود PN"
+
+msgid "PN Cookies Manager"
+msgstr "مدير ملفات تعريف الارتباط PN"
+
+msgid "PN Customers Manager"
+msgstr "مدير عملاء PN"
+
+msgid "PN Learning Manager"
+msgstr "مدير التعلم PN"
+
+msgid "PN Plugins Manager"
+msgstr "مدير الإضافات PN"
+
+msgid "PN Suite"
+msgstr "جناح بي إن"
+
+msgid "PN Suite Pro"
+msgstr "بي إن Suite Pro"
+
+msgid ""
+"PN Suite Pro is a separate add-on for the whole PN suite, sold and installed"
+" outside WordPress.org. For MailPN it adds:"
+msgstr ""
+"PN Suite Pro عبارة عن وظيفة إضافية منفصلة لمجموعة PN بأكملها، ويتم بيعها "
+"وتثبيتها خارج WordPress.org. بالنسبة إلى MailPN يضيف:"
+
+msgid ""
+"PN Suite Pro is active on this site, so there is nothing to upgrade here."
+msgstr "PN Suite Pro نشط على هذا الموقع، لذلك لا يوجد شيء للترقية هنا."
+
+msgid "PN Tasks Manager"
+msgstr "مدير مهام PN"
+
+msgid "Parent Campaign"
+msgstr "حملة الوالدين"
+
+msgid "Parent Sending"
+msgstr "إرسال الوالدين"
+
+msgid ""
+"Pending subscribers receive no campaigns or welcome emails until they "
+"confirm. Confirmation links are signed, expire, and only confirm on POST so "
+"mail scanners cannot confirm by following the link."
+msgstr ""
+"لا يتلقى المشتركون المعلقون أي حملات أو رسائل بريد إلكتروني ترحيبية حتى يتم "
+"التأكيد. يتم توقيع روابط التأكيد، وتنتهي صلاحيتها، ويتم تأكيدها فقط في POST،"
+" لذا لا يمكن لبرامج فحص البريد التأكيد باتباع الرابط."
+
+msgid "Permission"
+msgstr "إذن"
+
+msgid "Please confirm that you want to receive our emails."
+msgstr "يرجى تأكيد رغبتك في تلقي رسائل البريد الإلكتروني لدينا."
+
+msgid "Please enter a list name."
+msgstr "الرجاء إدخال اسم القائمة."
+
+msgid ""
+"Please install and activate the MailPoet plugin to use this import source."
+msgstr ""
+"الرجاء تثبيت وتنشيط البرنامج المساعد MailPoet لاستخدام مصدر الاستيراد هذا."
+
+msgid "Preference center page"
+msgstr "صفحة مركز التفضيلات"
+
+msgid ""
+"Pricing placeholder: plans and pricing will be published at "
+"padresenlanube.com."
+msgstr ""
+"العنصر النائب للتسعير: سيتم نشر الخطط والأسعار على موقع Padresenlanube.com."
+
+msgid "Priority support"
+msgstr "دعم الأولوية"
+
+msgid "Pro active"
+msgstr "برو نشط"
+
+msgid ""
+"Processing and completed orders, most recent 1000 attributed orders. Revenue"
+" is the order total at purchase time."
+msgstr ""
+"معالجة وإكمال الطلبات، أحدث 1000 أمر منسوب. الإيرادات هي إجمالي الطلب في وقت"
+" الشراء."
+
+msgid ""
+"Processing and completed orders. Product/category/amount fields only apply "
+"to the matching purchase type."
+msgstr ""
+"معالجة الطلبات المكتملة. تنطبق حقول المنتج/الفئة/المبلغ فقط على نوع الشراء "
+"المطابق."
+
+msgid "Product ID"
+msgstr "معرف المنتج"
+
+msgid "Public"
+msgstr "عام"
+
+msgid ""
+"Public read (discovery index, OpenAPI, llms.txt) is on by default and "
+"contains schemas only. Turning this off disables the whole AI layer for "
+"MailPN."
+msgstr ""
+"يتم تشغيل القراءة العامة (فهرس الاكتشاف، OpenAPI، llms.txt) بشكل افتراضي "
+"وتحتوي على مخططات فقط. يؤدي إيقاف تشغيل هذا إلى تعطيل طبقة الذكاء الاصطناعي "
+"بأكملها لـ MailPN."
+
+msgid "Public, disableable above"
+msgstr "عام، معطل أعلاه"
+
+msgid "Purchase"
+msgstr "شراء"
+
+msgid "REST endpoint"
+msgstr "نقطة النهاية REST"
+
+msgid "Read the documentation"
+msgstr "اقرأ الوثائق"
+
+msgid ""
+"Receives subscriber.unsubscribed and email.bounced events as signed JSON "
+"POSTs. Both URL and secret are required; unsigned deliveries are never sent."
+msgstr ""
+"يتلقى الأحداث الخاصة بـ \"subscriber.unsubscribed\" و\"email.bounced\" "
+"كمشاركات JSON موقعة. مطلوب كلاً من عنوان URL والسر؛ لا يتم إرسال عمليات "
+"التسليم غير الموقعة أبدًا."
+
+msgid "Recent subscription changes (audit)"
+msgstr "تغييرات الاشتراك الأخيرة (التدقيق)"
+
+msgid "Remove"
+msgstr "إزالة"
+
+msgid "Remove %s"
+msgstr "إزالة %s"
+
+msgid "Remove saved secret"
+msgstr "إزالة السر المحفوظ"
+
+msgid "Remove this member from the list?"
+msgstr "هل تريد إزالة هذا العضو من القائمة؟"
+
+msgid "Replace file"
+msgstr "استبدال الملف"
+
+msgid "Replay the onboarding tutorial"
+msgstr "أعد تشغيل البرنامج التعليمي الخاص بالتأهيل"
+
+msgid "Require email confirmation for new subscribers from the subscribe form"
+msgstr "طلب تأكيد البريد الإلكتروني للمشتركين الجدد من نموذج الاشتراك"
+
+msgid "Revenue"
+msgstr "الإيرادات"
+
+msgid "Revenue by campaign"
+msgstr "الإيرادات حسب الحملة"
+
+msgid "Roles"
+msgstr "الأدوار"
+
+msgid "SMTP enabled (%1$s:%2$s with %3$s)"
+msgstr "تم تمكين SMTP (%1$s:%2$s مع %3$s)"
+
+msgid "Save"
+msgstr "حفظ"
+
+msgid "Save AI integration settings"
+msgstr "حفظ إعدادات تكامل الذكاء الاصطناعي"
+
+msgid "Save campaign feature settings"
+msgstr "حفظ إعدادات ميزات الحملة"
+
+msgid "Save preferences"
+msgstr "حفظ التفضيلات"
+
+msgid "Save segment"
+msgstr "حفظ المقطع"
+
+msgid "Save subscription settings"
+msgstr "حفظ إعدادات الاشتراك"
+
+msgid "Saved."
+msgstr "أنقذ."
+
+msgid "Scanner Test: %1$s (line %2$d)"
+msgstr "اختبار الماسح الضوئي: %1$s (الخط %2$d)"
+
+msgid "Search Campaigns"
+msgstr "حملات البحث"
+
+msgid "Search Sendings"
+msgstr "بحث في الإرساليات"
+
+msgid "Search…"
+msgstr "بحث…"
+
+msgid "Seasonal decorations"
+msgstr "زخارف موسمية"
+
+msgid "See less"
+msgstr "انظر أقل"
+
+msgid "See more"
+msgstr "شاهد المزيد"
+
+msgid "See PN Suite Pro at padresenlanube.com"
+msgstr "انظر PN Suite Pro على موقع Padresenlanube.com"
+
+msgid ""
+"Segment deleted. Campaigns pointing to it will reach nobody until you pick "
+"another destination."
+msgstr ""
+"تم حذف المقطع. لن تصل الحملات التي تشير إليها إلى أحد حتى تختار وجهة أخرى."
+
+msgid "Segments"
+msgstr "شرائح"
+
+msgid "Segments & preferences"
+msgstr "الأقسام والتفضيلات"
+
+msgid "Select What to Import"
+msgstr "حدد ما تريد استيراده"
+
+msgid "Select category"
+msgstr "اختر فئة"
+
+msgid "Send me the newsletter"
+msgstr "أرسل لي النشرة الإخبارية"
+
+msgid ""
+"Sending stopped automatically due to %1$d consecutive errors (limit: %2$d)."
+msgstr "توقف الإرسال تلقائيًا بسبب أخطاء %1$d المتتالية (الحد: %2$d)."
+
+msgid "Serve a virtual /llms.txt for AI search engines"
+msgstr "خدمة ملف /llms.txt افتراضي لمحركات بحث الذكاء الاصطناعي"
+
+msgid ""
+"Settings imported. API keys and passwords are not imported for security: "
+"please re-enter them manually. Reloading..."
+msgstr ""
+"تم استيراد الإعدادات. لا يتم استيراد مفاتيح واجهة برمجة التطبيقات وكلمات "
+"المرور للأمان: يرجى إعادة إدخالها يدويًا. جارٍ إعادة التحميل..."
+
+msgid ""
+"Show the interactive onboarding tutorial when loading the plugin settings "
+"page."
+msgstr ""
+"اعرض البرنامج التعليمي التفاعلي للإعداد عند تحميل صفحة إعدادات البرنامج "
+"المساعد."
+
+msgid "Show tutorial on settings page load"
+msgstr "عرض البرنامج التعليمي على تحميل صفحة الإعدادات"
+
+msgid "Showing %1$d–%2$d of %3$d"
+msgstr "عرض %1$d–%2$d من %3$d"
+
+msgid "Sort"
+msgstr "فرز"
+
+msgid "Sort by"
+msgstr "الترتيب حسب"
+
+msgid "Sort direction"
+msgstr "فرز الاتجاه"
+
+msgid "Source"
+msgstr "المصدر"
+
+msgid "Source plugin"
+msgstr "البرنامج المساعد المصدر"
+
+msgid "Start Import"
+msgstr "ابدأ الاستيراد"
+
+msgid "Start New Import"
+msgstr "بدء استيراد جديد"
+
+msgid "State"
+msgstr "الدولة"
+
+msgid "Step %1$d of %2$d"
+msgstr "الخطوة %1$d من %2$d"
+
+msgid ""
+"Stored encrypted, masked here, and excluded from settings export/import. "
+"Deliveries carry an X-PN-Signature: sha256=<hex> header (HMAC SHA-256 of the"
+" raw JSON body)."
+msgstr ""
+"تم تخزينها بشكل مشفر ومقنع هنا، وتم استبعادها من إعدادات التصدير/الاستيراد. "
+"تحمل عمليات التسليم توقيع X-PN: sha256=<hex> رأس (HMAC SHA-256 لجسم JSON "
+"الخام)."
+
+msgid "Subject A"
+msgstr "الموضوع أ"
+
+msgid "Subject B:"
+msgstr "الموضوع ب:"
+
+msgid ""
+"Subject line recipients see. Leave empty to use the campaign title as the "
+"subject."
+msgstr "يرى مستلمو سطر الموضوع. اتركه فارغًا لاستخدام عنوان الحملة كموضوع."
+
+msgid "Subscribe"
+msgstr "اشترك"
+
+msgid "Subscribe form shortcode:"
+msgstr "الرمز القصير لنموذج الاشتراك:"
+
+msgid "Subscriber"
+msgstr "المشترك"
+
+msgid "Subscribers"
+msgstr "المشتركين"
+
+msgid "Subscribers now"
+msgstr "المشتركين الآن"
+
+msgid "Subscription confirmed"
+msgstr "تم تأكيد الاشتراك"
+
+msgid "Subscription, double opt-in and preference center"
+msgstr "الاشتراك والاشتراك المزدوج ومركز التفضيلات"
+
+msgid "Suite Pro"
+msgstr "Suite Pro"
+
+msgid "Suite pages only"
+msgstr "صفحات الجناح فقط"
+
+msgid ""
+"Suite pages only applies the decorations where this suite shows its own "
+"interface. Whole platform applies them on every front-end and administration"
+" page of the site, theme buttons included. Turning it on in any one suite "
+"plugin turns it on for the whole platform."
+msgstr ""
+"لا تطبق صفحات الجناح سوى الزخارف التي يعرض فيها هذا الجناح واجهته الخاصة. "
+"يقوم النظام الأساسي بأكمله بتطبيقها على كل صفحة أمامية وإدارة للموقع، بما في"
+" ذلك أزرار السمات. يؤدي تشغيله في أي مكون إضافي لمجموعة واحدة إلى تشغيله "
+"للنظام الأساسي بأكمله."
+
+msgid "Tags"
+msgstr "العلامات"
+
+msgid "Tags (comma separated)"
+msgstr "العلامات (مفصولة بفواصل)"
+
+msgid "Tags found in ActiveCampaign"
+msgstr "العلامات الموجودة في ActiveCampaign"
+
+msgid "Tags found in Klaviyo"
+msgstr "العلامات الموجودة في Klaviyo"
+
+msgid "Tags found in MailPoet"
+msgstr "العلامات الموجودة في MailPoet"
+
+msgid "Tags found in Mailchimp"
+msgstr "العلامات الموجودة في Mailchimp"
+
+msgid "Tasks Manager"
+msgstr "مدير المهام"
+
+msgid "Test Connection"
+msgstr "اتصال الاختبار"
+
+msgid "Testing connection..."
+msgstr "اختبار الاتصال..."
+
+msgid "Thanks for subscribing."
+msgstr "شكرا للاشتراك."
+
+msgid "Thanks, your subscription is confirmed."
+msgstr "شكرا، تم تأكيد اشتراكك."
+
+msgid ""
+"The email sending process has been automatically paused due to %1$d consecutive errors.\n"
+"\n"
+"This usually indicates a server capacity issue or SMTP configuration problem.\n"
+"\n"
+"Please check your email server settings and use the Resend errors button to resume sending when the issue is resolved.\n"
+"\n"
+"Template ID: %2$s\n"
+"Template: %3$s\n"
+"\n"
+"Site: %4$s"
+msgstr ""
+"تم إيقاف عملية إرسال البريد الإلكتروني مؤقتًا تلقائيًا بسبب حدوث أخطاء متتالية في %1$d.\n"
+"\n"
+"يشير هذا عادةً إلى وجود مشكلة في سعة الخادم أو مشكلة في تكوين SMTP.\n"
+"\n"
+"يرجى التحقق من إعدادات خادم البريد الإلكتروني الخاص بك واستخدام زر \"إعادة إرسال الأخطاء\" لاستئناف الإرسال عند حل المشكلة.\n"
+"\n"
+"معرف القالب: %2$s\n"
+"القالب: %3$s\n"
+"\n"
+"الموقع: %4$s"
+
+msgid "The requested settings section could not be found."
+msgstr "تعذر العثور على قسم الإعدادات المطلوبة."
+
+msgid ""
+"The segment was not saved: add at least one complete condition (for example "
+"a selected list, tag or product)."
+msgstr ""
+"لم يتم حفظ المقطع: أضف شرطًا كاملاً واحدًا على الأقل (على سبيل المثال، قائمة"
+" أو علامة أو منتج محدد)."
+
+msgid ""
+"The webhook URL was not saved: it must be a valid http:// or https:// URL."
+msgstr ""
+
+msgid ""
+"This address is on the suppression list and was not subscribed. Suppressed "
+"addresses are never reactivated through this ability."
+msgstr ""
+"هذا العنوان موجود في قائمة المنع ولم يتم الاشتراك فيه. لا يتم إعادة تنشيط "
+"العناوين المحظورة أبدًا من خلال هذه القدرة."
+
+msgid ""
+"This confirmation link is invalid or has expired. Please subscribe again to "
+"get a new one."
+msgstr ""
+"رابط التأكيد هذا غير صالح أو انتهت صلاحيته. يرجى الاشتراك مرة أخرى للحصول "
+"على واحدة جديدة."
+
+msgid "This email view link has expired."
+msgstr "انتهت صلاحية رابط عرض البريد الإلكتروني هذا."
+
+msgid "This is a test of the email found in %1$s at line %2$d."
+msgstr "هذا اختبار للبريد الإلكتروني الموجود في %1$s في السطر %2$d."
+
+msgid ""
+"This link expires in %d hours. If you did not request this, ignore this "
+"email and nothing will happen."
+msgstr ""
+"تنتهي صلاحية هذا الارتباط خلال ساعات %d. إذا لم تطلب ذلك، فتجاهل هذه الرسالة"
+" الإلكترونية ولن يحدث شيء."
+
+msgid ""
+"This option sets the sender email that will appear in the emails that the "
+"system sends. Defaults to your site admin email."
+msgstr ""
+"يقوم هذا الخيار بتعيين البريد الإلكتروني للمرسل الذي سيظهر في رسائل البريد "
+"الإلكتروني التي يرسلها النظام. الإعدادات الافتراضية هي البريد الإلكتروني "
+"لمشرف موقعك."
+
+msgid ""
+"This option sets the sender name that will appear in the emails that the "
+"system sends. Defaults to your site name."
+msgstr ""
+"يقوم هذا الخيار بتعيين اسم المرسل الذي سيظهر في رسائل البريد الإلكتروني التي"
+" يرسلها النظام. الإعدادات الافتراضية لاسم موقعك."
+
+msgid "Too many attempts. Please try again later."
+msgstr "محاولات كثيرة جدًا. يرجى المحاولة مرة أخرى في وقت لاحق."
+
+msgid "Total spent at least"
+msgstr "مجموع ما أنفق على الأقل"
+
+msgid "Track opens and clicks under MailPN > Sendings"
+msgstr "يتم فتح المسار والنقرات ضمن MailPN > الإرسالات"
+
+msgid "UTM parameters"
+msgstr "معلمات UTM"
+
+msgid "Unattributed"
+msgstr "غير منسوب"
+
+msgid "Unexpected response from Brevo."
+msgstr "استجابة غير متوقعة من Brevo."
+
+msgid "Unexpected response from Klaviyo."
+msgstr "استجابة غير متوقعة من Klaviyo."
+
+msgid "Unexpected response from Mailchimp."
+msgstr "استجابة غير متوقعة من Mailchimp."
+
+msgid "Unsubscribe from all emails"
+msgstr "إلغاء الاشتراك من جميع رسائل البريد الإلكتروني"
+
+msgid "Unsubscribe from all emails?"
+msgstr "إلغاء الاشتراك من جميع رسائل البريد الإلكتروني؟"
+
+msgid "Unsubscribe rate (%s)"
+msgstr "معدل إلغاء الاشتراك (%s)"
+
+msgid "Unsubscribed"
+msgstr "غير مشترك"
+
+msgid "Unsubscribed (%s)"
+msgstr "غير مشترك (%s)"
+
+msgid "Untitled segment"
+msgstr "مقطع بلا عنوان"
+
+msgid "Update Campaign"
+msgstr "حملة التحديث"
+
+msgid "Update Sending"
+msgstr "تحديث الإرسال"
+
+msgid "Updated"
+msgstr "تم التحديث"
+
+msgid "Updated existing user: %s"
+msgstr "تم تحديث المستخدم الحالي: %s"
+
+msgid "Upload a file"
+msgstr "تحميل ملف"
+
+msgid "Upload a video"
+msgstr "قم بتحميل فيديو"
+
+msgid "Upload an audio file"
+msgstr "تحميل ملف صوتي"
+
+msgid "Upload an image"
+msgstr "تحميل صورة"
+
+msgid "Upload audio files"
+msgstr "تحميل الملفات الصوتية"
+
+msgid "Upload files"
+msgstr "تحميل الملفات"
+
+msgid "Upload images"
+msgstr "تحميل الصور"
+
+msgid "Upload videos"
+msgstr "تحميل مقاطع الفيديو"
+
+msgid ""
+"Use the personal preferences link from one of our emails to manage your "
+"subscription."
+msgstr ""
+"استخدم رابط التفضيلات الشخصية من إحدى رسائل البريد الإلكتروني لدينا لإدارة "
+"اشتراكك."
+
+msgid "Users > Profile > Application Passwords"
+msgstr "المستخدمون > الملف الشخصي > كلمات مرور التطبيق"
+
+msgid "UsersPN"
+msgstr "UsersPN"
+
+msgid ""
+"UsersPN is active, so channel credentials, channel switches and the per-"
+"plugin matrix are managed in UsersPN settings and are not duplicated here. "
+"This section only keeps the MailPN sending extras: test mode, Telegram "
+"default chat, WhatsApp template and SMS endpoint."
+msgstr ""
+"UsersPN نشط، لذا تتم إدارة بيانات اعتماد القناة ومفاتيح القناة ومصفوفة كل "
+"مكون إضافي في إعدادات UsersPN ولا يتم تكرارها هنا. يحتفظ هذا القسم فقط "
+"بإضافات إرسال MailPN: وضع الاختبار والدردشة الافتراضية Telegram وقالب "
+"WhatsApp ونقطة نهاية الرسائل القصيرة."
+
+msgid "Using local MailPoet plugin data."
+msgstr "استخدام بيانات البرنامج المساعد MailPoet المحلية."
+
+msgid "View Campaign"
+msgstr "عرض الحملة"
+
+msgid "View Sending"
+msgstr "عرض الإرسال"
+
+msgid "View campaigns"
+msgstr "عرض الحملات"
+
+msgid ""
+"We could not process that subscription. Please check the email address and "
+"try again."
+msgstr ""
+"لم نتمكن من معالجة هذا الاشتراك. يرجى التحقق من عنوان البريد الإلكتروني "
+"والمحاولة مرة أخرى."
+
+msgid "Webhook URL"
+msgstr "عنوان URL للويب هوك"
+
+msgid "Webhook secret"
+msgstr "سر الويب هوك"
+
+msgid "Welcome to MailPN"
+msgstr "مرحبا بكم في MailPN"
+
+msgid ""
+"When unchecked, imported users will not receive emails until manually "
+"enabled."
+msgstr ""
+"عند إلغاء تحديد هذا الخيار، لن يتلقى المستخدمون المستوردون رسائل البريد "
+"الإلكتروني حتى يتم تمكينهم يدويًا."
+
+msgid "Whole platform"
+msgstr "منصة كاملة"
+
+msgid "Winner"
+msgstr "الفائز"
+
+msgid ""
+"With PN Cookies Manager active and consent not yet given, the cookie is set "
+"as soon as the visitor accepts analytics or advertising on the landing page."
+" Developers can override with the mailpn_attribution_consent filter."
+msgstr ""
+"مع تنشيط PN Cookies Manager وعدم منح الموافقة بعد، يتم تعيين ملف تعريف "
+"الارتباط بمجرد أن يقبل الزائر التحليلات أو الإعلانات على الصفحة المقصودة. "
+"يمكن للمطورين التجاوز باستخدام عامل التصفية mailpn_attribution_consent."
+
+msgid "Within days (0 = all time)"
+msgstr "خلال أيام (0 = كل الأوقات)"
+
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+msgid ""
+"WooCommerce is not active: attribution stays inactive and no order data is "
+"recorded. The settings below apply as soon as WooCommerce is activated."
+msgstr ""
+"WooCommerce غير نشط: يظل الإسناد غير نشط ولا يتم تسجيل أي بيانات للطلب. "
+"تنطبق الإعدادات أدناه بمجرد تنشيط WooCommerce."
+
+msgid "WooCommerce is not active: this condition matches nobody until it is."
+msgstr "WooCommerce غير نشط: هذا الشرط لا يتطابق مع أي شخص حتى يتم تفعيله."
+
+msgid "WooCommerce purchase"
+msgstr "شراء WooCommerce"
+
+msgid "WooCommerce revenue attribution"
+msgstr "إسناد الإيرادات WooCommerce"
+
+msgid "WordPress Role"
+msgstr "دور WordPress"
+
+msgid ""
+"You can replay this tutorial anytime with the \"Replay tutorial\" button at "
+"the bottom of this page."
+msgstr ""
+"يمكنك إعادة تشغيل هذا البرنامج التعليمي في أي وقت باستخدام زر \"إعادة تشغيل "
+"البرنامج التعليمي\" الموجود أسفل هذه الصفحة."
+
+msgid "You have been unsubscribed from all emails."
+msgstr "لقد تم إلغاء اشتراكك من جميع رسائل البريد الإلكتروني."
+
+msgid "You have been unsubscribed."
+msgstr "لقد تم إلغاء اشتراكك."
+
+msgid ""
+"You now know the basics of MailPN. Create your first campaign from the "
+"MailPN > Campaigns menu, then check results under MailPN > Statistics."
+msgstr ""
+"أنت الآن تعرف أساسيات MailPN. أنشئ حملتك الأولى من قائمة MailPN > الحملات، "
+"ثم تحقق من النتائج ضمن MailPN > الإحصائيات."
+
+msgid "Your ActiveCampaign account API URL. Found in Settings > Developer."
+msgstr ""
+"عنوان URL لواجهة برمجة التطبيقات لحساب ActiveCampaign الخاص بك. موجود في "
+"الإعدادات> المطور."
+
+msgid "Your ActiveCampaign account API key. Found in Settings > Developer."
+msgstr "مفتاح API لحساب ActiveCampaign الخاص بك. موجود في الإعدادات> المطور."
+
+msgid "Your Brevo API key. Found in SMTP & API > API Keys."
+msgstr "مفتاح Brevo API الخاص بك. تم العثور عليها في SMTP وAPI > مفاتيح API."
+
+msgid "Your Klaviyo private API key. Found in Account > Settings > API Keys."
+msgstr ""
+"مفتاح واجهة برمجة التطبيقات الخاص Klaviyo الخاص بك. يمكن العثور عليه في "
+"الحساب > الإعدادات > مفاتيح واجهة برمجة التطبيقات (API Keys)."
+
+msgid "Your Mailchimp API key. Found in Account > Extras > API keys."
+msgstr ""
+"مفتاح Mailchimp API الخاص بك. يمكن العثور عليه في الحساب > الإضافات > مفاتيح"
+" واجهة برمجة التطبيقات (API)."
+
+msgid "Your email address"
+msgstr "عنوان بريدك الإلكتروني"
+
+msgid "Your name"
+msgstr "اسمك"
+
+msgid "Your preferences have been saved."
+msgstr "تم حفظ تفضيلاتك."
+
+msgid "activity"
+msgstr "النشاط"
+
+msgid "ask in the support forum"
+msgstr "اسأل في منتدى الدعم"
+
+msgid "comercial@%s"
+msgstr "comercial@%s"
+
+msgid "consent"
+msgstr "موافقة"
+
+msgid "days"
+msgstr "أيام"
+
+msgid "has"
+msgstr "لديه"
+
+msgid "has not"
+msgstr "لم يفعل ذلك"
+
+msgid "info@%s"
+msgstr "معلومات@%s"
+
+msgid "is in / has"
+msgstr "موجود في / لديه"
+
+msgid "is not in / has not"
+msgstr "ليس في / لم يفعل ذلك"
+
+msgid "list"
+msgstr "قائمة"
+
+msgid "llms.txt"
+msgstr "llms.txt"
+
+msgid "manage_options"
+msgstr "Manage_options"
+
+msgid "manage_options or edit_mailpn_mail"
+msgstr "Manage_options أوedit_mailpn_mail"
+
+msgid "manage_options, explicit consent required"
+msgstr "Manage_options، الموافقة الصريحة مطلوبة"
+
+msgid "not within the last"
+msgstr "ليس في الأخير"
+
+msgid "optionally with list IDs and a name field:"
+msgstr "اختياريًا باستخدام معرفات القائمة وحقل الاسم:"
+
+msgid "or"
+msgstr "أو"
+
+msgid "role"
+msgstr "دور"
+
+msgid "tag"
+msgstr "علامة"
+
+msgid "text"
+msgstr "نص"
+
+msgid ""
+"utm_campaign is the campaign title slug, overridable per campaign in the "
+"campaign editor."
+msgstr ""
+"utm_campaign هو الاسم الثابت لعنوان الحملة، ويمكن تجاوزه لكل حملة في محرر "
+"الحملة."
+
+msgid "utm_medium"
+msgstr "utm_medium"
+
+msgid "utm_source"
+msgstr "utm_source"
+
+msgid "within the last"
+msgstr "في الاخير"
+
+msgid "In grace period"
+msgstr "في فترة السماح"
+
+msgid "Suspended"
+msgstr "مع وقف التنفيذ"
+
+msgid "Invalid licence"
+msgstr "ترخيص غير صالح"
+
+msgid "Not activated"
+msgstr "لم يتم تفعيلها"
+
+msgid "Licence status: %s"
+msgstr "حالة الترخيص: %s"
+
+msgid "Plan: %s"
+msgstr "الخطة: %s"
+
+msgid ""
+"No licence has been activated on this site yet, so there is no expiry date "
+"to count down."
+msgstr ""
+"لم يتم تفعيل أي ترخيص على هذا الموقع حتى الآن، لذلك لا يوجد تاريخ انتهاء "
+"للعد التنازلي."
+
+msgid "The licence expired on %s."
+msgstr "انتهت صلاحية الترخيص في %s."
+
+msgid "Grace period ends on %s."
+msgstr "تنتهي فترة السماح في %s."
+
+msgid "Licence expires on %s."
+msgstr "تنتهي صلاحية الترخيص في %s."
+
+msgid "Licence expired on %s."
+msgstr "انتهت صلاحية الترخيص على %s."
+
+msgid "Lifetime licence: it does not expire."
+msgstr "رخصة مدى الحياة: لا تنتهي صلاحيتها."
+
+msgid "Sites in use: %1$d of %2$d"
+msgstr "المواقع المستخدمة: %1$d من %2$d"
+
+msgid "Sites in use: %d (unlimited plan)"
+msgstr "المواقع المستخدمة: %d (خطة غير محدودة)"
+
+msgid "Expired"
+msgstr "انتهت صلاحيتها"
+
+msgid "Cancelled"
+msgstr "تم الإلغاء"
+
+msgid "Revoked"
+msgstr "تم إبطاله"
+
+msgid "day remaining"
+msgid_plural "days remaining"
+msgstr[0] "الأيام المتبقية"
+msgstr[1] "اليوم المتبقي"
+msgstr[2] "الأيام المتبقية"
+msgstr[3] "الأيام المتبقية"
+msgstr[4] "الأيام المتبقية"
+msgstr[5] "الأيام المتبقية"
+
+msgid "day of grace remaining"
+msgid_plural "days of grace remaining"
+msgstr[0] "أيام النعمة المتبقية"
+msgstr[1] "يوم النعمة المتبقية"
+msgstr[2] "أيام النعمة المتبقية"
+msgstr[3] "أيام النعمة المتبقية"
+msgstr[4] "أيام النعمة المتبقية"
+msgstr[5] "أيام النعمة المتبقية"

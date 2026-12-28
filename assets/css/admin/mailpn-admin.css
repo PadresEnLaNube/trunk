@@ -1074,9 +1074,9 @@ body.folded .mailpn-settings-footer{left:36px}
 .mailpn-config-blocks{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-bottom:24px;align-items:start}
 .mailpn-config-block{background:#fff;padding:10px;border-radius:8px;border:1px solid #ddd;box-shadow:0 2px 8px rgba(0,0,0,.1);transition:all .3s ease;position:relative;overflow:visible}
 .mailpn-config-block:hover{box-shadow:0 4px 12px rgba(0,0,0,.15)}
-.mailpn-config-block-active::before,.mailpn-config-block-inactive::before{content:'';position:absolute;top:-5px;right:5px;width:15px;height:15px;border-radius:50%;z-index:1}
-.mailpn-config-block-active::before{background-color:#00a32a;box-shadow:0 0 0 2px rgba(0,163,42,.2)}
-.mailpn-config-block-inactive::before{background-color:#d63638;box-shadow:0 0 0 2px rgba(214,54,56,.2)}
+.mailpn-config-block .mailpn-config-block-dot{position:absolute;top:-5px;right:5px;width:15px;height:15px;border-radius:50%;z-index:1}
+.mailpn-config-block-dot-active{background-color:#00a32a;box-shadow:0 0 0 2px rgba(0,163,42,.2)}
+.mailpn-config-block-dot-inactive{background-color:#d63638;box-shadow:0 0 0 2px rgba(214,54,56,.2)}
 .mailpn-config-block-header{display:flex;align-items:center;justify-content:space-between;cursor:pointer;user-select:none;padding:6px 4px}
 .mailpn-config-block-header:hover .mailpn-config-block-title{color:#2271b1}
 .mailpn-config-block-title{font-size:14px;font-weight:600;color:#1d2327;margin:0;display:flex;align-items:center;gap:6px}
@@ -1223,3 +1223,11 @@ body.wp-admin .mailpn-input-wrapper .mailpn-p-10{padding:3px!important}
 .mailpn-settings-footer-labelled-btn, .mailpn-settings-footer-labelled-btn:hover,
 .mailpn-settings-footer-labeled-btn, .mailpn-settings-footer-labeled-btn:hover { text-decoration: none !important; }
 .mailpn-settings-footer .material-icons-outlined { text-decoration: none !important; }
+
+/* Settings shell fixes 2026-12-28 (1.0.250): the fixed save bar must
+   never cover the end of the page on mobile (the bar grows with the
+   safe-area inset), and configuration block titles must shrink
+   instead of pushing the expand arrow out of the card. */
+.mailpn-options{padding-bottom:calc(88px + env(safe-area-inset-bottom,0px))}
+.mailpn-config-block-title{flex:1 1 auto;min-width:0}
+.mailpn-config-block-arrow{flex:0 0 auto}

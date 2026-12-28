@@ -7365,3 +7365,80 @@ msgstr ""
 #: includes/class-mailpn-seasonal.php:124
 msgid "Whole platform"
 msgstr "Plataforma osoa"
+
+msgid "Cancelled"
+msgstr "Bertan behera utzita"
+
+msgid "Expired"
+msgstr "Iraungita"
+
+msgid "Grace period ends on %s."
+msgstr "Grazia-aldia %s(e)an amaitzen da."
+
+msgid "In grace period"
+msgstr "Grazia-aldian"
+
+msgid "Invalid licence"
+msgstr "Lizentzia baliogabea"
+
+msgid "Licence expired on %s."
+msgstr "Lizentzia %s(e)an iraungi zen."
+
+msgid "Licence expires on %s."
+msgstr "Lizentzia %s(e)an iraungitzen da."
+
+msgid "Licence status: %s"
+msgstr "Lizentziaren egoera: %s"
+
+msgid "Lifetime licence: it does not expire."
+msgstr "Betiko lizentzia: ez da iraungitzen."
+
+msgid ""
+"No licence has been activated on this site yet, so there is no expiry date "
+"to count down."
+msgstr ""
+"Oraindik ez da lizentziarik aktibatu gune honetan, beraz ez dago iraungitze-"
+"datarik atzerako kontaketa egiteko."
+
+msgid "Not activated"
+msgstr "Aktibatu gabe"
+
+msgid "Plan: %s"
+msgstr "Plana: %s"
+
+msgid "Read"
+msgstr "Irakurri"
+
+msgid "Revoked"
+msgstr "Ezeztatua"
+
+msgid "See less"
+msgstr "Ikusi gutxiago"
+
+msgid "See more"
+msgstr "Ikusi gehiago"
+
+msgid "Sites in use: %1$d of %2$d"
+msgstr "Guneak erabileran: %2$d-tik %1$d"
+
+msgid "Sites in use: %d (unlimited plan)"
+msgstr "Guneak erabileran: %d (plan mugagabea)"
+
+msgid "Suspended"
+msgstr "Etena"
+
+msgid "The licence expired on %s."
+msgstr "Lizentzia %s(e)an iraungi zen."
+
+msgid "Unread"
+msgstr "ez irakurri"
+
+msgid "day of grace remaining"
+msgid_plural "days of grace remaining"
+msgstr[0] "grazia-egun geratzen da"
+msgstr[1] "grazia-egun geratzen dira"
+
+msgid "day remaining"
+msgid_plural "days remaining"
+msgstr[0] "egun geratzen da"
+msgstr[1] "egun geratzen dira"

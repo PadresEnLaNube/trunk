@@ -224,7 +224,7 @@ class MAILPN_Seasonal {
      * @return string|null
      */
     private function resolve_period_for($modes) {
-        $now = (int) current_time('timestamp');
+        $now = time();
         $forced = array();
         $automatic = array();
 
@@ -251,9 +251,13 @@ class MAILPN_Seasonal {
 
     /** Whether $now falls inside the [start, end] window (wraps the year end when start > end). */
     private function in_window($now, $start, $end) {
-        $year = (int) date('Y', $now);
-        $from = mktime(0, 0, 0, (int) $start[0], (int) $start[1], $year);
-        $to = mktime(23, 59, 59, (int) $end[0], (int) $end[1], $year);
+        // Window bounds are built in the site timezone with the
+        // WordPress date API, so a period starts and ends at local
+        // midnight of its first and last day.
+        $timezone = wp_timezone();
+        $year = (int) wp_date('Y', $now);
+        $from = (int) (new DateTimeImmutable(sprintf('%04d-%02d-%02d 00:00:00', $year, (int) $start[0], (int) $start[1]), $timezone))->getTimestamp();
+        $to = (int) (new DateTimeImmutable(sprintf('%04d-%02d-%02d 23:59:59', $year, (int) $end[0], (int) $end[1]), $timezone))->getTimestamp();
         if ($from <= $to) {
             return $now >= $from && $now <= $to;
         }
@@ -262,10 +266,11 @@ class MAILPN_Seasonal {
 
     /** Seconds from $now to the closest occurrence of the peak day (this year or a neighbour). */
     private function peak_distance($now, $peak) {
-        $year = (int) date('Y', $now);
+        $timezone = wp_timezone();
+        $year = (int) wp_date('Y', $now);
         $best = PHP_INT_MAX;
         foreach (array($year - 1, $year, $year + 1) as $candidate_year) {
-            $peak_ts = mktime(12, 0, 0, (int) $peak[0], (int) $peak[1], $candidate_year);
+            $peak_ts = (int) (new DateTimeImmutable(sprintf('%04d-%02d-%02d 12:00:00', $candidate_year, (int) $peak[0], (int) $peak[1]), $timezone))->getTimestamp();
             $distance = abs($now - $peak_ts);
             if ($distance < $best) {
                 $best = $distance;
@@ -431,6 +436,12 @@ class MAILPN_Seasonal {
                 return;
             }
         }
+        if (is_admin()) {
+            // This copy carries its decorations to the current
+            // administration screen, so the page-wide layer may
+            // print here too (see print_global_layer()).
+            $GLOBALS['pn_seasonal_admin_layer'] = true;
+        }
         wp_enqueue_style(
             'mailpn-seasonal',
             (defined('MAILPN_URL') ? MAILPN_URL : plugin_dir_url(__FILE__)) . 'assets/css/mailpn-seasonal.css',
@@ -485,11 +496,16 @@ class MAILPN_Seasonal {
      */
     public function print_global_layer() {
         // On the front end the layer prints as before. In the
-        // administration it prints only while the whole-platform
-        // scope is on, and then with the global period, so the
-        // layer is the same everywhere on the site.
+        // administration it prints with the global period while
+        // the whole-platform scope is on, and on the screens a
+        // suite copy decorates with that copy's own period -
+        // its own administration screens, where its stylesheet
+        // is enqueued (see enqueue_scripts()) - so in the
+        // administration the fall follows the same master,
+        // period and scope settings as on the front end, and
+        // it stays pointer-events: none there like everywhere.
         $global_period = $this->global_scope_active() ? $this->global_period() : null;
-        if (is_admin() && null === $global_period) {
+        if (is_admin() && null === $global_period && empty($GLOBALS['pn_seasonal_admin_layer'])) {
             return;
         }
         $period = null !== $global_period ? $global_period : $this->active_period();

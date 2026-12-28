@@ -753,6 +753,185 @@
     });
   });
 
+  // Scheduled Spam Scan: Run now
+  $(document).on('click', '#mailpn-spam-scan-run-btn', function(e) {
+    e.preventDefault();
+    var btn = $(this);
+
+    btn.prop('disabled', true);
+    $('#mailpn-spam-scan-loading').removeClass('mailpn-display-none-soft');
+
+    $.post(mailpn_ajax.ajax_url, {
+      action: 'mailpn_ajax',
+      mailpn_ajax_type: 'mailpn_spam_scan_run',
+      mailpn_ajax_nonce: mailpn_ajax.mailpn_ajax_nonce,
+    }, function(response) {
+      var result = $.parseJSON(response);
+
+      $('#mailpn-spam-scan-loading').addClass('mailpn-display-none-soft');
+      btn.prop('disabled', false);
+
+      if (result.error_key !== '') {
+        mailpn_get_main_message('Error running the spam scan', 'error');
+        return;
+      }
+
+      if (result.panel_html) {
+        $('#mailpn-spam-scan-panel-body').html(result.panel_html);
+      }
+      mailpn_get_main_message('Spam scan finished', 'success');
+    }).fail(function() {
+      $('#mailpn-spam-scan-loading').addClass('mailpn-display-none-soft');
+      btn.prop('disabled', false);
+      mailpn_get_main_message('Network error', 'error');
+    });
+  });
+
+  // Email Audit: Run audit
+  $(document).on('click', '#mailpn-mail-audit-run-btn', function(e) {
+    e.preventDefault();
+    var btn = $(this);
+
+    btn.prop('disabled', true);
+    $('#mailpn-mail-audit-loading').removeClass('mailpn-display-none-soft');
+
+    $.post(mailpn_ajax.ajax_url, {
+      action: 'mailpn_ajax',
+      mailpn_ajax_type: 'mailpn_mail_audit_run',
+      mailpn_ajax_nonce: mailpn_ajax.mailpn_ajax_nonce,
+    }, function(response) {
+      var result = $.parseJSON(response);
+
+      $('#mailpn-mail-audit-loading').addClass('mailpn-display-none-soft');
+      btn.prop('disabled', false);
+
+      if (result.error_key !== '') {
+        mailpn_get_main_message('Error running the email audit', 'error');
+        return;
+      }
+
+      if (result.panel_html) {
+        $('#mailpn-mail-audit-panel-body').html(result.panel_html);
+      }
+      mailpn_get_main_message('Email audit finished', 'success');
+    }).fail(function() {
+      $('#mailpn-mail-audit-loading').addClass('mailpn-display-none-soft');
+      btn.prop('disabled', false);
+      mailpn_get_main_message('Network error', 'error');
+    });
+  });
+
+  // Automatic Bounce Processing: Test connection
+  $(document).on('click', '#mailpn-bounce-test-btn', function(e) {
+    e.preventDefault();
+    var btn = $(this);
+
+    btn.prop('disabled', true);
+    $('#mailpn-bounce-run-btn').prop('disabled', true);
+    $('#mailpn-bounce-loading').removeClass('mailpn-display-none-soft');
+
+    $.post(mailpn_ajax.ajax_url, {
+      action: 'mailpn_ajax',
+      mailpn_ajax_type: 'mailpn_bounce_test',
+      mailpn_ajax_nonce: mailpn_ajax.mailpn_ajax_nonce,
+    }, function(response) {
+      var result = $.parseJSON(response);
+
+      $('#mailpn-bounce-loading').addClass('mailpn-display-none-soft');
+      btn.prop('disabled', false);
+      $('#mailpn-bounce-run-btn').prop('disabled', false);
+
+      if (result.error_key !== '') {
+        mailpn_get_main_message('Error testing the bounce mailbox connection', 'error');
+        return;
+      }
+
+      var box = $('#mailpn-bounce-test-result');
+      box.removeClass('mailpn-display-none-soft')
+        .removeClass('mailpn-color-error mailpn-color-success')
+        .addClass(result.ok ? 'mailpn-color-success' : 'mailpn-color-error')
+        .text(result.message || '');
+      mailpn_get_main_message(result.ok ? 'Bounce mailbox connection OK' : 'Bounce mailbox connection failed', result.ok ? 'success' : 'error');
+    }).fail(function() {
+      $('#mailpn-bounce-loading').addClass('mailpn-display-none-soft');
+      btn.prop('disabled', false);
+      $('#mailpn-bounce-run-btn').prop('disabled', false);
+      mailpn_get_main_message('Network error', 'error');
+    });
+  });
+
+  // Automatic Bounce Processing: Process now
+  $(document).on('click', '#mailpn-bounce-run-btn', function(e) {
+    e.preventDefault();
+    var btn = $(this);
+
+    btn.prop('disabled', true);
+    $('#mailpn-bounce-test-btn').prop('disabled', true);
+    $('#mailpn-bounce-loading').removeClass('mailpn-display-none-soft');
+
+    $.post(mailpn_ajax.ajax_url, {
+      action: 'mailpn_ajax',
+      mailpn_ajax_type: 'mailpn_bounce_run',
+      mailpn_ajax_nonce: mailpn_ajax.mailpn_ajax_nonce,
+    }, function(response) {
+      var result = $.parseJSON(response);
+
+      $('#mailpn-bounce-loading').addClass('mailpn-display-none-soft');
+      btn.prop('disabled', false);
+      $('#mailpn-bounce-test-btn').prop('disabled', false);
+
+      if (result.error_key !== '') {
+        mailpn_get_main_message('Error processing the bounce mailbox', 'error');
+        return;
+      }
+
+      if (result.panel_html) {
+        $('#mailpn-bounce-panel-body').html(result.panel_html);
+      }
+      mailpn_get_main_message(result.status === 'error' ? 'Bounce processing failed (see the panel)' : 'Bounce processing finished', result.status === 'error' ? 'error' : 'success');
+    }).fail(function() {
+      $('#mailpn-bounce-loading').addClass('mailpn-display-none-soft');
+      btn.prop('disabled', false);
+      $('#mailpn-bounce-test-btn').prop('disabled', false);
+      mailpn_get_main_message('Network error', 'error');
+    });
+  });
+
+  // Review history: load and toggle one stored run's detail
+  $(document).on('click', '.mailpn-review-history-detail-btn', function(e) {
+    e.preventDefault();
+    var btn = $(this);
+    var runId = btn.data('run-id');
+    var container = $('#mailpn-review-history-detail-' + runId);
+
+    if (container.data('loaded')) {
+      container.toggleClass('mailpn-display-none-soft');
+      return;
+    }
+
+    btn.prop('disabled', true);
+
+    $.post(mailpn_ajax.ajax_url, {
+      action: 'mailpn_ajax',
+      mailpn_ajax_type: 'mailpn_review_history_detail',
+      mailpn_ajax_nonce: mailpn_ajax.mailpn_ajax_nonce,
+      run_id: runId,
+    }, function(response) {
+      var result = $.parseJSON(response);
+      btn.prop('disabled', false);
+
+      if (result.error_key !== '') {
+        mailpn_get_main_message('Error loading the history detail', 'error');
+        return;
+      }
+
+      container.html(result.detail_html).data('loaded', true).removeClass('mailpn-display-none-soft');
+    }).fail(function() {
+      btn.prop('disabled', false);
+      mailpn_get_main_message('Network error', 'error');
+    });
+  });
+
   // Analyze Headers
   $(document).on('click', '#mailpn-analyze-headers-btn', function(e) {
     e.preventDefault();

@@ -5736,7 +5736,7 @@ msgid "Approved template name"
 msgstr "Nome do modelo aprovado"
 
 msgid "Mailchimp"
-msgstr "MailChimp"
+msgstr "Mailchimp"
 
 msgid "List name is required."
 msgstr "O nome da lista é obrigatório."
@@ -7327,3 +7327,80 @@ msgstr ""
 #: includes/class-mailpn-seasonal.php:124
 msgid "Whole platform"
 msgstr "Plataforma inteira"
+
+msgid "Cancelled"
+msgstr "Cancelado"
+
+msgid "Expired"
+msgstr "Expirada"
+
+msgid "Grace period ends on %s."
+msgstr "O período de graça termina em %s."
+
+msgid "In grace period"
+msgstr "Em período de graça"
+
+msgid "Invalid licence"
+msgstr "Licença inválida"
+
+msgid "Licence expired on %s."
+msgstr "A licença expirou em %s."
+
+msgid "Licence expires on %s."
+msgstr "A licença expira em %s."
+
+msgid "Licence status: %s"
+msgstr "Estado da licença: %s"
+
+msgid "Lifetime licence: it does not expire."
+msgstr "Licença vitalícia: não expira."
+
+msgid ""
+"No licence has been activated on this site yet, so there is no expiry date "
+"to count down."
+msgstr ""
+"Ainda não foi ativada nenhuma licença neste site, pelo que não há nenhuma "
+"data de expiração para contar."
+
+msgid "Not activated"
+msgstr "Não ativada"
+
+msgid "Plan: %s"
+msgstr "Plano: %s"
+
+msgid "Read"
+msgstr "Leia"
+
+msgid "Revoked"
+msgstr "Revogada"
+
+msgid "See less"
+msgstr "Ver menos"
+
+msgid "See more"
+msgstr "Ver mais"
+
+msgid "Sites in use: %1$d of %2$d"
+msgstr "Sites em utilização: %1$d de %2$d"
+
+msgid "Sites in use: %d (unlimited plan)"
+msgstr "Sites em utilização: %d (plano ilimitado)"
+
+msgid "Suspended"
+msgstr "Suspensa"
+
+msgid "The licence expired on %s."
+msgstr "A licença expirou em %s."
+
+msgid "Unread"
+msgstr "não li"
+
+msgid "day of grace remaining"
+msgid_plural "days of grace remaining"
+msgstr[0] "dia de graça restante"
+msgstr[1] "dias de graça restantes"
+
+msgid "day remaining"
+msgid_plural "days remaining"
+msgstr[0] "dia restante"
+msgstr[1] "dias restantes"

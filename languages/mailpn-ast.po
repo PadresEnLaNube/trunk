@@ -4629,7 +4629,7 @@ msgid "Reset test (allow a new A/B test on next send)"
 msgstr "Restablecer prueba (dexar una nueva prueba A/B na próxima unviada)"
 
 msgid "ActiveCampaign Connection"
-msgstr "Conexón de campaña activa"
+msgstr "Conexón de ActiveCampaign"
 
 msgid "Enable Mailchimp integration to import contacts and campaigns."
 msgstr ""
@@ -4875,7 +4875,7 @@ msgid "Configure Mapping"
 msgstr "Configurar mapéu"
 
 msgid "Brevo API Key"
-msgstr "Clave API curtia"
+msgstr "Clave API de Brevo"
 
 msgid "Search Sendings"
 msgstr "Buscar unviaes"
@@ -5485,7 +5485,7 @@ msgid "Created"
 msgstr "Creáu"
 
 msgid "Mailchimp Audience"
-msgstr "Audiencia de MailChimp"
+msgstr "Audiencia de Mailchimp"
 
 msgid "Map Brevo Lists to WordPress Roles"
 msgstr "Asignar llistes Brevo a roles de WordPress"
@@ -6120,7 +6120,7 @@ msgid "Updated existing user: %s"
 msgstr "Usuariu esistente actualizáu : %s"
 
 msgid "Brevo List"
-msgstr "Llista Curtia"
+msgstr "Llista de Brevo"
 
 msgid "AI integrations"
 msgstr "Integraciones de IA"
@@ -6204,10 +6204,10 @@ msgid "State"
 msgstr "Tao"
 
 msgid "ActiveCampaign"
-msgstr "Campaña Activa"
+msgstr "ActiveCampaign"
 
 msgid "Brevo List %s"
-msgstr "Llista curtia %s"
+msgstr "Llista de Brevo %s"
 
 msgid "Template parameters"
 msgstr "Parámetros de la plantiya"
@@ -6249,7 +6249,7 @@ msgid "Campaign details"
 msgstr "Detalles de la campaña"
 
 msgid "Mailchimp Connection"
-msgstr "Conexón de MailChimp"
+msgstr "Conexón de Mailchimp"
 
 msgid "Importing newsletters..."
 msgstr "Importando boletinos..."
@@ -6285,7 +6285,7 @@ msgid "Newsletter has no ID."
 msgstr "El boletín nun tien identificación."
 
 msgid "MailPoet List"
-msgstr "Llista de poetes de corréu"
+msgstr "Llista de MailPoet"
 
 msgid "Imported campaigns"
 msgstr "Campañes importaes"
@@ -6300,7 +6300,7 @@ msgid "Source"
 msgstr "Fonte"
 
 msgid "ActiveCampaign List"
-msgstr "Llista de campaña activa"
+msgstr "Llista de ActiveCampaign"
 
 msgid ""
 "Use the personal preferences link from one of our emails to manage your "
@@ -6433,7 +6433,7 @@ msgid "Edit"
 msgstr "Editar"
 
 msgid "Klaviyo"
-msgstr "klaviyo"
+msgstr "Klaviyo"
 
 msgid "Create List"
 msgstr "Crear llista"
@@ -7389,3 +7389,80 @@ msgstr ""
 #: includes/class-mailpn-seasonal.php:124
 msgid "Whole platform"
 msgstr "Tola plataforma"
+
+msgid "Cancelled"
+msgstr "Canceláu"
+
+msgid "Expired"
+msgstr "Caducada"
+
+msgid "Grace period ends on %s."
+msgstr "El periodu de gracia termina'l %s."
+
+msgid "In grace period"
+msgstr "En periodu de gracia"
+
+msgid "Invalid licence"
+msgstr "Llicencia non válida"
+
+msgid "Licence expired on %s."
+msgstr "La llicencia caducó'l %s."
+
+msgid "Licence expires on %s."
+msgstr "La llicencia caduca'l %s."
+
+msgid "Licence status: %s"
+msgstr "Estáu de la llicencia: %s"
+
+msgid "Lifetime licence: it does not expire."
+msgstr "Llicencia pa tola vida: nun caduca."
+
+msgid ""
+"No licence has been activated on this site yet, so there is no expiry date "
+"to count down."
+msgstr ""
+"Entá nun s'activó nenguna llicencia nesti sitiu, asina que nun hai nenguna "
+"fecha de caducidá que cuntar."
+
+msgid "Not activated"
+msgstr "Ensin activar"
+
+msgid "Plan: %s"
+msgstr "Plan: %s"
+
+msgid "Read"
+msgstr "Lleer"
+
+msgid "Revoked"
+msgstr "Revocada"
+
+msgid "See less"
+msgstr "Ver menos"
+
+msgid "See more"
+msgstr "Ver más"
+
+msgid "Sites in use: %1$d of %2$d"
+msgstr "Sitios n'usu: %1$d de %2$d"
+
+msgid "Sites in use: %d (unlimited plan)"
+msgstr "Sitios n'usu: %d (plan ilimitáu)"
+
+msgid "Suspended"
+msgstr "Suspendida"
+
+msgid "The licence expired on %s."
+msgstr "La llicencia caducó'l %s."
+
+msgid "Unread"
+msgstr "Non lleíu"
+
+msgid "day of grace remaining"
+msgid_plural "days of grace remaining"
+msgstr[0] "día de gracia restante"
+msgstr[1] "díes de gracia restantes"
+
+msgid "day remaining"
+msgid_plural "days remaining"
+msgstr[0] "día restante"
+msgstr[1] "díes restantes"

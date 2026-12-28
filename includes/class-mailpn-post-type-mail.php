@@ -1134,11 +1134,13 @@ class MAILPN_Post_Type_Mail
     } else {
       $lines[] = __('It joins the sending queue as soon as you confirm.', 'mailpn');
     }
-    if ($simulation['paused'] && $simulation['paused_until']) {
+    if (!empty($simulation['paused_manual'])) {
+      $lines[] = __('The sending queue is currently paused manually; it will not resume until you resume it.', 'mailpn');
+    } elseif ($simulation['paused'] && $simulation['paused_until']) {
       /* translators: %s: date and time the queue is projected to resume */
       $lines[] = sprintf(__('The sending queue is currently paused; it is projected to resume on %s.', 'mailpn'), date_i18n(get_option('date_format') . ' ' . get_option('time_format'), $simulation['paused_until']));
     }
-    if ($simulation['first'] !== null) {
+    if ($simulation['first'] !== null && empty($simulation['paused_manual'])) {
       if ($simulation['ahead'] === 0 && !$simulation['paused'] && $simulation['first'] === $simulation['last']) {
         /* translators: %s: projected sending time of the whole campaign */
         $lines[] = sprintf(__('Projected sending: all emails in the first queue run, at %s.', 'mailpn'), $this->mailpn_review_format_eta($simulation['first']));
@@ -1297,7 +1299,9 @@ class MAILPN_Post_Type_Mail
    *   processor's reset rule; a day whose budget is spent
    *   sends nothing more.
    * - While mailpn_queue_paused is set, nothing sends before
-   *   the pause timestamp plus one day.
+   *   the pause timestamp plus one day. A manual pause
+   *   (mailpn_queue_paused_manual) never auto-expires, so it has
+   *   no projected resume date.
    * - With an A/B test, the sample goes through the queue
    *   first; the remainder joins the end of its group once
    *   the configured wait has elapsed since the sample
@@ -1321,6 +1325,7 @@ class MAILPN_Post_Type_Mail
 
     $paused_raw = get_option('mailpn_queue_paused');
     $paused_until = !empty($paused_raw) ? intval($paused_raw) + DAY_IN_SECONDS : 0;
+    $paused_manual = !empty(get_option('mailpn_queue_paused_manual'));
 
     // Daily budget already spent today (GMT), with the same
     // reset rule as the processor: the stored counter only
@@ -1565,7 +1570,8 @@ class MAILPN_Post_Type_Mail
       'ahead' => $ahead_total,
       'per_ten' => $per_ten,
       'per_day' => $per_day,
-      'paused' => $paused_until > $start_ts,
+      'paused' => $paused_manual || $paused_until > $start_ts,
+      'paused_manual' => $paused_manual,
       'paused_until' => $paused_until ? $paused_until : null,
       'window_start' => $own_window['start'],
       'window_end' => $own_window['end'],
@@ -2277,6 +2283,34 @@ class MAILPN_Post_Type_Mail
           <div class="mailpn-info-stat-value mailpn-info-stat-value-large"><?php echo esc_html($sent_count); ?></div>
         </div>
       </div>
+
+      <?php
+      // Bounce figures from the automatic bounce processing log
+      // (1.0.248): only shown once at least one bounce has been
+      // attributed to this campaign. Bounces that could not be
+      // attributed to a campaign are not counted here.
+      if (class_exists('MAILPN_Bounce_Processor')):
+        $mailpn_bounce_rates = MAILPN_Bounce_Processor::campaign_rates($post_id);
+        if ($mailpn_bounce_rates['total'] > 0):
+          ?>
+          <div class="mailpn-info-stats-grid">
+            <div class="mailpn-info-stat-card">
+              <div class="mailpn-info-stat-label"><?php esc_html_e('Bounced', 'mailpn'); ?></div>
+              <div class="mailpn-info-stat-value mailpn-info-stat-value-large"><?php echo esc_html($mailpn_bounce_rates['total']); ?></div>
+            </div>
+            <div class="mailpn-info-stat-card">
+              <div class="mailpn-info-stat-label"><?php esc_html_e('Bounce rate', 'mailpn'); ?></div>
+              <div class="mailpn-info-stat-value mailpn-info-stat-value-large"><?php echo esc_html(number_format_i18n($mailpn_bounce_rates['bounce_rate'], 2)); ?>%</div>
+            </div>
+            <div class="mailpn-info-stat-card">
+              <div class="mailpn-info-stat-label"><?php esc_html_e('Hard / Soft', 'mailpn'); ?></div>
+              <div class="mailpn-info-stat-value mailpn-info-stat-value-large"><?php echo esc_html($mailpn_bounce_rates['hard'] . ' / ' . $mailpn_bounce_rates['soft']); ?></div>
+            </div>
+          </div>
+          <?php
+        endif;
+      endif;
+      ?>
 
       <?php if ($queue_pending > 0): ?>
       <div class="mailpn-warning-banner">

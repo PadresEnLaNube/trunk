@@ -13,7 +13,7 @@
  * Plugin Name:       MailPN – Newsletter & Email Marketing
  * Plugin URI:        https://padresenlanube.com/plugins/mailpn/
  * Description:       Newsletter and email marketing for WordPress: campaigns, automations, SMTP delivery and WooCommerce emails, all from your dashboard.
- * Version:           1.0.198
+ * Version:           1.0.250
  * Requires at least: 5.3
  * Requires PHP:      7.2
  * Author:            Padres en la Nube
@@ -34,7 +34,7 @@ if (!defined('WPINC')) {
  * Start at version 1.0.0 and use SemVer - https://semver.org
  * Rename this for your plugin and update it as you release new versions.
  */
-define('MAILPN_VERSION', '1.0.198');
+define('MAILPN_VERSION', '1.0.250');
 define('MAILPN_DIR', plugin_dir_path(__FILE__));
 define('MAILPN_URL', plugin_dir_url(__FILE__));
 
@@ -260,6 +260,8 @@ register_deactivation_hook(__FILE__, 'mailpn_deactivate');
  * The core plugin class that is used to define internationalization, admin-specific hooks, and public-facing site hooks.
  */
 require plugin_dir_path(__FILE__) . 'includes/class-mailpn.php';
+	require_once plugin_dir_path(__FILE__) . 'includes/class-mailpn-activity-history.php';
+	MAILPN_Activity_History::boot();
 
 /**
  * AI layer (abilities, REST discovery/OpenAPI, signed webhooks, llms.txt).
@@ -290,6 +292,44 @@ MAILPN_Phase2::register();
  */
 require_once plugin_dir_path(__FILE__) . 'includes/class-mailpn-multichannel.php';
 MAILPN_Multichannel::register();
+
+/**
+ * Scheduled spam & deliverability scan (Settings → Email Security &
+ * Deliverability): blocklists, SPF/DKIM/DMARC and bounce/complaint
+ * rates on WP-Cron, weekly by default, with admin email alerts for
+ * new or resolved problems. Additive: registers its own hooks.
+ */
+require_once plugin_dir_path(__FILE__) . 'includes/class-mailpn-spam-scan.php';
+MAILPN_Spam_Scan::register();
+
+/**
+ * Persistent review history (spam scans and email audits) and the
+ * email audit itself (Settings → Email Security & Deliverability):
+ * every review run is stored as a structured record in the plugin's
+ * own table, the audit reviews the whole email setup on demand or
+ * on a schedule, and each audit is compared with the previous one.
+ * Additive: registers its own hooks.
+ */
+// Managed hub sending transport (1.0.244): optional PN Suite Hub service,
+// OFF by default and never selected by default.
+require_once plugin_dir_path(__FILE__) . 'includes/class-mailpn-hub-transport.php';
+MAILPN_Hub_Transport::register();
+
+require_once plugin_dir_path(__FILE__) . 'includes/class-mailpn-review-history.php';
+require_once plugin_dir_path(__FILE__) . 'includes/class-mailpn-mail-audit.php';
+MAILPN_Mail_Audit::register();
+
+/**
+ * Automatic bounce processing (Settings → Email Security &
+ * Deliverability): reads the mailbox that receives delivery status
+ * notifications over IMAP on a schedule, classifies hard and soft
+ * bounces, feeds the suppression list and logs every bounce for the
+ * bounce rates shown in the campaign analytics and the email audit.
+ * Inert until the mailbox is configured. Additive: registers its
+ * own hooks.
+ */
+require_once plugin_dir_path(__FILE__) . 'includes/class-mailpn-bounce-processor.php';
+MAILPN_Bounce_Processor::register();
 
 /**
  * Begins execution of the plugin.

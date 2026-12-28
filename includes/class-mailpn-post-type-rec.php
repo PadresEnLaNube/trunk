@@ -657,7 +657,7 @@ class MAILPN_Post_Type_Rec
                         <tbody>
                           <?php foreach ($clicks_by_url as $url => $count): ?>
                             <tr>
-                              <td><?php echo esc_html($url); ?></td>
+                              <td style="word-break:break-all;"><?php echo esc_html($url); ?></td>
                               <td><?php echo esc_html($count); ?></td>
                             </tr>
                           <?php endforeach; ?>
@@ -1108,5 +1108,95 @@ class MAILPN_Post_Type_Rec
       </div>
       <?php
     }
+  }
+
+  /**
+   * "View in browser" row action on the Sendings list (1.0.225).
+   *
+   * Opens the stored final HTML of that exact sending in a new tab,
+   * so an admin sees the email exactly as it went out — header,
+   * footer, template and substitutions already applied — instead of
+   * the raw template shown by the record editor. Records with no
+   * stored HTML get no action.
+   */
+  public function mailpn_rec_row_actions($actions, $post)
+  {
+    if (!$post instanceof WP_Post || $post->post_type !== 'mailpn_rec') {
+      return $actions;
+    }
+
+    if (empty(get_post_meta($post->ID, 'mailpn_rec_content_html', true))) {
+      return $actions;
+    }
+
+    $view_url = wp_nonce_url(
+      admin_url('admin.php?action=mailpn_view_sending&rec_id=' . $post->ID),
+      'mailpn_view_sending_' . $post->ID
+    );
+
+    $view_action = '<a href="' . esc_url($view_url) . '" target="_blank" rel="noopener noreferrer">' . esc_html__('View in browser', 'mailpn') . '</a>';
+
+    // Right after Edit, where the other record actions live.
+    $reordered = [];
+    $inserted = false;
+    foreach ($actions as $action_key => $action_html) {
+      $reordered[$action_key] = $action_html;
+      if ($action_key === 'edit' && !$inserted) {
+        $reordered['mailpn_view_in_browser'] = $view_action;
+        $inserted = true;
+      }
+    }
+    if (!$inserted) {
+      $reordered['mailpn_view_in_browser'] = $view_action;
+    }
+
+    return $reordered;
+  }
+
+  /**
+   * Serve the stored final HTML of one sending to an administrator
+   * (admin.php?action=mailpn_view_sending&rec_id=ID, 1.0.225).
+   *
+   * It serves the same snapshot as the public token view
+   * (mailpn_rec_content_html, written at send time from the exact
+   * message handed to wp_mail), behind a login, a per-record nonce
+   * and the record's edit capability. Unlike the public view it never
+   * marks the sending as opened — an admin checking how the email
+   * looked is not a recipient open — and it also works for records
+   * whose public token is missing or past its 90-day expiry.
+   */
+  public function mailpn_view_sending()
+  {
+    $rec_id = isset($_GET['rec_id']) ? absint($_GET['rec_id']) : 0; // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Verified just below with wp_verify_nonce() before any use.
+
+    if (!$rec_id || !isset($_GET['_wpnonce']) || !wp_verify_nonce(sanitize_text_field(wp_unslash($_GET['_wpnonce'])), 'mailpn_view_sending_' . $rec_id)) { // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Value is only compared by wp_verify_nonce().
+      wp_die(esc_html__('Sorry, you are not allowed to access this endpoint.', 'mailpn'), '', ['response' => 403]);
+    }
+
+    $post = get_post($rec_id);
+    if (!$post || $post->post_type !== 'mailpn_rec') {
+      wp_die(esc_html__('Email not found.', 'mailpn'), '', ['response' => 404]);
+    }
+
+    if (!current_user_can('edit_post', $rec_id)) {
+      wp_die(esc_html__('Sorry, you are not allowed to access this endpoint.', 'mailpn'), '', ['response' => 403]);
+    }
+
+    $html = get_post_meta($rec_id, 'mailpn_rec_content_html', true);
+    if (empty($html)) {
+      wp_die(esc_html__('Email content not available.', 'mailpn'), '', ['response' => 404]);
+    }
+
+    header('Content-Type: text/html; charset=UTF-8');
+    header('Cache-Control: no-cache, no-store, must-revalidate');
+    header('Pragma: no-cache');
+    header('Expires: 0');
+    // Same posture as the public view: the stored email HTML renders
+    // (inline styles, remote images and fonts) but scripts, forms,
+    // plugins and any navigation it may carry stay blocked.
+    header('X-Content-Type-Options: nosniff');
+    header("Content-Security-Policy: default-src 'none'; img-src https: http: data:; media-src https: http:; style-src 'unsafe-inline' https: http:; font-src https: http: data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'");
+    echo $html; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Full HTML email template, same as the public view handler.
+    exit;
   }
 }

@@ -1,0 +1,5727 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Filkers WooCommerce Marketing\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-07-31 14:12+0000\n"
+"PO-Revision-Date: 2026-12-28 07:00+0100\n"
+"Last-Translator: \n"
+"Language-Team: Español\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: filkers\n"
+"X-Generator: PN suite i18n batch (machine first pass) 2026-12-28\n"
+"X-Loco-Version: 2.8.9; wp-7.1.2; php-8.3.33\n"
+
+msgid "\""
+msgstr "\""
+
+msgid "%d click"
+msgid_plural "%d clicks"
+msgstr[0] "Tiếng click %d"
+
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d ngày"
+
+msgid "%d day ago"
+msgid_plural "%d days ago"
+msgstr[0] "%d ngày trước"
+
+msgid "%d days"
+msgstr "%d ngày"
+
+msgid "%d emails pending in queue"
+msgstr "Email %d đang chờ trong hàng đợi"
+
+msgid "%d error occurred during sending."
+msgid_plural "%d errors occurred during sending."
+msgstr[0] "Lỗi cung cấp %d trong khi gửi."
+
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "Giờ %d"
+
+msgid "%d hour ago"
+msgid_plural "%d hours ago"
+msgstr[0] "%d giờ trước"
+
+msgid "%d hours"
+msgstr "Giờ %d"
+
+msgid "%d min"
+msgstr "%d phút"
+
+msgid "%d minute ago"
+msgid_plural "%d minutes ago"
+msgstr[0] "%d phút trước"
+
+msgid "%d month"
+msgid_plural "%d months"
+msgstr[0] "%d tháng"
+
+msgid "%d recipients"
+msgstr ""
+
+msgid "%d sent"
+msgstr "%d được gửi"
+
+msgid "%d user"
+msgid_plural "%d users"
+msgstr[0] "Người dùng %d"
+
+msgid "%d user(s) have been assigned the %s role."
+msgstr "%d người dùng (s) đã được gán vai trò %s."
+
+msgid "%d user(s) have been removed from the %s role."
+msgstr ""
+
+msgid "%d week"
+msgid_plural "%d weeks"
+msgstr[0] "Tuần lễ %d"
+
+msgid "%s hour"
+msgid_plural "%s hours"
+msgstr[0] "Giờ %s"
+
+msgid "%s minute"
+msgid_plural "%s minutes"
+msgstr[0] "%s phút"
+
+msgid "%s slug"
+msgstr ""
+
+msgid "(dynamic)"
+msgstr "(Tiếng động)"
+
+msgid "(from mail template)"
+msgstr "(từ mẫu thư)"
+
+msgid "... and %d more"
+msgstr "... và %d nhiều hơn"
+
+msgid "1 year"
+msgstr "1 năm"
+
+msgid "24 h"
+msgstr "24 h"
+
+msgid "30 days"
+msgstr "30 ngày"
+
+msgid "7 days"
+msgstr "7 ngày"
+
+msgid "[%s] Email sending stopped due to consecutive errors"
+msgstr ""
+
+msgid "Abandoned Cart"
+msgstr "Hộp bị bỏ"
+
+msgid "Abandoned cart email"
+msgstr "Email xe đẩy bị bỏ"
+
+msgid "Accept and resend"
+msgstr "Chấp nhận và nhắc lại"
+
+msgid "Account verification code"
+msgstr "Mã xác thực tài khoản"
+
+msgid "Action"
+msgstr "Hành động"
+
+msgid "Actions"
+msgstr "Hành động"
+
+msgid "Activate"
+msgstr "Kích hoạt"
+
+msgid "Activating..."
+msgstr "Kích hoạt..."
+
+msgid "Active"
+msgstr "Hoạt động"
+
+msgid "Active — triggered automatically by events."
+msgstr "Hoạt động — tự động được kích hoạt bởi các sự kiện."
+
+msgid ""
+"Add a TXT record to your DNS: \"v=spf1 mx a ~all\" or contact your hosting "
+"provider to configure SPF."
+msgstr ""
+"Thêm một kỷ lục TXT vào DNS của bạn: \"v=spf1 mx một ~all\" hoặc liên lạc "
+"với nhà cung cấp tổ chức để cấu hình SPF."
+
+msgid "Add audio"
+msgstr "Thêm âm thanh"
+
+msgid "Add audios"
+msgstr "Thêm âm thanh"
+
+msgid "Add custom CSS rules for the plugin front-end elements."
+msgstr "Thêm các quy tắc CNS tuỳ chỉnh cho phần tử phía trước của bổ sung."
+
+msgid "Add element"
+msgstr "Thêm yếu tố"
+
+msgid "Add file"
+msgstr "Thêm tập tin"
+
+msgid "Add files"
+msgstr "Thêm tập tin"
+
+msgid "Add image"
+msgstr "Thêm ảnh"
+
+msgid "Add images"
+msgstr "Thêm ảnh"
+
+msgid "Add legal information and company details"
+msgstr "Thêm thông tin pháp lý và chi tiết công ty"
+
+msgid "Add New Mail category"
+msgstr "Thêm mục lục trái cây"
+
+msgid "Add new Mail record"
+msgstr "Thêm mục ghi nhớ mới"
+
+msgid "Add New Mail Record category"
+msgstr "Thêm mục ghi mới"
+
+msgid "Add new Mail template"
+msgstr "Thêm mẫu thư mới"
+
+msgid "Add video"
+msgstr "Thêm video"
+
+msgid "Add videos"
+msgstr "Thêm ảnh động"
+
+msgid "Advanced Header Analysis"
+msgstr "Phân tích đầu trang cao cấp"
+
+msgid "Advanced Header Analysis (Optional)"
+msgstr "Phân tích đầu trang cao cấp (Thỉnh thoảng)"
+
+msgid "AJAX type not specified"
+msgstr "Chưa ghi rõ kiểu AJAX"
+
+msgid ""
+"All design changes are reflected instantly in both desktop and mobile views."
+msgstr ""
+"Mọi thay đổi thiết kế được phản ánh ngay lập tức trên cả màn hình máy tính "
+"và ô xem di động."
+
+msgid "All done! You have been unsubscribed."
+msgstr "Anh đã bị buộc tội."
+
+msgid "All Mail categories"
+msgstr "Mọi phân loại thư"
+
+msgid "All Mail Record categories"
+msgstr "Mọi phân loại thu âm thư"
+
+msgid "All Mail records"
+msgstr "Tất cả các thư"
+
+msgid "All Mail templates"
+msgstr "Mọi mẫu thư"
+
+msgid "All mail templates"
+msgstr "Mọi mẫu thư"
+
+msgid "All mail types"
+msgstr "Mọi kiểu thư"
+
+msgid "All rights reserved"
+msgstr "Nhà xuất bản giữ bản quyền"
+
+msgid "All time"
+msgstr "♪ Mọi lúc"
+
+msgid "All users"
+msgstr "Mọi người dùng"
+
+msgid "All-time trend"
+msgstr "Xu hướng mọi thời"
+
+msgid ""
+"Allow specific email addresses to receive emails even if their domain is "
+"excluded."
+msgstr ""
+"Cho phép địa chỉ thư cụ thể nhận email ngay cả khi vùng của chúng bị tắt."
+
+msgid ""
+"Also there are new contents to be published in the future and sent by email."
+msgstr ""
+"Cũng có nội dung mới cần được xuất bản trong tương lai và gửi qua email."
+
+msgid "Alternative background color"
+msgstr "Màu nền khác"
+
+msgid "Alternative border color"
+msgstr "Màu viền thay thế"
+
+msgid "Alternative color"
+msgstr "Màu khác"
+
+msgid "An error has occurred. Please try again in a few minutes."
+msgstr "Có lỗi xảy ra. Xin hãy thử lại lần nữa trong vài phút."
+
+msgid "An error occurred while checking the Mail."
+msgstr "Có lỗi khi kiểm tra thư."
+
+msgid "An error occurred while getting the errors list."
+msgstr "Gặp lỗi khi lấy danh sách lỗi."
+
+msgid "An error occurred while resending the errors."
+msgstr "Gặp lỗi khi sửa chữa lỗi."
+
+msgid "An error occurred while resending the mail."
+msgstr "Gặp lỗi khi đang sửa đổi thư."
+
+msgid "Analyze Headers"
+msgstr "Đầu phân tích"
+
+msgid ""
+"Analyze your email configuration to ensure maximum deliverability and avoid "
+"spam filters. This tool checks DNS records (SPF, DKIM, DMARC), blacklists, "
+"and email content."
+msgstr ""
+"Phân tích cấu hình email của bạn để đảm bảo khả năng cung cấp tối đa và "
+"tránh bộ lọc thư rác. Kiểm tra công cụ này kiểm tra hồ sơ DNS (SPF, DKIM, "
+"DMARC), sổ đen và nội dung email."
+
+msgid "Analyzing email configuration..."
+msgstr "Đang phân tích cấu hình email..."
+
+msgid "and spacing to match your brand."
+msgstr "và khoảng cách để khớp với thương hiệu của anh."
+
+msgid "Any content you publish in the post type selected will be sent."
+msgstr "Bất kỳ nội dung nào bạn xuất bản trong kiểu đăng nhập sẽ được gửi."
+
+msgid "Are you sure you want to clear the error log?"
+msgstr "Bạn có chắc muốn xóa bản ghi lỗi không?"
+
+msgid ""
+"Are you sure you want to hide the banner image? You can re-enable it in "
+"System settings."
+msgstr ""
+"Bạn có chắc muốn giấu ảnh băng cờ không? Bạn có thể sửa lại nó trong thiết "
+"lập hệ thống."
+
+msgid "Are you sure you want to remove this email from the queue?"
+msgstr "Bạn có chắc muốn gỡ bỏ email này khỏi hàng đợi không?"
+
+msgid ""
+"Are you sure you want to resume the queue? Make sure you have fixed the "
+"issue that caused the errors."
+msgstr ""
+"Bạn có chắc muốn tiếp tục hàng đợi không? Make chắc chắn bạn đã cố định số "
+"gây ra lỗi."
+
+msgid "Assign %s Role"
+msgstr "Gán vai trò %s"
+
+msgid "Atleast 8 Character"
+msgstr "Ít nhất 8 ký tự"
+
+msgid "Auto-delete old mail records"
+msgstr "Tự động đặt sổ sách ghi chép cũ"
+
+msgid ""
+"Automatically checks your email configuration including DNS records (SPF, "
+"DKIM, DMARC, MX), SMTP settings, and sender configuration. Provides a "
+"deliverability score (0-100) and specific recommendations for improving "
+"email delivery and avoiding spam filters."
+msgstr ""
+"Tự động kiểm tra cấu hình email bao gồm các hồ sơ DNS (PF, DKIM, DMARC, MX),"
+" thiết lập SMSPS và cấu hình bộ gửi. Cung cấp điểm dễ dàng giao (0- 100) và "
+"những khuyến nghị cụ thể để cải thiện việc gửi thư và tránh lọc rác rác."
+
+msgid ""
+"Automatically delete mail records older than the specified number of days to"
+" save database space."
+msgstr ""
+"Tự động xoá các ghi chép thư cũ hơn số ngày đã xác định để lưu vùng co sở dữ"
+" liệu."
+
+msgid ""
+"Automatically wrap all WooCommerce emails (order confirmations, shipping "
+"notifications, etc.) with the MailPN email template. Requires WooCommerce "
+"plugin to be active. Adds header/footer, applies custom styling, and logs "
+"all sends."
+msgstr ""
+
+msgid ""
+"Automatically wrap all WordPress core emails (password change, email change,"
+" admin notifications, etc.) with the MailPN email template. Adds "
+"header/footer, makes links clickable, removes [Site Name] from subjects, and"
+" logs all sends."
+msgstr ""
+
+msgid "Back"
+msgstr "Lùi"
+
+msgid "Background color for buttons in emails. Default: #2271b1"
+msgstr "Màu nền cho nút trong email. Mặc định: #2271b1"
+
+msgid "Background color for email footer section. Default: #ffffff (white)"
+msgstr "Màu nền cho phần chân trang email. Mặc định: #ff unctry (white)"
+
+msgid "Background color for email header section. Default: #ffffff (white)"
+msgstr "Màu nền cho phần đầu thư điện tử. Mặc định: #ff unctry (white)"
+
+msgid "Background color for the email content. Default: #ffffff (white)"
+msgstr "Màu nền cho nội dung thư điện tử. Mặc định: #ff unctity (white)"
+
+msgid "Base font size for desktop email viewing. Default: 14px"
+msgstr ""
+"Cỡ phông chữ cơ bản cho việc xem thư điện tử màn hình nền. Mặc định: 14px"
+
+msgid ""
+"Base font size for mobile email viewing (screens under 600px). Default: 14px"
+msgstr ""
+"Cỡ phông chữ cơ bản cho việc xem thư điện tử di động (hình dưới 600px). Mặc "
+"định: 14px"
+
+msgid "Based on current rate limit:"
+msgstr "Dựa trên giới hạn tốc độ hiện tại:"
+
+msgid "Batch"
+msgstr "Dơi"
+
+msgid "Blacklist Check"
+msgstr "Kiểm tra danh sách đen"
+
+msgid ""
+"Border radius for buttons. 0 = square, higher values = more rounded. "
+"Default: 4px"
+msgstr ""
+"Bán kính viền cho nút. 0 = bình phương, giá trị cao hơn = vòng tròn. Mặc "
+"định: 4px"
+
+msgid "Button Background Color"
+msgstr "Màu Nền của nút"
+
+msgid "Button Border Radius (px)"
+msgstr "Bán kính viền nút (px)"
+
+msgid "Button Example"
+msgstr "Ví dụ nút"
+
+msgid "Button Text Color"
+msgstr "Màu nhãn"
+
+msgid "Cancel"
+msgstr "Thôi"
+
+msgid "Changes will be reflected in"
+msgstr "Thay đổi sẽ được phản ánh qua"
+
+msgid "Check Deliverability"
+msgstr "Kiểm tra khả năng giải quyết"
+
+msgid ""
+"Check our documentation or use the tooltips throughout the interface for "
+"guidance."
+msgstr ""
+"Kiểm tra tài liệu của chúng tôi hoặc sử dụng các công cụ điện thoại trong "
+"giao diện để tìm hướng dẫn."
+
+msgid "Clear Log"
+msgstr "Xoá đăng nhập"
+
+msgid "Clearing..."
+msgstr "Đang xoá..."
+
+msgid "Click \"Open Mail-Tester\" to get a unique test email address"
+msgstr "Nhấn \"Mở thư mục\" để có địa chỉ thư điện tử độc nhất"
+
+msgid ""
+"Click \"Resend errors\" button below to retry sending to all failed "
+"recipients."
+msgstr ""
+"Nhấn vào nút « Bỏ qua lỗi » bên dưới để thử lại gửi cho tất cả những người "
+"nhận không thành công."
+
+msgid "Click rate (%s)"
+msgstr "Tốc độ (%s)"
+
+msgid "Click Statistics"
+msgstr "Nhấn vào thống kê"
+
+msgid "Click tracking table not available."
+msgstr "Nhấn vào bảng theo dõi không sẵn sàng."
+
+msgid "Clicked URL"
+msgstr "URL đã nhấp vào"
+
+msgid "Clicks"
+msgstr "Nhấn vào"
+
+msgid "Clicks (%s)"
+msgstr "Nhấn (%s)"
+
+msgid "Clicks by URL"
+msgstr "Nhấn vào theo URL"
+
+msgid "Clicks Details"
+msgstr "Nhấn vào chi tiết"
+
+msgid "Close"
+msgstr "Đóng"
+
+msgid "Color for links in emails. Default: #2271b1"
+msgstr "Màu cho liên kết trong email. Mặc định: #2271b1"
+
+msgid "Color schemes"
+msgstr "Bộ màu"
+
+msgid "Colors"
+msgstr "Màu"
+
+msgid "Configure Email Contents"
+msgstr "Cấu hình nội dung thư"
+
+msgid "Configure Return-Path header for better bounce handling."
+msgstr "Cấu hình đầu trang trả lời để xử lý bộ phận bảo vệ."
+
+msgid "Configure sender name and email address"
+msgstr "Cấu hình tên người gửi và địa chỉ thư"
+
+msgid "Configure SMTP host, port, and security"
+msgstr "Cấu hình máy Sổ tay, cổng và bảo mật"
+
+msgid ""
+"Configure SMTP in Settings → SMTP Configuration. Use services like Gmail, "
+"SendGrid, or Mailgun for better deliverability."
+msgstr ""
+"Cấu hình SXSP trong Thiết lập SBS. Dùng dịch vụ như Gmail, SendGrid, hoặc "
+"Mailgun để dễ dàng sử dụng hơn."
+
+msgid ""
+"Configure SMTP settings to ensure reliable email delivery. Connect to Gmail,"
+" Outlook, or any custom SMTP server."
+msgstr ""
+"Cấu hình thiết lập SBP để đảm bảo gửi thư đáng tin cậy. Kết nối tới Gmail, "
+"Outlook, hoặc bất kỳ máy phục vụ SMP tùy chọn nào."
+
+msgid "Configure the design of the plugin."
+msgstr "Cấu hình thiết kế của bổ sung."
+
+msgid ""
+"Configure the URL slugs for the custom post types registered by this plugin."
+msgstr "Cấu hình các viên đạn URL cho các kiểu đăng nhập theo bổ sung này."
+
+msgid ""
+"Configure your SMTP server settings for sending emails. To set up SMTP: 1) "
+"Enable SMTP by checking the \"Enable SMTP\" checkbox, 2) Enter your SMTP "
+"Host (e.g., smtp.gmail.com for Gmail, smtp.mail.yahoo.com for Yahoo), 3) Set"
+" the SMTP Port (commonly 587 for TLS or 465 for SSL), 4) Select the Security"
+" type (TLS, SSL, or None), 5) If your server requires authentication, enable"
+" \"SMTP Authentication\" and enter your Username and Password (for Gmail, "
+"you must use an App Password, not your regular password), 6) Optionally set "
+"the From Email and From Name that will appear as the sender. After "
+"configuration, test your settings by sending a test email."
+msgstr ""
+
+msgid "Configured"
+msgstr "Cấu hình"
+
+msgid "Configured: %s"
+msgstr "Cấu hình: %s"
+
+msgid "Consecutive errors"
+msgstr "Lỗi cắt kết nối"
+
+msgid "Consecutive errors limit"
+msgstr "Giới hạn lỗi bắt tích hợp"
+
+msgid ""
+"Consider adding a text/plain version alongside HTML for better compatibility"
+" and deliverability. Many spam filters prefer multipart emails."
+msgstr ""
+"Xem xét việc thêm một phiên bản văn bản/ giải thích bên cạnh HTML để tương "
+"thích với các mã hoá tốt hơn và khả năng gửi. Nhiều bộ lọc thư rác thích các"
+" email đa phần."
+
+msgid ""
+"Consider disabling \"Enable open tracking\" in Settings → Email mechanics to"
+" improve deliverability. Spam filters penalize JavaScript in emails."
+msgstr ""
+"Hãy xem xét việc cắt bỏ \"Sự theo dõi mở được\" trong Thiết lập email để cải"
+" thiện khả năng gửi. Bộ lọc thư rác sẽ ghi đè JavaScript trong email."
+
+msgid ""
+"Contact your email provider or hosting to enable DKIM signing. They will "
+"provide DNS records to add to your domain."
+msgstr ""
+"Liên lạc với nhà cung cấp thư điện tử hoặc tổ chức để bật việc ký DKIM. Họ "
+"sẽ cung cấp hồ sơ DNS để thêm vào miền của bạn."
+
+msgid "Contact your hosting provider to configure MX records for your domain."
+msgstr ""
+"Liên lạc với nhà cung cấp máy chủ để cấu hình hồ sơ MX cho miền của bạn."
+
+msgid "Content"
+msgstr "Nội dung"
+
+msgid "Content from mail template"
+msgstr "Nội dung từ mẫu thư"
+
+msgid "Content from mail template (queued)"
+msgstr "Nội dung từ mẫu thư (đã chọn)"
+
+msgid "Control sending rates and daily limits"
+msgstr "Name"
+
+msgid "Cookie consent and GDPR compliance."
+msgstr "Đồng ý với cookie và tuân thủ GDPR."
+
+msgid "Copy the email address (e.g., test-xxxxx@srv1.mail-tester.com)"
+msgstr "Chép địa chỉ thư (v. d., test-xxxxxxx@ sv1.mail- tester.com)"
+
+msgid ""
+"Could not detect SPF validation in headers. This might indicate the headers "
+"are incomplete."
+msgstr ""
+"Không thể phát hiện sự xác nhận SPF trong phần đầu. Có thể là các đầu trang "
+"không đầy đủ."
+
+msgid "CPT Slugs"
+msgstr "Con quay CPT"
+
+msgid "Create and manage unlimited email templates"
+msgstr "Tạo và quản lý mẫu thư điện tử không hạn"
+
+msgid "Create email templates under \"Mail\" menu"
+msgstr "Tạo mẫu thư dưới trình đơn \"Mail\""
+
+msgid "Create new password"
+msgstr "Tạo mật khẩu mới"
+
+msgid "Created Date"
+msgstr "Tạo"
+
+msgid "CRM with AI-powered WhatsApp and Instagram chat."
+msgstr ""
+
+msgid "Custom CSS"
+msgstr "& Thêm"
+
+msgid "Custom Email"
+msgstr "Thư điện tử tự chọn"
+
+msgid "Custom Password reset email"
+msgstr "Mật khẩu tự chọn"
+
+msgid "Custom reasons to receive email block"
+msgstr "Tự chọn lý do để nhận khối thư điện tử"
+
+msgid "Customize Email Design"
+msgstr "Tùy chỉnh thiết kế thư điện tử"
+
+msgid ""
+"Customize the appearance of your emails including fonts, colors, and "
+"formats."
+msgstr "Tùy chỉnh hình của email bao gồm phông chữ, màu sắc và định dạng."
+
+msgid "Daily"
+msgstr "Ngày"
+
+msgid "Date"
+msgstr "Ngày"
+
+msgid "Date and Time Sent"
+msgstr "Thời gian và Ngày"
+
+msgid "Date and time when email was sent"
+msgstr "Ngày và giờ khi thư được gửi"
+
+msgid "Date sent"
+msgstr "Đã gửi"
+
+msgid "Date:"
+msgstr "Ngày:"
+
+msgid "Days"
+msgstr "Ngày"
+
+msgid "Days to keep mail records"
+msgstr "Ngày để giữ sổ sách thư"
+
+msgid "Default text color for email content. Default: #333333"
+msgstr "Màu văn bản mặc định cho nội dung thư điện tử. Mặc định: #33333333"
+
+msgid ""
+"Default values are already optimized for good readability on both desktop "
+"and mobile devices."
+msgstr ""
+"Các giá trị mặc định đã được tối ưu hóa để dễ đọc trên cả màn hình nền và "
+"thiết bị di động."
+
+msgid "Delay unit"
+msgstr "Đơn vị & trễ"
+
+msgid "Delay value"
+msgstr "Giá trị & trễ"
+
+msgid "Deleted user"
+msgstr "Người dùng đã xoá"
+
+msgid "Deleted user."
+msgstr "Người dùng đã xoá."
+
+msgid "Deliverability Analysis"
+msgstr "Phân tích khả năng vận chuyển"
+
+msgid "Deliverability Score"
+msgstr "Điểm giải quyết vấn đề"
+
+msgid "Deliverability Test from %s"
+msgstr "Thử nghiệm khả năng vận chuyển từ %s"
+
+msgid "Design"
+msgstr "Thiết kế"
+
+msgid "Desktop"
+msgstr "Màn hình nền"
+
+msgid "Desktop Font Size (px)"
+msgstr "Kích cỡ phông chữ trên màn hình (px)"
+
+msgid "DKIM record found"
+msgstr "Thành tích DKIM"
+
+msgid "DKIM record not found. DKIM helps prevent email spoofing."
+msgstr ""
+"Không tìm thấy hồ sơ DKIM. DKIM giúp đỡ ngăn chặn việc đánh lừa thư điện tử."
+
+msgid "DKIM result not found in headers"
+msgstr "Kết quả DKIM không tìm thấy trong đầu đề"
+
+msgid "DKIM Result: %s"
+msgstr "Kết quả DKIM: %s"
+
+msgid ""
+"DKIM signature not detected. Consider enabling DKIM signing for better email"
+" authentication."
+msgstr ""
+"Chưa phát hiện chữ ký DKIM. Hãy xem xét khả năng dùng DKIM để xác thực hơn."
+
+msgid ""
+"DKIM signature verification failed. Ensure DKIM is properly configured on "
+"your email server."
+msgstr ""
+"Việc xác thực chữ ký DKIM bị lỗi. Việc kiểm tra lại DKIM được cấu hình đúng "
+"trên máy phục vụ thư điện tử của bạn."
+
+msgid "DMARC not configured. Recommended for better deliverability."
+msgstr "Chưa cấu hình DMARC. Đề nghị dùng để giải cứu tốt hơn."
+
+msgid "DMARC policy configured"
+msgstr "Comment"
+
+msgid "DMARC Result: %s"
+msgstr "Kết quả DMARC: %s"
+
+msgid "DMARC validation failed. Review your DMARC policy and alignment."
+msgstr ""
+"Việc xác thực DMARC bị lỗi. Hãy xem lại chính sách và đường thẳng của bạn."
+
+msgid "DNS Records"
+msgstr "Mục ghi DNS"
+
+msgid "Draft"
+msgstr "Nháp"
+
+msgid "Dynamic content ($%s)"
+msgstr "Nội dung động (%s)"
+
+msgid "Each day"
+msgstr "Mỗi ngày"
+
+msgid "Each hour"
+msgstr "Mỗi giờ"
+
+msgid "Each month"
+msgstr "Mỗi tháng"
+
+msgid "Each new content"
+msgstr "Mỗi nội dung mới"
+
+msgid "Each week"
+msgstr "Mỗi tuần"
+
+msgid "Each year"
+msgstr "Mỗi năm"
+
+msgid "Edit audio"
+msgstr "Sửa âm thanh"
+
+msgid "Edit audios"
+msgstr "Sửa âm thanh"
+
+msgid "Edit file"
+msgstr "Sửa tập tin"
+
+msgid "Edit files"
+msgstr "Sửa tập tin"
+
+msgid "Edit image"
+msgstr "Sửa ảnh"
+
+msgid "Edit images"
+msgstr "Sửa ảnh"
+
+msgid "Edit Mail category"
+msgstr "Sửa phân loại thư"
+
+msgid "Edit Mail record"
+msgstr "Sửa đổi mục ghi thư"
+
+msgid "Edit Mail Record category"
+msgstr "Sửa phân loại thu âm thư"
+
+msgid "Edit Mail template"
+msgstr "Sửa đổi mẫu thư"
+
+msgid "Edit video"
+msgstr "Chỉnh sửa phim"
+
+msgid "Edit videos"
+msgstr "Chỉnh sửa phim"
+
+msgid ""
+"Effortlessly manage your email campaigns with our WordPress Email Management"
+" Plugin. Schedule, send, and track emails directly from your dashboard to "
+"engage your audience like never before."
+msgstr ""
+
+msgid "Email"
+msgstr "Email"
+
+msgid ""
+"Email added to queue for retry. It will be sent at the next processing "
+"cycle."
+msgstr ""
+"Email thêm vào hàng đợi thử lại. Nó sẽ được gửi vào chu kỳ xử lý tiếp theo."
+
+msgid "Email address"
+msgstr "Địa chỉ thư"
+
+msgid "Email after purchase"
+msgstr "Email sau khi mua"
+
+msgid "Email Background Color"
+msgstr "Màu nền thư điện tử"
+
+msgid "Email configuration error"
+msgstr "Lỗi cấu hình thư điện tử"
+
+msgid "Email Configuration:"
+msgstr "Cấu hình thư"
+
+msgid "Email content"
+msgstr "Nội dung thư"
+
+msgid "Email content not available."
+msgstr "Nội dung thư điện tử không sẵn sàng."
+
+msgid "Email contents"
+msgstr "Nội dung thư"
+
+msgid "Email contents after password creation link"
+msgstr "Thư mục thư từ sau liên kết tạo mật khẩu"
+
+msgid "Email contents after reset password link"
+msgstr "Nội dung thư rác sau khi thiết lập lại liên kết mật khẩu"
+
+msgid "Email contents before password creation link"
+msgstr "Thư mục trước khi tạo liên kết"
+
+msgid "Email contents before reset password link"
+msgstr "Nội dung thư trước khi đặt lại liên kết mật khẩu"
+
+msgid "Email Deliverability Test"
+msgstr "Thử ra khả năng gửi thư"
+
+msgid "Email Design"
+msgstr "Thiết kế thư điện tử"
+
+msgid "Email distribution"
+msgstr "Bản phân phối thư điện tử"
+
+msgid "Email error log cleared successfully"
+msgstr "Bản ghi lỗi thư điện tử được xóa thành công"
+
+msgid "Email Font Family"
+msgstr "Nhóm phông chữ"
+
+msgid "Email Headers"
+msgstr "Đầu thư"
+
+msgid "Email headers (From, Reply-To, CC, BCC)"
+msgstr "Đầu thư điện tử (Từ, trả lời- Đến, CC, BCC)"
+
+msgid "Email HTML Content"
+msgstr "Nội dung HTML"
+
+msgid "Email HTML content"
+msgstr "Thư mục HTML"
+
+msgid "Email legal address"
+msgstr "Địa chỉ hợp pháp thư điện tử"
+
+msgid "Email max width (px)"
+msgstr "Chiều rộng thư lớn nhất (px)"
+
+msgid "Email mechanics"
+msgstr "Cơ học Email"
+
+msgid "Email not found."
+msgstr "Không tìm thấy thư điện tử."
+
+msgid "Email not sent. Errors have been found."
+msgstr "Chưa gửi thư. Lỗi đã tìm."
+
+msgid "Email Notifications"
+msgstr "Thông báo thư"
+
+msgid "Email plain text content"
+msgstr "Nội dung Văn bản Thường thư"
+
+msgid "Email Scanner - Test Email"
+msgstr "Bộ quét thư - Email thử"
+
+msgid "Email Security & Deliverability"
+msgstr "Khả năng gửi và gửi thư mật khẩu qua email"
+
+msgid "Email sending failed"
+msgstr "Gửi thư điện tử thất bại"
+
+msgid "Email sent by email address."
+msgstr "Email được gửi qua email."
+
+msgid "Email sent from code"
+msgstr "Name"
+
+msgid "Email Statistics"
+msgstr "Thống kê Email"
+
+msgid "Email Subject"
+msgstr "Chủ đề Email"
+
+msgid "Email subject line"
+msgstr "Dòng chủ đề Email"
+
+msgid "Email subtitle"
+msgstr "Phụ đề Email"
+
+msgid "Email template is not available or not published"
+msgstr "Không có mẫu thư điện tử hay không."
+
+msgid "Email Text Content"
+msgstr "Nội dung thư"
+
+msgid "Email type"
+msgstr "Kiểu thư điện tử"
+
+msgid "Email verification code"
+msgstr "Mã kiểm tra thư điện tử"
+
+msgid "emails every 10 min"
+msgstr "email mỗi 10 phút"
+
+msgid "emails every 10 minutes"
+msgstr "email mỗi 10 phút"
+
+msgid "emails every ten minutes"
+msgstr "email mỗi 10 phút"
+
+msgid "Emails opened"
+msgstr "Thư điện tử đã mở"
+
+msgid "Emails opened (%s)"
+msgstr "Email đã mở (%s)"
+
+msgid "Emails sent"
+msgstr "Thư điện tử đã gửi"
+
+msgid "emails sent"
+msgstr "_Thư đã gửi"
+
+msgid "Emails sent (%s)"
+msgstr "Email đã gửi (%s)"
+
+msgid "Emails sent as HTML only"
+msgstr "Thư điện tử chỉ được gửi dạng HTML"
+
+msgid "Emails sent every ten minutes"
+msgstr "Thư điện tử gửi mỗi 10 phút"
+
+msgid "emails/day"
+msgstr "_Thư/ngày"
+
+msgid "Enable click tracking"
+msgstr "Bật theo dõi nhắp"
+
+msgid "Enable delayed sending"
+msgstr "Bật gửi trễ"
+
+msgid "Enable if your SMTP server requires authentication."
+msgstr "Bật nếu máy phục vụ Sổ tay cần thiết xác thực."
+
+msgid "Enable open tracking"
+msgstr "Bật theo dõi mở"
+
+msgid "Enable SMTP"
+msgstr "Bật Sổ tay SBP"
+
+msgid ""
+"Enable SMTP for sending emails instead of using the default mail() function."
+msgstr "Bật Sổ tay Sổ tay để gửi email thay vì dùng chức năng thư mặc định."
+
+msgid "Enhance your workflow with these companion plugins."
+msgstr "Tăng độ lưu trữ công việc của bạn bằng các bổ sung tương tác này."
+
+msgid "Enter delay value"
+msgstr "Nhập giá trị trễ"
+
+msgid "Enter email or name..."
+msgstr "Nhập tên hay email..."
+
+msgid "Enterprise legal name"
+msgstr "Tên hợp pháp của Enterprise"
+
+msgid "Error activating plugin."
+msgstr "Gặp lỗi khi khởi chạy bổ sung."
+
+msgid "Error Details"
+msgstr "Lỗi"
+
+msgid "Error exporting settings."
+msgstr "Gặp lỗi khi xuất thiết lập."
+
+msgid "Error importing settings."
+msgstr "Lỗi nhập thiết lập."
+
+msgid "Error installing plugin."
+msgstr "Gặp lỗi khi cài đặt bổ sung."
+
+msgid "Error log has been cleared"
+msgstr "Bản ghi lỗi đã được xoá"
+
+msgid "Error Message"
+msgstr "Thông điệp lỗi"
+
+msgid "Error message if email failed to send"
+msgstr "Thông điệp lỗi nếu thư điện tử không gửi"
+
+msgid "Error saving form."
+msgstr "Gặp lỗi khi lưu đơn."
+
+msgid "Estimated completion: %s (%s)"
+msgstr "Sự hoàn thành đã ước tính: %s (%s)"
+
+msgid "Estimated daily capacity"
+msgstr "Ước tính khả năng sinh tồn hàng ngày"
+
+msgid "Every 10 minutes"
+msgstr "phút"
+
+msgid "Everybody will receive"
+msgstr "Mọi người sẽ nhận được"
+
+msgid "Exception emails"
+msgstr "Ngoại lệ"
+
+msgid "Exception emails addresses"
+msgstr "Ngoại lệ"
+
+msgid "Exception emails addresses list"
+msgstr "Danh sách địa chỉ"
+
+msgid "Exception emails domains"
+msgstr "Ngoại trừ miền"
+
+msgid "Exception emails domains list"
+msgstr "Danh sách miền ngoại lệ"
+
+msgid "Expires: %s"
+msgstr "Expires: %s"
+
+msgid "Export settings"
+msgstr "Thiết lập xuất"
+
+msgid "External Service Test"
+msgstr "Thử thách công tác bên ngoài"
+
+msgid "External Service Test (Optional)"
+msgstr "Thử ra dịch vụ bên ngoài (không hiệu quả)"
+
+msgid "Failed"
+msgstr "Thất bại"
+
+msgid "Failed to send"
+msgstr "Lỗi gửi"
+
+msgid "Failed to send test email"
+msgstr "Lỗi gửi thư thử"
+
+msgid "Features included:"
+msgstr "Tính năng bao gồm:"
+
+msgid "File"
+msgstr "Tập tin"
+
+msgid "Finish Tutorial"
+msgstr "Kết thúc trợ lý"
+
+msgid "First of all, access the url below and use any of these credentials:"
+msgstr ""
+"Trước hết, hãy truy cập vào rel bên dưới và sử dụng bất kỳ một trong những "
+"giấy ủy nhiệm này:"
+
+msgid "Follow us to keep in touch."
+msgstr "Hãy theo chúng tôi để giữ liên lạc."
+
+msgid "Font size for H1 headings. Default: 22px"
+msgstr "Cỡ phông chữ cho tiêu đề H1. Mặc định: 22px"
+
+msgid "Font size for H2 headings. Default: 18px"
+msgstr "Cỡ phông chữ cho tiêu đề H2. Mặc định: 18px"
+
+msgid "Font size for H3 headings. Default: 16px"
+msgstr "Cỡ phông chữ cho tiêu đề H3. Mặc định: 16px"
+
+msgid "fonts, sizes, colors"
+msgstr "Các phông chữ, cỡ, màu"
+
+msgid "Footer Background Color"
+msgstr "Màu nền"
+
+msgid "Footer Text Color"
+msgstr "Màu Text"
+
+msgid "Force send now"
+msgstr "Hãy để tôi đi ngay."
+
+msgid "Format all WooCommerce emails"
+msgstr "Định dạng tất cả các email WooCommerce"
+
+msgid "Format all WordPress emails"
+msgstr "Định dạng tất cả các email WordPress"
+
+msgid "Found"
+msgstr "Tìm thấy"
+
+msgid "Found %d email send(s) through mailpn"
+msgstr "Tìm thấy thư điện tử %d thông qua mailpn"
+
+msgid "From Email (SMTP)"
+msgstr "Từ thư điện tử (SMPP)"
+
+msgid "From email not configured or invalid"
+msgstr "Từ thư điện tử chưa được cấu hình hay không hợp lệ"
+
+msgid "From Name (SMTP)"
+msgstr "Từ tên (SPPP)"
+
+msgid "From time to time"
+msgstr "Thỉnh thoảng"
+
+msgid "From:"
+msgstr "Từ:"
+
+msgid "Full SMTP configuration and customization"
+msgstr "Cấu hình và tùy chỉnh đầy đủ SSSPS"
+
+msgid "General plugin settings, slugs, and user roles."
+msgstr "Thiết lập bổ sung chung, ốc sên và vai trò người dùng."
+
+msgid "Get Started"
+msgstr "Bắt đầu"
+
+msgid "Global Error Log"
+msgstr "Bản ghi lỗi toàn cục"
+
+msgid "Go back to Mail-Tester and click \"Then check your score\" to see results"
+msgstr ""
+"Trở lại với Mail-Tester và nhấn \"Sau đó kiểm tra điểm số của bạn\" để xem "
+"kết quả"
+
+msgid ""
+"Go back to Mail-Tester and click \"Then check your score\" to see your "
+"deliverability report."
+msgstr ""
+"Quay lại Mail-Tester và nhấn \"Sau đó kiểm tra điểm số\" để xem báo cáo khả "
+"thi của bạn."
+
+msgid "Go to MailPN templates"
+msgstr "Tới mẫu MailPN"
+
+msgid "Go to Settings → Email contents and configure \"From Email\" field."
+msgstr "Bật tùy chọn này để hiển thị kiểu của tập tin ảnh."
+
+msgid ""
+"Go to Settings → Email contents and configure a valid email address in "
+"\"From Email\" field."
+msgstr ""
+"Bật lên thiết lập nội dung thư điện tử và cấu hình một địa chỉ thư hợp lệ "
+"trong trường « Từ thư »."
+
+msgid "Go to templates"
+msgstr "& Mẫu"
+
+msgid "H1 Heading Size (px)"
+msgstr "Cỡ đầu màu H1 (px)"
+
+msgid "H2 Heading Size (px)"
+msgstr "Kích cỡ Hướng H2 (px)"
+
+msgid "H3 Heading Size (px)"
+msgstr "Cỡ hướng H3 (px)"
+
+msgid "Header & Footer"
+msgstr "& Chân trang"
+
+msgid "Header Background Color"
+msgstr "Màu nền đầu"
+
+msgid "Headers"
+msgstr "Đầu trang"
+
+msgid "Hello"
+msgstr "Alô"
+
+msgid "Hide image"
+msgstr "Ẩn ảnh"
+
+msgid "History"
+msgstr "Lịch sử"
+
+msgid "Host is empty"
+msgstr "Máy rỗng"
+
+msgid "Hourly"
+msgstr "Theo giờ"
+
+msgid "Hours"
+msgstr "Giờ"
+
+msgid "hours"
+msgstr "giờ"
+
+msgid "How to get email headers:"
+msgstr "Làm sao để có được đầu trang email:"
+
+msgid "How to use Mail-Tester:"
+msgstr "Cách sử dụng thư mục thư điện tử:"
+
+msgid "https://padresenlanube.com/"
+msgstr "https://padresenlanube.com/"
+
+msgid "https://padresenlanube.com/plugins/mailpn/"
+msgstr "https://padresenlanube.com/plugins/mailpn/"
+
+msgid "ID of the post/page where the email was sent from"
+msgstr "ID của hậu trang nơi thư được gửi từ đó"
+
+msgid ""
+"If enabled, the welcome email will be sent after a specified delay instead "
+"of immediately upon user registration."
+msgstr ""
+"Nếu bật, email chào mừng sẽ được gửi sau khi đã xác định trễ thay vì ngay "
+"khi người dùng đăng ký."
+
+msgid ""
+"If multiple welcome emails target the same user through different roles, "
+"only the first priority email will be sent. This prevents users with "
+"multiple roles from receiving duplicate welcome sequences."
+msgstr ""
+"Nếu nhiều email chào mừng cùng mục tiêu qua các vai trò khác nhau, chỉ email"
+" ưu tiên đầu tiên sẽ được gửi. Nó ngăn cản người dùng nhận nhiều vai trò "
+"khác nhau từ chuỗi chào mừng trùng."
+
+msgid ""
+"If you activate this option the plugin will remove all options on "
+"deactivation. Please, be careful. This process cannot be undone."
+msgstr ""
+"Nếu bạn kích hoạt tùy chọn này, bổ sung sẽ gỡ bỏ mọi tùy chọn khi cắt bỏ. "
+"Xin hãy cẩn thận. Tiến trình này không thể được thực hiện lại."
+
+msgid ""
+"If you complete this field the contents after the password creation link of "
+"the email will be customized with your information."
+msgstr ""
+"Nếu bạn hoàn thành ô này, nội dung sau liên kết tạo mật khẩu của thư điện tử"
+" sẽ được tùy chỉnh với thông tin của bạn."
+
+msgid ""
+"If you complete this field the contents after the reset password link of the"
+" email will be customized with your information."
+msgstr ""
+"Nếu bạn hoàn thành trường này, nội dung của nội dung sau khi thiết lập lại "
+"liên kết mật khẩu của thư điện tử sẽ được tùy chỉnh với thông tin của bạn."
+
+msgid ""
+"If you complete this field the contents before the password creation link of"
+" the email will be customized with your information."
+msgstr ""
+"Nếu bạn hoàn thành ô này, nội dung của nó trước khi liên kết tạo mật khẩu "
+"của thư điện tử sẽ được tùy chỉnh với thông tin của bạn."
+
+msgid ""
+"If you complete this field the contents before the reset password link of "
+"the email will be customized with your information."
+msgstr ""
+"Nếu bạn hoàn thành ô này, nội dung của nó trước khi thiết lập lại liên kết "
+"mật khẩu của thư điện tử sẽ được tùy chỉnh với thông tin của bạn."
+
+msgid "If you didn't make this request, ignore this email or"
+msgstr "Nếu bạn không thực hiện yêu cầu này, bỏ qua thư điện tử này hoặc"
+
+msgid ""
+"If you select this option, the email will be active only in the temporal "
+"frame selected, after the date and time start, and before the date and time "
+"end."
+msgstr ""
+"Nếu bạn chọn tùy chọn này, thư điện tử sẽ chỉ hoạt động trong khung thời "
+"gian được chọn, sau ngày và giờ, trước khi ngày và thời gian kết thúc."
+
+msgid ""
+"If you turn on this options the system will activate users notifications "
+"automatically on new accounts creation. It implieas that contacts will "
+"receive platform communications from the their user creation. Please, take "
+"into account to add this feature in your policies pages."
+msgstr ""
+"Nếu bạn bật tùy chọn này, hệ thống sẽ tự động kích hoạt thông báo người dùng"
+" trên tạo tài khoản mới. Nó không tin rằng liên lạc sẽ nhận được kết nối nền"
+" tảng từ sự tạo ra người dùng. Vui lòng tính năng này vào các trang chính "
+"sách của bạn."
+
+msgid "Imminent"
+msgstr "Quyền tối thiểu"
+
+msgid "Import settings"
+msgstr "Nhập thiết lập"
+
+msgid "In a specific date"
+msgstr "Trong một ngày cụ thể"
+
+msgid "In a specific day each month"
+msgstr "Mỗi tháng một ngày"
+
+msgid "In a specific day each week"
+msgstr "Mỗi tuần một ngày"
+
+msgid "In a specific hour each day"
+msgstr "Trong một giờ cụ thể mỗi ngày"
+
+msgid "In a specific minute each hour"
+msgstr "Trong một phút cụ thể mỗi giờ"
+
+msgid "In a specific month each year"
+msgstr "Trong một tháng cụ thể mỗi năm"
+
+msgid "In a specific week each year"
+msgstr "Mỗi năm một tuần"
+
+msgid "In queue"
+msgstr "Trong hàng đợi"
+
+msgid "Inline HTML content"
+msgstr "Nội dung HTML Trực tiếp"
+
+msgid "Install"
+msgstr "Cài đặt"
+
+msgid "Installing..."
+msgstr "Đang cài đặt..."
+
+msgid "Invalid email template."
+msgstr "Mẫu thư điện tử không hợp lệ."
+
+msgid "Invalid JSON file."
+msgstr "Tập tin JSON không hợp lệ."
+
+msgid "Invalid parameters."
+msgstr "Tham số không hợp lệ."
+
+msgid "Invalid record data"
+msgstr "Dữ liệu ghi chép không hợp lệ"
+
+msgid "Invalid role specified."
+msgstr "Chỉ ra vai trò không hợp lệ."
+
+msgid "Invalid token."
+msgstr "vật tượng trưng không hợp lệ."
+
+msgid "Invalid user."
+msgstr "Người dùng không hợp lệ."
+
+msgid "IP address of originating server"
+msgstr "Địa chỉ IP của máy chủ khởi chạy"
+
+msgid ""
+"It looks like the link followed has expired. Please, set your notification "
+"preferences."
+msgstr "Có vẻ liên kết theo đây đã hết hạn. Xin hãy đặt sự ưu tiên thông báo."
+
+msgid "Just now"
+msgstr "Vừa nãy"
+
+msgid "Last 24 hours"
+msgstr "24 tiếng qua"
+
+msgid "Last 24 hours trend"
+msgstr "Thời gian 24 giờ qua"
+
+msgid "Last 30 days"
+msgstr "30 ngày qua"
+
+msgid "Last 30 days trend"
+msgstr "Xu hướng 30 ngày qua"
+
+msgid "Last 7 days"
+msgstr "7 ngày qua"
+
+msgid "Last 7 days trend"
+msgstr "Xu hướng 7 ngày qua"
+
+msgid "Last scan: %s"
+msgstr "Quét cuối cùng: %s"
+
+msgid "Last sent"
+msgstr "Gửi lần cuối"
+
+msgid "Last sent: %s"
+msgstr "Gửi lần cuối: %s"
+
+msgid "Last year"
+msgstr "Năm ngoái"
+
+msgid "Last year trend"
+msgstr "Xu hướng năm ngoái"
+
+msgid "Legal name"
+msgstr "Tên"
+
+msgid ""
+"Let us guide you through the main features of this powerful email management"
+" plugin."
+msgstr ""
+"Hãy để chúng tôi hướng dẫn bạn qua các tính năng chính của bổ sung quản lý "
+"email mạnh mẽ này."
+
+msgid "Line"
+msgstr "Đường"
+
+msgid "Line Height"
+msgstr "Chiều cao dòng"
+
+msgid ""
+"Line height for email content. Use decimals like 1.4 or percentages like "
+"140%. Default: 1.4"
+msgstr ""
+"Chiều cao dòng cho nội dung thư. Dùng dấu thập phân như 1. 4. phần trăm "
+"giống 140%. Mặc định: 1. 4"
+
+msgid "Link Color"
+msgstr "Màu liên kết"
+
+msgid "List-Unsubscribe header configured for all emails"
+msgstr "Cấu hình trình đầu bảng không bắt buộc cho mọi email"
+
+msgid "Live Preview"
+msgstr "Xem thử trực tiếp"
+
+msgid "Live Preview:"
+msgstr "Xem thử trực tiếp:"
+
+msgid "Load all {count} errors"
+msgstr "Tải tất cả các lỗi {count}"
+
+msgid "Load more"
+msgstr "Tải thêm"
+
+msgid "Loading"
+msgstr "Đang nạp"
+
+msgid "Loading error details..."
+msgstr "Đang tải chi tiết lỗi..."
+
+msgid "Loading statistics..."
+msgstr "Đang tải thống kê..."
+
+msgid "Loading..."
+msgstr "Đang nạp..."
+
+msgid "Login"
+msgstr "Đăng nhập"
+
+msgid "Lowercase & Uppercase"
+msgstr "Chữ thường và chữ hoa"
+
+msgid "Mail addressee"
+msgstr "Địa chỉ thư"
+
+msgid "Mail attachments"
+msgstr "Name"
+
+msgid "Mail categories"
+msgstr "Thư"
+
+msgid "Mail details"
+msgstr "Chi tiết thư"
+
+msgid "Mail HTML content"
+msgstr "Nội dung HTML thư"
+
+msgid "Mail Method:"
+msgstr "Phương pháp thư:"
+
+msgid "Mail record"
+msgstr "Ghi chép thư"
+
+msgid "Mail Record categories"
+msgstr "Tên tập tin ảnh mới"
+
+msgid "Mail record description"
+msgstr "Mô tả mục ghi thư"
+
+msgid "Mail records"
+msgstr "Danh sách thư"
+
+msgid ""
+"Mail records older than this number of days will be permanently deleted. "
+"Minimum: 30 days."
+msgstr "Tài liệu cũ hơn số ngày này sẽ bị xoá hoàn toàn. Tối thiểu: 30 ngày."
+
+msgid "Mail sending end date"
+msgstr "Thư đang gửi"
+
+msgid "Mail sending end time"
+msgstr "Name"
+
+msgid "Mail sending start date"
+msgstr "Thư mới"
+
+msgid "Mail sending start time"
+msgstr "Name"
+
+msgid "Mail subject"
+msgstr "Thư"
+
+msgid "Mail Template"
+msgstr "Comment"
+
+msgid "Mail template"
+msgstr "Mẫu thư"
+
+msgid "Mail template description"
+msgstr "Mô tả mẫu thư"
+
+msgid "Mail template details"
+msgstr "Chi tiết mẫu thư"
+
+msgid "Mail templates"
+msgstr "Mẫu thư"
+
+msgid "Mail Type"
+msgstr "Kiểu thư"
+
+msgid "Mailing Manager"
+msgstr "Trình quản lý thư"
+
+msgid "Mailing Manager - MAILPN Settings"
+msgstr "Trình quản lý thư/ nhạc/ nhạc phẩmComment"
+
+msgid "Mailing Manager - PN"
+msgstr "Bộ quản lý thư tín - PN"
+
+msgid "Mailing Manager - PN Role"
+msgstr "Bộ quản lý thư tín - Vai trò PN"
+
+msgid "Main background color"
+msgstr "Màu nền chính"
+
+msgid "Main blue color"
+msgstr "Màu xanh dương chính"
+
+msgid "Main border color"
+msgstr "Màu viền chính"
+
+msgid "Main color"
+msgstr "Màu chính"
+
+msgid "Main green color"
+msgstr "Màu xanh lá cây chính"
+
+msgid "Manage subscription"
+msgstr "Quản lý đăng ký"
+
+msgid ""
+"Manage users who have email notifications enabled. Search for users, enable "
+"or disable their notifications, and view their sending history."
+msgstr ""
+"Quản lý những người dùng có thông báo email. Tìm kiếm người dùng, bật hay "
+"tắt thông báo, và xem lịch sử gửi."
+
+msgid ""
+"Manage which users have the Mailing Manager role. Users with this role can "
+"manage email campaigns and settings."
+msgstr ""
+"Quản lý người dùng nào có vai trò quản lý thư điện tử. Người dùng với vai "
+"trò này có thể quản lý các chiến dịch email và thiết lập."
+
+msgid "Maps to --mailpn-bg-color-main"
+msgstr "Bản đồ tới --mailpn-bg-color"
+
+msgid "Maps to --mailpn-bg-color-main-alt"
+msgstr "Bản đồ tới --mailpn-bg-color"
+
+msgid "Maps to --mailpn-border-color-main"
+msgstr "Bản đồ tới --mailpn-biet-color"
+
+msgid "Maps to --mailpn-border-color-main-alt"
+msgstr "Bản đồ tới --mailpn-b ordered-color"
+
+msgid "Maps to --mailpn-color-main"
+msgstr "Bản đồ tới --mailpn-color"
+
+msgid "Maps to --mailpn-color-main-alt"
+msgstr "Bản đồ tới --mailpn-color"
+
+msgid "Maps to --mailpn-color-main-blue"
+msgstr "Bản đồ tới --mailpn-color"
+
+msgid "Maps to --mailpn-color-main-green"
+msgstr "Bản đồ tới --mailpn-color"
+
+msgid "Mark all as read"
+msgstr "Đánh dấu tất cả như đọc"
+
+msgid "Mark as read"
+msgstr "Đánh dấu trong đầu đọc"
+
+msgid "Mark as unread"
+msgstr "Đánh dấu chưa đọc"
+
+msgid "Maximum emails sent per day"
+msgstr "Email tối đa mỗi ngày"
+
+msgid ""
+"Maximum width for the email on large screens. The email will be responsive "
+"and adapt to smaller screens. Default: 700"
+msgstr ""
+"Chiều rộng tối đa cho thư điện tử trên màn hình lớn. Bạn sẽ đáp ứng và thích"
+" nghi với màn hình nhỏ hơn. Mặc định: 700"
+
+msgid "Minutes"
+msgstr "Phút"
+
+msgid "Missing email ID."
+msgstr "Thiếu chứng minh thư."
+
+msgid "Missing record ID"
+msgstr "Thiếu vắng ID hồ sơ"
+
+msgid "Missing required parameters"
+msgstr "Thiếu tham số cần thiết"
+
+msgid "Missing required parameters."
+msgstr "Thiếu các thông số cần thiết."
+
+msgid "Mobile"
+msgstr "Di động"
+
+msgid "Mobile Font Size (px)"
+msgstr "Kích cỡ phông di động (px)"
+
+msgid "Monitor email activity in the Dashboard"
+msgstr "Theo dõi hoạt động thư điện tử trên bảng gạch"
+
+msgid "Monthly"
+msgstr "Hàng tháng"
+
+msgid "Months"
+msgstr "Tháng"
+
+msgid "MX records configured"
+msgstr "Comment"
+
+msgid "MX records not found"
+msgstr "Không tìm thấy các tập tin MX"
+
+msgid "Need help?"
+msgstr "Cần giúp không?"
+
+msgid "Network error"
+msgstr "Lỗi mạng"
+
+msgid "New Mail category"
+msgstr "Tên"
+
+msgid "New Mail Record category"
+msgstr "Tên tập tin ảnh mới"
+
+msgid "New user"
+msgstr "Người dùng mới"
+
+msgid "New user creation welcome email"
+msgstr "Tạo người dùng mới chào mừng thư điện tử"
+
+msgid "New users active notifications"
+msgstr "Name"
+
+msgid "Newsletter"
+msgstr "Trình soạn tin"
+
+msgid "Newsletter welcome email"
+msgstr "Tin tức mới nhất"
+
+msgid "Next"
+msgstr "Tiếp theo"
+
+msgid "Next Batch"
+msgstr "Dơi kế"
+
+msgid "Next send:"
+msgstr "Gởi tiếp:"
+
+msgid "Next: %s"
+msgstr "Tiếp theo: %s"
+
+msgid "No"
+msgstr "Không"
+
+msgid "No content available"
+msgstr "Không có nội dung sẵn sàng"
+
+msgid "No data for this period."
+msgstr "Không có dữ liệu cho thời kỳ này."
+
+msgid "No email configured. Configure email in settings first."
+msgstr "Chưa cấu hình thư. Cấu hình email trong thiết lập trước."
+
+msgid "No email sends found through the mailpn system."
+msgstr "Không tìm thấy thư điện tử nào được gửi qua hệ thống thư tín."
+
+msgid "No emails pending in queue"
+msgstr "Không có thư đang chờ trong hàng đợi"
+
+msgid "No emails sent in the last 7 days."
+msgstr "Không có email gửi trong 7 ngày qua."
+
+msgid "No error details available"
+msgstr "Không có thông tin lỗi sẵn sàng"
+
+msgid "No errors in log"
+msgstr "Không có lỗi trong bản ghi"
+
+msgid "No file found"
+msgstr "Không tìm thấy tập tin nào"
+
+msgid "No file uploaded"
+msgstr "Không có tập tin nào được tải lên"
+
+msgid "No headers provided"
+msgstr "Không có đầu đề"
+
+msgid "No images uploaded"
+msgstr "Không có ảnh được tải lên"
+
+msgid "No mail server configured (sendmail_path or mail() function)"
+msgstr ""
+"Không có trình phục vụ thư được cấu hình ( ác khẩu thư_ đường dẫn hoặc thư)"
+
+msgid ""
+"No newsletter welcome emails configured in MailPN. Please, create one to "
+"make the newsletter work correctly."
+msgstr ""
+
+msgid "No notifications found."
+msgstr "Không tìm thấy thông báo."
+
+msgid "No pending scheduled emails."
+msgstr "Không có email chờ lịch."
+
+msgid "No scan results yet. Click the button above to scan."
+msgstr "Chưa quét kết quả. Nhấn vào nút bên trên để quét."
+
+msgid ""
+"No scheduled sends at this time. Emails will be sent when new users "
+"register."
+msgstr ""
+"Không gửi lịch nào vào lúc này. Email sẽ được gửi khi người dùng mới đăng "
+"ký."
+
+msgid "No users currently have the %s role."
+msgstr ""
+
+msgid "No users selected."
+msgstr "Chưa chọn người dùng."
+
+msgid "None"
+msgstr "Không có"
+
+msgid "Not configured"
+msgstr "Chưa cấu hình"
+
+msgid "Not found"
+msgstr "Không tìm thấy"
+
+msgid "Not Mail record found"
+msgstr "Không tìm thấy hồ sơ thư mục"
+
+msgid "Not Mail record found in Trash"
+msgstr "Không tìm thấy hồ sơ thư mục trong Sọt Rác"
+
+msgid "Not Mail template found"
+msgstr "Không tìm thấy mẫu thư"
+
+msgid "Not Mail template found in Trash"
+msgstr "Không tìm thấy mẫu thư trong Sọt Rác"
+
+msgid "Not opened"
+msgstr "Chưa mở"
+
+msgid "Notification status updated successfully."
+msgstr "Thông báo hệ thống đã được cập nhật thành công."
+
+msgid "Notifications"
+msgstr "Thông báo Hệ thốngComment"
+
+msgid "Number (0-9)"
+msgstr "Số 0-9)"
+
+msgid "of"
+msgstr "Tháng Baof"
+
+msgid "One time email"
+msgstr "Email một lần"
+
+msgid "One-time email"
+msgstr "Email một lần"
+
+msgid "Only send once"
+msgstr "Chỉ gửi một lần"
+
+msgid "Only specific users will receive"
+msgstr "Chỉ người dùng đặc trưng"
+
+msgid "Only users with specific role will receive"
+msgstr "Chỉ người dùng có vai trò cụ thể sẽ nhận được"
+
+msgid "Open email → Click three dots (⋮) → Show original"
+msgstr "Mở thư điện tử _Gup ba chấm (Cấp) _ Hiển thị bản gốc"
+
+msgid "Open email → File → Properties → Copy from \"Internet headers\""
+msgstr "Mở tập tin thư _ nền _ liefies ___BAR_ Bản sao từ \"Internet đầu trang\""
+
+msgid "Open email → More → View raw message"
+msgstr "Mở thư điện tử _ thêm xem thư thô"
+
+msgid "Open Mail-Tester"
+msgstr "Open Mail-Tester"
+
+msgid "Open rate"
+msgstr "Tốc độ mở"
+
+msgid "Open rate (%s)"
+msgstr "Tốc độ mở (%s)"
+
+msgid "Open tracking disabled - no JavaScript in emails"
+msgstr "Mở theo dõi bị tắt - không có JavaScript trong email"
+
+msgid ""
+"Open tracking enabled - uses inline JavaScript which may affect spam score"
+msgstr ""
+"Mở theo dõi - sử dụng trong dòng JavaScript mà có thể ảnh hưởng đến điểm thư"
+" rác"
+
+msgid "Opened"
+msgstr "Mở"
+
+msgid "Opened emails"
+msgstr "Đã mở"
+
+msgid "Oppps! We are not able to unsubscribe your account."
+msgstr "Chúng tôi không thể xác định tài khoản của anh."
+
+msgid ""
+"Optional subtitle that will be displayed below the title in the email body."
+msgstr "Phụ đề tùy chọn sẽ được hiển thị bên dưới tựa đề trong cơ thể email."
+
+msgid "Order Complete"
+msgstr "Thứ tự hoàn tất"
+
+msgid "Order Confirmation"
+msgstr "Xác nhận"
+
+msgid "Order element"
+msgstr "Thứ tự yếu tố"
+
+msgid "Ordered element"
+msgstr "Các phần tử đã sắp xếp"
+
+msgid "Padres en la Nube"
+msgstr "Padres en la Nube"
+
+msgid "Parent Mail category"
+msgstr "Thư mục cha"
+
+msgid "Parent Mail category:"
+msgstr "Kiểu thư mục cha:"
+
+msgid "Parent Mail record"
+msgstr "File tráo đổi vCalendar Comment"
+
+msgid "Parent Mail Record category"
+msgstr "Thư mục ghi âm của phụ huynh"
+
+msgid "Parent Mail Record category:"
+msgstr "Loại thu âm của phụ huynh:"
+
+msgid "Parent Mail template"
+msgstr "Comment"
+
+msgid "Passed"
+msgstr "Đã qua"
+
+msgid "Password is empty"
+msgstr "Mật khẩu rỗng"
+
+msgid "Password Reset"
+msgstr "Đặt lại mật khẩu"
+
+msgid "Password reset"
+msgstr "Đặt lại mật khẩu"
+
+msgid "Password reset email"
+msgstr "Mật khẩu đặt lại thư"
+
+msgid "Password strength checker"
+msgstr "Comment"
+
+msgid "Paste complete email headers here:"
+msgstr "Dán các đầu trang email đầy đủ vào đây:"
+
+msgid "Paste email headers"
+msgstr "Dán đầu trang thư điện tử"
+
+msgid "Paste it below and click \"Send Test Email\""
+msgstr "Dán dưới và nhấn \" Gởi thư thử ra\""
+
+msgid "Paste the test email address:"
+msgstr "Dán địa chỉ thư thử ra:"
+
+msgid "Paused"
+msgstr "Tạm dừng"
+
+msgid "Paused due to consecutive errors"
+msgstr "Tạm dừng do lỗi liên tục"
+
+msgid "Paused due to daily limit"
+msgstr "Tạm dừng vì giới hạn hàng ngày"
+
+msgid "Pending Emails"
+msgstr "Đang đợi thư điện tử"
+
+msgid "Pending registrations (%d)"
+msgstr "Đang đợi đăng ký (%d)"
+
+msgid "Pending scheduled"
+msgstr "Đang xếp lịch chờ..."
+
+msgid "Pending Scheduled Emails"
+msgstr "Đang chờ lịch thư điện tử"
+
+msgid "per hour"
+msgstr "giờ"
+
+msgid "Period:"
+msgstr "Thời gian:"
+
+msgid "Periodic email"
+msgstr "Thư điện tử định kỳ"
+
+msgid "Periodic time email"
+msgstr "Thư điện tử thời gian định kỳ"
+
+msgid ""
+"Personalize the appearance of your emails with fonts, colors, and styles. "
+"See changes in real-time with the live preview."
+msgstr ""
+"Tùy chỉnh ngoại hình của email bằng phông chữ, màu sắc và kiểu dáng. Xem các"
+" thay đổi trong thời gian thực với ô xem thử trực tiếp."
+
+msgid "Please create a new user or login to save the information."
+msgstr "Hãy tạo một người dùng mới hoặc đăng nhập để lưu thông tin."
+
+msgid "Please enter a search term."
+msgstr "Hãy nhập một thuật ngữ tìm kiếm."
+
+msgid "Please provide a valid email address"
+msgstr "Vui lòng cung cấp một địa chỉ thư điện tử hợp lệ"
+
+msgid "please report it"
+msgstr "Xin hãy báo cáo lại."
+
+msgid "Please, login to edit your preferences."
+msgstr "Xin vui lòng, đăng nhập để sửa đổi tùy thích."
+
+msgid "Plugin"
+msgstr "Bổ sung"
+
+msgid "Plugin Email Scanner"
+msgstr "Trình quét thư bổ sung"
+
+msgid "Plugin main Banner"
+msgstr "Băng cờ chính bổ sung"
+
+msgid "Port is empty"
+msgstr "Cổng rỗng"
+
+msgid "Post creation failed, could not find original post:"
+msgstr "Sau khi tạo ra bị lỗi, không tìm thấy cột gốc:"
+
+msgid "Post not found"
+msgstr "Không tìm thấy bích chương"
+
+msgctxt "Post Type general name"
+msgid "Mail records"
+msgstr "Danh sách thư"
+
+msgctxt "Post Type general name"
+msgid "Mail templates"
+msgstr "Mẫu thư"
+
+msgctxt "Post Type singular name"
+msgid "Mail record"
+msgstr "Ghi chép thư"
+
+msgctxt "Post Type singular name"
+msgid "Mail template"
+msgstr "Mẫu thư"
+
+msgid "Priority welcome email"
+msgstr "Ưu tiên: Chào mừng thư điện tử"
+
+msgid "Processing queue"
+msgstr "Đang xử lý hàng đợi"
+
+msgid "Processing..."
+msgstr "Đang xử lý..."
+
+msgid "Programmatic email (inline content)"
+msgstr "Email chương trình ( nội dung trực tiếp)"
+
+msgid "Publish or update to begin sending."
+msgstr "Xuất bản hoặc cập nhật bắt đầu gửi."
+
+msgid "Published content email"
+msgstr "Xuất thư điện tử nội dung"
+
+msgid "Queue Details"
+msgstr "Chi tiết hàng đợi"
+
+msgid "Queue Paused"
+msgstr "Hàng đợi bị dừng"
+
+msgid "Queue resumed successfully"
+msgstr "Hàng đợi đã trở lại thành công"
+
+msgid "Queue Status"
+msgstr "Trạng thái hàng đợi"
+
+msgid "Rate limit"
+msgstr "Giới hạn"
+
+msgid "Re-scan"
+msgstr "_Nghề lại"
+
+msgid "Read"
+msgstr "Đọc"
+
+msgid "Ready"
+msgstr "Chào."
+
+msgid "real-time"
+msgstr "thời gian thực"
+
+msgid "Recent errors from all email sending attempts"
+msgstr "Lỗi gần đây từ mọi email gửi thư"
+
+msgid "Recipient"
+msgstr "Người nhận"
+
+msgid "Recipient Email"
+msgstr "Email người nhận"
+
+msgid "Recipient email address"
+msgstr "Địa chỉ thư điện tử người dùng"
+
+msgid "Recommended"
+msgstr "Khuyên"
+
+msgid "Recommended Plugins"
+msgstr "Bổ sung đã khuyên"
+
+msgid "Recommended plugins"
+msgstr "Bổ sung đã khuyên"
+
+msgid "Record ID"
+msgstr "Mã thu"
+
+msgid "Remove %s Role"
+msgstr "Gỡ bỏ chức năng %s"
+
+msgid "Remove element"
+msgstr "Xóa các phần tử"
+
+msgid "Remove from queue"
+msgstr "Bỏ ra hàng đợi"
+
+msgid "Remove plugin options on deactivation"
+msgstr "Gỡ bỏ tùy chọn bổ sung khi cắt bỏ"
+
+msgid "Required field"
+msgstr "Cần thiết trường"
+
+msgid "Resend emails with errors"
+msgstr "Sửa email với lỗi"
+
+msgid "Resend errors"
+msgstr "Sửa lỗi"
+
+msgid "Resend to all"
+msgstr "& Ngược lại cho tất cả"
+
+msgid "Reset your password"
+msgstr "Đặt lại mật khẩu của bạn"
+
+msgid "Responsive design"
+msgstr "Thiết kế có tác động"
+
+msgid "Result"
+msgstr "Kết quả"
+
+msgid "Resume Queue"
+msgstr "Hàng đợi tiếp tục"
+
+msgid "Resuming..."
+msgstr "Đang tái sử dụng..."
+
+msgid "Retry"
+msgstr "Thử lại"
+
+msgid "Return-Path configured: %s"
+msgstr ""
+
+msgid "Return-Path not found"
+msgstr "Không tìm thấy băng tải trả"
+
+msgid "Roles receiving the email"
+msgstr "Vai trò nhận thư điện tử"
+
+msgid "Roles receiving this email"
+msgstr "Vai trò nhận thư này"
+
+msgid "Save options"
+msgstr "Lưu tùy chọn"
+
+msgid "Saved successfully"
+msgstr "Đã lưu thành công"
+
+msgid ""
+"Scan all active plugins for wp_mail() calls to identify which plugins send "
+"emails."
+msgstr ""
+"Quét tất cả các bổ sung hoạt động cho các cuộc gọi _mail () để xác định bổ "
+"sung nào gửi thư điện tử."
+
+msgid "Scan Plugins for Emails"
+msgstr "Bổ sung quét cho thư điện tử"
+
+msgid "Scanner Test: %s (line %d)"
+msgstr "Thử nghiệm quét: %s (dòng %d)"
+
+msgid "Schedule and queue email delivery"
+msgstr "Trình chuyển thư điện tử cho hàng đợi lịch và hàng đợi"
+
+msgid "Scheduled"
+msgstr "Đã lên lịch"
+
+msgid "Scheduled Date"
+msgstr "Ngày tháng đã lập lịch"
+
+msgid "Scheduled date"
+msgstr "Ngày tháng đã lên lịch"
+
+msgid "Scheduled for"
+msgstr "Đã lên lịch cho"
+
+msgid "Scheduled sends (%d)"
+msgstr "Lịch gửi (%d)"
+
+msgid "Scheduled — will be sent on the next cron cycle."
+msgstr "Lịch trình — sẽ được gửi trong chu kỳ cron kế tiếp."
+
+msgid "Scheduled: %s"
+msgstr "Lịch: %s"
+
+msgid "Search"
+msgstr "Tìm kiếm"
+
+msgid "Search emails..."
+msgstr "Tìm kiếm"
+
+msgid "Search Mail categories"
+msgstr "Phân loại thư tìm kiếm"
+
+msgid "Search Mail Record categories"
+msgstr "Phân loại thu âm thư mục tìm kiếm"
+
+msgid "Search Mail records"
+msgstr "Tìm kiếm các thư mục đã gửi"
+
+msgid "Search Mail templates"
+msgstr "Comment"
+
+msgid "Search user by email or name:"
+msgstr "Tìm kiếm người dùng qua thư điện tử hay tên:"
+
+msgid "Searching users..."
+msgstr "Đang tìm kiếm người dùng..."
+
+msgid "Secondary Subtitle (H2)"
+msgstr "Phụ đề Trung học (H2)"
+
+msgid "Security check failed."
+msgstr "Kiểm tra an ninh thất bại."
+
+msgid "Security check failed: invalid nonce"
+msgstr "Việc kiểm tra bảo mật bị lỗi: tên tập tin không hợp lệ"
+
+msgid "Security check failed: Invalid nonce."
+msgstr "Việc kiểm tra bảo mật bị lỗi: « danh sách » không hợp lệ."
+
+msgid "Security check failed: Nonce is required."
+msgstr "Kiểm tra an ninh thất bại: Cần có Nonce."
+
+msgid "Select an option"
+msgstr "Chọn một tùy chọn"
+
+msgid "Select audio"
+msgstr "Chọn âm thanh"
+
+msgid "Select audios"
+msgstr "Chọn âm thanh"
+
+msgid "Select file"
+msgstr "Chọn tập tin"
+
+msgid "Select files"
+msgstr "Chọn tập tin"
+
+msgid "Select image"
+msgstr "Chọn ảnh"
+
+msgid "Select images"
+msgstr "Chọn ảnh"
+
+msgid "Select the font family for email content."
+msgstr "Chọn nhóm phông chữ để dùng nội dung thư điện tử."
+
+msgid "Select time unit"
+msgstr "Chọn đơn vị thời gian"
+
+msgid "Select Users"
+msgstr "Chọn người dùng"
+
+msgid "Select video"
+msgstr "Chọn đoạn phim"
+
+msgid "Select videos"
+msgstr "Chọn phim ảnh"
+
+msgid "Send"
+msgstr "Gởi"
+
+msgid "Send a custom Password reset email instead of the WP template."
+msgstr "Gửi một mật khẩu tự chọn để đặt lại email thay vì mẫu WP."
+
+msgid "Send a New user creation welcome email instead of the WP template."
+msgstr "Gửi một bản tạo người dùng mới chào mừng email thay vì mẫu WP."
+
+msgid ""
+"Send a test email to yourself, then copy and paste the complete email "
+"headers here for deep analysis. This will check authentication results, DKIM"
+" signatures, SPF validation, and more."
+msgstr ""
+"Gửi thư điện tử cho chính mình, rồi sao chép và dán các đầu email đầy đủ vào"
+" đây để phân tích sâu. Việc này sẽ kiểm tra kết quả xác thực, ký hiệu DKIM, "
+"hợp lệ SPF, v. v."
+
+msgid ""
+"Send an email to the administrator account whenever an error is produced on "
+"sending. It can reduce dramatically the number of emails sent to the users."
+msgstr ""
+"Gửi thư điện tử cho tài khoản quản trị khi gặp lỗi khi gửi. Nó có thể giảm "
+"đáng kể số email gửi cho người dùng."
+
+msgid "Send errors to admin account"
+msgstr "Gửi lỗi tới tài khoản manmin"
+
+msgid "Send history"
+msgstr "Gởi lịch sử"
+
+msgid "Send overview"
+msgstr "Gửi tổng quát"
+
+msgid "Send Test"
+msgstr "Gửi thử ra"
+
+msgid "Send Test Email"
+msgstr "Gửi thư thử ra"
+
+msgid "Send test email"
+msgstr "Gửi email thử ra"
+
+msgid "Sender email (From) is not configured in plugin settings"
+msgstr "Gửi thư điện tử (từ) không được cấu hình trong thiết lập bổ sung"
+
+msgid "Sending delay"
+msgstr "Đang gửi sự trễ"
+
+msgid "Sending Limits"
+msgstr "Hạn chế gửi"
+
+msgid "Sending now"
+msgstr "Đang gửi"
+
+msgid "Sending period"
+msgstr "Thời gian gửi"
+
+msgid ""
+"Sending stopped automatically due to %d consecutive errors (limit: %d)."
+msgstr ""
+
+msgid "Sending tomorrow"
+msgstr "Ngày mai sẽ gửi"
+
+msgid "Sending..."
+msgstr "Đang gửi..."
+
+msgid "Sendings"
+msgstr "Gửi"
+
+msgid ""
+"sendmail_path is not configured on this server — PHP mail() may not work"
+msgstr ""
+
+msgid "Sends to your email, bypassing queue"
+msgstr "Gửi thư điện tử, qua hàng đợi"
+
+msgid "Sent"
+msgstr "Gửi"
+
+msgid "Sent emails"
+msgstr "Gửi thư"
+
+msgid "sent from the MAILPN plugin. You can customize the"
+msgstr "đã gửi từ bổ sung MAILPN. Bạn có thể tùy chỉnh"
+
+msgid "Sent from:"
+msgstr "Gửi từ:"
+
+msgid "Sent successfully"
+msgstr "Gửi thành công"
+
+msgid "Sent today"
+msgstr "Gửi hôm nay"
+
+msgid "Sent vs Opened"
+msgstr "Gửi và mở"
+
+msgid "Server IP"
+msgstr "IP máy phục vụ"
+
+msgid "Server IP Address"
+msgstr "Địa chỉ IP máy phục vụ"
+
+msgid "Set authentication credentials"
+msgstr "Đặt thẻ xác thực"
+
+msgid ""
+"Set the addresses that will be excluded from the email sending. You can set "
+"the addresses separated by commas."
+msgstr ""
+"Hãy đặt địa chỉ sẽ bị trừ ra khả năng gửi email. Bạn có thể đặt địa chỉ được"
+" cách nhau bằng dấu phẩy."
+
+msgid ""
+"Set the domains that will be excluded from the email sending. You can set "
+"the domains separated by commas."
+msgstr ""
+"Đặt miền sẽ bị ẩn trong thư gửi. Bạn có thể đặt miền được cách nhau bởi dấu "
+"phẩy."
+
+msgid ""
+"Set the email addresses or domains that will be excluded from the email "
+"sending."
+msgstr "Đặt địa chỉ thư hay miền sẽ bị trừ ra email gửi."
+
+msgid ""
+"Set the email addresses that will be allowed to receive emails even if their"
+" domain is excluded."
+msgstr ""
+"Đặt địa chỉ thư sẽ được phép nhận email ngay cả khi vùng của chúng bị tắt."
+
+msgid ""
+"Set the maximum number of consecutive errors allowed before stopping the "
+"sending process. When this limit is reached, the queue will be paused and an"
+" email will be sent to the administrator. Default: 10, Minimum: 1."
+msgstr ""
+"Đặt số lỗi tối đa liên tiếp cho phép trước khi dừng tiến trình gửi. Khi đến "
+"hạn này, hàng đợi sẽ bị dừng và thư điện tử sẽ được gửi cho nhà quản trị. "
+"Mặc định: 10, tối thiểu: 1."
+
+msgid ""
+"Set the maximum number of emails that can be sent per day. Check your mail "
+"server settings and the system will automatically be adjusted to this "
+"number. Default is 500."
+msgstr ""
+"Đặt số email tối đa có thể gửi mỗi ngày. Hãy kiểm tra lại thiết lập máy phục"
+" vụ thư và hệ thống sẽ tự động điều chỉnh với số này. Mặc định là 500."
+
+msgid ""
+"Set the number of emails that the system will send every 10 minutes. Default"
+" emails sent will be 5."
+msgstr ""
+"Hãy đặt số email mà hệ thống sẽ gửi mỗi 10 phút. Email mặc định sẽ là 5."
+
+msgid "Set the way in which the emails will be sent."
+msgstr "Đặt cách gửi thư."
+
+msgid ""
+"Set up your email sender information, header and footer images, and legal "
+"details."
+msgstr ""
+"Thiết lập thông tin thư điện tử, đầu trang và chân trang và chi tiết pháp "
+"lý."
+
+msgid "Settings"
+msgstr "Thiết lập"
+
+msgid "Settings imported successfully. Reloading..."
+msgstr "Thiết lập đã nhập thành công. Đang nạp lại..."
+
+msgid "Shortcodes"
+msgstr "Mã ngắn"
+
+msgid "Show code context"
+msgstr "Hiện khung cảnh mã"
+
+msgid "Show settings banner image"
+msgstr "Hiện ảnh băng cờ thiết lập"
+
+msgid "Show the banner image at the top of the settings page."
+msgstr "Hiển thị ảnh băng cờ ở đầu trang thiết lập."
+
+msgid "Showing"
+msgstr "Hiện"
+
+msgid "Showing first 10 of {count}"
+msgstr "Hiện 10 {count} đầu tiên"
+
+msgid "Showing first 30 of {count}"
+msgstr "Hiện 30 {count} đầu tiên"
+
+msgid "Showing {showing} of {total} errors"
+msgstr ""
+
+msgid "Site:"
+msgstr "Nơi:"
+
+msgid "Skip tutorial"
+msgstr "Bỏ qua hướng dẫn"
+
+msgid "SMTP Authentication"
+msgstr "Xác thực SMPS"
+
+msgid "SMTP Configuration"
+msgstr "Cấu hình SBS"
+
+msgid "SMTP enabled (%s:%s with %s)"
+msgstr ""
+
+msgid "SMTP Host"
+msgstr "Máy Sổ tay SBP"
+
+msgid "SMTP Host is empty"
+msgstr "Máy Sổ tay rỗng"
+
+msgid "SMTP is disabled, using server PHP mail()"
+msgstr ""
+
+msgid ""
+"SMTP is enabled and configured. The server may have rejected the connection "
+"or the credentials may be incorrect"
+msgstr ""
+"Sổ tay máy chủ đã được bật và cấu hình. Có lẽ máy phục vụ đã từ chối kết "
+"nối, hoặc có thể ủy nhiệm không đúng."
+
+msgid "SMTP is enabled but has configuration issues"
+msgstr "Sổ tay máy ảnh được bật nhưng có vấn đề về cấu hình"
+
+msgid ""
+"SMTP not configured. Using PHP mail() function may have lower "
+"deliverability."
+msgstr ""
+
+msgid "SMTP Password"
+msgstr "Mật khẩu SMP"
+
+msgid "SMTP Password is empty"
+msgstr "Mật khẩu SIS trống"
+
+msgid "SMTP Port"
+msgstr "Cổng Sổ Sổ tay"
+
+msgid "SMTP Port is empty"
+msgstr "Cổng Sổ Sổ tay trống"
+
+msgid "SMTP Security"
+msgstr "Bảo mật SBPS"
+
+msgid "SMTP Username"
+msgstr "Tên người dùng SMPS"
+
+msgid "SMTP Username is empty"
+msgstr "Tên người dùng Sổ tay SIS trống"
+
+msgid "SMTP:"
+msgstr "S S S SPPS:"
+
+msgid "Sorry, you are not allowed to access this endpoint."
+msgstr "Xin lỗi, anh không được phép truy cập vào điểm cuối này."
+
+msgid "Source file not found."
+msgstr "Không tìm thấy tập tin nguồn."
+
+msgid "Source post/page ID"
+msgstr "Mã nguồn sau/ trang"
+
+msgid "Special Character (!@#$%^&*)"
+msgstr "Nhân vật đặc biệt (!"
+
+msgid "Specific users"
+msgstr "Người dùng cụ thể"
+
+msgid "SPF record found and configured"
+msgstr "Tìm và cấu hình hồ sơ SPF"
+
+msgid "SPF record not found. Add an SPF record to authorize your server."
+msgstr ""
+"Không tìm thấy hồ sơ SPF. Thêm một hồ sơ SPF để cho phép máy phục vụ của "
+"bạn."
+
+msgid "SPF result not found in headers"
+msgstr "Kết quả SPF không tìm thấy trong đầu trang"
+
+msgid "SPF Result: %s"
+msgstr "Kết quả SPF: %s"
+
+msgid ""
+"SPF validation failed. Check your SPF records and ensure your sending server"
+" is authorized."
+msgstr ""
+"Việc xác thực SPF bị lỗi. Hãy kiểm tra hồ sơ SPF của bạn và đảm bảo trình "
+"phục vụ gửi được cho quyền."
+
+msgid "SSL"
+msgstr "SSL"
+
+msgid "Statistics"
+msgstr "Thống kê"
+
+msgid "Status"
+msgstr "Trạng thái"
+
+msgid "Step %d of %d"
+msgstr "Step %d của %d"
+
+msgid "Subject"
+msgstr "Đối tượng"
+
+msgid "Subscribe again"
+msgstr "Đăng ký lại"
+
+msgid "Successfully sent."
+msgstr "Gửi thành công."
+
+msgid "Suggestion"
+msgstr "Đề nghị"
+
+msgid "System"
+msgstr "Hệ thống"
+
+msgid "Task and project management."
+msgstr "Công việc và quản lý dự án."
+
+msgctxt "Taxonomy general name"
+msgid "Mail categories"
+msgstr "Thư"
+
+msgctxt "Taxonomy general name"
+msgid "Mail Record categories"
+msgstr "Tên tập tin ảnh mới"
+
+msgctxt "Taxonomy singular name"
+msgid "Mail category"
+msgstr "Thư"
+
+msgctxt "Taxonomy singular name"
+msgid "Mail Record category"
+msgstr "Tên tập tin ảnh mới"
+
+msgid "Technical Details"
+msgstr "Chi tiết kỹ thuật"
+
+msgid "Template"
+msgstr "Mẫu"
+
+msgid "Templates"
+msgstr "Mẫu"
+
+msgid "Templates in Queue"
+msgstr "Comment"
+
+msgid "Tertiary Heading (H3)"
+msgstr "Hướng tới Trung tâm (H3)"
+
+msgid "Test email"
+msgstr "Thư thử ra"
+
+msgid "test email"
+msgstr "Thư thử ra"
+
+msgid "Test Email - Main Title (H1)"
+msgstr "Thử thư điện tử - Tựa đề chính (H1)"
+
+msgid "Test email content"
+msgstr "Kiểm tra nội dung thư"
+
+msgid "Test email from MAILPN"
+msgstr "Thử thư từ MAILPN"
+
+msgid "Test email sent successfully"
+msgstr "Thư điện tử thử ra đã gửi thành công"
+
+msgid "Test email sent successfully to"
+msgstr "Thư điện tử đã gửi thành công"
+
+msgid "Test email sent successfully to %s. Check Mail-Tester for results."
+msgstr ""
+
+msgid "Test with Mail-Tester"
+msgstr "Thử với Mail-Tester"
+
+msgid "Testing"
+msgstr "Thử ra"
+
+msgid "Text Color"
+msgstr "Màu chữ"
+
+msgid "Text color for buttons in emails. Default: #ffffff (white)"
+msgstr "Màu chữ cho nút trong email. Mặc định: #ff unctry (white)"
+
+msgid "Text color for email footer. Default: #6c757d"
+msgstr "Màu chữ cho chân trang thư điện tử. Mặc định: # 6c75d"
+
+msgid "Thank you!"
+msgstr "Cảm ơn!"
+
+msgid "The email address that will be used as the sender when using SMTP."
+msgstr "Địa chỉ thư sẽ được dùng làm bộ gửi khi dùng Sổ tay SBN."
+
+msgid ""
+"The email sending process has been automatically paused due to %d consecutive errors.\n"
+"\n"
+"This usually indicates a server capacity issue or SMTP configuration problem.\n"
+"\n"
+"Please check your email server settings and use the 'Resend errors' button to resume sending when the issue is resolved.\n"
+"\n"
+"Template ID: %s\n"
+"Template: %s\n"
+"\n"
+"Site: %s"
+msgstr ""
+
+msgid ""
+"The following %d email(s) had errors during sending. Click \"Accept\" to "
+"retry sending to these recipients."
+msgstr ""
+
+msgid "The hostname of your SMTP server."
+msgstr "Tên máy chủ SBP của anh."
+
+msgid ""
+"The mail queue is paused. This may be due to reaching the daily sending "
+"limit."
+msgstr "Hàng đợi thư được tạm dừng. Có thể vì ngày nào cũng phải gửi đi."
+
+msgid "The name that will be used as the sender when using SMTP."
+msgstr "Tên sẽ được dùng làm bộ gửi khi dùng SBNP."
+
+msgid ""
+"The number of time units to wait before sending the abandoned cart email."
+msgstr "Số đơn vị thời gian cần đợi trước khi gửi email xe đẩy bị bỏ hoang."
+
+msgid ""
+"The number of time units to wait before sending the email after purchase."
+msgstr "Số đơn vị thời gian phải đợi trước khi gửi email sau khi mua."
+
+msgid "The number of time units to wait before sending the welcome email."
+msgstr "Số đơn vị thời gian cần đợi trước khi gửi email chào mừng."
+
+msgid ""
+"The original email content is generated dynamically and could not be fully "
+"reconstructed for this test."
+msgstr ""
+"Nội dung email gốc được tạo ra một cách năng động và không thể tái tạo lại "
+"hoàn toàn cho bài kiểm tra này."
+
+msgid ""
+"The port number of your SMTP server. Common ports: 587 (TLS), 465 (SSL)."
+msgstr "Số cổng của máy phục vụ SBP. Cổng chung: 587 (TLS), 455 (SSL)."
+
+msgid "The security type for your SMTP connection."
+msgstr "Kiểu bảo mật cho kết nối SBP của anh."
+
+msgid "The time unit for the delay period."
+msgstr "Đơn vị thời gian cho thời gian chậm trễ."
+
+msgid "This email content is loaded dynamically from post meta: %s"
+msgstr ""
+"Nội dung thư điện tử này được tải lên một cách năng động từ post meta: %s"
+
+msgid "This email is not a periodic email."
+msgstr "Email này không phải là email tuần hoàn."
+
+msgid ""
+"This email is triggered automatically by events (new users, purchases, "
+"etc.)."
+msgstr ""
+"Thư điện tử này được kích hoạt tự động bởi sự kiện (người dùng mới, người "
+"mua, v.v...)."
+
+msgid "This email was sent using MailPN plugin for WordPress."
+msgstr "Email này được gửi bằng bổ sung MailPN cho WordPress."
+
+msgid "This is a"
+msgstr "Đây là một"
+
+msgid ""
+"This is a one-time email. Use \"Resend All\" from the tools to send it "
+"again."
+msgstr ""
+"Đây là email một lần. Dùng \"Hãy gửi tất cả\" từ các công cụ để gửi lại nó."
+
+msgid ""
+"This is a recurring email. It will be sent again automatically based on the "
+"configured period."
+msgstr ""
+"Đây là một email lặp lại. Nó sẽ được gửi tự động lần nữa dựa trên thời gian "
+"cấu hình."
+
+msgid "This is a test email sent from %s to verify email deliverability."
+msgstr ""
+
+msgid "This is a test of the email found in %s at line %d."
+msgstr "Đây là một bài kiểm tra email tìm thấy trong %s ở đường %d."
+
+msgid "This is a test to verify all formatting styles are applied correctly."
+msgstr ""
+"Đây là một thử thách để xác minh tất cả các kiểu dáng định dạng được áp dụng"
+" đúng."
+
+msgid ""
+"This is the theoretical maximum. The actual daily limit below may be lower "
+"based on your email server capacity."
+msgstr ""
+"Đây là tối đa lý thuyết. Giới hạn thực sự bên dưới có thể thấp hơn dựa trên "
+"khả năng thư điện tử của bạn."
+
+msgid "This option sets the slug of the %1$s pages."
+msgstr ""
+
+msgid "This options section sets information that the email will be showing."
+msgstr "Phần tùy chọn này đặt thông tin thư điện tử sẽ hiển thị."
+
+msgid ""
+"This usually indicates a server capacity issue or SMTP configuration "
+"problem."
+msgstr "Thường thì ngụ ý vấn đề về khả năng máy phục vụ hoặc cấu hình Sổ tay."
+
+msgid "This will overwrite your current settings. Continue?"
+msgstr "Điều này sẽ ghi đè thiết lập hiện thời của bạn. Tiếp tục không?"
+
+msgid "Time email"
+msgstr "Email giờ"
+
+msgid "Time remaining"
+msgstr "Thời gian còn lại"
+
+msgid "Timestamp"
+msgstr "Nhãn thời gian"
+
+msgid "Tip:"
+msgstr "Mẹo:"
+
+msgid "Title"
+msgstr "Tựa"
+
+msgid "TLS"
+msgstr "TIS"
+
+msgid "Total clicks"
+msgstr "Tổng nhắp"
+
+msgid "Total Clicks:"
+msgstr "Tổng nhắp:"
+
+msgid "Total emails"
+msgstr "Tổng _ email"
+
+msgid "Total errors"
+msgstr "Tổng lỗi"
+
+msgid "Total pending"
+msgstr "Tổng số phần tạm dừng"
+
+msgid "Total sent"
+msgstr "Đã gửi tổng"
+
+msgid ""
+"Track clicks on links in emails to gather statistics about user engagement."
+msgstr ""
+"Theo dõi các liên kết trong email để thu thập thống kê về sự gắn kết của "
+"người dùng."
+
+msgid "Track email opens and clicks"
+msgstr "Theo dõi các mở và nhấn thư"
+
+msgid "Track opens and clicks in email records"
+msgstr "Theo dõi mở và nhấn vào hồ sơ email"
+
+msgid ""
+"Track when recipients open emails using a tracking pixel. Warning: Uses "
+"inline JavaScript which may affect spam score. Disable if you prioritize "
+"deliverability over tracking."
+msgstr ""
+"Theo dõi khi người nhận mở email bằng điểm ảnh theo dõi. Cảnh báo: Dùng "
+"đường dẫn « Đường dẫn » JavaScript có thể ảnh hưởng đến điểm thư rác. Tắt "
+"nếu bạn ưu tiên khả năng truy cập qua đường dẫn."
+
+msgid "Type"
+msgstr "Kiểu"
+
+msgid "Typography"
+msgstr "Máy đánh chữ"
+
+msgid "Typography customization"
+msgstr "Tùy chỉnh Typography"
+
+msgid "Unauthorized access"
+msgstr "Truy cập không được phép"
+
+msgid "Unauthorized access."
+msgstr "Không được phép truy cập."
+
+msgid "Unique URLs:"
+msgstr "URL độc nhất:"
+
+msgid "Unknown AJAX type"
+msgstr "Không rõ kiểu AJAX"
+
+msgid "Unknown Email"
+msgstr "Email lạ"
+
+msgid "Unknown User"
+msgstr "Người dùng không rõ"
+
+msgid "Unknown user"
+msgstr "Người dùng không rõ"
+
+msgid "Unread"
+msgstr "Không đọc"
+
+msgid "Unset email type."
+msgstr "Bỏ chọn kiểu email."
+
+msgid "Unsubscribe"
+msgstr "Hành động"
+
+msgid "Upcoming scheduled sends"
+msgstr "Sắp tới lịch gửi"
+
+msgid "Upcoming sends"
+msgstr "Comment"
+
+msgid "Update Mail category"
+msgstr "Cập nhật thư mục"
+
+msgid "Update Mail record"
+msgstr "Cập nhật mục ghi nhớ thư"
+
+msgid "Update Mail Record category"
+msgstr "Cập nhật loại thu âm thư"
+
+msgid "Update Mail template"
+msgstr "Cập nhật mẫu thư"
+
+msgid "Upload header and footer images for branding"
+msgstr "Tải lên ảnh đầu trang và chân trang để đóng nhãn"
+
+msgid "URL"
+msgstr "URL"
+
+msgid ""
+"Use external services like Mail-Tester to get a comprehensive spam score and"
+" detailed deliverability report."
+msgstr ""
+"Sử dụng dịch vụ bên ngoài như Mail-Tester để có được điểm thư rác toàn diện "
+"và báo cáo chi tiết về khả năng giao hàng."
+
+msgid "Use SMTP for native WordPress emails"
+msgstr "Dùng SMSP cho email _BAR_ của WordPress"
+
+msgid ""
+"Use the test email feature to verify your SMTP configuration before sending "
+"to users."
+msgstr ""
+"Dùng tính năng thư điện tử thử để kiểm tra cấu hình SBP trước khi gửi cho "
+"người dùng."
+
+msgid "User"
+msgstr "Người dùng"
+
+msgid "User #%d (deleted)"
+msgstr "Người dùng #%d (đã xóa)"
+
+msgid "User management and registration forms."
+msgstr "Giấy đăng ký người dùng."
+
+msgid "User not found"
+msgstr "Không tìm thấy người dùng"
+
+msgid "User not found."
+msgstr "Không tìm thấy người dùng."
+
+msgid "User Roles"
+msgstr "Vai trò người dùng"
+
+msgid "Username"
+msgstr "Tên người dùng"
+
+msgid "Username is empty"
+msgstr "Tên người dùng là rỗng"
+
+msgid "Users Receiving Emails"
+msgstr "Người dùng nhận thư điện tử"
+
+msgid "Users receiving the email"
+msgstr "Người dùng nhận thư điện tử"
+
+msgid "Users with %s Role"
+msgstr ""
+
+msgid "View"
+msgstr "Xem"
+
+msgid "View content"
+msgstr "Xem nội dung"
+
+msgid "View Details"
+msgstr "Xem chi tiết"
+
+msgid "View Full Log"
+msgstr "Xem bản ghi đầy đủ"
+
+msgid "View in browser"
+msgstr "Xem trong trình duyệt"
+
+msgid "View Mail record"
+msgstr "Xem sổ ghi nhớ thư điện tử"
+
+msgid "View Mail template"
+msgstr "Xem mẫu thư"
+
+msgid "View Queue Details"
+msgstr "Xem chi tiết hàng đợi"
+
+msgid "View Statistics"
+msgstr "Xem thống kê"
+
+msgid "View submissions"
+msgstr "Xem sự phục tùng"
+
+msgid "Waiting for first send"
+msgstr "Đang đợi gửi lần đầu"
+
+msgid "Waiting for trigger"
+msgstr "Đang chờ kích hoạt"
+
+msgid "Warning"
+msgstr "Cảnh báo"
+
+msgid ""
+"We have received a request to reset the password for your account. If you "
+"made this request, click the link below to change your password:"
+msgstr ""
+"Chúng tôi nhận được yêu cầu đặt lại mật khẩu cho tài khoản của bạn. Nếu bạn "
+"đã thực hiện yêu cầu này, hãy nhấn vào liên kết bên dưới để thay đổi mật "
+"khẩu của bạn:"
+
+msgid "Weekly"
+msgstr "Mỗi tuần"
+
+msgid "Weeks"
+msgstr "Tuần"
+
+msgid "Welcome Email"
+msgstr "Chào mừng thư điện tử"
+
+msgid "Welcome email"
+msgstr "Chào mừng email"
+
+msgid "Welcome to Mailing Manager - PN"
+msgstr "Chào mừng bạn đến với Bộ quản lý thư điện tử - PN"
+
+msgid ""
+"When enabled, all native WordPress emails (password recovery, new user "
+"notification, comment notifications, admin notifications, etc.) will be sent"
+" via your SMTP server instead of the default PHP mail(). Requires SMTP to be"
+" enabled and configured above."
+msgstr ""
+
+msgid "When will it be sent?"
+msgstr "Khi nào thì gửi?"
+
+msgid "Which content will be sent?"
+msgstr "Nội dung nào sẽ được gửi đi?"
+
+msgid "while you adjust the options."
+msgstr "Trong khi anh điều chỉnh các lựa chọn."
+
+msgid "Whitelist addresses from excluded domains"
+msgstr "Địa chỉ danh sách trắng từ miền bị xoá"
+
+msgid "Whitelisted email addresses"
+msgstr "Name"
+
+msgid "Will resume at"
+msgstr "Sẽ tiếp tục tại"
+
+msgid "WooCommerce abandoned cart email"
+msgstr ""
+
+msgid "WooCommerce purchase email"
+msgstr "Trình mua thư điện tử WooCommerce"
+
+msgid "Yearly"
+msgstr "Mỗi năm"
+
+msgid "Years"
+msgstr "Năm"
+
+msgid "Yes"
+msgstr "Vâng"
+
+msgid "You are not authorized to perform this action."
+msgstr "Bạn không có quyền thực hiện hành động này."
+
+msgid ""
+"You can include several files to be sent with this email as attachments. To "
+"see the files here, please upload them in the library and then refresh this "
+"page."
+msgstr ""
+"Bạn có thể bao gồm vài tập tin cần gửi với thư điện tử này như là đính kèm. "
+"Để xem các tập tin ở đây, vui lòng tải lên chúng trong thư viện và sau đó "
+"làm tươi trang này."
+
+msgid ""
+"You can set complete domains that will be excluded from the email sending."
+msgstr "Bạn có thể đặt toàn bộ miền sẽ bị loại ra khỏi email gửi."
+
+msgid ""
+"You can set the addresses that will be excluded from the email sending."
+msgstr "Bạn có thể đặt các địa chỉ sẽ bị loại ra khỏi email gửi."
+
+msgid "You do not have permission to access this feature."
+msgstr "Bạn không có quyền truy cập tính năng này."
+
+msgid "You do not have permission to manage user roles."
+msgstr "Bạn không có quyền quản lý vai trò người dùng."
+
+msgid "You do not have permission to perform this action."
+msgstr "Bạn không có quyền làm hành động này."
+
+msgid "You do not have permission."
+msgstr "Anh không được phép."
+
+msgid "You have %d unread email notification"
+msgid_plural "You have %d unread email notifications"
+msgstr[0] "Bạn có thông báo thư điện tử chưa đọc %d"
+
+msgid ""
+"You have a new user created on our platform. Please create a strong password"
+" to login."
+msgstr ""
+"Bạn có một người dùng mới được tạo trên nền tảng của chúng tôi. Hãy tạo một "
+"mật khẩu mạnh để đăng nhập."
+
+msgid "You must be logged in to view notifications."
+msgstr "Anh phải được đăng nhập để xem thông báo."
+
+msgid ""
+"You now know the basics of Mailing Manager - PN. Start by creating your "
+"first email template or configuring your SMTP settings."
+msgstr ""
+"Bây giờ bạn biết các cơ bản của bộ quản lý thư - PN. Bắt đầu bằng cách tạo "
+"mẫu email đầu tiên hoặc cấu hình thiết lập SBP SBP."
+
+msgid "You receive this email for your relationship with the project."
+msgstr "Bạn nhận được email này cho mối quan hệ của bạn với dự án."
+
+msgid "You're All Set!"
+msgstr "Tất cả các người là Set!"
+
+msgid ""
+"Your email triggered spam filters. Review content for spam keywords, ensure "
+"proper authentication, and check blacklists."
+msgstr ""
+"Bộ lọc thư rác đã kích hoạt. Xem lại nội dung cho từ khoá thư rác, đảm bảo "
+"xác thực đúng, và kiểm tra danh sách đen."
+
+msgid ""
+"Your SMTP password or app password. For Gmail, you MUST use an App Password "
+"(not your regular password). To create an App Password: 1) Enable 2-Factor "
+"Authentication on your Google Account, 2) Go to Security → App passwords, 3)"
+" Generate a password for \"Mail\"."
+msgstr ""
+
+msgid "Your SMTP username or email address."
+msgstr "Tên người dùng SBP hoặc địa chỉ email của bạn."
+
+msgid "your@email.com"
+msgstr "kde- l10n- vi@ kde. org"
+
+msgid "Every 5 minutes (MailPN notifications)"
+msgstr ""
+
+msgid "Notification channels"
+msgstr "Thông báo kênh"
+
+msgid "•••••••• (saved, leave blank to keep)"
+msgstr ""
+
+msgid "Enter the value"
+msgstr "Nhập giá trị"
+
+msgid "Remove saved value"
+msgstr "Gỡ bỏ giá trị đã lưu"
+
+msgid "You do not have permission to access this page."
+msgstr "Bạn không có quyền truy cập trang này."
+
+msgid "Telegram"
+msgstr "Telegram"
+
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+msgid "SMS"
+msgstr "Trình nềnComment"
+
+msgid ""
+"PN suite plugins fire the pn_notification_event action for transactional "
+"notifications. MailPN delivers each event through the channels every user "
+"opted into: email is on by default, Telegram, WhatsApp and SMS are off until"
+" the user enables them and records a destination. Preferences, consent and "
+"per-channel unsubscribes are checked when queueing and again before sending."
+msgstr ""
+
+msgid ""
+"Provider tokens are stored encrypted in the shared pn_suite_integrations "
+"option, masked here, and never included in settings export or import."
+msgstr ""
+"Các bảo vệ nhà cung cấp được mật mã hoá trong tùy chọn pn_ acinter_ "
+"atelation chung (các vật chứa), che đậy ở đây, và không bao giờ được bao gồm"
+" trong thiết lập xuất khẩu hay nhập khẩu."
+
+msgid "Notification channel settings saved."
+msgstr "Thiết lập thông báo kênh đã lưu."
+
+msgid ""
+"Test notifications queued for %d channel(s). Check the send log below; in "
+"test mode nothing leaves this site."
+msgstr ""
+
+msgid ""
+"The SMS endpoint was not saved: it must be an https:// URL (http:// is only "
+"accepted for localhost)."
+msgstr ""
+"Điểm kết thúc của tin nhắn chưa được lưu: nó phải là một địa chỉ URL https "
+"vội (htp vội chỉ được chấp nhận cho máy cục bộ)."
+
+msgid "General"
+msgstr "Chung"
+
+msgid "Test mode"
+msgstr "Chế độ thử ra"
+
+msgid "Log notifications instead of sending them"
+msgstr "Ghi lưu thông báo thay vì gửi chúng"
+
+msgid ""
+"While test mode is on, no provider is contacted, email included. Every "
+"would-be send is recorded in the log below with status \"test\"."
+msgstr ""
+"Trong khi chế độ thử ra, không có nhà cung cấp nào được liên lạc, kể cả "
+"email. Mỗi người muốn gửi sẽ được ghi lại trong bản ghi bên dưới với trạng "
+"thái \"thử nghiệm\"."
+
+msgid "Enabled channels"
+msgstr "Bật kênh"
+
+msgid ""
+"A disabled channel never sends, whatever the user preferences say. Email "
+"uses your existing MailPN sender, template and SMTP settings."
+msgstr ""
+
+msgid "Bot token"
+msgstr "Vật tượng trưng"
+
+msgid ""
+"Create a bot with @BotFather and paste its token. Users must start a chat "
+"with the bot before it can message them."
+msgstr ""
+"Tạo một robot với@Bot Daddy và dán dấu hiệu của nó. Người dùng phải bắt đầu "
+"trò chuyện với robot trước khi nó có thể thông báo cho chúng."
+
+msgid "Default chat ID"
+msgstr "ID trò chuyện mặc định"
+
+msgid ""
+"Optional fallback chat (for example your admin chat or a group) used when a "
+"user has no Telegram destination of their own. A per-user chat ID always "
+"wins."
+msgstr ""
+
+msgid "Access token"
+msgstr "Ký hiệu truy cập"
+
+msgid ""
+"Permanent token of your Meta app / WhatsApp Business account (WhatsApp Cloud"
+" API)."
+msgstr ""
+
+msgid "Phone number ID"
+msgstr "ID số điện thoại"
+
+msgid ""
+"The phone number ID from Meta WhatsApp Manager (not the phone number "
+"itself)."
+msgstr ""
+
+msgid "Approved template name"
+msgstr "Tên mẫu đã chấp nhận"
+
+msgid ""
+"Name of an approved message template. Required to start a conversation "
+"outside the 24-hour customer window; without it, free-form text is sent and "
+"only works inside that window."
+msgstr ""
+"Tên của một mẫu được chấp nhận. Cần thiết để bắt đầu một cuộc trò chuyện bên"
+" ngoài cửa sổ khách hàng 24 giờ; không có nó, văn bản dạng tự do được gửi và"
+" chỉ hoạt động bên trong cửa sổ đó."
+
+msgid "Template language"
+msgstr "Ngôn ngữ mẫu"
+
+msgid "Language code of the approved template, for example en_US or es_ES."
+msgstr "Mã ngôn ngữ của mẫu được chấp nhận, ví dụ en_US hoặc es_ES."
+
+msgid "Template parameters"
+msgstr "Tham số mẫu"
+
+msgid ""
+"Comma-separated body parameters of the template, in order. Placeholders: "
+"{title}, {body}, {url}, {site_name}, {user_name}. Match them to the "
+"variables of your approved template."
+msgstr ""
+
+msgid "Graph API version"
+msgstr "Biểu đồ diện tích ADI"
+
+msgid "Meta Graph API version used for the Cloud API endpoint."
+msgstr ""
+
+msgid "Account SID"
+msgstr "Tài khoản SID"
+
+msgid ""
+"Twilio account SID (or the account id of your Twilio-compatible provider)."
+msgstr ""
+
+msgid "Auth token"
+msgstr "Name"
+
+msgid ""
+"Twilio auth token (or compatible provider token). Sent as HTTP Basic auth "
+"together with the account SID."
+msgstr ""
+
+msgid "From number or Messaging Service SID"
+msgstr "Comment"
+
+msgid ""
+"Sender phone number in E.164 format, an alphanumeric sender ID where "
+"supported, or a Messaging Service SID starting with MG."
+msgstr ""
+"Số điện thoại gửi theo định dạng E.164, một bộ gửi mã số đại diện, nơi hỗ "
+"trợ, hoặc dịch vụ truyền tin SID bắt đầu với MG."
+
+msgid "Endpoint"
+msgstr "Điểm kết thúc"
+
+msgid ""
+"Leave blank for Twilio. For a Twilio-compatible provider, enter its Messages"
+" endpoint; {account_sid} is replaced with the account SID above."
+msgstr ""
+
+msgid "Save notification channel settings"
+msgstr "Lưu thiết lập kênh thông báo"
+
+msgid "Send a test to yourself"
+msgstr "Hãy tự mình làm một bài kiểm tra."
+
+msgid ""
+"Queues a test notification for your own account on every enabled, configured"
+" channel, ignoring your per-event preferences but respecting unsubscribes "
+"and test mode. Set your destinations under Users > Profile > Notification "
+"destinations first."
+msgstr ""
+"Hàng đợi thông báo kiểm tra tài khoản của bạn trên mỗi kênh đã bật, đã cấu "
+"hình, bỏ qua tùy thích mỗi giờ giấc, nhưng tôn trọng chế độ thử ra hung thủ."
+" Đặt đích dưới người dùng > Hồ sơ > Thông báo điểm đến thông báo điểm đến "
+"trước."
+
+msgid "Send test notification to me"
+msgstr "Gửi thông báo kiểm tra cho tôi"
+
+msgid "Pending"
+msgstr "Đang đợi"
+
+msgid "Sending"
+msgstr "Đang gửi"
+
+msgid "Skipped"
+msgstr "Bị bỏ qua"
+
+msgid "Test (not sent)"
+msgstr "Thử (không được gửi)"
+
+msgid "Send log"
+msgstr "Gửi bản ghi"
+
+msgid ""
+"The log keeps no phone numbers, chat IDs or tokens: destinations are stored "
+"as hashes and provider errors as codes. Sent, skipped and test entries are "
+"deleted after 30 days."
+msgstr ""
+"Bản ghi giữ không có số điện thoại, ID chat hay vật chứa: đích được cất giữ "
+"như hashs và lỗi cung cấp dạng mã. Đã gửi, bỏ qua và kiểm tra mục sau 30 "
+"ngày."
+
+msgid "Plugin / event"
+msgstr "Bổ sung/ Sự kiện"
+
+msgid "Channel"
+msgstr "Kênh"
+
+msgid "Attempts"
+msgstr "Nỗ lực"
+
+msgid "Error code"
+msgstr "Mã lỗi"
+
+msgid "MailPN test notification"
+msgstr "Thông báo kiểm tra MailPN"
+
+msgid ""
+"This is a test notification from MailPN. If you can read it, this channel is"
+" configured correctly."
+msgstr ""
+"Đây là thông báo thử từ MailPN. Nếu bạn có thể đọc nó, kênh này được cấu "
+"hình đúng."
+
+msgid "Notification destinations"
+msgstr "Thông báo đích"
+
+msgid ""
+"Where PN suite notifications can reach you besides email. A channel only "
+"sends when you also enable it for the event in your notification "
+"preferences; unchecking consent unsubscribes you from that channel "
+"immediately."
+msgstr ""
+"Nơi chương trình phát thanh có thể liên lạc với bạn ngoài email. Một kênh "
+"chỉ gửi khi bạn cũng bật nó cho sự kiện trong thông báo tùy thích; bỏ chọn "
+"chấp thuận cho bạn từ kênh đó ngay lập tức."
+
+msgid "Telegram chat ID"
+msgstr "Mã số chat Telegram"
+
+msgid "I agree to receive notifications by Telegram"
+msgstr ""
+
+msgid "Start a chat with the site bot first, then enter your numeric chat ID."
+msgstr ""
+"Bắt đầu trò chuyện với robot trang web trước, rồi nhập mã số chat của bạn."
+
+msgid "WhatsApp number"
+msgstr "WhatsApp số"
+
+msgid "I agree to receive notifications by WhatsApp"
+msgstr ""
+
+msgid "International format with country code, for example +34600000000."
+msgstr "Định dạng quốc tế với mã quốc gia, ví dụ +34000000."
+
+msgid "SMS number"
+msgstr "Số điện thoại ở nhà"
+
+msgid "I agree to receive notifications by SMS"
+msgstr "Tôi đồng ý nhận thông báo qua tin nhắn"
+
+msgid "International format with country code. Carrier charges may apply."
+msgstr "Định dạng quốc tế với mã quốc gia."
+
+msgid "Email notifications"
+msgstr "Thông báo thư"
+
+msgid "I agree to receive transactional notifications by email"
+msgstr "Tôi đồng ý nhận thông báo giao dịch qua email"
+
+msgid ""
+"Unchecking unsubscribes you from transactional suite notifications by email."
+" Newsletter preferences are managed separately."
+msgstr ""
+"Không kiểm tra hung thủ cho thấy bạn từ thông báo phòng giao dịch qua email."
+
+msgid ""
+"PN suite plugins fire the pn_notification_event action for transactional "
+"notifications. Preferences are per channel and per event, and they live in "
+"one place only: the UsersPN profile popup and settings, kept in sync. MailPN"
+" respects that single source and only sends; preferences, consent and per-"
+"channel unsubscribes are checked when queueing and again before sending."
+msgstr ""
+
+msgid ""
+"UsersPN is active, so channel credentials, channel switches and the per-"
+"plugin matrix are managed in UsersPN settings and are not duplicated here. "
+"This page only keeps the MailPN sending extras: test mode, Telegram default "
+"chat, WhatsApp template and SMS endpoint."
+msgstr ""
+
+msgid "Open UsersPN settings"
+msgstr "Mở thiết lập UsersPN"
+
+msgid ""
+"UsersPN is not active, so the fallback credentials below are used. They are "
+"stored encrypted in the shared pn_suite_integrations option, masked here, "
+"and never included in settings export or import. When UsersPN is active, its"
+" suite integrations take precedence and these fields are hidden."
+msgstr ""
+
+msgid ""
+"Leave blank for Twilio. For a Twilio-compatible provider, enter its Messages"
+" endpoint; {account_sid} is replaced with the configured account SID."
+msgstr ""
+
+msgid ""
+"Queues a test notification for your own account on every enabled, configured"
+" channel, ignoring your per-event preferences but respecting consent, "
+"unsubscribes and test mode. Set your destinations and consent in the UsersPN"
+" profile popup first."
+msgstr ""
+
+msgctxt "Post Type general name"
+msgid "Campaigns"
+msgstr "Chiến dịch"
+
+msgctxt "Post Type singular name"
+msgid "Campaign"
+msgstr "Chiến dịch"
+
+msgctxt "Post Type general name"
+msgid "Sendings"
+msgstr "Gửi"
+
+msgctxt "Post Type singular name"
+msgid "Sending"
+msgstr "Đang gửi"
+
+msgid "WooCommerce product buyers"
+msgstr "Trình mua sản phẩm WooCommerce"
+
+msgid "Content shortcodes"
+msgstr "Mã ngắn nội dung"
+
+msgid "Product whose buyers will receive the email"
+msgstr "Sản phẩm mà khách hàng sẽ nhận được email"
+
+msgid ""
+"The email is sent once to everyone who has bought this product, registered "
+"customers and guest checkouts alike. Unsubscribed and suppressed addresses "
+"are always excluded."
+msgstr ""
+"Email được gửi cho tất cả những ai đã mua sản phẩm này, khách hàng đăng ký "
+"và khách hàng trả tiền như nhau."
+
+msgid "Users who bought a product"
+msgstr "Người dùng mua sản phẩm"
+
+msgid "Users who bought from a category"
+msgstr "Người dùng mua hàng từ một hạng mục"
+
+msgid "Category whose buyers will receive the email"
+msgstr "Người mua sẽ nhận email"
+
+msgid ""
+"Every registered user who has bought this product will receive the email. "
+"Guest checkouts without an account are not included. Unsubscribed and "
+"suppressed addresses are always excluded."
+msgstr ""
+"Mọi người dùng đã đăng ký mua sản phẩm này sẽ nhận email. các hóa đơn khách "
+"mời mà không có tài khoản thì không bao gồm."
+
+msgid ""
+"Every registered user who has bought any product from this category will "
+"receive the email. Guest checkouts without an account are not included. "
+"Unsubscribed and suppressed addresses are always excluded."
+msgstr ""
+"Mỗi người dùng đã đăng ký mua bất kỳ sản phẩm nào từ loại này sẽ nhận email."
+" các chi phiếu khách nếu không có tài khoản thì không bao gồm. địa chỉ đặc "
+"trưng cho hung thủ và bị đàn áp luôn luôn bị loại trừ."
+
+msgid ""
+"Membership is recalculated when the campaign is sent. Pick a saved segment "
+"or create a new one below without leaving this screen."
+msgstr ""
+"Thành viên được xem lại khi gửi chiến dịch. Chọn một đoạn đã lưu hoặc tạo "
+"một đoạn mới bên dưới mà không để lại màn hình này."
+
+msgid ""
+"When you are ready, send the email from here or with the publish button: you"
+" will first see a summary of who receives it, when and with what settings, "
+"and nothing is sent until you confirm."
+msgstr ""
+"Khi bạn đã sẵn sàng, hãy gửi email từ đây hay bằng nút xuất bản: bạn sẽ thấy"
+" tóm tắt những người nhận nó, khi nào và với thiết lập nào, và không có gì "
+"được gửi cho đến khi bạn xác nhận."
+
+msgid "Send the email"
+msgstr "Gửi email"
+
+msgid "Review before sending"
+msgstr "Xem lại trước khi gửi"
+
+msgid "Preparing the summary…"
+msgstr "Chuẩn bị tóm tắt..."
+
+msgid "Confirm and send"
+msgstr "Xác nhận và gửi"
+
+msgid ""
+"The summary could not be prepared, so nothing has been sent. Please try "
+"again."
+msgstr ""
+"Bản tóm tắt không thể được chuẩn bị, vì vậy không có gì được gửi. Xin hãy "
+"thử lại."
+
+msgid "Recipients"
+msgstr "Người nhận"
+
+msgid "No recipients match this campaign right now."
+msgstr "Không có ai phù hợp với chiến dịch này."
+
+msgid "… and %d more"
+msgstr "... và %d nhiều hơn"
+
+msgid "Reply to"
+msgstr "Trả lời"
+
+msgid "Total recipients"
+msgstr "Tổng số người nhận"
+
+msgid "From"
+msgstr "Từ"
+
+msgid "Distribution"
+msgstr "Phân phối"
+
+msgid "%d user selected"
+msgid_plural "%d users selected"
+msgstr[0] ""
+
+msgid "Scheduled for %s."
+msgstr "Đã lên lịch cho %s."
+
+msgid "Only inside the campaign time window: from %1$s to %2$s."
+msgstr "Chỉ bên trong cửa sổ chiến dịch: từ %1$s đến %2$s."
+
+msgid ""
+"This campaign was already sent: publishing it again will not send it a "
+"second time."
+msgstr ""
+"Chiến dịch này đã được gửi đi rồi: xuất bản lại nó sẽ không gửi nó lần thứ "
+"hai."
+
+msgid "This campaign is already in the sending queue."
+msgstr "Chiến dịch này đã được sắp xếp để gửi đi."
+
+msgid "Immediately, as soon as you confirm."
+msgstr "Ngay khi anh xác nhận."
+
+msgid "It joins the sending queue as soon as you confirm."
+msgstr "Nó sẽ tham gia vào hàng đợi ngay khi anh xác nhận."
+
+msgid "It joins the sending queue at the scheduled time, %s."
+msgstr "Nó sẽ tham gia vào việc gửi hàng lúc đó, %s."
+
+msgid ""
+"The sending queue is currently paused; it is projected to resume on %s."
+msgstr "Hàng đợi gửi đang bị dừng; dự án được dự đoán tiếp tục trên %s."
+
+msgid "Projected sending: all emails in the first queue run, at %s."
+msgstr "Dự kiến gửi: tất cả email trong lần chạy đầu tiên, tại %s."
+
+msgid "Projected sending: first email (%1$s), last email (%2$s)."
+msgstr "Dự án gửi: email đầu tiên (%1$s), email cuối cùng (%2$s)."
+
+msgid "%d email is already waiting in the queue ahead of this campaign."
+msgid_plural ""
+"%d emails are already waiting in the queue ahead of this campaign."
+msgstr[0] "Các email %d đang chờ đợi trong hàng đợi trước chiến dịch này."
+
+msgid ""
+"Sending limits applied: at most %1$d emails every 10 minutes and %2$d per "
+"day."
+msgstr ""
+"Giới hạn được áp dụng: đa số các email %1$d mỗi 10 phút và %2$d mỗi ngày."
+
+msgid ""
+"A/B test: a sample of %1$d recipients is sent first; the remaining %2$d "
+"recipients are queued after a %3$d-hour wait once the sample has been sent."
+msgid_plural ""
+"A/B test: a sample of %1$d recipients is sent first; the remaining %2$d "
+"recipients are queued after a %3$d-hour wait once the sample has been sent."
+msgstr[0] ""
+
+msgid ""
+"%d recipient falls outside the campaign time window and would not receive "
+"the email."
+msgid_plural ""
+"%d recipients fall outside the campaign time window and would not receive "
+"the email."
+msgstr[0] ""
+"%d nhận được rơi ra ngoài cửa sổ chiến dịch và sẽ không nhận được email."
+
+msgid "Outside the time window"
+msgstr "Bên ngoài cửa sổ thời gian"
+
+msgid "Repeatedly: %s."
+msgstr "Liên tục: %s."
+
+msgid "Each time new content is published."
+msgstr "Mỗi lần nội dung mới được xuất bản."
+
+msgid "From time to time: %s."
+msgstr "Thỉnh thoảng: %s."
+
+msgid "On the specific date pattern chosen in the campaign settings."
+msgstr "Trên mẫu ngày tháng được chọn trong thiết lập chiến dịch."
+
+msgid "When new content is published, as configured in the campaign settings."
+msgstr ""
+"Khi nội dung mới được xuất bản, như đã được cấu hình trong các thiết lập "
+"chiến dịch."
+
+msgid "When a new user registers, after a delay of %1$s %2$s."
+msgstr ""
+
+msgid "When a new user registers."
+msgstr "Khi một người dùng mới đăng ký."
+
+msgid "When a visitor subscribes to the newsletter."
+msgstr "Khi khách đăng ký tin tức."
+
+msgid "After each purchase, with a delay of %1$s %2$s."
+msgstr ""
+
+msgid "After each purchase."
+msgstr "Sau mỗi lần mua."
+
+msgid "After a cart is abandoned, with a delay of %1$s %2$s."
+msgstr ""
+
+msgid "After a cart is abandoned."
+msgstr "Sau khi một chiếc xe ngựa bị bỏ hoang."
+
+msgid "When it is triggered from code, once per recipient."
+msgstr "Khi nó được kích hoạt từ mã, mỗi người nhận một lần."
+
+msgid "When it is triggered from code."
+msgstr "Khi nó được kích hoạt từ mã."
+
+msgid "When a user requests it."
+msgstr "Khi một người dùng yêu cầu nó."
+
+msgid "According to the campaign type settings."
+msgstr "Theo như thiết lập chiến dịch."
+
+msgid "MailPN email template"
+msgstr ""
+
+msgid "Segment created and selected."
+msgstr "Đoạn phim được tạo ra và được chọn."
+
+msgid ""
+"The segment could not be created. Please review the conditions and try "
+"again."
+msgstr "Không thể tạo đoạn đó. Xin hãy xem lại các điều kiện rồi thử lại."
+
+msgid "The segment could not be saved. Please try again."
+msgstr "Không lưu được đoạn. Hãy thử lại."
+
+msgid "Create new segment"
+msgstr "Tạo đoạn mới"
+
+msgid "Enabled"
+msgstr "Bật"
+
+msgid "Disabled"
+msgstr "Tắt"
+
+msgid "Managed in UsersPN settings"
+msgstr "Quản lý trong thiết lập UsersPN"
+
+msgid ""
+"While test mode is on, no provider is contacted, email included. Every "
+"would-be send is recorded in the send log of the Notification channels page "
+"with status \"test\"."
+msgstr ""
+"Trong khi chế độ thử ra, không có nhà cung cấp nào được liên lạc, kể cả "
+"email. Mỗi người muốn gửi sẽ được ghi lại trong bản ghi của kênh Thông báo "
+"có trạng thái \"thử\"."
+
+msgid ""
+"Channels the PN suite uses for transactional notifications. Per-user "
+"preferences and destinations stay in UsersPN; this section holds the channel"
+" switches, the test mode, the MailPN sending extras and, while UsersPN is "
+"not active, the fallback credentials."
+msgstr ""
+"Kênh PN dùng để thông báo giao dịch. Tùy thích và đích đến người dùng ở "
+"trong UsersPN; phần này giữ các công tắc kênh, chế độ thử nghiệm, MailPN gửi"
+" thêm và, trong khi UsersPN không hoạt động, thì có xác thực hậu phương."
+
+msgid "Create segment"
+msgstr "Tạo đoạn"
+
+msgid "Add condition"
+msgstr "Thêm điều kiện"
+
+msgid "Subscribers now:"
+msgstr "Đăng ký ngay:"
+
+msgid "All conditions (AND)"
+msgstr "Mọi điều kiện (AND)"
+
+msgid "Any condition (OR)"
+msgstr "Bất kỳ điều kiện nào (OR)"
+
+msgid "Match"
+msgstr "Khớp"
+
+msgid "Segment name"
+msgstr "Tên đoạn"
+
+msgid "When"
+msgstr "Khi"
+
+msgid "utm_campaign (optional)"
+msgstr "_Lấp sóng (tùy chọn)"
+
+msgid ""
+"Leave empty to use the campaign title slug. Global UTM and attribution "
+"settings live under MailPN > Campaign features."
+msgstr ""
+
+msgid "A/B test the subject line"
+msgstr "A/B thử dòng chủ đề"
+
+msgid ""
+"One-time campaigns only. Subject A is the campaign subject (or its title "
+"when no subject is set). A sample of recipients receives A or B first; after"
+" the wait window the rest automatically receives the winner. Suppression, "
+"unsubscribe and sending limits apply as in a normal send."
+msgstr ""
+"Đối tượng A là đối tượng chiến dịch khi không có chủ đề nào được đặt. mẫu "
+"nhận được A hoặc B đầu tiên; sau cửa sổ chờ phần còn lại tự động nhận người "
+"thắng cuộc."
+
+msgid "Subject B"
+msgstr "Đối tượng B"
+
+msgid "Test sample (%)"
+msgstr "Mẫu thử (%)"
+
+msgid "Winning metric"
+msgstr "Thắng số đo"
+
+msgid "Click rate"
+msgstr "Nhấn"
+
+msgid "Wait (hours)"
+msgstr "Đợi (giờ)"
+
+msgid "Test state:"
+msgstr "Trạng thái thử ra:"
+
+msgid "too few recipients for a split, sent with subject A."
+msgstr "quá ít người nhận được để chia rẽ, gửi với đề tài A."
+
+msgid "winner: %s"
+msgstr "Người thắng: %s"
+
+msgid ""
+"A: %1$d sent, %2$d opens, %3$d clicks. B: %4$d sent, %5$d opens, %6$d "
+"clicks."
+msgstr "A: %1$d gửi, %2$d mở, %3$d click. B: %4$d gửi, %5$d mở, %6$d nhấn."
+
+msgid "Decide winner now and send the rest"
+msgstr "Quyết định ngay đi và gửi phần còn lại"
+
+msgid "Reset test (allow a new A/B test on next send)"
+msgstr "Đặt lại thử (cho phép kiểm tra A/B mới trên lần gửi tiếp theo)"
+
+msgid "Global UTM and attribution settings"
+msgstr "Thiết lập UTM và Cấu hình chung"
+
+msgid ""
+"Alternative subject for the A/B test. A sample of the recipients (the test "
+"sample percentage below) is split evenly between subject A — the campaign "
+"subject in Campaign details, or the campaign title when you leave it empty —"
+" and this subject B. After the wait, the subject with the better rate for "
+"the winning metric (opens or clicks) is automatically sent to the remaining "
+"recipients."
+msgstr ""
+"Chủ đề khác cho bài kiểm tra A/B. Một mẫu thí nghiệm của người nhận (phần "
+"trăm mẫu dưới) được chia đều giữa chủ đề A — đối tượng chiến dịch trong chi "
+"tiết chiến dịch, hoặc tựa đề chiến dịch khi bạn bỏ trống — và chủ đề B này. "
+"Sau khi đợi, chủ đề với tốc độ tốt hơn để thắng số máy ảnh (mở hoặc nhấn) "
+"được tự động gửi cho những người nhận còn lại."
+
+msgid "Simulate send"
+msgstr "Mô phỏng gửi"
+
+msgid "This is a simulation: nothing will be sent."
+msgstr "Đây là một mô phỏng: không có gì được gửi đi."
+
+msgid ""
+"Leave empty to use the campaign title slug. Global UTM and attribution "
+"settings live in the Campaign features section of MailPN Settings."
+msgstr ""
+"Để trống để sử dụng tên của đầu đạn chiến dịch. Thiết lập _BAR_ UTM và "
+"Crition trực tiếp trong phần thao tác của Trung tâm điều khiển MailPN."
+
+msgid "%1$d user(s) have been assigned the %2$s role."
+msgstr "%1$d người dùng (s) đã được gán vai trò %2$s."
+
+msgid "%1$d user(s) have been removed from the %2$s role."
+msgstr ""
+
+msgid "%d items"
+msgstr "Mục %d"
+
+msgid "%s decoration"
+msgstr "Trang trí %s"
+
+msgid "@%s"
+msgstr "@%s"
+
+msgid ""
+"A campaign click stores a signed first-party cookie (mailpn_attr, campaign "
+"id only, no personal data; last click wins). Checkout copies the campaign to"
+" the order. Disclose this cookie in your cookie policy."
+msgstr ""
+"Một cú nhấp vào chiến dịch sẽ lưu trữ một cookie có chữ ký (mailpn_atr, chỉ "
+"id, không có dữ liệu cá nhân; nhấn cuối cùng thắng). Kiểm tra sao chép chiến"
+" dịch theo thứ tự. Làm mờ cookie này trong chính sách cookie của bạn."
+
+msgid ""
+"A consent source is required (where consent was captured, e.g. \"checkout-"
+"form\")."
+msgstr ""
+"Cần thiết nguồn chấp thuận (nơi nào có sự đồng ý được lấy, v. d. \"t. ac.\" "
+"\"checkout-form\"."
+
+msgid "A valid email address is required."
+msgstr "Cần có địa chỉ thư điện tử hợp lệ."
+
+msgid "A/B subject tests"
+msgstr "Kiểm tra chủ đề A/B"
+
+msgid "AC List #%d"
+msgstr "Phiên bản AC #%d"
+
+msgid ""
+"AI crawlers are not blocked by default. To opt out, block them in "
+"robots.txt, for example:"
+msgstr ""
+"Máy thu thập vi tính không bị chặn lại theo mặc định. Để tối ưu hóa, hãy "
+"chặn chúng lại bằng robot.txt, ví dụ:"
+
+msgid "AI integration settings saved."
+msgstr "Thiết lập tích hợp AI đã lưu."
+
+msgid "AI integrations"
+msgstr "Sự kết hợp AI"
+
+msgid "AI search summary"
+msgstr "Tóm tắt tìm kiếm Al"
+
+msgid "API Key: %s"
+msgstr "Khóa ARI: %s"
+
+msgid "API URL must use HTTPS."
+msgstr "URL của hệ thống này phải được dùng HTTPS."
+
+msgid "API credentials not configured."
+msgstr "Chưa cấu hình hồ sơ về ARI."
+
+msgid "API key is not configured."
+msgstr "Chưa cấu hình khoá ADI."
+
+msgid "Abilities and endpoints"
+msgstr "Khả năng và điểm cuối"
+
+msgid ""
+"Abilities provided by the PN Suite plugins (MailPN, PN Customers Manager, "
+"UsersPN, PN Tasks Manager, PN Cookies Manager, PN Learning Manager)."
+msgstr ""
+"Các khả năng do bộ bổ sung PN (MailPN, PN Do Thái, UsersPN, Bộ quản lý tác "
+"vụ PN, Bộ quản lý Cookies, PN"
+
+msgid "Ability"
+msgstr "Khả năng"
+
+msgid ""
+"Activate WooCommerce to see orders and revenue attributed to campaigns."
+msgstr ""
+"Kích hoạt WooCommerce để xem lệnh và doanh thu được quy cho chiến dịch."
+
+msgid "ActiveCampaign"
+msgstr "ActiveCampaign"
+
+msgid "ActiveCampaign API Key"
+msgstr ""
+
+msgid "ActiveCampaign API URL"
+msgstr "URL ActiveCampaign"
+
+msgid "ActiveCampaign API error %1$d: %2$s"
+msgstr "ActiveCampaign lỗi ARI %1$d: %2$s"
+
+msgid "ActiveCampaign Connection"
+msgstr "Kết nối ActiveCampaign"
+
+msgid "ActiveCampaign List"
+msgstr "Danh sách ActiveCampaign"
+
+msgid "Add MailPN subscriber"
+msgstr "Thêm MailPN đặt mua dài hạn"
+
+msgid ""
+"Add a TXT record at \"_dmarc.%1$s\" with value: \"v=DMARC1; p=none; "
+"rua=mailto:%2$s\""
+msgstr ""
+"Thêm kỷ lục TXT tại \"_Dmarc.%1$s\" với giá trị: \"v=DMARC1; p=none; "
+"rua=mailto:%2$s\""
+
+msgid "Add new Campaign"
+msgstr "Thêm chiến dịch mới"
+
+msgid "Add new Sending"
+msgstr "Thêm việc gửi mới"
+
+msgid ""
+"Add utm_source, utm_medium and utm_campaign to campaign links when sending"
+msgstr ""
+"Thêm utm_source, Utm_medium và utm_ craign để kết nối chiến dịch khi gửi"
+
+msgid "Address (for example: comercial@%s)"
+msgstr "Địa chỉ (v. d.: frucial@%s)"
+
+msgid "Address (for example: info@%s)"
+msgstr "Địa chỉ (để ví dụ: Thông tin@%s)"
+
+msgid ""
+"Agency reports: branded printable HTML (Print to PDF) with cookie-consent "
+"aggregates and the CRM pipeline"
+msgstr ""
+"Báo cáo công ty: HTML in được nhãn (Print to PDF) với kết hợp cookie-consent"
+" và đường ống CM"
+
+msgid "All Campaigns"
+msgstr "Tất cả các chiến dịch"
+
+msgid "All Sendings"
+msgstr "Mọi thư mục gửi đi"
+
+msgid "All http(s) links"
+msgstr "Liên kết & ltt"
+
+msgid "All source plugins"
+msgstr "Mọi bổ sung nguồn"
+
+msgid "Almost done: check your inbox and confirm your subscription."
+msgstr "Gần xong rồi: kiểm tra hộp thư và xác nhận đăng ký của anh."
+
+msgid "Always on"
+msgstr "Luôn luôn trên"
+
+msgid "Always require PN Cookies Manager consent"
+msgstr ""
+"Luôn luôn cần thiết sự đồng ý của bộ quản lý cookie phát triển qua phát "
+"thanh"
+
+msgid "Amount"
+msgstr "Số lượng"
+
+msgid "Apply to"
+msgstr "Áp dụng cho"
+
+msgid "Are you sure you want to delete this list? Members will be unlinked."
+msgstr ""
+"Bạn có chắc muốn xoá danh sách này không? Thành viên sẽ không được liên lạc."
+
+msgid "Ascending"
+msgstr "Tăng dần"
+
+msgid "At most once a month"
+msgstr "Cùng lúc mỗi tháng"
+
+msgid "At most once a week"
+msgstr "Cùng lắm là một tuần."
+
+msgid "Attribute WooCommerce orders to the campaign that brought the buyer"
+msgstr "Thuộc tính WooCommerce ra lệnh cho chiến dịch đã mang lại người mua"
+
+msgid "Attributes found in Brevo"
+msgstr "Thuộc tính tìm thấy trong Brevo"
+
+msgid "Attribution"
+msgstr "Phân phối"
+
+msgid "Attribution window (days)"
+msgstr "Chọn cửa sổ (ngày)"
+
+msgid ""
+"Auto: require PN Cookies Manager analytics/advertising consent when "
+"available"
+msgstr ""
+"Tự động: cần thiết khả năng quản lý việc phân tích/ phân tích khi có thể"
+
+msgid "Automatic (in season)"
+msgstr "Tự động (trong mùa)"
+
+msgid "Automatic UTM"
+msgstr "Tự động UTM"
+
+msgid ""
+"Automatic UTM parameters on campaign links, WooCommerce revenue attribution "
+"per campaign, and A/B subject testing (configured per campaign in the "
+"campaign editor)."
+msgstr ""
+
+msgid ""
+"Automatic shows it from %1$s to %2$s. Always on shows it all year. Off never"
+" shows it."
+msgstr ""
+"Tự động cho thấy nó từ %1$s đến %2$s. Luôn luôn hiển thị nó cả năm. off "
+"không bao giờ hiển thị nó."
+
+msgid ""
+"Automation hooks for the PN suite: pn_automation_trigger fires with "
+"mailpn.campaign_opened, mailpn.campaign_clicked and "
+"mailpn.subscriber_confirmed (IDs and timestamps only, no personal data)."
+msgstr ""
+"Các móc tự động cho dãy PN: pn_automation_trigger lửa với thư tín. criaign_ "
+"opened, mailpn. claign_ nhấn_ nhấn_ nhấn_ vào. compn_ cons_ rebiteor_ "
+"crimeation (D và thời gian chỉ nhãn, không có dữ liệu cá nhân)."
+
+msgid "Bought from category"
+msgstr "Mua từ hạng"
+
+msgid "Bought product"
+msgstr "Mua sản phẩm"
+
+msgid "Bounce rate (%s)"
+msgstr "Tốc độ bật/tắt (%s)"
+
+msgid "Bounced"
+msgstr "Đã bật"
+
+msgid "Bounced (%s)"
+msgstr "Đã bật (%s)"
+
+msgid "Brevo"
+msgstr "Brevo"
+
+msgid "Brevo API Key"
+msgstr ""
+
+msgid "Brevo API error %1$d: %2$s"
+msgstr "Brevo lỗi ARI %1$d: %2$s"
+
+msgid "Brevo Connection"
+msgstr "Kết nối Brevo"
+
+msgid "Brevo List"
+msgstr "Danh sách Brevo"
+
+msgid "Brevo List %s"
+msgstr ""
+
+msgid "Button text"
+msgstr "Nút"
+
+msgid "Campaign"
+msgstr "Chiến dịch"
+
+msgid "Campaign already imported: %s"
+msgstr "Chiến dịch đã nhập: %s"
+
+msgid "Campaign details"
+msgstr "Chi tiết chiến dịch"
+
+msgid "Campaign feature settings saved."
+msgstr "Thiết lập giao diện chiến dịch đã được lưu."
+
+msgid "Campaign features"
+msgstr "Tính năng thao tác"
+
+msgid "Campaign features: UTM & A/B subject test"
+msgstr "Tính năng chiến dịch: Thử ra chủ đề & UTM"
+
+msgid "Campaign has no ID."
+msgstr "Không có chứng minh thư."
+
+msgid "Campaigns"
+msgstr "Chiến dịch"
+
+msgid "Category"
+msgstr "Loại"
+
+msgid "Check MailPN suppression list"
+msgstr "Kiểm tra danh sách đàn áp MailPN"
+
+msgid "Checking MailPoet..."
+msgstr "Đang kiểm tra MailPoet..."
+
+msgid "Checking connection..."
+msgstr "Đang kiểm tra kết nối..."
+
+msgid "Christmas"
+msgstr "Christmas."
+
+msgid "Click to choose or drag and drop the file here"
+msgstr "Nhấn vào để chọn hay kéo và thả tập tin ở đây"
+
+msgid "Click to choose or drag and drop the files here"
+msgstr "Nhấn vào để chọn hay kéo và thả tập tin ở đây"
+
+msgid "Clicked"
+msgstr "Nhấn vào"
+
+msgid "Condition"
+msgstr "Điều kiện"
+
+msgid ""
+"Conditional automations for the CRM (field/operator/value conditions and "
+"trigger-wide gates) alongside your email journeys"
+msgstr ""
+"Điều kiện tự động hoá cho các CM (điều kiện sân bay/người điều kiện/giá trị "
+"và cổng kích hoạt) cùng với các chuyến đi thư điện tử"
+
+msgid "Conditions"
+msgstr "Điều kiện"
+
+msgid "Configure Mapping"
+msgstr "Cấu hình việc làm đầu"
+
+msgid "Configure your ActiveCampaign API URL and Key in %s first."
+msgstr ""
+
+msgid "Configure your Brevo API Key in %s first."
+msgstr ""
+
+msgid "Configure your Klaviyo API Key in %s first."
+msgstr ""
+
+msgid "Configure your Mailchimp API Key in %s first."
+msgstr ""
+
+msgid "Confirm subscription"
+msgstr "Xác nhận đăng ký"
+
+msgid "Confirm that you want to receive our emails."
+msgstr "Xác nhận là anh muốn nhận email của chúng tôi."
+
+msgid "Confirm your subscription to %s"
+msgstr "Xác nhận đăng ký %s"
+
+msgid "Confirmation link expiry (hours)"
+msgstr "Xác nhận lại kết nối"
+
+msgid "Connected"
+msgstr "Đã kết nối"
+
+msgid "Connection failed."
+msgstr "Kết nối thất bại."
+
+msgid "Connection successful!"
+msgstr "Kết nối thành công!"
+
+msgid "Connection successful."
+msgstr "Kết nối thành công."
+
+msgid "Consent"
+msgstr "Đồng bộ"
+
+msgid "Consent source"
+msgstr "Nguồn đồng ý"
+
+msgid "Contacts"
+msgstr "Liên lạc"
+
+msgid "Cookie category"
+msgstr "Loại cookie"
+
+msgid ""
+"Cookie consent is recorded per user when a logged-in visitor has given it in"
+" the PN Cookies Manager banner; subscribers with no record count as not "
+"granted."
+msgstr ""
+"Giấy đồng ý cookie được ghi lại trên mỗi người dùng khi một khách truy cập "
+"đã đưa nó trong băng cờ quản lý Cookies; những người đăng ký mà không có số "
+"tiền được cho phép."
+
+msgid "Cookies Manager"
+msgstr "Bộ quản lý cookie"
+
+msgid "Copy %s shortcode"
+msgstr "Chép mã ngắn %s"
+
+msgid "Could not connect to MailPoet."
+msgstr "Không thể kết nối tới MailPoet."
+
+msgid "Could not parse ActiveCampaign API response."
+msgstr "Không thể phân tích phản ứng ActiveCampaign API."
+
+msgid "Could not parse Brevo API response."
+msgstr "Không thể phân tích phản ứng Brevo API."
+
+msgid "Could not parse Klaviyo API response."
+msgstr "Không thể phân tích phản ứng Klaviyo API."
+
+msgid "Could not parse Mailchimp API response."
+msgstr "Không thể phân tích phản ứng Mailchimp API."
+
+msgid "Create Distribution List"
+msgstr "Tạo danh sách phân phối"
+
+msgid "Create List"
+msgstr "Tạo danh sách"
+
+msgid "Create a new segment instead"
+msgstr "Tạo một đoạn thẳng mới thay thế"
+
+msgid ""
+"Create credentials for agents under %s and send them as HTTP Basic auth."
+msgstr ""
+"Tạo thông tin cho các tác vụ dưới %s và gửi chúng như là một nhà bình luận "
+"HTTP."
+
+msgid "Create your first campaign"
+msgstr "Tạo chiến dịch đầu tiên của bạn"
+
+msgid "Create your first campaign (MailPN > Campaigns > Add new)"
+msgstr ""
+
+msgid "Create your first segment"
+msgstr "Tạo đoạn đầu"
+
+msgid "Created"
+msgstr "Tạo"
+
+msgid "Created new user: %s"
+msgstr "Tạo người dùng mới: %s"
+
+msgid "Customers Manager"
+msgstr "Trình quản lý người xếp hàng"
+
+msgid "Decoration scope"
+msgstr "Phạm vi trang trí"
+
+msgid "Default content"
+msgstr "Nội dung mặc định"
+
+msgid "Default title"
+msgstr "Tiêu đề mặc định"
+
+msgid "Delete"
+msgstr "Xoá"
+
+msgid "Delete this segment?"
+msgstr "Xoá đoạn này không?"
+
+msgid "Descending"
+msgstr "Giảm dần"
+
+msgid "Discovery index (public, schemas only)"
+msgstr "Chỉ mục Khám phá (chỉ có chung, giản đồ)"
+
+msgid "Distribution Lists"
+msgstr "Danh sách phân phối"
+
+msgid "Do you want to unsubscribe from our emails?"
+msgstr "Anh có muốn ghi ra email của chúng tôi không?"
+
+msgid "Domain (for example: @%s)"
+msgstr "Miền (chẳng hạn: @%s)"
+
+msgid "Done"
+msgstr "Hoàn tất"
+
+msgid "Double opt-in"
+msgstr "Tốt nhất kép"
+
+msgid "Dynamic segment receiving the email"
+msgstr "Nhận phần mềm động nhận thư điện tử"
+
+msgid ""
+"Dynamic segments store only their conditions: membership is recalculated "
+"when a campaign is sent, so it always reflects current lists, tags, "
+"activity, purchases and consent. Suppressed addresses, pending double opt-in"
+" subscribers and users who turned notifications off are never included. Use "
+"a segment as a campaign destination with Email distribution = Dynamic "
+"segment in the campaign editor."
+msgstr ""
+"Phần mềm năng động chỉ lưu trữ điều kiện của họ: tính lại khi gửi chiến "
+"dịch, nên nó luôn phản ánh danh sách, thẻ, hoạt động, mua và chấp thuận. các"
+" địa chỉ bị ép buộc, chờ đợi những người đăng ký cao nhất và người dùng đã "
+"tắt thông báo. Hãy dùng một đoạn trích dẫn như là điểm đến chiến dịch với "
+"thư điện tử = phân khúc động năng trong biên tập chiến dịch."
+
+msgid "Edit"
+msgstr "Sửa"
+
+msgid "Edit Campaign"
+msgstr "Sửa chiến dịch"
+
+msgid "Edit Sending"
+msgstr "Sửa gửi"
+
+msgid "Edit segment"
+msgstr "Sửa đoạn"
+
+msgid "Email activity"
+msgstr "Comment"
+
+msgid "Email address is on the suppression list."
+msgstr "Địa chỉ thư nằm trong danh sách đàn áp."
+
+msgid "Email preferences"
+msgstr "Tùy thích thư điện tử"
+
+msgid "Email preferences for %s"
+msgstr "Tùy thích thư điện tử cho %s"
+
+msgid "Email subject"
+msgstr "Chủ đề Email"
+
+msgid "Enable ActiveCampaign integration to import contacts and campaigns."
+msgstr ""
+"Bật sự tích hợp ActiveCampaign để nhập khẩu các liên lạc và chiến dịch."
+
+msgid ""
+"Enable Brevo (formerly Sendinblue) integration to import contacts and "
+"campaigns."
+msgstr ""
+"Bật sự kết hợp Brevo (tập hợp Sendinblue) để nhập các liên lạc và chiến "
+"dịch."
+
+msgid "Enable Klaviyo integration to import contacts and campaigns."
+msgstr "Bật sự tích hợp Klaviyo để nhập khẩu các liên lạc và chiến dịch."
+
+msgid ""
+"Enable MailPoet integration to import subscribers and newsletters. Requires "
+"the MailPoet plugin to be active."
+msgstr ""
+"Bật sự tích hợp MailPoet để nhập khẩu các thư mục đăng ký và các thông tin. "
+"Cần thiết bổ sung MailPoet được bật dùng."
+
+msgid "Enable Mailchimp integration to import contacts and campaigns."
+msgstr "Bật sự tích hợp Mailchimp để nhập khẩu các liên lạc và chiến dịch."
+
+msgid "Enable abilities, REST endpoints, webhooks and llms.txt"
+msgstr "Kích hoạt khả năng, điểm kết thúc RTTTT, các lưỡi câu và chuông.txt"
+
+msgid "Enable the MailPoet integration in %s first."
+msgstr "Bật sự tích hợp MailPoet trong %s trước."
+
+msgid "Enter a secret"
+msgstr "Nhập bí mật"
+
+msgid "Enter list name..."
+msgstr "Nhập tên..."
+
+msgid "Errors"
+msgstr "Lỗi"
+
+msgid "Estimated completion: %1$s (%2$s)"
+msgstr "Sự hoàn thành đã ước tính: %1$s (%2$s)"
+
+msgid "Event"
+msgstr "Sự kiện"
+
+msgid "Every campaign"
+msgstr "Mỗi chiến dịch"
+
+msgid ""
+"Explicit consent is required: pass consent as boolean true only when the "
+"person consented to receive newsletters."
+msgstr ""
+"Cần phải có sự đồng ý hết sức: sự ưng thuận qua đường chỉ đúng khi người đó "
+"đồng ý nhận tin tức."
+
+msgid "Filter"
+msgstr "Lọc"
+
+msgid "Filter by recipient"
+msgstr "Lọc theo người nhận"
+
+msgid "Filter by source plugin"
+msgstr "Lọc theo bổ sung nguồn"
+
+msgid "Filter by template"
+msgstr "Lọc theo mẫu"
+
+msgid "Filter by type"
+msgstr "Kiểu lọc"
+
+msgid "From email address"
+msgstr "Từ địa chỉ thư"
+
+msgid "From name"
+msgstr "Từ tên"
+
+msgid "Go to Imports page"
+msgstr "Tới trang Nhập"
+
+msgid "Granted"
+msgstr "Chấp nhận"
+
+msgid "Halloween"
+msgstr "Halloween"
+
+msgid "Has bought anything"
+msgstr "Đã mua bất cứ thứ gì"
+
+msgid "Has role"
+msgstr "Có vai trò"
+
+msgid "Has tag"
+msgstr "Thẻ"
+
+msgid "How often"
+msgstr "Bao nhiêu lần"
+
+msgid "Import Complete"
+msgstr "Nhập toàn bộ"
+
+msgid "Import History"
+msgstr "Nhập Lịch sử"
+
+msgid "Import contacts and campaigns from external email marketing platforms."
+msgstr "Nhập các liên lạc và chiến dịch từ các nền tảng email bên ngoài."
+
+msgid "Import contacts and campaigns from your ActiveCampaign account."
+msgstr ""
+
+msgid "Import contacts and campaigns from your Brevo account."
+msgstr ""
+
+msgid "Import contacts and campaigns from your Klaviyo account."
+msgstr ""
+
+msgid "Import contacts and campaigns from your Mailchimp account."
+msgstr ""
+
+msgid "Import settings file"
+msgstr "Nhập tập tin thiết lập"
+
+msgid "Import subscribers and newsletters from your MailPoet plugin."
+msgstr ""
+
+msgid "Imported Campaign"
+msgstr "Chiến dịch đã nhập"
+
+msgid "Imported Newsletter"
+msgstr "Thư mới"
+
+msgid "Imported campaign: %s"
+msgstr "Chiến dịch nhập khẩu: %s"
+
+msgid "Imported campaigns"
+msgstr "Các chiến dịch có nội dung dạng mới"
+
+msgid "Imported contacts"
+msgstr "Contact & mới"
+
+msgid "Imported newsletter: %s"
+msgstr "Thư nhập khẩu: %s"
+
+msgid "Imported newsletters"
+msgstr "Name"
+
+msgid "Imported subscribers"
+msgstr "Những người đăng ký nhập khẩu"
+
+msgid "Importing campaigns..."
+msgstr "Nhập khẩu các chiến dịch..."
+
+msgid "Importing contacts..."
+msgstr "& Liên lạc..."
+
+msgid "Importing newsletters..."
+msgstr "Nhập thư mục..."
+
+msgid "Importing subscribers..."
+msgstr "Nhập khẩu những người đăng ký..."
+
+msgid "Importing..."
+msgstr "Nhập..."
+
+msgid "Imports"
+msgstr "Nhập"
+
+msgid "In distribution list"
+msgstr "Trong danh sách phân phối"
+
+msgid "Invalid ActiveCampaign API URL."
+msgstr "URL ActiveCampaign ARI không hợp lệ."
+
+msgid "Invalid Mailchimp API key format."
+msgstr ""
+
+msgid "Invalid email address."
+msgstr "Địa chỉ thư không hợp lệ."
+
+msgid "Invalid import type."
+msgstr "Kiểu nhập không hợp lệ."
+
+msgid "Invalid list."
+msgstr "Danh sách không hợp lệ."
+
+msgid "Invalid preferences link."
+msgstr "Liên kết thiết lập không hợp lệ."
+
+msgid "Invalid tracking link."
+msgstr "Liên kết theo dõi không hợp lệ."
+
+msgid "Invalid unsubscribe link."
+msgstr "Xác định liên kết không hợp lệ."
+
+msgid "Klaviyo"
+msgstr "Klaviyo"
+
+msgid "Klaviyo API error %1$d: %2$s"
+msgstr "Klaviyo lỗi ARI %1$d: %2$s"
+
+msgid "Klaviyo Connection"
+msgstr "Kết nối Klaviyo"
+
+msgid "Klaviyo List"
+msgstr "Danh sách Klaviyo"
+
+msgid "Klaviyo List %s"
+msgstr ""
+
+msgid "Klaviyo Private API Key"
+msgstr ""
+
+msgid "LMS with online courses, quizzes and certificates."
+msgstr "LMS với các khóa học trực tuyến, câu đố và bằng cấp."
+
+msgid "Last import"
+msgstr "Nhập cuối"
+
+msgid "Learning Manager"
+msgstr "Trình quản lý việc học"
+
+msgid ""
+"Let AI search engines and user agents discover and safely operate MailPN: "
+"WordPress Abilities, REST endpoints with OpenAPI discovery, signed outgoing "
+"webhooks and a virtual llms.txt. Authenticate agents with WordPress "
+"Application Passwords; write abilities always require an authenticated user "
+"with the right capability, and no personal data is exposed anonymously."
+msgstr ""
+
+msgid ""
+"Links that already carry a utm_* parameter keep their own value for that "
+"parameter. Unsubscribe, view-in-browser and tracking links are never "
+"decorated; with click tracking on, the UTM parameters travel inside the "
+"signed destination URL."
+msgstr ""
+"Liên kết đã mang một utm_* tham số giữ giá trị riêng cho tham số đó. Hung "
+"thủ đặt, xem in- ouser và liên kết theo dõi không bao giờ được trang trí; "
+"với việc theo dõi nhấp chuột vào, các tham số UTM di chuyển bên trong địa "
+"chỉ URL đích đã ký."
+
+msgid "Links to this site only"
+msgstr "Liên kết tới nơi Mạng này chỉ"
+
+msgid "List Name"
+msgstr "Tên"
+
+msgid "List name is required."
+msgstr "Cần phải liệt kê tên."
+
+msgid "Lists"
+msgstr "Danh sách"
+
+msgid "Lists and topics"
+msgstr "Danh sách và chủ đề"
+
+msgid "Loading data from ActiveCampaign..."
+msgstr "Đang nạp dữ liệu từ ActiveCampaign..."
+
+msgid "Loading data from Brevo..."
+msgstr "Đang nạp dữ liệu từ Brevo..."
+
+msgid "Loading data from Klaviyo..."
+msgstr "Đang nạp dữ liệu từ Klaviyo..."
+
+msgid "Loading data from MailPoet..."
+msgstr "Đang nạp dữ liệu từ MailPoet..."
+
+msgid "Loading data from Mailchimp..."
+msgstr "Đang nạp dữ liệu từ Mailchimp..."
+
+msgid "Loading history..."
+msgstr "Đang tải lịch sử..."
+
+msgid "Loading lists and tags..."
+msgstr "Đang nạp danh sách và thẻ..."
+
+msgid "Loading lists..."
+msgstr "Đang tải danh sách..."
+
+msgid "Loading members..."
+msgstr "Đang nạp thành viên..."
+
+msgid "MC List %s"
+msgstr "MC List %s"
+
+msgid "MP List #%d"
+msgstr "Danh sách MP #%d"
+
+msgid "Mail Manager"
+msgstr "Bộ quản lý thư"
+
+msgid "Mail Manager Settings"
+msgstr "Thiết lập Bộ quản lý thư"
+
+msgid "MailPN"
+msgstr "MailPN"
+
+msgid "MailPN Role"
+msgstr "Nhiệm vụ MailPN"
+
+msgid "MailPN campaign or automation"
+msgstr "Trình biên dịch MailPN hoặc tự động hóa"
+
+msgid "MailPN campaign statistics"
+msgstr "Thống kê chiến dịch MailPN"
+
+msgid "MailPN campaign:"
+msgstr "Chiến dịch MailPN:"
+
+msgid ""
+"MailPN free stays complete: every current feature keeps working without Pro,"
+" with nothing locked, time-limited or quota-limited."
+msgstr ""
+
+msgid "MailPN newsletter"
+msgstr "Tin tức MailPN"
+
+msgid "MailPN sending record"
+msgstr "Trình gửi kỷ lục MailPN"
+
+msgid "MailPoet"
+msgstr "MailPoet"
+
+msgid "MailPoet Connection"
+msgstr "Kết nối MailPoet"
+
+msgid "MailPoet List"
+msgstr "Danh sách MailPoet"
+
+msgid "MailPoet active"
+msgstr ""
+
+msgid "MailPoet integration not enabled."
+msgstr "Chưa hiệu lực sự tích hợp MailPoet."
+
+msgid "MailPoet is active and responding!"
+msgstr "MailPoet đang hoạt động và phản hồi!"
+
+msgid "MailPoet newsletters table not found."
+msgstr "Không tìm thấy bản tin MailPoet."
+
+msgid "MailPoet plugin is not active."
+msgstr "Bổ sung MailPoet không hoạt động."
+
+msgid "Mailchimp"
+msgstr "Mailchimp"
+
+msgid "Mailchimp API Key"
+msgstr ""
+
+msgid "Mailchimp API error %1$d: %2$s"
+msgstr "Mailchimp lỗi ARI %1$d: %2$s"
+
+msgid "Mailchimp Audience"
+msgstr "Khán giả Mailchimp"
+
+msgid "Mailchimp Connection"
+msgstr "Kết nối Mailchimp"
+
+msgid "Manage email preferences"
+msgstr "Quản lý tùy thích thư điện tử"
+
+msgid ""
+"Manage which users have the MailPN role. Users with this role can manage "
+"email campaigns and settings."
+msgstr ""
+
+msgid "Manage your email preferences"
+msgstr "Quản lý thiết lập email của bạn"
+
+msgid "Manual"
+msgstr "Thủ công"
+
+msgid "Map ActiveCampaign Lists to WordPress Roles"
+msgstr ""
+
+msgid "Map Brevo Lists to WordPress Roles"
+msgstr ""
+
+msgid "Map Klaviyo Lists to WordPress Roles"
+msgstr ""
+
+msgid "Map MailPoet Lists to WordPress Roles"
+msgstr ""
+
+msgid "Map Mailchimp Audiences to WordPress Roles"
+msgstr "Ánh xạ Mailchimp khán giả đến vai trò WordPress"
+
+msgid ""
+"Master switch for this plugin's seasonal decorations. When it is on, the "
+"decoration of the current period is applied automatically on its dates. "
+"Below you can also force one decoration all year or turn a period off."
+msgstr ""
+"Công cụ chuyển đổi sang phần bổ sung này. Khi nó được bật, việc trang trí "
+"của thời gian hiện thời sẽ được áp dụng tự động vào ngày tháng của nó. Dưới "
+"đây bạn cũng có thể ép buộc một đồ trang trí trong năm hoặc tắt một khoảng "
+"thời gian."
+
+msgid "Members"
+msgstr "Thành viên"
+
+msgid ""
+"Membership is recalculated when the campaign is sent. Create segments under "
+"MailPN > Segments & preferences."
+msgstr ""
+
+msgid "Monitor email activity under MailPN > Statistics"
+msgstr "Theo dõi hoạt động thư điện tử dưới MailPN > Thống kê"
+
+msgid "More coming soon"
+msgstr "Sắp có thêm nhiều người tới đây."
+
+msgid "More import sources will be available in future updates."
+msgstr "Các nguồn nhập khẩu khác sẽ có trong các bản cập nhật sau."
+
+msgid "Name"
+msgstr "Tên"
+
+msgid "Network error. Please try again."
+msgstr "Lỗi mạng. Xin hãy thử lại."
+
+msgid "Never require consent (first-party cookie)"
+msgstr "Không bao giờ cần thiết chấp thuận (bánh quy đầu tiên)"
+
+msgid "New Import"
+msgstr "Nhập mới"
+
+msgid "New segment"
+msgstr "Đoạn mới"
+
+msgid "Newsletter already imported: %s"
+msgstr "Tin tức đã được nhập: %s"
+
+msgid "Newsletter and email marketing with SMTP delivery."
+msgstr "Tin tức và email với giao hàng SSPS."
+
+msgid "Newsletter has no ID."
+msgstr "Tin tức không có căn cước."
+
+msgid "Newsletters"
+msgstr "Thư mục tin tức"
+
+msgid ""
+"No A/B tests yet. Enable one in a one-time campaign editor: subject B, "
+"sample percentage, winning metric and wait window. The sample is sent first "
+"and the rest automatically receives the winning subject."
+msgstr ""
+"Chưa có kiểm tra A/B. Bật một trong một trình soạn thảo chiến dịch một lần: "
+"đối tượng B, mẫu phần trăm, giành đo và đợi cửa sổ. Mẫu được gửi trước tiên "
+"và phần còn lại tự động nhận chủ đề thắng."
+
+msgid "No Campaign found"
+msgstr "Không tìm thấy chiến dịch"
+
+msgid "No Campaign found in Trash"
+msgstr "Không tìm thấy chiến dịch di chuyển trong Sọt Rác"
+
+msgid "No MailPN campaign (mailpn_mail) exists with that ID."
+msgstr ""
+
+msgid "No Sending found"
+msgstr "Không tìm thấy việc gửi"
+
+msgid "No Sending found in Trash"
+msgstr "Không tìm thấy việc gửi trong Sọt Rác"
+
+msgid ""
+"No attributed orders yet. Orders placed within the attribution window after "
+"a campaign click will appear here."
+msgstr ""
+"Chưa có lệnh nào được đặt trong cửa sổ xác nhận sau khi một cú nhấn vào "
+"chiến dịch sẽ xuất hiện ở đây."
+
+msgid "No conditions (all reachable subscribers)"
+msgstr "Không có điều kiện (tất cả những người đặt mua dài hạn)"
+
+msgid "No data for this period yet."
+msgstr "Chưa có dữ liệu cho giai đoạn này."
+
+msgid "No distribution lists found. Create one to get started."
+msgstr "Không tìm thấy danh sách bản phân phối. Tạo một cái để chạy."
+
+msgid ""
+"No distribution lists yet: create them under MailPN > Distribution Lists."
+msgstr ""
+
+msgid "No imports have been performed yet."
+msgstr "Chưa thực hiện được nhập khẩu nào."
+
+msgid "No lists found. Contacts will be imported as subscribers."
+msgstr "Không tìm thấy danh sách, liên lạc sẽ được nhập làm người đăng ký."
+
+msgid "No lists or tags found. Contacts will be imported as subscribers."
+msgstr ""
+"Không tìm thấy danh sách hay thẻ. Sẽ nhập liên lạc với người dùng đăng ký."
+
+msgid "No lists or tags found. Subscribers will be imported as subscribers."
+msgstr ""
+"Không tìm thấy danh sách hay thẻ. Sẽ nhập mật khẩu người dùng làm người đăng"
+" ký."
+
+msgid "No members in this list."
+msgstr "Không có thành viên nào trong danh sách này."
+
+msgid "No page: use the built-in signed link page"
+msgstr "Không có trang: hãy dùng trang liên kết đã được ký"
+
+msgid "No segments yet. Create the first one below."
+msgstr "Chưa có đoạn nào. Tạo đoạn đầu tiên bên dưới."
+
+msgid "No unread email notifications."
+msgstr "Không đọc thông báo email."
+
+msgid "Not granted / unknown"
+msgstr "Không cấp cho / không rõ"
+
+msgid "Off"
+msgstr "Tắt"
+
+msgid ""
+"One licence for the whole suite (1, 5 or unlimited sites), with signed "
+"updates from padresenlanube.com"
+msgstr ""
+"Một giấy phép cho toàn bộ phòng (1, 5 hoặc không giới hạn) với các cập nhật "
+"đã được ký từ  padresenlanube.com"
+
+msgid "Only a dynamic segment will receive"
+msgstr "Chỉ một đoạn văn bản động nhận được"
+
+msgid "Open email queue status, %d pending"
+msgstr ""
+
+msgid "OpenAPI document (public, schemas only)"
+msgstr "Tài liệu OpenAPI (chỉ có tác giả, giản đồ)"
+
+msgid "Opened or clicked"
+msgstr "Mở hay nhấn"
+
+msgid "Operator"
+msgstr "Tổng đài"
+
+msgid ""
+"Optional. Put the [mailpn-preferences] shortcode on that page; signed links "
+"from emails will land there. Without a page, the signed link renders the "
+"form by itself. Subscribers choose lists/topics and frequency (every "
+"campaign, weekly or monthly) without logging in; every change is audited on "
+"their user record."
+msgstr ""
+"Tùy chọn. Hãy để mã [mailpn-preferences] trên trang đó; liên kết đã ký từ "
+"email sẽ hạ cánh ở đó. Không có trang, liên kết đã ký tên sẽ tự làm. Các máy"
+" theo dõi sẽ chọn danh sách/ địa chỉ và tần số (mỗi chiến dịch, mỗi tuần "
+"hoặc tháng) không cần đăng nhập; mỗi thay đổi được kiểm tra lại trong hồ sơ "
+"người dùng."
+
+msgid "Orders"
+msgstr "Thứ tự"
+
+msgid "PN Analytics"
+msgstr "Phân tích PN"
+
+msgid "PN Code Bridge"
+msgstr "Cầu mật mã PN"
+
+msgid "PN Cookies Manager"
+msgstr "Bộ quản lý cookie phát triểnName"
+
+msgid "PN Customers Manager"
+msgstr "Bộ quản lý tùy thích PN"
+
+msgid "PN Learning Manager"
+msgstr "Trình quản lý học tập PN"
+
+msgid "PN Plugins Manager"
+msgstr "Bộ quản lý bổ sung PN"
+
+msgid "PN Suite"
+msgstr "Bộ ứng dụng PN"
+
+msgid "PN Suite Pro"
+msgstr "PN Suite Pro"
+
+msgid ""
+"PN Suite Pro is a separate add-on for the whole PN suite, sold and installed"
+" outside WordPress.org. For MailPN it adds:"
+msgstr ""
+
+msgid ""
+"PN Suite Pro is active on this site, so there is nothing to upgrade here."
+msgstr ""
+"PN Suite Pro đang hoạt động trên trang này, nên không có gì để nâng cấp ở "
+"đây."
+
+msgid "PN Tasks Manager"
+msgstr "Bộ quản lý tác vụ PN"
+
+msgid "Parent Campaign"
+msgstr "Chiến dịch phụ huynh"
+
+msgid "Parent Sending"
+msgstr "Cha"
+
+msgid ""
+"Pending subscribers receive no campaigns or welcome emails until they "
+"confirm. Confirmation links are signed, expire, and only confirm on POST so "
+"mail scanners cannot confirm by following the link."
+msgstr ""
+"Đang đợi những người đăng ký dài hạn không nhận được chiến dịch nào hay chào"
+" mừng email cho đến khi họ xác nhận. Xác nhận liên kết đã ký, hết hạn, và "
+"chỉ xác nhận trên máy quét PST vì vậy không thể xác nhận bằng cách theo liên"
+" kết."
+
+msgid "Permission"
+msgstr "Quyền hạn"
+
+msgid "Please confirm that you want to receive our emails."
+msgstr "Xin hãy xác nhận rằng bạn muốn nhận được email của chúng tôi."
+
+msgid "Please enter a list name."
+msgstr "Hãy nhập tên danh sách."
+
+msgid ""
+"Please install and activate the MailPoet plugin to use this import source."
+msgstr ""
+
+msgid "Preference center page"
+msgstr "Tham chiếu giữa trang"
+
+msgid ""
+"Pricing placeholder: plans and pricing will be published at "
+"padresenlanube.com."
+msgstr "Bộ giữ chỗ: kế hoạch và giá trị sẽ được xuất bản tại mục sư.com."
+
+msgid "Priority support"
+msgstr "Hỗ trợ ưu tiên"
+
+msgid "Pro active"
+msgstr "& Phát âm"
+
+msgid ""
+"Processing and completed orders, most recent 1000 attributed orders. Revenue"
+" is the order total at purchase time."
+msgstr "Thực hiện và hoàn thành mệnh lệnh gần đây nhất là 1000 yêu cầu."
+
+msgid ""
+"Processing and completed orders. Product/category/amount fields only apply "
+"to the matching purchase type."
+msgstr ""
+"Xử lý và hoàn tất lệnh. Sản phẩm/ phân loại/amount trường chỉ áp dụng cho "
+"kiểu mua tương ứng."
+
+msgid "Product ID"
+msgstr "ID sản phẩm"
+
+msgid "Public"
+msgstr "Chung"
+
+msgid ""
+"Public read (discovery index, OpenAPI, llms.txt) is on by default and "
+"contains schemas only. Turning this off disables the whole AI layer for "
+"MailPN."
+msgstr ""
+
+msgid "Public, disableable above"
+msgstr "Công, vô hiệu ở trên"
+
+msgid "Purchase"
+msgstr "Purchase"
+
+msgid "REST endpoint"
+msgstr "Điểm kết thúc"
+
+msgid "Read the documentation"
+msgstr "Đọc tài liệu"
+
+msgid ""
+"Receives subscriber.unsubscribed and email.bounced events as signed JSON "
+"POSTs. Both URL and secret are required; unsigned deliveries are never sent."
+msgstr ""
+"Nhận thư dài hạn. Không có ghi rõ và gửi email.bounced các sự kiện đã được "
+"ký JSON PSTs. Cả URL lẫn mật đều cần thiết; chưa bao giờ gửi."
+
+msgid "Recent subscription changes (audit)"
+msgstr "Thay đổi đăng ký gần đây (Khán giả)"
+
+msgid "Remove"
+msgstr "Bỏ"
+
+msgid "Remove %s"
+msgstr "Gỡ bỏ %s"
+
+msgid "Remove saved secret"
+msgstr "Bỏ"
+
+msgid "Remove this member from the list?"
+msgstr "Loại bỏ thành viên này ra khỏi danh sách?"
+
+msgid "Replace file"
+msgstr "Thay thế tập tin"
+
+msgid "Replay the onboarding tutorial"
+msgstr "Chơi lại bài huấn luyện trên tàu"
+
+msgid "Require email confirmation for new subscribers from the subscribe form"
+msgstr "Cần xác nhận email cho những người mới đăng ký từ tờ đăng ký"
+
+msgid "Revenue"
+msgstr "Thu hồi"
+
+msgid "Revenue by campaign"
+msgstr "Chiến dịch bắt đầu"
+
+msgid "Roles"
+msgstr "Vai trò"
+
+msgid "SMTP enabled (%1$s:%2$s with %3$s)"
+msgstr ""
+
+msgid "Save"
+msgstr "Lưu"
+
+msgid "Save AI integration settings"
+msgstr "Lưu thiết lập trộn AI"
+
+msgid "Save campaign feature settings"
+msgstr "Lưu thiết lập tính năng chiến dịch"
+
+msgid "Save preferences"
+msgstr "Lưu tùy thích"
+
+msgid "Save segment"
+msgstr "Lưu đoạn"
+
+msgid "Save subscription settings"
+msgstr "Lưu thiết lập đăng ký"
+
+msgid "Saved."
+msgstr "Được cứu."
+
+msgid "Scanner Test: %1$s (line %2$d)"
+msgstr "Thử nghiệm quét: %1$s (dòng %2$d)"
+
+msgid "Search Campaigns"
+msgstr "Chiến dịch tìm kiếm"
+
+msgid "Search Sendings"
+msgstr "Tìm kiếm khi gửi"
+
+msgid "Search…"
+msgstr "Tìm kiếm..."
+
+msgid "Seasonal decorations"
+msgstr "Trang trí Quý Thường"
+
+msgid "See less"
+msgstr "Xem ít hơn"
+
+msgid "See more"
+msgstr "Xem thêm nữa"
+
+msgid "See PN Suite Pro at padresenlanube.com"
+msgstr "Xem PN Suite Pro tại Charesenlanube.com"
+
+msgid ""
+"Segment deleted. Campaigns pointing to it will reach nobody until you pick "
+"another destination."
+msgstr ""
+"Đoạn bị xóa. Chiến dịch chỉ tới nó sẽ không đến được ai cho đến khi bạn chọn"
+" một điểm đến khác."
+
+msgid "Segments"
+msgstr "Đoạn thẳng"
+
+msgid "Segments & preferences"
+msgstr "& Tùy thích đoạn"
+
+msgid "Select What to Import"
+msgstr "Chọn những gì cần nhập"
+
+msgid "Select category"
+msgstr "Chọn phân loại"
+
+msgid "Send me the newsletter"
+msgstr "Gửi cho tôi bản tin"
+
+msgid ""
+"Sending stopped automatically due to %1$d consecutive errors (limit: %2$d)."
+msgstr ""
+
+msgid "Serve a virtual /llms.txt for AI search engines"
+msgstr "Phục vụ một máy tìm kiếm AI ảo/llms.txt"
+
+msgid ""
+"Settings imported. API keys and passwords are not imported for security: "
+"please re-enter them manually. Reloading..."
+msgstr ""
+"Thiết lập nhập. Các phím ADI và mật khẩu không được nhập để bảo mật: hãy "
+"nhập lại bằng tay. Đang nạp lại..."
+
+msgid ""
+"Show the interactive onboarding tutorial when loading the plugin settings "
+"page."
+msgstr ""
+"Hiển thị giao diện điều khiển trên tàu khi tải trang thiết lập bổ sung."
+
+msgid "Show tutorial on settings page load"
+msgstr "Hiện hướng dẫn trên trang thiết lập"
+
+msgid "Showing %1$d–%2$d of %3$d"
+msgstr "Hiện %1$d–%2$d của %3$d"
+
+msgid "Sort"
+msgstr "Sắp xếp"
+
+msgid "Sort by"
+msgstr "Sắp xếp theo"
+
+msgid "Sort direction"
+msgstr "Sắp xếp theo chiều"
+
+msgid "Source"
+msgstr "Nguồn"
+
+msgid "Source plugin"
+msgstr "Phần bổ sung nguồn"
+
+msgid "Start Import"
+msgstr "Nhập"
+
+msgid "Start New Import"
+msgstr "Chạy Nhập mới"
+
+msgid "State"
+msgstr "Tình trạng"
+
+msgid "Step %1$d of %2$d"
+msgstr "Step %1$d của %2$d"
+
+msgid ""
+"Stored encrypted, masked here, and excluded from settings export/import. "
+"Deliveries carry an X-PN-Signature: sha256=<hex> header (HMAC SHA-256 of the"
+" raw JSON body)."
+msgstr ""
+
+msgid "Subject A"
+msgstr "Đối tượng A"
+
+msgid "Subject B:"
+msgstr "Đối tượng B:"
+
+msgid ""
+"Subject line recipients see. Leave empty to use the campaign title as the "
+"subject."
+msgstr "Đối tượng nhận thấy, không được sử dụng chức danh chiến dịch."
+
+msgid "Subscribe"
+msgstr "Đăng ký"
+
+msgid "Subscribe form shortcode:"
+msgstr "Viết tắt đơn:"
+
+msgid "Subscriber"
+msgstr "Trình gửi/ nhận dạng con"
+
+msgid "Subscribers"
+msgstr "Đăng ký"
+
+msgid "Subscribers now"
+msgstr "Đăng ký ngay"
+
+msgid "Subscription confirmed"
+msgstr "Xác nhận phục tùng"
+
+msgid "Subscription, double opt-in and preference center"
+msgstr "Đăng ký, trung tâm ưu tiên kép"
+
+msgid "Suite Pro"
+msgstr "Suite Pro"
+
+msgid "Suite pages only"
+msgstr "Chỉ trang thiết bị"
+
+msgid ""
+"Suite pages only applies the decorations where this suite shows its own "
+"interface. Whole platform applies them on every front-end and administration"
+" page of the site, theme buttons included. Turning it on in any one suite "
+"plugin turns it on for the whole platform."
+msgstr ""
+"Trang chủ chỉ áp dụng các trang trí nơi bộ này hiển thị giao diện riêng. "
+"Toàn bộ nền tảng áp dụng chúng trên mỗi trang trước và trang quản lý của "
+"trang web, gồm cả nút sắc thái. Bật nó trong bất kỳ bổ sung dãy nào bật nó "
+"cho toàn bộ nền tảng."
+
+msgid "Tags"
+msgstr "Thẻ"
+
+msgid "Tags (comma separated)"
+msgstr "Thẻ (phân cáchcomma)"
+
+msgid "Tags found in ActiveCampaign"
+msgstr "Thẻ tìm thấy trong ActiveCampaign"
+
+msgid "Tags found in Klaviyo"
+msgstr "Thẻ tìm thấy trong Klaviyo"
+
+msgid "Tags found in MailPoet"
+msgstr "Thẻ tìm thấy trong MailPoet"
+
+msgid "Tags found in Mailchimp"
+msgstr "Thẻ tìm thấy trong Mailchimp"
+
+msgid "Tasks Manager"
+msgstr "Bộ quản lý tác vụ"
+
+msgid "Test Connection"
+msgstr "Kết nối thử ra"
+
+msgid "Testing connection..."
+msgstr "Thử ra kết nối..."
+
+msgid "Thanks for subscribing."
+msgstr "Cảm ơn đã tố cáo tôi."
+
+msgid "Thanks, your subscription is confirmed."
+msgstr "Cảm ơn, biên tập của anh đã được xác nhận."
+
+msgid ""
+"The email sending process has been automatically paused due to %1$d consecutive errors.\n"
+"\n"
+"This usually indicates a server capacity issue or SMTP configuration problem.\n"
+"\n"
+"Please check your email server settings and use the Resend errors button to resume sending when the issue is resolved.\n"
+"\n"
+"Template ID: %2$s\n"
+"Template: %3$s\n"
+"\n"
+"Site: %4$s"
+msgstr ""
+
+msgid "The requested settings section could not be found."
+msgstr "Không tìm thấy phần thiết lập đã yêu cầu."
+
+msgid ""
+"The segment was not saved: add at least one complete condition (for example "
+"a selected list, tag or product)."
+msgstr ""
+"Đoạn chưa được lưu: hãy thêm ít nhất một điều kiện hoàn chỉnh (chẳng hạn "
+"danh sách, thẻ hoặc sản phẩm đã chọn)."
+
+msgid ""
+"The webhook URL was not saved: it must be a valid http:// or https:// URL."
+msgstr ""
+"Chưa lưu địa chỉ URL kiểu web: nó phải là một địa chỉ URL http_ KDE hợp lệ."
+
+msgid ""
+"This address is on the suppression list and was not subscribed. Suppressed "
+"addresses are never reactivated through this ability."
+msgstr ""
+"Địa chỉ này nằm trong danh sách đàn áp mà không có đăng ký. Địa chỉ bị đè "
+"nén không bao giờ được kích hoạt lại qua khả năng này."
+
+msgid ""
+"This confirmation link is invalid or has expired. Please subscribe again to "
+"get a new one."
+msgstr ""
+"Liên kết xác nhận này không hợp lệ hoặc đã hết hạn. Hãy đăng ký lại để có "
+"một đường dẫn mới."
+
+msgid "This email view link has expired."
+msgstr "Liên kết xem thư này đã hết hạn."
+
+msgid "This is a test of the email found in %1$s at line %2$d."
+msgstr "Đây là một bài kiểm tra email tìm thấy trong %1$s ở đường %2$d."
+
+msgid ""
+"This link expires in %d hours. If you did not request this, ignore this "
+"email and nothing will happen."
+msgstr ""
+
+msgid ""
+"This option sets the sender email that will appear in the emails that the "
+"system sends. Defaults to your site admin email."
+msgstr ""
+"Tùy chọn này đặt thư điện tử trình gửi sẽ xuất hiện trong email của hệ "
+"thống. Mặc định là email quản trị nơi Mạng của bạn."
+
+msgid ""
+"This option sets the sender name that will appear in the emails that the "
+"system sends. Defaults to your site name."
+msgstr ""
+"Tùy chọn này đặt tên người gửi sẽ xuất hiện trong thư điện tử mà hệ thống "
+"gửi. Mặc định là tên nơi Mạng của bạn."
+
+msgid "Too many attempts. Please try again later."
+msgstr "Quá nhiều lần cố gắng. Xin hãy thử lại sau."
+
+msgid "Total spent at least"
+msgstr "Ít nhất cũng đã tiêu hết rồi."
+
+msgid "Track opens and clicks under MailPN > Sendings"
+msgstr ""
+
+msgid "UTM parameters"
+msgstr "Tham số UTM"
+
+msgid "Unattributed"
+msgstr "Không được phân định"
+
+msgid "Unexpected response from Brevo."
+msgstr "Câu trả lời bất ngờ từ Brevo."
+
+msgid "Unexpected response from Klaviyo."
+msgstr "Câu trả lời bất ngờ từ Klaviyo."
+
+msgid "Unexpected response from Mailchimp."
+msgstr "Câu trả lời bất ngờ từ Mailchimp."
+
+msgid "Unsubscribe from all emails"
+msgstr "Hung thủ được phân loại từ mọi email"
+
+msgid "Unsubscribe from all emails?"
+msgstr "Hung thủ được phân loại từ tất cả email?"
+
+msgid "Unsubscribe rate (%s)"
+msgstr "Tốc độ theo dõi (%s)"
+
+msgid "Unsubscribed"
+msgstr "Hung thủ được gán"
+
+msgid "Unsubscribed (%s)"
+msgstr "Hung thủ được gán (%s)"
+
+msgid "Untitled segment"
+msgstr "Đoạn không tên"
+
+msgid "Update Campaign"
+msgstr "Cập nhật chiến dịch"
+
+msgid "Update Sending"
+msgstr "Cập nhật khả năng gửi"
+
+msgid "Updated"
+msgstr "Cập nhật"
+
+msgid "Updated existing user: %s"
+msgstr "Cập nhật người dùng tồn tại: %s"
+
+msgid "Upload a file"
+msgstr "Tải lên một tập tin"
+
+msgid "Upload a video"
+msgstr "Tải lên một video"
+
+msgid "Upload an audio file"
+msgstr "Tải lên một tập tin âm thanh"
+
+msgid "Upload an image"
+msgstr "Tải lên một ảnh"
+
+msgid "Upload audio files"
+msgstr "Tải lên tập tin âm thanh"
+
+msgid "Upload files"
+msgstr "Tải lên tập tin"
+
+msgid "Upload images"
+msgstr "Tải ảnh lên"
+
+msgid "Upload videos"
+msgstr "Tải lên video"
+
+msgid ""
+"Use the personal preferences link from one of our emails to manage your "
+"subscription."
+msgstr ""
+"Dùng đường dẫn ưu tiên cá nhân từ một email của chúng tôi để quản lý việc "
+"đăng ký."
+
+msgid "Users > Profile > Application Passwords"
+msgstr "Người dùng > Hồ sơ > Mật khẩu ứng dụng"
+
+msgid "UsersPN"
+msgstr "UsersPN"
+
+msgid ""
+"UsersPN is active, so channel credentials, channel switches and the per-"
+"plugin matrix are managed in UsersPN settings and are not duplicated here. "
+"This section only keeps the MailPN sending extras: test mode, Telegram "
+"default chat, WhatsApp template and SMS endpoint."
+msgstr ""
+
+msgid "Using local MailPoet plugin data."
+msgstr "Đang sử dụng dữ liệu bổ sung MailPoet cục bộ."
+
+msgid "View Campaign"
+msgstr "Xem chiến dịch"
+
+msgid "View Sending"
+msgstr "Xem gửi"
+
+msgid "View campaigns"
+msgstr "Xem các chiến dịch"
+
+msgid ""
+"We could not process that subscription. Please check the email address and "
+"try again."
+msgstr ""
+"Chúng tôi không thể xử lý việc đăng ký đó. Xin kiểm tra địa chỉ email và thử"
+" lại."
+
+msgid "Webhook URL"
+msgstr "URL kiểu cây"
+
+msgid "Webhook secret"
+msgstr "Bí mật móc câu"
+
+msgid "Welcome to MailPN"
+msgstr "Chào mừng đến với MailPN"
+
+msgid ""
+"When unchecked, imported users will not receive emails until manually "
+"enabled."
+msgstr ""
+"Nếu không được kiểm duyệt, người dùng nhập sẽ không nhận thư cho đến khi "
+"được bật bằng tay."
+
+msgid "Whole platform"
+msgstr "Toàn bộ nền tảng"
+
+msgid "Winner"
+msgstr "Người thắng"
+
+msgid ""
+"With PN Cookies Manager active and consent not yet given, the cookie is set "
+"as soon as the visitor accepts analytics or advertising on the landing page."
+" Developers can override with the mailpn_attribution_consent filter."
+msgstr ""
+"Với trình quản lý tập tin PN Cookies hoạt động và chưa được cho phép, cookie"
+" sẽ được đặt ngay khi khách truy cập chấp nhận phân tích hoặc quảng cáo trên"
+" trang hạ cánh. Các nhà phát triển có thể ghi đè lên bộ lọc phân phối thư "
+"điện tử."
+
+msgid "Within days (0 = all time)"
+msgstr "Trong vòng vài ngày (0 = mọi thời gian)"
+
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+msgid ""
+"WooCommerce is not active: attribution stays inactive and no order data is "
+"recorded. The settings below apply as soon as WooCommerce is activated."
+msgstr ""
+"WooCommerce không hoạt động: quyền tự động hoạt động và không có dữ liệu thứ"
+" tự nào được ghi lại. Thiết lập bên dưới sẽ được áp dụng ngay khi "
+"WooCommerce được kích hoạt."
+
+msgid "WooCommerce is not active: this condition matches nobody until it is."
+msgstr ""
+"WooCommerce không hoạt động: tình trạng này không khớp với ai cho đến khi nó"
+" xảy ra."
+
+msgid "WooCommerce purchase"
+msgstr "Trình mua WooCommerce"
+
+msgid "WooCommerce revenue attribution"
+msgstr ""
+
+msgid "WordPress Role"
+msgstr "Nhiệm vụ WordPress"
+
+msgid ""
+"You can replay this tutorial anytime with the \"Replay tutorial\" button at "
+"the bottom of this page."
+msgstr ""
+"Bạn có thể tua lại đoạn này bất cứ lúc nào bằng nút \"Hãy chơi lại\" ở cuối "
+"trang này."
+
+msgid "You have been unsubscribed from all emails."
+msgstr "Anh đã bị ghi nhận từ tất cả email."
+
+msgid "You have been unsubscribed."
+msgstr "Anh đã bị buộc tội."
+
+msgid ""
+"You now know the basics of MailPN. Create your first campaign from the "
+"MailPN > Campaigns menu, then check results under MailPN > Statistics."
+msgstr ""
+
+msgid "Your ActiveCampaign account API URL. Found in Settings > Developer."
+msgstr ""
+
+msgid "Your ActiveCampaign account API key. Found in Settings > Developer."
+msgstr ""
+
+msgid "Your Brevo API key. Found in SMTP & API > API Keys."
+msgstr ""
+
+msgid "Your Klaviyo private API key. Found in Account > Settings > API Keys."
+msgstr ""
+
+msgid "Your Mailchimp API key. Found in Account > Extras > API keys."
+msgstr ""
+
+msgid "Your email address"
+msgstr "Địa chỉ thư của bạn"
+
+msgid "Your name"
+msgstr "Tên"
+
+msgid "Your preferences have been saved."
+msgstr "Sở thích của anh đã được lưu giữ."
+
+msgid "activity"
+msgstr "hoạt động"
+
+msgid "ask in the support forum"
+msgstr "Hỏi trong diễn đàn hỗ trợ"
+
+msgid "comercial@%s"
+msgstr "_Rập tắt@%s"
+
+msgid "consent"
+msgstr "Đồng ý"
+
+msgid "days"
+msgstr "ngày"
+
+msgid "has"
+msgstr "có"
+
+msgid "has not"
+msgstr "chưa"
+
+msgid "info@%s"
+msgstr ""
+
+msgid "is in / has"
+msgstr "là trong / có"
+
+msgid "is not in / has not"
+msgstr "không có trong / đã không"
+
+msgid "list"
+msgstr "danh sách"
+
+msgid "llms.txt"
+msgstr "Llems.txt"
+
+msgid "manage_options"
+msgstr "Quản lý_tùy chọn"
+
+msgid "manage_options or edit_mailpn_mail"
+msgstr "Quản lý_tùy chọn hoặc sửa_mailpn_mail"
+
+msgid "manage_options, explicit consent required"
+msgstr "Quản lý_tùy chọn , yêu cầu sự đồng ý rõ ràng"
+
+msgid "not within the last"
+msgstr "Không phải trong vòng cuối cùng"
+
+msgid "optionally with list IDs and a name field:"
+msgstr "Tùy chọn với ID danh sách và trường tên:"
+
+msgid "or"
+msgstr "hay"
+
+msgid "role"
+msgstr "vai"
+
+msgid "tag"
+msgstr "thẻ"
+
+msgid "text"
+msgstr "chữ"
+
+msgid ""
+"utm_campaign is the campaign title slug, overridable per campaign in the "
+"campaign editor."
+msgstr ""
+"\"Utm\"camvaign là tên của chiến dịch tranh cử, có thể vượt trội trên mỗi "
+"chiến dịch trong biên tập chiến dịch."
+
+msgid "utm_medium"
+msgstr "Ucm_ mium"
+
+msgid "utm_source"
+msgstr "_ Nguồn"
+
+msgid "within the last"
+msgstr "trong suốt cuối cùng"
+
+msgid "In grace period"
+msgstr "Trong thời gian ân sủng"
+
+msgid "Suspended"
+msgstr "Đã ngưng"
+
+msgid "Invalid licence"
+msgstr "Bằng lái không hợp lệ"
+
+msgid "Not activated"
+msgstr "Chưa kích hoạt"
+
+msgid "Licence status: %s"
+msgstr "Trạng thái thanh quản: %s"
+
+msgid "Plan: %s"
+msgstr "Kế hoạch: %s"
+
+msgid ""
+"No licence has been activated on this site yet, so there is no expiry date "
+"to count down."
+msgstr ""
+"Chưa có giấy phép để truy cập vào trang này, nên không có ngày tháng để đếm "
+"ngược."
+
+msgid "The licence expired on %s."
+msgstr ""
+
+msgid "Grace period ends on %s."
+msgstr "Thời gian Grace kết thúc ở %s."
+
+msgid "Licence expires on %s."
+msgstr "Giấy phép hết hạn trên %s."
+
+msgid "Licence expired on %s."
+msgstr "Giấy phép đã hết hạn trên %s."
+
+msgid "Lifetime licence: it does not expire."
+msgstr "Giấy phép sự sống: nó không hết hạn."
+
+msgid "Sites in use: %1$d of %2$d"
+msgstr "Nơi ngồi được dùng: %1$d của %2$d"
+
+msgid "Sites in use: %d (unlimited plan)"
+msgstr "Nơi Mạng được dùng: %d (kế hoạch vô hạn)"
+
+msgid "Expired"
+msgstr "Đã hết hạn"
+
+msgid "Cancelled"
+msgstr "Bị thôi"
+
+msgid "Revoked"
+msgstr "Hoàn nguyên"
+
+msgid "day remaining"
+msgid_plural "days remaining"
+msgstr[0] "ngày còn lại"
+
+msgid "day of grace remaining"
+msgid_plural "days of grace remaining"
+msgstr[0] "những ngày ân sủng còn lại"

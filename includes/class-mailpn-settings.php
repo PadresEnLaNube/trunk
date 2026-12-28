@@ -24,6 +24,31 @@ class MAILPN_Settings {
       'slug' => 'mailpn',
       'errorMessage' => __('An error has occurred. Please try again in a few minutes.', 'mailpn'),
     ]);
+    // Behaviours of the sections that do not ride the generic
+    // options form (Segments editor, notification test button).
+    wp_enqueue_script('mailpn-settings-sections', MAILPN_URL . 'assets/js/mailpn-settings-sections.js', [], MAILPN_VERSION, true);
+    wp_localize_script('mailpn-settings-sections', 'mailpnSettingsSections', [
+      'ajaxUrl' => admin_url('admin-ajax.php'),
+      'nonces' => [
+        'segmentCount' => wp_create_nonce('mailpn_segment_count'),
+        'segmentGet' => wp_create_nonce('mailpn_segment_get'),
+        'segmentSave' => wp_create_nonce('mailpn_segment_save'),
+        'segmentDelete' => wp_create_nonce('mailpn_segment_delete'),
+        'notificationsTest' => wp_create_nonce('mailpn_notifications_send_test'),
+      ],
+      'texts' => [
+        'newSegment' => __('New segment', 'mailpn'),
+        'editSegment' => __('Edit segment', 'mailpn'),
+        'createSegment' => __('Create segment', 'mailpn'),
+        'saveSegment' => __('Save segment', 'mailpn'),
+        'edit' => __('Edit', 'mailpn'),
+        'deleteText' => __('Delete', 'mailpn'),
+        'confirmDelete' => __('Delete this segment?', 'mailpn'),
+        'savedText' => __('Segment saved.', 'mailpn'),
+        'deletedText' => __('Segment deleted. Campaigns pointing to it will reach nobody until you pick another destination.', 'mailpn'),
+        'errorText' => __('An error has occurred. Please try again in a few minutes.', 'mailpn'),
+      ],
+    ]);
   }
 
   public function mailpn_get_options() {
@@ -120,11 +145,11 @@ class MAILPN_Settings {
         'html_content' => '
           <div class="mailpn-design-preview-wrapper">
             <div class="mailpn-preview-mode-buttons">
-              <button type="button" id="mailpn-preview-desktop" class="button mailpn-preview-mode-btn active">
+              <button type="button" id="mailpn-preview-desktop" class="mailpn-btn mailpn-btn-mini mailpn-btn-transparent mailpn-preview-mode-btn active">
                 
                 ' . __('Desktop', 'mailpn') . '
               </button>
-              <button type="button" id="mailpn-preview-mobile" class="button mailpn-preview-mode-btn">
+              <button type="button" id="mailpn-preview-mobile" class="mailpn-btn mailpn-btn-mini mailpn-btn-transparent mailpn-preview-mode-btn">
                 
                 ' . __('Mobile', 'mailpn') . '
               </button>
@@ -846,6 +871,218 @@ class MAILPN_Settings {
         'section' => 'end',
       ];
 
+      // Subsection: Scheduled Spam Scan (1.0.241)
+      $mailpn_options['mailpn_subsection_spam_scan_start'] = [
+        'section' => 'start',
+        'label' => __('Spam Scan (Scheduled)', 'mailpn'),
+        'description' => __('Periodically scans the signals that send your email to spam: public blocklists (your sending IPs and your sender domain), SPF, DKIM and DMARC records, and MailPN\'s own bounce and complaint rates from the last 30 days. Each scan is saved in the persistent history below with its date, result and full detail. If a scan finds a new problem, the site administrator is emailed once; a problem that keeps failing is not re-alerted, and its resolution is emailed too.', 'mailpn'),
+      ];
+
+        $mailpn_options['mailpn_spam_scan_enabled'] = [
+          'id' => 'mailpn_spam_scan_enabled',
+          'class' => 'mailpn-input mailpn-width-100-percent',
+          'input' => 'input',
+          'type' => 'checkbox',
+          'parent' => 'this',
+          'default' => 'on',
+          'label' => __('Enable scheduled spam scan', 'mailpn'),
+          'description' => __('On by default. When disabled, no scan is scheduled and "Run now" below is the only way to scan.', 'mailpn'),
+        ];
+
+        $mailpn_options['mailpn_spam_scan_frequency'] = [
+          'id' => 'mailpn_spam_scan_frequency',
+          'class' => 'mailpn-select mailpn-width-100-percent',
+          'input' => 'select',
+          'parent' => 'mailpn_spam_scan_enabled',
+          'parent_option' => 'on',
+          'options' => [
+            'daily' => __('Daily', 'mailpn'),
+            'weekly' => __('Weekly', 'mailpn'),
+            'monthly' => __('Monthly', 'mailpn'),
+            'manual' => __('Manual only', 'mailpn'),
+          ],
+          'default' => 'weekly',
+          'label' => __('Scan frequency', 'mailpn'),
+          'description' => __('How often the scan runs on its own. Weekly by default. Saving re-schedules the scan to the new frequency.', 'mailpn'),
+        ];
+
+        $mailpn_options['mailpn_spam_scan_panel'] = [
+          'id' => 'mailpn_spam_scan_panel',
+          'input' => 'spam_scan',
+        ];
+
+      $mailpn_options['mailpn_subsection_spam_scan_end'] = [
+        'section' => 'end',
+      ];
+
+      // Subsection: Email Audit (1.0.242)
+      $mailpn_options['mailpn_subsection_mail_audit_start'] = [
+        'section' => 'start',
+        'label' => __('Email Audit', 'mailpn'),
+        'description' => __('A structured review of the whole email setup: sender identity and Reply-To, SMTP transport and authentication, SPF, DKIM and DMARC records, queue limits and pace, tracking defaults, and the sending health of the last 30 days. Every audit is saved in a persistent history with its full detail and a 0-100 score, and the panel compares the latest audit with the previous one (new, resolved and persistent findings). History is kept for at least a year and at least the last 200 runs of each review type.', 'mailpn'),
+      ];
+
+        $mailpn_options['mailpn_mail_audit_enabled'] = [
+          'id' => 'mailpn_mail_audit_enabled',
+          'class' => 'mailpn-input mailpn-width-100-percent',
+          'input' => 'input',
+          'type' => 'checkbox',
+          'parent' => 'this',
+          'default' => '',
+          'label' => __('Enable scheduled email audit', 'mailpn'),
+          'description' => __('Off by default. When enabled, the audit also runs on the frequency below; "Run audit" under it works at any time, scheduled or not.', 'mailpn'),
+        ];
+
+        $mailpn_options['mailpn_mail_audit_frequency'] = [
+          'id' => 'mailpn_mail_audit_frequency',
+          'class' => 'mailpn-select mailpn-width-100-percent',
+          'input' => 'select',
+          'parent' => 'mailpn_mail_audit_enabled',
+          'parent_option' => 'on',
+          'options' => [
+            'daily' => __('Daily', 'mailpn'),
+            'weekly' => __('Weekly', 'mailpn'),
+            'monthly' => __('Monthly', 'mailpn'),
+            'manual' => __('Manual only', 'mailpn'),
+          ],
+          'default' => 'weekly',
+          'label' => __('Audit frequency', 'mailpn'),
+          'description' => __('How often the audit runs on its own when scheduled audits are enabled. Weekly by default. Saving re-schedules the audit to the new frequency.', 'mailpn'),
+        ];
+
+        $mailpn_options['mailpn_mail_audit_panel'] = [
+          'id' => 'mailpn_mail_audit_panel',
+          'input' => 'mail_audit',
+        ];
+
+      $mailpn_options['mailpn_subsection_mail_audit_end'] = [
+        'section' => 'end',
+      ];
+
+      // Subsection: Automatic Bounce Processing (1.0.248)
+      $mailpn_options['mailpn_subsection_bounce_processing_start'] = [
+        'section' => 'start',
+        'label' => __('Bounce Processing (Automatic)', 'mailpn'),
+        'description' => __('Most bounces never appear at send time: the receiving server accepts the email and sends a delivery notification (DSN) back to the sender mailbox afterwards. MailPN can read that mailbox over IMAP on a schedule, classify every notification (hard bounces 5.x.x, soft bounces 4.x.x), feed the suppression list with it — hard bounces are suppressed at once, soft bounces at the third strike — and log every bounce so the bounce rate shows in the campaign analytics and in the Email Audit above. Processed notifications are only marked as read, never deleted, and normal mail in the mailbox is left untouched. Until the mailbox below is fully configured, the scheduled processing stays inert.', 'mailpn'),
+      ];
+
+        $mailpn_options['mailpn_bounce_enabled'] = [
+          'id' => 'mailpn_bounce_enabled',
+          'class' => 'mailpn-input mailpn-width-100-percent',
+          'input' => 'input',
+          'type' => 'checkbox',
+          'parent' => 'this',
+          'default' => 'on',
+          'label' => __('Enable automatic bounce processing', 'mailpn'),
+          'description' => __('On by default. When disabled, no processing is scheduled and "Process now" below is the only way to process the mailbox.', 'mailpn'),
+        ];
+
+        $mailpn_options['mailpn_bounce_imap_host'] = [
+          'id' => 'mailpn_bounce_imap_host',
+          'class' => 'mailpn-input mailpn-width-100-percent',
+          'input' => 'input',
+          'type' => 'text',
+          'parent' => 'mailpn_bounce_enabled',
+          'parent_option' => 'on',
+          'label' => __('IMAP server', 'mailpn'),
+          'placeholder' => 'imap.example.com',
+          'description' => __('The IMAP hostname of the mailbox that receives the delivery notifications (usually the sender mailbox).', 'mailpn'),
+          'autocomplete' => 'off',
+        ];
+
+        $mailpn_options['mailpn_bounce_imap_port'] = [
+          'id' => 'mailpn_bounce_imap_port',
+          'class' => 'mailpn-input mailpn-width-100-percent',
+          'input' => 'input',
+          'type' => 'number',
+          'parent' => 'mailpn_bounce_enabled',
+          'parent_option' => 'on',
+          'default' => '993',
+          'label' => __('IMAP port', 'mailpn'),
+          'placeholder' => '993',
+          'description' => __('Common ports: 993 (SSL), 143 (no encryption).', 'mailpn'),
+        ];
+
+        $mailpn_options['mailpn_bounce_imap_ssl'] = [
+          'id' => 'mailpn_bounce_imap_ssl',
+          'class' => 'mailpn-select mailpn-width-100-percent',
+          'input' => 'select',
+          'parent' => 'mailpn_bounce_enabled',
+          'parent_option' => 'on',
+          'options' => [
+            'ssl' => __('SSL', 'mailpn'),
+            'none' => __('None', 'mailpn'),
+          ],
+          'default' => 'ssl',
+          'label' => __('IMAP encryption', 'mailpn'),
+          'description' => __('Use SSL whenever the server offers it (port 993).', 'mailpn'),
+        ];
+
+        $mailpn_options['mailpn_bounce_imap_folder'] = [
+          'id' => 'mailpn_bounce_imap_folder',
+          'class' => 'mailpn-input mailpn-width-100-percent',
+          'input' => 'input',
+          'type' => 'text',
+          'parent' => 'mailpn_bounce_enabled',
+          'parent_option' => 'on',
+          'default' => 'INBOX',
+          'label' => __('IMAP folder', 'mailpn'),
+          'placeholder' => 'INBOX',
+          'description' => __('The folder that receives the delivery notifications. INBOX in almost every setup.', 'mailpn'),
+          'autocomplete' => 'off',
+        ];
+
+        $mailpn_options['mailpn_bounce_imap_username'] = [
+          'id' => 'mailpn_bounce_imap_username',
+          'class' => 'mailpn-input mailpn-width-100-percent',
+          'input' => 'input',
+          'type' => 'text',
+          'parent' => 'mailpn_bounce_enabled',
+          'parent_option' => 'on',
+          'label' => __('Mailbox (email address)', 'mailpn'),
+          'placeholder' => __('your@email.com', 'mailpn'),
+          'description' => __('The full email address of the mailbox that receives the bounces.', 'mailpn'),
+          'autocomplete' => 'off',
+        ];
+
+        $mailpn_options['mailpn_bounce_imap_password'] = [
+          'id' => 'mailpn_bounce_imap_password',
+          'class' => 'mailpn-input mailpn-width-100-percent',
+          'input' => 'input',
+          'type' => 'password',
+          'parent' => 'mailpn_bounce_enabled',
+          'parent_option' => 'on',
+          'label' => __('Mailbox password', 'mailpn'),
+          'placeholder' => '••••••••',
+          'description' => __('The password of that mailbox. It is stored encrypted, and leaving the field empty keeps the stored password.', 'mailpn'),
+          'autocomplete' => 'off',
+        ];
+
+        $mailpn_options['mailpn_bounce_frequency'] = [
+          'id' => 'mailpn_bounce_frequency',
+          'class' => 'mailpn-select mailpn-width-100-percent',
+          'input' => 'select',
+          'parent' => 'mailpn_bounce_enabled',
+          'parent_option' => 'on',
+          'options' => [
+            'daily' => __('Daily', 'mailpn'),
+            'weekly' => __('Weekly', 'mailpn'),
+            'manual' => __('Manual only', 'mailpn'),
+          ],
+          'default' => 'daily',
+          'label' => __('Processing frequency', 'mailpn'),
+          'description' => __('How often the mailbox is processed on its own. Daily by default. Saving re-schedules the processing to the new frequency.', 'mailpn'),
+        ];
+
+        $mailpn_options['mailpn_bounce_panel'] = [
+          'id' => 'mailpn_bounce_panel',
+          'input' => 'bounce_processing',
+        ];
+
+      $mailpn_options['mailpn_subsection_bounce_processing_end'] = [
+        'section' => 'end',
+      ];
+
       // Subsection: Advanced Header Analysis
       $mailpn_options['mailpn_subsection_header_analysis_start'] = [
         'section' => 'start',
@@ -1073,6 +1310,7 @@ class MAILPN_Settings {
     // never stores them as such (see
     // MAILPN_Multichannel::handle_options_form_save()).
     $mailpn_options['mailpn_section_notifications_start'] = [
+      'id' => 'mailpn_section_notifications_start',
       'section' => 'start',
       'label' => __('Notification channels', 'mailpn'),
       'description' => __('Channels the PN suite uses for transactional notifications. Per-user preferences and destinations stay in UsersPN; this section holds the channel switches, the test mode, the MailPN sending extras and, while UsersPN is not active, the fallback credentials.', 'mailpn'),
@@ -1112,11 +1350,93 @@ class MAILPN_Settings {
       'section' => 'end',
     ];
 
+    // ── INTEGRATIONS SECTION ──────────────────────────────────
+    // Added in 1.0.224: the former standalone "AI integrations"
+    // page lives here as the "AI Integrations" subsection of this
+    // "Integrations" section, and its menu page is retired (the
+    // old URL redirects to this section). The single custom field
+    // renders its inputs through the Forms class; they are not
+    // per-field options and the generic save never stores them as
+    // such (see MAILPN_AI::handle_options_form_save()).
+    $mailpn_options['mailpn_section_integrations_start'] = [
+      'id' => 'mailpn_section_integrations_start',
+      'section' => 'start',
+      'label' => __('Integrations', 'mailpn'),
+      'description' => __('External services and agent integrations of this plugin.', 'mailpn'),
+    ];
+
+      $mailpn_options['mailpn_subsection_ai_integrations_start'] = [
+        'id' => 'mailpn_subsection_ai_integrations_start',
+        'section' => 'start',
+        'label' => __('AI Integrations', 'mailpn'),
+        'description' => __('Abilities, REST discovery, signed webhooks and llms.txt for AI agents and search engines.', 'mailpn'),
+      ];
+
+        $mailpn_options['mailpn_ai_integrations'] = [
+          'id' => 'mailpn_ai_integrations',
+          'input' => 'ai_integrations',
+        ];
+
+      $mailpn_options['mailpn_subsection_ai_integrations_end'] = [
+        'section' => 'end',
+      ];
+
+    $mailpn_options['mailpn_section_integrations_end'] = [
+      'section' => 'end',
+    ];
+
+    // ── SEGMENTS & PREFERENCES SECTION ────────────────────────
+    // Added in 1.0.224: the former standalone "Segments &
+    // preferences" page (dynamic segments, subscription and
+    // double opt-in settings, preference center) lives here as
+    // one more section, and its menu page is retired (the old URL
+    // redirects to this section). The single custom field renders
+    // the whole block through the Forms class; segment writes use
+    // the MAILPN_Phase2 AJAX endpoints and the subscription
+    // settings are stored by
+    // MAILPN_Phase2::handle_options_form_save().
+    $mailpn_options['mailpn_section_segments_start'] = [
+      'id' => 'mailpn_section_segments_start',
+      'section' => 'start',
+      'label' => __('Segments & preferences', 'mailpn'),
+      'description' => __('Dynamic segments, subscription and double opt-in settings, and the preference center.', 'mailpn'),
+    ];
+
+      $mailpn_options['mailpn_segments'] = [
+        'id' => 'mailpn_segments',
+        'input' => 'segments',
+      ];
+
+    $mailpn_options['mailpn_section_segments_end'] = [
+      'section' => 'end',
+    ];
+
     // ── SYSTEM SECTION ────────────────────────────────────────
     $mailpn_options['mailpn_section_system_start'] = [
       'section' => 'start',
       'label' => __('System', 'mailpn'),
       'description' => __('General plugin settings, slugs, and user roles.', 'mailpn'),
+    ];
+
+    $mailpn_options['mailpn_activity_history_enabled'] = [
+      'id' => 'mailpn_activity_history_enabled',
+      'class' => 'mailpn-input mailpn-width-100-percent',
+      'input' => 'input',
+      'type' => 'checkbox',
+      'label' => __('Enable activity history', 'mailpn'),
+      'description' => __('Record the actions carried out through this plugin (settings changes and created, edited, deleted or status-changed items) in its own history table, so you can review what changed on the platform. Nothing is recorded while this is off. The recorded history is shown at the bottom of this settings page.', 'mailpn'),
+    ];
+
+    $mailpn_options['mailpn_activity_history_retention'] = [
+      'id' => 'mailpn_activity_history_retention',
+      'class' => 'mailpn-input',
+      'input' => 'input',
+      'type' => 'number',
+      'label' => __('Activity history retention (days)', 'mailpn'),
+      'description' => __('Number of days to keep activity history entries. Older entries are automatically deleted daily. Set to 0 to keep entries indefinitely. Default: 90.', 'mailpn'),
+      'default' => '90',
+      'min' => '0',
+      'step' => '1',
     ];
 
       $mailpn_options['mailpn_show_tutorial'] = [
@@ -1358,15 +1678,6 @@ class MAILPN_Settings {
 
     add_submenu_page(
       'mailpn_options',
-      esc_html__('Statistics', 'mailpn'),
-      esc_html__('Statistics', 'mailpn'),
-      'manage_options',
-      'mailpn_dashboard',
-      [$this, 'mailpn_dashboard_page']
-    );
-
-    add_submenu_page(
-      'mailpn_options',
       esc_html__('Imports', 'mailpn'),
       esc_html__('Imports', 'mailpn'),
       'manage_options',
@@ -1381,6 +1692,16 @@ class MAILPN_Settings {
       'manage_options',
       'mailpn_distribution_lists',
       [$this, 'mailpn_distribution_lists_page']
+    );
+
+    // Statistics last, as everywhere in the PN suite.
+    add_submenu_page(
+      'mailpn_options',
+      esc_html__('Statistics', 'mailpn'),
+      esc_html__('Statistics', 'mailpn'),
+      'manage_options',
+      'mailpn_dashboard',
+      [$this, 'mailpn_dashboard_page']
     );
 	}
 
@@ -1404,12 +1725,68 @@ class MAILPN_Settings {
 	  $mailpn_suite_pro_active = (defined('PN_SUITE_PRO_VERSION') && PN_SUITE_PRO_VERSION)
 	    || (defined('PN_SUITE_PRO_ACTIVE') && PN_SUITE_PRO_ACTIVE)
 	    || class_exists('PN_Suite_Pro', false);
+	  $mailpn_license_state = class_exists('PN_Suite_Pro_License', false) && method_exists('PN_Suite_Pro_License', 'state')
+	    ? PN_Suite_Pro_License::state()
+	    : get_option('pn_suite_pro_license', []);
+	  if (!is_array($mailpn_license_state)) {
+	    $mailpn_license_state = [];
+	  }
+	  $mailpn_license_expires = (int) ($mailpn_license_state['expires_at'] ?? 0);
+	  $mailpn_license_grace_until = (int) ($mailpn_license_state['grace_until'] ?? 0);
+	  $mailpn_license_status = class_exists('PN_Suite_Pro_License', false) && method_exists('PN_Suite_Pro_License', 'status')
+	    ? PN_Suite_Pro_License::status()
+	    : (string) ($mailpn_license_state['status'] ?? 'none');
+	  if (!class_exists('PN_Suite_Pro_License', false) && 'active' === $mailpn_license_status && $mailpn_license_expires > 0 && time() > $mailpn_license_expires) {
+	    $mailpn_license_status = ($mailpn_license_grace_until > time()) ? 'grace' : 'expired';
+	  }
+	  $mailpn_license_labels = [
+	    'active' => __('Active', 'mailpn'),
+	    'grace' => __('In grace period', 'mailpn'),
+	    'expired' => __('Expired', 'mailpn'),
+	    'cancelled' => __('Cancelled', 'mailpn'),
+	    'suspended' => __('Suspended', 'mailpn'),
+	    'revoked' => __('Revoked', 'mailpn'),
+	    'invalid' => __('Invalid licence', 'mailpn'),
+	    'none' => __('Not activated', 'mailpn'),
+	    'inactive' => __('Not activated', 'mailpn'),
+	  ];
+	  $mailpn_license_days_left = $mailpn_license_expires > 0 ? (int) ceil(($mailpn_license_expires - time()) / DAY_IN_SECONDS) : 0;
+	  $mailpn_license_grace_days_left = $mailpn_license_grace_until > 0 ? (int) ceil(($mailpn_license_grace_until - time()) / DAY_IN_SECONDS) : 0;
 	  ?>
 	  <section class="mailpn-suite-pro" style="background:#fff;border:1px solid #dcdcde;border-radius:8px;padding:20px 24px;margin:0 0 30px;">
 	    <h2 style="margin:0 0 8px;"><?php esc_html_e('Suite Pro', 'mailpn'); ?></h2>
 	    <?php if ($mailpn_suite_pro_active): ?>
 	      <p><strong><?php esc_html_e('Pro active', 'mailpn'); ?></strong></p>
-	      <p><?php esc_html_e('PN Suite Pro is active on this site, so there is nothing to upgrade here.', 'mailpn'); ?></p>
+	      <?php if ('none' === $mailpn_license_status || 'inactive' === $mailpn_license_status): ?>
+	        <p><?php esc_html_e('No licence has been activated on this site yet, so there is no expiry date to count down.', 'mailpn'); ?></p>
+	      <?php else: ?>
+	        <p><?php
+	          $mailpn_license_line = /* translators: %s: Licence status label. */ sprintf(__('Licence status: %s', 'mailpn'), $mailpn_license_labels[$mailpn_license_status] ?? ucfirst($mailpn_license_status));
+	          if (!empty($mailpn_license_state['plan'])) {
+	            $mailpn_license_line .= ' · ' . /* translators: %s: Licence plan name. */ sprintf(__('Plan: %s', 'mailpn'), ucwords(str_replace(['-', '_'], ' ', (string) $mailpn_license_state['plan'])));
+	          }
+	          echo esc_html($mailpn_license_line);
+	        ?></p>
+	        <?php if ('grace' === $mailpn_license_status): ?>
+	          <p><?php echo esc_html(/* translators: %s: Licence expiry date. */ sprintf(__('The licence expired on %s.', 'mailpn'), date_i18n(get_option('date_format'), $mailpn_license_expires))); ?></p>
+	          <?php if ($mailpn_license_grace_until > $mailpn_license_expires): ?>
+	            <p style="font-size:28px;font-weight:600;line-height:1.2;margin:4px 0;"><?php echo esc_html(max(0, $mailpn_license_grace_days_left)); ?> <span style="font-size:14px;font-weight:400;"><?php echo esc_html(_n('day of grace remaining', 'days of grace remaining', max(1, $mailpn_license_grace_days_left), 'mailpn')); ?></span></p>
+	            <p><?php echo esc_html(/* translators: %s: Grace period end date. */ sprintf(__('Grace period ends on %s.', 'mailpn'), date_i18n(get_option('date_format'), $mailpn_license_grace_until))); ?></p>
+	          <?php endif; ?>
+	        <?php elseif ($mailpn_license_expires > 0 && 'expired' !== $mailpn_license_status && 'cancelled' !== $mailpn_license_status && 'revoked' !== $mailpn_license_status && 'suspended' !== $mailpn_license_status && 'invalid' !== $mailpn_license_status): ?>
+	          <p style="font-size:28px;font-weight:600;line-height:1.2;margin:4px 0;"><?php echo esc_html(max(0, $mailpn_license_days_left)); ?> <span style="font-size:14px;font-weight:400;"><?php echo esc_html(_n('day remaining', 'days remaining', max(1, $mailpn_license_days_left), 'mailpn')); ?></span></p>
+	          <p><?php echo esc_html(/* translators: %s: Licence expiry date. */ sprintf(__('Licence expires on %s.', 'mailpn'), date_i18n(get_option('date_format'), $mailpn_license_expires))); ?></p>
+	        <?php elseif ($mailpn_license_expires > 0): ?>
+	          <p><?php echo esc_html(/* translators: %s: Licence expiry date. */ sprintf(__('Licence expired on %s.', 'mailpn'), date_i18n(get_option('date_format'), $mailpn_license_expires))); ?></p>
+	        <?php else: ?>
+	          <p><?php esc_html_e('Lifetime licence: it does not expire.', 'mailpn'); ?></p>
+	        <?php endif; ?>
+	        <?php if ((int) ($mailpn_license_state['sites_limit'] ?? 0) > 0): ?>
+	          <p><?php echo esc_html(/* translators: 1: Sites in use, 2: Site limit. */ sprintf(__('Sites in use: %1$d of %2$d', 'mailpn'), (int) ($mailpn_license_state['sites_used'] ?? 0), (int) $mailpn_license_state['sites_limit'])); ?></p>
+	        <?php elseif ((int) ($mailpn_license_state['sites_used'] ?? 0) > 0): ?>
+	          <p><?php echo esc_html(/* translators: %d: Sites in use. */ sprintf(__('Sites in use: %d (unlimited plan)', 'mailpn'), (int) ($mailpn_license_state['sites_used'] ?? 0))); ?></p>
+	        <?php endif; ?>
+	      <?php endif; ?>
 	    <?php else: ?>
 	      <p><?php esc_html_e('PN Suite Pro is a separate add-on for the whole PN suite, sold and installed outside WordPress.org. For MailPN it adds:', 'mailpn'); ?></p>
 	      <ul style="list-style:disc;padding-left:20px;">
@@ -1418,7 +1795,7 @@ class MAILPN_Settings {
 	        <li><?php esc_html_e('One licence for the whole suite (1, 5 or unlimited sites), with signed updates from padresenlanube.com', 'mailpn'); ?></li>
 	        <li><?php esc_html_e('Priority support', 'mailpn'); ?></li>
 	      </ul>
-	      <p><a class="button button-secondary" href="<?php echo esc_url('https://padresenlanube.com/'); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e('See PN Suite Pro at padresenlanube.com', 'mailpn'); ?></a></p>
+	      <p><a class="mailpn-btn mailpn-btn-mini mailpn-btn-transparent" href="<?php echo esc_url('https://padresenlanube.com/'); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e('See PN Suite Pro at padresenlanube.com', 'mailpn'); ?></a></p>
 	      <p><em><?php esc_html_e('Pricing placeholder: plans and pricing will be published at padresenlanube.com.', 'mailpn'); ?></em></p>
 	    <?php endif; ?>
 	    <p><?php esc_html_e('MailPN free stays complete: every current feature keeps working without Pro, with nothing locked, time-limited or quota-limited.', 'mailpn'); ?></p>
@@ -1446,6 +1823,9 @@ class MAILPN_Settings {
             <?php echo do_shortcode('[mailpn-test-email-button]'); ?>
           </div>
         </div>
+
+        <?php MAILPN_Tutorial::render_config_blocks(); ?>
+        <?php MAILPN_Tutorial::render_quick_setup_card(); ?>
 
         <div class="mailpn-options-fields mailpn-mb-30 mailpn-settings-pb-80">
           <form action="" method="post" id="mailpn_form" class="mailpn-form mailpn-p-30">
@@ -1476,6 +1856,8 @@ class MAILPN_Settings {
                   'mailpn_role_manager_selector',
                   'mailpn_notification_channels',
                   'mailpn_campaign_features',
+                  'mailpn_ai_integrations',
+                  'mailpn_segments',
                   'mailpn_custom_css'
                 ]))) {
                   $format = 'full';
@@ -1488,6 +1870,8 @@ class MAILPN_Settings {
           </form>
         </div>
         <?php $this->mailpn_render_suite_pro_section(); ?>
+        <?php if (class_exists('MAILPN_Activity_History')) { MAILPN_Activity_History::render_admin_block(); } ?>
+        <?php MAILPN_Tutorial::render_rating_block(); ?>
       </div>
 
       <?php
@@ -3448,31 +3832,32 @@ class MAILPN_Settings {
 
     switch (is_string($_GET['mailpn_action']) ? sanitize_key(wp_unslash($_GET['mailpn_action'])) : '') { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Each action verifies its own nonce or signed token below.
         case 'popup_open':
-          if (!isset($_GET['_wpnonce'])) {
-              wp_die(esc_html__('Security check failed: invalid nonce', 'mailpn'));
-          }
-          
-          $nonce = sanitize_text_field(wp_unslash($_GET['_wpnonce']));
-          $nonce_valid = false;
-          
-          // Try the general nonce first (for backward compatibility)
-          if (wp_verify_nonce($nonce, 'mailpn_action')) {
-              $nonce_valid = true;
-          } else {
-              // Try user-specific nonces - check if it's a user-specific nonce format
-              if (isset($_GET['user_id'])) {
-                  $user_id = absint(wp_unslash($_GET['user_id']));
-                  if ($user_id && wp_verify_nonce($nonce, 'mailpn_action_' . $user_id)) {
-                      $nonce_valid = true;
-                  }
+          // Signed token (1.0.230): email links are opened logged out and
+          // often days after sending, when any nonce has expired or was
+          // minted for another session, so the link carries a wp_hash
+          // token instead -- the same scheme as the unsubscribe link
+          // below: possession of the link is the credential, and the popup
+          // itself still requires login before it shows or changes any
+          // account data. Legacy nonce links from emails already sent are
+          // still accepted while their nonce verifies. A link that fails
+          // every check redirects home; it must never wp_die(), which
+          // answers 500 to link scanners and logged-out recipients.
+          $popup_user_id = isset($_GET['user_id']) ? absint(wp_unslash($_GET['user_id'])) : 0;
+          $popup_token = isset($_GET['t']) ? sanitize_text_field(wp_unslash($_GET['t'])) : '';
+          $link_valid = false;
+
+          if ($popup_user_id && $popup_token !== '') {
+              $link_valid = hash_equals(wp_hash('popup|' . $popup_user_id), $popup_token);
+          } elseif (isset($_GET['_wpnonce'])) {
+              $nonce = sanitize_text_field(wp_unslash($_GET['_wpnonce']));
+              if (wp_verify_nonce($nonce, 'mailpn_action')) {
+                  $link_valid = true;
+              } elseif ($popup_user_id && wp_verify_nonce($nonce, 'mailpn_action_' . $popup_user_id)) {
+                  $link_valid = true;
               }
           }
-          
-          if (!$nonce_valid) {
-              wp_die(esc_html__('Security check failed: invalid nonce', 'mailpn'));
-          }
-          
-          if (!isset($_GET['mailpn_popup'])) {
+
+          if (!$link_valid || !isset($_GET['mailpn_popup'])) {
               wp_safe_redirect(home_url());
               exit;
           }

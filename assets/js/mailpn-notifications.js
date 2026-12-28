@@ -6,53 +6,46 @@
 jQuery(document).ready(function($) {
 	'use strict';
 
-    // Function to expand/collapse content and mark as read
-    function toggleContent(notificationId, markAsRead) {
-        var $expandedContent = $('#expanded-content-' + notificationId);
-        var $icon = $('.mailpn-notification-icon-btn.expand-content[data-notification-id="' + notificationId + '"]').find('i');
-        var $notification = $('[data-notification-id="' + notificationId + '"]');
+    // Keep the read/unread state pill in sync with the notification:
+    // same icon and label the server renders, so the state stays
+    // readable at a glance after any mark action.
+    function setNotificationState($notification, isRead) {
+        $notification
+            .removeClass('mailpn-notification-unread mailpn-notification-read')
+            .addClass(isRead ? 'mailpn-notification-read' : 'mailpn-notification-unread');
 
-        if ($expandedContent.hasClass('show')) {
-            $expandedContent.removeClass('show');
-            $icon.text('expand_more');
-        } else {
-            $expandedContent.addClass('show');
-            $icon.text('expand_less');
-
-            // Mark as read automatically when expanding
-            if (markAsRead && $notification.hasClass('mailpn-notification-unread')) {
-                $.ajax({
-                    url: mailpn_notifications_ajax.ajax_url,
-                    type: 'POST',
-                    data: {
-                        action: 'mailpn_mark_notification_read',
-                        notification_id: notificationId,
-                        nonce: mailpn_notifications_ajax.nonce
-                    },
-                    success: function(response) {
-                        if (response.success) {
-                            $notification.removeClass('mailpn-notification-unread').addClass('mailpn-notification-read');
-                            var $markButton = $notification.find('.mailpn-notification-icon-btn.mark-read');
-                            if ($markButton.length) {
-                                $markButton.closest('.mailpn-tooltip').replaceWith('<div class="mailpn-tooltip"><button type="button" class="mailpn-notification-icon-btn mark-unread" data-notification-id="' + notificationId + '" aria-label="' + mailpn_notifications_ajax.mark_unread_text + '" title="' + mailpn_notifications_ajax.mark_unread_text + '"><i class="material-icons-outlined">mark_email_unread</i></button><span class="mailpn-tooltiptext">' + mailpn_notifications_ajax.mark_unread_text + '</span></div>');
-                            }
-                        }
-                    }
-                });
-            }
+        var $state = $notification.find('.mailpn-notification-state');
+        if ($state.length) {
+            $state
+                .removeClass('mailpn-notification-state-unread mailpn-notification-state-read')
+                .addClass(isRead ? 'mailpn-notification-state-read' : 'mailpn-notification-state-unread');
+            $state.find('i').text(isRead ? 'mark_email_read' : 'mark_email_unread');
+            $state.find('.mailpn-notification-state-text').text(isRead ? mailpn_notifications_ajax.read_text : mailpn_notifications_ajax.unread_text);
         }
     }
 
-    // Expand/collapse content via button (delegated for dynamic content)
-    $(document).on('click', '.mailpn-notification-icon-btn.expand-content', function() {
-        var notificationId = $(this).data('notification-id');
-        toggleContent(notificationId, false);
-    });
+    function markUnreadButtonHTML(notificationId) {
+        return '<div class="mailpn-tooltip"><button type="button" class="mailpn-notification-icon-btn mark-unread" data-notification-id="' + notificationId + '" aria-label="' + mailpn_notifications_ajax.mark_unread_text + '" title="' + mailpn_notifications_ajax.mark_unread_text + '"><i class="material-icons-outlined">mark_email_unread</i></button><span class="mailpn-tooltiptext">' + mailpn_notifications_ajax.mark_unread_text + '</span></div>';
+    }
 
-    // Expand/collapse content via title click (delegated for dynamic content)
-    $(document).on('click', '.expandable-title', function() {
-        var notificationId = $(this).data('notification-id');
-        toggleContent(notificationId, true);
+    function markReadButtonHTML(notificationId) {
+        return '<div class="mailpn-tooltip"><button type="button" class="mailpn-notification-icon-btn mark-read" data-notification-id="' + notificationId + '" aria-label="' + mailpn_notifications_ajax.mark_read_text + '" title="' + mailpn_notifications_ajax.mark_read_text + '"><i class="material-icons-outlined">mark_email_read</i></button><span class="mailpn-tooltiptext">' + mailpn_notifications_ajax.mark_read_text + '</span></div>';
+    }
+
+    // Reveal the rest of a long body inline (delegated for dynamic content)
+    $(document).on('click', '.mailpn-notification-more-btn', function() {
+        var $button = $(this);
+        var $notification = $button.closest('.mailpn-notification');
+        var $moreText = $notification.find('.mailpn-notification-more-text');
+        var expanded = $button.attr('aria-expanded') === 'true';
+
+        if (expanded) {
+            $moreText.prop('hidden', true);
+            $button.attr('aria-expanded', 'false').text(mailpn_notifications_ajax.see_more_text);
+        } else {
+            $moreText.prop('hidden', false);
+            $button.attr('aria-expanded', 'true').text(mailpn_notifications_ajax.see_less_text);
+        }
     });
 
     // Mark single notification as read (delegated for dynamic content)
@@ -71,8 +64,8 @@ jQuery(document).ready(function($) {
             },
             success: function(response) {
                 if (response.success) {
-                    $notification.removeClass('mailpn-notification-unread').addClass('mailpn-notification-read');
-                    $button.closest('.mailpn-tooltip').replaceWith('<div class="mailpn-tooltip"><button type="button" class="mailpn-notification-icon-btn mark-unread" data-notification-id="' + notificationId + '" aria-label="' + mailpn_notifications_ajax.mark_unread_text + '" title="' + mailpn_notifications_ajax.mark_unread_text + '"><i class="material-icons-outlined">mark_email_unread</i></button><span class="mailpn-tooltiptext">' + mailpn_notifications_ajax.mark_unread_text + '</span></div>');
+                    setNotificationState($notification, true);
+                    $button.closest('.mailpn-tooltip').replaceWith(markUnreadButtonHTML(notificationId));
                 }
             }
         });
@@ -94,8 +87,8 @@ jQuery(document).ready(function($) {
             },
             success: function(response) {
                 if (response.success) {
-                    $notification.removeClass('mailpn-notification-read').addClass('mailpn-notification-unread');
-                    $button.closest('.mailpn-tooltip').replaceWith('<div class="mailpn-tooltip"><button type="button" class="mailpn-notification-icon-btn mark-read" data-notification-id="' + notificationId + '" aria-label="' + mailpn_notifications_ajax.mark_read_text + '" title="' + mailpn_notifications_ajax.mark_read_text + '"><i class="material-icons-outlined">mark_email_read</i></button><span class="mailpn-tooltiptext">' + mailpn_notifications_ajax.mark_read_text + '</span></div>');
+                    setNotificationState($notification, false);
+                    $button.closest('.mailpn-tooltip').replaceWith(markReadButtonHTML(notificationId));
                 }
             }
         });
@@ -119,10 +112,12 @@ jQuery(document).ready(function($) {
             },
             success: function(response) {
                 if (response.success) {
-                    $('.mailpn-notification-unread').removeClass('mailpn-notification-unread').addClass('mailpn-notification-read');
+                    $('.mailpn-notification-unread').each(function() {
+                        setNotificationState($(this), true);
+                    });
                     $('.mailpn-notification-icon-btn.mark-read').each(function() {
                         var notificationId = $(this).data('notification-id');
-                        $(this).closest('.mailpn-tooltip').replaceWith('<div class="mailpn-tooltip"><button type="button" class="mailpn-notification-icon-btn mark-unread" data-notification-id="' + notificationId + '" aria-label="' + mailpn_notifications_ajax.mark_unread_text + '" title="' + mailpn_notifications_ajax.mark_unread_text + '"><i class="material-icons-outlined">mark_email_unread</i></button><span class="mailpn-tooltiptext">' + mailpn_notifications_ajax.mark_unread_text + '</span></div>');
+                        $(this).closest('.mailpn-tooltip').replaceWith(markUnreadButtonHTML(notificationId));
                     });
                 }
                 $button.html(originalHTML).prop('disabled', false);

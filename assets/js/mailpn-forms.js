@@ -23,16 +23,44 @@
   }
 
   $(document).ready(function() {
-    if ($('.mailpn-password-checker').length) {
-      var pass_view_state = false;
+      // The show/hide eye is always rendered and toggles only its own field.
+      // The strength meter runs only on fields that rendered their opt-in
+      // popover (.mailpn-password-popover); it is off by default.
+      $(document).on('click', '.mailpn-show-pass', function(e){
+        e.preventDefault();
+        e.stopPropagation();
 
-      function mailpn_pass_check_strength(pass) {
+        var $toggle = $(this);
+        var $input = $toggle.closest('.mailpn-password-input').find('input').first();
+        if (!$input.length) {
+          return;
+        }
+
+        var show = $input.attr('type') === 'password';
+        $input.attr('type', show ? 'text' : 'password');
+        $toggle.find('i').text(show ? 'visibility_off' : 'visibility');
+        $toggle.attr('aria-pressed', show ? 'true' : 'false');
+
+        var label = show ? $toggle.attr('data-mailpn-hide-label') : $toggle.attr('data-mailpn-show-label');
+        if (label) {
+          $toggle.attr('title', label);
+          $toggle.attr('aria-label', label);
+        }
+      });
+
+      function mailpn_pass_check_strength($input) {
+        var $checker = $input.closest('.mailpn-password-checker');
+        var $popover = $checker.find('.mailpn-password-popover');
+        if (!$popover.length) {
+          return;
+        }
+
+        var pass = $input.val() || '';
         var strength = 0;
-        var password = $('.mailpn-password-strength');
-        var low_upper_case = password.closest('.mailpn-password-checker').find('.low-upper-case i');
-        var number = password.closest('.mailpn-password-checker').find('.one-number i');
-        var special_char = password.closest('.mailpn-password-checker').find('.one-special-char i');
-        var eight_chars = password.closest('.mailpn-password-checker').find('.eight-character i');
+        var low_upper_case = $popover.find('.low-upper-case i');
+        var number = $popover.find('.one-number i');
+        var special_char = $popover.find('.one-special-char i');
+        var eight_chars = $popover.find('.eight-character i');
 
         //If pass contains both lower and uppercase characters
         if (pass.match(/([a-z].*[A-Z])|([A-Z].*[a-z])/)) {
@@ -51,7 +79,7 @@
         }
 
         //If it has one special character
-        if (pass.match(/([!,%,&,@,#,$,^,*,?,_,~,|,¬,+,ç,-,€])/)) {
+        if (pass.match()) {
           strength += 1;
           special_char.text('task_alt');
         } else {
@@ -67,45 +95,27 @@
         }
 
         // If value is less than 2
+        var $bar = $popover.find('.mailpn-password-strength-bar');
         if (strength < 2) {
-          $('.mailpn-password-strength-bar').removeClass('mailpn-progress-bar-warning mailpn-progress-bar-success').addClass('mailpn-progress-bar-danger').css('width', '10%');
+          $bar.removeClass('mailpn-progress-bar-warning mailpn-progress-bar-success').addClass('mailpn-progress-bar-danger').css('width', '10%');
         } else if (strength == 3) {
-          $('.mailpn-password-strength-bar').removeClass('mailpn-progress-bar-success mailpn-progress-bar-danger').addClass('mailpn-progress-bar-warning').css('width', '60%');
+          $bar.removeClass('mailpn-progress-bar-success mailpn-progress-bar-danger').addClass('mailpn-progress-bar-warning').css('width', '60%');
         } else if (strength == 4) {
-          $('.mailpn-password-strength-bar').removeClass('mailpn-progress-bar-warning mailpn-progress-bar-danger').addClass('mailpn-progress-bar-success').css('width', '100%');
+          $bar.removeClass('mailpn-progress-bar-warning mailpn-progress-bar-danger').addClass('mailpn-progress-bar-success').css('width', '100%');
+        }
+
+        if (!$popover.is(':visible')) {
+          $popover.fadeIn('slow');
         }
       }
 
-      $(document).on('click', ('.mailpn-show-pass'), function(e){
-        e.preventDefault();
-        e.stopPropagation();
-        e.stopImmediatePropagation();
-
-        var mailpn_btn = $('.mailpn-show-pass');
-
-        if (pass_view_state) {
-          mailpn_btn.siblings('#mailpn-password').attr('type', 'password');
-          mailpn_btn.find('i').text('visibility_off');
-          pass_view_state = false;
-        }else{
-          mailpn_btn.siblings('#mailpn-password').attr('type', 'text');
-          mailpn_btn.find('i').text('visibility');
-          pass_view_state = true;
-        } 
+      $(document).on('keyup', '.mailpn-password-strength', function(e){
+        mailpn_pass_check_strength($(this));
       });
 
-      $(document).on('keyup', ('.mailpn-password-strength'), function(e){
-        mailpn_pass_check_strength($('.mailpn-password-strength').val());
-
-        if (!$('#mailpn-popover-pass').is(':visible')) {
-          $('#mailpn-popover-pass').fadeIn('slow');
-        }
-
-        if (!$('.mailpn-show-pass').is(':visible')) {
-          $('.mailpn-show-pass').fadeIn('slow');
-        }
+      $(document).on('click', '.mailpn-password-popover .mailpn-close-icon', function(){
+        $(this).closest('.mailpn-password-popover').fadeOut('slow');
       });
-    }
     
     $(document).on('mouseover', '.mailpn-input-star', function(e){
       if (!$(this).closest('.mailpn-input-stars').hasClass('clicked')) {
@@ -135,6 +145,43 @@
     $(document).on('change', '.mailpn-input-hidden-stars', function(e){
       $(this).siblings('.mailpn-input-stars').find('.mailpn-input-star').text('star_border');
       $(this).siblings('.mailpn-input-stars').find('.mailpn-input-star').slice(0, $(this).val()).text('star');
+    });
+
+    // Star rating keyboard support (radiogroup pattern): arrows move and
+    // select, Home/End jump to the ends, only the checked star (or the
+    // first one when nothing is selected) stays in the tab order.
+    function mailpn_set_star_rating(star) {
+      var stars = star.closest('.mailpn-input-stars').find('.mailpn-input-star');
+      var value = stars.index(star) + 1;
+      star.closest('.mailpn-input-stars').addClass('clicked');
+      stars.text('star_border').attr('aria-checked', 'false').attr('tabindex', '-1');
+      stars.slice(0, value).text('star');
+      star.attr('aria-checked', 'true').attr('tabindex', '0');
+      star.closest('.mailpn-input-stars').siblings('.mailpn-input-hidden-stars').val(value);
+    }
+
+    $(document).on('keydown', '.mailpn-input-star', function(e){
+      var stars = $(this).closest('.mailpn-input-stars').find('.mailpn-input-star');
+      var index = stars.index(this);
+      var target = null;
+      if (e.key === 'ArrowRight' || e.key === 'ArrowUp') {
+        target = stars.eq(Math.min(index + 1, stars.length - 1));
+      } else if (e.key === 'ArrowLeft' || e.key === 'ArrowDown') {
+        target = stars.eq(Math.max(index - 1, 0));
+      } else if (e.key === 'Home') {
+        target = stars.eq(0);
+      } else if (e.key === 'End') {
+        target = stars.eq(stars.length - 1);
+      } else if (e.key === ' ' || e.key === 'Enter') {
+        e.preventDefault();
+        mailpn_set_star_rating($(this));
+        return;
+      } else {
+        return;
+      }
+      e.preventDefault();
+      mailpn_set_star_rating(target);
+      target.focus();
     });
 
     // Register event listener unconditionally (delegated events work for dynamic content)
@@ -288,6 +335,14 @@
           return;
         }
         var multiple = block.attr('data-mailpn-upload-multiple') === 'true';
+        // Reuse the frame created for this field: a fresh wp.media() frame
+        // per click stacks another modal on top of the previous one, and
+        // every stacked modal then needs its own close.
+        var existing_frame = block.data('mailpn-upload-frame');
+        if (existing_frame) {
+          existing_frame.open();
+          return;
+        }
         var frame_config = {
           title: multiple ? mailpn_i18n[config.select_multiple] : mailpn_i18n[config.select],
           multiple: multiple
@@ -333,6 +388,7 @@
           mailpn_upload_sync(block);
           mailpn_upload_tooltips(block);
         });
+        block.data('mailpn-upload-frame', upload_frame);
         upload_frame.open();
       }
 

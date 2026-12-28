@@ -4,7 +4,7 @@ Donate link: https://padresenlanube.com/
 Tags: newsletter, email marketing, smtp, woocommerce emails, abandoned cart
 Requires at least: 5.3
 Tested up to: 7.2
-Stable tag: 1.0.198
+Stable tag: 1.0.250
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Newsletters and email marketing for WordPress with campaigns, automations, SMTP delivery, tracking and WooCommerce emails.
@@ -502,6 +502,202 @@ For developer support, visit the plugin's support forum or contact: info@padrese
 
 == Changelog ==
 
+= 1.0.250 - 2026-12-28 =
+* Settings shell fixes: the section description now stays at the top of the section body when its fields load on demand (it no longer drops below the fields).
+* The configuration status blocks lose the colour legend line: each block's status dot now carries the explanation itself as a tooltip ("Configured and ready" / "Not configured yet").
+* The "SMTP delivery" configuration block no longer deforms on mobile: its icon name did not exist in the shipped icon font and the raw text stretched the card; it now uses a valid icon, block titles shrink instead of pushing the expand arrow out, and the settings page keeps enough bottom space for the fixed save bar (including the phone safe-area inset).
+* The password visibility eye now stays inside the field, aligned to the right: the generic tooltip rule no longer overrides its absolute positioning.
+* Selectors: selects that arrive with lazily loaded sections, popups or cloned rows are now enhanced with the plugin selector component on arrival (before, only selects present at page load were).
+* Segment editor and other settings/forms renderers: buttons and selects now use the suite button and selector classes everywhere (segment conditions, match selector, test buttons, preview toggles, statistics period selector).
+
+
+= 1.0.249 - 2026-12-28 =
+* Automatic Bounce Processing: the first run after configuring the mailbox now only fixes a counting baseline at the folder's current state (highest message UID) and processes nothing, so the delivery notifications already accumulated in the mailbox are never re-read — bounces applied by hand before turning the feature on cannot be double-counted (a soft bounce already recorded once will not jump to two strikes). Later runs process only notifications that arrive after that baseline, which the settings panel now shows with its date and UID. A change of the mailbox generation (UIDVALIDITY) fixes a fresh baseline instead of reprocessing the folder.
+
+= 1.0.248 - 2026-12-28 =
+* New: Automatic Bounce Processing (Settings → Email Security & Deliverability). MailPN now reads the mailbox that receives delivery notifications (DSN) over IMAP on a schedule (daily by default), classifies every notification — hard bounces (5.x.x) are suppressed at once, soft bounces (4.x.x) at the third strike — and feeds the suppression list with no manual mailbox work. Processed notifications are only marked as read, never deleted; normal mail is left untouched, and a persistent watermark guarantees no notification is ever processed twice.
+* New: every processed bounce is kept in a persistent log with its recipient, status code, diagnostic text and date, attributed to its campaign whenever the sending record allows it (never invented when it does not). The bounce rate (hard/soft, % of sends) now shows in the campaign status popup and as its own check in the Email Audit, and the spam scan's 30-day rates pick the new hard/soft suppressions up automatically.
+* The bounce mailbox password is a MailPN secret: encrypted at rest, with an anti-mask guard so an empty or masked field can never overwrite the stored value, and a byte-for-byte verification after each save. A "Test connection" button validates the IMAP login without processing anything, and "Process now" runs a pass on demand. Until the mailbox is configured, the scheduled processing stays inert and reports itself as "not configured" — it can never disturb the send queue or a running campaign.
+
+= 1.0.247 - 2026-12-28 =
+* Accessibility (WCAG 2.4.7): removed the last `outline: none !important` focus suppression and extended the :focus-visible safety net to interactive elements inside MailPN containers and popups that do not carry a MailPN class themselves.
+* Accessibility (WCAG 1.3.1 / 4.1.2): toggle switches no longer nest a second <label> around the checkbox; the switch is now a <span> and the visible label keeps its for/id association.
+* Accessibility (WCAG 4.1.3): the global AJAX message bar (#mailpn-main-message) is now a live region (role="status", aria-live="polite"), so screen readers announce save results.
+* Accessibility (WCAG 2.1.1): star rating fields are now a real radiogroup: each star is a radio with aria-checked, a managed tab stop and arrow-key navigation.
+* Usability: AJAX form errors now show the server's own error message when one is returned instead of a generic text, including transport failures that carry a JSON error body.
+* Usability: the fixed Save button on the settings screen sits on its own semi-opaque bar and the page keeps bottom padding so it never covers the last field.
+* Responsive: horizontally scrollable tables on mobile show a subtle right-edge shadow hinting there is more content.
+* Print: new minimal print rules hide popups, overlays, the message bar and the fixed settings bar, and return the Save button to the normal flow.
+* Performance: admin scripts (admin, popups, statistics and Chart.js on the statistics screen) now load in the footer instead of blocking the <head>.
+* Pre-send check: sending a campaign test email now warns how many images in the campaign content have no alternative text.
+* Fix: typo in the password strength checklist ("Atleast 8 Character" -> "At least 8 characters").
+
+= 1.0.246 - 2026-12-28 =
+* Added translations for 12 new locales: Chinese (Simplified) (zh_CN), Hindi (hi_IN), Arabic (ar), Bengali (bn_BD), Russian (ru_RU), Urdu (ur), Indonesian (id_ID), German (de_DE), Japanese (ja), Turkish (tr_TR), Korean (ko_KR) and Vietnamese (vi).
+= 1.0.245 =
+* Fix: suite notification emails (the pn_notification_event channel) now go through the MailPN dispatcher (MAILPN_Mailing::mailpn_sender) instead of a bare wp_mail inside the notification centre. Notification alerts — for example PN Analytics traffic spikes and digests — now carry the site template, pass the standard MailPN gates and are recorded in the Sendings log (mailpn_rec) attributed to their origin plugin; before, they left as plain-text wp_mail with no template and no Sendings record, so they looked like mail that bypassed MailPN. If the dispatcher refuses a recipient the queue records a non-retryable mailpn_skipped instead of retrying.
+* Fix: the settings rating feedback helper (here and in every PN suite plugin) called MAILPN_Mailing::mailpn_send(), a method that does not exist, so it silently fell back to plain wp_mail on every site and the feedback never appeared in MailPN. It now calls the real dispatcher and records the rating only when MailPN actually accepted the mail; wp_mail remains only as the reserve path for sites without MailPN.
+
+= 1.0.244 =
+* New: optional "Managed hub sending" transport provided by a PN Suite Hub (Mail Manager > Managed hub sending). OFF by default, never selected by default, and it never changes the site's configured transport on its own. When explicitly enabled and selected, sends are relayed to the hub with an HMAC signature; a hub refusal or error is written to the MailPN send log as a failure and is never counted as sent. This cloud service is not yet publicly available. The HMAC secret field is masked with an anti-mask guard on save.
+
+= 1.0.243 =
+* New: public WhatsApp send API for the PN suite: MAILPN_Multichannel::send_whatsapp_message( $phone, $message, $user_id = 0 ) sends one message through the existing WhatsApp Cloud API channel driver (credentials and channel switch from the "Notification channels" settings section apply; per-user notification preferences do not, since automations are administrator-built flows) and MAILPN_Multichannel::whatsapp_status() reports the channel state. Without stored credentials the send fails with the visible error code 'whatsapp_not_configured' — it never reports a fake success. In test mode no provider is contacted and the result is flagged as a test.
+* Change: the channel secret fields (Telegram bot token, WhatsApp access token, SMS auth token) now render with the Forms eye-only show/hide toggle and autocomplete="off" (no strength meter, as in every PN admin settings screen), and saving rejects a mask-only value (bullets/asterisks) so a submitted mask can never overwrite the stored credential.
+
+= 1.0.242 =
+* New: persistent history for the email reviews in Settings → Email Security & Deliverability. Spam scans and email audits are now stored as structured records in the plugin's own table (date, scheduled or manual trigger, result summary and full findings), kept for at least a year and at least the last 200 runs of each type with automatic pruning. The scan history that 1.0.241 kept as a short list in an option is migrated into the new history without losing a single scan, and each history entry opens its full detail.
+* New: Email Audit subsection in the same settings section. The audit reviews the whole email setup — sender identity and Reply-To, SMTP transport and authentication, SPF, DKIM and DMARC records, queue limits and pace, tracking defaults, and the sending health of the last 30 days — gives it a 0-100 score, and saves every run in the history. It runs from the "Run audit" button and can also be scheduled (daily, weekly or monthly; off by default). The panel compares the latest audit with the previous one: which findings are new, which were resolved and which persist.
+
+= 1.0.241 =
+* New: scheduled spam & deliverability scan in Settings → Email Security & Deliverability. On by default and weekly by default (daily, monthly or manual only can be chosen instead), it checks the public blocklists for the sending IPs and the sender domain, the SPF, DKIM and DMARC records, and MailPN's own bounce and complaint rates over the last 30 days. Every scan is saved in the section with its date and result, a "Run now" button runs one immediately, saving the settings re-schedules the scan, and turning it off unschedules it. When a scan finds a new problem the site administrator is emailed once (a problem that keeps failing is not re-alerted, and its resolution is emailed too). Blocklist queries refused by the list operator are reported as "not verified", never as a listing.
+
+= 1.0.240 =
+* Fix: the "View Statistics" button on the Sendings (mail records) list is visible again on phones and small tablets. WordPress core hides the list's top actions bar below 782px and the button is printed inside it, so it disappeared on mobile; the filter actions row is now restored on this screen only, with the button reachable at the end of the row and a 44px touch target. Desktop is unchanged.
+
+= 1.0.239 =
+* Change: the seasonal decorations engine now resolves period dates with the WordPress timezone API (wp_date()/wp_timezone()) instead of date()/mktime(). Periods keep their exact local dates (Christmas 1 Dec-6 Jan, Halloween 24 Oct-1 Nov); the only difference is that a period now starts at local midnight even while daylight saving time is in effect (before, the fixed GMT offset could delay the first day by one hour).
+
+= 1.0.238 =
+* New: a one-time star rating block at the bottom of the settings screen, replacing the old review invitation line. Five stars records the rating and opens the plugin's WordPress.org reviews page when it has one; fewer stars opens a private feedback box whose comment is emailed to the Padres en la Nube team. The rating is stored per administrator and the block never appears again once rated. A failed feedback email is reported and nothing is recorded.
+
+= 1.0.237 =
+* Change: password fields in wp-admin settings now show only the show/hide eye toggle: the password strength meter never renders in the admin, even when a field asks for it with 'password_strength' => 'true'. On the front end the meter stays available as that same opt-in.
+
+= 1.0.236 =
+* New: password fields now always show the show/hide eye toggle (Material visibility / visibility_off icon with tooltip), so you can check what you typed before saving. The eye works per field and never changes the stored value: saving with the field empty keeps the saved password, as before. The password strength meter is now opt-in per field ('password_strength' => 'true') and stays off by default.
+
+= 1.0.235 =
+* Fix: the "Configure" buttons of the configuration status blocks are always visible now: transparent text buttons in the plugin colour, aligned to the right, in every state. Before, the label inherited the filled button's white text over a transparent background, so it stayed invisible on the white card until hover painted the filled background.
+* Fix: the Quick Setup card no longer appears on installs that were already configured by hand. It is now offered only while the plugin was never configured (fresh install, tutorial skipped, nothing saved yet); installs whose stored settings already differ from the factory state in substance count as configured, and any later settings save outside the onboarding or Auto-configure stamps the install as manually configured.
+
+= 1.0.234 =
+* Fix: the "Configure" buttons of the configuration status blocks now open their settings section for real: they link with ?section= and the settings page expands the section and loads its fields on arrival, the same as opening it by hand (before, the link landed on the page but the section stayed collapsed and empty).
+* Improvement: the "Configure" buttons of the status blocks are transparent text buttons aligned to the right of the block, like the rest of the suite's actions.
+* Fix: removed the box-shadow from all suite buttons in every state (a seasonal accent rule had added one).
+
+= 1.0.233 =
+* Fix: a manually paused sending queue no longer resumes on its own after 24 hours. The queue processor's one-day auto-expiry now only applies to automatic pauses (daily limit and error brake); a pause set by an administrator is flagged as manual and only an explicit resume lifts it. This defect let a paused reactivation campaign send 25 more emails on Padres en la Nube on 2026-12-27. The pre-send review now also reports a manual pause without inventing a resume date.
+
+= 1.0.232 =
+* Fix: the Configure button in each configuration status block now opens its settings section with the fields loaded, is aligned to the right of the block and uses the transparent text-button style.
+* Fix: removed the box-shadow from all suite buttons in every state (a seasonal accent rule had added one).
+
+= 1.0.231 =
+* New: configuration status blocks at the top of the settings screen, showing the state of the key setup points (sender identity and SMTP delivery) with a link to configure each one.
+* New: Quick Setup card with an Auto-configure button that applies the recommended sender defaults. The card only appears while the plugin is not configured yet and can be dismissed per administrator.
+
+= 1.0.230 =
+* Fixed: the "Manage subscription" link in email footers no longer answers 500 ("Security check failed: invalid nonce") when it is opened logged out or after the nonce minted at send time has expired. The link now carries a signed token that works without a session and does not expire, like the unsubscribe link; nonce links from emails already sent are still accepted while they verify, and a link that fails every check now redirects to the home page instead of dying with a 500.
+
+= 1.0.228 =
+* Improved: suite notification channels are now configured in one place only — this settings section. The channel switches, credentials, WhatsApp template extras and the per-plugin access matrix are always editable here (they no longer defer to UsersPN when it is active), and anything configured in the retired UsersPN "Suite integrations" panel is copied into the shared suite option automatically, once, without overwriting values already set here. Per-user preferences, destinations and consent stay in the UsersPN profile popup, which now reads channel availability from this configuration.
+* Improved: on a fresh install, open tracking and click tracking now start enabled (seeded at activation when no MailPN email exists yet). Existing installs keep exactly the tracking choices they already had.
+
+= 1.0.227 =
+* Fixed: clicks without opens in the statistics. A recorded click now also marks its sending as opened (at the click time, flagged as opened-from-click and firing the same open hook as the pixel), because a click is proof the email was opened. Campaigns sent while open tracking was off -- their HTML carried tracking links but no open pixel -- no longer report real human clicks next to a 0% open rate.
+* Fixed: the click details table and the Clicks by URL chart truncated long URLs with an ellipsis. The table now shows the full URL wrapped inside the panel, and the chart wraps the full URL across axis lines with the complete URL in its tooltip.
+* Improved: the statistics cards and charts now use the corporate colors configured in Settings > Design (main, alternative, blue and green) instead of the default WordPress blue and green.
+
+= 1.0.226 =
+* Improved: the standalone "AI integrations" page is retired — its toggles, webhook URL and secret, and the abilities table now live in Settings as the "AI Integrations" subsection of a new "Integrations" section, saved with the settings form. The old URL redirects to the section and every option keeps its name and value.
+* Improved: the standalone "Segments & preferences" page is retired — segments (list, editor with live subscriber count), the subscription and double opt-in settings, the preference center options and the recent audit now live as a "Segments & preferences" section in Settings. Segments are created, edited and deleted from the section by AJAX; the old URL redirects to the section.
+* Improved: the standalone "Notification channels" page is retired — the settings section now also carries the two pieces that only existed on the page, the "Send a test to yourself" action and the send log, and the old URL redirects to the section. No channel configuration changes.
+
+= 1.0.225 =
+* Added: "View in browser" row action on the Sendings list. It opens the exact final HTML stored for that sending — header, footer, template and substitutions as they went out — in a new tab, so a sent email can be seen as it really looked without opening the record editor. The view is served by an authenticated admin endpoint (login, per-record nonce and edit capability), never marks the sending as opened, and works for every record, with or without a public view token.
+
+= 1.0.223 =
+* Improved: every HTML email now travels as multipart/alternative — a readable plain-text part is generated from the final HTML (links kept as "text (URL)", entities decoded, tracking pixel dropped) and attached as PHPMailer's AltBody, unless the template or another plugin already defines its own text part. The HTML part and its open/click tracking are untouched.
+* Fixed: the deliverability audit's DKIM check now also detects delegated DKIM published behind a CNAME (for example Hostinger's hostingermail-a/b/c selectors), instead of only looking for a TXT record on a few selectors, and its text/plain check now reflects that emails are sent as multipart.
+
+= 1.0.222 =
+* Fixed: the welcome tour popup now keeps the suite's content padding, so no text or control touches the popup edges.
+* Improved: tour navigation is now icon buttons with tooltips (skip, back, next, finish) with a visible progress bar, and buttons that do not apply to the current step stay hidden.
+* Improved: the tour now configures the plugin for real — sender name and email and the SMTP settings are editable inside the steps and saved by AJAX, so MailPN is ready to send when the tour ends.
+* Improved: the final "Complete the suite" step only lists the PN suite plugins published on WordPress.org, each with its live status and one-click install and activate.
+
+= 1.0.221 =
+* Improved: the Activity history block on the settings page now renders in the same card format as the Suite Pro block — a bordered card with its title and content inside — instead of a loose heading above the text.
+
+= 1.0.220 =
+* Fixed: accessibility (WCAG 2.4.3 / 4.1.2) — the shared table component's side drawers (search, sort and filter) are now modal dialogs: they carry aria-modal, move focus inside when opened, trap Tab while open and return focus to the toolbar button that opened them when they close.
+
+= 1.0.219 =
+* Fixed: French wording in the SMTP setup instructions — «Définissez éventuellement» now reads «Définissez, le cas échéant», the natural French for "if needed".
+
+= 1.0.218 =
+* Improved: the queue status popup footer is now a compact transport player with three larger buttons: resume (play), pause and stop. The button matching the current queue state is shown faded and disabled, so the state reads at a glance. Stop is new: unlike pause, which keeps the queue intact, stop halts sending and cancels every pending email. Closing the popup lives in its header close control, as in the rest of the suite.
+* Improved: "Load more" in the queue status popup is now a plain text link on the "Showing X of Y pending emails" line instead of a button.
+
+
+= 1.0.217 =
+* Fixed: a failed send attempt no longer counts as "already sent" for once-only and one-time emails. When the mail relay rejected a send (for example a rate-limit reply), the error record blocked every later retry to that recipient; the once-only rule now only counts successful sends, so queued retries go through once the relay accepts mail again. The same fix applies to A/B subject tests: a held recipient whose sample send failed is no longer skipped when the winning subject is sent.
+
+
+= 1.0.216 =
+* Fixed: the activity history viewer now returns a single valid response when filtering, searching or paging the history table.
+
+
+= 1.0.215 =
+* Fix: the floating queue status button sent the wrong security nonce on wp-admin screens outside MailPN, so WordPress rejected the request and the status popup never opened. A sibling plugin publishes its own mailpn_ajax compatibility object with the legacy nonce, and its assignment is the one the browser kept. The button now uses its own localized configuration on its own script handle, so no other plugin can overwrite it.
+* Improved: the queue status popup now uses the suite popup structure with a fixed header and footer and a scrolling body. Its footer actions are icon buttons with tooltips (pause or resume the queue, and close), like the standard suite bottom bar.
+* Improved: queue errors are shown in a suite popup with styled buttons (including Retry after a failed load) instead of native browser alerts.
+
+= 1.0.214 =
+* Fix: the consecutive errors circuit breaker could stay disabled forever when the limit setting had been saved empty, because the stored value then read as 0, which the breaker treats as "no limit". An empty or invalid stored limit now falls back to the default of 10, so the queue pauses as documented when sends keep failing.
+* Fix: temporary SMTP rejections (relay rate limiting, SMTP 450/451/452 replies, a refused MAIL FROM command) now pause the queue immediately and keep the current recipient queued for a later retry, instead of dropping recipients one by one while the relay refuses everything.
+* Fix: the floating queue status button is now truly centred on the page (its pulse animation overrode the centring transform) and its background uses the site's configured MailPN colour.
+
+= 1.0.213 =
+* * New: activity history. The plugin can now record the actions carried out through it (settings changes and created, edited, deleted or status-changed items) in its own database table, with a viewer on the settings page. Enable it in Settings > System; the setup guide suggests it too.
+
+
+= 1.0.212 =
+* Fix: the floating queue status button printed on every wp-admin screen without its stylesheet or script, so it rendered unstyled and did not respond outside MailPN screens. Its assets now load wherever the button appears, and its behaviour lives in a dedicated script (mailpn-queue-float.js) instead of the main front-end bundle.
+
+= 1.0.211 =
+* New: shared suite onboarding. The setup guide now saves your progress so you can leave and resume, and its final "Complete the suite" step lists the other PN plugins with one-click install and activation.
+
+
+= 1.0.210 =
+* Fixed: the WordPress media selector now opens in front of the plugin popups instead of behind them, so image fields inside popups work on mobile; media frames are created once and reused instead of stacking a new modal on each click, so selecting an image closes the selector with a single close.
+
+= 1.0.209 =
+* Fix: the send path itself now applies the same notification-preference rule as the audience and queue gates (1.0.208): a missing preference means the legacy default (the user receives); only an explicitly saved off preference blocks the send. Without this, queued legacy recipients were dequeued unsent at send time.
+
+= 1.0.208 =
+* Fix: campaign audience and queue gates now treat a missing notification preference as the legacy default (the user receives), exactly as the Phase 2 policy already stated; only an explicitly saved off preference, an opt-out, a pending double opt-in or a suppressed address blocks a campaign send.
+
+= 1.0.207 =
+* Fix: email click tracking now writes every click to the tracking table the dashboard reads (it only wrote post meta before, so click statistics always showed zero), and the dashboard click queries were aligned to the table's real columns.
+
+= 1.0.206 =
+* Settings screen: a discreet invitation to rate the plugin on WordPress.org now closes the Suite Pro section at the bottom of the settings screen. No popups, no notices and no reminders: just a link, there when you want it.
+
+
+= 1.0.205 =
+* Statistics dashboard: the tables in the statistics popups (emails sent, opened, clicked, bounced and unsubscribed, plus the pending scheduled emails popup) now use the shared suite table component, with server-side sorting, search and pagination at 20 rows per page instead of a fixed list of the latest 50. Columns, texts, the View action and permissions are unchanged, and the tables follow the period selected on the dashboard.
+
+= 1.0.204 =
+* The shared table component fallback now renders the suite's minimalist table pattern (the one the CRM's Clients and Organizations screens use): an icon-only toolbar where Search, Sort and Filter each open their own side drawer, with a clear-all action in the Filter drawer and sorting also available from the column titles.
+
+= 1.0.203 =
+* The Suite Pro section at the bottom of the settings screen now shows the licence state stored on this site: status, plan, sites in use and, when the licence has an expiry date, a days-remaining counter with the expiry date. A lifetime licence says so, and a site where no licence has been activated yet says that instead of showing an invented date.
+
+
+= 1.0.202 =
+* Seasonal decorations: about a third of the snow-capped buttons now grow a small tongue of snow hanging below the strip, icon-only buttons and text-only links stay bare, and the falling snow layer also falls in the administration on the suite's own screens, under the same seasonal settings.
+
+= 1.0.201 =
+* The Unread pill in the profile popup's email notifications no longer has a filled background: it is transparent, with its icon and text in the main colour and the subject still bold, so the read state stays clear at a glance without shouting. The Read pill is transparent too, in muted grey, to match. The mark as read/unread icon buttons are now exact squares, so their hover background is a perfect circle instead of a vertical ellipse on touch screens.
+
+= 1.0.200 =
+* Seasonal decorations: the Santa stocking artwork on the Christmas popups has been cleaned of every trace of its source watermark across the whole drawing (hat, cuff, body, toe and heel), keeping its colours, polka dots, shading and transparency.
+
+= 1.0.199 =
+* Simpler email notifications in the profile popup: the list is now flat and full width, with no expand step, no nested boxes and no indent guides. The send date and the delivery status are gone; each notification shows only its read state (a filled Unread pill in the main colour, a muted Read pill once read, following the existing rule that an opened email counts as read), its subject and the message itself in plain text right under the subject. Only a long message is shortened, with a single See more toggle that reveals the rest inline.
+
 = 1.0.198 =
 * Seasonal decorations: the Santa stocking on the Christmas popups is now half the size and hangs fully visible inside the top-left corner of the popup, and the stocking artwork has been cleaned so its red body is smooth and even.
 
@@ -528,140 +724,3 @@ For developer support, visit the plugin's support forum or contact: info@padrese
 
 = 1.0.191 =
 * Seasonal decorations: the snow piles on buttons, floating tabs and section headers are now bigger comic-style mounds with a darker outline and a soft shadow, clearly visible on light backgrounds too, and the Christmas gifts picture now has a transparent background instead of the white box.
-
-
-= 1.0.190 =
-* Forms: the file, image, video and audio upload fields now use an intuitive drop zone (click to choose or drag and drop) with a per-file row showing a type icon, name and size, and minimalist Material icon actions to replace or remove each file. Dropped files upload right away with the shared Data loader while they are sent. Field names, stored values and field configuration are unchanged.
-* Rename plugin from "Mailing Manager - PN" to "MailPN - Newsletter & Email Marketing" and update short description
-* Rename admin labels: "Mail templates" to "Campaigns" and "Mail records" to "Sendings" throughout the UI
-* Add explicit "Email subject" meta field (mailpn_subject) to campaigns, falling back to campaign title when empty
-* Add Subject column to Campaigns and Sendings list tables
-* Add AI layer (class-mailpn-ai.php): WordPress Abilities pn/campaign-stats, pn/subscriber-add and pn/suppression-check, REST endpoints under pn/v1 namespace, suite-wide discovery at /wp-json/pn/v1/abilities, OpenAPI 3.0 document at /wp-json/pn/v1/openapi.json, signed outgoing webhooks (subscriber.unsubscribed, email.bounced) with HMAC SHA-256, virtual /llms.txt for AI search engines, and master on/off switch
-* Add campaign features (class-mailpn-features.php): automatic UTM parameters on campaign links, WooCommerce revenue attribution with signed first-party cookie and Revenue by campaign report, and A/B subject testing with sample split, winning metric selection and cron-based evaluation
-* Move Campaign features from standalone submenu page into a section inside the MailPN settings page, with redirect shim for the retired page URL
-* Add dynamic segments, preference center, double opt-in and automation triggers (class-mailpn-phase2.php): multi-condition segments (list/tag/role/engagement/WooCommerce/consent) recalculated at send time, signed Manage email preferences link with [mailpn-preferences] shortcode, optional double opt-in for [mailpn-subscribe] form with configurable link expiry, and pn_automation_trigger action for campaign events
-* Add inline segment builder inside the campaign editor: create a new segment without leaving the campaign screen, with live subscriber count and automatic selection in the distribution dropdown
-* Add multichannel suite notifications (class-mailpn-multichannel.php): deliver via email, Telegram Bot API, WhatsApp Cloud API and Twilio-compatible SMS from the shared pn_notification_event action, with per-user per-channel preferences, WP-Cron queue with backoff retries, privacy-light send log and test mode
-* Move Notification channels settings from standalone page into a section inside the MailPN settings page
-* Add decode_entities() to multichannel providers: HTML entities are decoded before Telegram, WhatsApp and SMS send
-* Add suppression list (class-mailpn-suppression.php): database table for hard bounces, complaints, unsubscribes and manual entries checked at queue time and send time, soft bounces suppressed after 3 occurrences
-* Add encrypted at-rest storage for API keys and SMTP password (class-mailpn-secrets.php) using sodium_crypto_secretbox with safe plaintext fallback
-* Add BasePN tables fallback (class-mailpn-tables-fallback.php) loaded lazily when BasePN is not installed
-* Add pre-send review popup in campaign editor: summary of recipients, subject, from address, distribution, type and schedule before confirming the send
-* Add "Simulate send" button in campaign editor: displays the same review summary in read-only mode without actually sending
-* Rename the classic editor publish button to "Send the email" for campaigns
-* Add "Content shortcodes" meta box in campaign editor with copy buttons
-* Add WooCommerce product buyers and product category buyers as campaign distribution options
-* Add lazy-loading settings sections: collapsible sections render headers with loaders on initial page load; fields are fetched via AJAX on first open
-* Add import system with 4-step wizard (select data, configure list-to-role mapping, batch progress with real-time counters, summary) for ActiveCampaign, Mailchimp, MailPoet, Klaviyo, and Brevo
-* Add Imports settings section with enable checkbox, API credentials, and import page link per platform
-* Add MAILPN_Import_ActiveCampaign class with API request, test connection, fetch contacts/campaigns/lists/tags, import contact, import campaign as draft template, assign lists and tags
-* Add MAILPN_Import_Mailchimp class with datacenter extraction, Basic Auth, deduplicated members across audiences, campaign HTML content, contact-specific tags
-* Add MAILPN_Import_MailPoet class using local PHP API for subscribers and direct wpdb query for newsletters with recursive JSON body parsing
-* Add MAILPN_Import_Klaviyo class with cursor-based pagination, campaign HTML via campaign-messages-to-template chain, profile list membership lookup
-* Add MAILPN_Import_Brevo class with offset-based pagination, contacts with listIds, campaigns with htmlContent, contact attributes fetch
-* Add 25 AJAX handlers for import operations (5 per platform) all enforcing manage_options capability
-* Register mailpn_list custom post type for distribution lists
-* Add distribution lists management UI with create, view members, delete, and remove member functionality
-* Add source badge CSS classes per import platform (manual, ActiveCampaign, Mailchimp, MailPoet, Klaviyo, Brevo)
-* Add bounce rate and unsubscribe rate dashboard widgets with time-series charts, popup detail tables, and percentage calculations
-* Track unsubscribes in the subscription handler with _mailpn_unsubscribed and _mailpn_unsubscribed_at post meta
-* Add bounced bar chart canvas and bounced dataset to the combined dashboard line chart
-* Add config summary blocks (SMTP, Email Mechanics, Email Contents) above the settings form with collapsible toggle and active/inactive indicators
-* Add mailpn_show_tutorial checkbox setting under System to control tutorial display
-* Add "Replay tutorial" button in settings footer
-* Pre-fill From name and From email from site name and admin email when left empty
-* Add empty states with call to action for Distribution Lists and campaign dashboard
-* Add recommended plugins modal listing the full PN suite with install/activate/active state
-* Add dashboard quick navigation links with draft count highlight
-* Add time window date display (Scheduled/Expires) in the mail list status column
-* Rebrand tutorial title to "Welcome to MailPN" with updated feature list
-* Fix open redirect vulnerability in click tracking: add HMAC token verification via wp_hash() and validate redirect URL scheme
-* Fix IP spoofing in click tracking: only use REMOTE_ADDR, remove spoofable headers, validate with filter_var
-* Add signed open-tracking pixel with HMAC tokens and 30-day compatibility window for pre-update emails
-* Add 90-day expiration and constant-time token validation for view-in-browser links
-* Split single nonce into three context-specific nonces (public, user, admin) with legacy nonce accepted during transition
-* Add capability checks to four previously unprotected admin AJAX handlers
-* Add capability gate on the private AJAX dispatcher with manage_options default
-* Add user meta allowlist in AJAX nopriv handler restricting update_user_meta() to six permitted keys
-* Add path traversal prevention in scanner file reader validating resolved path stays within WP_PLUGIN_DIR
-* Add nonce verification to update_cart_timestamp() and ajax_dashboard_stats_period()
-* Exclude API keys and SMTP password from settings export and ignore them on import
-* Validate ActiveCampaign API URL host before sending the API key
-* Remove all PHP variable variables (${$key}) across AJAX handlers, replacing with safe array access
-* Add type checking (is_string()) before sanitize_text_field() calls and sanitize $_GET parameters with sanitize_key()
-* Replace extract(shortcode_atts()) with direct $atts array access in four shortcode functions
-* Replace unserialize() with maybe_unserialize() for attachment paths in mailing
-* Remove Gmail-specific SSL verification disable block from SMTP configuration
-* Add RFC 8058 one-click unsubscribe with signed tokens that work without login
-* Add List-Unsubscribe header using signed HMAC tokens supporting both user-based and email-based recipients
-* Move update_option('mailpn_queue') out of the per-user foreach loop in queue processing, saving once after all users
-* Prioritize non-timed emails over timed emails in queue processing order
-* Replace double get_option() calls with single calls using default parameter across four rate-limit settings
-* Eliminate duplicate get_post_meta(), get_user_meta(), and get_option() calls in forms builder and select input builder
-* Replace current_time('timestamp') calls with time() across cron, user functions and notifications manager
-* Add while loop iteration limit (50) to welcome email cron processing to prevent infinite loops
-* Add null checks for get_user_by() and get_userdata() return values before accessing ->ID
-* Add role validation with wp_roles()->is_role() before add_role() in user insertion
-* Replace hardcoded $new_post_author = 1 with get_current_user_id() ?: 1 in post duplication
-* Sanitize $_REQUEST['post'] with absint() and $_GET['post_type'] with sanitize_key()
-* Change loose comparisons (==) to strict (===) for get_option() checks and notification ownership checks
-* Make Polylang update_option('polylang') conditional: only write when post types or taxonomies are not already registered
-* Remove duplicate body_class filter registration
-* Strip HTML tags from mailpn_rec post content using wp_strip_all_tags() while preserving full HTML in mailpn_rec_content meta
-* Unwrap outer wp-block-buttons container div after Gutenberg button processing to prevent layout inheritance in email clients
-* Replace div-based button wrapper with table-based layout for better email client compatibility in Gutenberg button processing
-* Add inline styles (font-family, font-size, color, line-height) to all p and li tags in email content for consistent rendering
-* Validate $group_format against an allow-list of MySQL DATE_FORMAT strings before SQL interpolation in dashboard chart queries
-* Add conditional front-end asset loading: CSS/JS only load on pages containing a MailPN shortcode, block or form
-* Add conditional admin asset loading: scripts only load on MailPN-specific screens
-* Add loading spinner next to Save button during AJAX save request with button disabled state
-* Move log files into protected /mailpn-logs/ subdirectory with .htaccess and index.php protection
-* Move log file paths from WP_CONTENT_DIR to wp_upload_dir()['basedir']
-* Change current_user_can('administrator') to current_user_can('manage_options') in three debug shortcodes
-* Remove action and method from KSES form tag allowlist
-* Add mailpn_esc_html() and mailpn_esc_attr() global JavaScript utility functions for XSS prevention
-* Escape all server-returned data in admin error list popup, deliverability check results, test email results, scanner results, media library handlers, queue popup HTML, and success/error popups
-* Fix broken error handler in "mark all read" AJAX call
-* Escape output in notifications manager: replace _e() with esc_html_e(), wrap _n() output in esc_html()
-* Escape $mailpn_template_css with wp_strip_all_tags() inside email style tag
-* Wrap dashboard popup HTML content in wp_kses_post()
-* Replace string concatenation inside __() with sprintf() and positional placeholders across all translation strings
-* Add translators comments before all translation function calls containing format placeholders (~90 instances across 13 files)
-* Rewrite uninstall.php with complete cleanup: remove custom posts, options, user meta, capabilities, cron schedules, log files, custom tables, and flush rewrite rules
-* Replace rmdir() with $wp_filesystem->rmdir() in uninstall.php
-* Bundle Chart.js v4.4.7 and v3.9.1 locally replacing CDN enqueue URLs
-* Bundle Material Icons Outlined icon font locally replacing Google Fonts CDN
-* Add ABSPATH direct access protection to admin and public display templates
-* Replace all PHP date() calls with gmdate()
-* Replace unlink() with wp_delete_file() in debug log clearing functions
-* Replace hardcoded padresenlanube.com URL with MAILPN_URL constant for menu icon SVG
-* Remove Comments support from campaign post type
-* Remove devtools/loader.php from distribution
-* Remove .gitignore and nul files from the plugin distribution
-* Add file_exists() guard for Phase2 and Multichannel require_once calls
-* Mobile/tablet usability improvements (360/768/1024px): horizontal scrolling tabs, 44px touch targets, 16px form fields on phones, scrollable tables, full-screen popups on phones with safe-area padding, contrast fixes
-* Add visible keyboard focus and aria-labels on icon-only buttons for accessibility
-* Cache pn/campaign-stats REST response in a 2-minute transient
-* PN suite menu position 80.2 for consistent sidebar ordering
-* Add Suite Pro section at the bottom of Settings screen
-* Remove Visual Flow editor and its AJAX handlers
-* Add pre-send review popup with mailpn-send-review.js
-* Add lazy-loading settings with mailpn-settings-lazy.js
-* Add mailpn_attachments_paths attribute for external plugin attachments on [mailpn-sender]
-* Fix popup display: change wrapper from width:100% to fit-content, fix dark overlay, fix duplicate close buttons
-* Fix HTML email wrapping: detect Content-Type text/html to skip escaping, extract body content from full HTML documents
-* Add "View in browser" link in email footer with unique token per email, served via REST API endpoint
-* Add Plugin Email Scanner under Mechanics: scans all active plugins for [mailpn-sender] and mailpn_queue_add() calls
-* Add Design subsection under System with 8 color pickers and custom CSS textarea
-* Add device frame to design live preview: desktop frame with traffic light dots, mobile frame with notch bar
-* Add auto-delete old mail records: daily cron removes mailpn_rec posts older than configurable days
-* Add mailpn_build_mail_diagnostic() with detailed send failure diagnostics
-* Add time window enforcement for email templates: skip sending before start date or after end date
-* Replace hardcoded CSS values in email template with token placeholders for reliable design setting injection
-* Add responsive improvements to email template: img max-width, td word-wrap, viewport initial-scale
-* Fix Gutenberg button color extraction using negative lookbehind regex to avoid matching color inside background-color
-* Merge custom Gutenberg button styles by replacing matching properties instead of appending
-* Fall back to links color for button background when empty or white, preventing invisible buttons
-* Updated translations for Asturian, Catalan, Spanish, Basque, Galician, Italian, and Portuguese
-* Fix memory exhaustion on settings page role manager: replace full WP_User loading with IDs-only role query

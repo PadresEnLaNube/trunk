@@ -1,0 +1,5471 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Filkers WooCommerce Marketing\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-07-31 14:12+0000\n"
+"PO-Revision-Date: 2026-12-28 07:00+0100\n"
+"Last-Translator: \n"
+"Language-Team: Español\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: filkers\n"
+"X-Generator: PN suite i18n batch (machine first pass) 2026-12-28\n"
+"X-Loco-Version: 2.8.9; wp-7.1.2; php-8.3.33\n"
+
+msgid "\""
+msgstr "\""
+
+msgid "%d click"
+msgid_plural "%d clicks"
+msgstr[0] "%d 点击次数"
+
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d天"
+
+msgid "%d day ago"
+msgid_plural "%d days ago"
+msgstr[0] "%d 几天前"
+
+msgid "%d days"
+msgstr "%d天"
+
+msgid "%d emails pending in queue"
+msgstr "%d 队列中待处理的电子邮件"
+
+msgid "%d error occurred during sending."
+msgid_plural "%d errors occurred during sending."
+msgstr[0] "发送过程中发生 %d 错误。"
+
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d小时"
+
+msgid "%d hour ago"
+msgid_plural "%d hours ago"
+msgstr[0] "%d 小时前"
+
+msgid "%d hours"
+msgstr "%d小时"
+
+msgid "%d min"
+msgstr "%d 分钟"
+
+msgid "%d minute ago"
+msgid_plural "%d minutes ago"
+msgstr[0] "%d 分钟前"
+
+msgid "%d month"
+msgid_plural "%d months"
+msgstr[0] "%d个"
+
+msgid "%d recipients"
+msgstr "%d 收件人"
+
+msgid "%d sent"
+msgstr "%d 已发送"
+
+msgid "%d user"
+msgid_plural "%d users"
+msgstr[0] "%d 用户"
+
+msgid "%d user(s) have been assigned the %s role."
+msgstr "%d 用户已被分配 %s 角色。"
+
+msgid "%d user(s) have been removed from the %s role."
+msgstr "%d 用户已从 %s 角色中删除。"
+
+msgid "%d week"
+msgid_plural "%d weeks"
+msgstr[0] "%d周"
+
+msgid "%s hour"
+msgid_plural "%s hours"
+msgstr[0] "%s小时"
+
+msgid "%s minute"
+msgid_plural "%s minutes"
+msgstr[0] "%s 分钟"
+
+msgid "%s slug"
+msgstr "%s 蛞蝓"
+
+msgid "(dynamic)"
+msgstr "（动态）"
+
+msgid "(from mail template)"
+msgstr "（来自邮件模板）"
+
+msgid "... and %d more"
+msgstr "...以及 %d 更多"
+
+msgid "1 year"
+msgstr "1年"
+
+msgid "24 h"
+msgstr "24小时"
+
+msgid "30 days"
+msgstr "30天"
+
+msgid "7 days"
+msgstr "7天"
+
+msgid "[%s] Email sending stopped due to consecutive errors"
+msgstr "[%s] 电子邮件发送因连续错误而停止"
+
+msgid "Abandoned Cart"
+msgstr "废弃的购物车"
+
+msgid "Abandoned cart email"
+msgstr "废弃的购物车电子邮件"
+
+msgid "Accept and resend"
+msgstr "接受并重新发送"
+
+msgid "Account verification code"
+msgstr "账户验证码"
+
+msgid "Action"
+msgstr "行动"
+
+msgid "Actions"
+msgstr "行动"
+
+msgid "Activate"
+msgstr "激活"
+
+msgid "Activating..."
+msgstr "激活..."
+
+msgid "Active"
+msgstr "活跃"
+
+msgid "Active — triggered automatically by events."
+msgstr "活动 — 由事件自动触发。"
+
+msgid ""
+"Add a TXT record to your DNS: \"v=spf1 mx a ~all\" or contact your hosting "
+"provider to configure SPF."
+msgstr "将 TXT 记录添加到您的 DNS：“v=spf1 mx a ~all”或联系您的托管提供商来配置 SPF。"
+
+msgid "Add audio"
+msgstr "添加音频"
+
+msgid "Add audios"
+msgstr "添加音频"
+
+msgid "Add custom CSS rules for the plugin front-end elements."
+msgstr "为插件前端元素添加自定义 CSS 规则。"
+
+msgid "Add element"
+msgstr "添加元素"
+
+msgid "Add file"
+msgstr "添加文件"
+
+msgid "Add files"
+msgstr "添加文件"
+
+msgid "Add image"
+msgstr "添加图片"
+
+msgid "Add images"
+msgstr "添加图片"
+
+msgid "Add legal information and company details"
+msgstr "添加法律信息和公司详细信息"
+
+msgid "Add New Mail category"
+msgstr "添加新邮件类别"
+
+msgid "Add new Mail record"
+msgstr "添加新邮件记录"
+
+msgid "Add New Mail Record category"
+msgstr "添加新邮件记录类别"
+
+msgid "Add new Mail template"
+msgstr "添加新邮件模板"
+
+msgid "Add video"
+msgstr "添加视频"
+
+msgid "Add videos"
+msgstr "添加视频"
+
+msgid "Advanced Header Analysis"
+msgstr "高级标头分析"
+
+msgid "Advanced Header Analysis (Optional)"
+msgstr "高级标头分析（可选）"
+
+msgid "AJAX type not specified"
+msgstr "未指定 AJAX 类型"
+
+msgid ""
+"All design changes are reflected instantly in both desktop and mobile views."
+msgstr "所有设计更改都会立即反映在桌面和移动视图中。"
+
+msgid "All done! You have been unsubscribed."
+msgstr "全部完成！您已取消订阅。"
+
+msgid "All Mail categories"
+msgstr "所有邮件类别"
+
+msgid "All Mail Record categories"
+msgstr "所有邮件记录类别"
+
+msgid "All Mail records"
+msgstr "所有邮件记录"
+
+msgid "All Mail templates"
+msgstr "所有邮件模板"
+
+msgid "All mail templates"
+msgstr "所有邮件模板"
+
+msgid "All mail types"
+msgstr "所有邮件类型"
+
+msgid "All rights reserved"
+msgstr "保留所有权利"
+
+msgid "All time"
+msgstr "所有时间"
+
+msgid "All users"
+msgstr "所有用户"
+
+msgid "All-time trend"
+msgstr "历史趋势"
+
+msgid ""
+"Allow specific email addresses to receive emails even if their domain is "
+"excluded."
+msgstr "允许特定电子邮件地址接收电子邮件，即使其域被排除。"
+
+msgid ""
+"Also there are new contents to be published in the future and sent by email."
+msgstr "未来还有新的内容会发布并通过电子邮件发送。"
+
+msgid "Alternative background color"
+msgstr "替代背景颜色"
+
+msgid "Alternative border color"
+msgstr "替代边框颜色"
+
+msgid "Alternative color"
+msgstr "替代颜色"
+
+msgid "An error has occurred. Please try again in a few minutes."
+msgstr "发生错误。请几分钟后重试。"
+
+msgid "An error occurred while checking the Mail."
+msgstr "检查邮件时发生错误。"
+
+msgid "An error occurred while getting the errors list."
+msgstr "获取错误列表时发生错误。"
+
+msgid "An error occurred while resending the errors."
+msgstr "重新发送错误时发生错误。"
+
+msgid "An error occurred while resending the mail."
+msgstr "重新发送邮件时发生错误。"
+
+msgid "Analyze Headers"
+msgstr "分析标头"
+
+msgid ""
+"Analyze your email configuration to ensure maximum deliverability and avoid "
+"spam filters. This tool checks DNS records (SPF, DKIM, DMARC), blacklists, "
+"and email content."
+msgstr ""
+"分析您的电子邮件配置以确保最大的送达率并避免垃圾邮件过滤器。该工具检查 DNS 记录（SPF、DKIM、DMARC）、黑名单和电子邮件内容。"
+
+msgid "Analyzing email configuration..."
+msgstr "正在分析电子邮件配置..."
+
+msgid "and spacing to match your brand."
+msgstr "和间距以匹配您的品牌。"
+
+msgid "Any content you publish in the post type selected will be sent."
+msgstr "您以所选帖子类型发布的任何内容都将被发送。"
+
+msgid "Are you sure you want to clear the error log?"
+msgstr "您确定要清除错误日志吗？"
+
+msgid ""
+"Are you sure you want to hide the banner image? You can re-enable it in "
+"System settings."
+msgstr "您确定要隐藏横幅图像吗？您可以在系统设置中重新启用它。"
+
+msgid "Are you sure you want to remove this email from the queue?"
+msgstr "您确定要从队列中删除这封电子邮件吗？"
+
+msgid ""
+"Are you sure you want to resume the queue? Make sure you have fixed the "
+"issue that caused the errors."
+msgstr "您确定要恢复队列吗？ Make 确保您已解决导致错误的问题。"
+
+msgid "Assign %s Role"
+msgstr "分配 %s 角色"
+
+msgid "Atleast 8 Character"
+msgstr "至少 8 个字符"
+
+msgid "Auto-delete old mail records"
+msgstr "自动删除旧邮件记录"
+
+msgid ""
+"Automatically checks your email configuration including DNS records (SPF, "
+"DKIM, DMARC, MX), SMTP settings, and sender configuration. Provides a "
+"deliverability score (0-100) and specific recommendations for improving "
+"email delivery and avoiding spam filters."
+msgstr ""
+"自动检查您的电子邮件配置，包括 DNS 记录（SPF、DKIM、DMARC、MX）、SMTP 设置和发件人配置。提供送达率分数 (0-100) "
+"以及改进电子邮件送达和避免垃圾邮件过滤器的具体建议。"
+
+msgid ""
+"Automatically delete mail records older than the specified number of days to"
+" save database space."
+msgstr "自动删除早于指定天数的邮件记录以节省数据库空间。"
+
+msgid ""
+"Automatically wrap all WooCommerce emails (order confirmations, shipping "
+"notifications, etc.) with the MailPN email template. Requires WooCommerce "
+"plugin to be active. Adds header/footer, applies custom styling, and logs "
+"all sends."
+msgstr ""
+"使用 MailPN 电子邮件模板自动包装所有 WooCommerce 电子邮件（订单确认、发货通知等）。需要 WooCommerce "
+"插件处于活动状态。添加页眉/页脚、应用自定义样式并记录所有发送。"
+
+msgid ""
+"Automatically wrap all WordPress core emails (password change, email change,"
+" admin notifications, etc.) with the MailPN email template. Adds "
+"header/footer, makes links clickable, removes [Site Name] from subjects, and"
+" logs all sends."
+msgstr ""
+"使用 MailPN 电子邮件模板自动包装所有 WordPress "
+"核心电子邮件（密码更改、电子邮件更改、管理员通知等）。添加页眉/页脚，使链接可点击，从主题中删除 [Site Name]，并记录所有发送。"
+
+msgid "Back"
+msgstr "返回"
+
+msgid "Background color for buttons in emails. Default: #2271b1"
+msgstr "电子邮件中按钮的背景颜色。默认值：#2271b1"
+
+msgid "Background color for email footer section. Default: #ffffff (white)"
+msgstr "电子邮件页脚部分的背景颜色。默认值：#ffffff（白色）"
+
+msgid "Background color for email header section. Default: #ffffff (white)"
+msgstr "电子邮件标题部分的背景颜色。默认值：#ffffff（白色）"
+
+msgid "Background color for the email content. Default: #ffffff (white)"
+msgstr "电子邮件内容的背景颜色。默认值：#ffffff（白色）"
+
+msgid "Base font size for desktop email viewing. Default: 14px"
+msgstr "桌面电子邮件查看的基本字体大小。默认值：14 像素"
+
+msgid ""
+"Base font size for mobile email viewing (screens under 600px). Default: 14px"
+msgstr "移动电子邮件查看的基本字体大小（屏幕低于 600 像素）。默认值：14 像素"
+
+msgid "Based on current rate limit:"
+msgstr "基于当前的速率限制："
+
+msgid "Batch"
+msgstr "批次"
+
+msgid "Blacklist Check"
+msgstr "黑名单检查"
+
+msgid ""
+"Border radius for buttons. 0 = square, higher values = more rounded. "
+"Default: 4px"
+msgstr "按钮的边框半径。 0 = 方形，较高的值 = 更圆润。默认值：4 像素"
+
+msgid "Button Background Color"
+msgstr "按钮背景颜色"
+
+msgid "Button Border Radius (px)"
+msgstr "按钮边框半径（px）"
+
+msgid "Button Example"
+msgstr "按钮示例"
+
+msgid "Button Text Color"
+msgstr "按钮文字颜色"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Changes will be reflected in"
+msgstr "变化将反映在"
+
+msgid "Check Deliverability"
+msgstr "检查送达率"
+
+msgid ""
+"Check our documentation or use the tooltips throughout the interface for "
+"guidance."
+msgstr "查看我们的文档或使用整个界面的工具提示来获取指导。"
+
+msgid "Clear Log"
+msgstr "清除日志"
+
+msgid "Clearing..."
+msgstr "清算..."
+
+msgid "Click \"Open Mail-Tester\" to get a unique test email address"
+msgstr "单击“打开邮件测试器”以获取唯一的测试电子邮件地址"
+
+msgid ""
+"Click \"Resend errors\" button below to retry sending to all failed "
+"recipients."
+msgstr "单击下面的“重新发送错误”按钮可重试发送给所有失败的收件人。"
+
+msgid "Click rate (%s)"
+msgstr "点击率（%s）"
+
+msgid "Click Statistics"
+msgstr "点击统计"
+
+msgid "Click tracking table not available."
+msgstr "单击跟踪表不可用。"
+
+msgid "Clicked URL"
+msgstr "点击的网址"
+
+msgid "Clicks"
+msgstr "点击次数"
+
+msgid "Clicks (%s)"
+msgstr "点击次数 (%s)"
+
+msgid "Clicks by URL"
+msgstr "按 URL 的点击次数"
+
+msgid "Clicks Details"
+msgstr "点击详情"
+
+msgid "Close"
+msgstr "关闭"
+
+msgid "Color for links in emails. Default: #2271b1"
+msgstr "电子邮件中链接的颜色。默认值：#2271b1"
+
+msgid "Color schemes"
+msgstr "配色方案"
+
+msgid "Colors"
+msgstr "颜色"
+
+msgid "Configure Email Contents"
+msgstr "配置电子邮件内容"
+
+msgid "Configure Return-Path header for better bounce handling."
+msgstr "配置 Return-Path 标头以更好地处理退回邮件。"
+
+msgid "Configure sender name and email address"
+msgstr "配置发件人姓名和电子邮件地址"
+
+msgid "Configure SMTP host, port, and security"
+msgstr "配置 SMTP 主机、端口和安全性"
+
+msgid ""
+"Configure SMTP in Settings → SMTP Configuration. Use services like Gmail, "
+"SendGrid, or Mailgun for better deliverability."
+msgstr "在设置 → SMTP 配置中配置 SMTP。使用 Gmail、SendGrid 或 Mailgun 等服务来提高交付能力。"
+
+msgid ""
+"Configure SMTP settings to ensure reliable email delivery. Connect to Gmail,"
+" Outlook, or any custom SMTP server."
+msgstr "配置 SMTP 设置以确保可靠的电子邮件传送。连接到 Gmail、Outlook 或任何自定义 SMTP 服务器。"
+
+msgid "Configure the design of the plugin."
+msgstr "配置插件的设计。"
+
+msgid ""
+"Configure the URL slugs for the custom post types registered by this plugin."
+msgstr "为该插件注册的自定义帖子类型配置 URL slugs。"
+
+msgid ""
+"Configure your SMTP server settings for sending emails. To set up SMTP: 1) "
+"Enable SMTP by checking the \"Enable SMTP\" checkbox, 2) Enter your SMTP "
+"Host (e.g., smtp.gmail.com for Gmail, smtp.mail.yahoo.com for Yahoo), 3) Set"
+" the SMTP Port (commonly 587 for TLS or 465 for SSL), 4) Select the Security"
+" type (TLS, SSL, or None), 5) If your server requires authentication, enable"
+" \"SMTP Authentication\" and enter your Username and Password (for Gmail, "
+"you must use an App Password, not your regular password), 6) Optionally set "
+"the From Email and From Name that will appear as the sender. After "
+"configuration, test your settings by sending a test email."
+msgstr ""
+"配置 SMTP 服务器设置以发送电子邮件。要设置 SMTP： 1) 通过选中“启用 SMTP”复选框来启用 SMTP，2) 输入您的 SMTP "
+"主机（例如，Gmail 为 smtp.gmail.com，Yahoo 为 smtp.mail.yahoo.com），3) 设置 SMTP 端口（TLS "
+"通常为 587，SSL 通常为 465），4) 选择安全类型（TLS、SSL 或无），5)如果您的服务器需要身份验证，请启用“SMTP "
+"身份验证”并输入您的用户名和密码（对于 Gmail，您必须使用应用程序密码，而不是常规密码）， 6) "
+"可以选择设置将显示为发件人的发件人电子邮件和发件人名称。配置后，通过发送测试电子邮件来测试您的设置。"
+
+msgid "Configured"
+msgstr "已配置"
+
+msgid "Configured: %s"
+msgstr "配置：%s"
+
+msgid "Consecutive errors"
+msgstr "连续错误"
+
+msgid "Consecutive errors limit"
+msgstr "连续错误限制"
+
+msgid ""
+"Consider adding a text/plain version alongside HTML for better compatibility"
+" and deliverability. Many spam filters prefer multipart emails."
+msgstr "考虑在 HTML 旁边添加文本/纯文本版本，以获得更好的兼容性和可交付性。许多垃圾邮件过滤器更喜欢多部分电子邮件。"
+
+msgid ""
+"Consider disabling \"Enable open tracking\" in Settings → Email mechanics to"
+" improve deliverability. Spam filters penalize JavaScript in emails."
+msgstr "考虑在“设置”→“电子邮件机制”中禁用“启用开放跟踪”以提高送达率。垃圾邮件过滤器对电子邮件中的 JavaScript 进行处罚。"
+
+msgid ""
+"Contact your email provider or hosting to enable DKIM signing. They will "
+"provide DNS records to add to your domain."
+msgstr "请联系您的电子邮件提供商或托管服务以启用 DKIM 签名。他们将提供 DNS 记录以添加到您的域。"
+
+msgid "Contact your hosting provider to configure MX records for your domain."
+msgstr "请联系您的托管提供商为您的域配置 MX 记录。"
+
+msgid "Content"
+msgstr "内容"
+
+msgid "Content from mail template"
+msgstr "邮件模板的内容"
+
+msgid "Content from mail template (queued)"
+msgstr "邮件模板中的内容（已排队）"
+
+msgid "Control sending rates and daily limits"
+msgstr "控制发送速率和每日限制"
+
+msgid "Cookie consent and GDPR compliance."
+msgstr "Cookie 同意和 GDPR 合规性。"
+
+msgid "Copy the email address (e.g., test-xxxxx@srv1.mail-tester.com)"
+msgstr "复制电子邮件地址（例如 test-xxxxx@srv1.mail-tester.com）"
+
+msgid ""
+"Could not detect SPF validation in headers. This might indicate the headers "
+"are incomplete."
+msgstr "无法检测标头中的 SPF 验证。这可能表明标头不完整。"
+
+msgid "CPT Slugs"
+msgstr "CPT 子弹头"
+
+msgid "Create and manage unlimited email templates"
+msgstr "创建和管理无限的电子邮件模板"
+
+msgid "Create email templates under \"Mail\" menu"
+msgstr "在“邮件”菜单下创建电子邮件模板"
+
+msgid "Create new password"
+msgstr "创建新密码"
+
+msgid "Created Date"
+msgstr "创建日期"
+
+msgid "CRM with AI-powered WhatsApp and Instagram chat."
+msgstr "具有 AI 支持的 WhatsApp 和 Instagram 聊天功能的 CRM。"
+
+msgid "Custom CSS"
+msgstr "自定义CSS"
+
+msgid "Custom Email"
+msgstr "自定义电子邮件"
+
+msgid "Custom Password reset email"
+msgstr "自定义密码重置电子邮件"
+
+msgid "Custom reasons to receive email block"
+msgstr "自定义接收电子邮件阻止的原因"
+
+msgid "Customize Email Design"
+msgstr "定制电子邮件设计"
+
+msgid ""
+"Customize the appearance of your emails including fonts, colors, and "
+"formats."
+msgstr "自定义电子邮件的外观，包括字体、颜色和格式。"
+
+msgid "Daily"
+msgstr "每日"
+
+msgid "Date"
+msgstr "日期"
+
+msgid "Date and Time Sent"
+msgstr "发送日期和时间"
+
+msgid "Date and time when email was sent"
+msgstr "发送电子邮件的日期和时间"
+
+msgid "Date sent"
+msgstr "发送日期"
+
+msgid "Date:"
+msgstr "日期："
+
+msgid "Days"
+msgstr "天数"
+
+msgid "Days to keep mail records"
+msgstr "保留邮件记录的天数"
+
+msgid "Default text color for email content. Default: #333333"
+msgstr "电子邮件内容的默认文本颜色。默认值：#333333"
+
+msgid ""
+"Default values are already optimized for good readability on both desktop "
+"and mobile devices."
+msgstr "默认值已针对桌面和移动设备上的良好可读性进行了优化。"
+
+msgid "Delay unit"
+msgstr "延时单元"
+
+msgid "Delay value"
+msgstr "延迟值"
+
+msgid "Deleted user"
+msgstr "已删除用户"
+
+msgid "Deleted user."
+msgstr "已删除用户。"
+
+msgid "Deliverability Analysis"
+msgstr "产能分析"
+
+msgid "Deliverability Score"
+msgstr "交付能力分数"
+
+msgid "Deliverability Test from %s"
+msgstr "%s 的交付能力测试"
+
+msgid "Design"
+msgstr "设计"
+
+msgid "Desktop"
+msgstr "桌面"
+
+msgid "Desktop Font Size (px)"
+msgstr "桌面字体大小（像素）"
+
+msgid "DKIM record found"
+msgstr "找到 DKIM 记录"
+
+msgid "DKIM record not found. DKIM helps prevent email spoofing."
+msgstr "未找到 DKIM 记录。 DKIM 有助于防止电子邮件欺骗。"
+
+msgid "DKIM result not found in headers"
+msgstr "在标头中找不到 DKIM 结果"
+
+msgid "DKIM Result: %s"
+msgstr "DKIM 结果：%s"
+
+msgid ""
+"DKIM signature not detected. Consider enabling DKIM signing for better email"
+" authentication."
+msgstr "未检测到 DKIM 签名。考虑启用 DKIM 签名以实现更好的电子邮件身份验证。"
+
+msgid ""
+"DKIM signature verification failed. Ensure DKIM is properly configured on "
+"your email server."
+msgstr "DKIM 签名验证失败。确保您的电子邮件服务器上正确配置了 DKIM。"
+
+msgid "DMARC not configured. Recommended for better deliverability."
+msgstr "未配置 DMARC。推荐用于更好的交付能力。"
+
+msgid "DMARC policy configured"
+msgstr "DMARC 策略已配置"
+
+msgid "DMARC Result: %s"
+msgstr "DMARC 结果：%s"
+
+msgid "DMARC validation failed. Review your DMARC policy and alignment."
+msgstr "DMARC 验证失败。检查您的 DMARC 政策和一致性。"
+
+msgid "DNS Records"
+msgstr "DNS 记录"
+
+msgid "Draft"
+msgstr "吃水"
+
+msgid "Dynamic content ($%s)"
+msgstr "动态内容 ($%s)"
+
+msgid "Each day"
+msgstr "每一天"
+
+msgid "Each hour"
+msgstr "每小时"
+
+msgid "Each month"
+msgstr "每个月"
+
+msgid "Each new content"
+msgstr "每一个新内容"
+
+msgid "Each week"
+msgstr "每周"
+
+msgid "Each year"
+msgstr "每年"
+
+msgid "Edit audio"
+msgstr "编辑音频"
+
+msgid "Edit audios"
+msgstr "编辑音频"
+
+msgid "Edit file"
+msgstr "编辑文件"
+
+msgid "Edit files"
+msgstr "编辑文件"
+
+msgid "Edit image"
+msgstr "编辑图像"
+
+msgid "Edit images"
+msgstr "编辑图像"
+
+msgid "Edit Mail category"
+msgstr "编辑邮件类别"
+
+msgid "Edit Mail record"
+msgstr "编辑邮件记录"
+
+msgid "Edit Mail Record category"
+msgstr "编辑邮件记录类别"
+
+msgid "Edit Mail template"
+msgstr "编辑邮件模板"
+
+msgid "Edit video"
+msgstr "编辑视频"
+
+msgid "Edit videos"
+msgstr "编辑视频"
+
+msgid ""
+"Effortlessly manage your email campaigns with our WordPress Email Management"
+" Plugin. Schedule, send, and track emails directly from your dashboard to "
+"engage your audience like never before."
+msgstr "使用我们的 WordPress 电子邮件管理插件轻松管理您的电子邮件活动。直接从仪表板安排、发送和跟踪电子邮件，以前所未有的方式吸引受众。"
+
+msgid "Email"
+msgstr "电子邮件"
+
+msgid ""
+"Email added to queue for retry. It will be sent at the next processing "
+"cycle."
+msgstr "电子邮件已添加到队列中以供重试。它将在下一个处理周期发送。"
+
+msgid "Email address"
+msgstr "电子邮件地址"
+
+msgid "Email after purchase"
+msgstr "购买后发邮件"
+
+msgid "Email Background Color"
+msgstr "电子邮件背景颜色"
+
+msgid "Email configuration error"
+msgstr "电子邮件配置错误"
+
+msgid "Email Configuration:"
+msgstr "电子邮件配置："
+
+msgid "Email content"
+msgstr "邮件内容"
+
+msgid "Email content not available."
+msgstr "电子邮件内容不可用。"
+
+msgid "Email contents"
+msgstr "电子邮件内容"
+
+msgid "Email contents after password creation link"
+msgstr "密码创建链接后的电子邮件内容"
+
+msgid "Email contents after reset password link"
+msgstr "重置密码链接后的电子邮件内容"
+
+msgid "Email contents before password creation link"
+msgstr "创建密码之前的电子邮件内容链接"
+
+msgid "Email contents before reset password link"
+msgstr "重置密码链接之前的电子邮件内容"
+
+msgid "Email Deliverability Test"
+msgstr "电子邮件送达率测试"
+
+msgid "Email Design"
+msgstr "电子邮件设计"
+
+msgid "Email distribution"
+msgstr "电子邮件分发"
+
+msgid "Email error log cleared successfully"
+msgstr "电子邮件错误日志已成功清除"
+
+msgid "Email Font Family"
+msgstr "电子邮件字体系列"
+
+msgid "Email Headers"
+msgstr "电子邮件标头"
+
+msgid "Email headers (From, Reply-To, CC, BCC)"
+msgstr "电子邮件标头（发件人、回复、抄送、密件抄送）"
+
+msgid "Email HTML Content"
+msgstr "电子邮件 HTML 内容"
+
+msgid "Email HTML content"
+msgstr "通过电子邮件发送 HTML 内容"
+
+msgid "Email legal address"
+msgstr "电子邮件法定地址"
+
+msgid "Email max width (px)"
+msgstr "电子邮件最大宽度 (px)"
+
+msgid "Email mechanics"
+msgstr "电子邮件机制"
+
+msgid "Email not found."
+msgstr "未找到电子邮件。"
+
+msgid "Email not sent. Errors have been found."
+msgstr "电子邮件未发送。已发现错误。"
+
+msgid "Email Notifications"
+msgstr "电子邮件通知"
+
+msgid "Email plain text content"
+msgstr "电子邮件纯文本内容"
+
+msgid "Email Scanner - Test Email"
+msgstr "电子邮件扫描仪 - 测试电子邮件"
+
+msgid "Email Security & Deliverability"
+msgstr "电子邮件安全性和送达率"
+
+msgid "Email sending failed"
+msgstr "邮件发送失败"
+
+msgid "Email sent by email address."
+msgstr "通过电子邮件地址发送的电子邮件。"
+
+msgid "Email sent from code"
+msgstr "从代码发送的电子邮件"
+
+msgid "Email Statistics"
+msgstr "电子邮件统计"
+
+msgid "Email Subject"
+msgstr "电子邮件主题"
+
+msgid "Email subject line"
+msgstr "电子邮件主题行"
+
+msgid "Email subtitle"
+msgstr "电子邮件字幕"
+
+msgid "Email template is not available or not published"
+msgstr "电子邮件模板不可用或未发布"
+
+msgid "Email Text Content"
+msgstr "电子邮件文本内容"
+
+msgid "Email type"
+msgstr "电子邮件类型"
+
+msgid "Email verification code"
+msgstr "邮箱验证码"
+
+msgid "emails every 10 min"
+msgstr "每 10 分钟发送一封电子邮件"
+
+msgid "emails every 10 minutes"
+msgstr "每 10 分钟发送一封电子邮件"
+
+msgid "emails every ten minutes"
+msgstr "每十分钟发送一封电子邮件"
+
+msgid "Emails opened"
+msgstr "已打开电子邮件"
+
+msgid "Emails opened (%s)"
+msgstr "已打开电子邮件 (%s)"
+
+msgid "Emails sent"
+msgstr "已发送电子邮件"
+
+msgid "emails sent"
+msgstr "已发送电子邮件"
+
+msgid "Emails sent (%s)"
+msgstr "已发送电子邮件 (%s)"
+
+msgid "Emails sent as HTML only"
+msgstr "仅以 HTML 形式发送电子邮件"
+
+msgid "Emails sent every ten minutes"
+msgstr "每十分钟发送一次电子邮件"
+
+msgid "emails/day"
+msgstr "电子邮件/天"
+
+msgid "Enable click tracking"
+msgstr "启用点击跟踪"
+
+msgid "Enable delayed sending"
+msgstr "启用延迟发送"
+
+msgid "Enable if your SMTP server requires authentication."
+msgstr "如果您的 SMTP 服务器需要身份验证，请启用。"
+
+msgid "Enable open tracking"
+msgstr "启用开放跟踪"
+
+msgid "Enable SMTP"
+msgstr "启用 SMTP"
+
+msgid ""
+"Enable SMTP for sending emails instead of using the default mail() function."
+msgstr "启用 SMTP 来发送电子邮件，而不是使用默认的 mail() 函数。"
+
+msgid "Enhance your workflow with these companion plugins."
+msgstr "使用这些配套插件增强您的工作流程。"
+
+msgid "Enter delay value"
+msgstr "输入延迟值"
+
+msgid "Enter email or name..."
+msgstr "输入电子邮件或姓名..."
+
+msgid "Enterprise legal name"
+msgstr "企业法定名称"
+
+msgid "Error activating plugin."
+msgstr "激活插件时出错。"
+
+msgid "Error Details"
+msgstr "错误详细信息"
+
+msgid "Error exporting settings."
+msgstr "导出设置时出错。"
+
+msgid "Error importing settings."
+msgstr "导入设置时出错。"
+
+msgid "Error installing plugin."
+msgstr "安装插件时出错。"
+
+msgid "Error log has been cleared"
+msgstr "错误日志已清除"
+
+msgid "Error Message"
+msgstr "错误信息"
+
+msgid "Error message if email failed to send"
+msgstr "如果电子邮件发送失败，会出现错误消息"
+
+msgid "Error saving form."
+msgstr "保存表单时出错。"
+
+msgid "Estimated completion: %s (%s)"
+msgstr "预计完成：%s (%s)"
+
+msgid "Estimated daily capacity"
+msgstr "预计每日容量"
+
+msgid "Every 10 minutes"
+msgstr "每10分钟一班"
+
+msgid "Everybody will receive"
+msgstr "大家都会收到"
+
+msgid "Exception emails"
+msgstr "例外电子邮件"
+
+msgid "Exception emails addresses"
+msgstr "例外电子邮件地址"
+
+msgid "Exception emails addresses list"
+msgstr "例外电子邮件地址列表"
+
+msgid "Exception emails domains"
+msgstr "例外电子邮件域"
+
+msgid "Exception emails domains list"
+msgstr "例外电子邮件域列表"
+
+msgid "Expires: %s"
+msgstr "过期时间：%s"
+
+msgid "Export settings"
+msgstr "导出设置"
+
+msgid "External Service Test"
+msgstr "外部服务测试"
+
+msgid "External Service Test (Optional)"
+msgstr "外部服务测试（可选）"
+
+msgid "Failed"
+msgstr "失败"
+
+msgid "Failed to send"
+msgstr "发送失败"
+
+msgid "Failed to send test email"
+msgstr "发送测试邮件失败"
+
+msgid "Features included:"
+msgstr "功能包括："
+
+msgid "File"
+msgstr "文件"
+
+msgid "Finish Tutorial"
+msgstr "完成教程"
+
+msgid "First of all, access the url below and use any of these credentials:"
+msgstr "首先，访问下面的 url 并使用以下任一凭据："
+
+msgid "Follow us to keep in touch."
+msgstr "关注我们以保持联系。"
+
+msgid "Font size for H1 headings. Default: 22px"
+msgstr "H1 标题的字体大小。默认值：22 像素"
+
+msgid "Font size for H2 headings. Default: 18px"
+msgstr "H2 标题的字体大小。默认值：18 像素"
+
+msgid "Font size for H3 headings. Default: 16px"
+msgstr "H3 标题的字体大小。默认值：16 像素"
+
+msgid "fonts, sizes, colors"
+msgstr "字体、大小、颜色"
+
+msgid "Footer Background Color"
+msgstr "页脚背景颜色"
+
+msgid "Footer Text Color"
+msgstr "页脚文字颜色"
+
+msgid "Force send now"
+msgstr "立即强制发送"
+
+msgid "Format all WooCommerce emails"
+msgstr "格式化所有 WooCommerce 电子邮件"
+
+msgid "Format all WordPress emails"
+msgstr "格式化所有 WordPress 电子邮件"
+
+msgid "Found"
+msgstr "找到了"
+
+msgid "Found %d email send(s) through mailpn"
+msgstr "发现通过 mailpn 发送 %d 电子邮件"
+
+msgid "From Email (SMTP)"
+msgstr "来自电子邮件 (SMTP)"
+
+msgid "From email not configured or invalid"
+msgstr "来自电子邮件未配置或无效"
+
+msgid "From Name (SMTP)"
+msgstr "发件人姓名 (SMTP)"
+
+msgid "From time to time"
+msgstr "不时"
+
+msgid "From:"
+msgstr "来自："
+
+msgid "Full SMTP configuration and customization"
+msgstr "完整的 SMTP 配置和自定义"
+
+msgid "General plugin settings, slugs, and user roles."
+msgstr "常规插件设置、slugs 和用户角色。"
+
+msgid "Get Started"
+msgstr "开始使用"
+
+msgid "Global Error Log"
+msgstr "全局错误日志"
+
+msgid "Go back to Mail-Tester and click \"Then check your score\" to see results"
+msgstr "返回 Mail-Tester 并单击“然后检查您的分数”以查看结果"
+
+msgid ""
+"Go back to Mail-Tester and click \"Then check your score\" to see your "
+"deliverability report."
+msgstr "返回 Mail-Tester 并单击“然后检查您的分数”以查看您的送达率报告。"
+
+msgid "Go to MailPN templates"
+msgstr "转到 MailPN 模板"
+
+msgid "Go to Settings → Email contents and configure \"From Email\" field."
+msgstr "转到设置 → 电子邮件内容并配置“发件人电子邮件”字段。"
+
+msgid ""
+"Go to Settings → Email contents and configure a valid email address in "
+"\"From Email\" field."
+msgstr "转到设置 → 电子邮件内容并在“发件人电子邮件”字段中配置有效的电子邮件地址。"
+
+msgid "Go to templates"
+msgstr "前往模板"
+
+msgid "H1 Heading Size (px)"
+msgstr "H1 标题大小（像素）"
+
+msgid "H2 Heading Size (px)"
+msgstr "H2 标题大小（像素）"
+
+msgid "H3 Heading Size (px)"
+msgstr "H3 标题大小（像素）"
+
+msgid "Header & Footer"
+msgstr "页眉和页脚"
+
+msgid "Header Background Color"
+msgstr "标题背景颜色"
+
+msgid "Headers"
+msgstr "标头"
+
+msgid "Hello"
+msgstr "你好"
+
+msgid "Hide image"
+msgstr "隐藏图像"
+
+msgid "History"
+msgstr "历史"
+
+msgid "Host is empty"
+msgstr "主机为空"
+
+msgid "Hourly"
+msgstr "每小时"
+
+msgid "Hours"
+msgstr "时间"
+
+msgid "hours"
+msgstr "小时"
+
+msgid "How to get email headers:"
+msgstr "如何获取电子邮件标题："
+
+msgid "How to use Mail-Tester:"
+msgstr "如何使用邮件测试仪："
+
+msgid "https://padresenlanube.com/"
+msgstr "https://padresenlanube.com/"
+
+msgid "https://padresenlanube.com/plugins/mailpn/"
+msgstr "https://padresenlanube.com/plugins/mailpn/"
+
+msgid "ID of the post/page where the email was sent from"
+msgstr "发送电子邮件的帖子/页面的 ID"
+
+msgid ""
+"If enabled, the welcome email will be sent after a specified delay instead "
+"of immediately upon user registration."
+msgstr "如果启用，欢迎电子邮件将在指定的延迟后发送，而不是在用户注册后立即发送。"
+
+msgid ""
+"If multiple welcome emails target the same user through different roles, "
+"only the first priority email will be sent. This prevents users with "
+"multiple roles from receiving duplicate welcome sequences."
+msgstr "如果多封欢迎电子邮件通过不同的角色针对同一用户，则仅发送第一优先电子邮件。这可以防止具有多个角色的用户收到重复的欢迎序列。"
+
+msgid ""
+"If you activate this option the plugin will remove all options on "
+"deactivation. Please, be careful. This process cannot be undone."
+msgstr "如果您激活此选项，插件将删除所有停用选项。请小心。此过程无法撤消。"
+
+msgid ""
+"If you complete this field the contents after the password creation link of "
+"the email will be customized with your information."
+msgstr "如果您填写此字段，电子邮件的密码创建链接后面的内容将根据您的信息进行自定义。"
+
+msgid ""
+"If you complete this field the contents after the reset password link of the"
+" email will be customized with your information."
+msgstr "如果您填写此字段，则电子邮件的重置密码链接后的内容将根据您的信息进行自定义。"
+
+msgid ""
+"If you complete this field the contents before the password creation link of"
+" the email will be customized with your information."
+msgstr "如果您填写此字段，则电子邮件的密码创建链接之前的内容将根据您的信息进行自定义。"
+
+msgid ""
+"If you complete this field the contents before the reset password link of "
+"the email will be customized with your information."
+msgstr "如果您填写此字段，则电子邮件的重置密码链接之前的内容将根据您的信息进行自定义。"
+
+msgid "If you didn't make this request, ignore this email or"
+msgstr "如果您没有提出此请求，请忽略此电子邮件或"
+
+msgid ""
+"If you select this option, the email will be active only in the temporal "
+"frame selected, after the date and time start, and before the date and time "
+"end."
+msgstr "如果您选择此选项，则电子邮件将仅在所选时间范围内、日期和时间开始之后以及日期和时间结束之前处于活动状态。"
+
+msgid ""
+"If you turn on this options the system will activate users notifications "
+"automatically on new accounts creation. It implieas that contacts will "
+"receive platform communications from the their user creation. Please, take "
+"into account to add this feature in your policies pages."
+msgstr "如果您打开此选项，系统将在创建新帐户时自动激活用户通知。这意味着联系人将从其用户创建中接收平台通信。请考虑在您的政策页面中添加此功能。"
+
+msgid "Imminent"
+msgstr "迫在眉睫"
+
+msgid "Import settings"
+msgstr "导入设置"
+
+msgid "In a specific date"
+msgstr "在特定日期"
+
+msgid "In a specific day each month"
+msgstr "在每个月的特定一天"
+
+msgid "In a specific day each week"
+msgstr "在每周的特定一天"
+
+msgid "In a specific hour each day"
+msgstr "每天的特定时间"
+
+msgid "In a specific minute each hour"
+msgstr "每小时的特定分钟内"
+
+msgid "In a specific month each year"
+msgstr "在每年的特定月份"
+
+msgid "In a specific week each year"
+msgstr "每年的特定一周"
+
+msgid "In queue"
+msgstr "在队列中"
+
+msgid "Inline HTML content"
+msgstr "内嵌 HTML 内容"
+
+msgid "Install"
+msgstr "安装"
+
+msgid "Installing..."
+msgstr "正在安装..."
+
+msgid "Invalid email template."
+msgstr "电子邮件模板无效。"
+
+msgid "Invalid JSON file."
+msgstr "JSON 文件无效。"
+
+msgid "Invalid parameters."
+msgstr "参数无效。"
+
+msgid "Invalid record data"
+msgstr "记录数据无效"
+
+msgid "Invalid role specified."
+msgstr "指定的角色无效。"
+
+msgid "Invalid token."
+msgstr "令牌无效。"
+
+msgid "Invalid user."
+msgstr "无效用户。"
+
+msgid "IP address of originating server"
+msgstr "始发服务器的IP地址"
+
+msgid ""
+"It looks like the link followed has expired. Please, set your notification "
+"preferences."
+msgstr "看起来后面的链接已经过期了。请设置您的通知首选项。"
+
+msgid "Just now"
+msgstr "刚才"
+
+msgid "Last 24 hours"
+msgstr "过去 24 小时"
+
+msgid "Last 24 hours trend"
+msgstr "近24小时趋势"
+
+msgid "Last 30 days"
+msgstr "过去 30 天"
+
+msgid "Last 30 days trend"
+msgstr "近30天趋势"
+
+msgid "Last 7 days"
+msgstr "过去 7 天"
+
+msgid "Last 7 days trend"
+msgstr "近7天趋势"
+
+msgid "Last scan: %s"
+msgstr "最后扫描：%s"
+
+msgid "Last sent"
+msgstr "最后发送"
+
+msgid "Last sent: %s"
+msgstr "最后发送：%s"
+
+msgid "Last year"
+msgstr "去年"
+
+msgid "Last year trend"
+msgstr "去年趋势"
+
+msgid "Legal name"
+msgstr "法定名称"
+
+msgid ""
+"Let us guide you through the main features of this powerful email management"
+" plugin."
+msgstr "让我们引导您了解这个强大的电子邮件管理插件的主要功能。"
+
+msgid "Line"
+msgstr "线"
+
+msgid "Line Height"
+msgstr "行高"
+
+msgid ""
+"Line height for email content. Use decimals like 1.4 or percentages like "
+"140%. Default: 1.4"
+msgstr "电子邮件内容的行高。使用 1.4 等小数或 140% 等百分比。默认值：1.4"
+
+msgid "Link Color"
+msgstr "链接颜色"
+
+msgid "List-Unsubscribe header configured for all emails"
+msgstr "为所有电子邮件配置的列表取消订阅标头"
+
+msgid "Live Preview"
+msgstr "实时预览"
+
+msgid "Live Preview:"
+msgstr "实时预览："
+
+msgid "Load all {count} errors"
+msgstr "加载所有 {count} 错误"
+
+msgid "Load more"
+msgstr "加载更多"
+
+msgid "Loading"
+msgstr "加载中"
+
+msgid "Loading error details..."
+msgstr "正在加载错误详细信息..."
+
+msgid "Loading statistics..."
+msgstr "正在加载统计数据..."
+
+msgid "Loading..."
+msgstr "正在加载..."
+
+msgid "Login"
+msgstr "登录"
+
+msgid "Lowercase & Uppercase"
+msgstr "小写和大写"
+
+msgid "Mail addressee"
+msgstr "邮件收件人"
+
+msgid "Mail attachments"
+msgstr "邮件附件"
+
+msgid "Mail categories"
+msgstr "邮件类别"
+
+msgid "Mail details"
+msgstr "邮件详情"
+
+msgid "Mail HTML content"
+msgstr "邮件 HTML 内容"
+
+msgid "Mail Method:"
+msgstr "邮寄方式："
+
+msgid "Mail record"
+msgstr "邮件记录"
+
+msgid "Mail Record categories"
+msgstr "邮件记录类别"
+
+msgid "Mail record description"
+msgstr "邮件记录说明"
+
+msgid "Mail records"
+msgstr "邮件记录"
+
+msgid ""
+"Mail records older than this number of days will be permanently deleted. "
+"Minimum: 30 days."
+msgstr "早于此天数的邮件记录将被永久删除。最短：30 天。"
+
+msgid "Mail sending end date"
+msgstr "邮件发送结束日期"
+
+msgid "Mail sending end time"
+msgstr "邮件发送结束时间"
+
+msgid "Mail sending start date"
+msgstr "邮件发送开始日期"
+
+msgid "Mail sending start time"
+msgstr "邮件发送开始时间"
+
+msgid "Mail subject"
+msgstr "邮件主题"
+
+msgid "Mail Template"
+msgstr "邮件模板"
+
+msgid "Mail template"
+msgstr "邮件模板"
+
+msgid "Mail template description"
+msgstr "邮件模板说明"
+
+msgid "Mail template details"
+msgstr "邮件模板详细信息"
+
+msgid "Mail templates"
+msgstr "邮件模板"
+
+msgid "Mail Type"
+msgstr "邮件类型"
+
+msgid "Mailing Manager"
+msgstr "邮件管理器"
+
+msgid "Mailing Manager - MAILPN Settings"
+msgstr "邮件管理器 - MAILPN 设置"
+
+msgid "Mailing Manager - PN"
+msgstr "邮件管理器 - PN"
+
+msgid "Mailing Manager - PN Role"
+msgstr "邮件管理器 - PN 角色"
+
+msgid "Main background color"
+msgstr "主要背景颜色"
+
+msgid "Main blue color"
+msgstr "主色调为蓝色"
+
+msgid "Main border color"
+msgstr "主边框颜色"
+
+msgid "Main color"
+msgstr "主色"
+
+msgid "Main green color"
+msgstr "主色调绿色"
+
+msgid "Manage subscription"
+msgstr "管理订阅"
+
+msgid ""
+"Manage users who have email notifications enabled. Search for users, enable "
+"or disable their notifications, and view their sending history."
+msgstr "管理启用了电子邮件通知的用户。搜索用户、启用或禁用他们的通知以及查看他们的发送历史记录。"
+
+msgid ""
+"Manage which users have the Mailing Manager role. Users with this role can "
+"manage email campaigns and settings."
+msgstr "管理哪些用户具有邮件管理员角色。具有此角色的用户可以管理电子邮件活动和设置。"
+
+msgid "Maps to --mailpn-bg-color-main"
+msgstr "映射到 --mailpn-bg-color-main"
+
+msgid "Maps to --mailpn-bg-color-main-alt"
+msgstr "映射到 --mailpn-bg-color-main-alt"
+
+msgid "Maps to --mailpn-border-color-main"
+msgstr "映射到 --mailpn-border-color-main"
+
+msgid "Maps to --mailpn-border-color-main-alt"
+msgstr "映射到 --mailpn-border-color-main-alt"
+
+msgid "Maps to --mailpn-color-main"
+msgstr "映射到 --mailpn-color-main"
+
+msgid "Maps to --mailpn-color-main-alt"
+msgstr "映射到 --mailpn-color-main-alt"
+
+msgid "Maps to --mailpn-color-main-blue"
+msgstr "映射到 --mailpn-color-main-blue"
+
+msgid "Maps to --mailpn-color-main-green"
+msgstr "映射到 --mailpn-color-main-green"
+
+msgid "Mark all as read"
+msgstr "全部标记为已读"
+
+msgid "Mark as read"
+msgstr "标记为已读"
+
+msgid "Mark as unread"
+msgstr "标记为未读"
+
+msgid "Maximum emails sent per day"
+msgstr "每天发送的最大电子邮件数"
+
+msgid ""
+"Maximum width for the email on large screens. The email will be responsive "
+"and adapt to smaller screens. Default: 700"
+msgstr "大屏幕上电子邮件的最大宽度。该电子邮件将具有响应能力并适应较小的屏幕。默认值：700"
+
+msgid "Minutes"
+msgstr "分钟"
+
+msgid "Missing email ID."
+msgstr "缺少电子邮件 ID。"
+
+msgid "Missing record ID"
+msgstr "缺少记录 ID"
+
+msgid "Missing required parameters"
+msgstr "缺少必需的参数"
+
+msgid "Missing required parameters."
+msgstr "缺少必需的参数。"
+
+msgid "Mobile"
+msgstr "手机"
+
+msgid "Mobile Font Size (px)"
+msgstr "移动字体大小（像素）"
+
+msgid "Monitor email activity in the Dashboard"
+msgstr "在仪表板中监控电子邮件活动"
+
+msgid "Monthly"
+msgstr "每月"
+
+msgid "Months"
+msgstr "几个月"
+
+msgid "MX records configured"
+msgstr "已配置 MX 记录"
+
+msgid "MX records not found"
+msgstr "未找到 MX 记录"
+
+msgid "Need help?"
+msgstr "需要帮助吗？"
+
+msgid "Network error"
+msgstr "网络错误"
+
+msgid "New Mail category"
+msgstr "新邮件类别"
+
+msgid "New Mail Record category"
+msgstr "新邮件记录类别"
+
+msgid "New user"
+msgstr "新用户"
+
+msgid "New user creation welcome email"
+msgstr "新用户创建欢迎电子邮件"
+
+msgid "New users active notifications"
+msgstr "新用户活跃通知"
+
+msgid "Newsletter"
+msgstr "时事通讯"
+
+msgid "Newsletter welcome email"
+msgstr "时事通讯欢迎电子邮件"
+
+msgid "Next"
+msgstr "下一步"
+
+msgid "Next Batch"
+msgstr "下一批"
+
+msgid "Next send:"
+msgstr "下一个发送："
+
+msgid "Next: %s"
+msgstr "下一页： %s"
+
+msgid "No"
+msgstr "否"
+
+msgid "No content available"
+msgstr "无可用内容"
+
+msgid "No data for this period."
+msgstr "此期间没有数据。"
+
+msgid "No email configured. Configure email in settings first."
+msgstr "没有配置电子邮件。首先在设置中配置电子邮件。"
+
+msgid "No email sends found through the mailpn system."
+msgstr "通过 mailpn 系统未找到任何电子邮件发送。"
+
+msgid "No emails pending in queue"
+msgstr "队列中没有待处理的电子邮件"
+
+msgid "No emails sent in the last 7 days."
+msgstr "过去 7 天内没有发送任何电子邮件。"
+
+msgid "No error details available"
+msgstr "没有可用的错误详细信息"
+
+msgid "No errors in log"
+msgstr "日志中没有错误"
+
+msgid "No file found"
+msgstr "没有找到文件"
+
+msgid "No file uploaded"
+msgstr "没有上传文件"
+
+msgid "No headers provided"
+msgstr "没有提供标头"
+
+msgid "No images uploaded"
+msgstr "没有上传图片"
+
+msgid "No mail server configured (sendmail_path or mail() function)"
+msgstr "未配置邮件服务器（sendmail_path 或 mail() 函数）"
+
+msgid ""
+"No newsletter welcome emails configured in MailPN. Please, create one to "
+"make the newsletter work correctly."
+msgstr "MailPN 中没有配置新闻通讯欢迎电子邮件。请创建一个以使时事通讯正常工作。"
+
+msgid "No notifications found."
+msgstr "没有找到通知。"
+
+msgid "No pending scheduled emails."
+msgstr "没有待处理的预定电子邮件。"
+
+msgid "No scan results yet. Click the button above to scan."
+msgstr "还没有扫描结果。点击上面的按钮进行扫描。"
+
+msgid ""
+"No scheduled sends at this time. Emails will be sent when new users "
+"register."
+msgstr "目前没有预定的发送。新用户注册时将发送电子邮件。"
+
+msgid "No users currently have the %s role."
+msgstr "当前没有用户具有 %s 角色。"
+
+msgid "No users selected."
+msgstr "未选择任何用户。"
+
+msgid "None"
+msgstr "无"
+
+msgid "Not configured"
+msgstr "未配置"
+
+msgid "Not found"
+msgstr "未找到"
+
+msgid "Not Mail record found"
+msgstr "未找到邮件记录"
+
+msgid "Not Mail record found in Trash"
+msgstr "在垃圾箱中未找到邮件记录"
+
+msgid "Not Mail template found"
+msgstr "未找到邮件模板"
+
+msgid "Not Mail template found in Trash"
+msgstr "在垃圾箱中未找到邮件模板"
+
+msgid "Not opened"
+msgstr "未打开"
+
+msgid "Notification status updated successfully."
+msgstr "通知状态已成功更新。"
+
+msgid "Notifications"
+msgstr "通知"
+
+msgid "Number (0-9)"
+msgstr "数字（0-9）"
+
+msgid "of"
+msgstr "的"
+
+msgid "One time email"
+msgstr "一次性电子邮件"
+
+msgid "One-time email"
+msgstr "一次性电子邮件"
+
+msgid "Only send once"
+msgstr "只发送一次"
+
+msgid "Only specific users will receive"
+msgstr "只有特定用户才会收到"
+
+msgid "Only users with specific role will receive"
+msgstr "只有具有特定角色的用户才会收到"
+
+msgid "Open email → Click three dots (⋮) → Show original"
+msgstr "打开电子邮件 → 单击三个点 (⋮) → 显示原始邮件"
+
+msgid "Open email → File → Properties → Copy from \"Internet headers\""
+msgstr "打开电子邮件 → 文件 → 属性 → 从“Internet 标头”复制"
+
+msgid "Open email → More → View raw message"
+msgstr "打开电子邮件→更多→查看原始消息"
+
+msgid "Open Mail-Tester"
+msgstr "打开邮件测试器"
+
+msgid "Open rate"
+msgstr "打开率"
+
+msgid "Open rate (%s)"
+msgstr "打开率（%s）"
+
+msgid "Open tracking disabled - no JavaScript in emails"
+msgstr "开放跟踪已禁用 - 电子邮件中没有 JavaScript"
+
+msgid ""
+"Open tracking enabled - uses inline JavaScript which may affect spam score"
+msgstr "启用开放跟踪 - 使用内联 JavaScript，这可能会影响垃圾邮件分数"
+
+msgid "Opened"
+msgstr "已开通"
+
+msgid "Opened emails"
+msgstr "打开的电子邮件"
+
+msgid "Oppps! We are not able to unsubscribe your account."
+msgstr "哎呀！我们无法取消订阅您的帐户。"
+
+msgid ""
+"Optional subtitle that will be displayed below the title in the email body."
+msgstr "可选副标题将显示在电子邮件正文标题下方。"
+
+msgid "Order Complete"
+msgstr "订单完成"
+
+msgid "Order Confirmation"
+msgstr "订单确认"
+
+msgid "Order element"
+msgstr "订单元素"
+
+msgid "Ordered element"
+msgstr "有序元素"
+
+msgid "Padres en la Nube"
+msgstr "Padres en la Nube"
+
+msgid "Parent Mail category"
+msgstr "家长邮件类别"
+
+msgid "Parent Mail category:"
+msgstr "家长邮件类别："
+
+msgid "Parent Mail record"
+msgstr "家长邮件记录"
+
+msgid "Parent Mail Record category"
+msgstr "父邮件记录类别"
+
+msgid "Parent Mail Record category:"
+msgstr "父邮件记录类别："
+
+msgid "Parent Mail template"
+msgstr "家长邮件模板"
+
+msgid "Passed"
+msgstr "通过"
+
+msgid "Password is empty"
+msgstr "密码为空"
+
+msgid "Password Reset"
+msgstr "密码重置"
+
+msgid "Password reset"
+msgstr "密码重置"
+
+msgid "Password reset email"
+msgstr "密码重置电子邮件"
+
+msgid "Password strength checker"
+msgstr "密码强度检查器"
+
+msgid "Paste complete email headers here:"
+msgstr "将完整的电子邮件标题粘贴到此处："
+
+msgid "Paste email headers"
+msgstr "粘贴电子邮件标题"
+
+msgid "Paste it below and click \"Send Test Email\""
+msgstr "将其粘贴到下面并单击“发送测试电子邮件”"
+
+msgid "Paste the test email address:"
+msgstr "粘贴测试电子邮件地址："
+
+msgid "Paused"
+msgstr "已暂停"
+
+msgid "Paused due to consecutive errors"
+msgstr "因连续错误而暂停"
+
+msgid "Paused due to daily limit"
+msgstr "因每日限额而暂停"
+
+msgid "Pending Emails"
+msgstr "待处理的电子邮件"
+
+msgid "Pending registrations (%d)"
+msgstr "待注册 (%d)"
+
+msgid "Pending scheduled"
+msgstr "待安排"
+
+msgid "Pending Scheduled Emails"
+msgstr "待处理的预定电子邮件"
+
+msgid "per hour"
+msgstr "每小时"
+
+msgid "Period:"
+msgstr "期间："
+
+msgid "Periodic email"
+msgstr "定期发送电子邮件"
+
+msgid "Periodic time email"
+msgstr "定期电子邮件"
+
+msgid ""
+"Personalize the appearance of your emails with fonts, colors, and styles. "
+"See changes in real-time with the live preview."
+msgstr "使用字体、颜色和样式个性化电子邮件的外观。通过实时预览实时查看变化。"
+
+msgid "Please create a new user or login to save the information."
+msgstr "请创建新用户或登录以保存信息。"
+
+msgid "Please enter a search term."
+msgstr "请输入搜索词。"
+
+msgid "Please provide a valid email address"
+msgstr "请提供有效的电子邮件地址"
+
+msgid "please report it"
+msgstr "请举报"
+
+msgid "Please, login to edit your preferences."
+msgstr "请登录以编辑您的首选项。"
+
+msgid "Plugin"
+msgstr "插件"
+
+msgid "Plugin Email Scanner"
+msgstr "插件电子邮件扫描仪"
+
+msgid "Plugin main Banner"
+msgstr "插件主横幅"
+
+msgid "Port is empty"
+msgstr "端口为空"
+
+msgid "Post creation failed, could not find original post:"
+msgstr "帖子创建失败，找不到原帖："
+
+msgid "Post not found"
+msgstr "找不到帖子"
+
+msgctxt "Post Type general name"
+msgid "Mail records"
+msgstr "邮件记录"
+
+msgctxt "Post Type general name"
+msgid "Mail templates"
+msgstr "邮件模板"
+
+msgctxt "Post Type singular name"
+msgid "Mail record"
+msgstr "邮件记录"
+
+msgctxt "Post Type singular name"
+msgid "Mail template"
+msgstr "邮件模板"
+
+msgid "Priority welcome email"
+msgstr "优先欢迎电子邮件"
+
+msgid "Processing queue"
+msgstr "处理队列"
+
+msgid "Processing..."
+msgstr "处理中..."
+
+msgid "Programmatic email (inline content)"
+msgstr "程序化电子邮件（内嵌内容）"
+
+msgid "Publish or update to begin sending."
+msgstr "发布或更新以开始发送。"
+
+msgid "Published content email"
+msgstr "发布内容电子邮件"
+
+msgid "Queue Details"
+msgstr "队列详细信息"
+
+msgid "Queue Paused"
+msgstr "队列已暂停"
+
+msgid "Queue resumed successfully"
+msgstr "队列已成功恢复"
+
+msgid "Queue Status"
+msgstr "队列状态"
+
+msgid "Rate limit"
+msgstr "速率限制"
+
+msgid "Re-scan"
+msgstr "重新扫描"
+
+msgid "Read"
+msgstr "阅读"
+
+msgid "Ready"
+msgstr "准备好"
+
+msgid "real-time"
+msgstr "实时"
+
+msgid "Recent errors from all email sending attempts"
+msgstr "所有电子邮件发送尝试的最近错误"
+
+msgid "Recipient"
+msgstr "收件人"
+
+msgid "Recipient Email"
+msgstr "收件人电子邮件"
+
+msgid "Recipient email address"
+msgstr "收件人电子邮件地址"
+
+msgid "Recommended"
+msgstr "推荐"
+
+msgid "Recommended Plugins"
+msgstr "推荐插件"
+
+msgid "Recommended plugins"
+msgstr "推荐插件"
+
+msgid "Record ID"
+msgstr "记录ID"
+
+msgid "Remove %s Role"
+msgstr "删除 %s 角色"
+
+msgid "Remove element"
+msgstr "删除元素"
+
+msgid "Remove from queue"
+msgstr "从队列中删除"
+
+msgid "Remove plugin options on deactivation"
+msgstr "删除停用时的插件选项"
+
+msgid "Required field"
+msgstr "必填字段"
+
+msgid "Resend emails with errors"
+msgstr "重新发送有错误的电子邮件"
+
+msgid "Resend errors"
+msgstr "重新发送错误"
+
+msgid "Resend to all"
+msgstr "重新发送给所有人"
+
+msgid "Reset your password"
+msgstr "重置您的密码"
+
+msgid "Responsive design"
+msgstr "响应式设计"
+
+msgid "Result"
+msgstr "结果"
+
+msgid "Resume Queue"
+msgstr "恢复队列"
+
+msgid "Resuming..."
+msgstr "正在恢复..."
+
+msgid "Retry"
+msgstr "重试"
+
+msgid "Return-Path configured: %s"
+msgstr "配置的返回路径：%s"
+
+msgid "Return-Path not found"
+msgstr "未找到返回路径"
+
+msgid "Roles receiving the email"
+msgstr "接收电子邮件的角色"
+
+msgid "Roles receiving this email"
+msgstr "接收此电子邮件的角色"
+
+msgid "Save options"
+msgstr "保存选项"
+
+msgid "Saved successfully"
+msgstr "保存成功"
+
+msgid ""
+"Scan all active plugins for wp_mail() calls to identify which plugins send "
+"emails."
+msgstr "扫描所有活动插件的 wp_mail() 调用，以确定哪些插件发送电子邮件。"
+
+msgid "Scan Plugins for Emails"
+msgstr "扫描电子邮件插件"
+
+msgid "Scanner Test: %s (line %d)"
+msgstr "扫描仪测试：%s（线%d）"
+
+msgid "Schedule and queue email delivery"
+msgstr "安排和排队电子邮件传送"
+
+msgid "Scheduled"
+msgstr "预定"
+
+msgid "Scheduled Date"
+msgstr "预定日期"
+
+msgid "Scheduled date"
+msgstr "预定日期"
+
+msgid "Scheduled for"
+msgstr "预定于"
+
+msgid "Scheduled sends (%d)"
+msgstr "预定发送 (%d)"
+
+msgid "Scheduled — will be sent on the next cron cycle."
+msgstr "已计划 — 将在下一个 cron 周期发送。"
+
+msgid "Scheduled: %s"
+msgstr "预定：%s"
+
+msgid "Search"
+msgstr "搜索"
+
+msgid "Search emails..."
+msgstr "搜索电子邮件..."
+
+msgid "Search Mail categories"
+msgstr "搜索邮件类别"
+
+msgid "Search Mail Record categories"
+msgstr "搜索邮件记录类别"
+
+msgid "Search Mail records"
+msgstr "搜索邮件记录"
+
+msgid "Search Mail templates"
+msgstr "搜索邮件模板"
+
+msgid "Search user by email or name:"
+msgstr "按电子邮件或姓名搜索用户："
+
+msgid "Searching users..."
+msgstr "正在搜索用户..."
+
+msgid "Secondary Subtitle (H2)"
+msgstr "辅助字幕 (H2)"
+
+msgid "Security check failed."
+msgstr "安全检查失败。"
+
+msgid "Security check failed: invalid nonce"
+msgstr "安全检查失败：随机数无效"
+
+msgid "Security check failed: Invalid nonce."
+msgstr "安全检查失败：随机数无效。"
+
+msgid "Security check failed: Nonce is required."
+msgstr "安全检查失败：需要 Nonce。"
+
+msgid "Select an option"
+msgstr "选择一个选项"
+
+msgid "Select audio"
+msgstr "选择音频"
+
+msgid "Select audios"
+msgstr "选择音频"
+
+msgid "Select file"
+msgstr "选择文件"
+
+msgid "Select files"
+msgstr "选择文件"
+
+msgid "Select image"
+msgstr "选择图片"
+
+msgid "Select images"
+msgstr "选择图像"
+
+msgid "Select the font family for email content."
+msgstr "选择电子邮件内容的字体系列。"
+
+msgid "Select time unit"
+msgstr "选择时间单位"
+
+msgid "Select Users"
+msgstr "选择用户"
+
+msgid "Select video"
+msgstr "选择视频"
+
+msgid "Select videos"
+msgstr "选择视频"
+
+msgid "Send"
+msgstr "发送"
+
+msgid "Send a custom Password reset email instead of the WP template."
+msgstr "发送自定义密码重置电子邮件而不是 WP 模板。"
+
+msgid "Send a New user creation welcome email instead of the WP template."
+msgstr "发送新用户创建欢迎电子邮件而不是 WP 模板。"
+
+msgid ""
+"Send a test email to yourself, then copy and paste the complete email "
+"headers here for deep analysis. This will check authentication results, DKIM"
+" signatures, SPF validation, and more."
+msgstr "向自己发送一封测试电子邮件，然后将完整的电子邮件标题复制并粘贴到此处以进行深入分析。这将检查身份验证结果、DKIM 签名、SPF 验证等。"
+
+msgid ""
+"Send an email to the administrator account whenever an error is produced on "
+"sending. It can reduce dramatically the number of emails sent to the users."
+msgstr "当发送错误时，向管理员帐户发送电子邮件。它可以大大减少发送给用户的电子邮件数量。"
+
+msgid "Send errors to admin account"
+msgstr "将错误发送到管理员帐户"
+
+msgid "Send history"
+msgstr "发送历史记录"
+
+msgid "Send overview"
+msgstr "发送概述"
+
+msgid "Send Test"
+msgstr "发送测试"
+
+msgid "Send Test Email"
+msgstr "发送测试电子邮件"
+
+msgid "Send test email"
+msgstr "发送测试电子邮件"
+
+msgid "Sender email (From) is not configured in plugin settings"
+msgstr "插件设置中未配置发件人电子邮件（发件人）"
+
+msgid "Sending delay"
+msgstr "发送延迟"
+
+msgid "Sending Limits"
+msgstr "发送限制"
+
+msgid "Sending now"
+msgstr "正在发送"
+
+msgid "Sending period"
+msgstr "发送周期"
+
+msgid ""
+"Sending stopped automatically due to %d consecutive errors (limit: %d)."
+msgstr "由于 %d 连续错误，发送自动停止（限制：%d）。"
+
+msgid "Sending tomorrow"
+msgstr "明天发送"
+
+msgid "Sending..."
+msgstr "正在发送..."
+
+msgid "Sendings"
+msgstr "发送信息"
+
+msgid ""
+"sendmail_path is not configured on this server — PHP mail() may not work"
+msgstr "此服务器上未配置 sendmail_path — PHP mail() 可能不起作用"
+
+msgid "Sends to your email, bypassing queue"
+msgstr "绕过队列发送到您的电子邮件"
+
+msgid "Sent"
+msgstr "已发送"
+
+msgid "Sent emails"
+msgstr "已发送电子邮件"
+
+msgid "sent from the MAILPN plugin. You can customize the"
+msgstr "从 MAILPN 插件发送。您可以自定义"
+
+msgid "Sent from:"
+msgstr "发送自："
+
+msgid "Sent successfully"
+msgstr "发送成功"
+
+msgid "Sent today"
+msgstr "今天发送"
+
+msgid "Sent vs Opened"
+msgstr "已发送与已打开"
+
+msgid "Server IP"
+msgstr "服务器IP"
+
+msgid "Server IP Address"
+msgstr "服务器IP地址"
+
+msgid "Set authentication credentials"
+msgstr "设置身份验证凭据"
+
+msgid ""
+"Set the addresses that will be excluded from the email sending. You can set "
+"the addresses separated by commas."
+msgstr "设置从电子邮件发送中排除的地址。您可以设置以逗号分隔的地址。"
+
+msgid ""
+"Set the domains that will be excluded from the email sending. You can set "
+"the domains separated by commas."
+msgstr "设置从电子邮件发送中排除的域。您可以设置以逗号分隔的域。"
+
+msgid ""
+"Set the email addresses or domains that will be excluded from the email "
+"sending."
+msgstr "设置从电子邮件发送中排除的电子邮件地址或域。"
+
+msgid ""
+"Set the email addresses that will be allowed to receive emails even if their"
+" domain is excluded."
+msgstr "设置允许接收电子邮件的电子邮件地址，即使其域被排除。"
+
+msgid ""
+"Set the maximum number of consecutive errors allowed before stopping the "
+"sending process. When this limit is reached, the queue will be paused and an"
+" email will be sent to the administrator. Default: 10, Minimum: 1."
+msgstr "设置停止发送过程之前允许的最大连续错误数。当达到此限制时，队列将暂停，并向管理员发送电子邮件。默认值：10，最小值：1。"
+
+msgid ""
+"Set the maximum number of emails that can be sent per day. Check your mail "
+"server settings and the system will automatically be adjusted to this "
+"number. Default is 500."
+msgstr "设置每天可以发送的电子邮件的最大数量。检查您的邮件服务器设置，系统会自动调整为该数字。默认值为 500。"
+
+msgid ""
+"Set the number of emails that the system will send every 10 minutes. Default"
+" emails sent will be 5."
+msgstr "设置系统每 10 分钟发送的电子邮件数量。默认发送的电子邮件数量为 5。"
+
+msgid "Set the way in which the emails will be sent."
+msgstr "设置发送电子邮件的方式。"
+
+msgid ""
+"Set up your email sender information, header and footer images, and legal "
+"details."
+msgstr "设置您的电子邮件发件人信息、页眉和页脚图像以及法律详细信息。"
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "Settings imported successfully. Reloading..."
+msgstr "设置导入成功。正在重新加载..."
+
+msgid "Shortcodes"
+msgstr "简码"
+
+msgid "Show code context"
+msgstr "显示代码上下文"
+
+msgid "Show settings banner image"
+msgstr "显示设置横幅图像"
+
+msgid "Show the banner image at the top of the settings page."
+msgstr "在设置页面顶部显示横幅图像。"
+
+msgid "Showing"
+msgstr "显示中"
+
+msgid "Showing first 10 of {count}"
+msgstr "显示 {count} 的前 10 条"
+
+msgid "Showing first 30 of {count}"
+msgstr "显示 {count} 的前 30 条"
+
+msgid "Showing {showing} of {total} errors"
+msgstr "显示 {showing} 或 {total} 错误"
+
+msgid "Site:"
+msgstr "站点："
+
+msgid "Skip tutorial"
+msgstr "跳过教程"
+
+msgid "SMTP Authentication"
+msgstr "SMTP认证"
+
+msgid "SMTP Configuration"
+msgstr "SMTP 配置"
+
+msgid "SMTP enabled (%s:%s with %s)"
+msgstr "启用 SMTP（%s:%s 和 %s）"
+
+msgid "SMTP Host"
+msgstr "SMTP 主机"
+
+msgid "SMTP Host is empty"
+msgstr "SMTP 主机为空"
+
+msgid "SMTP is disabled, using server PHP mail()"
+msgstr "SMTP 已禁用，使用服务器 PHP mail()"
+
+msgid ""
+"SMTP is enabled and configured. The server may have rejected the connection "
+"or the credentials may be incorrect"
+msgstr "SMTP 已启用并配置。服务器可能拒绝连接或凭据可能不正确"
+
+msgid "SMTP is enabled but has configuration issues"
+msgstr "SMTP 已启用，但存在配置问题"
+
+msgid ""
+"SMTP not configured. Using PHP mail() function may have lower "
+"deliverability."
+msgstr "未配置 SMTP。使用 PHP mail() 函数可能会降低送达率。"
+
+msgid "SMTP Password"
+msgstr "邮件发送密码"
+
+msgid "SMTP Password is empty"
+msgstr "SMTP 密码为空"
+
+msgid "SMTP Port"
+msgstr "SMTP 端口"
+
+msgid "SMTP Port is empty"
+msgstr "SMTP 端口为空"
+
+msgid "SMTP Security"
+msgstr "SMTP 安全"
+
+msgid "SMTP Username"
+msgstr "SMTP 用户名"
+
+msgid "SMTP Username is empty"
+msgstr "SMTP 用户名为空"
+
+msgid "SMTP:"
+msgstr "邮件发送："
+
+msgid "Sorry, you are not allowed to access this endpoint."
+msgstr "抱歉，您无权访问此端点。"
+
+msgid "Source file not found."
+msgstr "未找到源文件。"
+
+msgid "Source post/page ID"
+msgstr "源帖子/页面 ID"
+
+msgid "Special Character (!@#$%^&*)"
+msgstr "特殊字符 (!@#$%^&*)"
+
+msgid "Specific users"
+msgstr "特定用户"
+
+msgid "SPF record found and configured"
+msgstr "已找到并配置 SPF 记录"
+
+msgid "SPF record not found. Add an SPF record to authorize your server."
+msgstr "未找到 SPF 记录。添加 SPF 记录以授权您的服务器。"
+
+msgid "SPF result not found in headers"
+msgstr "在标头中找不到 SPF 结果"
+
+msgid "SPF Result: %s"
+msgstr "SPF 结果：%s"
+
+msgid ""
+"SPF validation failed. Check your SPF records and ensure your sending server"
+" is authorized."
+msgstr "SPF 验证失败。检查您的 SPF 记录并确保您的发送服务器已获得授权。"
+
+msgid "SSL"
+msgstr "SSL协议"
+
+msgid "Statistics"
+msgstr "统计数据"
+
+msgid "Status"
+msgstr "地位"
+
+msgid "Step %d of %d"
+msgstr "%d 的步骤 %d"
+
+msgid "Subject"
+msgstr "主题"
+
+msgid "Subscribe again"
+msgstr "再次订阅"
+
+msgid "Successfully sent."
+msgstr "发送成功。"
+
+msgid "Suggestion"
+msgstr "建议"
+
+msgid "System"
+msgstr "系统"
+
+msgid "Task and project management."
+msgstr "任务和项目管理。"
+
+msgctxt "Taxonomy general name"
+msgid "Mail categories"
+msgstr "邮件类别"
+
+msgctxt "Taxonomy general name"
+msgid "Mail Record categories"
+msgstr "邮件记录类别"
+
+msgctxt "Taxonomy singular name"
+msgid "Mail category"
+msgstr "邮件类别"
+
+msgctxt "Taxonomy singular name"
+msgid "Mail Record category"
+msgstr "邮件记录类别"
+
+msgid "Technical Details"
+msgstr "技术细节"
+
+msgid "Template"
+msgstr "模板"
+
+msgid "Templates"
+msgstr "模板"
+
+msgid "Templates in Queue"
+msgstr "队列中的模板"
+
+msgid "Tertiary Heading (H3)"
+msgstr "第三标题 (H3)"
+
+msgid "Test email"
+msgstr "测试电子邮件"
+
+msgid "test email"
+msgstr "测试电子邮件"
+
+msgid "Test Email - Main Title (H1)"
+msgstr "测试电子邮件 - 主标题 (H1)"
+
+msgid "Test email content"
+msgstr "测试电子邮件内容"
+
+msgid "Test email from MAILPN"
+msgstr "来自 MAILPN 的测试电子邮件"
+
+msgid "Test email sent successfully"
+msgstr "测试邮件发送成功"
+
+msgid "Test email sent successfully to"
+msgstr "测试电子邮件已成功发送至"
+
+msgid "Test email sent successfully to %s. Check Mail-Tester for results."
+msgstr "测试电子邮件已成功发送至 %s。检查 Mail-Tester 的结果。"
+
+msgid "Test with Mail-Tester"
+msgstr "使用 Mail-Tester 进行测试"
+
+msgid "Testing"
+msgstr "测试"
+
+msgid "Text Color"
+msgstr "文字颜色"
+
+msgid "Text color for buttons in emails. Default: #ffffff (white)"
+msgstr "电子邮件中按钮的文本颜色。默认值：#ffffff（白色）"
+
+msgid "Text color for email footer. Default: #6c757d"
+msgstr "电子邮件页脚的文本颜色。默认值：#6c757d"
+
+msgid "Thank you!"
+msgstr "谢谢你！"
+
+msgid "The email address that will be used as the sender when using SMTP."
+msgstr "使用 SMTP 时将用作发件人的电子邮件地址。"
+
+msgid ""
+"The email sending process has been automatically paused due to %d consecutive errors.\n"
+"\n"
+"This usually indicates a server capacity issue or SMTP configuration problem.\n"
+"\n"
+"Please check your email server settings and use the 'Resend errors' button to resume sending when the issue is resolved.\n"
+"\n"
+"Template ID: %s\n"
+"Template: %s\n"
+"\n"
+"Site: %s"
+msgstr ""
+"由于 %d 连续错误，电子邮件发送过程已自动暂停。\n"
+"\n"
+"这通常表示服务器容量问题或 SMTP 配置问题。\n"
+"\n"
+"请检查您的电子邮件服务器设置，并在问题解决后使用“重新发送错误”按钮继续发送。\n"
+"\n"
+"模板ID：%s\n"
+"模板：%s\n"
+"\n"
+"站点：%s"
+
+msgid ""
+"The following %d email(s) had errors during sending. Click \"Accept\" to "
+"retry sending to these recipients."
+msgstr "以下 %d 电子邮件在发送过程中出现错误。单击“接受”重试发送给这些收件人。"
+
+msgid "The hostname of your SMTP server."
+msgstr "您的 SMTP 服务器的主机名。"
+
+msgid ""
+"The mail queue is paused. This may be due to reaching the daily sending "
+"limit."
+msgstr "邮件队列已暂停。这可能是由于达到了每日发送限制。"
+
+msgid "The name that will be used as the sender when using SMTP."
+msgstr "使用 SMTP 时将用作发件人的名称。"
+
+msgid ""
+"The number of time units to wait before sending the abandoned cart email."
+msgstr "发送废弃购物车电子邮件之前等待的时间单位数。"
+
+msgid ""
+"The number of time units to wait before sending the email after purchase."
+msgstr "购买后发送电子邮件之前等待的时间单位数。"
+
+msgid "The number of time units to wait before sending the welcome email."
+msgstr "发送欢迎电子邮件之前等待的时间单位数。"
+
+msgid ""
+"The original email content is generated dynamically and could not be fully "
+"reconstructed for this test."
+msgstr "原始电子邮件内容是动态生成的，无法针对此测试完全重建。"
+
+msgid ""
+"The port number of your SMTP server. Common ports: 587 (TLS), 465 (SSL)."
+msgstr "您的 SMTP 服务器的端口号。常用端口：587 (TLS)、465 (SSL)。"
+
+msgid "The security type for your SMTP connection."
+msgstr "您的 SMTP 连接的安全类型。"
+
+msgid "The time unit for the delay period."
+msgstr "延迟时间的时间单位。"
+
+msgid "This email content is loaded dynamically from post meta: %s"
+msgstr "此电子邮件内容是从帖子元动态加载的：%s"
+
+msgid "This email is not a periodic email."
+msgstr "此电子邮件不是定期电子邮件。"
+
+msgid ""
+"This email is triggered automatically by events (new users, purchases, "
+"etc.)."
+msgstr "此电子邮件由事件（新用户、购买等）自动触发。"
+
+msgid "This email was sent using MailPN plugin for WordPress."
+msgstr "此电子邮件是使用 WordPress 的 MailPN 插件发送的。"
+
+msgid "This is a"
+msgstr "这是一个"
+
+msgid ""
+"This is a one-time email. Use \"Resend All\" from the tools to send it "
+"again."
+msgstr "这是一封一次性电子邮件。使用工具中的“重新发送全部”再次发送。"
+
+msgid ""
+"This is a recurring email. It will be sent again automatically based on the "
+"configured period."
+msgstr "这是一封重复出现的电子邮件。它将根据配置的周期自动再次发送。"
+
+msgid "This is a test email sent from %s to verify email deliverability."
+msgstr "这是从 %s 发送的测试电子邮件，用于验证电子邮件的送达能力。"
+
+msgid "This is a test of the email found in %s at line %d."
+msgstr "这是对 %s 行 %d 中找到的电子邮件的测试。"
+
+msgid "This is a test to verify all formatting styles are applied correctly."
+msgstr "这是验证所有格式样式是否正确应用的测试。"
+
+msgid ""
+"This is the theoretical maximum. The actual daily limit below may be lower "
+"based on your email server capacity."
+msgstr "这是理论上的最大值。根据您的电子邮件服务器容量，下面的实际每日限制可能会较低。"
+
+msgid "This option sets the slug of the %1$s pages."
+msgstr "该选项设置%1$s页面的slug。"
+
+msgid "This options section sets information that the email will be showing."
+msgstr "此选项部分设置电子邮件将显示的信息。"
+
+msgid ""
+"This usually indicates a server capacity issue or SMTP configuration "
+"problem."
+msgstr "这通常表示服务器容量问题或 SMTP 配置问题。"
+
+msgid "This will overwrite your current settings. Continue?"
+msgstr "这将覆盖您当前的设置。继续？"
+
+msgid "Time email"
+msgstr "时间电子邮件"
+
+msgid "Time remaining"
+msgstr "剩余时间"
+
+msgid "Timestamp"
+msgstr "时间戳"
+
+msgid "Tip:"
+msgstr "提示："
+
+msgid "Title"
+msgstr "标题"
+
+msgid "TLS"
+msgstr "传输层安全协议"
+
+msgid "Total clicks"
+msgstr "总点击次数"
+
+msgid "Total Clicks:"
+msgstr "总点击次数："
+
+msgid "Total emails"
+msgstr "电子邮件总数"
+
+msgid "Total errors"
+msgstr "总错误数"
+
+msgid "Total pending"
+msgstr "待处理总数"
+
+msgid "Total sent"
+msgstr "发送总数"
+
+msgid ""
+"Track clicks on links in emails to gather statistics about user engagement."
+msgstr "跟踪电子邮件中链接的点击次数以收集有关用户参与度的统计数据。"
+
+msgid "Track email opens and clicks"
+msgstr "跟踪电子邮件的打开和点击情况"
+
+msgid "Track opens and clicks in email records"
+msgstr "跟踪电子邮件记录中的打开和点击次数"
+
+msgid ""
+"Track when recipients open emails using a tracking pixel. Warning: Uses "
+"inline JavaScript which may affect spam score. Disable if you prioritize "
+"deliverability over tracking."
+msgstr ""
+"使用跟踪像素跟踪收件人何时打开电子邮件。警告：使用内联 JavaScript 可能会影响垃圾邮件分数。如果您优先考虑送达率而不是跟踪，请禁用。"
+
+msgid "Type"
+msgstr "类型"
+
+msgid "Typography"
+msgstr "版式"
+
+msgid "Typography customization"
+msgstr "版式定制"
+
+msgid "Unauthorized access"
+msgstr "未经授权的访问"
+
+msgid "Unauthorized access."
+msgstr "未经授权的访问。"
+
+msgid "Unique URLs:"
+msgstr "独特的网址："
+
+msgid "Unknown AJAX type"
+msgstr "未知的 AJAX 类型"
+
+msgid "Unknown Email"
+msgstr "未知电子邮件"
+
+msgid "Unknown User"
+msgstr "未知用户"
+
+msgid "Unknown user"
+msgstr "未知用户"
+
+msgid "Unread"
+msgstr "未读"
+
+msgid "Unset email type."
+msgstr "取消设置电子邮件类型。"
+
+msgid "Unsubscribe"
+msgstr "退订"
+
+msgid "Upcoming scheduled sends"
+msgstr "即将发送的预定发送"
+
+msgid "Upcoming sends"
+msgstr "即将发送"
+
+msgid "Update Mail category"
+msgstr "更新邮件类别"
+
+msgid "Update Mail record"
+msgstr "更新邮件记录"
+
+msgid "Update Mail Record category"
+msgstr "更新邮件记录类别"
+
+msgid "Update Mail template"
+msgstr "更新邮件模板"
+
+msgid "Upload header and footer images for branding"
+msgstr "上传页眉和页脚图像以进行品牌宣传"
+
+msgid "URL"
+msgstr "网址"
+
+msgid ""
+"Use external services like Mail-Tester to get a comprehensive spam score and"
+" detailed deliverability report."
+msgstr "使用 Mail-Tester 等外部服务来获取全面的垃圾邮件评分和详细的送达率报告。"
+
+msgid "Use SMTP for native WordPress emails"
+msgstr "对本机 WordPress 电子邮件使用 SMTP"
+
+msgid ""
+"Use the test email feature to verify your SMTP configuration before sending "
+"to users."
+msgstr "在发送给用户之前，使用测试电子邮件功能验证您的 SMTP 配置。"
+
+msgid "User"
+msgstr "用户"
+
+msgid "User #%d (deleted)"
+msgstr "用户#%d（已删除）"
+
+msgid "User management and registration forms."
+msgstr "用户管理和注册表。"
+
+msgid "User not found"
+msgstr "未找到用户"
+
+msgid "User not found."
+msgstr "未找到用户。"
+
+msgid "User Roles"
+msgstr "用户角色"
+
+msgid "Username"
+msgstr "用户名"
+
+msgid "Username is empty"
+msgstr "用户名为空"
+
+msgid "Users Receiving Emails"
+msgstr "用户接收电子邮件"
+
+msgid "Users receiving the email"
+msgstr "收到电子邮件的用户"
+
+msgid "Users with %s Role"
+msgstr "具有 %s 角色的用户"
+
+msgid "View"
+msgstr "查看"
+
+msgid "View content"
+msgstr "查看内容"
+
+msgid "View Details"
+msgstr "查看详情"
+
+msgid "View Full Log"
+msgstr "查看完整日志"
+
+msgid "View in browser"
+msgstr "在浏览器中查看"
+
+msgid "View Mail record"
+msgstr "查看邮件记录"
+
+msgid "View Mail template"
+msgstr "查看邮件模板"
+
+msgid "View Queue Details"
+msgstr "查看队列详细信息"
+
+msgid "View Statistics"
+msgstr "查看统计数据"
+
+msgid "View submissions"
+msgstr "查看提交内容"
+
+msgid "Waiting for first send"
+msgstr "等待第一次发送"
+
+msgid "Waiting for trigger"
+msgstr "等待触发"
+
+msgid "Warning"
+msgstr "警告"
+
+msgid ""
+"We have received a request to reset the password for your account. If you "
+"made this request, click the link below to change your password:"
+msgstr "我们已收到重置您帐户密码的请求。如果您提出此请求，请单击下面的链接更改您的密码："
+
+msgid "Weekly"
+msgstr "每周"
+
+msgid "Weeks"
+msgstr "周数"
+
+msgid "Welcome Email"
+msgstr "欢迎电子邮件"
+
+msgid "Welcome email"
+msgstr "欢迎电子邮件"
+
+msgid "Welcome to Mailing Manager - PN"
+msgstr "欢迎使用邮件管理器 - PN"
+
+msgid ""
+"When enabled, all native WordPress emails (password recovery, new user "
+"notification, comment notifications, admin notifications, etc.) will be sent"
+" via your SMTP server instead of the default PHP mail(). Requires SMTP to be"
+" enabled and configured above."
+msgstr ""
+"启用后，所有本机 WordPress 电子邮件（密码恢复、新用户通知、评论通知、管理员通知等）都将通过您的 SMTP 服务器发送，而不是默认的 PHP "
+"mail()。需要在上面启用并配置 SMTP。"
+
+msgid "When will it be sent?"
+msgstr "什么时候发送？"
+
+msgid "Which content will be sent?"
+msgstr "将发送哪些内容？"
+
+msgid "while you adjust the options."
+msgstr "当您调整选项时。"
+
+msgid "Whitelist addresses from excluded domains"
+msgstr "来自排除域的白名单地址"
+
+msgid "Whitelisted email addresses"
+msgstr "列入白名单的电子邮件地址"
+
+msgid "Will resume at"
+msgstr "将于"
+
+msgid "WooCommerce abandoned cart email"
+msgstr "WooCommerce 放弃购物车电子邮件"
+
+msgid "WooCommerce purchase email"
+msgstr "WooCommerce 购买邮件"
+
+msgid "Yearly"
+msgstr "每年"
+
+msgid "Years"
+msgstr "年"
+
+msgid "Yes"
+msgstr "是的"
+
+msgid "You are not authorized to perform this action."
+msgstr "您无权执行此操作。"
+
+msgid ""
+"You can include several files to be sent with this email as attachments. To "
+"see the files here, please upload them in the library and then refresh this "
+"page."
+msgstr "您可以将多个文件作为附件与此电子邮件一起发送。要查看此处的文件，请将它们上传到库中，然后刷新此页面。"
+
+msgid ""
+"You can set complete domains that will be excluded from the email sending."
+msgstr "您可以设置从电子邮件发送中排除的完整域。"
+
+msgid ""
+"You can set the addresses that will be excluded from the email sending."
+msgstr "您可以设置从电子邮件发送中排除的地址。"
+
+msgid "You do not have permission to access this feature."
+msgstr "您无权访问此功能。"
+
+msgid "You do not have permission to manage user roles."
+msgstr "您无权管理用户角色。"
+
+msgid "You do not have permission to perform this action."
+msgstr "您没有执行此操作的权限。"
+
+msgid "You do not have permission."
+msgstr "您没有权限。"
+
+msgid "You have %d unread email notification"
+msgid_plural "You have %d unread email notifications"
+msgstr[0] "您有 %d 未读电子邮件通知"
+
+msgid ""
+"You have a new user created on our platform. Please create a strong password"
+" to login."
+msgstr "您在我们的平台上创建了一个新用户。请创建一个强密码来登录。"
+
+msgid "You must be logged in to view notifications."
+msgstr "您必须登录才能查看通知。"
+
+msgid ""
+"You now know the basics of Mailing Manager - PN. Start by creating your "
+"first email template or configuring your SMTP settings."
+msgstr "您现在已经了解了邮件管理器 - PN 的基础知识。首先创建您的第一个电子邮件模板或配置 SMTP 设置。"
+
+msgid "You receive this email for your relationship with the project."
+msgstr "您收到此电子邮件是因为您与该项目的关系。"
+
+msgid "You're All Set!"
+msgstr "一切就绪！"
+
+msgid ""
+"Your email triggered spam filters. Review content for spam keywords, ensure "
+"proper authentication, and check blacklists."
+msgstr "您的电子邮件触发了垃圾邮件过滤器。检查垃圾邮件关键字的内容，确保正确的身份验证，并检查黑名单。"
+
+msgid ""
+"Your SMTP password or app password. For Gmail, you MUST use an App Password "
+"(not your regular password). To create an App Password: 1) Enable 2-Factor "
+"Authentication on your Google Account, 2) Go to Security → App passwords, 3)"
+" Generate a password for \"Mail\"."
+msgstr ""
+"您的 SMTP 密码或应用程序密码。对于 Gmail，您必须使用应用程序密码（而不是常规密码）。要创建应用程序密码：1) 在您的 Google "
+"帐户上启用双因素身份验证，2) 转到安全 → 应用程序密码，3) 生成“邮件”密码。"
+
+msgid "Your SMTP username or email address."
+msgstr "您的 SMTP 用户名或电子邮件地址。"
+
+msgid "your@email.com"
+msgstr "你的@email.com"
+
+msgid "Every 5 minutes (MailPN notifications)"
+msgstr "每 5 分钟一次（MailPN 通知）"
+
+msgid "Notification channels"
+msgstr "通知渠道"
+
+msgid "•••••••• (saved, leave blank to keep)"
+msgstr "•••••••（已保存，留空保留）"
+
+msgid "Enter the value"
+msgstr "输入值"
+
+msgid "Remove saved value"
+msgstr "删除保存的值"
+
+msgid "You do not have permission to access this page."
+msgstr "您没有访问此页面的权限。"
+
+msgid "Telegram"
+msgstr "Telegram"
+
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+msgid "SMS"
+msgstr "短信"
+
+msgid ""
+"PN suite plugins fire the pn_notification_event action for transactional "
+"notifications. MailPN delivers each event through the channels every user "
+"opted into: email is on by default, Telegram, WhatsApp and SMS are off until"
+" the user enables them and records a destination. Preferences, consent and "
+"per-channel unsubscribes are checked when queueing and again before sending."
+msgstr ""
+"PN 套件插件会触发事务通知的 pn_notification_event 操作。 MailPN "
+"通过每个用户选择的渠道传递每个事件：电子邮件默认打开，Telegram、WhatsApp "
+"和短信关闭，直到用户启用它们并记录目的地。排队时和发送前都会检查偏好、同意和每个频道的取消订阅。"
+
+msgid ""
+"Provider tokens are stored encrypted in the shared pn_suite_integrations "
+"option, masked here, and never included in settings export or import."
+msgstr "提供商令牌加密存储在共享 pn_suite_integrations 选项中，在此处进行屏蔽，并且从不包含在设置导出或导入中。"
+
+msgid "Notification channel settings saved."
+msgstr "通知通道设置已保存。"
+
+msgid ""
+"Test notifications queued for %d channel(s). Check the send log below; in "
+"test mode nothing leaves this site."
+msgstr "为 %d 通道排队的测试通知。检查下面的发送日志；在测试模式下，没有任何内容离开此站点。"
+
+msgid ""
+"The SMS endpoint was not saved: it must be an https:// URL (http:// is only "
+"accepted for localhost)."
+msgstr ""
+
+msgid "General"
+msgstr "一般"
+
+msgid "Test mode"
+msgstr "测试模式"
+
+msgid "Log notifications instead of sending them"
+msgstr "记录通知而不是发送通知"
+
+msgid ""
+"While test mode is on, no provider is contacted, email included. Every "
+"would-be send is recorded in the log below with status \"test\"."
+msgstr "当测试模式开启时，不会联系任何提供商，包括电子邮件。每个可能的发送都会记录在下面的日志中，状态为“测试”。"
+
+msgid "Enabled channels"
+msgstr "已启用的频道"
+
+msgid ""
+"A disabled channel never sends, whatever the user preferences say. Email "
+"uses your existing MailPN sender, template and SMTP settings."
+msgstr "无论用户偏好如何，禁用的通道都不会发送。电子邮件使用您现有的 MailPN 发件人、模板和 SMTP 设置。"
+
+msgid "Bot token"
+msgstr "机器人代币"
+
+msgid ""
+"Create a bot with @BotFather and paste its token. Users must start a chat "
+"with the bot before it can message them."
+msgstr "使用@BotFather 创建一个机器人并粘贴其令牌。用户必须先与机器人聊天，然后机器人才能向他们发送消息。"
+
+msgid "Default chat ID"
+msgstr "默认聊天ID"
+
+msgid ""
+"Optional fallback chat (for example your admin chat or a group) used when a "
+"user has no Telegram destination of their own. A per-user chat ID always "
+"wins."
+msgstr "当用户没有自己的 Telegram 目的地时使用可选的后备聊天（例如您的管理员聊天或群组）。每个用户的聊天 ID 总是获胜。"
+
+msgid "Access token"
+msgstr "访问令牌"
+
+msgid ""
+"Permanent token of your Meta app / WhatsApp Business account (WhatsApp Cloud"
+" API)."
+msgstr "您的 Meta 应用程序/WhatsApp 企业帐户（WhatsApp 云 API）的永久令牌。"
+
+msgid "Phone number ID"
+msgstr "电话号码 ID"
+
+msgid ""
+"The phone number ID from Meta WhatsApp Manager (not the phone number "
+"itself)."
+msgstr "来自 Meta WhatsApp 管理器的电话号码 ID（不是电话号码本身）。"
+
+msgid "Approved template name"
+msgstr "批准的模板名称"
+
+msgid ""
+"Name of an approved message template. Required to start a conversation "
+"outside the 24-hour customer window; without it, free-form text is sent and "
+"only works inside that window."
+msgstr "批准的消息模板的名称。需要在 24 小时客户窗口之外开始对话；如果没有它，则会发送自由格式的文本，并且只能在该窗口内使用。"
+
+msgid "Template language"
+msgstr "模板语言"
+
+msgid "Language code of the approved template, for example en_US or es_ES."
+msgstr "已批准模板的语言代码，例如 en_US 或 es_ES。"
+
+msgid "Template parameters"
+msgstr "模板参数"
+
+msgid ""
+"Comma-separated body parameters of the template, in order. Placeholders: "
+"{title}, {body}, {url}, {site_name}, {user_name}. Match them to the "
+"variables of your approved template."
+msgstr ""
+"模板的逗号分隔主体参数，按顺序排列。占位符：{title}、{body}、{url}、{site_name}、{user_name}。将它们与您批准的模板的变量相匹配。"
+
+msgid "Graph API version"
+msgstr "图API版本"
+
+msgid "Meta Graph API version used for the Cloud API endpoint."
+msgstr "Meta 用于云 API 端点的图形 API 版本。"
+
+msgid "Account SID"
+msgstr "账户SID"
+
+msgid ""
+"Twilio account SID (or the account id of your Twilio-compatible provider)."
+msgstr "Twilio 帐户 SID（或 Twilio 兼容提供商的帐户 ID）。"
+
+msgid "Auth token"
+msgstr "身份验证令牌"
+
+msgid ""
+"Twilio auth token (or compatible provider token). Sent as HTTP Basic auth "
+"together with the account SID."
+msgstr "Twilio 身份验证令牌（或兼容的提供商令牌）。作为 HTTP 基本身份验证与帐户 SID 一起发送。"
+
+msgid "From number or Messaging Service SID"
+msgstr "来自号码或消息服务 SID"
+
+msgid ""
+"Sender phone number in E.164 format, an alphanumeric sender ID where "
+"supported, or a Messaging Service SID starting with MG."
+msgstr "E.164 格式的发件人电话号码、支持的字母数字发件人 ID 或以 MG 开头的消息服务 SID。"
+
+msgid "Endpoint"
+msgstr "端点"
+
+msgid ""
+"Leave blank for Twilio. For a Twilio-compatible provider, enter its Messages"
+" endpoint; {account_sid} is replaced with the account SID above."
+msgstr "将 Twilio 留空。对于 Twilio 兼容的提供者，输入其消息端点； {account_sid} 替换为上面的帐户 SID。"
+
+msgid "Save notification channel settings"
+msgstr "保存通知渠道设置"
+
+msgid "Send a test to yourself"
+msgstr "给自己发送一个测试"
+
+msgid ""
+"Queues a test notification for your own account on every enabled, configured"
+" channel, ignoring your per-event preferences but respecting unsubscribes "
+"and test mode. Set your destinations under Users > Profile > Notification "
+"destinations first."
+msgstr ""
+"在每个已启用、已配置的通道上为您自己的帐户排队测试通知，忽略您的每个事件首选项，但尊重取消订阅和测试模式。首先在“用户”>“个人资料”>“通知目的地”下设置您的目的地。"
+
+msgid "Send test notification to me"
+msgstr "向我发送测试通知"
+
+msgid "Pending"
+msgstr "待定"
+
+msgid "Sending"
+msgstr "发送"
+
+msgid "Skipped"
+msgstr "跳过"
+
+msgid "Test (not sent)"
+msgstr "测试（未发送）"
+
+msgid "Send log"
+msgstr "发送日志"
+
+msgid ""
+"The log keeps no phone numbers, chat IDs or tokens: destinations are stored "
+"as hashes and provider errors as codes. Sent, skipped and test entries are "
+"deleted after 30 days."
+msgstr "该日志不保留电话号码、聊天 ID 或令牌：目的地以散列形式存储，提供商错误以代码形式存储。已发送、已跳过和测试条目将在 30 天后删除。"
+
+msgid "Plugin / event"
+msgstr "插件/事件"
+
+msgid "Channel"
+msgstr "频道"
+
+msgid "Attempts"
+msgstr "尝试"
+
+msgid "Error code"
+msgstr "错误代码"
+
+msgid "MailPN test notification"
+msgstr "MailPN 测试通知"
+
+msgid ""
+"This is a test notification from MailPN. If you can read it, this channel is"
+" configured correctly."
+msgstr "这是来自 MailPN 的测试通知。如果可以读取，则说明该通道配置正确。"
+
+msgid "Notification destinations"
+msgstr "通知目的地"
+
+msgid ""
+"Where PN suite notifications can reach you besides email. A channel only "
+"sends when you also enable it for the event in your notification "
+"preferences; unchecking consent unsubscribes you from that channel "
+"immediately."
+msgstr ""
+"除了电子邮件之外，PN 套件通知还可以通过其他方式发送给您。仅当您还在通知首选项中为事件启用频道时，该频道才会发送；取消选中同意会立即取消订阅该频道。"
+
+msgid "Telegram chat ID"
+msgstr "Telegram 聊天ID"
+
+msgid "I agree to receive notifications by Telegram"
+msgstr "我同意接收 Telegram 的通知"
+
+msgid "Start a chat with the site bot first, then enter your numeric chat ID."
+msgstr "首先开始与站点机器人聊天，然后输入您的数字聊天 ID。"
+
+msgid "WhatsApp number"
+msgstr ""
+
+msgid "I agree to receive notifications by WhatsApp"
+msgstr "我同意接收 WhatsApp 的通知"
+
+msgid "International format with country code, for example +34600000000."
+msgstr "带国家/地区代码的国际格式，例如 +34600000000。"
+
+msgid "SMS number"
+msgstr "短信号码"
+
+msgid "I agree to receive notifications by SMS"
+msgstr "我同意接收短信通知"
+
+msgid "International format with country code. Carrier charges may apply."
+msgstr "带国家/地区代码的国际格式。运营商可能会收取费用。"
+
+msgid "Email notifications"
+msgstr "电子邮件通知"
+
+msgid "I agree to receive transactional notifications by email"
+msgstr "我同意通过电子邮件接收交易通知"
+
+msgid ""
+"Unchecking unsubscribes you from transactional suite notifications by email."
+" Newsletter preferences are managed separately."
+msgstr "取消选中将取消您通过电子邮件订阅事务套件通知的功能。时事通讯首选项是单独管理的。"
+
+msgid ""
+"PN suite plugins fire the pn_notification_event action for transactional "
+"notifications. Preferences are per channel and per event, and they live in "
+"one place only: the UsersPN profile popup and settings, kept in sync. MailPN"
+" respects that single source and only sends; preferences, consent and per-"
+"channel unsubscribes are checked when queueing and again before sending."
+msgstr ""
+"PN 套件插件会触发事务通知的 pn_notification_event 操作。首选项针对每个通道和每个事件，并且它们仅存在于一个位置：UsersPN"
+" 配置文件弹出窗口和设置，保持同步。 MailPN 尊重单一来源并且只发送；排队时和发送前都会检查首选项、同意和每个频道的取消订阅。"
+
+msgid ""
+"UsersPN is active, so channel credentials, channel switches and the per-"
+"plugin matrix are managed in UsersPN settings and are not duplicated here. "
+"This page only keeps the MailPN sending extras: test mode, Telegram default "
+"chat, WhatsApp template and SMS endpoint."
+msgstr ""
+
+msgid "Open UsersPN settings"
+msgstr ""
+
+msgid ""
+"UsersPN is not active, so the fallback credentials below are used. They are "
+"stored encrypted in the shared pn_suite_integrations option, masked here, "
+"and never included in settings export or import. When UsersPN is active, its"
+" suite integrations take precedence and these fields are hidden."
+msgstr ""
+"UsersPN 未激活，因此使用下面的后备凭据。它们加密存储在共享 pn_suite_integrations "
+"选项中，在此处进行屏蔽，并且从不包含在设置导出或导入中。当 UsersPN 处于活动状态时，其套件集成优先，并且这些字段被隐藏。"
+
+msgid ""
+"Leave blank for Twilio. For a Twilio-compatible provider, enter its Messages"
+" endpoint; {account_sid} is replaced with the configured account SID."
+msgstr "将 Twilio 留空。对于 Twilio 兼容的提供者，输入其消息端点； {account_sid} 替换为配置的帐户 SID。"
+
+msgid ""
+"Queues a test notification for your own account on every enabled, configured"
+" channel, ignoring your per-event preferences but respecting consent, "
+"unsubscribes and test mode. Set your destinations and consent in the UsersPN"
+" profile popup first."
+msgstr ""
+"在每个启用、配置的通道上为您自己的帐户排队测试通知，忽略您的每个事件首选项，但尊重同意、取消订阅和测试模式。首先在 UsersPN "
+"配置文件弹出窗口中设置您的目的地并同意。"
+
+msgctxt "Post Type general name"
+msgid "Campaigns"
+msgstr "活动"
+
+msgctxt "Post Type singular name"
+msgid "Campaign"
+msgstr "活动"
+
+msgctxt "Post Type general name"
+msgid "Sendings"
+msgstr "发送信息"
+
+msgctxt "Post Type singular name"
+msgid "Sending"
+msgstr "发送"
+
+msgid "WooCommerce product buyers"
+msgstr "WooCommerce 产品买家"
+
+msgid "Content shortcodes"
+msgstr "内容简码"
+
+msgid "Product whose buyers will receive the email"
+msgstr "买家将收到电子邮件的产品"
+
+msgid ""
+"The email is sent once to everyone who has bought this product, registered "
+"customers and guest checkouts alike. Unsubscribed and suppressed addresses "
+"are always excluded."
+msgstr "该电子邮件将一次性发送给所有购买该产品的人、注册客户和结账的客人。取消订阅和禁止的地址始终被排除在外。"
+
+msgid "Users who bought a product"
+msgstr "购买过产品的用户"
+
+msgid "Users who bought from a category"
+msgstr "购买过某个类别的用户"
+
+msgid "Category whose buyers will receive the email"
+msgstr "买家将收到电子邮件的类别"
+
+msgid ""
+"Every registered user who has bought this product will receive the email. "
+"Guest checkouts without an account are not included. Unsubscribed and "
+"suppressed addresses are always excluded."
+msgstr "每个购买该产品的注册用户都会收到该电子邮件。没有帐户的客人结账不包括在内。取消订阅和禁止的地址始终被排除在外。"
+
+msgid ""
+"Every registered user who has bought any product from this category will "
+"receive the email. Guest checkouts without an account are not included. "
+"Unsubscribed and suppressed addresses are always excluded."
+msgstr "每个购买该类别任何产品的注册用户都会收到该电子邮件。没有帐户的客人结帐不包括在内。取消订阅和禁止的地址始终被排除在外。"
+
+msgid ""
+"Membership is recalculated when the campaign is sent. Pick a saved segment "
+"or create a new one below without leaving this screen."
+msgstr "发送活动后，会重新计算会员资格。选择一个已保存的分段或在下面创建一个新分段，而无需离开此屏幕。"
+
+msgid ""
+"When you are ready, send the email from here or with the publish button: you"
+" will first see a summary of who receives it, when and with what settings, "
+"and nothing is sent until you confirm."
+msgstr "准备好后，从此处或使用发布按钮发送电子邮件：您将首先看到有关接收者、接收时间和设置的摘要，在您确认之前不会发送任何内容。"
+
+msgid "Send the email"
+msgstr "发送电子邮件"
+
+msgid "Review before sending"
+msgstr "发送前检查"
+
+msgid "Preparing the summary…"
+msgstr "准备摘要..."
+
+msgid "Confirm and send"
+msgstr "确认并发送"
+
+msgid ""
+"The summary could not be prepared, so nothing has been sent. Please try "
+"again."
+msgstr "无法准备摘要，因此尚未发送任何内容。请再试一次。"
+
+msgid "Recipients"
+msgstr "收件人"
+
+msgid "No recipients match this campaign right now."
+msgstr "目前没有收件人匹配此营销活动。"
+
+msgid "… and %d more"
+msgstr "…以及 %d 更多"
+
+msgid "Reply to"
+msgstr "回复"
+
+msgid "Total recipients"
+msgstr "收件人总数"
+
+msgid "From"
+msgstr "来自"
+
+msgid "Distribution"
+msgstr "分布"
+
+msgid "%d user selected"
+msgid_plural "%d users selected"
+msgstr[0] "%d 用户选择"
+
+msgid "Scheduled for %s."
+msgstr "预定为%s。"
+
+msgid "Only inside the campaign time window: from %1$s to %2$s."
+msgstr "仅在活动时间范围内：从 %1$s 到 %2$s。"
+
+msgid ""
+"This campaign was already sent: publishing it again will not send it a "
+"second time."
+msgstr "此活动已发送：再次发布将不会再次发送。"
+
+msgid "This campaign is already in the sending queue."
+msgstr "此活动已在发送队列中。"
+
+msgid "Immediately, as soon as you confirm."
+msgstr "立即，一旦确认。"
+
+msgid "It joins the sending queue as soon as you confirm."
+msgstr "一旦您确认，它就会加入发送队列。"
+
+msgid "It joins the sending queue at the scheduled time, %s."
+msgstr "它在预定时间 %s 加入发送队列。"
+
+msgid ""
+"The sending queue is currently paused; it is projected to resume on %s."
+msgstr "发送队列当前已暂停；预计将在 %s 上恢复。"
+
+msgid "Projected sending: all emails in the first queue run, at %s."
+msgstr "预计发送：第一个队列中的所有电子邮件在 %s 运行。"
+
+msgid "Projected sending: first email (%1$s), last email (%2$s)."
+msgstr "预计发送：第一封电子邮件 (%1$s)，最后一封电子邮件 (%2$s)。"
+
+msgid "%d email is already waiting in the queue ahead of this campaign."
+msgid_plural ""
+"%d emails are already waiting in the queue ahead of this campaign."
+msgstr[0] "%d 电子邮件在此活动之前已在队列中等待。"
+
+msgid ""
+"Sending limits applied: at most %1$d emails every 10 minutes and %2$d per "
+"day."
+msgstr "发送限制：每 10 分钟最多 %1$d 封电子邮件，每天最多 %2$d 封电子邮件。"
+
+msgid ""
+"A/B test: a sample of %1$d recipients is sent first; the remaining %2$d "
+"recipients are queued after a %3$d-hour wait once the sample has been sent."
+msgid_plural ""
+"A/B test: a sample of %1$d recipients is sent first; the remaining %2$d "
+"recipients are queued after a %3$d-hour wait once the sample has been sent."
+msgstr[0] "A/B测试：首先发送%1$d收件人的样本；样本发送后，剩余的 %2$d 收件人将在 %3$d 小时的等待后排队。"
+
+msgid ""
+"%d recipient falls outside the campaign time window and would not receive "
+"the email."
+msgid_plural ""
+"%d recipients fall outside the campaign time window and would not receive "
+"the email."
+msgstr[0] "%d 收件人不在活动时间范围内，因此不会收到电子邮件。"
+
+msgid "Outside the time window"
+msgstr "时间窗口之外"
+
+msgid "Repeatedly: %s."
+msgstr "反复：%s。"
+
+msgid "Each time new content is published."
+msgstr "每次发布新内容。"
+
+msgid "From time to time: %s."
+msgstr "时不时地：%s。"
+
+msgid "On the specific date pattern chosen in the campaign settings."
+msgstr "根据营销活动设置中选择的特定日期模式。"
+
+msgid "When new content is published, as configured in the campaign settings."
+msgstr "当发布新内容时，如活动设置中配置的那样。"
+
+msgid "When a new user registers, after a delay of %1$s %2$s."
+msgstr "当新用户注册时，经过 %1$s %2$s 的延迟。"
+
+msgid "When a new user registers."
+msgstr "当新用户注册时。"
+
+msgid "When a visitor subscribes to the newsletter."
+msgstr "当访客订阅时事通讯时。"
+
+msgid "After each purchase, with a delay of %1$s %2$s."
+msgstr "每次购买后，延迟为 %1$s %2$s。"
+
+msgid "After each purchase."
+msgstr "每次购买后。"
+
+msgid "After a cart is abandoned, with a delay of %1$s %2$s."
+msgstr "购物车被放弃后，延迟为 %1$s %2$s。"
+
+msgid "After a cart is abandoned."
+msgstr "购物车被遗弃后。"
+
+msgid "When it is triggered from code, once per recipient."
+msgstr "当它由代码触发时，每个收件人一次。"
+
+msgid "When it is triggered from code."
+msgstr "当它被代码触发时。"
+
+msgid "When a user requests it."
+msgstr "当用户请求时。"
+
+msgid "According to the campaign type settings."
+msgstr "根据广告系列类型设置。"
+
+msgid "MailPN email template"
+msgstr "MailPN 电子邮件模板"
+
+msgid "Segment created and selected."
+msgstr "已创建并选择段。"
+
+msgid ""
+"The segment could not be created. Please review the conditions and try "
+"again."
+msgstr "无法创建该段。请检查条件并重试。"
+
+msgid "The segment could not be saved. Please try again."
+msgstr "无法保存该段。请再试一次。"
+
+msgid "Create new segment"
+msgstr "创建新段"
+
+msgid "Enabled"
+msgstr "启用"
+
+msgid "Disabled"
+msgstr "残疾人"
+
+msgid "Managed in UsersPN settings"
+msgstr "在 UsersPN 设置中管理"
+
+msgid ""
+"While test mode is on, no provider is contacted, email included. Every "
+"would-be send is recorded in the send log of the Notification channels page "
+"with status \"test\"."
+msgstr "当测试模式开启时，不会联系任何提供商，包括电子邮件。每个可能的发送都会记录在通知通道页面的发送日志中，状态为“测试”。"
+
+msgid ""
+"Channels the PN suite uses for transactional notifications. Per-user "
+"preferences and destinations stay in UsersPN; this section holds the channel"
+" switches, the test mode, the MailPN sending extras and, while UsersPN is "
+"not active, the fallback credentials."
+msgstr ""
+"PN 套件用于事务通知的通道。每个用户的偏好和目的地保留在 UsersPN 中；该部分保存通道开关、测试模式、发送额外信息的 MailPN "
+"以及后备凭据（当 UsersPN 未激活时）。"
+
+msgid "Create segment"
+msgstr "创建分段"
+
+msgid "Add condition"
+msgstr "添加条件"
+
+msgid "Subscribers now:"
+msgstr "现在订阅者："
+
+msgid "All conditions (AND)"
+msgstr "所有条件（AND）"
+
+msgid "Any condition (OR)"
+msgstr "任何条件（或）"
+
+msgid "Match"
+msgstr "比赛"
+
+msgid "Segment name"
+msgstr "段名称"
+
+msgid "When"
+msgstr "当"
+
+msgid "utm_campaign (optional)"
+msgstr "utm_campaign（可选）"
+
+msgid ""
+"Leave empty to use the campaign title slug. Global UTM and attribution "
+"settings live under MailPN > Campaign features."
+msgstr "留空以使用营销活动标题。全局 UTM 和归因设置位于 MailPN > 营销活动功能下。"
+
+msgid "A/B test the subject line"
+msgstr "A/B 测试主题行"
+
+msgid ""
+"One-time campaigns only. Subject A is the campaign subject (or its title "
+"when no subject is set). A sample of recipients receives A or B first; after"
+" the wait window the rest automatically receives the winner. Suppression, "
+"unsubscribe and sending limits apply as in a normal send."
+msgstr ""
+"仅限一次性活动。主题 A 是活动主题（未设置主题时为标题）。接收者样本首先收到 A 或 "
+"B；等待窗口结束后，其余人将自动获得获胜者。抑制、取消订阅和发送限制与正常发送一样适用。"
+
+msgid "Subject B"
+msgstr "主题B"
+
+msgid "Test sample (%)"
+msgstr "测试样品(%)"
+
+msgid "Winning metric"
+msgstr "获胜指标"
+
+msgid "Click rate"
+msgstr "点击率"
+
+msgid "Wait (hours)"
+msgstr "等待（小时）"
+
+msgid "Test state:"
+msgstr "测试状态："
+
+msgid "too few recipients for a split, sent with subject A."
+msgstr "与主题 A 一起发送的拆分收件人太少。"
+
+msgid "winner: %s"
+msgstr "获胜者：%s"
+
+msgid ""
+"A: %1$d sent, %2$d opens, %3$d clicks. B: %4$d sent, %5$d opens, %6$d "
+"clicks."
+msgstr "A：%1$d发送，%2$d打开，%3$d点击。 B：%4$d 发送，%5$d 打开，%6$d 点击。"
+
+msgid "Decide winner now and send the rest"
+msgstr "现在决定获胜者并发送其余的"
+
+msgid "Reset test (allow a new A/B test on next send)"
+msgstr "重置测试（允许在下次发送时进行新的 A/B 测试）"
+
+msgid "Global UTM and attribution settings"
+msgstr "全局 UTM 和归因设置"
+
+msgid ""
+"Alternative subject for the A/B test. A sample of the recipients (the test "
+"sample percentage below) is split evenly between subject A — the campaign "
+"subject in Campaign details, or the campaign title when you leave it empty —"
+" and this subject B. After the wait, the subject with the better rate for "
+"the winning metric (opens or clicks) is automatically sent to the remaining "
+"recipients."
+msgstr ""
+"A/B 测试的替代主题。收件人样本（下面的测试样本百分比）在主题 A（营销活动详细信息中的营销活动主题，或留空时为营销活动标题）和主题 B "
+"之间平均分配。等待后，获胜指标（打开或点击）率较高的主题将自动发送给其余收件人。"
+
+msgid "Simulate send"
+msgstr "模拟发送"
+
+msgid "This is a simulation: nothing will be sent."
+msgstr "这是一个模拟：不会发送任何内容。"
+
+msgid ""
+"Leave empty to use the campaign title slug. Global UTM and attribution "
+"settings live in the Campaign features section of MailPN Settings."
+msgstr "留空以使用营销活动标题。全局 UTM 和归因设置位于 MailPN 设置的营销活动功能部分。"
+
+msgid "%1$d user(s) have been assigned the %2$s role."
+msgstr "%1$d 用户已被分配 %2$s 角色。"
+
+msgid "%1$d user(s) have been removed from the %2$s role."
+msgstr "%1$d 用户已从 %2$s 角色中删除。"
+
+msgid "%d items"
+msgstr "%d 项目"
+
+msgid "%s decoration"
+msgstr "%s 装修"
+
+msgid "@%s"
+msgstr "@%s"
+
+msgid ""
+"A campaign click stores a signed first-party cookie (mailpn_attr, campaign "
+"id only, no personal data; last click wins). Checkout copies the campaign to"
+" the order. Disclose this cookie in your cookie policy."
+msgstr ""
+"营销活动点击会存储签名的第一方 cookie（mailpn_attr，仅营销活动 ID，无个人数据；最后一次点击获胜）。结帐将活动复制到订单中。在您的 "
+"cookie 政策中公开此 cookie。"
+
+msgid ""
+"A consent source is required (where consent was captured, e.g. \"checkout-"
+"form\")."
+msgstr "需要同意来源（获得同意的地方，例如“结账表格”）。"
+
+msgid "A valid email address is required."
+msgstr "需要一个有效的电子邮件地址。"
+
+msgid "A/B subject tests"
+msgstr "A/B 科目测试"
+
+msgid "AC List #%d"
+msgstr "交流列表#%d"
+
+msgid ""
+"AI crawlers are not blocked by default. To opt out, block them in "
+"robots.txt, for example:"
+msgstr "默认情况下，AI 爬虫不会被阻止。要选择退出，请在 robots.txt 中阻止它们，例如："
+
+msgid "AI integration settings saved."
+msgstr "已保存 AI 集成设置。"
+
+msgid "AI integrations"
+msgstr "人工智能集成"
+
+msgid "AI search summary"
+msgstr "AI搜索总结"
+
+msgid "API Key: %s"
+msgstr "API密钥：%s"
+
+msgid "API URL must use HTTPS."
+msgstr "API URL 必须使用 HTTPS。"
+
+msgid "API credentials not configured."
+msgstr "未配置 API 凭据。"
+
+msgid "API key is not configured."
+msgstr "未配置 API 密钥。"
+
+msgid "Abilities and endpoints"
+msgstr "能力和终点"
+
+msgid ""
+"Abilities provided by the PN Suite plugins (MailPN, PN Customers Manager, "
+"UsersPN, PN Tasks Manager, PN Cookies Manager, PN Learning Manager)."
+msgstr ""
+"PN Suite 插件（MailPN、PN 客户管理器、UsersPN、PN 任务管理器、PN Cookie 管理器、PN 学习管理器）提供的功能。"
+
+msgid "Ability"
+msgstr "能力"
+
+msgid ""
+"Activate WooCommerce to see orders and revenue attributed to campaigns."
+msgstr "激活 WooCommerce 以查看归因于营销活动的订单和收入。"
+
+msgid "ActiveCampaign"
+msgstr "ActiveCampaign"
+
+msgid "ActiveCampaign API Key"
+msgstr "ActiveCampaign API 密钥"
+
+msgid "ActiveCampaign API URL"
+msgstr "ActiveCampaign API 网址"
+
+msgid "ActiveCampaign API error %1$d: %2$s"
+msgstr "ActiveCampaign API错误%1$d：%2$s"
+
+msgid "ActiveCampaign Connection"
+msgstr "ActiveCampaign 连接"
+
+msgid "ActiveCampaign List"
+msgstr "ActiveCampaign 列表"
+
+msgid "Add MailPN subscriber"
+msgstr "添加 MailPN 订阅者"
+
+msgid ""
+"Add a TXT record at \"_dmarc.%1$s\" with value: \"v=DMARC1; p=none; "
+"rua=mailto:%2$s\""
+msgstr "在“_dmarc.%1$s”处添加一条 TXT 记录，其值为：“v=DMARC1; p=none; rua=mailto:%2$s”"
+
+msgid "Add new Campaign"
+msgstr "添加新活动"
+
+msgid "Add new Sending"
+msgstr "添加新的发送"
+
+msgid ""
+"Add utm_source, utm_medium and utm_campaign to campaign links when sending"
+msgstr "发送时将 utm_source、utm_medium 和 utm_campaign 添加到营销活动链接"
+
+msgid "Address (for example: comercial@%s)"
+msgstr "地址（例如：comercial@%s）"
+
+msgid "Address (for example: info@%s)"
+msgstr "地址（例如：info@%s）"
+
+msgid ""
+"Agency reports: branded printable HTML (Print to PDF) with cookie-consent "
+"aggregates and the CRM pipeline"
+msgstr "机构报告：带有 cookie 同意聚合和 CRM 管道的品牌可打印 HTML（打印为 PDF）"
+
+msgid "All Campaigns"
+msgstr "所有活动"
+
+msgid "All Sendings"
+msgstr "所有发送"
+
+msgid "All http(s) links"
+msgstr "所有 http(s) 链接"
+
+msgid "All source plugins"
+msgstr "所有源码插件"
+
+msgid "Almost done: check your inbox and confirm your subscription."
+msgstr "即将完成：检查您的收件箱并确认您的订阅。"
+
+msgid "Always on"
+msgstr "始终开启"
+
+msgid "Always require PN Cookies Manager consent"
+msgstr "始终需要 PN Cookies 经理同意"
+
+msgid "Amount"
+msgstr "金额"
+
+msgid "Apply to"
+msgstr "适用于"
+
+msgid "Are you sure you want to delete this list? Members will be unlinked."
+msgstr "您确定要删除此列表吗？成员将被取消链接。"
+
+msgid "Ascending"
+msgstr "升序"
+
+msgid "At most once a month"
+msgstr "最多一个月一次"
+
+msgid "At most once a week"
+msgstr "每周最多一次"
+
+msgid "Attribute WooCommerce orders to the campaign that brought the buyer"
+msgstr "将 WooCommerce 订单归因于吸引买家的活动"
+
+msgid "Attributes found in Brevo"
+msgstr "在 Brevo 中找到的属性"
+
+msgid "Attribution"
+msgstr "归因"
+
+msgid "Attribution window (days)"
+msgstr "归因窗口（天）"
+
+msgid ""
+"Auto: require PN Cookies Manager analytics/advertising consent when "
+"available"
+msgstr "自动：需要 PN Cookies Manager 分析/广告同意（如果可用）"
+
+msgid "Automatic (in season)"
+msgstr "自动（季节性）"
+
+msgid "Automatic UTM"
+msgstr "自动UTM"
+
+msgid ""
+"Automatic UTM parameters on campaign links, WooCommerce revenue attribution "
+"per campaign, and A/B subject testing (configured per campaign in the "
+"campaign editor)."
+msgstr "活动链接上的自动 UTM 参数、每个活动的 WooCommerce 收入归因以及 A/B 主题测试（在活动编辑器中为每个活动配置）。"
+
+msgid ""
+"Automatic shows it from %1$s to %2$s. Always on shows it all year. Off never"
+" shows it."
+msgstr "自动显示从%1$s到%2$s。全年始终显示这一点。关闭从不显示它。"
+
+msgid ""
+"Automation hooks for the PN suite: pn_automation_trigger fires with "
+"mailpn.campaign_opened, mailpn.campaign_clicked and "
+"mailpn.subscriber_confirmed (IDs and timestamps only, no personal data)."
+msgstr ""
+"PN 套件的自动化挂钩：pn_automation_trigger 与 "
+"mailpn.campaign_opened、mailpn.campaign_clicked 和 mailpn.subscriber_confirmed"
+" 一起触发（仅 ID 和时间戳，无个人数据）。"
+
+msgid "Bought from category"
+msgstr "从类别中购买"
+
+msgid "Bought product"
+msgstr "购买的产品"
+
+msgid "Bounce rate (%s)"
+msgstr "跳出率 (%s)"
+
+msgid "Bounced"
+msgstr "退回"
+
+msgid "Bounced (%s)"
+msgstr "已退回 (%s)"
+
+msgid "Brevo"
+msgstr "Brevo"
+
+msgid "Brevo API Key"
+msgstr "Brevo API 密钥"
+
+msgid "Brevo API error %1$d: %2$s"
+msgstr "Brevo API错误%1$d：%2$s"
+
+msgid "Brevo Connection"
+msgstr "Brevo 连接"
+
+msgid "Brevo List"
+msgstr "Brevo 列表"
+
+msgid "Brevo List %s"
+msgstr "Brevo 列表 %s"
+
+msgid "Button text"
+msgstr "按钮文字"
+
+msgid "Campaign"
+msgstr "活动"
+
+msgid "Campaign already imported: %s"
+msgstr "已导入的战役：%s"
+
+msgid "Campaign details"
+msgstr "活动详情"
+
+msgid "Campaign feature settings saved."
+msgstr "已保存营销活动功能设置。"
+
+msgid "Campaign features"
+msgstr "活动特色"
+
+msgid "Campaign features: UTM & A/B subject test"
+msgstr "活动特色：UTM 和 A/B 科目测试"
+
+msgid "Campaign has no ID."
+msgstr "营销活动没有 ID。"
+
+msgid "Campaigns"
+msgstr "活动"
+
+msgid "Category"
+msgstr "类别"
+
+msgid "Check MailPN suppression list"
+msgstr ""
+
+msgid "Checking MailPoet..."
+msgstr "正在检查 MailPoet..."
+
+msgid "Checking connection..."
+msgstr "正在检查连接..."
+
+msgid "Christmas"
+msgstr "圣诞节"
+
+msgid "Click to choose or drag and drop the file here"
+msgstr "单击以选择或将文件拖放到此处"
+
+msgid "Click to choose or drag and drop the files here"
+msgstr "单击以选择或将文件拖放到此处"
+
+msgid "Clicked"
+msgstr "点击"
+
+msgid "Condition"
+msgstr "条件"
+
+msgid ""
+"Conditional automations for the CRM (field/operator/value conditions and "
+"trigger-wide gates) alongside your email journeys"
+msgstr "CRM 的条件自动化（字段/操作员/值条件和触发范围的门）以及您的电子邮件旅程"
+
+msgid "Conditions"
+msgstr "条件"
+
+msgid "Configure Mapping"
+msgstr "配置映射"
+
+msgid "Configure your ActiveCampaign API URL and Key in %s first."
+msgstr "首先配置您的 ActiveCampaign API URL 并键入 %s。"
+
+msgid "Configure your Brevo API Key in %s first."
+msgstr "首先在 %s 中配置您的 Brevo API 密钥。"
+
+msgid "Configure your Klaviyo API Key in %s first."
+msgstr "首先在 %s 中配置您的 Klaviyo API 密钥。"
+
+msgid "Configure your Mailchimp API Key in %s first."
+msgstr "首先在 %s 中配置您的 Mailchimp API 密钥。"
+
+msgid "Confirm subscription"
+msgstr "确认订阅"
+
+msgid "Confirm that you want to receive our emails."
+msgstr "确认您想要接收我们的电子邮件。"
+
+msgid "Confirm your subscription to %s"
+msgstr "确认您订阅 %s"
+
+msgid "Confirmation link expiry (hours)"
+msgstr "确认链接到期（小时）"
+
+msgid "Connected"
+msgstr "已连接"
+
+msgid "Connection failed."
+msgstr "连接失败。"
+
+msgid "Connection successful!"
+msgstr "连接成功！"
+
+msgid "Connection successful."
+msgstr "连接成功。"
+
+msgid "Consent"
+msgstr "同意"
+
+msgid "Consent source"
+msgstr "同意来源"
+
+msgid "Contacts"
+msgstr "联系方式"
+
+msgid "Cookie category"
+msgstr "饼干类别"
+
+msgid ""
+"Cookie consent is recorded per user when a logged-in visitor has given it in"
+" the PN Cookies Manager banner; subscribers with no record count as not "
+"granted."
+msgstr ""
+"当登录访问者在 PN Cookies Manager 横幅中给出同意时，系统会记录每个用户的 Cookie 同意；没有记录的订阅者视为未授予。"
+
+msgid "Cookies Manager"
+msgstr "Cookie 管理器"
+
+msgid "Copy %s shortcode"
+msgstr "复制 %s 简码"
+
+msgid "Could not connect to MailPoet."
+msgstr "无法连接到 MailPoet。"
+
+msgid "Could not parse ActiveCampaign API response."
+msgstr "无法解析 ActiveCampaign API 响应。"
+
+msgid "Could not parse Brevo API response."
+msgstr "无法解析 Brevo API 响应。"
+
+msgid "Could not parse Klaviyo API response."
+msgstr "无法解析 Klaviyo API 响应。"
+
+msgid "Could not parse Mailchimp API response."
+msgstr "无法解析 Mailchimp API 响应。"
+
+msgid "Create Distribution List"
+msgstr "创建通讯组列表"
+
+msgid "Create List"
+msgstr "创建列表"
+
+msgid "Create a new segment instead"
+msgstr "改为创建一个新段"
+
+msgid ""
+"Create credentials for agents under %s and send them as HTTP Basic auth."
+msgstr "在 %s 下为代理创建凭据并将其作为 HTTP 基本身份验证发送。"
+
+msgid "Create your first campaign"
+msgstr "创建您的第一个广告系列"
+
+msgid "Create your first campaign (MailPN > Campaigns > Add new)"
+msgstr "创建您的第一个营销活动（MailPN > 营销活动 > 添加新的）"
+
+msgid "Create your first segment"
+msgstr "创建您的第一个片段"
+
+msgid "Created"
+msgstr "已创建"
+
+msgid "Created new user: %s"
+msgstr "创建新用户：%s"
+
+msgid "Customers Manager"
+msgstr "客户经理"
+
+msgid "Decoration scope"
+msgstr "装修范围"
+
+msgid "Default content"
+msgstr "默认内容"
+
+msgid "Default title"
+msgstr "默认标题"
+
+msgid "Delete"
+msgstr "删除"
+
+msgid "Delete this segment?"
+msgstr "删除该段吗？"
+
+msgid "Descending"
+msgstr "降序"
+
+msgid "Discovery index (public, schemas only)"
+msgstr "发现索引（公共，仅限模式）"
+
+msgid "Distribution Lists"
+msgstr "通讯组列表"
+
+msgid "Do you want to unsubscribe from our emails?"
+msgstr "您想取消订阅我们的电子邮件吗？"
+
+msgid "Domain (for example: @%s)"
+msgstr "域名（例如：@%s）"
+
+msgid "Done"
+msgstr "完成"
+
+msgid "Double opt-in"
+msgstr "双重选择加入"
+
+msgid "Dynamic segment receiving the email"
+msgstr "动态分段接收电子邮件"
+
+msgid ""
+"Dynamic segments store only their conditions: membership is recalculated "
+"when a campaign is sent, so it always reflects current lists, tags, "
+"activity, purchases and consent. Suppressed addresses, pending double opt-in"
+" subscribers and users who turned notifications off are never included. Use "
+"a segment as a campaign destination with Email distribution = Dynamic "
+"segment in the campaign editor."
+msgstr ""
+"动态细分仅存储其条件：发送营销活动时会重新计算成员资格，因此它始终反映当前列表、标签、活动、购买和同意。禁止的地址、待定的双重选择加入订阅者和关闭通知的用户永远不会包括在内。使用分段作为营销活动目标，并在营销活动编辑器中使用“电子邮件分发"
+" = 动态分段”。"
+
+msgid "Edit"
+msgstr "编辑"
+
+msgid "Edit Campaign"
+msgstr "编辑活动"
+
+msgid "Edit Sending"
+msgstr "编辑发送"
+
+msgid "Edit segment"
+msgstr "编辑片段"
+
+msgid "Email activity"
+msgstr "电子邮件活动"
+
+msgid "Email address is on the suppression list."
+msgstr "电子邮件地址位于黑名单中。"
+
+msgid "Email preferences"
+msgstr "电子邮件首选项"
+
+msgid "Email preferences for %s"
+msgstr "%s 的电子邮件首选项"
+
+msgid "Email subject"
+msgstr "电子邮件主题"
+
+msgid "Enable ActiveCampaign integration to import contacts and campaigns."
+msgstr "启用 ActiveCampaign 集成以导入联系人和营销活动。"
+
+msgid ""
+"Enable Brevo (formerly Sendinblue) integration to import contacts and "
+"campaigns."
+msgstr "启用 Brevo（以前称为 Sendinblue）集成以导入联系人和营销活动。"
+
+msgid "Enable Klaviyo integration to import contacts and campaigns."
+msgstr "启用 Klaviyo 集成以导入联系人和营销活动。"
+
+msgid ""
+"Enable MailPoet integration to import subscribers and newsletters. Requires "
+"the MailPoet plugin to be active."
+msgstr "启用 MailPoet 集成以导入订阅者和新闻通讯。需要 MailPoet 插件处于活动状态。"
+
+msgid "Enable Mailchimp integration to import contacts and campaigns."
+msgstr "启用 Mailchimp 集成以导入联系人和营销活动。"
+
+msgid "Enable abilities, REST endpoints, webhooks and llms.txt"
+msgstr "启用功能、REST 端点、webhooks 和 llms.txt"
+
+msgid "Enable the MailPoet integration in %s first."
+msgstr "首先启用 %s 中的 MailPoet 集成。"
+
+msgid "Enter a secret"
+msgstr "输入秘密"
+
+msgid "Enter list name..."
+msgstr "输入列表名称..."
+
+msgid "Errors"
+msgstr "错误"
+
+msgid "Estimated completion: %1$s (%2$s)"
+msgstr "预计完成：%1$s (%2$s)"
+
+msgid "Event"
+msgstr "活动"
+
+msgid "Every campaign"
+msgstr "每一次活动"
+
+msgid ""
+"Explicit consent is required: pass consent as boolean true only when the "
+"person consented to receive newsletters."
+msgstr "需要明确同意：仅当该人同意接收新闻通讯时，才将同意作为布尔值 true 传递。"
+
+msgid "Filter"
+msgstr "过滤器"
+
+msgid "Filter by recipient"
+msgstr "按收件人过滤"
+
+msgid "Filter by source plugin"
+msgstr "按源插件过滤"
+
+msgid "Filter by template"
+msgstr "按模板过滤"
+
+msgid "Filter by type"
+msgstr "按类型过滤"
+
+msgid "From email address"
+msgstr "来自电子邮件地址"
+
+msgid "From name"
+msgstr "来自名字"
+
+msgid "Go to Imports page"
+msgstr "进入导入页面"
+
+msgid "Granted"
+msgstr "授予"
+
+msgid "Halloween"
+msgstr "万圣节"
+
+msgid "Has bought anything"
+msgstr "买过东西"
+
+msgid "Has role"
+msgstr "有角色"
+
+msgid "Has tag"
+msgstr "有标签"
+
+msgid "How often"
+msgstr "多久一次"
+
+msgid "Import Complete"
+msgstr "导入完成"
+
+msgid "Import History"
+msgstr "导入历史记录"
+
+msgid "Import contacts and campaigns from external email marketing platforms."
+msgstr "从外部电子邮件营销平台导入联系人和营销活动。"
+
+msgid "Import contacts and campaigns from your ActiveCampaign account."
+msgstr "从您的 ActiveCampaign 帐户导入联系人和营销活动。"
+
+msgid "Import contacts and campaigns from your Brevo account."
+msgstr "从您的 Brevo 帐户导入联系人和营销活动。"
+
+msgid "Import contacts and campaigns from your Klaviyo account."
+msgstr "从您的 Klaviyo 帐户导入联系人和营销活动。"
+
+msgid "Import contacts and campaigns from your Mailchimp account."
+msgstr "从您的 Mailchimp 帐户导入联系人和营销活动。"
+
+msgid "Import settings file"
+msgstr "导入设置文件"
+
+msgid "Import subscribers and newsletters from your MailPoet plugin."
+msgstr "从 MailPoet 插件导入订阅者和新闻通讯。"
+
+msgid "Imported Campaign"
+msgstr "导入活动"
+
+msgid "Imported Newsletter"
+msgstr "进口通讯"
+
+msgid "Imported campaign: %s"
+msgstr "导入广告系列：%s"
+
+msgid "Imported campaigns"
+msgstr "导入的广告系列"
+
+msgid "Imported contacts"
+msgstr "导入联系人"
+
+msgid "Imported newsletter: %s"
+msgstr "导入时事通讯：%s"
+
+msgid "Imported newsletters"
+msgstr "进口时事通讯"
+
+msgid "Imported subscribers"
+msgstr "导入订阅者"
+
+msgid "Importing campaigns..."
+msgstr "正在导入广告活动..."
+
+msgid "Importing contacts..."
+msgstr "正在导入联系人..."
+
+msgid "Importing newsletters..."
+msgstr "正在导入新闻通讯..."
+
+msgid "Importing subscribers..."
+msgstr "正在导入订阅者..."
+
+msgid "Importing..."
+msgstr "正在导入..."
+
+msgid "Imports"
+msgstr "进口"
+
+msgid "In distribution list"
+msgstr "在通讯组列表中"
+
+msgid "Invalid ActiveCampaign API URL."
+msgstr "ActiveCampaign API URL 无效。"
+
+msgid "Invalid Mailchimp API key format."
+msgstr "Mailchimp API 密钥格式无效。"
+
+msgid "Invalid email address."
+msgstr "电子邮件地址无效。"
+
+msgid "Invalid import type."
+msgstr "导入类型无效。"
+
+msgid "Invalid list."
+msgstr "无效列表。"
+
+msgid "Invalid preferences link."
+msgstr "首选项链接无效。"
+
+msgid "Invalid tracking link."
+msgstr "跟踪链接无效。"
+
+msgid "Invalid unsubscribe link."
+msgstr "取消订阅链接无效。"
+
+msgid "Klaviyo"
+msgstr "Klaviyo"
+
+msgid "Klaviyo API error %1$d: %2$s"
+msgstr "Klaviyo API错误%1$d：%2$s"
+
+msgid "Klaviyo Connection"
+msgstr "Klaviyo 连接"
+
+msgid "Klaviyo List"
+msgstr "Klaviyo 列表"
+
+msgid "Klaviyo List %s"
+msgstr "Klaviyo 列表 %s"
+
+msgid "Klaviyo Private API Key"
+msgstr "Klaviyo API 私钥"
+
+msgid "LMS with online courses, quizzes and certificates."
+msgstr "LMS 提供在线课程、测验和证书。"
+
+msgid "Last import"
+msgstr "上次导入"
+
+msgid "Learning Manager"
+msgstr "学习经理"
+
+msgid ""
+"Let AI search engines and user agents discover and safely operate MailPN: "
+"WordPress Abilities, REST endpoints with OpenAPI discovery, signed outgoing "
+"webhooks and a virtual llms.txt. Authenticate agents with WordPress "
+"Application Passwords; write abilities always require an authenticated user "
+"with the right capability, and no personal data is exposed anonymously."
+msgstr ""
+"让 AI 搜索引擎和用户代理发现并安全操作 MailPN：WordPress 功能、具有 OpenAPI 发现的 REST 端点、签名的传出 "
+"Webhooks 和虚拟 llms.txt。使用 WordPress "
+"应用程序密码对代理进行身份验证；写入能力始终需要经过身份验证的用户具有正确的能力，并且不会匿名暴露任何个人数据。"
+
+msgid ""
+"Links that already carry a utm_* parameter keep their own value for that "
+"parameter. Unsubscribe, view-in-browser and tracking links are never "
+"decorated; with click tracking on, the UTM parameters travel inside the "
+"signed destination URL."
+msgstr ""
+"已经带有 utm_* 参数的链接保留其自己的该参数值。取消订阅、在浏览器中查看和跟踪链接永远不会被修饰；打开点击跟踪后，UTM 参数会在签名的目标 "
+"URL 内传输。"
+
+msgid "Links to this site only"
+msgstr "仅链接至本网站"
+
+msgid "List Name"
+msgstr "名单名称"
+
+msgid "List name is required."
+msgstr "列表名称为必填项。"
+
+msgid "Lists"
+msgstr "列表"
+
+msgid "Lists and topics"
+msgstr "列表和主题"
+
+msgid "Loading data from ActiveCampaign..."
+msgstr "正在从 ActiveCampaign 加载数据..."
+
+msgid "Loading data from Brevo..."
+msgstr "正在从 Brevo 加载数据..."
+
+msgid "Loading data from Klaviyo..."
+msgstr "正在从 Klaviyo 加载数据..."
+
+msgid "Loading data from MailPoet..."
+msgstr "正在从 MailPoet 加载数据..."
+
+msgid "Loading data from Mailchimp..."
+msgstr "正在从 Mailchimp 加载数据..."
+
+msgid "Loading history..."
+msgstr "加载历史记录..."
+
+msgid "Loading lists and tags..."
+msgstr "正在加载列表和标签..."
+
+msgid "Loading lists..."
+msgstr "正在加载列表..."
+
+msgid "Loading members..."
+msgstr "正在加载会员..."
+
+msgid "MC List %s"
+msgstr "MC列表%s"
+
+msgid "MP List #%d"
+msgstr "国会议员名单#%d"
+
+msgid "Mail Manager"
+msgstr "邮件管理器"
+
+msgid "Mail Manager Settings"
+msgstr "邮件管理器设置"
+
+msgid "MailPN"
+msgstr "MailPN"
+
+msgid "MailPN Role"
+msgstr "MailPN 角色"
+
+msgid "MailPN campaign or automation"
+msgstr "MailPN 活动或自动化"
+
+msgid "MailPN campaign statistics"
+msgstr "MailPN 活动统计"
+
+msgid "MailPN campaign:"
+msgstr "MailPN 活动："
+
+msgid ""
+"MailPN free stays complete: every current feature keeps working without Pro,"
+" with nothing locked, time-limited or quota-limited."
+msgstr "MailPN 免费版保持完整：所有当前功能无需 Pro 即可继续使用，没有任何锁定、时间限制或配额限制。"
+
+msgid "MailPN newsletter"
+msgstr "MailPN 时事通讯"
+
+msgid "MailPN sending record"
+msgstr "MailPN 发送记录"
+
+msgid "MailPoet"
+msgstr "MailPoet"
+
+msgid "MailPoet Connection"
+msgstr "MailPoet 连接"
+
+msgid "MailPoet List"
+msgstr "MailPoet 列表"
+
+msgid "MailPoet active"
+msgstr "MailPoet 主动"
+
+msgid "MailPoet integration not enabled."
+msgstr "MailPoet 集成未启用。"
+
+msgid "MailPoet is active and responding!"
+msgstr "MailPoet 积极响应！"
+
+msgid "MailPoet newsletters table not found."
+msgstr "未找到 MailPoet 时事通讯表。"
+
+msgid "MailPoet plugin is not active."
+msgstr "MailPoet 插件未激活。"
+
+msgid "Mailchimp"
+msgstr "Mailchimp"
+
+msgid "Mailchimp API Key"
+msgstr "Mailchimp API 密钥"
+
+msgid "Mailchimp API error %1$d: %2$s"
+msgstr "Mailchimp API错误%1$d：%2$s"
+
+msgid "Mailchimp Audience"
+msgstr "Mailchimp 观众"
+
+msgid "Mailchimp Connection"
+msgstr "Mailchimp 连接"
+
+msgid "Manage email preferences"
+msgstr "管理电子邮件首选项"
+
+msgid ""
+"Manage which users have the MailPN role. Users with this role can manage "
+"email campaigns and settings."
+msgstr "管理哪些用户具有 MailPN 角色。具有此角色的用户可以管理电子邮件活动和设置。"
+
+msgid "Manage your email preferences"
+msgstr "管理您的电子邮件首选项"
+
+msgid "Manual"
+msgstr "手册"
+
+msgid "Map ActiveCampaign Lists to WordPress Roles"
+msgstr "将 ActiveCampaign 列表映射到 WordPress 角色"
+
+msgid "Map Brevo Lists to WordPress Roles"
+msgstr "将 Brevo 列表映射到 WordPress 角色"
+
+msgid "Map Klaviyo Lists to WordPress Roles"
+msgstr "将 Klaviyo 列表映射到 WordPress 角色"
+
+msgid "Map MailPoet Lists to WordPress Roles"
+msgstr "将 MailPoet 列表映射到 WordPress 角色"
+
+msgid "Map Mailchimp Audiences to WordPress Roles"
+msgstr "将 Mailchimp 受众映射到 WordPress 角色"
+
+msgid ""
+"Master switch for this plugin's seasonal decorations. When it is on, the "
+"decoration of the current period is applied automatically on its dates. "
+"Below you can also force one decoration all year or turn a period off."
+msgstr "该插件季节性装饰的主开关。当它打开时，当前期间的装饰会自动应用于其日期。您还可以在下面强制全年进行一次装饰或关闭一段时间。"
+
+msgid "Members"
+msgstr "会员"
+
+msgid ""
+"Membership is recalculated when the campaign is sent. Create segments under "
+"MailPN > Segments & preferences."
+msgstr "发送活动后，会重新计算会员资格。在 MailPN > 分段和首选项下创建分段。"
+
+msgid "Monitor email activity under MailPN > Statistics"
+msgstr "在 MailPN > 统计下监控电子邮件活动"
+
+msgid "More coming soon"
+msgstr "更多即将推出"
+
+msgid "More import sources will be available in future updates."
+msgstr "未来的更新中将提供更多导入源。"
+
+msgid "Name"
+msgstr "名称"
+
+msgid "Network error. Please try again."
+msgstr "网络错误。请再试一次。"
+
+msgid "Never require consent (first-party cookie)"
+msgstr "永远不需要同意（第一方 cookie）"
+
+msgid "New Import"
+msgstr "新进口"
+
+msgid "New segment"
+msgstr "新段"
+
+msgid "Newsletter already imported: %s"
+msgstr "已导入时事通讯：%s"
+
+msgid "Newsletter and email marketing with SMTP delivery."
+msgstr "通过 SMTP 传送进行时事通讯和电子邮件营销。"
+
+msgid "Newsletter has no ID."
+msgstr "时事通讯没有 ID。"
+
+msgid "Newsletters"
+msgstr "时事通讯"
+
+msgid ""
+"No A/B tests yet. Enable one in a one-time campaign editor: subject B, "
+"sample percentage, winning metric and wait window. The sample is sent first "
+"and the rest automatically receives the winning subject."
+msgstr "还没有 A/B 测试。在一次性活动编辑器中启用一项：主题 B、样本百分比、获胜指标和等待窗口。先发送样品，其余的自动接收获胜主题。"
+
+msgid "No Campaign found"
+msgstr "未找到广告活动"
+
+msgid "No Campaign found in Trash"
+msgstr "垃圾箱中未找到营销活动"
+
+msgid "No MailPN campaign (mailpn_mail) exists with that ID."
+msgstr "不存在具有该 ID 的 MailPN 活动 (mailpn_mail)。"
+
+msgid "No Sending found"
+msgstr "未找到发送信息"
+
+msgid "No Sending found in Trash"
+msgstr "垃圾箱中未找到发送内容"
+
+msgid ""
+"No attributed orders yet. Orders placed within the attribution window after "
+"a campaign click will appear here."
+msgstr "尚未归属订单。活动点击后在归因窗口内下的订单将显示在此处。"
+
+msgid "No conditions (all reachable subscribers)"
+msgstr "无条件（所有可联系的订阅者）"
+
+msgid "No data for this period yet."
+msgstr "尚无该时期的数据。"
+
+msgid "No distribution lists found. Create one to get started."
+msgstr "未找到通讯组列表。创建一个以开始使用。"
+
+msgid ""
+"No distribution lists yet: create them under MailPN > Distribution Lists."
+msgstr "尚无通讯组列表：在 MailPN > 通讯组列表下创建它们。"
+
+msgid "No imports have been performed yet."
+msgstr "尚未执行任何导入操作。"
+
+msgid "No lists found. Contacts will be imported as subscribers."
+msgstr "没有找到列表。联系人将作为订阅者导入。"
+
+msgid "No lists or tags found. Contacts will be imported as subscribers."
+msgstr "未找到列表或标签。联系人将作为订阅者导入。"
+
+msgid "No lists or tags found. Subscribers will be imported as subscribers."
+msgstr "未找到列表或标签。订阅者将作为订阅者导入。"
+
+msgid "No members in this list."
+msgstr "此列表中没有成员。"
+
+msgid "No page: use the built-in signed link page"
+msgstr "无页面：使用内置签名链接页面"
+
+msgid "No segments yet. Create the first one below."
+msgstr "还没有片段。创建下面的第一个。"
+
+msgid "No unread email notifications."
+msgstr "没有未读电子邮件通知。"
+
+msgid "Not granted / unknown"
+msgstr "未授予/未知"
+
+msgid "Off"
+msgstr "关闭"
+
+msgid ""
+"One licence for the whole suite (1, 5 or unlimited sites), with signed "
+"updates from padresenlanube.com"
+msgstr "整个套件的一份许可证（1 个、5 个或无限个站点），带有来自 padresenlanube.com 的签名更新"
+
+msgid "Only a dynamic segment will receive"
+msgstr "只有动态段才会收到"
+
+msgid "Open email queue status, %d pending"
+msgstr "打开电子邮件队列状态，%d 待处理"
+
+msgid "OpenAPI document (public, schemas only)"
+msgstr "OpenAPI 文档（公共，仅限架构）"
+
+msgid "Opened or clicked"
+msgstr "打开或点击"
+
+msgid "Operator"
+msgstr "操作员"
+
+msgid ""
+"Optional. Put the [mailpn-preferences] shortcode on that page; signed links "
+"from emails will land there. Without a page, the signed link renders the "
+"form by itself. Subscribers choose lists/topics and frequency (every "
+"campaign, weekly or monthly) without logging in; every change is audited on "
+"their user record."
+msgstr ""
+"选修的。将 [mailpn-preferences] "
+"简码放在该页面上；电子邮件中的签名链接将登陆那里。如果没有页面，签名链接将自行呈现表单。订阅者无需登录即可选择列表/主题和频率（每个活动、每周或每月）；每项更改都会在其用户记录中进行审核。"
+
+msgid "Orders"
+msgstr "订单"
+
+msgid "PN Analytics"
+msgstr "PN 分析"
+
+msgid "PN Code Bridge"
+msgstr "PN码桥"
+
+msgid "PN Cookies Manager"
+msgstr "PN Cookie 管理器"
+
+msgid "PN Customers Manager"
+msgstr "PN 客户经理"
+
+msgid "PN Learning Manager"
+msgstr "PN 学习经理"
+
+msgid "PN Plugins Manager"
+msgstr "PN 插件管理器"
+
+msgid "PN Suite"
+msgstr "PN 套件"
+
+msgid "PN Suite Pro"
+msgstr "型号 Suite Pro"
+
+msgid ""
+"PN Suite Pro is a separate add-on for the whole PN suite, sold and installed"
+" outside WordPress.org. For MailPN it adds:"
+msgstr "PN Suite Pro 是整个 PN 套件的独立附加组件，在 WordPress.org 外部销售和安装。对于 MailPN 它添加："
+
+msgid ""
+"PN Suite Pro is active on this site, so there is nothing to upgrade here."
+msgstr "PN Suite Pro 在此站点上处于活动状态，因此此处无需升级。"
+
+msgid "PN Tasks Manager"
+msgstr "PN 任务管理器"
+
+msgid "Parent Campaign"
+msgstr "家长活动"
+
+msgid "Parent Sending"
+msgstr "家长发送"
+
+msgid ""
+"Pending subscribers receive no campaigns or welcome emails until they "
+"confirm. Confirmation links are signed, expire, and only confirm on POST so "
+"mail scanners cannot confirm by following the link."
+msgstr ""
+"待定订阅者在确认之前不会收到任何活动或欢迎电子邮件。确认链接已签名、过期，并且仅在 POST 上确认，因此邮件扫描程序无法通过链接进行确认。"
+
+msgid "Permission"
+msgstr "许可"
+
+msgid "Please confirm that you want to receive our emails."
+msgstr "请确认您想要接收我们的电子邮件。"
+
+msgid "Please enter a list name."
+msgstr "请输入列表名称。"
+
+msgid ""
+"Please install and activate the MailPoet plugin to use this import source."
+msgstr "请安装并激活 MailPoet 插件才能使用此导入源。"
+
+msgid "Preference center page"
+msgstr "偏好中心页面"
+
+msgid ""
+"Pricing placeholder: plans and pricing will be published at "
+"padresenlanube.com."
+msgstr "定价占位符：计划和定价将在 padresenlanube.com 上发布。"
+
+msgid "Priority support"
+msgstr "优先支持"
+
+msgid "Pro active"
+msgstr "专业活跃"
+
+msgid ""
+"Processing and completed orders, most recent 1000 attributed orders. Revenue"
+" is the order total at purchase time."
+msgstr "正在处理和已完成的订单，最近 1000 个归属订单。收入是购买时的订单总额。"
+
+msgid ""
+"Processing and completed orders. Product/category/amount fields only apply "
+"to the matching purchase type."
+msgstr "处理并完成订单。产品/类别/金额字段仅适用于匹配的购买类型。"
+
+msgid "Product ID"
+msgstr "产品编号"
+
+msgid "Public"
+msgstr "公共"
+
+msgid ""
+"Public read (discovery index, OpenAPI, llms.txt) is on by default and "
+"contains schemas only. Turning this off disables the whole AI layer for "
+"MailPN."
+msgstr "公共读取（发现索引、OpenAPI、llms.txt）默认处于启用状态，并且仅包含架构。关闭此功能会禁用 MailPN 的整个 AI 层。"
+
+msgid "Public, disableable above"
+msgstr "公共，上面禁用"
+
+msgid "Purchase"
+msgstr "购买"
+
+msgid "REST endpoint"
+msgstr "休息端点"
+
+msgid "Read the documentation"
+msgstr "阅读文档"
+
+msgid ""
+"Receives subscriber.unsubscribed and email.bounced events as signed JSON "
+"POSTs. Both URL and secret are required; unsigned deliveries are never sent."
+msgstr ""
+"以签名的 JSON POST 形式接收Subscriber.unsubscribed 和 email.bounced 事件。 URL "
+"和密钥都是必需的；未签名的交货永远不会发送。"
+
+msgid "Recent subscription changes (audit)"
+msgstr "最近的订阅更改（审核）"
+
+msgid "Remove"
+msgstr "删除"
+
+msgid "Remove %s"
+msgstr "删除%s"
+
+msgid "Remove saved secret"
+msgstr "删除保存的秘密"
+
+msgid "Remove this member from the list?"
+msgstr "从列表中删除该成员吗？"
+
+msgid "Replace file"
+msgstr "替换文件"
+
+msgid "Replay the onboarding tutorial"
+msgstr "重播入门教程"
+
+msgid "Require email confirmation for new subscribers from the subscribe form"
+msgstr "需要通过订阅表单为新订阅者提供电子邮件确认"
+
+msgid "Revenue"
+msgstr "收入"
+
+msgid "Revenue by campaign"
+msgstr "按活动划分的收入"
+
+msgid "Roles"
+msgstr "角色"
+
+msgid "SMTP enabled (%1$s:%2$s with %3$s)"
+msgstr "启用 SMTP（%1$s:%2$s 和 %3$s）"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Save AI integration settings"
+msgstr "保存 AI 集成设置"
+
+msgid "Save campaign feature settings"
+msgstr "保存营销活动功能设置"
+
+msgid "Save preferences"
+msgstr "保存首选项"
+
+msgid "Save segment"
+msgstr "保存段"
+
+msgid "Save subscription settings"
+msgstr "保存订阅设置"
+
+msgid "Saved."
+msgstr "已保存。"
+
+msgid "Scanner Test: %1$s (line %2$d)"
+msgstr "扫描仪测试：%1$s（线%2$d）"
+
+msgid "Search Campaigns"
+msgstr "搜索活动"
+
+msgid "Search Sendings"
+msgstr "搜索发送"
+
+msgid "Search…"
+msgstr "搜索..."
+
+msgid "Seasonal decorations"
+msgstr "季节性装饰品"
+
+msgid "See less"
+msgstr "少见"
+
+msgid "See more"
+msgstr "查看更多"
+
+msgid "See PN Suite Pro at padresenlanube.com"
+msgstr "请参阅 padresenlanube.com 上的 PN Suite Pro"
+
+msgid ""
+"Segment deleted. Campaigns pointing to it will reach nobody until you pick "
+"another destination."
+msgstr "片段已删除。在您选择另一个目的地之前，指向它的活动不会影响任何人。"
+
+msgid "Segments"
+msgstr "段"
+
+msgid "Segments & preferences"
+msgstr "细分和偏好"
+
+msgid "Select What to Import"
+msgstr "选择要导入的内容"
+
+msgid "Select category"
+msgstr "选择类别"
+
+msgid "Send me the newsletter"
+msgstr "向我发送时事通讯"
+
+msgid ""
+"Sending stopped automatically due to %1$d consecutive errors (limit: %2$d)."
+msgstr "由于 %1$d 连续错误，发送自动停止（限制：%2$d）。"
+
+msgid "Serve a virtual /llms.txt for AI search engines"
+msgstr "为 AI 搜索引擎提供虚拟 /llms.txt"
+
+msgid ""
+"Settings imported. API keys and passwords are not imported for security: "
+"please re-enter them manually. Reloading..."
+msgstr "已导入设置。为了安全起见，不会导入 API 密钥和密码：请手动重新输入。正在重新加载..."
+
+msgid ""
+"Show the interactive onboarding tutorial when loading the plugin settings "
+"page."
+msgstr "加载插件设置页面时显示交互式入门教程。"
+
+msgid "Show tutorial on settings page load"
+msgstr "显示设置页面加载教程"
+
+msgid "Showing %1$d–%2$d of %3$d"
+msgstr "显示 %3$d 的 %1$d–%2$d"
+
+msgid "Sort"
+msgstr "排序"
+
+msgid "Sort by"
+msgstr "排序依据"
+
+msgid "Sort direction"
+msgstr "排序方向"
+
+msgid "Source"
+msgstr "来源"
+
+msgid "Source plugin"
+msgstr "源码插件"
+
+msgid "Start Import"
+msgstr "开始导入"
+
+msgid "Start New Import"
+msgstr "开始新的导入"
+
+msgid "State"
+msgstr "状态"
+
+msgid "Step %1$d of %2$d"
+msgstr "%2$d 的步骤 %1$d"
+
+msgid ""
+"Stored encrypted, masked here, and excluded from settings export/import. "
+"Deliveries carry an X-PN-Signature: sha256=<hex> header (HMAC SHA-256 of the"
+" raw JSON body)."
+msgstr ""
+"加密存储，在此处屏蔽，并从设置导出/导入中排除。交付带有 X-PN-Signature: sha256=<hex> 标头（原始 JSON 正文的 "
+"HMAC SHA-256）。"
+
+msgid "Subject A"
+msgstr "科目A"
+
+msgid "Subject B:"
+msgstr "主题B："
+
+msgid ""
+"Subject line recipients see. Leave empty to use the campaign title as the "
+"subject."
+msgstr "主题行收件人会看到。留空以使用营销活动标题作为主题。"
+
+msgid "Subscribe"
+msgstr "订阅"
+
+msgid "Subscribe form shortcode:"
+msgstr "订阅表格简码："
+
+msgid "Subscriber"
+msgstr "订户"
+
+msgid "Subscribers"
+msgstr "订阅者"
+
+msgid "Subscribers now"
+msgstr "现在订阅者"
+
+msgid "Subscription confirmed"
+msgstr "订阅已确认"
+
+msgid "Subscription, double opt-in and preference center"
+msgstr "订阅、双重选择加入和偏好中心"
+
+msgid "Suite Pro"
+msgstr "Suite Pro"
+
+msgid "Suite pages only"
+msgstr "仅套件页面"
+
+msgid ""
+"Suite pages only applies the decorations where this suite shows its own "
+"interface. Whole platform applies them on every front-end and administration"
+" page of the site, theme buttons included. Turning it on in any one suite "
+"plugin turns it on for the whole platform."
+msgstr ""
+"套件页面仅应用该套件显示其自己的界面的装饰。整个平台将它们应用到网站的每个前端和管理页面，包括主题按钮。在任何一个套件插件中打开它都会为整个平台打开它。"
+
+msgid "Tags"
+msgstr "标签"
+
+msgid "Tags (comma separated)"
+msgstr "标签（逗号分隔）"
+
+msgid "Tags found in ActiveCampaign"
+msgstr "在 ActiveCampaign 中找到的标签"
+
+msgid "Tags found in Klaviyo"
+msgstr "在 Klaviyo 中找到的标签"
+
+msgid "Tags found in MailPoet"
+msgstr "在 MailPoet 中找到的标签"
+
+msgid "Tags found in Mailchimp"
+msgstr "在 Mailchimp 中找到的标签"
+
+msgid "Tasks Manager"
+msgstr "任务管理器"
+
+msgid "Test Connection"
+msgstr "测试连接"
+
+msgid "Testing connection..."
+msgstr "测试连接..."
+
+msgid "Thanks for subscribing."
+msgstr "感谢您的订阅。"
+
+msgid "Thanks, your subscription is confirmed."
+msgstr "谢谢，您的订阅已确认。"
+
+msgid ""
+"The email sending process has been automatically paused due to %1$d consecutive errors.\n"
+"\n"
+"This usually indicates a server capacity issue or SMTP configuration problem.\n"
+"\n"
+"Please check your email server settings and use the Resend errors button to resume sending when the issue is resolved.\n"
+"\n"
+"Template ID: %2$s\n"
+"Template: %3$s\n"
+"\n"
+"Site: %4$s"
+msgstr ""
+"由于 %1$d 连续错误，电子邮件发送过程已自动暂停。\n"
+"\n"
+"这通常表示服务器容量问题或 SMTP 配置问题。\n"
+"\n"
+"请检查您的电子邮件服务器设置，并在问题解决后使用重新发送错误按钮恢复发送。\n"
+"\n"
+"模板ID：%2$s\n"
+"模板：%3$s\n"
+"\n"
+"站点：%4$s"
+
+msgid "The requested settings section could not be found."
+msgstr "找不到请求的设置部分。"
+
+msgid ""
+"The segment was not saved: add at least one complete condition (for example "
+"a selected list, tag or product)."
+msgstr "该细分未保存：添加至少一个完整条件（例如选定的列表、标签或产品）。"
+
+msgid ""
+"The webhook URL was not saved: it must be a valid http:// or https:// URL."
+msgstr "Webhook URL 未保存：它必须是有效的 http:// 或 https:// URL。"
+
+msgid ""
+"This address is on the suppression list and was not subscribed. Suppressed "
+"addresses are never reactivated through this ability."
+msgstr "该地址在黑名单中，未被订阅。通过此功能，永远不会重新激活被抑制的地址。"
+
+msgid ""
+"This confirmation link is invalid or has expired. Please subscribe again to "
+"get a new one."
+msgstr "此确认链接无效或已过期。请再次订阅以获得新的。"
+
+msgid "This email view link has expired."
+msgstr "此电子邮件查看链接已过期。"
+
+msgid "This is a test of the email found in %1$s at line %2$d."
+msgstr "这是对 %1$s 行 %2$d 中找到的电子邮件的测试。"
+
+msgid ""
+"This link expires in %d hours. If you did not request this, ignore this "
+"email and nothing will happen."
+msgstr "此链接将在 %d 小时后过期。如果您没有请求此操作，请忽略此电子邮件，什么也不会发生。"
+
+msgid ""
+"This option sets the sender email that will appear in the emails that the "
+"system sends. Defaults to your site admin email."
+msgstr "此选项设置将显示在系统发送的电子邮件中的发件人电子邮件。默认为您的网站管理员电子邮件。"
+
+msgid ""
+"This option sets the sender name that will appear in the emails that the "
+"system sends. Defaults to your site name."
+msgstr "此选项设置将显示在系统发送的电子邮件中的发件人姓名。默认为您的站点名称。"
+
+msgid "Too many attempts. Please try again later."
+msgstr "尝试次数太多。请稍后重试。"
+
+msgid "Total spent at least"
+msgstr "至少花费总计"
+
+msgid "Track opens and clicks under MailPN > Sendings"
+msgstr "轨道在 MailPN > 发送下打开并单击"
+
+msgid "UTM parameters"
+msgstr "UTM参数"
+
+msgid "Unattributed"
+msgstr "未归属"
+
+msgid "Unexpected response from Brevo."
+msgstr "Brevo 的意外响应。"
+
+msgid "Unexpected response from Klaviyo."
+msgstr "Klaviyo 的意外响应。"
+
+msgid "Unexpected response from Mailchimp."
+msgstr "Mailchimp 的意外响应。"
+
+msgid "Unsubscribe from all emails"
+msgstr "取消订阅所有电子邮件"
+
+msgid "Unsubscribe from all emails?"
+msgstr "取消订阅所有电子邮件？"
+
+msgid "Unsubscribe rate (%s)"
+msgstr "退订率 (%s)"
+
+msgid "Unsubscribed"
+msgstr "取消订阅"
+
+msgid "Unsubscribed (%s)"
+msgstr "取消订阅 (%s)"
+
+msgid "Untitled segment"
+msgstr "无标题片段"
+
+msgid "Update Campaign"
+msgstr "更新活动"
+
+msgid "Update Sending"
+msgstr "更新发送"
+
+msgid "Updated"
+msgstr "已更新"
+
+msgid "Updated existing user: %s"
+msgstr "更新现有用户：%s"
+
+msgid "Upload a file"
+msgstr "上传文件"
+
+msgid "Upload a video"
+msgstr "上传视频"
+
+msgid "Upload an audio file"
+msgstr "上传音频文件"
+
+msgid "Upload an image"
+msgstr "上传图片"
+
+msgid "Upload audio files"
+msgstr "上传音频文件"
+
+msgid "Upload files"
+msgstr "上传文件"
+
+msgid "Upload images"
+msgstr "上传图片"
+
+msgid "Upload videos"
+msgstr "上传视频"
+
+msgid ""
+"Use the personal preferences link from one of our emails to manage your "
+"subscription."
+msgstr "使用我们一封电子邮件中的个人偏好链接来管理您的订阅。"
+
+msgid "Users > Profile > Application Passwords"
+msgstr "用户 > 个人资料 > 应用程序密码"
+
+msgid "UsersPN"
+msgstr "UsersPN"
+
+msgid ""
+"UsersPN is active, so channel credentials, channel switches and the per-"
+"plugin matrix are managed in UsersPN settings and are not duplicated here. "
+"This section only keeps the MailPN sending extras: test mode, Telegram "
+"default chat, WhatsApp template and SMS endpoint."
+msgstr ""
+
+msgid "Using local MailPoet plugin data."
+msgstr "使用本地 MailPoet 插件数据。"
+
+msgid "View Campaign"
+msgstr "查看活动"
+
+msgid "View Sending"
+msgstr "查看发送"
+
+msgid "View campaigns"
+msgstr "查看活动"
+
+msgid ""
+"We could not process that subscription. Please check the email address and "
+"try again."
+msgstr "我们无法处理该订阅。请检查电子邮件地址并重试。"
+
+msgid "Webhook URL"
+msgstr "网络钩子 URL"
+
+msgid "Webhook secret"
+msgstr "Webhook 秘密"
+
+msgid "Welcome to MailPN"
+msgstr ""
+
+msgid ""
+"When unchecked, imported users will not receive emails until manually "
+"enabled."
+msgstr "取消选中时，导入的用户将不会收到电子邮件，除非手动启用。"
+
+msgid "Whole platform"
+msgstr "全平台"
+
+msgid "Winner"
+msgstr "获胜者"
+
+msgid ""
+"With PN Cookies Manager active and consent not yet given, the cookie is set "
+"as soon as the visitor accepts analytics or advertising on the landing page."
+" Developers can override with the mailpn_attribution_consent filter."
+msgstr ""
+"在 PN Cookies Manager 处于活动状态且尚未给予同意的情况下，一旦访问者接受登陆页面上的分析或广告，就会设置 "
+"cookie。开发人员可以使用 mailpn_attribution_consent 过滤器进行覆盖。"
+
+msgid "Within days (0 = all time)"
+msgstr "几天内（0 = 所有时间）"
+
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+msgid ""
+"WooCommerce is not active: attribution stays inactive and no order data is "
+"recorded. The settings below apply as soon as WooCommerce is activated."
+msgstr "WooCommerce 未激活：归因保持非激活状态并且不记录任何订单数据。 WooCommerce 激活后，以下设置立即生效。"
+
+msgid "WooCommerce is not active: this condition matches nobody until it is."
+msgstr "WooCommerce 未激活：此条件在激活之前不会与任何人匹配。"
+
+msgid "WooCommerce purchase"
+msgstr "WooCommerce 购买"
+
+msgid "WooCommerce revenue attribution"
+msgstr "WooCommerce 收入归属"
+
+msgid "WordPress Role"
+msgstr "WordPress 角色"
+
+msgid ""
+"You can replay this tutorial anytime with the \"Replay tutorial\" button at "
+"the bottom of this page."
+msgstr "您可以随时使用本页底部的“重播教程”按钮重播本教程。"
+
+msgid "You have been unsubscribed from all emails."
+msgstr "您已取消订阅所有电子邮件。"
+
+msgid "You have been unsubscribed."
+msgstr "您已取消订阅。"
+
+msgid ""
+"You now know the basics of MailPN. Create your first campaign from the "
+"MailPN > Campaigns menu, then check results under MailPN > Statistics."
+msgstr ""
+"您现在已经了解了 MailPN 的基础知识。从 MailPN > 营销活动菜单创建您的第一个营销活动，然后在 MailPN > 统计信息下检查结果。"
+
+msgid "Your ActiveCampaign account API URL. Found in Settings > Developer."
+msgstr "您的 ActiveCampaign 帐户 API URL。可以在“设置”>“开发者”中找到。"
+
+msgid "Your ActiveCampaign account API key. Found in Settings > Developer."
+msgstr "您的 ActiveCampaign 帐户 API 密钥。可以在“设置”>“开发者”中找到。"
+
+msgid "Your Brevo API key. Found in SMTP & API > API Keys."
+msgstr "您的 Brevo API 密钥。可以在 SMTP 和 API > API 密钥中找到。"
+
+msgid "Your Klaviyo private API key. Found in Account > Settings > API Keys."
+msgstr "您的 Klaviyo 私有 API 密钥。位于帐户 > 设置 > API 密钥中。"
+
+msgid "Your Mailchimp API key. Found in Account > Extras > API keys."
+msgstr "您的 Mailchimp API 密钥。可以在帐户 > 附加 > API 密钥中找到。"
+
+msgid "Your email address"
+msgstr "您的电子邮件地址"
+
+msgid "Your name"
+msgstr "你的名字"
+
+msgid "Your preferences have been saved."
+msgstr "您的偏好设置已保存。"
+
+msgid "activity"
+msgstr "活动"
+
+msgid "ask in the support forum"
+msgstr "在支持论坛中提问"
+
+msgid "comercial@%s"
+msgstr "商业@%s"
+
+msgid "consent"
+msgstr "同意"
+
+msgid "days"
+msgstr "天"
+
+msgid "has"
+msgstr "有"
+
+msgid "has not"
+msgstr "还没有"
+
+msgid "info@%s"
+msgstr "信息@%s"
+
+msgid "is in / has"
+msgstr "是/有"
+
+msgid "is not in / has not"
+msgstr "不在/尚未"
+
+msgid "list"
+msgstr "列表"
+
+msgid "llms.txt"
+msgstr "llms.txt"
+
+msgid "manage_options"
+msgstr "管理选项"
+
+msgid "manage_options or edit_mailpn_mail"
+msgstr "管理选项或编辑邮件pn_mail"
+
+msgid "manage_options, explicit consent required"
+msgstr "管理选项，需要明确同意"
+
+msgid "not within the last"
+msgstr "不在最后"
+
+msgid "optionally with list IDs and a name field:"
+msgstr "可选地包含列表 ID 和名称字段："
+
+msgid "or"
+msgstr "或"
+
+msgid "role"
+msgstr "角色"
+
+msgid "tag"
+msgstr "标签"
+
+msgid "text"
+msgstr "文字"
+
+msgid ""
+"utm_campaign is the campaign title slug, overridable per campaign in the "
+"campaign editor."
+msgstr "utm_campaign 是营销活动标题名称，可在营销活动编辑器中覆盖每个营销活动。"
+
+msgid "utm_medium"
+msgstr "utm_medium"
+
+msgid "utm_source"
+msgstr "utm_源"
+
+msgid "within the last"
+msgstr "在最后的时间内"
+
+msgid "In grace period"
+msgstr "宽限期内"
+
+msgid "Suspended"
+msgstr "暂停"
+
+msgid "Invalid licence"
+msgstr "许可证无效"
+
+msgid "Not activated"
+msgstr "未激活"
+
+msgid "Licence status: %s"
+msgstr "许可证状态：%s"
+
+msgid "Plan: %s"
+msgstr "计划：%s"
+
+msgid ""
+"No licence has been activated on this site yet, so there is no expiry date "
+"to count down."
+msgstr "该网站尚未激活任何许可证，因此没有可倒计时的到期日期。"
+
+msgid "The licence expired on %s."
+msgstr "许可证已于 %s 过期。"
+
+msgid "Grace period ends on %s."
+msgstr "宽限期于 %s 结束。"
+
+msgid "Licence expires on %s."
+msgstr "许可证在 %s 上到期。"
+
+msgid "Licence expired on %s."
+msgstr "%s 上的许可证已过期。"
+
+msgid "Lifetime licence: it does not expire."
+msgstr "终身许可证：不会过期。"
+
+msgid "Sites in use: %1$d of %2$d"
+msgstr "使用站点：%1$d 或 %2$d"
+
+msgid "Sites in use: %d (unlimited plan)"
+msgstr "使用站点：%d（无限计划）"
+
+msgid "Expired"
+msgstr "已过期"
+
+msgid "Cancelled"
+msgstr "取消"
+
+msgid "Revoked"
+msgstr "已撤销"
+
+msgid "day remaining"
+msgid_plural "days remaining"
+msgstr[0] "剩余天数"
+
+msgid "day of grace remaining"
+msgid_plural "days of grace remaining"
+msgstr[0] "剩余的宽限期"

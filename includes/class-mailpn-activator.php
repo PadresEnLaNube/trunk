@@ -19,6 +19,10 @@ class MAILPN_Activator {
 	 * @since    1.0.0
 	 */
 	public static function mailpn_activate() {
+		MAILPN_Activity_History::maybe_create_table();
+		if (class_exists('MAILPN_Review_History')) {
+			MAILPN_Review_History::maybe_create_table();
+		}
     require_once MAILPN_DIR . 'includes/class-mailpn-suppression.php';
     MAILPN_Suppression::maybe_create_table();
 
@@ -42,6 +46,15 @@ class MAILPN_Activator {
     }
 
     if (empty(get_posts(['fields' => 'ids', 'numberposts' => -1, 'post_type' => 'mailpn_mail', 'post_status' => 'any', ]))) {
+      // Fresh install (no MailPN emails exist yet): open and click
+      // tracking start enabled, so statistics work from the first
+      // campaign. add_option() never overwrites, and existing
+      // installs — which already have emails — never enter this
+      // block, so their saved (or deliberately absent) tracking
+      // choices are untouched by the default.
+      add_option('mailpn_open_tracking', 'on');
+      add_option('mailpn_click_tracking', 'on');
+
       $mailpn_title = __('Test email', 'mailpn');
       $mailpn_post_content = __('Test email content', 'mailpn');
       $mailpn_id = $post_functions->mailpn_insert_post(esc_html($mailpn_title), $mailpn_post_content, '', sanitize_title(esc_html($mailpn_title)), 'mailpn_mail', 'publish', 1);

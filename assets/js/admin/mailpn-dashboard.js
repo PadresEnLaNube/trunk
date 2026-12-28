@@ -26,6 +26,7 @@ jQuery(document).ready(function ($) {
     init: function () {
       this.bindEvents();
       this.initStats();
+      initStatsTables();
     },
 
     bindEvents: function () {
@@ -46,63 +47,6 @@ jQuery(document).ready(function ($) {
       $(document).on('change', '#mailpn-stats-period-select', function () {
         loadStatsPeriod($(this).val());
       });
-    },
-
-    initializeTableFunctionality: function (container) {
-      var table = container.find('.mailpn-emails-table');
-      if (table.length) {
-        var searchInput = $(
-          '<input type="text" class="mailpn-search-input" aria-label="Search emails" placeholder="' +
-            (typeof mailpn_dashboard !== 'undefined'
-              ? mailpn_dashboard.search_placeholder || 'Search emails...'
-              : 'Search emails...') +
-            '">'
-        );
-        searchInput.insertBefore(table);
-        searchInput.on('input', function () {
-          var searchTerm = $(this).val().toLowerCase();
-          dashboard.filterTable(table, searchTerm);
-        });
-      }
-
-      container.find('.mailpn-emails-table th').on('click', function () {
-        dashboard.sortTable($(this));
-      });
-    },
-
-    filterTable: function (table, searchTerm) {
-      table.find('tbody tr').each(function () {
-        var row = $(this);
-        var text = row.text().toLowerCase();
-        row.toggle(text.includes(searchTerm));
-      });
-    },
-
-    sortTable: function (header) {
-      var table = header.closest('table');
-      var tbody = table.find('tbody');
-      var rows = tbody.find('tr').toArray();
-      var columnIndex = header.index();
-      var isAscending = header.hasClass('mailpn-sort-asc');
-
-      table.find('th').removeClass('mailpn-sort-asc mailpn-sort-desc');
-
-      rows.sort(function (a, b) {
-        var aValue = $(a).find('td').eq(columnIndex).text().trim();
-        var bValue = $(b).find('td').eq(columnIndex).text().trim();
-        var aDate = new Date(aValue);
-        var bDate = new Date(bValue);
-
-        if (!isNaN(aDate) && !isNaN(bDate)) {
-          return isAscending ? bDate - aDate : aDate - bDate;
-        }
-        return isAscending
-          ? bValue.localeCompare(aValue)
-          : aValue.localeCompare(bValue);
-      });
-
-      tbody.empty().append(rows);
-      header.addClass(isAscending ? 'mailpn-sort-desc' : 'mailpn-sort-asc');
     },
 
     refreshStats: function () {},
@@ -161,6 +105,9 @@ jQuery(document).ready(function ($) {
               $popup.find('.mailpn-popup-body').html(data.html);
             }
           });
+          // The replaced popup bodies carry fresh shared-component
+          // wrappers for the new period: initialise them again.
+          initStatsTables();
         }
 
         // Update chart title
@@ -179,6 +126,43 @@ jQuery(document).ready(function ($) {
       .always(function () {
         $wrap.removeClass('mailpn-stats-loading');
       });
+  }
+
+  /* ──────────────────────────────────
+     Statistics tables — shared
+     BASEPN_Tables component
+     ────────────────────────────────── */
+  var statsTables = [
+    { id: 'mailpn-stats-table-sent', key: 'sent' },
+    { id: 'mailpn-stats-table-opened', key: 'opened' },
+    { id: 'mailpn-stats-table-clicked', key: 'clicked' },
+    { id: 'mailpn-stats-table-bounced', key: 'bounced' },
+    { id: 'mailpn-stats-table-unsubscribed', key: 'unsubscribed' },
+    { id: 'mailpn-stats-table-pending', key: 'pending' },
+  ];
+
+  function initStatsTables() {
+    if (typeof BASEPN_Tables === 'undefined') return;
+    $.each(statsTables, function (_, table) {
+      if (!document.getElementById(table.id)) return;
+      BASEPN_Tables.init(table.id, {
+        ajaxAction: 'mailpn_ajax',
+        ajaxType: 'mailpn_dashboard_stats_table',
+        typeParam: 'mailpn_ajax_type',
+        nonceParam: 'mailpn_ajax_nonce',
+        nonce: statsCfg.nonce,
+        ajaxUrl: statsCfg.ajaxUrl,
+        perPage: 20,
+        extraParams: { stats_table: table.key },
+        onBeforeRequest: function (params) {
+          // Always query the period currently selected on the dashboard,
+          // so these tables follow the period selector like the rest.
+          params.period =
+            $('#mailpn-stats-period-select').val() || statsCfg.period || 'week';
+          return params;
+        },
+      });
+    });
   }
 
   /* ──────────────────────────────────
@@ -332,15 +316,4 @@ jQuery(document).ready(function ($) {
   // Expose functions globally
   window.MAILPN_Dashboard = { dashboard: dashboard };
 
-  // Inject CSS for table sort indicators
-  var additionalCSS =
-    '.mailpn-emails-table th { cursor: pointer; user-select: none; position: relative; }' +
-    '.mailpn-emails-table th:hover { background-color: #e9ecef; }' +
-    ".mailpn-emails-table th::after { content: '\\2195'; position: absolute; right: 8px; opacity: 0.3; }" +
-    ".mailpn-emails-table th.mailpn-sort-asc::after { content: '\\2191'; opacity: 1; }" +
-    ".mailpn-emails-table th.mailpn-sort-desc::after { content: '\\2193'; opacity: 1; }";
-
-  var style = document.createElement('style');
-  style.textContent = additionalCSS;
-  document.head.appendChild(style);
 });

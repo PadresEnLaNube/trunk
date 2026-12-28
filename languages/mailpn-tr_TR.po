@@ -1,0 +1,6010 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Filkers WooCommerce Marketing\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-07-31 14:12+0000\n"
+"PO-Revision-Date: 2026-12-28 07:00+0100\n"
+"Last-Translator: \n"
+"Language-Team: Español\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Domain: filkers\n"
+"X-Generator: PN suite i18n batch (machine first pass) 2026-12-28\n"
+"X-Loco-Version: 2.8.9; wp-7.1.2; php-8.3.33\n"
+
+msgid "\""
+msgstr "\""
+
+msgid "%d click"
+msgid_plural "%d clicks"
+msgstr[0] "%d tıklayın"
+msgstr[1] "%d tıklama sayısı"
+
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d gün"
+msgstr[1] "%d gün"
+
+msgid "%d day ago"
+msgid_plural "%d days ago"
+msgstr[0] "%d gün önce"
+msgstr[1] "%d gün önce"
+
+msgid "%d days"
+msgstr "%d gün"
+
+msgid "%d emails pending in queue"
+msgstr "Sırada bekleyen %d e-postaları"
+
+msgid "%d error occurred during sending."
+msgid_plural "%d errors occurred during sending."
+msgstr[0] "Gönderme sırasında %d hatası oluştu."
+msgstr[1] "Gönderme sırasında %d hataları oluştu."
+
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d saat"
+msgstr[1] "%d saat"
+
+msgid "%d hour ago"
+msgid_plural "%d hours ago"
+msgstr[0] "%d saat önce"
+msgstr[1] "%d saat önce"
+
+msgid "%d hours"
+msgstr "%d saat"
+
+msgid "%d min"
+msgstr "%d dk."
+
+msgid "%d minute ago"
+msgid_plural "%d minutes ago"
+msgstr[0] "%d dakika önce"
+msgstr[1] "%d dakika önce"
+
+msgid "%d month"
+msgid_plural "%d months"
+msgstr[0] "%d ay"
+msgstr[1] "%d ay"
+
+msgid "%d recipients"
+msgstr "%d alıcıları"
+
+msgid "%d sent"
+msgstr "%d gönderildi"
+
+msgid "%d user"
+msgid_plural "%d users"
+msgstr[0] "%d kullanıcısı"
+msgstr[1] "%d kullanıcıları"
+
+msgid "%d user(s) have been assigned the %s role."
+msgstr "%d kullanıcılarına %s rolü atandı."
+
+msgid "%d user(s) have been removed from the %s role."
+msgstr "%d kullanıcıları %s rolünden kaldırıldı."
+
+msgid "%d week"
+msgid_plural "%d weeks"
+msgstr[0] "%d hafta"
+msgstr[1] "%d hafta"
+
+msgid "%s hour"
+msgid_plural "%s hours"
+msgstr[0] "%s saat"
+msgstr[1] "%s saat"
+
+msgid "%s minute"
+msgid_plural "%s minutes"
+msgstr[0] "%s dakika"
+msgstr[1] "%s dakika"
+
+msgid "%s slug"
+msgstr "%s bilgi notu"
+
+msgid "(dynamic)"
+msgstr "(dinamik)"
+
+msgid "(from mail template)"
+msgstr "(posta şablonundan)"
+
+msgid "... and %d more"
+msgstr "... ve %d daha fazlası"
+
+msgid "1 year"
+msgstr "1 yıl"
+
+msgid "24 h"
+msgstr "24 saat"
+
+msgid "30 days"
+msgstr "30 gün"
+
+msgid "7 days"
+msgstr "7 gün"
+
+msgid "[%s] Email sending stopped due to consecutive errors"
+msgstr "[%s] Art arda gelen hatalar nedeniyle e-posta gönderimi durduruldu"
+
+msgid "Abandoned Cart"
+msgstr "Terk Edilmiş Sepet"
+
+msgid "Abandoned cart email"
+msgstr "Terk edilmiş sepet e-postası"
+
+msgid "Accept and resend"
+msgstr "Kabul et ve yeniden gönder"
+
+msgid "Account verification code"
+msgstr "Hesap doğrulama kodu"
+
+msgid "Action"
+msgstr "Eylem"
+
+msgid "Actions"
+msgstr "Eylemler"
+
+msgid "Activate"
+msgstr "Etkinleştir"
+
+msgid "Activating..."
+msgstr "Etkinleştiriliyor..."
+
+msgid "Active"
+msgstr "Aktif"
+
+msgid "Active — triggered automatically by events."
+msgstr "Etkin — olaylar tarafından otomatik olarak tetiklenir."
+
+msgid ""
+"Add a TXT record to your DNS: \"v=spf1 mx a ~all\" or contact your hosting "
+"provider to configure SPF."
+msgstr ""
+"DNS'nize bir TXT kaydı ekleyin: \"v=spf1 mx a ~all\" veya SPF'yi "
+"yapılandırmak için barındırma sağlayıcınızla iletişime geçin."
+
+msgid "Add audio"
+msgstr "Ses ekle"
+
+msgid "Add audios"
+msgstr "Ses ekle"
+
+msgid "Add custom CSS rules for the plugin front-end elements."
+msgstr "Eklenti ön uç öğeleri için özel CSS kuralları ekleyin."
+
+msgid "Add element"
+msgstr "Öğe ekle"
+
+msgid "Add file"
+msgstr "Dosya ekle"
+
+msgid "Add files"
+msgstr "Dosya ekle"
+
+msgid "Add image"
+msgstr "Resim ekle"
+
+msgid "Add images"
+msgstr "Resim ekle"
+
+msgid "Add legal information and company details"
+msgstr "Yasal bilgileri ve şirket ayrıntılarını ekleyin"
+
+msgid "Add New Mail category"
+msgstr "Yeni Posta kategorisi ekle"
+
+msgid "Add new Mail record"
+msgstr "Yeni Posta kaydı ekle"
+
+msgid "Add New Mail Record category"
+msgstr "Yeni Posta Kaydı kategorisi ekle"
+
+msgid "Add new Mail template"
+msgstr "Yeni Posta şablonu ekle"
+
+msgid "Add video"
+msgstr "Video ekle"
+
+msgid "Add videos"
+msgstr "Video ekle"
+
+msgid "Advanced Header Analysis"
+msgstr "Gelişmiş Başlık Analizi"
+
+msgid "Advanced Header Analysis (Optional)"
+msgstr "Gelişmiş Başlık Analizi (İsteğe Bağlı)"
+
+msgid "AJAX type not specified"
+msgstr "AJAX türü belirtilmedi"
+
+msgid ""
+"All design changes are reflected instantly in both desktop and mobile views."
+msgstr ""
+"Tüm tasarım değişiklikleri hem masaüstü hem de mobil görünümlere anında "
+"yansıtılır."
+
+msgid "All done! You have been unsubscribed."
+msgstr "Hepsi bitti! Aboneliğiniz iptal edildi."
+
+msgid "All Mail categories"
+msgstr "Tüm Posta kategorileri"
+
+msgid "All Mail Record categories"
+msgstr "Tüm Posta Kaydı kategorileri"
+
+msgid "All Mail records"
+msgstr "Tüm Posta kayıtları"
+
+msgid "All Mail templates"
+msgstr "Tüm Posta şablonları"
+
+msgid "All mail templates"
+msgstr "Tüm posta şablonları"
+
+msgid "All mail types"
+msgstr "Tüm posta türleri"
+
+msgid "All rights reserved"
+msgstr "Tüm hakları saklıdır"
+
+msgid "All time"
+msgstr "Tüm zamanlar"
+
+msgid "All users"
+msgstr "Tüm kullanıcılar"
+
+msgid "All-time trend"
+msgstr "Tüm zamanların trendi"
+
+msgid ""
+"Allow specific email addresses to receive emails even if their domain is "
+"excluded."
+msgstr ""
+"Belirli e-posta adreslerinin, alanları hariç tutulsa bile e-posta almasına "
+"izin verin."
+
+msgid ""
+"Also there are new contents to be published in the future and sent by email."
+msgstr ""
+"Ayrıca gelecekte yayınlanacak ve e-postayla gönderilecek yeni içerikler de "
+"var."
+
+msgid "Alternative background color"
+msgstr "Alternatif arka plan rengi"
+
+msgid "Alternative border color"
+msgstr "Alternatif kenarlık rengi"
+
+msgid "Alternative color"
+msgstr "Alternatif renk"
+
+msgid "An error has occurred. Please try again in a few minutes."
+msgstr "Bir hata oluştu. Lütfen birkaç dakika sonra tekrar deneyin."
+
+msgid "An error occurred while checking the Mail."
+msgstr "Mail kontrol edilirken bir hata oluştu."
+
+msgid "An error occurred while getting the errors list."
+msgstr "Hata listesi alınırken bir hata oluştu."
+
+msgid "An error occurred while resending the errors."
+msgstr "Hatalar yeniden gönderilirken bir hata oluştu."
+
+msgid "An error occurred while resending the mail."
+msgstr "Posta yeniden gönderilirken bir hata oluştu."
+
+msgid "Analyze Headers"
+msgstr "Başlıkları Analiz Et"
+
+msgid ""
+"Analyze your email configuration to ensure maximum deliverability and avoid "
+"spam filters. This tool checks DNS records (SPF, DKIM, DMARC), blacklists, "
+"and email content."
+msgstr ""
+"Maksimum teslim edilebilirliği sağlamak ve spam filtrelerinden kaçınmak için"
+" e-posta yapılandırmanızı analiz edin. Bu araç, DNS kayıtlarını (SPF, DKIM, "
+"DMARC), kara listeleri ve e-posta içeriğini kontrol eder."
+
+msgid "Analyzing email configuration..."
+msgstr "E-posta yapılandırması analiz ediliyor..."
+
+msgid "and spacing to match your brand."
+msgstr "ve markanıza uygun aralıklar."
+
+msgid "Any content you publish in the post type selected will be sent."
+msgstr "Seçilen gönderi türünde yayınladığınız tüm içerikler gönderilecektir."
+
+msgid "Are you sure you want to clear the error log?"
+msgstr "Hata günlüğünü temizlemek istediğinizden emin misiniz?"
+
+msgid ""
+"Are you sure you want to hide the banner image? You can re-enable it in "
+"System settings."
+msgstr ""
+"Banner resmini gizlemek istediğinizden emin misiniz? Sistem ayarlarından "
+"yeniden etkinleştirebilirsiniz."
+
+msgid "Are you sure you want to remove this email from the queue?"
+msgstr "Bu e-postayı sıradan kaldırmak istediğinizden emin misiniz?"
+
+msgid ""
+"Are you sure you want to resume the queue? Make sure you have fixed the "
+"issue that caused the errors."
+msgstr ""
+"Sırayı devam ettirmek istediğinizden emin misiniz? Make hatalara neden olan "
+"sorunu çözdüğünüzden emin olun."
+
+msgid "Assign %s Role"
+msgstr "%s Rolü Atayın"
+
+msgid "Atleast 8 Character"
+msgstr "En az 8 Karakter"
+
+msgid "Auto-delete old mail records"
+msgstr "Eski posta kayıtlarını otomatik olarak sil"
+
+msgid ""
+"Automatically checks your email configuration including DNS records (SPF, "
+"DKIM, DMARC, MX), SMTP settings, and sender configuration. Provides a "
+"deliverability score (0-100) and specific recommendations for improving "
+"email delivery and avoiding spam filters."
+msgstr ""
+"DNS kayıtları (SPF, DKIM, DMARC, MX), SMTP ayarları ve gönderen "
+"yapılandırması dahil olmak üzere e-posta yapılandırmanızı otomatik olarak "
+"kontrol eder. Bir teslim edilebilirlik puanı (0-100) ve e-posta dağıtımını "
+"iyileştirmeye ve spam filtrelerini önlemeye yönelik özel öneriler sağlar."
+
+msgid ""
+"Automatically delete mail records older than the specified number of days to"
+" save database space."
+msgstr ""
+"Veritabanı alanından tasarruf etmek için belirtilen gün sayısından daha eski"
+" olan posta kayıtlarını otomatik olarak silin."
+
+msgid ""
+"Automatically wrap all WooCommerce emails (order confirmations, shipping "
+"notifications, etc.) with the MailPN email template. Requires WooCommerce "
+"plugin to be active. Adds header/footer, applies custom styling, and logs "
+"all sends."
+msgstr ""
+"Tüm WooCommerce e-postalarını (sipariş onayları, gönderim bildirimleri vb.) "
+"MailPN e-posta şablonuyla otomatik olarak sarın. WooCommerce eklentisinin "
+"aktif olmasını gerektirir. Üstbilgi/altbilgi ekler, özel stil uygular ve tüm"
+" gönderimleri günlüğe kaydeder."
+
+msgid ""
+"Automatically wrap all WordPress core emails (password change, email change,"
+" admin notifications, etc.) with the MailPN email template. Adds "
+"header/footer, makes links clickable, removes [Site Name] from subjects, and"
+" logs all sends."
+msgstr ""
+"Tüm WordPress temel e-postalarını (şifre değişikliği, e-posta değişikliği, "
+"yönetici bildirimleri vb.) MailPN e-posta şablonuyla otomatik olarak sarın. "
+"Üstbilgi/altbilgi ekler, bağlantıları tıklanabilir hale getirir, konulardan "
+"[Site Name]'yi kaldırır ve tüm gönderimleri günlüğe kaydeder."
+
+msgid "Back"
+msgstr "Geri"
+
+msgid "Background color for buttons in emails. Default: #2271b1"
+msgstr "E-postalardaki düğmeler için arka plan rengi. Varsayılan: #2271b1"
+
+msgid "Background color for email footer section. Default: #ffffff (white)"
+msgstr ""
+"E-posta altbilgi bölümünün arka plan rengi. Varsayılan: #ffffff (beyaz)"
+
+msgid "Background color for email header section. Default: #ffffff (white)"
+msgstr ""
+"E-posta başlığı bölümünün arka plan rengi. Varsayılan: #ffffff (beyaz)"
+
+msgid "Background color for the email content. Default: #ffffff (white)"
+msgstr "E-posta içeriğinin arka plan rengi. Varsayılan: #ffffff (beyaz)"
+
+msgid "Base font size for desktop email viewing. Default: 14px"
+msgstr ""
+"Masaüstü e-posta görüntüleme için temel yazı tipi boyutu. Varsayılan: 14 "
+"piksel"
+
+msgid ""
+"Base font size for mobile email viewing (screens under 600px). Default: 14px"
+msgstr ""
+"Mobil e-posta görüntüleme için temel yazı tipi boyutu (600 pikselin "
+"altındaki ekranlar). Varsayılan: 14 piksel"
+
+msgid "Based on current rate limit:"
+msgstr "Mevcut oran sınırına göre:"
+
+msgid "Batch"
+msgstr "Toplu"
+
+msgid "Blacklist Check"
+msgstr "Kara Liste Kontrolü"
+
+msgid ""
+"Border radius for buttons. 0 = square, higher values = more rounded. "
+"Default: 4px"
+msgstr ""
+"Düğmeler için kenarlık yarıçapı. 0 = kare, daha yüksek değerler = daha "
+"yuvarlak. Varsayılan: 4 piksel"
+
+msgid "Button Background Color"
+msgstr "Düğme Arka Plan Rengi"
+
+msgid "Button Border Radius (px)"
+msgstr "Düğme Kenarlığı Yarıçapı (px)"
+
+msgid "Button Example"
+msgstr "Düğme Örneği"
+
+msgid "Button Text Color"
+msgstr "Düğme Metin Rengi"
+
+msgid "Cancel"
+msgstr "İptal"
+
+msgid "Changes will be reflected in"
+msgstr "Değişiklikler yansıtılacak"
+
+msgid "Check Deliverability"
+msgstr "Teslim Edilebilirliği Kontrol Edin"
+
+msgid ""
+"Check our documentation or use the tooltips throughout the interface for "
+"guidance."
+msgstr ""
+"Kılavuzluk için belgelerimize bakın veya arayüzdeki araç ipuçlarını "
+"kullanın."
+
+msgid "Clear Log"
+msgstr "Günlüğü Temizle"
+
+msgid "Clearing..."
+msgstr "Temizleniyor..."
+
+msgid "Click \"Open Mail-Tester\" to get a unique test email address"
+msgstr ""
+"Benzersiz bir test e-posta adresi almak için \"Posta Test Cihazını Aç\"ı "
+"tıklayın"
+
+msgid ""
+"Click \"Resend errors\" button below to retry sending to all failed "
+"recipients."
+msgstr ""
+"Başarısız olan tüm alıcılara gönderimi yeniden denemek için aşağıdaki "
+"\"Hataları yeniden gönder\" düğmesini tıklayın."
+
+msgid "Click rate (%s)"
+msgstr "Tıklama oranı (%s)"
+
+msgid "Click Statistics"
+msgstr "İstatistiklere tıklayın"
+
+msgid "Click tracking table not available."
+msgstr "Tıklama izleme tablosu kullanılamıyor."
+
+msgid "Clicked URL"
+msgstr "Tıklanan URL"
+
+msgid "Clicks"
+msgstr "Tıklamalar"
+
+msgid "Clicks (%s)"
+msgstr "Tıklamalar (%s)"
+
+msgid "Clicks by URL"
+msgstr "URL'ye göre tıklamalar"
+
+msgid "Clicks Details"
+msgstr "Tıklama Ayrıntıları"
+
+msgid "Close"
+msgstr "Kapat"
+
+msgid "Color for links in emails. Default: #2271b1"
+msgstr "E-postalardaki bağlantıların rengi. Varsayılan: #2271b1"
+
+msgid "Color schemes"
+msgstr "Renk şemaları"
+
+msgid "Colors"
+msgstr "Renkler"
+
+msgid "Configure Email Contents"
+msgstr "E-posta İçeriklerini Yapılandırma"
+
+msgid "Configure Return-Path header for better bounce handling."
+msgstr "Daha iyi geri dönme yönetimi için Dönüş Yolu başlığını yapılandırın."
+
+msgid "Configure sender name and email address"
+msgstr "Gönderenin adını ve e-posta adresini yapılandırın"
+
+msgid "Configure SMTP host, port, and security"
+msgstr ""
+"SMTP ana bilgisayarını, bağlantı noktasını ve güvenliğini yapılandırma"
+
+msgid ""
+"Configure SMTP in Settings → SMTP Configuration. Use services like Gmail, "
+"SendGrid, or Mailgun for better deliverability."
+msgstr ""
+"SMTP'yi Ayarlar → SMTP Yapılandırması'nda yapılandırın. Daha iyi teslim "
+"edilebilirlik için Gmail, SendGrid veya Mailgun gibi hizmetleri kullanın."
+
+msgid ""
+"Configure SMTP settings to ensure reliable email delivery. Connect to Gmail,"
+" Outlook, or any custom SMTP server."
+msgstr ""
+"Güvenilir e-posta teslimatı sağlamak için SMTP ayarlarını yapılandırın. "
+"Gmail, Outlook veya herhangi bir özel SMTP sunucusuna bağlanın."
+
+msgid "Configure the design of the plugin."
+msgstr "Eklentinin tasarımını yapılandırın."
+
+msgid ""
+"Configure the URL slugs for the custom post types registered by this plugin."
+msgstr ""
+"Bu eklenti tarafından kaydedilen özel gönderi türleri için URL bilgilerini "
+"yapılandırın."
+
+msgid ""
+"Configure your SMTP server settings for sending emails. To set up SMTP: 1) "
+"Enable SMTP by checking the \"Enable SMTP\" checkbox, 2) Enter your SMTP "
+"Host (e.g., smtp.gmail.com for Gmail, smtp.mail.yahoo.com for Yahoo), 3) Set"
+" the SMTP Port (commonly 587 for TLS or 465 for SSL), 4) Select the Security"
+" type (TLS, SSL, or None), 5) If your server requires authentication, enable"
+" \"SMTP Authentication\" and enter your Username and Password (for Gmail, "
+"you must use an App Password, not your regular password), 6) Optionally set "
+"the From Email and From Name that will appear as the sender. After "
+"configuration, test your settings by sending a test email."
+msgstr ""
+"E-posta göndermek için SMTP sunucu ayarlarınızı yapılandırın. SMTP'yi kurmak"
+" için: 1) \"SMTP'yi Etkinleştir\" onay kutusunu işaretleyerek SMTP'yi "
+"etkinleştirin, 2) SMTP Ana Makinenizi girin (örneğin, Gmail için "
+"smtp.gmail.com, Yahoo için smtp.mail.yahoo.com), 3) SMTP Bağlantı Noktasını "
+"ayarlayın (genellikle TLS için 587 veya SSL için 465), 4) Güvenlik türünü "
+"seçin (TLS, SSL veya Yok), 5) Sunucunuz varsa kimlik doğrulama gerektirir, "
+"\"SMTP Kimlik Doğrulaması\"nı etkinleştirin ve Kullanıcı Adınızı ve "
+"Parolanızı girin (Gmail için normal parolanızı değil, bir Uygulama Parolası "
+"kullanmanız gerekir), 6) İsteğe bağlı olarak gönderen olarak görünecek "
+"Kimden E-postasını ve Kimden Adını ayarlayın. Yapılandırmanın ardından bir "
+"test e-postası göndererek ayarlarınızı test edin."
+
+msgid "Configured"
+msgstr "Yapılandırılmış"
+
+msgid "Configured: %s"
+msgstr "Yapılandırılmış: %s"
+
+msgid "Consecutive errors"
+msgstr "Ardışık hatalar"
+
+msgid "Consecutive errors limit"
+msgstr "Ardışık hata sınırı"
+
+msgid ""
+"Consider adding a text/plain version alongside HTML for better compatibility"
+" and deliverability. Many spam filters prefer multipart emails."
+msgstr ""
+"Daha iyi uyumluluk ve teslim edilebilirlik için HTML'nin yanına metin/düz "
+"bir sürüm eklemeyi düşünün. Birçok spam filtresi çok parçalı e-postaları "
+"tercih eder."
+
+msgid ""
+"Consider disabling \"Enable open tracking\" in Settings → Email mechanics to"
+" improve deliverability. Spam filters penalize JavaScript in emails."
+msgstr ""
+"Teslim edilebilirliği artırmak için Ayarlar → E-posta mekaniğinde \"Açık "
+"izlemeyi etkinleştir\" seçeneğini devre dışı bırakmayı düşünün. Spam "
+"filtreleri e-postalardaki JavaScript'yi cezalandırır."
+
+msgid ""
+"Contact your email provider or hosting to enable DKIM signing. They will "
+"provide DNS records to add to your domain."
+msgstr ""
+"DKIM imzalamayı etkinleştirmek için e-posta sağlayıcınız veya barındırma "
+"sağlayıcınızla iletişime geçin. Alanınıza eklenecek DNS kayıtlarını "
+"sağlayacaklar."
+
+msgid "Contact your hosting provider to configure MX records for your domain."
+msgstr ""
+"Alan adınız için MX kayıtlarını yapılandırmak üzere barındırma "
+"sağlayıcınızla iletişime geçin."
+
+msgid "Content"
+msgstr "İçerik"
+
+msgid "Content from mail template"
+msgstr "Posta şablonundan içerik"
+
+msgid "Content from mail template (queued)"
+msgstr "Posta şablonundaki içerik (sıraya alındı)"
+
+msgid "Control sending rates and daily limits"
+msgstr "Gönderim oranlarını ve günlük limitleri kontrol edin"
+
+msgid "Cookie consent and GDPR compliance."
+msgstr "Çerez onayı ve GDPR uyumluluğu."
+
+msgid "Copy the email address (e.g., test-xxxxx@srv1.mail-tester.com)"
+msgstr "E-posta adresini kopyalayın (ör. test-xxxxx@srv1.mail-tester.com)"
+
+msgid ""
+"Could not detect SPF validation in headers. This might indicate the headers "
+"are incomplete."
+msgstr ""
+"Başlıklarda SPF doğrulaması algılanamadı. Bu, başlıkların eksik olduğunu "
+"gösterebilir."
+
+msgid "CPT Slugs"
+msgstr "CPT Sümüklüböcekleri"
+
+msgid "Create and manage unlimited email templates"
+msgstr "Sınırsız e-posta şablonu oluşturun ve yönetin"
+
+msgid "Create email templates under \"Mail\" menu"
+msgstr "\"Posta\" menüsü altında e-posta şablonları oluşturun"
+
+msgid "Create new password"
+msgstr "Yeni şifre oluştur"
+
+msgid "Created Date"
+msgstr "Oluşturulma Tarihi"
+
+msgid "CRM with AI-powered WhatsApp and Instagram chat."
+msgstr "Yapay zeka destekli WhatsApp ve Instagram sohbetli CRM."
+
+msgid "Custom CSS"
+msgstr "Özel CSS"
+
+msgid "Custom Email"
+msgstr "Özel E-posta"
+
+msgid "Custom Password reset email"
+msgstr "Özel Parola sıfırlama e-postası"
+
+msgid "Custom reasons to receive email block"
+msgstr "E-posta bloğu almanın özel nedenleri"
+
+msgid "Customize Email Design"
+msgstr "E-posta Tasarımını Özelleştir"
+
+msgid ""
+"Customize the appearance of your emails including fonts, colors, and "
+"formats."
+msgstr ""
+"Yazı tipleri, renkler ve formatlar dahil olmak üzere e-postalarınızın "
+"görünümünü özelleştirin."
+
+msgid "Daily"
+msgstr "Günlük"
+
+msgid "Date"
+msgstr "Tarih"
+
+msgid "Date and Time Sent"
+msgstr "Gönderim Tarihi ve Saati"
+
+msgid "Date and time when email was sent"
+msgstr "E-postanın gönderildiği tarih ve saat"
+
+msgid "Date sent"
+msgstr "Gönderilme tarihi"
+
+msgid "Date:"
+msgstr "Tarih:"
+
+msgid "Days"
+msgstr "Günler"
+
+msgid "Days to keep mail records"
+msgstr "Posta kayıtlarının tutulacağı günler"
+
+msgid "Default text color for email content. Default: #333333"
+msgstr "E-posta içeriği için varsayılan metin rengi. Varsayılan: #333333"
+
+msgid ""
+"Default values are already optimized for good readability on both desktop "
+"and mobile devices."
+msgstr ""
+"Varsayılan değerler, hem masaüstü hem de mobil cihazlarda iyi okunabilirlik "
+"sağlamak üzere zaten optimize edilmiştir."
+
+msgid "Delay unit"
+msgstr "Gecikme ünitesi"
+
+msgid "Delay value"
+msgstr "Gecikme değeri"
+
+msgid "Deleted user"
+msgstr "Kullanıcı silindi"
+
+msgid "Deleted user."
+msgstr "Kullanıcı silindi."
+
+msgid "Deliverability Analysis"
+msgstr "Teslim Edilebilirlik Analizi"
+
+msgid "Deliverability Score"
+msgstr "Teslim Edilebilirlik Puanı"
+
+msgid "Deliverability Test from %s"
+msgstr "%s'den Teslim Edilebilirlik Testi"
+
+msgid "Design"
+msgstr "Tasarım"
+
+msgid "Desktop"
+msgstr "Masaüstü"
+
+msgid "Desktop Font Size (px)"
+msgstr "Masaüstü Yazı Tipi Boyutu (px)"
+
+msgid "DKIM record found"
+msgstr "DKIM kaydı bulundu"
+
+msgid "DKIM record not found. DKIM helps prevent email spoofing."
+msgstr ""
+"DKIM kaydı bulunamadı. DKIM, e-posta sahteciliğini önlemeye yardımcı olur."
+
+msgid "DKIM result not found in headers"
+msgstr "DKIM sonucu başlıklarda bulunamadı"
+
+msgid "DKIM Result: %s"
+msgstr "DKIM Sonucu: %s"
+
+msgid ""
+"DKIM signature not detected. Consider enabling DKIM signing for better email"
+" authentication."
+msgstr ""
+"DKIM imzası algılanmadı. Daha iyi e-posta kimlik doğrulaması için DKIM "
+"imzalamayı etkinleştirmeyi düşünün."
+
+msgid ""
+"DKIM signature verification failed. Ensure DKIM is properly configured on "
+"your email server."
+msgstr ""
+"DKIM imza doğrulaması başarısız oldu. DKIM'nin e-posta sunucunuzda doğru "
+"şekilde yapılandırıldığından emin olun."
+
+msgid "DMARC not configured. Recommended for better deliverability."
+msgstr "DMARC yapılandırılmadı. Daha iyi teslim edilebilirlik için önerilir."
+
+msgid "DMARC policy configured"
+msgstr "DMARC politikası yapılandırıldı"
+
+msgid "DMARC Result: %s"
+msgstr "DMARC Sonucu: %s"
+
+msgid "DMARC validation failed. Review your DMARC policy and alignment."
+msgstr ""
+"DMARC doğrulaması başarısız oldu. DMARC politikanızı ve uyumunuzu gözden "
+"geçirin."
+
+msgid "DNS Records"
+msgstr "DNS Kayıtları"
+
+msgid "Draft"
+msgstr "Taslak"
+
+msgid "Dynamic content ($%s)"
+msgstr "Dinamik içerik ($%s)"
+
+msgid "Each day"
+msgstr "Her gün"
+
+msgid "Each hour"
+msgstr "Her saat"
+
+msgid "Each month"
+msgstr "Her ay"
+
+msgid "Each new content"
+msgstr "Her yeni içerik"
+
+msgid "Each week"
+msgstr "Her hafta"
+
+msgid "Each year"
+msgstr "Her yıl"
+
+msgid "Edit audio"
+msgstr "Sesi düzenle"
+
+msgid "Edit audios"
+msgstr "Sesleri düzenle"
+
+msgid "Edit file"
+msgstr "Dosyayı düzenle"
+
+msgid "Edit files"
+msgstr "Dosyaları düzenle"
+
+msgid "Edit image"
+msgstr "Resmi düzenle"
+
+msgid "Edit images"
+msgstr "Resimleri düzenle"
+
+msgid "Edit Mail category"
+msgstr "Posta kategorisini düzenle"
+
+msgid "Edit Mail record"
+msgstr "Posta kaydını düzenle"
+
+msgid "Edit Mail Record category"
+msgstr "Posta Kaydı kategorisini düzenle"
+
+msgid "Edit Mail template"
+msgstr "Posta şablonunu düzenle"
+
+msgid "Edit video"
+msgstr "Videoyu düzenle"
+
+msgid "Edit videos"
+msgstr "Videoları düzenle"
+
+msgid ""
+"Effortlessly manage your email campaigns with our WordPress Email Management"
+" Plugin. Schedule, send, and track emails directly from your dashboard to "
+"engage your audience like never before."
+msgstr ""
+"WordPress E-posta Yönetimi Eklentimizle e-posta kampanyalarınızı zahmetsizce"
+" yönetin. Hedef kitlenizle daha önce hiç olmadığı şekilde etkileşime geçmek "
+"için e-postaları doğrudan kontrol panelinizden planlayın, gönderin ve "
+"izleyin."
+
+msgid "Email"
+msgstr "E-posta"
+
+msgid ""
+"Email added to queue for retry. It will be sent at the next processing "
+"cycle."
+msgstr ""
+"E-posta yeniden denemek üzere sıraya eklendi. Bir sonraki işlem döngüsünde "
+"gönderilecektir."
+
+msgid "Email address"
+msgstr "E-posta adresi"
+
+msgid "Email after purchase"
+msgstr "Satın aldıktan sonra e-posta"
+
+msgid "Email Background Color"
+msgstr "E-posta Arka Plan Rengi"
+
+msgid "Email configuration error"
+msgstr "E-posta yapılandırma hatası"
+
+msgid "Email Configuration:"
+msgstr "E-posta Yapılandırması:"
+
+msgid "Email content"
+msgstr "E-posta içeriği"
+
+msgid "Email content not available."
+msgstr "E-posta içeriği mevcut değil."
+
+msgid "Email contents"
+msgstr "E-posta içeriği"
+
+msgid "Email contents after password creation link"
+msgstr "Şifre oluşturma bağlantısından sonra e-posta içerikleri"
+
+msgid "Email contents after reset password link"
+msgstr "Şifreyi sıfırladıktan sonra içeriği e-postayla gönder bağlantısı"
+
+msgid "Email contents before password creation link"
+msgstr "Parola oluşturmadan önce içeriği e-postayla gönderme bağlantısı"
+
+msgid "Email contents before reset password link"
+msgstr "Şifreyi sıfırlamadan önce içeriği e-postayla gönder bağlantısı"
+
+msgid "Email Deliverability Test"
+msgstr "E-posta Teslim Edilebilirlik Testi"
+
+msgid "Email Design"
+msgstr "E-posta Tasarımı"
+
+msgid "Email distribution"
+msgstr "E-posta dağıtımı"
+
+msgid "Email error log cleared successfully"
+msgstr "E-posta hata günlüğü başarıyla temizlendi"
+
+msgid "Email Font Family"
+msgstr "E-posta Yazı Tipi Ailesi"
+
+msgid "Email Headers"
+msgstr "E-posta Başlıkları"
+
+msgid "Email headers (From, Reply-To, CC, BCC)"
+msgstr "E-posta başlıkları (Gönderen, Yanıtla, CC, BCC)"
+
+msgid "Email HTML Content"
+msgstr "HTML İçeriğini E-postayla Gönder"
+
+msgid "Email HTML content"
+msgstr "HTML içeriğini e-postayla gönderme"
+
+msgid "Email legal address"
+msgstr "E-posta yasal adresi"
+
+msgid "Email max width (px)"
+msgstr "E-posta maksimum genişliği (px)"
+
+msgid "Email mechanics"
+msgstr "E-posta mekaniği"
+
+msgid "Email not found."
+msgstr "E-posta bulunamadı."
+
+msgid "Email not sent. Errors have been found."
+msgstr "E-posta gönderilmedi. Hatalar bulundu."
+
+msgid "Email Notifications"
+msgstr "E-posta Bildirimleri"
+
+msgid "Email plain text content"
+msgstr "Düz metin içeriğini e-postayla gönderme"
+
+msgid "Email Scanner - Test Email"
+msgstr "E-posta Tarayıcı - E-postayı Test Et"
+
+msgid "Email Security & Deliverability"
+msgstr "E-posta Güvenliği ve Teslim Edilebilirliği"
+
+msgid "Email sending failed"
+msgstr "E-posta gönderimi başarısız oldu"
+
+msgid "Email sent by email address."
+msgstr "E-posta adresiyle gönderilen e-posta."
+
+msgid "Email sent from code"
+msgstr "Koddan gönderilen e-posta"
+
+msgid "Email Statistics"
+msgstr "E-posta İstatistikleri"
+
+msgid "Email Subject"
+msgstr "E-posta Konusu"
+
+msgid "Email subject line"
+msgstr "E-posta konu satırı"
+
+msgid "Email subtitle"
+msgstr "E-posta altyazısı"
+
+msgid "Email template is not available or not published"
+msgstr "E-posta şablonu mevcut değil veya yayınlanmadı"
+
+msgid "Email Text Content"
+msgstr "E-posta Metin İçeriği"
+
+msgid "Email type"
+msgstr "E-posta türü"
+
+msgid "Email verification code"
+msgstr "E-posta doğrulama kodu"
+
+msgid "emails every 10 min"
+msgstr "her 10 dakikada bir e-posta"
+
+msgid "emails every 10 minutes"
+msgstr "her 10 dakikada bir e-posta"
+
+msgid "emails every ten minutes"
+msgstr "her on dakikada bir e-posta"
+
+msgid "Emails opened"
+msgstr "E-postalar açıldı"
+
+msgid "Emails opened (%s)"
+msgstr "Açılan e-postalar (%s)"
+
+msgid "Emails sent"
+msgstr "Gönderilen e-postalar"
+
+msgid "emails sent"
+msgstr "gönderilen e-postalar"
+
+msgid "Emails sent (%s)"
+msgstr "Gönderilen e-postalar (%s)"
+
+msgid "Emails sent as HTML only"
+msgstr "Yalnızca HTML olarak gönderilen e-postalar"
+
+msgid "Emails sent every ten minutes"
+msgstr "Her on dakikada bir gönderilen e-postalar"
+
+msgid "emails/day"
+msgstr "e-posta/gün"
+
+msgid "Enable click tracking"
+msgstr "Tıklama izlemeyi etkinleştir"
+
+msgid "Enable delayed sending"
+msgstr "Gecikmeli göndermeyi etkinleştir"
+
+msgid "Enable if your SMTP server requires authentication."
+msgstr "SMTP sunucunuz kimlik doğrulama gerektiriyorsa etkinleştirin."
+
+msgid "Enable open tracking"
+msgstr "Açık izlemeyi etkinleştir"
+
+msgid "Enable SMTP"
+msgstr "SMTP'yi etkinleştir"
+
+msgid ""
+"Enable SMTP for sending emails instead of using the default mail() function."
+msgstr ""
+"E-posta göndermek için varsayılan mail() işlevini kullanmak yerine SMTP'yi "
+"etkinleştirin."
+
+msgid "Enhance your workflow with these companion plugins."
+msgstr "Bu yardımcı eklentilerle iş akışınızı geliştirin."
+
+msgid "Enter delay value"
+msgstr "Gecikme değerini girin"
+
+msgid "Enter email or name..."
+msgstr "E-posta veya adı girin..."
+
+msgid "Enterprise legal name"
+msgstr "Kuruluşun yasal adı"
+
+msgid "Error activating plugin."
+msgstr "Eklenti etkinleştirilirken hata oluştu."
+
+msgid "Error Details"
+msgstr "Hata Ayrıntıları"
+
+msgid "Error exporting settings."
+msgstr "Ayarlar dışa aktarılırken hata oluştu."
+
+msgid "Error importing settings."
+msgstr "Ayarlar içe aktarılırken hata oluştu."
+
+msgid "Error installing plugin."
+msgstr "Eklenti yüklenirken hata oluştu."
+
+msgid "Error log has been cleared"
+msgstr "Hata günlüğü temizlendi"
+
+msgid "Error Message"
+msgstr "Hata Mesajı"
+
+msgid "Error message if email failed to send"
+msgstr "E-posta gönderilemediğinde hata mesajı"
+
+msgid "Error saving form."
+msgstr "Form kaydedilirken hata oluştu."
+
+msgid "Estimated completion: %s (%s)"
+msgstr "Tahmini tamamlanma: %s (%s)"
+
+msgid "Estimated daily capacity"
+msgstr "Tahmini günlük kapasite"
+
+msgid "Every 10 minutes"
+msgstr "Her 10 dakikada bir"
+
+msgid "Everybody will receive"
+msgstr "Herkes alacak"
+
+msgid "Exception emails"
+msgstr "İstisna e-postaları"
+
+msgid "Exception emails addresses"
+msgstr "İstisna e-posta adresleri"
+
+msgid "Exception emails addresses list"
+msgstr "İstisna e-posta adresleri listesi"
+
+msgid "Exception emails domains"
+msgstr "İstisna e-posta alanları"
+
+msgid "Exception emails domains list"
+msgstr "İstisna e-posta alan adları listesi"
+
+msgid "Expires: %s"
+msgstr "Sona erme tarihi: %s"
+
+msgid "Export settings"
+msgstr "Ayarları dışa aktar"
+
+msgid "External Service Test"
+msgstr "Harici Servis Testi"
+
+msgid "External Service Test (Optional)"
+msgstr "Harici Servis Testi (Opsiyonel)"
+
+msgid "Failed"
+msgstr "Başarısız"
+
+msgid "Failed to send"
+msgstr "Gönderilemedi"
+
+msgid "Failed to send test email"
+msgstr "Test e-postası gönderilemedi"
+
+msgid "Features included:"
+msgstr "Dahil edilen özellikler:"
+
+msgid "File"
+msgstr "Dosya"
+
+msgid "Finish Tutorial"
+msgstr "Eğiticiyi Bitir"
+
+msgid "First of all, access the url below and use any of these credentials:"
+msgstr ""
+"Öncelikle aşağıdaki URL'ye erişin ve şu kimlik bilgilerinden herhangi birini"
+" kullanın:"
+
+msgid "Follow us to keep in touch."
+msgstr "İletişimde kalmak için bizi takip edin."
+
+msgid "Font size for H1 headings. Default: 22px"
+msgstr "H1 başlıkları için yazı tipi boyutu. Varsayılan: 22 piksel"
+
+msgid "Font size for H2 headings. Default: 18px"
+msgstr "H2 başlıkları için yazı tipi boyutu. Varsayılan: 18 piksel"
+
+msgid "Font size for H3 headings. Default: 16px"
+msgstr "H3 başlıkları için yazı tipi boyutu. Varsayılan: 16 piksel"
+
+msgid "fonts, sizes, colors"
+msgstr "yazı tipleri, boyutlar, renkler"
+
+msgid "Footer Background Color"
+msgstr "Alt Bilgi Arka Plan Rengi"
+
+msgid "Footer Text Color"
+msgstr "Alt Bilgi Metni Rengi"
+
+msgid "Force send now"
+msgstr "Şimdi göndermeye zorla"
+
+msgid "Format all WooCommerce emails"
+msgstr "Tüm WooCommerce e-postalarını biçimlendir"
+
+msgid "Format all WordPress emails"
+msgstr "Tüm WordPress e-postalarını biçimlendir"
+
+msgid "Found"
+msgstr "Bulundu"
+
+msgid "Found %d email send(s) through mailpn"
+msgstr "Mailpn aracılığıyla %d e-posta gönderimleri bulundu"
+
+msgid "From Email (SMTP)"
+msgstr "E-postadan (SMTP)"
+
+msgid "From email not configured or invalid"
+msgstr "Yapılandırılmamış veya geçersiz e-postadan"
+
+msgid "From Name (SMTP)"
+msgstr "Adından (SMTP)"
+
+msgid "From time to time"
+msgstr "Zaman zaman"
+
+msgid "From:"
+msgstr "Gönderen:"
+
+msgid "Full SMTP configuration and customization"
+msgstr "Tam SMTP yapılandırması ve özelleştirmesi"
+
+msgid "General plugin settings, slugs, and user roles."
+msgstr "Genel eklenti ayarları, bilgiler ve kullanıcı rolleri."
+
+msgid "Get Started"
+msgstr "Başlayın"
+
+msgid "Global Error Log"
+msgstr "Genel Hata Günlüğü"
+
+msgid "Go back to Mail-Tester and click \"Then check your score\" to see results"
+msgstr ""
+"Sonuçları görmek için Mail-Tester'a geri dönün ve \"Sonra puanınızı kontrol "
+"edin\" seçeneğini tıklayın"
+
+msgid ""
+"Go back to Mail-Tester and click \"Then check your score\" to see your "
+"deliverability report."
+msgstr ""
+"Mail-Tester'a geri dönün ve teslim edilebilirlik raporunuzu görmek için "
+"\"Sonra puanınızı kontrol edin\" seçeneğini tıklayın."
+
+msgid "Go to MailPN templates"
+msgstr "MailPN şablonlarına gidin"
+
+msgid "Go to Settings → Email contents and configure \"From Email\" field."
+msgstr ""
+"Ayarlar → E-posta içerikleri'ne gidin ve \"E-postadan\" alanını "
+"yapılandırın."
+
+msgid ""
+"Go to Settings → Email contents and configure a valid email address in "
+"\"From Email\" field."
+msgstr ""
+"Ayarlar → E-posta içerikleri'ne gidin ve \"E-postadan\" alanında geçerli bir"
+" e-posta adresi yapılandırın."
+
+msgid "Go to templates"
+msgstr "Şablonlara git"
+
+msgid "H1 Heading Size (px)"
+msgstr "H1 Başlık Boyutu (px)"
+
+msgid "H2 Heading Size (px)"
+msgstr "H2 Başlık Boyutu (px)"
+
+msgid "H3 Heading Size (px)"
+msgstr "H3 Başlık Boyutu (px)"
+
+msgid "Header & Footer"
+msgstr "Üstbilgi ve Altbilgi"
+
+msgid "Header Background Color"
+msgstr "Başlık Arkaplan Rengi"
+
+msgid "Headers"
+msgstr "Başlıklar"
+
+msgid "Hello"
+msgstr "Merhaba"
+
+msgid "Hide image"
+msgstr "Resmi gizle"
+
+msgid "History"
+msgstr "Tarih"
+
+msgid "Host is empty"
+msgstr "Ana makine boş"
+
+msgid "Hourly"
+msgstr "Saatlik"
+
+msgid "Hours"
+msgstr "Saatler"
+
+msgid "hours"
+msgstr "saat"
+
+msgid "How to get email headers:"
+msgstr "E-posta başlıkları nasıl alınır:"
+
+msgid "How to use Mail-Tester:"
+msgstr "Mail-Tester nasıl kullanılır:"
+
+msgid "https://padresenlanube.com/"
+msgstr "https://padresenlanube.com/"
+
+msgid "https://padresenlanube.com/plugins/mailpn/"
+msgstr "https://padresenlanube.com/plugins/mailpn/"
+
+msgid "ID of the post/page where the email was sent from"
+msgstr "E-postanın gönderildiği gönderinin/sayfanın kimliği"
+
+msgid ""
+"If enabled, the welcome email will be sent after a specified delay instead "
+"of immediately upon user registration."
+msgstr ""
+"Etkinleştirilirse, hoş geldiniz e-postası kullanıcı kaydının hemen ardından "
+"değil, belirli bir gecikmeden sonra gönderilecektir."
+
+msgid ""
+"If multiple welcome emails target the same user through different roles, "
+"only the first priority email will be sent. This prevents users with "
+"multiple roles from receiving duplicate welcome sequences."
+msgstr ""
+"Birden fazla hoş geldiniz e-postası aynı kullanıcıyı farklı roller "
+"aracılığıyla hedefliyorsa yalnızca birinci öncelikli e-posta "
+"gönderilecektir. Bu, birden fazla role sahip kullanıcıların yinelenen "
+"karşılama dizileri almasını engeller."
+
+msgid ""
+"If you activate this option the plugin will remove all options on "
+"deactivation. Please, be careful. This process cannot be undone."
+msgstr ""
+"Bu seçeneği etkinleştirirseniz eklenti, devre dışı bırakma sırasındaki tüm "
+"seçenekleri kaldıracaktır. Lütfen dikkatli olun. Bu işlem geri alınamaz."
+
+msgid ""
+"If you complete this field the contents after the password creation link of "
+"the email will be customized with your information."
+msgstr ""
+"Bu alanı doldurduğunuz takdirde e-postanın şifre oluşturma bağlantısından "
+"sonraki içerik sizin bilgilerinizle özelleştirilecektir."
+
+msgid ""
+"If you complete this field the contents after the reset password link of the"
+" email will be customized with your information."
+msgstr ""
+"Bu alanı doldurduğunuz takdirde e-postanın şifre sıfırlama bağlantısından "
+"sonraki içeriği sizin bilgilerinizle özelleştirilecektir."
+
+msgid ""
+"If you complete this field the contents before the password creation link of"
+" the email will be customized with your information."
+msgstr ""
+"Bu alanı doldurursanız, e-postanın şifre oluşturma bağlantısından önceki "
+"içerik, bilgileriniz ile özelleştirilecektir."
+
+msgid ""
+"If you complete this field the contents before the reset password link of "
+"the email will be customized with your information."
+msgstr ""
+"Bu alanı doldurursanız, e-postanın şifre sıfırlama bağlantısından önceki "
+"içeriği, bilgileriniz ile özelleştirilecektir."
+
+msgid "If you didn't make this request, ignore this email or"
+msgstr "Bu isteği siz yapmadıysanız bu e-postayı dikkate almayın veya"
+
+msgid ""
+"If you select this option, the email will be active only in the temporal "
+"frame selected, after the date and time start, and before the date and time "
+"end."
+msgstr ""
+"Bu seçeneği belirlerseniz, e-posta yalnızca seçilen zamansal çerçevede, "
+"tarih ve saat başlangıcından sonra ve tarih ve saat bitişinden önce etkin "
+"olacaktır."
+
+msgid ""
+"If you turn on this options the system will activate users notifications "
+"automatically on new accounts creation. It implieas that contacts will "
+"receive platform communications from the their user creation. Please, take "
+"into account to add this feature in your policies pages."
+msgstr ""
+"Bu seçenekleri açarsanız sistem, yeni hesap oluşturma sırasında "
+"kullanıcıların bildirimlerini otomatik olarak etkinleştirecektir. Bu, "
+"kişilerin kullanıcı oluşturmalarından platform iletişimlerini alacağı "
+"anlamına gelir. Lütfen bu özelliği politika sayfalarınıza eklemeyi "
+"unutmayın."
+
+msgid "Imminent"
+msgstr "yakında"
+
+msgid "Import settings"
+msgstr "Ayarları içe aktar"
+
+msgid "In a specific date"
+msgstr "Belirli bir tarihte"
+
+msgid "In a specific day each month"
+msgstr "Her ayın belirli bir gününde"
+
+msgid "In a specific day each week"
+msgstr "Her hafta belirli bir günde"
+
+msgid "In a specific hour each day"
+msgstr "Her gün belirli bir saatte"
+
+msgid "In a specific minute each hour"
+msgstr "Her saat başı belirli bir dakikada"
+
+msgid "In a specific month each year"
+msgstr "Her yıl belirli bir ayda"
+
+msgid "In a specific week each year"
+msgstr "Her yıl belirli bir haftada"
+
+msgid "In queue"
+msgstr "Sırada"
+
+msgid "Inline HTML content"
+msgstr "Satır içi HTML içeriği"
+
+msgid "Install"
+msgstr "Yükle"
+
+msgid "Installing..."
+msgstr "Yükleniyor..."
+
+msgid "Invalid email template."
+msgstr "Geçersiz e-posta şablonu."
+
+msgid "Invalid JSON file."
+msgstr "Geçersiz JSON dosyası."
+
+msgid "Invalid parameters."
+msgstr "Geçersiz parametreler."
+
+msgid "Invalid record data"
+msgstr "Geçersiz kayıt verileri"
+
+msgid "Invalid role specified."
+msgstr "Geçersiz rol belirtildi."
+
+msgid "Invalid token."
+msgstr "Geçersiz jeton."
+
+msgid "Invalid user."
+msgstr "Geçersiz kullanıcı."
+
+msgid "IP address of originating server"
+msgstr "Kaynak sunucunun IP adresi"
+
+msgid ""
+"It looks like the link followed has expired. Please, set your notification "
+"preferences."
+msgstr ""
+"Takip edilen bağlantının süresi dolmuş gibi görünüyor. Lütfen bildirim "
+"tercihlerinizi ayarlayın."
+
+msgid "Just now"
+msgstr "Az önce"
+
+msgid "Last 24 hours"
+msgstr "Son 24 saat"
+
+msgid "Last 24 hours trend"
+msgstr "Son 24 saatin trendi"
+
+msgid "Last 30 days"
+msgstr "Son 30 gün"
+
+msgid "Last 30 days trend"
+msgstr "Son 30 günün trendi"
+
+msgid "Last 7 days"
+msgstr "Son 7 gün"
+
+msgid "Last 7 days trend"
+msgstr "Son 7 günün trendi"
+
+msgid "Last scan: %s"
+msgstr "Son tarama: %s"
+
+msgid "Last sent"
+msgstr "Son gönderilen"
+
+msgid "Last sent: %s"
+msgstr "Son gönderilen: %s"
+
+msgid "Last year"
+msgstr "Geçen yıl"
+
+msgid "Last year trend"
+msgstr "Geçen yılın trendi"
+
+msgid "Legal name"
+msgstr "Yasal ad"
+
+msgid ""
+"Let us guide you through the main features of this powerful email management"
+" plugin."
+msgstr ""
+"Bu güçlü e-posta yönetimi eklentisinin ana özellikleri konusunda size "
+"rehberlik edelim."
+
+msgid "Line"
+msgstr "Hat"
+
+msgid "Line Height"
+msgstr "Satır Yüksekliği"
+
+msgid ""
+"Line height for email content. Use decimals like 1.4 or percentages like "
+"140%. Default: 1.4"
+msgstr ""
+"E-posta içeriği için satır yüksekliği. 1,4 gibi ondalık sayıları veya %140 "
+"gibi yüzdeleri kullanın. Varsayılan: 1,4"
+
+msgid "Link Color"
+msgstr "Bağlantı Rengi"
+
+msgid "List-Unsubscribe header configured for all emails"
+msgstr "Tüm e-postalar için yapılandırılmış Liste-Abonelikten Çık başlığı"
+
+msgid "Live Preview"
+msgstr "Canlı Önizleme"
+
+msgid "Live Preview:"
+msgstr "Canlı Önizleme:"
+
+msgid "Load all {count} errors"
+msgstr "Tüm {count} hatalarını yükle"
+
+msgid "Load more"
+msgstr "Daha fazlasını yükle"
+
+msgid "Loading"
+msgstr "Yükleniyor"
+
+msgid "Loading error details..."
+msgstr "Hata ayrıntıları yükleniyor..."
+
+msgid "Loading statistics..."
+msgstr "İstatistikler yükleniyor..."
+
+msgid "Loading..."
+msgstr "Yükleniyor..."
+
+msgid "Login"
+msgstr "Giriş yap"
+
+msgid "Lowercase & Uppercase"
+msgstr "Küçük ve Büyük Harf"
+
+msgid "Mail addressee"
+msgstr "Posta alıcısı"
+
+msgid "Mail attachments"
+msgstr "Posta ekleri"
+
+msgid "Mail categories"
+msgstr "Posta kategorileri"
+
+msgid "Mail details"
+msgstr "Posta ayrıntıları"
+
+msgid "Mail HTML content"
+msgstr "Posta HTML içeriği"
+
+msgid "Mail Method:"
+msgstr "Posta Yöntemi:"
+
+msgid "Mail record"
+msgstr "Posta kaydı"
+
+msgid "Mail Record categories"
+msgstr "Posta Kaydı kategorileri"
+
+msgid "Mail record description"
+msgstr "Posta kaydı açıklaması"
+
+msgid "Mail records"
+msgstr "Posta kayıtları"
+
+msgid ""
+"Mail records older than this number of days will be permanently deleted. "
+"Minimum: 30 days."
+msgstr ""
+"Bu gün sayısından daha eski olan posta kayıtları kalıcı olarak silinecektir."
+" Minimum: 30 gün."
+
+msgid "Mail sending end date"
+msgstr "Posta gönderme bitiş tarihi"
+
+msgid "Mail sending end time"
+msgstr "Posta gönderiminin bitiş zamanı"
+
+msgid "Mail sending start date"
+msgstr "Posta gönderme başlangıç tarihi"
+
+msgid "Mail sending start time"
+msgstr "Posta gönderme başlangıç zamanı"
+
+msgid "Mail subject"
+msgstr "Posta konusu"
+
+msgid "Mail Template"
+msgstr "Posta Şablonu"
+
+msgid "Mail template"
+msgstr "Posta şablonu"
+
+msgid "Mail template description"
+msgstr "Posta şablonu açıklaması"
+
+msgid "Mail template details"
+msgstr "Posta şablonu ayrıntıları"
+
+msgid "Mail templates"
+msgstr "Posta şablonları"
+
+msgid "Mail Type"
+msgstr "Posta Türü"
+
+msgid "Mailing Manager"
+msgstr "Posta Yöneticisi"
+
+msgid "Mailing Manager - MAILPN Settings"
+msgstr "Posta Yöneticisi - MAILPN Ayarları"
+
+msgid "Mailing Manager - PN"
+msgstr "Posta Yöneticisi - PN"
+
+msgid "Mailing Manager - PN Role"
+msgstr "Posta Yöneticisi - PN Rolü"
+
+msgid "Main background color"
+msgstr "Ana arka plan rengi"
+
+msgid "Main blue color"
+msgstr "Ana mavi renk"
+
+msgid "Main border color"
+msgstr "Ana kenarlık rengi"
+
+msgid "Main color"
+msgstr "Ana renk"
+
+msgid "Main green color"
+msgstr "Ana yeşil renk"
+
+msgid "Manage subscription"
+msgstr "Aboneliği yönet"
+
+msgid ""
+"Manage users who have email notifications enabled. Search for users, enable "
+"or disable their notifications, and view their sending history."
+msgstr ""
+"E-posta bildirimleri etkin olan kullanıcıları yönetin. Kullanıcıları arayın,"
+" bildirimlerini etkinleştirin veya devre dışı bırakın ve gönderme "
+"geçmişlerini görüntüleyin."
+
+msgid ""
+"Manage which users have the Mailing Manager role. Users with this role can "
+"manage email campaigns and settings."
+msgstr ""
+"Hangi kullanıcıların Posta Yöneticisi rolüne sahip olduğunu yönetin. Bu role"
+" sahip kullanıcılar e-posta kampanyalarını ve ayarlarını yönetebilir."
+
+msgid "Maps to --mailpn-bg-color-main"
+msgstr "--mailpn-bg-color-main ile eşleşir"
+
+msgid "Maps to --mailpn-bg-color-main-alt"
+msgstr "--mailpn-bg-color-main-alt ile eşleşir"
+
+msgid "Maps to --mailpn-border-color-main"
+msgstr "--mailpn-border-color-main ile eşleşir"
+
+msgid "Maps to --mailpn-border-color-main-alt"
+msgstr "--mailpn-border-color-main-alt ile eşleşir"
+
+msgid "Maps to --mailpn-color-main"
+msgstr "--mailpn-color-main ile eşleşir"
+
+msgid "Maps to --mailpn-color-main-alt"
+msgstr "--mailpn-color-main-alt ile eşleşir"
+
+msgid "Maps to --mailpn-color-main-blue"
+msgstr "--mailpn-color-main-blue ile eşleşir"
+
+msgid "Maps to --mailpn-color-main-green"
+msgstr "--mailpn-color-main-green ile eşleşir"
+
+msgid "Mark all as read"
+msgstr "Tümünü okundu olarak işaretle"
+
+msgid "Mark as read"
+msgstr "Okundu olarak işaretle"
+
+msgid "Mark as unread"
+msgstr "Okunmadı olarak işaretle"
+
+msgid "Maximum emails sent per day"
+msgstr "Günde gönderilen maksimum e-posta sayısı"
+
+msgid ""
+"Maximum width for the email on large screens. The email will be responsive "
+"and adapt to smaller screens. Default: 700"
+msgstr ""
+"Büyük ekranlarda e-posta için maksimum genişlik. E-posta duyarlı olacak ve "
+"daha küçük ekranlara uyum sağlayacak. Varsayılan: 700"
+
+msgid "Minutes"
+msgstr "dakika"
+
+msgid "Missing email ID."
+msgstr "Eksik e-posta kimliği."
+
+msgid "Missing record ID"
+msgstr "Eksik kayıt kimliği"
+
+msgid "Missing required parameters"
+msgstr "Gerekli parametreler eksik"
+
+msgid "Missing required parameters."
+msgstr "Gerekli parametreler eksik."
+
+msgid "Mobile"
+msgstr "Mobil"
+
+msgid "Mobile Font Size (px)"
+msgstr "Mobil Yazı Tipi Boyutu (px)"
+
+msgid "Monitor email activity in the Dashboard"
+msgstr "Kontrol Panelinde e-posta etkinliğini izleyin"
+
+msgid "Monthly"
+msgstr "Aylık"
+
+msgid "Months"
+msgstr "Aylar"
+
+msgid "MX records configured"
+msgstr "MX kayıtları yapılandırıldı"
+
+msgid "MX records not found"
+msgstr "MX kayıtları bulunamadı"
+
+msgid "Need help?"
+msgstr "Yardıma mı ihtiyacınız var?"
+
+msgid "Network error"
+msgstr "Ağ hatası"
+
+msgid "New Mail category"
+msgstr "Yeni Posta kategorisi"
+
+msgid "New Mail Record category"
+msgstr "Yeni Posta Kaydı kategorisi"
+
+msgid "New user"
+msgstr "Yeni kullanıcı"
+
+msgid "New user creation welcome email"
+msgstr "Yeni kullanıcı oluşturma hoş geldiniz e-postası"
+
+msgid "New users active notifications"
+msgstr "Yeni kullanıcıların aktif bildirimleri"
+
+msgid "Newsletter"
+msgstr "Bülten"
+
+msgid "Newsletter welcome email"
+msgstr "Bülten hoş geldiniz e-postası"
+
+msgid "Next"
+msgstr "Sonraki"
+
+msgid "Next Batch"
+msgstr "Sonraki Grup"
+
+msgid "Next send:"
+msgstr "Sonraki gönderim:"
+
+msgid "Next: %s"
+msgstr "Sonraki: %s"
+
+msgid "No"
+msgstr "Hayır"
+
+msgid "No content available"
+msgstr "İçerik mevcut değil"
+
+msgid "No data for this period."
+msgstr "Bu döneme ait veri yok."
+
+msgid "No email configured. Configure email in settings first."
+msgstr ""
+"Hiçbir e-posta yapılandırılmadı. Önce e-postayı ayarlarda yapılandırın."
+
+msgid "No email sends found through the mailpn system."
+msgstr "Mailpn sistemi üzerinden gönderilen e-posta bulunamadı."
+
+msgid "No emails pending in queue"
+msgstr "Sırada bekleyen e-posta yok"
+
+msgid "No emails sent in the last 7 days."
+msgstr "Son 7 gün içinde e-posta gönderilmedi."
+
+msgid "No error details available"
+msgstr "Hata ayrıntıları mevcut değil"
+
+msgid "No errors in log"
+msgstr "Günlükte hata yok"
+
+msgid "No file found"
+msgstr "Dosya bulunamadı"
+
+msgid "No file uploaded"
+msgstr "Hiçbir dosya yüklenmedi"
+
+msgid "No headers provided"
+msgstr "Başlık sağlanmadı"
+
+msgid "No images uploaded"
+msgstr "Hiçbir resim yüklenmedi"
+
+msgid "No mail server configured (sendmail_path or mail() function)"
+msgstr ""
+"Hiçbir posta sunucusu yapılandırılmadı (sendmail_path veya mail() işlevi)"
+
+msgid ""
+"No newsletter welcome emails configured in MailPN. Please, create one to "
+"make the newsletter work correctly."
+msgstr ""
+"MailPN'de yapılandırılmış haber bülteni karşılama e-postası yok. Bültenin "
+"düzgün çalışması için lütfen bir tane oluşturun."
+
+msgid "No notifications found."
+msgstr "Hiçbir bildirim bulunamadı."
+
+msgid "No pending scheduled emails."
+msgstr "Bekleyen planlanmış e-posta yok."
+
+msgid "No scan results yet. Click the button above to scan."
+msgstr "Henüz tarama sonucu yok. Taramak için yukarıdaki düğmeye tıklayın."
+
+msgid ""
+"No scheduled sends at this time. Emails will be sent when new users "
+"register."
+msgstr ""
+"Şu anda planlanmış gönderim yok. Yeni kullanıcılar kaydolduğunda e-posta "
+"gönderilecektir."
+
+msgid "No users currently have the %s role."
+msgstr "Şu anda hiçbir kullanıcı %s rolüne sahip değil."
+
+msgid "No users selected."
+msgstr "Hiçbir kullanıcı seçilmedi."
+
+msgid "None"
+msgstr "Yok"
+
+msgid "Not configured"
+msgstr "Yapılandırılmadı"
+
+msgid "Not found"
+msgstr "Bulunamadı"
+
+msgid "Not Mail record found"
+msgstr "Posta kaydı bulunamadı"
+
+msgid "Not Mail record found in Trash"
+msgstr "Çöp Kutusu'nda Posta kaydı bulunamadı"
+
+msgid "Not Mail template found"
+msgstr "Posta şablonu bulunamadı"
+
+msgid "Not Mail template found in Trash"
+msgstr "Çöp Kutusu'nda Posta şablonu bulunamadı"
+
+msgid "Not opened"
+msgstr "Açılmadı"
+
+msgid "Notification status updated successfully."
+msgstr "Bildirim durumu başarıyla güncellendi."
+
+msgid "Notifications"
+msgstr "Bildirimler"
+
+msgid "Number (0-9)"
+msgstr "Sayı (0-9)"
+
+msgid "of"
+msgstr "arasında"
+
+msgid "One time email"
+msgstr "Bir kerelik e-posta"
+
+msgid "One-time email"
+msgstr "Tek seferlik e-posta"
+
+msgid "Only send once"
+msgstr "Yalnızca bir kez gönder"
+
+msgid "Only specific users will receive"
+msgstr "Yalnızca belirli kullanıcılar alacak"
+
+msgid "Only users with specific role will receive"
+msgstr "Yalnızca belirli role sahip kullanıcılar alacak"
+
+msgid "Open email → Click three dots (⋮) → Show original"
+msgstr "E-postayı aç → Üç noktaya (⋮) tıklayın → Orijinali göster"
+
+msgid "Open email → File → Properties → Copy from \"Internet headers\""
+msgstr "E-postayı aç → Dosya → Özellikler → \"İnternet başlıklarından\" kopyala"
+
+msgid "Open email → More → View raw message"
+msgstr "E-postayı aç → Diğer → Ham mesajı görüntüle"
+
+msgid "Open Mail-Tester"
+msgstr "Mail-Tester'ı açın"
+
+msgid "Open rate"
+msgstr "Açık oran"
+
+msgid "Open rate (%s)"
+msgstr "Açık oran (%s)"
+
+msgid "Open tracking disabled - no JavaScript in emails"
+msgstr "Açık izleme devre dışı bırakıldı - e-postalarda JavaScript yok"
+
+msgid ""
+"Open tracking enabled - uses inline JavaScript which may affect spam score"
+msgstr ""
+"Açık izleme etkin - spam puanını etkileyebilecek satır içi JavaScript "
+"kullanır"
+
+msgid "Opened"
+msgstr "Açıldı"
+
+msgid "Opened emails"
+msgstr "Açılan e-postalar"
+
+msgid "Oppps! We are not able to unsubscribe your account."
+msgstr "Ahh! Hesabınızın aboneliğini iptal edemiyoruz."
+
+msgid ""
+"Optional subtitle that will be displayed below the title in the email body."
+msgstr ""
+"E-posta gövdesindeki başlığın altında görüntülenecek isteğe bağlı alt "
+"başlık."
+
+msgid "Order Complete"
+msgstr "Sipariş Tamamlandı"
+
+msgid "Order Confirmation"
+msgstr "Sipariş Onayı"
+
+msgid "Order element"
+msgstr "Sipariş öğesi"
+
+msgid "Ordered element"
+msgstr "Sıralı öğe"
+
+msgid "Padres en la Nube"
+msgstr "Padres en la Nube"
+
+msgid "Parent Mail category"
+msgstr "Ana Posta kategorisi"
+
+msgid "Parent Mail category:"
+msgstr "Ana Posta kategorisi:"
+
+msgid "Parent Mail record"
+msgstr "Ana Posta kaydı"
+
+msgid "Parent Mail Record category"
+msgstr "Ana Posta Kaydı kategorisi"
+
+msgid "Parent Mail Record category:"
+msgstr "Ana Posta Kaydı kategorisi:"
+
+msgid "Parent Mail template"
+msgstr "Ebeveyn Posta şablonu"
+
+msgid "Passed"
+msgstr "Geçti"
+
+msgid "Password is empty"
+msgstr "Şifre boş"
+
+msgid "Password Reset"
+msgstr "Şifre Sıfırlama"
+
+msgid "Password reset"
+msgstr "Şifre sıfırlama"
+
+msgid "Password reset email"
+msgstr "Şifre sıfırlama e-postası"
+
+msgid "Password strength checker"
+msgstr "Şifre gücü denetleyicisi"
+
+msgid "Paste complete email headers here:"
+msgstr "E-posta başlıklarının tamamını buraya yapıştırın:"
+
+msgid "Paste email headers"
+msgstr "E-posta başlıklarını yapıştırın"
+
+msgid "Paste it below and click \"Send Test Email\""
+msgstr "Aşağıya yapıştırın ve \"Test E-postası Gönder\"e tıklayın"
+
+msgid "Paste the test email address:"
+msgstr "Test e-posta adresini yapıştırın:"
+
+msgid "Paused"
+msgstr "Duraklatıldı"
+
+msgid "Paused due to consecutive errors"
+msgstr "Art arda gelen hatalar nedeniyle duraklatıldı"
+
+msgid "Paused due to daily limit"
+msgstr "Günlük limit nedeniyle duraklatıldı"
+
+msgid "Pending Emails"
+msgstr "Bekleyen E-postalar"
+
+msgid "Pending registrations (%d)"
+msgstr "Bekleyen kayıtlar (%d)"
+
+msgid "Pending scheduled"
+msgstr "Planlanmış beklemede"
+
+msgid "Pending Scheduled Emails"
+msgstr "Bekleyen Planlanmış E-postalar"
+
+msgid "per hour"
+msgstr "saat başına"
+
+msgid "Period:"
+msgstr "Dönem:"
+
+msgid "Periodic email"
+msgstr "Periyodik e-posta"
+
+msgid "Periodic time email"
+msgstr "Periyodik zamanlı e-posta"
+
+msgid ""
+"Personalize the appearance of your emails with fonts, colors, and styles. "
+"See changes in real-time with the live preview."
+msgstr ""
+"E-postalarınızın görünümünü yazı tipleri, renkler ve stillerle "
+"kişiselleştirin. Canlı önizlemeyle değişiklikleri gerçek zamanlı olarak "
+"görün."
+
+msgid "Please create a new user or login to save the information."
+msgstr ""
+"Bilgileri kaydetmek için lütfen yeni bir kullanıcı oluşturun veya giriş "
+"yapın."
+
+msgid "Please enter a search term."
+msgstr "Lütfen bir arama terimi girin."
+
+msgid "Please provide a valid email address"
+msgstr "Lütfen geçerli bir e-posta adresi girin"
+
+msgid "please report it"
+msgstr "lütfen rapor edin"
+
+msgid "Please, login to edit your preferences."
+msgstr "Tercihlerinizi düzenlemek için lütfen giriş yapın."
+
+msgid "Plugin"
+msgstr "Eklenti"
+
+msgid "Plugin Email Scanner"
+msgstr "Eklenti E-posta Tarayıcısı"
+
+msgid "Plugin main Banner"
+msgstr "Eklenti ana Banner'ı"
+
+msgid "Port is empty"
+msgstr "Bağlantı noktası boş"
+
+msgid "Post creation failed, could not find original post:"
+msgstr "Gönderi oluşturulamadı, orijinal gönderi bulunamadı:"
+
+msgid "Post not found"
+msgstr "Gönderi bulunamadı"
+
+msgctxt "Post Type general name"
+msgid "Mail records"
+msgstr "Posta kayıtları"
+
+msgctxt "Post Type general name"
+msgid "Mail templates"
+msgstr "Posta şablonları"
+
+msgctxt "Post Type singular name"
+msgid "Mail record"
+msgstr "Posta kaydı"
+
+msgctxt "Post Type singular name"
+msgid "Mail template"
+msgstr "Posta şablonu"
+
+msgid "Priority welcome email"
+msgstr "Öncelikli hoş geldiniz e-postası"
+
+msgid "Processing queue"
+msgstr "İşlem sırası"
+
+msgid "Processing..."
+msgstr "İşleniyor..."
+
+msgid "Programmatic email (inline content)"
+msgstr "Programlı e-posta (satır içi içerik)"
+
+msgid "Publish or update to begin sending."
+msgstr "Göndermeye başlamak için yayınlayın veya güncelleyin."
+
+msgid "Published content email"
+msgstr "Yayınlanan içerik e-postası"
+
+msgid "Queue Details"
+msgstr "Kuyruk Ayrıntıları"
+
+msgid "Queue Paused"
+msgstr "Sıra Duraklatıldı"
+
+msgid "Queue resumed successfully"
+msgstr "Sıra başarıyla devam ettirildi"
+
+msgid "Queue Status"
+msgstr "Kuyruk Durumu"
+
+msgid "Rate limit"
+msgstr "Oran sınırı"
+
+msgid "Re-scan"
+msgstr "Yeniden tara"
+
+msgid "Read"
+msgstr "Oku"
+
+msgid "Ready"
+msgstr "Hazır"
+
+msgid "real-time"
+msgstr "gerçek zamanlı"
+
+msgid "Recent errors from all email sending attempts"
+msgstr "Tüm e-posta gönderme denemelerindeki son hatalar"
+
+msgid "Recipient"
+msgstr "Alıcı"
+
+msgid "Recipient Email"
+msgstr "Alıcı E-postası"
+
+msgid "Recipient email address"
+msgstr "Alıcı e-posta adresi"
+
+msgid "Recommended"
+msgstr "Önerilen"
+
+msgid "Recommended Plugins"
+msgstr "Önerilen Eklentiler"
+
+msgid "Recommended plugins"
+msgstr "Önerilen eklentiler"
+
+msgid "Record ID"
+msgstr "Kayıt Kimliği"
+
+msgid "Remove %s Role"
+msgstr "%s Rolünü Kaldır"
+
+msgid "Remove element"
+msgstr "Öğeyi kaldır"
+
+msgid "Remove from queue"
+msgstr "Sıradan kaldır"
+
+msgid "Remove plugin options on deactivation"
+msgstr "Devre dışı bırakıldığında eklenti seçeneklerini kaldırın"
+
+msgid "Required field"
+msgstr "Gerekli alan"
+
+msgid "Resend emails with errors"
+msgstr "Hatalı e-postaları yeniden gönderme"
+
+msgid "Resend errors"
+msgstr "Hataları yeniden gönder"
+
+msgid "Resend to all"
+msgstr "Herkese tekrar gönder"
+
+msgid "Reset your password"
+msgstr "Şifrenizi sıfırlayın"
+
+msgid "Responsive design"
+msgstr "Duyarlı tasarım"
+
+msgid "Result"
+msgstr "Sonuç"
+
+msgid "Resume Queue"
+msgstr "Sırayı Devam Ettir"
+
+msgid "Resuming..."
+msgstr "Sürdürülüyor..."
+
+msgid "Retry"
+msgstr "Yeniden dene"
+
+msgid "Return-Path configured: %s"
+msgstr "Dönüş Yolu yapılandırıldı: %s"
+
+msgid "Return-Path not found"
+msgstr "Dönüş Yolu bulunamadı"
+
+msgid "Roles receiving the email"
+msgstr "E-postayı alan roller"
+
+msgid "Roles receiving this email"
+msgstr "Bu e-postayı alan roller"
+
+msgid "Save options"
+msgstr "Seçenekleri kaydet"
+
+msgid "Saved successfully"
+msgstr "Başarıyla kaydedildi"
+
+msgid ""
+"Scan all active plugins for wp_mail() calls to identify which plugins send "
+"emails."
+msgstr ""
+"Hangi eklentilerin e-posta gönderdiğini belirlemek için tüm aktif "
+"eklentileri wp_mail() çağrıları açısından tarayın."
+
+msgid "Scan Plugins for Emails"
+msgstr "E-postalar için Eklentileri Tara"
+
+msgid "Scanner Test: %s (line %d)"
+msgstr "Tarayıcı Testi: %s (%d satırı)"
+
+msgid "Schedule and queue email delivery"
+msgstr "E-posta dağıtımını planlama ve sıraya koyma"
+
+msgid "Scheduled"
+msgstr "planlanmış"
+
+msgid "Scheduled Date"
+msgstr "Planlanan Tarih"
+
+msgid "Scheduled date"
+msgstr "Planlanan tarih"
+
+msgid "Scheduled for"
+msgstr "Şunun için planlandı:"
+
+msgid "Scheduled sends (%d)"
+msgstr "Zamanlanmış gönderimler (%d)"
+
+msgid "Scheduled — will be sent on the next cron cycle."
+msgstr "Planlanmış — bir sonraki cron döngüsünde gönderilecektir."
+
+msgid "Scheduled: %s"
+msgstr "Planlanan: %s"
+
+msgid "Search"
+msgstr "Ara"
+
+msgid "Search emails..."
+msgstr "E-postalarda ara..."
+
+msgid "Search Mail categories"
+msgstr "Posta kategorilerinde ara"
+
+msgid "Search Mail Record categories"
+msgstr "Posta Kaydı kategorilerini arayın"
+
+msgid "Search Mail records"
+msgstr "Posta kayıtlarını arayın"
+
+msgid "Search Mail templates"
+msgstr "Posta şablonlarında arama yapın"
+
+msgid "Search user by email or name:"
+msgstr "Kullanıcıyı e-posta veya isme göre arayın:"
+
+msgid "Searching users..."
+msgstr "Kullanıcılar aranıyor..."
+
+msgid "Secondary Subtitle (H2)"
+msgstr "İkincil Altyazı (H2)"
+
+msgid "Security check failed."
+msgstr "Güvenlik kontrolü başarısız oldu."
+
+msgid "Security check failed: invalid nonce"
+msgstr "Güvenlik kontrolü başarısız oldu: geçersiz bir kez daha"
+
+msgid "Security check failed: Invalid nonce."
+msgstr "Güvenlik kontrolü başarısız oldu: Geçersiz bir kez."
+
+msgid "Security check failed: Nonce is required."
+msgstr "Güvenlik kontrolü başarısız oldu: Nonce gerekli."
+
+msgid "Select an option"
+msgstr "Bir seçenek seçin"
+
+msgid "Select audio"
+msgstr "Sesi seçin"
+
+msgid "Select audios"
+msgstr "Sesleri seçin"
+
+msgid "Select file"
+msgstr "Dosya seç"
+
+msgid "Select files"
+msgstr "Dosyaları seç"
+
+msgid "Select image"
+msgstr "Resim seç"
+
+msgid "Select images"
+msgstr "Resimleri seçin"
+
+msgid "Select the font family for email content."
+msgstr "E-posta içeriği için yazı tipi ailesini seçin."
+
+msgid "Select time unit"
+msgstr "Zaman birimini seçin"
+
+msgid "Select Users"
+msgstr "Kullanıcıları Seçin"
+
+msgid "Select video"
+msgstr "Videoyu seçin"
+
+msgid "Select videos"
+msgstr "Videoları seçin"
+
+msgid "Send"
+msgstr "Gönder"
+
+msgid "Send a custom Password reset email instead of the WP template."
+msgstr "WP şablonu yerine özel bir Parola sıfırlama e-postası gönderin."
+
+msgid "Send a New user creation welcome email instead of the WP template."
+msgstr ""
+"WP şablonu yerine Yeni kullanıcı oluşturma hoş geldiniz e-postası gönderin."
+
+msgid ""
+"Send a test email to yourself, then copy and paste the complete email "
+"headers here for deep analysis. This will check authentication results, DKIM"
+" signatures, SPF validation, and more."
+msgstr ""
+"Kendinize bir test e-postası gönderin, ardından ayrıntılı analiz için "
+"e-posta başlıklarının tamamını kopyalayıp buraya yapıştırın. Bu, kimlik "
+"doğrulama sonuçlarını, DKIM imzalarını, SPF doğrulamasını ve daha fazlasını "
+"kontrol edecektir."
+
+msgid ""
+"Send an email to the administrator account whenever an error is produced on "
+"sending. It can reduce dramatically the number of emails sent to the users."
+msgstr ""
+"Gönderim sırasında bir hata oluştuğunda yönetici hesabına bir e-posta "
+"gönderin. Kullanıcılara gönderilen e-posta sayısını önemli ölçüde "
+"azaltabilir."
+
+msgid "Send errors to admin account"
+msgstr "Hataları yönetici hesabına gönder"
+
+msgid "Send history"
+msgstr "Geçmişi gönder"
+
+msgid "Send overview"
+msgstr "Genel bakış gönder"
+
+msgid "Send Test"
+msgstr "Testi Gönder"
+
+msgid "Send Test Email"
+msgstr "Test E-postası Gönder"
+
+msgid "Send test email"
+msgstr "Test e-postası gönder"
+
+msgid "Sender email (From) is not configured in plugin settings"
+msgstr "Gönderenin e-postası (Kimden) eklenti ayarlarında yapılandırılmamış"
+
+msgid "Sending delay"
+msgstr "Gönderim gecikmesi"
+
+msgid "Sending Limits"
+msgstr "Gönderim Limitleri"
+
+msgid "Sending now"
+msgstr "Şimdi gönderiyorum"
+
+msgid "Sending period"
+msgstr "Gönderim dönemi"
+
+msgid ""
+"Sending stopped automatically due to %d consecutive errors (limit: %d)."
+msgstr ""
+"%d ardışık hatalar nedeniyle gönderim otomatik olarak durduruldu (sınır: "
+"%d)."
+
+msgid "Sending tomorrow"
+msgstr "Yarın gönderiyorum"
+
+msgid "Sending..."
+msgstr "Gönderiliyor..."
+
+msgid "Sendings"
+msgstr "Gönderimler"
+
+msgid ""
+"sendmail_path is not configured on this server — PHP mail() may not work"
+msgstr ""
+"sendmail_path bu sunucuda yapılandırılmamış — PHP mail() çalışmayabilir"
+
+msgid "Sends to your email, bypassing queue"
+msgstr "Sırayı atlayarak e-postanıza gönderilir"
+
+msgid "Sent"
+msgstr "Gönderildi"
+
+msgid "Sent emails"
+msgstr "Gönderilen e-postalar"
+
+msgid "sent from the MAILPN plugin. You can customize the"
+msgstr "MAILPN eklentisinden gönderildi. özelleştirebilirsiniz"
+
+msgid "Sent from:"
+msgstr "Gönderilen:"
+
+msgid "Sent successfully"
+msgstr "Başarıyla gönderildi"
+
+msgid "Sent today"
+msgstr "Bugün gönderildi"
+
+msgid "Sent vs Opened"
+msgstr "Gönderildi ve Açıldı"
+
+msgid "Server IP"
+msgstr "Sunucu IP'si"
+
+msgid "Server IP Address"
+msgstr "Sunucu IP Adresi"
+
+msgid "Set authentication credentials"
+msgstr "Kimlik doğrulama kimlik bilgilerini ayarlayın"
+
+msgid ""
+"Set the addresses that will be excluded from the email sending. You can set "
+"the addresses separated by commas."
+msgstr ""
+"E-posta gönderiminin dışında tutulacak adresleri ayarlayın. Adresleri "
+"virgülle ayırarak ayarlayabilirsiniz."
+
+msgid ""
+"Set the domains that will be excluded from the email sending. You can set "
+"the domains separated by commas."
+msgstr ""
+"E-posta gönderiminin dışında tutulacak alanları ayarlayın. Alan adlarını "
+"virgülle ayırarak ayarlayabilirsiniz."
+
+msgid ""
+"Set the email addresses or domains that will be excluded from the email "
+"sending."
+msgstr ""
+"E-posta gönderiminin dışında tutulacak e-posta adreslerini veya etki "
+"alanlarını ayarlayın."
+
+msgid ""
+"Set the email addresses that will be allowed to receive emails even if their"
+" domain is excluded."
+msgstr ""
+"Etki alanları hariç tutulsa bile e-posta almasına izin verilecek e-posta "
+"adreslerini ayarlayın."
+
+msgid ""
+"Set the maximum number of consecutive errors allowed before stopping the "
+"sending process. When this limit is reached, the queue will be paused and an"
+" email will be sent to the administrator. Default: 10, Minimum: 1."
+msgstr ""
+"Gönderme işlemini durdurmadan önce izin verilen maksimum ardışık hata "
+"sayısını ayarlayın. Bu sınıra ulaşıldığında kuyruk duraklatılacak ve "
+"yöneticiye bir e-posta gönderilecektir. Varsayılan: 10, Minimum: 1."
+
+msgid ""
+"Set the maximum number of emails that can be sent per day. Check your mail "
+"server settings and the system will automatically be adjusted to this "
+"number. Default is 500."
+msgstr ""
+"Günde gönderilebilecek maksimum e-posta sayısını ayarlayın. Posta sunucusu "
+"ayarlarınızı kontrol ettiğinizde sistem otomatik olarak bu numaraya "
+"ayarlanacaktır. Varsayılan 500'dür."
+
+msgid ""
+"Set the number of emails that the system will send every 10 minutes. Default"
+" emails sent will be 5."
+msgstr ""
+"Sistemin 10 dakikada bir göndereceği e-posta sayısını ayarlayın. Gönderilen "
+"varsayılan e-posta sayısı 5 olacaktır."
+
+msgid "Set the way in which the emails will be sent."
+msgstr "E-postaların gönderilme şeklini ayarlayın."
+
+msgid ""
+"Set up your email sender information, header and footer images, and legal "
+"details."
+msgstr ""
+"E-posta gönderen bilgilerinizi, üstbilgi ve altbilgi görsellerini ve yasal "
+"ayrıntılarınızı ayarlayın."
+
+msgid "Settings"
+msgstr "Ayarlar"
+
+msgid "Settings imported successfully. Reloading..."
+msgstr "Ayarlar başarıyla içe aktarıldı. Yeniden yükleniyor..."
+
+msgid "Shortcodes"
+msgstr "Kısa kodlar"
+
+msgid "Show code context"
+msgstr "Kod bağlamını göster"
+
+msgid "Show settings banner image"
+msgstr "Ayarlar banner resmini göster"
+
+msgid "Show the banner image at the top of the settings page."
+msgstr "Banner resmini ayarlar sayfasının üst kısmında gösterin."
+
+msgid "Showing"
+msgstr "Gösterilen"
+
+msgid "Showing first 10 of {count}"
+msgstr "{count}'nin ilk 10'u gösteriliyor"
+
+msgid "Showing first 30 of {count}"
+msgstr "{count}'nin ilk 30'u gösteriliyor"
+
+msgid "Showing {showing} of {total} errors"
+msgstr "{total} hatalarından {showing} gösteriliyor"
+
+msgid "Site:"
+msgstr "Site:"
+
+msgid "Skip tutorial"
+msgstr "Eğiticiyi atla"
+
+msgid "SMTP Authentication"
+msgstr "SMTP Kimlik Doğrulaması"
+
+msgid "SMTP Configuration"
+msgstr "SMTP Yapılandırması"
+
+msgid "SMTP enabled (%s:%s with %s)"
+msgstr "SMTP etkin (%s:%s, %s ile)"
+
+msgid "SMTP Host"
+msgstr "SMTP Ana Bilgisayarı"
+
+msgid "SMTP Host is empty"
+msgstr "SMTP Ana Bilgisayarı boş"
+
+msgid "SMTP is disabled, using server PHP mail()"
+msgstr "PHP mail() sunucusu kullanılarak SMTP devre dışı bırakıldı"
+
+msgid ""
+"SMTP is enabled and configured. The server may have rejected the connection "
+"or the credentials may be incorrect"
+msgstr ""
+"SMTP etkinleştirildi ve yapılandırıldı. Sunucu bağlantıyı reddetmiş olabilir"
+" veya kimlik bilgileri yanlış olabilir"
+
+msgid "SMTP is enabled but has configuration issues"
+msgstr "SMTP etkin ancak yapılandırma sorunları var"
+
+msgid ""
+"SMTP not configured. Using PHP mail() function may have lower "
+"deliverability."
+msgstr ""
+"SMTP yapılandırılmadı. PHP mail() işlevinin kullanılması daha düşük teslim "
+"edilebilirliğe sahip olabilir."
+
+msgid "SMTP Password"
+msgstr "SMTP Şifresi"
+
+msgid "SMTP Password is empty"
+msgstr "SMTP Şifresi boş"
+
+msgid "SMTP Port"
+msgstr "SMTP Bağlantı Noktası"
+
+msgid "SMTP Port is empty"
+msgstr "SMTP Bağlantı Noktası boş"
+
+msgid "SMTP Security"
+msgstr "SMTP Güvenliği"
+
+msgid "SMTP Username"
+msgstr "SMTP Kullanıcı Adı"
+
+msgid "SMTP Username is empty"
+msgstr "SMTP Kullanıcı Adı boş"
+
+msgid "SMTP:"
+msgstr "SMTP:"
+
+msgid "Sorry, you are not allowed to access this endpoint."
+msgstr "Üzgünüz, bu uç noktaya erişmenize izin verilmiyor."
+
+msgid "Source file not found."
+msgstr "Kaynak dosya bulunamadı."
+
+msgid "Source post/page ID"
+msgstr "Kaynak gönderi/sayfa kimliği"
+
+msgid "Special Character (!@#$%^&*)"
+msgstr "Özel Karakter (!@#$%^&*)"
+
+msgid "Specific users"
+msgstr "Belirli kullanıcılar"
+
+msgid "SPF record found and configured"
+msgstr "SPF kaydı bulundu ve yapılandırıldı"
+
+msgid "SPF record not found. Add an SPF record to authorize your server."
+msgstr ""
+"SPF kaydı bulunamadı. Sunucunuzu yetkilendirmek için bir SPF kaydı ekleyin."
+
+msgid "SPF result not found in headers"
+msgstr "Başlıklarda SPF sonucu bulunamadı"
+
+msgid "SPF Result: %s"
+msgstr "SPF Sonucu: %s"
+
+msgid ""
+"SPF validation failed. Check your SPF records and ensure your sending server"
+" is authorized."
+msgstr ""
+"SPF doğrulaması başarısız oldu. SPF kayıtlarınızı kontrol edin ve gönderen "
+"sunucunuzun yetkili olduğundan emin olun."
+
+msgid "SSL"
+msgstr "SSL"
+
+msgid "Statistics"
+msgstr "İstatistikler"
+
+msgid "Status"
+msgstr "Durum"
+
+msgid "Step %d of %d"
+msgstr "%d'nin %d adımı"
+
+msgid "Subject"
+msgstr "Konu"
+
+msgid "Subscribe again"
+msgstr "Tekrar abone olun"
+
+msgid "Successfully sent."
+msgstr "Başarıyla gönderildi."
+
+msgid "Suggestion"
+msgstr "Öneri"
+
+msgid "System"
+msgstr "Sistem"
+
+msgid "Task and project management."
+msgstr "Görev ve proje yönetimi."
+
+msgctxt "Taxonomy general name"
+msgid "Mail categories"
+msgstr "Posta kategorileri"
+
+msgctxt "Taxonomy general name"
+msgid "Mail Record categories"
+msgstr "Posta Kaydı kategorileri"
+
+msgctxt "Taxonomy singular name"
+msgid "Mail category"
+msgstr "Posta kategorisi"
+
+msgctxt "Taxonomy singular name"
+msgid "Mail Record category"
+msgstr "Posta Kaydı kategorisi"
+
+msgid "Technical Details"
+msgstr "Teknik Detaylar"
+
+msgid "Template"
+msgstr "Şablon"
+
+msgid "Templates"
+msgstr "Şablonlar"
+
+msgid "Templates in Queue"
+msgstr "Kuyruktaki Şablonlar"
+
+msgid "Tertiary Heading (H3)"
+msgstr "Üçüncül Başlık (H3)"
+
+msgid "Test email"
+msgstr "E-postayı test edin"
+
+msgid "test email"
+msgstr "deneme e-postası"
+
+msgid "Test Email - Main Title (H1)"
+msgstr "Test E-postası - Ana Başlık (H1)"
+
+msgid "Test email content"
+msgstr "E-posta içeriğini test edin"
+
+msgid "Test email from MAILPN"
+msgstr "MAILPN'den gelen e-postayı test edin"
+
+msgid "Test email sent successfully"
+msgstr "Test e-postası başarıyla gönderildi"
+
+msgid "Test email sent successfully to"
+msgstr "Başarıyla gönderilen e-postayı test edin"
+
+msgid "Test email sent successfully to %s. Check Mail-Tester for results."
+msgstr ""
+"Test e-postası %s adresine başarıyla gönderildi. Sonuçlar için Mail-Tester'ı"
+" kontrol edin."
+
+msgid "Test with Mail-Tester"
+msgstr "Mail-Tester ile test edin"
+
+msgid "Testing"
+msgstr "Test etme"
+
+msgid "Text Color"
+msgstr "Metin Rengi"
+
+msgid "Text color for buttons in emails. Default: #ffffff (white)"
+msgstr "E-postalardaki düğmeler için metin rengi. Varsayılan: #ffffff (beyaz)"
+
+msgid "Text color for email footer. Default: #6c757d"
+msgstr "E-posta altbilgisi için metin rengi. Varsayılan: #6c757d"
+
+msgid "Thank you!"
+msgstr "Teşekkür ederim!"
+
+msgid "The email address that will be used as the sender when using SMTP."
+msgstr "SMTP kullanılırken gönderen olarak kullanılacak e-posta adresi."
+
+msgid ""
+"The email sending process has been automatically paused due to %d consecutive errors.\n"
+"\n"
+"This usually indicates a server capacity issue or SMTP configuration problem.\n"
+"\n"
+"Please check your email server settings and use the 'Resend errors' button to resume sending when the issue is resolved.\n"
+"\n"
+"Template ID: %s\n"
+"Template: %s\n"
+"\n"
+"Site: %s"
+msgstr ""
+"%d ardışık hatalar nedeniyle e-posta gönderme işlemi otomatik olarak duraklatıldı.\n"
+"\n"
+"Bu genellikle bir sunucu kapasitesi sorununa veya SMTP yapılandırma sorununa işaret eder.\n"
+"\n"
+"Lütfen e-posta sunucusu ayarlarınızı kontrol edin ve sorun çözüldüğünde gönderime devam etmek için 'Hataları yeniden gönder' düğmesini kullanın.\n"
+"\n"
+"Şablon Kimliği: %s\n"
+"Şablon: %s\n"
+"\n"
+"Site: %s"
+
+msgid ""
+"The following %d email(s) had errors during sending. Click \"Accept\" to "
+"retry sending to these recipients."
+msgstr ""
+"Aşağıdaki %d e-posta(lar)ında gönderme sırasında hatalar oluştu. Bu "
+"alıcılara göndermeyi yeniden denemek için \"Kabul Et\"i tıklayın."
+
+msgid "The hostname of your SMTP server."
+msgstr "SMTP sunucunuzun ana bilgisayar adı."
+
+msgid ""
+"The mail queue is paused. This may be due to reaching the daily sending "
+"limit."
+msgstr ""
+"Posta kuyruğu duraklatıldı. Bunun nedeni günlük gönderme sınırına ulaşılması"
+" olabilir."
+
+msgid "The name that will be used as the sender when using SMTP."
+msgstr "SMTP kullanılırken gönderen olarak kullanılacak ad."
+
+msgid ""
+"The number of time units to wait before sending the abandoned cart email."
+msgstr ""
+"Terk edilmiş sepet e-postasını göndermeden önce beklenecek zaman birimi "
+"sayısı."
+
+msgid ""
+"The number of time units to wait before sending the email after purchase."
+msgstr ""
+"Satın alma işleminden sonra e-postayı göndermeden önce beklenecek zaman "
+"birimi sayısı."
+
+msgid "The number of time units to wait before sending the welcome email."
+msgstr ""
+"Hoş geldiniz e-postasını göndermeden önce beklenecek zaman birimi sayısı."
+
+msgid ""
+"The original email content is generated dynamically and could not be fully "
+"reconstructed for this test."
+msgstr ""
+"Orijinal e-posta içeriği dinamik olarak oluşturulmuştur ve bu test için "
+"tamamen yeniden oluşturulamamıştır."
+
+msgid ""
+"The port number of your SMTP server. Common ports: 587 (TLS), 465 (SSL)."
+msgstr ""
+"SMTP sunucunuzun bağlantı noktası numarası. Ortak bağlantı noktaları: 587 "
+"(TLS), 465 (SSL)."
+
+msgid "The security type for your SMTP connection."
+msgstr "SMTP bağlantınızın güvenlik türü."
+
+msgid "The time unit for the delay period."
+msgstr "Gecikme süresi için zaman birimi."
+
+msgid "This email content is loaded dynamically from post meta: %s"
+msgstr "Bu e-posta içeriği post meta'dan dinamik olarak yükleniyor: %s"
+
+msgid "This email is not a periodic email."
+msgstr "Bu e-posta periyodik bir e-posta değildir."
+
+msgid ""
+"This email is triggered automatically by events (new users, purchases, "
+"etc.)."
+msgstr ""
+"Bu e-posta, etkinlikler (yeni kullanıcılar, satın almalar vb.) tarafından "
+"otomatik olarak tetiklenir."
+
+msgid "This email was sent using MailPN plugin for WordPress."
+msgstr "Bu e-posta WordPress için MailPN eklentisi kullanılarak gönderildi."
+
+msgid "This is a"
+msgstr "Bu bir"
+
+msgid ""
+"This is a one-time email. Use \"Resend All\" from the tools to send it "
+"again."
+msgstr ""
+"Bu tek seferlik bir e-postadır. Tekrar göndermek için araçlardaki \"Tümünü "
+"Yeniden Gönder\" seçeneğini kullanın."
+
+msgid ""
+"This is a recurring email. It will be sent again automatically based on the "
+"configured period."
+msgstr ""
+"Bu yinelenen bir e-postadır. Yapılandırılan süreye göre otomatik olarak "
+"tekrar gönderilecektir."
+
+msgid "This is a test email sent from %s to verify email deliverability."
+msgstr ""
+"Bu, e-postanın teslim edilebilirliğini doğrulamak için %s'den gönderilen bir"
+" test e-postasıdır."
+
+msgid "This is a test of the email found in %s at line %d."
+msgstr "Bu, %s'de %d satırında bulunan e-postanın bir testidir."
+
+msgid "This is a test to verify all formatting styles are applied correctly."
+msgstr ""
+"Bu, tüm biçimlendirme stillerinin doğru şekilde uygulandığını doğrulamak "
+"için yapılan bir testtir."
+
+msgid ""
+"This is the theoretical maximum. The actual daily limit below may be lower "
+"based on your email server capacity."
+msgstr ""
+"Bu teorik maksimumdur. Aşağıdaki gerçek günlük sınır, e-posta sunucunuzun "
+"kapasitesine bağlı olarak daha düşük olabilir."
+
+msgid "This option sets the slug of the %1$s pages."
+msgstr "Bu seçenek %1$s sayfalarının özetini ayarlar."
+
+msgid "This options section sets information that the email will be showing."
+msgstr "Bu seçenekler bölümü, e-postanın gösterileceği bilgileri ayarlar."
+
+msgid ""
+"This usually indicates a server capacity issue or SMTP configuration "
+"problem."
+msgstr ""
+"Bu genellikle bir sunucu kapasitesi sorununa veya SMTP yapılandırma sorununa"
+" işaret eder."
+
+msgid "This will overwrite your current settings. Continue?"
+msgstr "Bu, mevcut ayarlarınızın üzerine yazacaktır. Devam etmek?"
+
+msgid "Time email"
+msgstr "Zaman e-postası"
+
+msgid "Time remaining"
+msgstr "Kalan süre"
+
+msgid "Timestamp"
+msgstr "Zaman damgası"
+
+msgid "Tip:"
+msgstr "İpucu:"
+
+msgid "Title"
+msgstr "Başlık"
+
+msgid "TLS"
+msgstr "TLS"
+
+msgid "Total clicks"
+msgstr "Toplam tıklamalar"
+
+msgid "Total Clicks:"
+msgstr "Toplam Tıklama Sayısı:"
+
+msgid "Total emails"
+msgstr "Toplam e-postalar"
+
+msgid "Total errors"
+msgstr "Toplam hatalar"
+
+msgid "Total pending"
+msgstr "Toplam beklemede"
+
+msgid "Total sent"
+msgstr "Toplam gönderilen"
+
+msgid ""
+"Track clicks on links in emails to gather statistics about user engagement."
+msgstr ""
+"Kullanıcı etkileşimi hakkında istatistik toplamak için e-postalardaki "
+"bağlantılara yapılan tıklamaları izleyin."
+
+msgid "Track email opens and clicks"
+msgstr "E-postanın açılmasını ve tıklanmasını izleme"
+
+msgid "Track opens and clicks in email records"
+msgstr "E-posta kayıtlarındaki açılışları ve tıklamaları takip edin"
+
+msgid ""
+"Track when recipients open emails using a tracking pixel. Warning: Uses "
+"inline JavaScript which may affect spam score. Disable if you prioritize "
+"deliverability over tracking."
+msgstr ""
+"Alıcıların bir izleme pikseli kullanarak e-postaları ne zaman açtığını "
+"izleyin. Uyarı: Spam puanını etkileyebilecek satır içi JavaScript kullanır. "
+"Teslim edilebilirliğe takipten daha fazla öncelik veriyorsanız devre dışı "
+"bırakın."
+
+msgid "Type"
+msgstr "Tür"
+
+msgid "Typography"
+msgstr "Tipografi"
+
+msgid "Typography customization"
+msgstr "Tipografi özelleştirme"
+
+msgid "Unauthorized access"
+msgstr "Yetkisiz erişim"
+
+msgid "Unauthorized access."
+msgstr "Yetkisiz erişim."
+
+msgid "Unique URLs:"
+msgstr "Benzersiz URL'ler:"
+
+msgid "Unknown AJAX type"
+msgstr "Bilinmeyen AJAX türü"
+
+msgid "Unknown Email"
+msgstr "Bilinmeyen E-posta"
+
+msgid "Unknown User"
+msgstr "Bilinmeyen Kullanıcı"
+
+msgid "Unknown user"
+msgstr "Bilinmeyen kullanıcı"
+
+msgid "Unread"
+msgstr "Okunmamış"
+
+msgid "Unset email type."
+msgstr "E-posta türünün ayarını kaldırın."
+
+msgid "Unsubscribe"
+msgstr "Abonelikten çık"
+
+msgid "Upcoming scheduled sends"
+msgstr "Yaklaşan planlanmış gönderimler"
+
+msgid "Upcoming sends"
+msgstr "Yaklaşan gönderiler"
+
+msgid "Update Mail category"
+msgstr "Posta kategorisini güncelle"
+
+msgid "Update Mail record"
+msgstr "Posta kaydını güncelle"
+
+msgid "Update Mail Record category"
+msgstr "Posta Kaydı kategorisini güncelle"
+
+msgid "Update Mail template"
+msgstr "Posta şablonunu güncelle"
+
+msgid "Upload header and footer images for branding"
+msgstr "Markalama için üstbilgi ve altbilgi görsellerini yükleyin"
+
+msgid "URL"
+msgstr "URL'si"
+
+msgid ""
+"Use external services like Mail-Tester to get a comprehensive spam score and"
+" detailed deliverability report."
+msgstr ""
+"Kapsamlı bir spam puanı ve ayrıntılı teslim edilebilirlik raporu almak için "
+"Mail-Tester gibi harici hizmetleri kullanın."
+
+msgid "Use SMTP for native WordPress emails"
+msgstr "Yerel WordPress e-postaları için SMTP'yi kullanın"
+
+msgid ""
+"Use the test email feature to verify your SMTP configuration before sending "
+"to users."
+msgstr ""
+"Kullanıcılara göndermeden önce SMTP yapılandırmanızı doğrulamak için test "
+"e-postası özelliğini kullanın."
+
+msgid "User"
+msgstr "Kullanıcı"
+
+msgid "User #%d (deleted)"
+msgstr "Kullanıcı #%d (silindi)"
+
+msgid "User management and registration forms."
+msgstr "Kullanıcı yönetimi ve kayıt formları."
+
+msgid "User not found"
+msgstr "Kullanıcı bulunamadı"
+
+msgid "User not found."
+msgstr "Kullanıcı bulunamadı."
+
+msgid "User Roles"
+msgstr "Kullanıcı Rolleri"
+
+msgid "Username"
+msgstr "Kullanıcı adı"
+
+msgid "Username is empty"
+msgstr "Kullanıcı adı boş"
+
+msgid "Users Receiving Emails"
+msgstr "E-posta Alan Kullanıcılar"
+
+msgid "Users receiving the email"
+msgstr "E-postayı alan kullanıcılar"
+
+msgid "Users with %s Role"
+msgstr "%s Rolüne Sahip Kullanıcılar"
+
+msgid "View"
+msgstr "Görüntüle"
+
+msgid "View content"
+msgstr "İçeriği görüntüle"
+
+msgid "View Details"
+msgstr "Ayrıntıları Görüntüle"
+
+msgid "View Full Log"
+msgstr "Tüm Günlüğü Görüntüle"
+
+msgid "View in browser"
+msgstr "Tarayıcıda görüntüle"
+
+msgid "View Mail record"
+msgstr "Posta kaydını görüntüle"
+
+msgid "View Mail template"
+msgstr "Posta şablonunu görüntüle"
+
+msgid "View Queue Details"
+msgstr "Kuyruk Ayrıntılarını Görüntüle"
+
+msgid "View Statistics"
+msgstr "İstatistikleri Görüntüle"
+
+msgid "View submissions"
+msgstr "Gönderimleri görüntüle"
+
+msgid "Waiting for first send"
+msgstr "İlk gönderimi bekliyorum"
+
+msgid "Waiting for trigger"
+msgstr "Tetik bekleniyor"
+
+msgid "Warning"
+msgstr "Uyarı"
+
+msgid ""
+"We have received a request to reset the password for your account. If you "
+"made this request, click the link below to change your password:"
+msgstr ""
+"Hesabınızın şifresinin sıfırlanması yönünde bir talep aldık. Bu isteği siz "
+"yaptıysanız şifrenizi değiştirmek için aşağıdaki bağlantıya tıklayın:"
+
+msgid "Weekly"
+msgstr "Haftalık"
+
+msgid "Weeks"
+msgstr "Haftalar"
+
+msgid "Welcome Email"
+msgstr "Hoş Geldiniz E-postası"
+
+msgid "Welcome email"
+msgstr "Hoş geldiniz e-postası"
+
+msgid "Welcome to Mailing Manager - PN"
+msgstr "Posta Yöneticisine Hoş Geldiniz - PN"
+
+msgid ""
+"When enabled, all native WordPress emails (password recovery, new user "
+"notification, comment notifications, admin notifications, etc.) will be sent"
+" via your SMTP server instead of the default PHP mail(). Requires SMTP to be"
+" enabled and configured above."
+msgstr ""
+"Etkinleştirildiğinde, tüm yerel WordPress e-postaları (şifre kurtarma, yeni "
+"kullanıcı bildirimi, yorum bildirimleri, yönetici bildirimleri vb.), "
+"varsayılan PHP postası() yerine SMTP sunucunuz aracılığıyla gönderilecektir."
+" SMTP'nin yukarıda etkinleştirilmesini ve yapılandırılmasını gerektirir."
+
+msgid "When will it be sent?"
+msgstr "Ne zaman gönderilecek?"
+
+msgid "Which content will be sent?"
+msgstr "Hangi içerik gönderilecek?"
+
+msgid "while you adjust the options."
+msgstr "seçenekleri ayarlarken."
+
+msgid "Whitelist addresses from excluded domains"
+msgstr "Hariç tutulan alanlardaki adresleri beyaz listeye alın"
+
+msgid "Whitelisted email addresses"
+msgstr "Beyaz listeye eklenen e-posta adresleri"
+
+msgid "Will resume at"
+msgstr "Şu saatte devam edecek:"
+
+msgid "WooCommerce abandoned cart email"
+msgstr "WooCommerce terk edilmiş sepet e-postası"
+
+msgid "WooCommerce purchase email"
+msgstr "WooCommerce satın alma e-postası"
+
+msgid "Yearly"
+msgstr "yıllık"
+
+msgid "Years"
+msgstr "Yıllar"
+
+msgid "Yes"
+msgstr "Evet"
+
+msgid "You are not authorized to perform this action."
+msgstr "Bu işlemi gerçekleştirme yetkiniz yok."
+
+msgid ""
+"You can include several files to be sent with this email as attachments. To "
+"see the files here, please upload them in the library and then refresh this "
+"page."
+msgstr ""
+"Bu e-postayla birlikte gönderilecek birkaç dosyayı ek olarak "
+"ekleyebilirsiniz. Dosyaları burada görmek için lütfen kütüphaneye yükleyin "
+"ve ardından bu sayfayı yenileyin."
+
+msgid ""
+"You can set complete domains that will be excluded from the email sending."
+msgstr ""
+"E-posta gönderiminin dışında tutulacak alan adlarının tamamını "
+"ayarlayabilirsiniz."
+
+msgid ""
+"You can set the addresses that will be excluded from the email sending."
+msgstr "E-posta gönderiminin dışında tutulacak adresleri ayarlayabilirsiniz."
+
+msgid "You do not have permission to access this feature."
+msgstr "Bu özelliğe erişim izniniz yok."
+
+msgid "You do not have permission to manage user roles."
+msgstr "Kullanıcı rollerini yönetme izniniz yok."
+
+msgid "You do not have permission to perform this action."
+msgstr "Bu eylemi gerçekleştirme izniniz yok."
+
+msgid "You do not have permission."
+msgstr "İzniniz yok."
+
+msgid "You have %d unread email notification"
+msgid_plural "You have %d unread email notifications"
+msgstr[0] "%d okunmamış e-posta bildiriminiz var"
+msgstr[1] "%d okunmamış e-posta bildirimleriniz var"
+
+msgid ""
+"You have a new user created on our platform. Please create a strong password"
+" to login."
+msgstr ""
+"Platformumuzda yeni bir kullanıcı oluşturuldu. Lütfen giriş yapmak için "
+"güçlü bir şifre oluşturun."
+
+msgid "You must be logged in to view notifications."
+msgstr "Bildirimleri görebilmek için giriş yapmalısınız."
+
+msgid ""
+"You now know the basics of Mailing Manager - PN. Start by creating your "
+"first email template or configuring your SMTP settings."
+msgstr ""
+"Artık Posta Yöneticisi - PN'nin temellerini biliyorsunuz. İlk e-posta "
+"şablonunuzu oluşturarak veya SMTP ayarlarınızı yapılandırarak başlayın."
+
+msgid "You receive this email for your relationship with the project."
+msgstr "Bu e-postayı projeyle olan ilişkiniz nedeniyle aldınız."
+
+msgid "You're All Set!"
+msgstr "Tamamen Hazırsınız!"
+
+msgid ""
+"Your email triggered spam filters. Review content for spam keywords, ensure "
+"proper authentication, and check blacklists."
+msgstr ""
+"E-postanız spam filtrelerini tetikledi. İçeriği spam anahtar sözcükler "
+"açısından inceleyin, doğru kimlik doğrulamasını sağlayın ve kara listeleri "
+"kontrol edin."
+
+msgid ""
+"Your SMTP password or app password. For Gmail, you MUST use an App Password "
+"(not your regular password). To create an App Password: 1) Enable 2-Factor "
+"Authentication on your Google Account, 2) Go to Security → App passwords, 3)"
+" Generate a password for \"Mail\"."
+msgstr ""
+"SMTP şifreniz veya uygulama şifreniz. Gmail için bir Uygulama Şifresi "
+"kullanmanız GEREKİR (normal şifreniz değil). Bir Uygulama Şifresi oluşturmak"
+" için: 1) Google Hesabınızda 2 Faktörlü Kimlik Doğrulamayı etkinleştirin, 2)"
+" Güvenlik → Uygulama şifreleri bölümüne gidin, 3) \"Posta\" için bir şifre "
+"oluşturun."
+
+msgid "Your SMTP username or email address."
+msgstr "SMTP kullanıcı adınız veya e-posta adresiniz."
+
+msgid "your@email.com"
+msgstr "sizin@e-postanız.com"
+
+msgid "Every 5 minutes (MailPN notifications)"
+msgstr "Her 5 dakikada bir (MailPN bildirimleri)"
+
+msgid "Notification channels"
+msgstr "Bildirim kanalları"
+
+msgid "•••••••• (saved, leave blank to keep)"
+msgstr "•••••••• (kaydedildi, saklamak için boş bırakın)"
+
+msgid "Enter the value"
+msgstr "Değeri girin"
+
+msgid "Remove saved value"
+msgstr "Kaydedilen değeri kaldır"
+
+msgid "You do not have permission to access this page."
+msgstr "Bu sayfaya erişim izniniz yok."
+
+msgid "Telegram"
+msgstr "Telegram"
+
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+msgid "SMS"
+msgstr "SMS"
+
+msgid ""
+"PN suite plugins fire the pn_notification_event action for transactional "
+"notifications. MailPN delivers each event through the channels every user "
+"opted into: email is on by default, Telegram, WhatsApp and SMS are off until"
+" the user enables them and records a destination. Preferences, consent and "
+"per-channel unsubscribes are checked when queueing and again before sending."
+msgstr ""
+"PN paketi eklentileri, işlem bildirimleri için pn_notification_event "
+"eylemini tetikler. MailPN, her olayı, her kullanıcının seçtiği kanallar "
+"aracılığıyla iletir: e-posta varsayılan olarak açıktır, Telegram, WhatsApp "
+"ve SMS, kullanıcı bunları etkinleştirene ve bir hedef kaydedene kadar "
+"kapalıdır. Tercihler, izinler ve kanal başına abonelik iptalleri sıraya "
+"alınırken ve göndermeden önce tekrar kontrol edilir."
+
+msgid ""
+"Provider tokens are stored encrypted in the shared pn_suite_integrations "
+"option, masked here, and never included in settings export or import."
+msgstr ""
+"Sağlayıcı belirteçleri, paylaşılan pn_suite_integrations seçeneğinde "
+"şifrelenmiş olarak saklanır, burada maskelenir ve hiçbir zaman ayarların içe"
+" veya dışa aktarımına dahil edilmez."
+
+msgid "Notification channel settings saved."
+msgstr "Bildirim kanalı ayarları kaydedildi."
+
+msgid ""
+"Test notifications queued for %d channel(s). Check the send log below; in "
+"test mode nothing leaves this site."
+msgstr ""
+"%d kanal(lar)ı için test bildirimleri sıraya alındı. Aşağıdaki gönderme "
+"günlüğünü kontrol edin; test modunda bu siteden hiçbir şey çıkmıyor."
+
+msgid ""
+"The SMS endpoint was not saved: it must be an https:// URL (http:// is only "
+"accepted for localhost)."
+msgstr ""
+"SMS uç noktası kaydedilmedi: https:// URL'si olmalıdır (http:// yalnızca "
+"localhost için kabul edilir)."
+
+msgid "General"
+msgstr "Genel"
+
+msgid "Test mode"
+msgstr "Test modu"
+
+msgid "Log notifications instead of sending them"
+msgstr "Bildirimleri göndermek yerine günlüğe kaydedin"
+
+msgid ""
+"While test mode is on, no provider is contacted, email included. Every "
+"would-be send is recorded in the log below with status \"test\"."
+msgstr ""
+"Test modu açıkken e-posta dahil hiçbir sağlayıcıyla iletişime geçilmez. Her "
+"olası gönderim, \"test\" durumuyla aşağıdaki günlüğe kaydedilir."
+
+msgid "Enabled channels"
+msgstr "Etkin kanallar"
+
+msgid ""
+"A disabled channel never sends, whatever the user preferences say. Email "
+"uses your existing MailPN sender, template and SMTP settings."
+msgstr ""
+"Devre dışı bırakılmış bir kanal, kullanıcı tercihleri ​​ne derse desin asla "
+"gönderim yapmaz. E-posta, mevcut MailPN göndereninizi, şablonunuzu ve SMTP "
+"ayarlarınızı kullanır."
+
+msgid "Bot token"
+msgstr "Bot jetonu"
+
+msgid ""
+"Create a bot with @BotFather and paste its token. Users must start a chat "
+"with the bot before it can message them."
+msgstr ""
+"@BotFather ile bir bot oluşturun ve jetonunu yapıştırın. Kullanıcıların "
+"kendilerine mesaj gönderebilmesi için botla sohbet başlatması gerekir."
+
+msgid "Default chat ID"
+msgstr "Varsayılan sohbet kimliği"
+
+msgid ""
+"Optional fallback chat (for example your admin chat or a group) used when a "
+"user has no Telegram destination of their own. A per-user chat ID always "
+"wins."
+msgstr ""
+"Kullanıcının kendine ait Telegram hedefi olmadığında kullanılan isteğe bağlı"
+" yedek sohbet (örneğin yönetici sohbetiniz veya bir grup). Kullanıcı başına "
+"bir sohbet kimliği her zaman kazanır."
+
+msgid "Access token"
+msgstr "Erişim jetonu"
+
+msgid ""
+"Permanent token of your Meta app / WhatsApp Business account (WhatsApp Cloud"
+" API)."
+msgstr ""
+"Meta uygulamanızın / WhatsApp İşletme hesabınızın (WhatsApp Bulut API) "
+"kalıcı belirteci."
+
+msgid "Phone number ID"
+msgstr "Telefon numarası kimliği"
+
+msgid ""
+"The phone number ID from Meta WhatsApp Manager (not the phone number "
+"itself)."
+msgstr ""
+"Meta WhatsApp Yöneticisi'nden gelen telefon numarası kimliği (telefon "
+"numarasının kendisi değil)."
+
+msgid "Approved template name"
+msgstr "Onaylanan şablon adı"
+
+msgid ""
+"Name of an approved message template. Required to start a conversation "
+"outside the 24-hour customer window; without it, free-form text is sent and "
+"only works inside that window."
+msgstr ""
+"Onaylanmış bir mesaj şablonunun adı. 24 saatlik müşteri penceresinin dışında"
+" bir görüşme başlatmak için gereklidir; bu olmadan serbest biçimli metin "
+"gönderilir ve yalnızca bu pencerenin içinde çalışır."
+
+msgid "Template language"
+msgstr "Şablon dili"
+
+msgid "Language code of the approved template, for example en_US or es_ES."
+msgstr "Onaylanan şablonun dil kodu; örneğin en_US veya es_ES."
+
+msgid "Template parameters"
+msgstr "Şablon parametreleri"
+
+msgid ""
+"Comma-separated body parameters of the template, in order. Placeholders: "
+"{title}, {body}, {url}, {site_name}, {user_name}. Match them to the "
+"variables of your approved template."
+msgstr ""
+"Şablonun virgülle ayrılmış gövde parametreleri sırasıyla. Yer tutucular: "
+"{title}, {body}, {url}, {site_name}, {user_name}. Bunları onaylanmış "
+"şablonunuzun değişkenleriyle eşleştirin."
+
+msgid "Graph API version"
+msgstr "Grafik API sürümü"
+
+msgid "Meta Graph API version used for the Cloud API endpoint."
+msgstr "Cloud API uç noktası için kullanılan Meta Graph API sürümü."
+
+msgid "Account SID"
+msgstr "Hesap SID'si"
+
+msgid ""
+"Twilio account SID (or the account id of your Twilio-compatible provider)."
+msgstr ""
+"Twilio hesap SID'si (veya Twilio uyumlu sağlayıcınızın hesap kimliği)."
+
+msgid "Auth token"
+msgstr "Kimlik doğrulama jetonu"
+
+msgid ""
+"Twilio auth token (or compatible provider token). Sent as HTTP Basic auth "
+"together with the account SID."
+msgstr ""
+"Twilio kimlik doğrulama belirteci (veya uyumlu sağlayıcı belirteci). Hesap "
+"SID'siyle birlikte HTTP Temel kimlik doğrulaması olarak gönderildi."
+
+msgid "From number or Messaging Service SID"
+msgstr "Numaradan veya Mesajlaşma Hizmeti SID'sinden"
+
+msgid ""
+"Sender phone number in E.164 format, an alphanumeric sender ID where "
+"supported, or a Messaging Service SID starting with MG."
+msgstr ""
+"E.164 biçiminde gönderenin telefon numarası, desteklendiğinde alfasayısal "
+"gönderen kimliği veya MG ile başlayan Mesajlaşma Hizmeti SID'si."
+
+msgid "Endpoint"
+msgstr "Uç nokta"
+
+msgid ""
+"Leave blank for Twilio. For a Twilio-compatible provider, enter its Messages"
+" endpoint; {account_sid} is replaced with the account SID above."
+msgstr ""
+"Twilio için boş bırakın. Twilio uyumlu bir sağlayıcı için Mesajlar uç "
+"noktasını girin; {account_sid}, yukarıdaki hesap SID'si ile değiştirildi."
+
+msgid "Save notification channel settings"
+msgstr "Bildirim kanalı ayarlarını kaydet"
+
+msgid "Send a test to yourself"
+msgstr "Kendinize bir test gönderin"
+
+msgid ""
+"Queues a test notification for your own account on every enabled, configured"
+" channel, ignoring your per-event preferences but respecting unsubscribes "
+"and test mode. Set your destinations under Users > Profile > Notification "
+"destinations first."
+msgstr ""
+"Etkinleştirilmiş, yapılandırılmış her kanalda kendi hesabınız için bir test "
+"bildirimi sıraya koyar, etkinlik başına tercihlerinizi göz ardı eder ancak "
+"abonelikten çıkma ve test moduna saygı gösterir. Hedeflerinizi önce "
+"Kullanıcılar > Profil > Bildirim hedefleri altında ayarlayın."
+
+msgid "Send test notification to me"
+msgstr "Bana test bildirimi gönder"
+
+msgid "Pending"
+msgstr "Beklemede"
+
+msgid "Sending"
+msgstr "Gönderiliyor"
+
+msgid "Skipped"
+msgstr "Atlandı"
+
+msgid "Test (not sent)"
+msgstr "Test (gönderilmedi)"
+
+msgid "Send log"
+msgstr "Günlüğü gönder"
+
+msgid ""
+"The log keeps no phone numbers, chat IDs or tokens: destinations are stored "
+"as hashes and provider errors as codes. Sent, skipped and test entries are "
+"deleted after 30 days."
+msgstr ""
+"Günlük hiçbir telefon numarasını, sohbet kimliğini veya belirteci tutmaz: "
+"hedefler karma olarak ve sağlayıcı hataları kod olarak saklanır. Gönderilen,"
+" atlanan ve test girişleri 30 gün sonra silinir."
+
+msgid "Plugin / event"
+msgstr "Eklenti / etkinlik"
+
+msgid "Channel"
+msgstr "Kanal"
+
+msgid "Attempts"
+msgstr "denemeler"
+
+msgid "Error code"
+msgstr "Hata kodu"
+
+msgid "MailPN test notification"
+msgstr "MailPN test bildirimi"
+
+msgid ""
+"This is a test notification from MailPN. If you can read it, this channel is"
+" configured correctly."
+msgstr ""
+"Bu MailPN'den gelen bir test bildirimidir. Eğer okuyabiliyorsanız bu kanal "
+"doğru yapılandırılmış demektir."
+
+msgid "Notification destinations"
+msgstr "Bildirim hedefleri"
+
+msgid ""
+"Where PN suite notifications can reach you besides email. A channel only "
+"sends when you also enable it for the event in your notification "
+"preferences; unchecking consent unsubscribes you from that channel "
+"immediately."
+msgstr ""
+"PN paketi bildirimlerinin e-postanın yanı sıra size ulaşabileceği yer. Bir "
+"kanal yalnızca bildirim tercihlerinizde onu etkinlik için de "
+"etkinleştirdiğinizde gönderim yapar; onayın işaretini kaldırmak, o kanala "
+"olan aboneliğinizi derhal iptal eder."
+
+msgid "Telegram chat ID"
+msgstr "Telegram sohbet kimliği"
+
+msgid "I agree to receive notifications by Telegram"
+msgstr "Telegram tarafından bildirim almayı kabul ediyorum"
+
+msgid "Start a chat with the site bot first, then enter your numeric chat ID."
+msgstr ""
+"Önce site botuyla sohbet başlatın, ardından sayısal sohbet kimliğinizi "
+"girin."
+
+msgid "WhatsApp number"
+msgstr "WhatsApp numarası"
+
+msgid "I agree to receive notifications by WhatsApp"
+msgstr "WhatsApp tarafından bildirim almayı kabul ediyorum"
+
+msgid "International format with country code, for example +34600000000."
+msgstr "Ülke kodunu içeren uluslararası format, örneğin +34600000000."
+
+msgid "SMS number"
+msgstr "SMS numarası"
+
+msgid "I agree to receive notifications by SMS"
+msgstr "SMS ile bildirim almayı kabul ediyorum"
+
+msgid "International format with country code. Carrier charges may apply."
+msgstr ""
+"Ülke koduyla birlikte uluslararası format. Taşıyıcı ücretleri geçerli "
+"olabilir."
+
+msgid "Email notifications"
+msgstr "E-posta bildirimleri"
+
+msgid "I agree to receive transactional notifications by email"
+msgstr "İşlem bildirimlerini e-postayla almayı kabul ediyorum"
+
+msgid ""
+"Unchecking unsubscribes you from transactional suite notifications by email."
+" Newsletter preferences are managed separately."
+msgstr ""
+"İşaretin kaldırılması, e-posta yoluyla işlem paketi bildirimlerine olan "
+"aboneliğinizi iptal eder. Bülten tercihleri ​​ayrı olarak yönetilir."
+
+msgid ""
+"PN suite plugins fire the pn_notification_event action for transactional "
+"notifications. Preferences are per channel and per event, and they live in "
+"one place only: the UsersPN profile popup and settings, kept in sync. MailPN"
+" respects that single source and only sends; preferences, consent and per-"
+"channel unsubscribes are checked when queueing and again before sending."
+msgstr ""
+"PN paketi eklentileri, işlem bildirimleri için pn_notification_event "
+"eylemini tetikler. Tercihler kanal ve etkinlik başına yapılır ve yalnızca "
+"tek bir yerde bulunur: senkronize tutulan UsersPN profil açılır penceresi ve"
+" ayarları. MailPN bu tek kaynağa saygı duyar ve yalnızca gönderir; "
+"tercihler, izinler ve kanal başına abonelik iptalleri sıraya alınırken ve "
+"göndermeden önce tekrar kontrol edilir."
+
+msgid ""
+"UsersPN is active, so channel credentials, channel switches and the per-"
+"plugin matrix are managed in UsersPN settings and are not duplicated here. "
+"This page only keeps the MailPN sending extras: test mode, Telegram default "
+"chat, WhatsApp template and SMS endpoint."
+msgstr ""
+"UsersPN etkin olduğundan kanal kimlik bilgileri, kanal anahtarları ve "
+"eklenti başına matris UsersPN ayarlarında yönetilir ve burada kopyalanmaz. "
+"Bu sayfa yalnızca MailPN gönderme ekstralarını tutar: test modu, Telegram "
+"varsayılan sohbet, WhatsApp şablonu ve SMS uç noktası."
+
+msgid "Open UsersPN settings"
+msgstr "UsersPN ayarlarını aç"
+
+msgid ""
+"UsersPN is not active, so the fallback credentials below are used. They are "
+"stored encrypted in the shared pn_suite_integrations option, masked here, "
+"and never included in settings export or import. When UsersPN is active, its"
+" suite integrations take precedence and these fields are hidden."
+msgstr ""
+"UsersPN etkin olmadığından aşağıdaki yedek kimlik bilgileri kullanılır. "
+"Bunlar, paylaşılan pn_suite_integrations seçeneğinde şifrelenmiş olarak "
+"saklanır, burada maskelenir ve hiçbir zaman ayarların içe veya dışa "
+"aktarımına dahil edilmez. UsersPN aktif olduğunda paket entegrasyonları "
+"önceliklidir ve bu alanlar gizlenir."
+
+msgid ""
+"Leave blank for Twilio. For a Twilio-compatible provider, enter its Messages"
+" endpoint; {account_sid} is replaced with the configured account SID."
+msgstr ""
+"Twilio için boş bırakın. Twilio uyumlu bir sağlayıcı için Mesajlar uç "
+"noktasını girin; {account_sid}, yapılandırılmış hesap SID'si ile "
+"değiştirilir."
+
+msgid ""
+"Queues a test notification for your own account on every enabled, configured"
+" channel, ignoring your per-event preferences but respecting consent, "
+"unsubscribes and test mode. Set your destinations and consent in the UsersPN"
+" profile popup first."
+msgstr ""
+"Etkinleştirilmiş, yapılandırılmış her kanalda kendi hesabınız için bir test "
+"bildirimi sıraya koyar; etkinlik başına tercihlerinizi göz ardı eder ancak "
+"onay, abonelikten çıkma ve test moduna saygı gösterir. Önce UsersPN profil "
+"açılır penceresinde hedeflerinizi belirleyin ve onay verin."
+
+msgctxt "Post Type general name"
+msgid "Campaigns"
+msgstr "Kampanyalar"
+
+msgctxt "Post Type singular name"
+msgid "Campaign"
+msgstr "Kampanya"
+
+msgctxt "Post Type general name"
+msgid "Sendings"
+msgstr "Gönderimler"
+
+msgctxt "Post Type singular name"
+msgid "Sending"
+msgstr "Gönderiliyor"
+
+msgid "WooCommerce product buyers"
+msgstr "WooCommerce ürün alıcıları"
+
+msgid "Content shortcodes"
+msgstr "İçerik kısa kodları"
+
+msgid "Product whose buyers will receive the email"
+msgstr "Alıcıları e-postayı alacak ürün"
+
+msgid ""
+"The email is sent once to everyone who has bought this product, registered "
+"customers and guest checkouts alike. Unsubscribed and suppressed addresses "
+"are always excluded."
+msgstr ""
+"E-posta, bu ürünü satın alan herkese, kayıtlı müşterilere ve aynı şekilde "
+"misafir ödeme yapan herkese bir kez gönderilir. Abone olunmayan ve "
+"bastırılan adresler her zaman hariç tutulur."
+
+msgid "Users who bought a product"
+msgstr "Ürün satın alan kullanıcılar"
+
+msgid "Users who bought from a category"
+msgstr "Bir kategoriden satın alan kullanıcılar"
+
+msgid "Category whose buyers will receive the email"
+msgstr "Alıcıları e-postayı alacak olan kategori"
+
+msgid ""
+"Every registered user who has bought this product will receive the email. "
+"Guest checkouts without an account are not included. Unsubscribed and "
+"suppressed addresses are always excluded."
+msgstr ""
+"Bu ürünü satın alan her kayıtlı kullanıcı e-postayı alacaktır. Hesap olmadan"
+" yapılan misafir ödemeleri dahil değildir. Abone olunmayan ve bastırılan "
+"adresler her zaman hariç tutulur."
+
+msgid ""
+"Every registered user who has bought any product from this category will "
+"receive the email. Guest checkouts without an account are not included. "
+"Unsubscribed and suppressed addresses are always excluded."
+msgstr ""
+"Bu kategoriden herhangi bir ürün satın alan her kayıtlı kullanıcıya e-posta "
+"gönderilecektir. Hesap olmadan yapılan misafir ödemeleri dahil değildir. "
+"Abone olunmayan ve bastırılan adresler her zaman hariç tutulur."
+
+msgid ""
+"Membership is recalculated when the campaign is sent. Pick a saved segment "
+"or create a new one below without leaving this screen."
+msgstr ""
+"Kampanya gönderildiğinde üyelik yeniden hesaplanır. Bu ekrandan ayrılmadan "
+"kayıtlı bir segmenti seçin veya aşağıdan yeni bir segment oluşturun."
+
+msgid ""
+"When you are ready, send the email from here or with the publish button: you"
+" will first see a summary of who receives it, when and with what settings, "
+"and nothing is sent until you confirm."
+msgstr ""
+"Hazır olduğunuzda e-postayı buradan veya yayınla butonunu kullanarak "
+"gönderin: İlk önce e-postayı kimin, ne zaman ve hangi ayarlarla aldığını "
+"gösteren bir özet göreceksiniz ve siz onaylayana kadar hiçbir şey "
+"gönderilmeyecektir."
+
+msgid "Send the email"
+msgstr "E-postayı gönder"
+
+msgid "Review before sending"
+msgstr "Göndermeden önce inceleyin"
+
+msgid "Preparing the summary…"
+msgstr "Özet hazırlanıyor…"
+
+msgid "Confirm and send"
+msgstr "Onaylayın ve gönderin"
+
+msgid ""
+"The summary could not be prepared, so nothing has been sent. Please try "
+"again."
+msgstr ""
+"Özet hazırlanamadığı için hiçbir şey gönderilmedi. Lütfen tekrar deneyin."
+
+msgid "Recipients"
+msgstr "Alıcılar"
+
+msgid "No recipients match this campaign right now."
+msgstr "Şu anda bu kampanyayla eşleşen alıcı yok."
+
+msgid "… and %d more"
+msgstr "… ve %d daha fazlası"
+
+msgid "Reply to"
+msgstr "Yanıtla"
+
+msgid "Total recipients"
+msgstr "Toplam alıcılar"
+
+msgid "From"
+msgstr "Gönderen"
+
+msgid "Distribution"
+msgstr "Dağıtım"
+
+msgid "%d user selected"
+msgid_plural "%d users selected"
+msgstr[0] "%d kullanıcısı seçildi"
+msgstr[1] "%d kullanıcıları seçildi"
+
+msgid "Scheduled for %s."
+msgstr "%s için planlandı."
+
+msgid "Only inside the campaign time window: from %1$s to %2$s."
+msgstr "Yalnızca kampanya zaman aralığı içinde: %1$s'den %2$s'ye."
+
+msgid ""
+"This campaign was already sent: publishing it again will not send it a "
+"second time."
+msgstr ""
+"Bu kampanya zaten gönderildi: Tekrar yayınlamak, kampanyanın ikinci kez "
+"gönderilmesini sağlamaz."
+
+msgid "This campaign is already in the sending queue."
+msgstr "Bu kampanya zaten gönderme kuyruğunda."
+
+msgid "Immediately, as soon as you confirm."
+msgstr "Onayladığınız anda hemen."
+
+msgid "It joins the sending queue as soon as you confirm."
+msgstr "Onayladığınız anda gönderme sırasına katılır."
+
+msgid "It joins the sending queue at the scheduled time, %s."
+msgstr "Gönderme kuyruğuna planlanan zamanda (%s) katılır."
+
+msgid ""
+"The sending queue is currently paused; it is projected to resume on %s."
+msgstr ""
+"Gönderme kuyruğu şu anda duraklatılmıştır; %s'de devam etmesi bekleniyor."
+
+msgid "Projected sending: all emails in the first queue run, at %s."
+msgstr ""
+"Öngörülen gönderim: İlk kuyruktaki tüm e-postalar %s konumunda çalıştırılır."
+
+msgid "Projected sending: first email (%1$s), last email (%2$s)."
+msgstr "Öngörülen gönderme: ilk e-posta (%1$s), son e-posta (%2$s)."
+
+msgid "%d email is already waiting in the queue ahead of this campaign."
+msgid_plural ""
+"%d emails are already waiting in the queue ahead of this campaign."
+msgstr[0] "%d e-postası zaten bu kampanyanın öncesinde kuyrukta bekliyor."
+msgstr[1] "%d e-postaları bu kampanya öncesinde zaten kuyrukta bekliyor."
+
+msgid ""
+"Sending limits applied: at most %1$d emails every 10 minutes and %2$d per "
+"day."
+msgstr ""
+"Uygulanan gönderme sınırları: En fazla %1$d e-posta her 10 dakikada bir ve "
+"%2$d günde."
+
+msgid ""
+"A/B test: a sample of %1$d recipients is sent first; the remaining %2$d "
+"recipients are queued after a %3$d-hour wait once the sample has been sent."
+msgid_plural ""
+"A/B test: a sample of %1$d recipients is sent first; the remaining %2$d "
+"recipients are queued after a %3$d-hour wait once the sample has been sent."
+msgstr[0] ""
+"A/B testi: önce %1$d alıcılarının bir örneği gönderilir; kalan %2$d "
+"alıcıları, örnek gönderildikten sonra %3$d saatlik bir beklemenin ardından "
+"sıraya alınır."
+msgstr[1] ""
+"A/B testi: önce %1$d alıcılarının bir örneği gönderilir; kalan %2$d "
+"alıcıları, örnek gönderildikten sonra %3$d saatlik bir beklemenin ardından "
+"sıraya alınır."
+
+msgid ""
+"%d recipient falls outside the campaign time window and would not receive "
+"the email."
+msgid_plural ""
+"%d recipients fall outside the campaign time window and would not receive "
+"the email."
+msgstr[0] ""
+"%d alıcısı kampanya zaman aralığının dışında kalıyor ve e-postayı alamıyor."
+msgstr[1] ""
+"%d alıcıları kampanya zaman aralığının dışında kalır ve e-postayı alamazlar."
+
+msgid "Outside the time window"
+msgstr "Zaman penceresinin dışında"
+
+msgid "Repeatedly: %s."
+msgstr "Tekrar tekrar: %s."
+
+msgid "Each time new content is published."
+msgstr "Her seferinde yeni içerik yayınlanıyor."
+
+msgid "From time to time: %s."
+msgstr "Zaman zaman: %s."
+
+msgid "On the specific date pattern chosen in the campaign settings."
+msgstr "Kampanya ayarlarında seçilen belirli tarih modelinde."
+
+msgid "When new content is published, as configured in the campaign settings."
+msgstr ""
+"Kampanya ayarlarında yapılandırıldığı şekilde yeni içerik yayınlandığında."
+
+msgid "When a new user registers, after a delay of %1$s %2$s."
+msgstr "%1$s %2$s gecikmesinden sonra yeni bir kullanıcı kaydolduğunda."
+
+msgid "When a new user registers."
+msgstr "Yeni bir kullanıcı kaydolduğunda."
+
+msgid "When a visitor subscribes to the newsletter."
+msgstr "Bir ziyaretçi bültene abone olduğunda."
+
+msgid "After each purchase, with a delay of %1$s %2$s."
+msgstr "Her satın alma işleminden sonra %1$s %2$s gecikmeyle."
+
+msgid "After each purchase."
+msgstr "Her satın alma işleminden sonra."
+
+msgid "After a cart is abandoned, with a delay of %1$s %2$s."
+msgstr "Bir araba %1$s %2$s gecikmeyle terk edildikten sonra."
+
+msgid "After a cart is abandoned."
+msgstr "Bir araba terk edildikten sonra."
+
+msgid "When it is triggered from code, once per recipient."
+msgstr "Koddan tetiklendiğinde, alıcı başına bir kez."
+
+msgid "When it is triggered from code."
+msgstr "Koddan tetiklendiğinde."
+
+msgid "When a user requests it."
+msgstr "Bir kullanıcı bunu talep ettiğinde."
+
+msgid "According to the campaign type settings."
+msgstr "Kampanya türü ayarlarına göre."
+
+msgid "MailPN email template"
+msgstr "MailPN e-posta şablonu"
+
+msgid "Segment created and selected."
+msgstr "Segment oluşturuldu ve seçildi."
+
+msgid ""
+"The segment could not be created. Please review the conditions and try "
+"again."
+msgstr "Segment oluşturulamadı. Lütfen koşulları inceleyip tekrar deneyin."
+
+msgid "The segment could not be saved. Please try again."
+msgstr "Segment kaydedilemedi. Lütfen tekrar deneyin."
+
+msgid "Create new segment"
+msgstr "Yeni segment oluştur"
+
+msgid "Enabled"
+msgstr "Etkin"
+
+msgid "Disabled"
+msgstr "Devre dışı"
+
+msgid "Managed in UsersPN settings"
+msgstr "UsersPN ayarlarında yönetilir"
+
+msgid ""
+"While test mode is on, no provider is contacted, email included. Every "
+"would-be send is recorded in the send log of the Notification channels page "
+"with status \"test\"."
+msgstr ""
+"Test modu açıkken e-posta dahil hiçbir sağlayıcıyla iletişime geçilmez. Her "
+"olası gönderim, Bildirim kanalları sayfasının gönderme günlüğüne \"test\" "
+"durumuyla kaydedilir."
+
+msgid ""
+"Channels the PN suite uses for transactional notifications. Per-user "
+"preferences and destinations stay in UsersPN; this section holds the channel"
+" switches, the test mode, the MailPN sending extras and, while UsersPN is "
+"not active, the fallback credentials."
+msgstr ""
+"PN paketinin işlem bildirimleri için kullandığı kanallar. Kullanıcı başına "
+"tercihler ve varış yerleri UsersPN'de kalır; bu bölümde kanal anahtarları, "
+"test modu, MailPN gönderme ekstraları ve UsersPN aktif değilken geri dönüş "
+"kimlik bilgileri bulunur."
+
+msgid "Create segment"
+msgstr "Segment oluştur"
+
+msgid "Add condition"
+msgstr "Koşul ekle"
+
+msgid "Subscribers now:"
+msgstr "Şimdi abone olanlar:"
+
+msgid "All conditions (AND)"
+msgstr "Tüm koşullar (VE)"
+
+msgid "Any condition (OR)"
+msgstr "Herhangi bir koşul (VEYA)"
+
+msgid "Match"
+msgstr "Maç"
+
+msgid "Segment name"
+msgstr "Segment adı"
+
+msgid "When"
+msgstr "Ne zaman"
+
+msgid "utm_campaign (optional)"
+msgstr "utm_campaign (isteğe bağlı)"
+
+msgid ""
+"Leave empty to use the campaign title slug. Global UTM and attribution "
+"settings live under MailPN > Campaign features."
+msgstr ""
+"Kampanya başlığı bilgisini kullanmak için boş bırakın. Global UTM ve "
+"ilişkilendirme ayarları MailPN > Kampanya özellikleri altında bulunur."
+
+msgid "A/B test the subject line"
+msgstr "Konu satırında A/B testi yapın"
+
+msgid ""
+"One-time campaigns only. Subject A is the campaign subject (or its title "
+"when no subject is set). A sample of recipients receives A or B first; after"
+" the wait window the rest automatically receives the winner. Suppression, "
+"unsubscribe and sending limits apply as in a normal send."
+msgstr ""
+"Yalnızca tek seferlik kampanyalar. Konu A, kampanyanın konusudur (veya konu "
+"belirlenmediğinde başlığıdır). Alıcılardan oluşan bir örnek ilk olarak A "
+"veya B'yi alır; bekleme süresinden sonra geri kalanlar otomatik olarak "
+"kazananı alır. Engelleme, abonelikten çıkma ve gönderme sınırları normal "
+"göndermede olduğu gibi uygulanır."
+
+msgid "Subject B"
+msgstr "Konu B"
+
+msgid "Test sample (%)"
+msgstr "Test örneği (%)"
+
+msgid "Winning metric"
+msgstr "Kazanan metrik"
+
+msgid "Click rate"
+msgstr "Tıklama oranı"
+
+msgid "Wait (hours)"
+msgstr "Bekleyin (saat)"
+
+msgid "Test state:"
+msgstr "Test durumu:"
+
+msgid "too few recipients for a split, sent with subject A."
+msgstr "Bölünme için çok az alıcı var, A konusuyla gönderildi."
+
+msgid "winner: %s"
+msgstr "kazanan: %s"
+
+msgid ""
+"A: %1$d sent, %2$d opens, %3$d clicks. B: %4$d sent, %5$d opens, %6$d "
+"clicks."
+msgstr ""
+"C: %1$d gönderildi, %2$d açılıyor, %3$d tıklanıyor. B: %4$d gönderildi, %5$d"
+" açılır, %6$d tıklanır."
+
+msgid "Decide winner now and send the rest"
+msgstr "Şimdi kazanana karar verin ve gerisini gönderin"
+
+msgid "Reset test (allow a new A/B test on next send)"
+msgstr "Testi sıfırla (bir sonraki gönderimde yeni bir A/B testine izin ver)"
+
+msgid "Global UTM and attribution settings"
+msgstr "Global UTM ve ilişkilendirme ayarları"
+
+msgid ""
+"Alternative subject for the A/B test. A sample of the recipients (the test "
+"sample percentage below) is split evenly between subject A — the campaign "
+"subject in Campaign details, or the campaign title when you leave it empty —"
+" and this subject B. After the wait, the subject with the better rate for "
+"the winning metric (opens or clicks) is automatically sent to the remaining "
+"recipients."
+msgstr ""
+"A/B testi için alternatif konu. Alıcıların bir örneği (aşağıdaki test örneği"
+" yüzdesi), A konusu (Kampanya ayrıntılarındaki kampanya konusu veya boş "
+"bıraktığınızda kampanya başlığı) ile bu konu B arasında eşit olarak bölünür."
+" Beklemenin ardından, kazanan metrik (açılma veya tıklama) için daha iyi "
+"orana sahip konu otomatik olarak kalan alıcılara gönderilir."
+
+msgid "Simulate send"
+msgstr "Gönderimi simüle et"
+
+msgid "This is a simulation: nothing will be sent."
+msgstr "Bu bir simülasyon: hiçbir şey gönderilmeyecek."
+
+msgid ""
+"Leave empty to use the campaign title slug. Global UTM and attribution "
+"settings live in the Campaign features section of MailPN Settings."
+msgstr ""
+"Kampanya başlığı bilgisini kullanmak için boş bırakın. Global UTM ve "
+"ilişkilendirme ayarları, MailPN Ayarlarının Kampanya özellikleri bölümünde "
+"bulunur."
+
+msgid "%1$d user(s) have been assigned the %2$s role."
+msgstr "%1$d kullanıcılarına %2$s rolü atandı."
+
+msgid "%1$d user(s) have been removed from the %2$s role."
+msgstr "%1$d kullanıcıları %2$s rolünden kaldırıldı."
+
+msgid "%d items"
+msgstr "%d öğeler"
+
+msgid "%s decoration"
+msgstr "%s dekorasyon"
+
+msgid "@%s"
+msgstr "@%s"
+
+msgid ""
+"A campaign click stores a signed first-party cookie (mailpn_attr, campaign "
+"id only, no personal data; last click wins). Checkout copies the campaign to"
+" the order. Disclose this cookie in your cookie policy."
+msgstr ""
+"Bir kampanya tıklaması, imzalı bir birinci taraf çerezini saklar "
+"(mailpn_attr, yalnızca kampanya kimliği, kişisel veri yoktur; son tıklama "
+"kazanır). Ödeme, kampanyayı siparişe kopyalar. Bu çerezi çerez politikanızda"
+" açıklayın."
+
+msgid ""
+"A consent source is required (where consent was captured, e.g. \"checkout-"
+"form\")."
+msgstr ""
+"Bir izin kaynağı gereklidir (onay alındığı takdirde, örneğin \"ödeme "
+"formu\")."
+
+msgid "A valid email address is required."
+msgstr "Geçerli bir e-posta adresi gereklidir."
+
+msgid "A/B subject tests"
+msgstr "A/B konu testleri"
+
+msgid "AC List #%d"
+msgstr "AC Listesi #%d"
+
+msgid ""
+"AI crawlers are not blocked by default. To opt out, block them in "
+"robots.txt, for example:"
+msgstr ""
+"AI tarayıcıları varsayılan olarak engellenmez. Devre dışı bırakmak için "
+"bunları robots.txt dosyasında engelleyin, örneğin:"
+
+msgid "AI integration settings saved."
+msgstr "AI entegrasyon ayarları kaydedildi."
+
+msgid "AI integrations"
+msgstr "Yapay zeka entegrasyonları"
+
+msgid "AI search summary"
+msgstr "Yapay zeka arama özeti"
+
+msgid "API Key: %s"
+msgstr "API Anahtarı: %s"
+
+msgid "API URL must use HTTPS."
+msgstr "API URL'si HTTPS kullanmalıdır."
+
+msgid "API credentials not configured."
+msgstr "API kimlik bilgileri yapılandırılmadı."
+
+msgid "API key is not configured."
+msgstr "API anahtarı yapılandırılmamış."
+
+msgid "Abilities and endpoints"
+msgstr "Yetenekler ve uç noktalar"
+
+msgid ""
+"Abilities provided by the PN Suite plugins (MailPN, PN Customers Manager, "
+"UsersPN, PN Tasks Manager, PN Cookies Manager, PN Learning Manager)."
+msgstr ""
+"PN Suite eklentileri tarafından sağlanan yetenekler (MailPN, PN Müşteri "
+"Yöneticisi, UsersPN, PN Görev Yöneticisi, PN Çerez Yöneticisi, PN Öğrenme "
+"Yöneticisi)."
+
+msgid "Ability"
+msgstr "Yetenek"
+
+msgid ""
+"Activate WooCommerce to see orders and revenue attributed to campaigns."
+msgstr ""
+"Kampanyalarla ilişkilendirilen siparişleri ve geliri görmek için "
+"WooCommerce'yi etkinleştirin."
+
+msgid "ActiveCampaign"
+msgstr "ActiveCampaign"
+
+msgid "ActiveCampaign API Key"
+msgstr "ActiveCampaign API Anahtarı"
+
+msgid "ActiveCampaign API URL"
+msgstr "ActiveCampaign API URL'si"
+
+msgid "ActiveCampaign API error %1$d: %2$s"
+msgstr "ActiveCampaign API hatası %1$d: %2$s"
+
+msgid "ActiveCampaign Connection"
+msgstr "ActiveCampaign Bağlantısı"
+
+msgid "ActiveCampaign List"
+msgstr "ActiveCampaign Listesi"
+
+msgid "Add MailPN subscriber"
+msgstr "MailPN abone ekle"
+
+msgid ""
+"Add a TXT record at \"_dmarc.%1$s\" with value: \"v=DMARC1; p=none; "
+"rua=mailto:%2$s\""
+msgstr ""
+"\"_dmarc.%1$s\" konumuna şu değere sahip bir TXT kaydı ekleyin: \"v=DMARC1; "
+"p=none; rua=mailto:%2$s\""
+
+msgid "Add new Campaign"
+msgstr "Yeni Kampanya ekle"
+
+msgid "Add new Sending"
+msgstr "Yeni Gönderim ekle"
+
+msgid ""
+"Add utm_source, utm_medium and utm_campaign to campaign links when sending"
+msgstr ""
+"Gönderim sırasında kampanya bağlantılarına utm_source, utm_medium ve "
+"utm_campaign'ı ekleyin"
+
+msgid "Address (for example: comercial@%s)"
+msgstr "Adres (örneğin: ticari@%s)"
+
+msgid "Address (for example: info@%s)"
+msgstr "Adres (örneğin: info@%s)"
+
+msgid ""
+"Agency reports: branded printable HTML (Print to PDF) with cookie-consent "
+"aggregates and the CRM pipeline"
+msgstr ""
+"Ajans raporları: Çerez onayı kümeleri ve CRM hattı ile markalı "
+"yazdırılabilir HTML (PDF'ye Yazdır)"
+
+msgid "All Campaigns"
+msgstr "Tüm Kampanyalar"
+
+msgid "All Sendings"
+msgstr "Tüm Gönderiler"
+
+msgid "All http(s) links"
+msgstr "Tüm http(ler) bağlantıları"
+
+msgid "All source plugins"
+msgstr "Tüm kaynak eklentileri"
+
+msgid "Almost done: check your inbox and confirm your subscription."
+msgstr ""
+"Neredeyse bitti: Gelen kutunuzu kontrol edin ve aboneliğinizi onaylayın."
+
+msgid "Always on"
+msgstr "Her zaman açık"
+
+msgid "Always require PN Cookies Manager consent"
+msgstr "Her zaman PN Çerez Yöneticisinin onayını gerektir"
+
+msgid "Amount"
+msgstr "Tutar"
+
+msgid "Apply to"
+msgstr "Uygula"
+
+msgid "Are you sure you want to delete this list? Members will be unlinked."
+msgstr ""
+"Bu listeyi silmek istediğinizden emin misiniz? Üyelerin bağlantısı "
+"kaldırılacak."
+
+msgid "Ascending"
+msgstr "Artan"
+
+msgid "At most once a month"
+msgstr "Ayda en fazla bir kez"
+
+msgid "At most once a week"
+msgstr "En fazla haftada bir kez"
+
+msgid "Attribute WooCommerce orders to the campaign that brought the buyer"
+msgstr "WooCommerce siparişlerini alıcıyı getiren kampanyayla ilişkilendirin"
+
+msgid "Attributes found in Brevo"
+msgstr "Brevo'de bulunan özellikler"
+
+msgid "Attribution"
+msgstr "İlişkilendirme"
+
+msgid "Attribution window (days)"
+msgstr "İlişkilendirme aralığı (gün)"
+
+msgid ""
+"Auto: require PN Cookies Manager analytics/advertising consent when "
+"available"
+msgstr ""
+"Otomatik: mümkün olduğunda PN Çerez Yöneticisi analizleri/reklam izni "
+"gerektir"
+
+msgid "Automatic (in season)"
+msgstr "Otomatik (sezonda)"
+
+msgid "Automatic UTM"
+msgstr "Otomatik UTM"
+
+msgid ""
+"Automatic UTM parameters on campaign links, WooCommerce revenue attribution "
+"per campaign, and A/B subject testing (configured per campaign in the "
+"campaign editor)."
+msgstr ""
+"Kampanya bağlantılarındaki otomatik UTM parametreleri, kampanya başına "
+"WooCommerce gelir ilişkilendirmesi ve A/B konu testi (kampanya "
+"düzenleyicisinde kampanya başına yapılandırılmıştır)."
+
+msgid ""
+"Automatic shows it from %1$s to %2$s. Always on shows it all year. Off never"
+" shows it."
+msgstr ""
+"Otomatik %1$s'den %2$s'ye kadar gösterir. Her zaman açık, tüm yıl boyunca "
+"bunu gösterir. Kapalı asla bunu göstermez."
+
+msgid ""
+"Automation hooks for the PN suite: pn_automation_trigger fires with "
+"mailpn.campaign_opened, mailpn.campaign_clicked and "
+"mailpn.subscriber_confirmed (IDs and timestamps only, no personal data)."
+msgstr ""
+"PN paketi için otomasyon kancaları: pn_automation_trigger, "
+"mailpn.campaign_opened, mailpn.campaign_clicked ve "
+"mailpn.subscriber_confirmed ile tetiklenir (yalnızca kimlikler ve zaman "
+"damgaları, kişisel veriler yoktur)."
+
+msgid "Bought from category"
+msgstr "Kategoriden satın alındı"
+
+msgid "Bought product"
+msgstr "Ürün satın alındı"
+
+msgid "Bounce rate (%s)"
+msgstr "Hemen çıkma oranı (%s)"
+
+msgid "Bounced"
+msgstr "geri döndü"
+
+msgid "Bounced (%s)"
+msgstr "Geri döndü (%s)"
+
+msgid "Brevo"
+msgstr "Brevo"
+
+msgid "Brevo API Key"
+msgstr "Brevo API Anahtarı"
+
+msgid "Brevo API error %1$d: %2$s"
+msgstr "Brevo API hatası %1$d: %2$s"
+
+msgid "Brevo Connection"
+msgstr "Brevo Bağlantısı"
+
+msgid "Brevo List"
+msgstr "Brevo Listesi"
+
+msgid "Brevo List %s"
+msgstr "Brevo Listesi %s"
+
+msgid "Button text"
+msgstr "Düğme metni"
+
+msgid "Campaign"
+msgstr "Kampanya"
+
+msgid "Campaign already imported: %s"
+msgstr "Kampanya zaten içe aktarıldı: %s"
+
+msgid "Campaign details"
+msgstr "Kampanya ayrıntıları"
+
+msgid "Campaign feature settings saved."
+msgstr "Kampanya özelliği ayarları kaydedildi."
+
+msgid "Campaign features"
+msgstr "Kampanya özellikleri"
+
+msgid "Campaign features: UTM & A/B subject test"
+msgstr "Kampanya özellikleri: UTM ve A/B konu testi"
+
+msgid "Campaign has no ID."
+msgstr "Kampanyanın kimliği yok."
+
+msgid "Campaigns"
+msgstr "Kampanyalar"
+
+msgid "Category"
+msgstr "Kategori"
+
+msgid "Check MailPN suppression list"
+msgstr "MailPN bastırma listesini kontrol edin"
+
+msgid "Checking MailPoet..."
+msgstr "MailPoet kontrol ediliyor..."
+
+msgid "Checking connection..."
+msgstr "Bağlantı kontrol ediliyor..."
+
+msgid "Christmas"
+msgstr "Noel"
+
+msgid "Click to choose or drag and drop the file here"
+msgstr "Seçmek için tıklayın veya dosyayı buraya sürükleyip bırakın"
+
+msgid "Click to choose or drag and drop the files here"
+msgstr "Seçmek için tıklayın veya dosyaları buraya sürükleyip bırakın"
+
+msgid "Clicked"
+msgstr "Tıklandı"
+
+msgid "Condition"
+msgstr "Durum"
+
+msgid ""
+"Conditional automations for the CRM (field/operator/value conditions and "
+"trigger-wide gates) alongside your email journeys"
+msgstr ""
+"E-posta yolculuklarınızın yanı sıra CRM için koşullu otomasyonlar "
+"(alan/operatör/değer koşulları ve tetikleyici çapında kapılar)"
+
+msgid "Conditions"
+msgstr "Koşullar"
+
+msgid "Configure Mapping"
+msgstr "Eşlemeyi Yapılandır"
+
+msgid "Configure your ActiveCampaign API URL and Key in %s first."
+msgstr "Önce ActiveCampaign API URL'nizi ve Anahtarınızı %s'de yapılandırın."
+
+msgid "Configure your Brevo API Key in %s first."
+msgstr "Önce Brevo API Anahtarınızı %s'de yapılandırın."
+
+msgid "Configure your Klaviyo API Key in %s first."
+msgstr "Önce Klaviyo API Anahtarınızı %s'de yapılandırın."
+
+msgid "Configure your Mailchimp API Key in %s first."
+msgstr "Önce Mailchimp API Anahtarınızı %s'de yapılandırın."
+
+msgid "Confirm subscription"
+msgstr "Aboneliği onayla"
+
+msgid "Confirm that you want to receive our emails."
+msgstr "E-postalarımızı almak istediğinizi onaylayın."
+
+msgid "Confirm your subscription to %s"
+msgstr "%s aboneliğinizi onaylayın"
+
+msgid "Confirmation link expiry (hours)"
+msgstr "Onay bağlantısının sona ermesi (saat)"
+
+msgid "Connected"
+msgstr "Bağlı"
+
+msgid "Connection failed."
+msgstr "Bağlantı başarısız oldu."
+
+msgid "Connection successful!"
+msgstr "Bağlantı başarılı!"
+
+msgid "Connection successful."
+msgstr "Bağlantı başarılı."
+
+msgid "Consent"
+msgstr "rıza"
+
+msgid "Consent source"
+msgstr "İzin kaynağı"
+
+msgid "Contacts"
+msgstr "Kişiler"
+
+msgid "Cookie category"
+msgstr "Çerez kategorisi"
+
+msgid ""
+"Cookie consent is recorded per user when a logged-in visitor has given it in"
+" the PN Cookies Manager banner; subscribers with no record count as not "
+"granted."
+msgstr ""
+"Oturum açmış bir ziyaretçi PN Çerez Yöneticisi başlığında çerez izni "
+"verdiğinde kullanıcı başına çerez onayı kaydedilir; hiçbir kaydı olmayan "
+"aboneler verilmemiş olarak sayılır."
+
+msgid "Cookies Manager"
+msgstr "Çerez Yöneticisi"
+
+msgid "Copy %s shortcode"
+msgstr "%s kısa kodunu kopyala"
+
+msgid "Could not connect to MailPoet."
+msgstr "MailPoet'ye bağlanılamadı."
+
+msgid "Could not parse ActiveCampaign API response."
+msgstr "ActiveCampaign API yanıtı ayrıştırılamadı."
+
+msgid "Could not parse Brevo API response."
+msgstr "Brevo API yanıtı ayrıştırılamadı."
+
+msgid "Could not parse Klaviyo API response."
+msgstr "Klaviyo API yanıtı ayrıştırılamadı."
+
+msgid "Could not parse Mailchimp API response."
+msgstr "Mailchimp API yanıtı ayrıştırılamadı."
+
+msgid "Create Distribution List"
+msgstr "Dağıtım Listesi Oluştur"
+
+msgid "Create List"
+msgstr "Liste Oluştur"
+
+msgid "Create a new segment instead"
+msgstr "Bunun yerine yeni bir segment oluşturun"
+
+msgid ""
+"Create credentials for agents under %s and send them as HTTP Basic auth."
+msgstr ""
+"%s altında aracılar için kimlik bilgileri oluşturun ve bunları HTTP Temel "
+"kimlik doğrulaması olarak gönderin."
+
+msgid "Create your first campaign"
+msgstr "İlk kampanyanızı oluşturun"
+
+msgid "Create your first campaign (MailPN > Campaigns > Add new)"
+msgstr "İlk kampanyanızı oluşturun (MailPN > Kampanyalar > Yeni ekle)"
+
+msgid "Create your first segment"
+msgstr "İlk segmentinizi oluşturun"
+
+msgid "Created"
+msgstr "Oluşturuldu"
+
+msgid "Created new user: %s"
+msgstr "Yeni kullanıcı oluşturuldu: %s"
+
+msgid "Customers Manager"
+msgstr "Müşteri Yöneticisi"
+
+msgid "Decoration scope"
+msgstr "Dekorasyon kapsamı"
+
+msgid "Default content"
+msgstr "Varsayılan içerik"
+
+msgid "Default title"
+msgstr "Varsayılan başlık"
+
+msgid "Delete"
+msgstr "Sil"
+
+msgid "Delete this segment?"
+msgstr "Bu segment silinsin mi?"
+
+msgid "Descending"
+msgstr "Azalan"
+
+msgid "Discovery index (public, schemas only)"
+msgstr "Keşif dizini (genel, yalnızca şemalar)"
+
+msgid "Distribution Lists"
+msgstr "Dağıtım Listeleri"
+
+msgid "Do you want to unsubscribe from our emails?"
+msgstr "E-posta aboneliğimizden çıkmak istiyor musunuz?"
+
+msgid "Domain (for example: @%s)"
+msgstr "Etki alanı (örneğin: @%s)"
+
+msgid "Done"
+msgstr "Bitti"
+
+msgid "Double opt-in"
+msgstr "Çift katılım"
+
+msgid "Dynamic segment receiving the email"
+msgstr "E-postayı alan dinamik segment"
+
+msgid ""
+"Dynamic segments store only their conditions: membership is recalculated "
+"when a campaign is sent, so it always reflects current lists, tags, "
+"activity, purchases and consent. Suppressed addresses, pending double opt-in"
+" subscribers and users who turned notifications off are never included. Use "
+"a segment as a campaign destination with Email distribution = Dynamic "
+"segment in the campaign editor."
+msgstr ""
+"Dinamik segmentler yalnızca kendi koşullarını saklar: Bir kampanya "
+"gönderildiğinde üyelik yeniden hesaplanır, böylece her zaman mevcut "
+"listeleri, etiketleri, etkinlikleri, satın almaları ve izinleri yansıtır. "
+"Bastırılmış adresler, bekleyen çift katılımlı aboneler ve bildirimleri "
+"kapatan kullanıcılar hiçbir zaman dahil edilmez. Kampanya düzenleyicide "
+"E-posta dağıtımı = Dinamik segment seçeneğini kullanarak bir segmenti "
+"kampanya hedefi olarak kullanın."
+
+msgid "Edit"
+msgstr "Düzenle"
+
+msgid "Edit Campaign"
+msgstr "Kampanyayı Düzenle"
+
+msgid "Edit Sending"
+msgstr "Gönderimi Düzenle"
+
+msgid "Edit segment"
+msgstr "Segmenti düzenle"
+
+msgid "Email activity"
+msgstr "E-posta etkinliği"
+
+msgid "Email address is on the suppression list."
+msgstr "E-posta adresi engelleme listesinde."
+
+msgid "Email preferences"
+msgstr "E-posta tercihleri"
+
+msgid "Email preferences for %s"
+msgstr "%s için e-posta tercihleri"
+
+msgid "Email subject"
+msgstr "E-posta konusu"
+
+msgid "Enable ActiveCampaign integration to import contacts and campaigns."
+msgstr ""
+"Kişileri ve kampanyaları içe aktarmak için ActiveCampaign entegrasyonunu "
+"etkinleştirin."
+
+msgid ""
+"Enable Brevo (formerly Sendinblue) integration to import contacts and "
+"campaigns."
+msgstr ""
+"Kişileri ve kampanyaları içe aktarmak için Brevo (eski adıyla Sendinblue) "
+"entegrasyonunu etkinleştirin."
+
+msgid "Enable Klaviyo integration to import contacts and campaigns."
+msgstr ""
+"Kişileri ve kampanyaları içe aktarmak için Klaviyo entegrasyonunu "
+"etkinleştirin."
+
+msgid ""
+"Enable MailPoet integration to import subscribers and newsletters. Requires "
+"the MailPoet plugin to be active."
+msgstr ""
+"Aboneleri ve haber bültenlerini içe aktarmak için MailPoet entegrasyonunu "
+"etkinleştirin. MailPoet eklentisinin aktif olmasını gerektirir."
+
+msgid "Enable Mailchimp integration to import contacts and campaigns."
+msgstr ""
+"Kişileri ve kampanyaları içe aktarmak için Mailchimp entegrasyonunu "
+"etkinleştirin."
+
+msgid "Enable abilities, REST endpoints, webhooks and llms.txt"
+msgstr ""
+"Yetenekleri, REST uç noktalarını, web kancalarını ve llms.txt dosyasını "
+"etkinleştirin"
+
+msgid "Enable the MailPoet integration in %s first."
+msgstr "Önce %s'de MailPoet entegrasyonunu etkinleştirin."
+
+msgid "Enter a secret"
+msgstr "Bir sır girin"
+
+msgid "Enter list name..."
+msgstr "Liste adını girin..."
+
+msgid "Errors"
+msgstr "Hatalar"
+
+msgid "Estimated completion: %1$s (%2$s)"
+msgstr "Tahmini tamamlanma: %1$s (%2$s)"
+
+msgid "Event"
+msgstr "Etkinlik"
+
+msgid "Every campaign"
+msgstr "Her kampanya"
+
+msgid ""
+"Explicit consent is required: pass consent as boolean true only when the "
+"person consented to receive newsletters."
+msgstr ""
+"Açık onay gereklidir: onayı yalnızca kişi haber bülteni almaya izin "
+"verdiğinde boolean true olarak iletin."
+
+msgid "Filter"
+msgstr "Filtre"
+
+msgid "Filter by recipient"
+msgstr "Alıcıya göre filtrele"
+
+msgid "Filter by source plugin"
+msgstr "Kaynak eklentisine göre filtrele"
+
+msgid "Filter by template"
+msgstr "Şablona göre filtrele"
+
+msgid "Filter by type"
+msgstr "Türe göre filtrele"
+
+msgid "From email address"
+msgstr "E-posta adresinden"
+
+msgid "From name"
+msgstr "İsimden"
+
+msgid "Go to Imports page"
+msgstr "İthalat sayfasına git"
+
+msgid "Granted"
+msgstr "İzin verildi"
+
+msgid "Halloween"
+msgstr "Cadılar Bayramı"
+
+msgid "Has bought anything"
+msgstr "Herhangi bir şey satın aldı"
+
+msgid "Has role"
+msgstr "Rolü var"
+
+msgid "Has tag"
+msgstr "Etiketi var"
+
+msgid "How often"
+msgstr "Ne sıklıkta"
+
+msgid "Import Complete"
+msgstr "İçe Aktarma Tamamlandı"
+
+msgid "Import History"
+msgstr "İçe Aktarma Geçmişi"
+
+msgid "Import contacts and campaigns from external email marketing platforms."
+msgstr ""
+"Harici e-posta pazarlama platformlarından kişileri ve kampanyaları içe "
+"aktarın."
+
+msgid "Import contacts and campaigns from your ActiveCampaign account."
+msgstr "Kişileri ve kampanyaları ActiveCampaign hesabınızdan içe aktarın."
+
+msgid "Import contacts and campaigns from your Brevo account."
+msgstr "Kişileri ve kampanyaları Brevo hesabınızdan içe aktarın."
+
+msgid "Import contacts and campaigns from your Klaviyo account."
+msgstr "Kişileri ve kampanyaları Klaviyo hesabınızdan içe aktarın."
+
+msgid "Import contacts and campaigns from your Mailchimp account."
+msgstr "Kişileri ve kampanyaları Mailchimp hesabınızdan içe aktarın."
+
+msgid "Import settings file"
+msgstr "Ayarlar dosyasını içe aktar"
+
+msgid "Import subscribers and newsletters from your MailPoet plugin."
+msgstr "MailPoet eklentinizden aboneleri ve haber bültenlerini içe aktarın."
+
+msgid "Imported Campaign"
+msgstr "İçe Aktarılan Kampanya"
+
+msgid "Imported Newsletter"
+msgstr "İthal Bülten"
+
+msgid "Imported campaign: %s"
+msgstr "İçe aktarılan kampanya: %s"
+
+msgid "Imported campaigns"
+msgstr "İçe aktarılan kampanyalar"
+
+msgid "Imported contacts"
+msgstr "İçe aktarılan kişiler"
+
+msgid "Imported newsletter: %s"
+msgstr "İçe aktarılan haber bülteni: %s"
+
+msgid "Imported newsletters"
+msgstr "İçe aktarılan bültenler"
+
+msgid "Imported subscribers"
+msgstr "İçe aktarılan aboneler"
+
+msgid "Importing campaigns..."
+msgstr "Kampanyalar içe aktarılıyor..."
+
+msgid "Importing contacts..."
+msgstr "Kişiler içe aktarılıyor..."
+
+msgid "Importing newsletters..."
+msgstr "Bültenler içe aktarılıyor..."
+
+msgid "Importing subscribers..."
+msgstr "Aboneler içe aktarılıyor..."
+
+msgid "Importing..."
+msgstr "İçe aktarılıyor..."
+
+msgid "Imports"
+msgstr "İthalat"
+
+msgid "In distribution list"
+msgstr "Dağıtım listesinde"
+
+msgid "Invalid ActiveCampaign API URL."
+msgstr "Geçersiz ActiveCampaign API URL'si."
+
+msgid "Invalid Mailchimp API key format."
+msgstr "Geçersiz Mailchimp API anahtarı biçimi."
+
+msgid "Invalid email address."
+msgstr "Geçersiz e-posta adresi."
+
+msgid "Invalid import type."
+msgstr "Geçersiz içe aktarma türü."
+
+msgid "Invalid list."
+msgstr "Geçersiz liste."
+
+msgid "Invalid preferences link."
+msgstr "Geçersiz tercihler bağlantısı."
+
+msgid "Invalid tracking link."
+msgstr "Geçersiz izleme bağlantısı."
+
+msgid "Invalid unsubscribe link."
+msgstr "Geçersiz abonelikten çıkma bağlantısı."
+
+msgid "Klaviyo"
+msgstr "Klaviyo"
+
+msgid "Klaviyo API error %1$d: %2$s"
+msgstr "Klaviyo API hatası %1$d: %2$s"
+
+msgid "Klaviyo Connection"
+msgstr "Klaviyo Bağlantısı"
+
+msgid "Klaviyo List"
+msgstr "Klaviyo Listesi"
+
+msgid "Klaviyo List %s"
+msgstr "Klaviyo Listesi %s"
+
+msgid "Klaviyo Private API Key"
+msgstr "Klaviyo Özel API Anahtarı"
+
+msgid "LMS with online courses, quizzes and certificates."
+msgstr "Çevrimiçi kurslar, sınavlar ve sertifikalar içeren LMS."
+
+msgid "Last import"
+msgstr "Son içe aktarma"
+
+msgid "Learning Manager"
+msgstr "Öğrenim Yöneticisi"
+
+msgid ""
+"Let AI search engines and user agents discover and safely operate MailPN: "
+"WordPress Abilities, REST endpoints with OpenAPI discovery, signed outgoing "
+"webhooks and a virtual llms.txt. Authenticate agents with WordPress "
+"Application Passwords; write abilities always require an authenticated user "
+"with the right capability, and no personal data is exposed anonymously."
+msgstr ""
+"Yapay zeka arama motorlarının ve kullanıcı aracılarının MailPN: WordPress "
+"Yeteneklerini, OpenAPI keşfiyle REST uç noktalarını, imzalı giden web "
+"kancalarını ve sanal bir llms.txt dosyasını keşfetmesine ve güvenli bir "
+"şekilde çalıştırmasına izin verin. Aracıların kimliğini WordPress Uygulama "
+"Parolalarıyla doğrulayın; yazma yetenekleri her zaman doğru yeteneğe sahip "
+"kimliği doğrulanmış bir kullanıcı gerektirir ve hiçbir kişisel veri anonim "
+"olarak ifşa edilmez."
+
+msgid ""
+"Links that already carry a utm_* parameter keep their own value for that "
+"parameter. Unsubscribe, view-in-browser and tracking links are never "
+"decorated; with click tracking on, the UTM parameters travel inside the "
+"signed destination URL."
+msgstr ""
+"Zaten bir utm_* parametresi taşıyan bağlantılar, o parametre için kendi "
+"değerlerini korur. Abonelikten çıkma, tarayıcıda görüntüleme ve izleme "
+"bağlantıları hiçbir zaman dekore edilmez; tıklama izleme açıkken, UTM "
+"parametreleri imzalı hedef URL'nin içinde hareket eder."
+
+msgid "Links to this site only"
+msgstr "Yalnızca bu siteye bağlantılar"
+
+msgid "List Name"
+msgstr "Liste Adı"
+
+msgid "List name is required."
+msgstr "Liste adı gerekli."
+
+msgid "Lists"
+msgstr "Listeler"
+
+msgid "Lists and topics"
+msgstr "Listeler ve konular"
+
+msgid "Loading data from ActiveCampaign..."
+msgstr "ActiveCampaign'den veriler yükleniyor..."
+
+msgid "Loading data from Brevo..."
+msgstr "Brevo'den veriler yükleniyor..."
+
+msgid "Loading data from Klaviyo..."
+msgstr "Klaviyo'den veriler yükleniyor..."
+
+msgid "Loading data from MailPoet..."
+msgstr "MailPoet'den veriler yükleniyor..."
+
+msgid "Loading data from Mailchimp..."
+msgstr "Mailchimp'den veriler yükleniyor..."
+
+msgid "Loading history..."
+msgstr "Geçmiş yükleniyor..."
+
+msgid "Loading lists and tags..."
+msgstr "Listeler ve etiketler yükleniyor..."
+
+msgid "Loading lists..."
+msgstr "Listeler yükleniyor..."
+
+msgid "Loading members..."
+msgstr "Üyeler yükleniyor..."
+
+msgid "MC List %s"
+msgstr "MC Listesi %s"
+
+msgid "MP List #%d"
+msgstr "MP Listesi #%d"
+
+msgid "Mail Manager"
+msgstr "Posta Yöneticisi"
+
+msgid "Mail Manager Settings"
+msgstr "Posta Yöneticisi Ayarları"
+
+msgid "MailPN"
+msgstr "MailPN"
+
+msgid "MailPN Role"
+msgstr "MailPN Rolü"
+
+msgid "MailPN campaign or automation"
+msgstr "MailPN kampanya veya otomasyon"
+
+msgid "MailPN campaign statistics"
+msgstr "MailPN kampanya istatistikleri"
+
+msgid "MailPN campaign:"
+msgstr "MailPN kampanyası:"
+
+msgid ""
+"MailPN free stays complete: every current feature keeps working without Pro,"
+" with nothing locked, time-limited or quota-limited."
+msgstr ""
+"MailPN ücretsiz olarak eksiksiz kalır: mevcut tüm özellikler Pro olmadan "
+"çalışmaya devam eder; hiçbir şey kilitli, zaman sınırlı veya kota "
+"sınırlamalı değildir."
+
+msgid "MailPN newsletter"
+msgstr "MailPN haber bülteni"
+
+msgid "MailPN sending record"
+msgstr "MailPN kayıt gönderiliyor"
+
+msgid "MailPoet"
+msgstr "MailPoet"
+
+msgid "MailPoet Connection"
+msgstr "MailPoet Bağlantısı"
+
+msgid "MailPoet List"
+msgstr "MailPoet Listesi"
+
+msgid "MailPoet active"
+msgstr "MailPoet aktif"
+
+msgid "MailPoet integration not enabled."
+msgstr "MailPoet entegrasyonu etkin değil."
+
+msgid "MailPoet is active and responding!"
+msgstr "MailPoet aktif ve yanıt veriyor!"
+
+msgid "MailPoet newsletters table not found."
+msgstr "MailPoet haber bültenleri tablosu bulunamadı."
+
+msgid "MailPoet plugin is not active."
+msgstr "MailPoet eklentisi etkin değil."
+
+msgid "Mailchimp"
+msgstr "Mailchimp"
+
+msgid "Mailchimp API Key"
+msgstr "Mailchimp API Anahtarı"
+
+msgid "Mailchimp API error %1$d: %2$s"
+msgstr "Mailchimp API hatası %1$d: %2$s"
+
+msgid "Mailchimp Audience"
+msgstr "Mailchimp Hedef Kitle"
+
+msgid "Mailchimp Connection"
+msgstr "Mailchimp Bağlantısı"
+
+msgid "Manage email preferences"
+msgstr "E-posta tercihlerini yönet"
+
+msgid ""
+"Manage which users have the MailPN role. Users with this role can manage "
+"email campaigns and settings."
+msgstr ""
+"Hangi kullanıcıların MailPN rolüne sahip olduğunu yönetin. Bu role sahip "
+"kullanıcılar e-posta kampanyalarını ve ayarlarını yönetebilir."
+
+msgid "Manage your email preferences"
+msgstr "E-posta tercihlerinizi yönetin"
+
+msgid "Manual"
+msgstr "Manuel"
+
+msgid "Map ActiveCampaign Lists to WordPress Roles"
+msgstr "ActiveCampaign Listelerini WordPress Rolleriyle Eşleyin"
+
+msgid "Map Brevo Lists to WordPress Roles"
+msgstr "Brevo Listelerini WordPress Rolleriyle Eşleştirme"
+
+msgid "Map Klaviyo Lists to WordPress Roles"
+msgstr "Klaviyo Listelerini WordPress Rolleriyle Eşleştirme"
+
+msgid "Map MailPoet Lists to WordPress Roles"
+msgstr "MailPoet Listelerini WordPress Rolleriyle Eşleştirme"
+
+msgid "Map Mailchimp Audiences to WordPress Roles"
+msgstr "Mailchimp Hedef Kitlelerini WordPress Rolleriyle Eşleme"
+
+msgid ""
+"Master switch for this plugin's seasonal decorations. When it is on, the "
+"decoration of the current period is applied automatically on its dates. "
+"Below you can also force one decoration all year or turn a period off."
+msgstr ""
+"Bu eklentinin sezonluk dekorasyonları için ana anahtar. Açık olduğunda, "
+"geçerli dönemin dekorasyonu tarihlere otomatik olarak uygulanır. Aşağıda "
+"ayrıca bir dekorasyonu tüm yıl boyunca zorlayabilir veya bir dönemi "
+"kapatabilirsiniz."
+
+msgid "Members"
+msgstr "Üyeler"
+
+msgid ""
+"Membership is recalculated when the campaign is sent. Create segments under "
+"MailPN > Segments & preferences."
+msgstr ""
+"Kampanya gönderildiğinde üyelik yeniden hesaplanır. MailPN > Segmentler ve "
+"tercihler altında segmentler oluşturun."
+
+msgid "Monitor email activity under MailPN > Statistics"
+msgstr "MailPN > İstatistikler altında e-posta etkinliğini izleyin"
+
+msgid "More coming soon"
+msgstr "Daha fazlası yakında gelecek"
+
+msgid "More import sources will be available in future updates."
+msgstr ""
+"Gelecekteki güncellemelerde daha fazla içe aktarma kaynağı mevcut olacak."
+
+msgid "Name"
+msgstr "İsim"
+
+msgid "Network error. Please try again."
+msgstr "Ağ hatası. Lütfen tekrar deneyin."
+
+msgid "Never require consent (first-party cookie)"
+msgstr "Hiçbir zaman izin gerektirmez (birinci taraf çerezi)"
+
+msgid "New Import"
+msgstr "Yeni İçe Aktarma"
+
+msgid "New segment"
+msgstr "Yeni segment"
+
+msgid "Newsletter already imported: %s"
+msgstr "Bülten zaten içe aktarıldı: %s"
+
+msgid "Newsletter and email marketing with SMTP delivery."
+msgstr "SMTP teslimatı ile bülten ve e-posta pazarlaması."
+
+msgid "Newsletter has no ID."
+msgstr "Bültenin kimliği yoktur."
+
+msgid "Newsletters"
+msgstr "Bültenler"
+
+msgid ""
+"No A/B tests yet. Enable one in a one-time campaign editor: subject B, "
+"sample percentage, winning metric and wait window. The sample is sent first "
+"and the rest automatically receives the winning subject."
+msgstr ""
+"Henüz A/B testi yok. Tek seferlik bir kampanya düzenleyicide birini "
+"etkinleştirin: B konusu, örnek yüzdesi, kazanan metrik ve bekleme penceresi."
+" Önce numune gönderilir ve geri kalanlar otomatik olarak kazanan konuyu "
+"alır."
+
+msgid "No Campaign found"
+msgstr "Kampanya bulunamadı"
+
+msgid "No Campaign found in Trash"
+msgstr "Çöp Kutusunda Kampanya bulunamadı"
+
+msgid "No MailPN campaign (mailpn_mail) exists with that ID."
+msgstr "Bu kimliğe sahip hiçbir MailPN kampanyası (mailpn_mail) mevcut değil."
+
+msgid "No Sending found"
+msgstr "Gönderim Bulunamadı"
+
+msgid "No Sending found in Trash"
+msgstr "Çöp Kutusu'nda Gönderim bulunamadı"
+
+msgid ""
+"No attributed orders yet. Orders placed within the attribution window after "
+"a campaign click will appear here."
+msgstr ""
+"Henüz atfedilen sipariş yok. Bir kampanya tıklamasının ardından "
+"ilişkilendirme penceresinde verilen siparişler burada görünür."
+
+msgid "No conditions (all reachable subscribers)"
+msgstr "Koşul yok (ulaşılabilir abonelerin tümü)"
+
+msgid "No data for this period yet."
+msgstr "Bu döneme ait henüz veri yok."
+
+msgid "No distribution lists found. Create one to get started."
+msgstr "Hiçbir dağıtım listesi bulunamadı. Başlamak için bir tane oluşturun."
+
+msgid ""
+"No distribution lists yet: create them under MailPN > Distribution Lists."
+msgstr ""
+"Henüz dağıtım listesi yok: bunları MailPN > Dağıtım Listeleri altında "
+"oluşturun."
+
+msgid "No imports have been performed yet."
+msgstr "Henüz ithalat yapılmadı."
+
+msgid "No lists found. Contacts will be imported as subscribers."
+msgstr "Liste bulunamadı. Kişiler abone olarak içe aktarılacaktır."
+
+msgid "No lists or tags found. Contacts will be imported as subscribers."
+msgstr ""
+"Liste veya etiket bulunamadı. Kişiler abone olarak içe aktarılacaktır."
+
+msgid "No lists or tags found. Subscribers will be imported as subscribers."
+msgstr ""
+"Liste veya etiket bulunamadı. Aboneler abone olarak içe aktarılacaktır."
+
+msgid "No members in this list."
+msgstr "Bu listede üye yok."
+
+msgid "No page: use the built-in signed link page"
+msgstr "Sayfa yok: Yerleşik imzalı bağlantı sayfasını kullanın"
+
+msgid "No segments yet. Create the first one below."
+msgstr "Henüz bölüm yok. Aşağıdaki ilkini oluşturun."
+
+msgid "No unread email notifications."
+msgstr "Okunmamış e-posta bildirimi yok."
+
+msgid "Not granted / unknown"
+msgstr "İzin verilmedi / bilinmiyor"
+
+msgid "Off"
+msgstr "Kapalı"
+
+msgid ""
+"One licence for the whole suite (1, 5 or unlimited sites), with signed "
+"updates from padresenlanube.com"
+msgstr ""
+"Padresenlanube.com'dan imzalı güncellemelerle tüm süit için tek lisans (1, 5"
+" veya sınırsız site)"
+
+msgid "Only a dynamic segment will receive"
+msgstr "Yalnızca dinamik bir segment alacak"
+
+msgid "Open email queue status, %d pending"
+msgstr "Açık e-posta kuyruğu durumu, %d beklemede"
+
+msgid "OpenAPI document (public, schemas only)"
+msgstr "OpenAPI belgesi (genel, yalnızca şemalar)"
+
+msgid "Opened or clicked"
+msgstr "Açıldı veya tıklandı"
+
+msgid "Operator"
+msgstr "Operatör"
+
+msgid ""
+"Optional. Put the [mailpn-preferences] shortcode on that page; signed links "
+"from emails will land there. Without a page, the signed link renders the "
+"form by itself. Subscribers choose lists/topics and frequency (every "
+"campaign, weekly or monthly) without logging in; every change is audited on "
+"their user record."
+msgstr ""
+"İsteğe bağlı. [mailpn-preferences] kısa kodunu bu sayfaya koyun; "
+"e-postalardaki imzalı bağlantılar oraya düşecektir. Sayfa olmadan imzalı "
+"bağlantı formu kendi başına işler. Aboneler giriş yapmadan "
+"listeleri/konuları ve sıklığı (her kampanya, haftalık veya aylık) seçer; her"
+" değişiklik kullanıcı kayıtlarında denetlenir."
+
+msgid "Orders"
+msgstr "Siparişler"
+
+msgid "PN Analytics"
+msgstr "PN Analizi"
+
+msgid "PN Code Bridge"
+msgstr "PN Kod Köprüsü"
+
+msgid "PN Cookies Manager"
+msgstr "PN Çerez Yöneticisi"
+
+msgid "PN Customers Manager"
+msgstr "PN Müşteri Yöneticisi"
+
+msgid "PN Learning Manager"
+msgstr "PN Öğrenme Yöneticisi"
+
+msgid "PN Plugins Manager"
+msgstr "PN Eklenti Yöneticisi"
+
+msgid "PN Suite"
+msgstr "PN Paketi"
+
+msgid "PN Suite Pro"
+msgstr "PN Suite Pro"
+
+msgid ""
+"PN Suite Pro is a separate add-on for the whole PN suite, sold and installed"
+" outside WordPress.org. For MailPN it adds:"
+msgstr ""
+"PN Suite Pro, WordPress.org dışında satılan ve kurulan, tüm PN paketi için "
+"ayrı bir eklentidir. MailPN için şunları ekler:"
+
+msgid ""
+"PN Suite Pro is active on this site, so there is nothing to upgrade here."
+msgstr ""
+"PN Suite Pro bu sitede aktif olduğundan burada yükseltilecek bir şey yok."
+
+msgid "PN Tasks Manager"
+msgstr "PN Görev Yöneticisi"
+
+msgid "Parent Campaign"
+msgstr "Ana Kampanya"
+
+msgid "Parent Sending"
+msgstr "Ebeveyn Gönderimi"
+
+msgid ""
+"Pending subscribers receive no campaigns or welcome emails until they "
+"confirm. Confirmation links are signed, expire, and only confirm on POST so "
+"mail scanners cannot confirm by following the link."
+msgstr ""
+"Beklemedeki aboneler onaylayana kadar hiçbir kampanya veya hoş geldiniz "
+"e-postası almazlar. Onay bağlantıları imzalanır, geçerliliği sona erer ve "
+"yalnızca POST'ta onaylanır; böylece posta tarayıcıları bağlantıyı izleyerek "
+"onaylayamaz."
+
+msgid "Permission"
+msgstr "İzin"
+
+msgid "Please confirm that you want to receive our emails."
+msgstr "Lütfen e-postalarımızı almak istediğinizi onaylayın."
+
+msgid "Please enter a list name."
+msgstr "Lütfen bir liste adı girin."
+
+msgid ""
+"Please install and activate the MailPoet plugin to use this import source."
+msgstr ""
+"Bu içe aktarma kaynağını kullanmak için lütfen MailPoet eklentisini yükleyin"
+" ve etkinleştirin."
+
+msgid "Preference center page"
+msgstr "Tercih merkezi sayfası"
+
+msgid ""
+"Pricing placeholder: plans and pricing will be published at "
+"padresenlanube.com."
+msgstr ""
+"Fiyatlandırma yer tutucusu: planlar ve fiyatlandırma padresenlanube.com "
+"adresinde yayınlanacaktır."
+
+msgid "Priority support"
+msgstr "Öncelikli destek"
+
+msgid "Pro active"
+msgstr "Profesyonel aktif"
+
+msgid ""
+"Processing and completed orders, most recent 1000 attributed orders. Revenue"
+" is the order total at purchase time."
+msgstr ""
+"İşleniyor ve tamamlanan siparişler, en son atfedilen 1000 sipariş. Gelir, "
+"satın alma sırasındaki sipariş toplamıdır."
+
+msgid ""
+"Processing and completed orders. Product/category/amount fields only apply "
+"to the matching purchase type."
+msgstr ""
+"Siparişlerin işlenmesi ve tamamlanması. Ürün/kategori/tutar alanları "
+"yalnızca eşleşen satın alma türü için geçerlidir."
+
+msgid "Product ID"
+msgstr "Ürün Kimliği"
+
+msgid "Public"
+msgstr "halka açık"
+
+msgid ""
+"Public read (discovery index, OpenAPI, llms.txt) is on by default and "
+"contains schemas only. Turning this off disables the whole AI layer for "
+"MailPN."
+msgstr ""
+"Genel okuma (keşif dizini, OpenAPI, llms.txt) varsayılan olarak açıktır ve "
+"yalnızca şemaları içerir. Bunu kapatmak MailPN için tüm AI katmanını devre "
+"dışı bırakır."
+
+msgid "Public, disableable above"
+msgstr "Herkese açık, yukarıda devre dışı bırakılabilir"
+
+msgid "Purchase"
+msgstr "Satın alma"
+
+msgid "REST endpoint"
+msgstr "REST uç noktası"
+
+msgid "Read the documentation"
+msgstr "Belgeleri okuyun"
+
+msgid ""
+"Receives subscriber.unsubscribed and email.bounced events as signed JSON "
+"POSTs. Both URL and secret are required; unsigned deliveries are never sent."
+msgstr ""
+"abone.unsubscribe ve email.bounced olaylarını imzalı JSON POST'ları olarak "
+"alır. Hem URL hem de gizli bilgi gereklidir; İmzasız teslimatlar asla "
+"gönderilmez."
+
+msgid "Recent subscription changes (audit)"
+msgstr "Son abonelik değişiklikleri (denetim)"
+
+msgid "Remove"
+msgstr "Kaldır"
+
+msgid "Remove %s"
+msgstr "%s'yi kaldır"
+
+msgid "Remove saved secret"
+msgstr "Kaydedilen sırrı kaldır"
+
+msgid "Remove this member from the list?"
+msgstr "Bu üye listeden çıkarılsın mı?"
+
+msgid "Replace file"
+msgstr "Dosyayı değiştir"
+
+msgid "Replay the onboarding tutorial"
+msgstr "İlk katılım eğitimini tekrar oynatın"
+
+msgid "Require email confirmation for new subscribers from the subscribe form"
+msgstr "Abonelik formundan yeni aboneler için e-posta onayı iste"
+
+msgid "Revenue"
+msgstr "Gelir"
+
+msgid "Revenue by campaign"
+msgstr "Kampanyaya göre gelir"
+
+msgid "Roles"
+msgstr "Roller"
+
+msgid "SMTP enabled (%1$s:%2$s with %3$s)"
+msgstr "SMTP etkin (%1$s:%2$s, %3$s ile)"
+
+msgid "Save"
+msgstr "Kaydet"
+
+msgid "Save AI integration settings"
+msgstr "AI entegrasyon ayarlarını kaydet"
+
+msgid "Save campaign feature settings"
+msgstr "Kampanya özelliği ayarlarını kaydet"
+
+msgid "Save preferences"
+msgstr "Tercihleri kaydet"
+
+msgid "Save segment"
+msgstr "Segmenti kaydet"
+
+msgid "Save subscription settings"
+msgstr "Abonelik ayarlarını kaydet"
+
+msgid "Saved."
+msgstr "Kaydedildi."
+
+msgid "Scanner Test: %1$s (line %2$d)"
+msgstr "Tarayıcı Testi: %1$s (%2$d satırı)"
+
+msgid "Search Campaigns"
+msgstr "Arama Kampanyaları"
+
+msgid "Search Sendings"
+msgstr "Gönderileri Ara"
+
+msgid "Search…"
+msgstr "Ara…"
+
+msgid "Seasonal decorations"
+msgstr "Mevsimsel dekorasyonlar"
+
+msgid "See less"
+msgstr "Daha azını göster"
+
+msgid "See more"
+msgstr "Daha fazlasını gör"
+
+msgid "See PN Suite Pro at padresenlanube.com"
+msgstr "padresenlanube.com'da PN Suite Pro'ye bakın"
+
+msgid ""
+"Segment deleted. Campaigns pointing to it will reach nobody until you pick "
+"another destination."
+msgstr ""
+"Segment silindi. Buna işaret eden kampanyalar, siz başka bir hedef seçene "
+"kadar kimseye ulaşmayacaktır."
+
+msgid "Segments"
+msgstr "Segmentler"
+
+msgid "Segments & preferences"
+msgstr "Segmentler ve tercihler"
+
+msgid "Select What to Import"
+msgstr "Neyin İçe Aktarılacağını Seçin"
+
+msgid "Select category"
+msgstr "Kategori seç"
+
+msgid "Send me the newsletter"
+msgstr "Haber bültenini bana gönder"
+
+msgid ""
+"Sending stopped automatically due to %1$d consecutive errors (limit: %2$d)."
+msgstr ""
+"%1$d ardışık hatalar nedeniyle gönderim otomatik olarak durduruldu (sınır: "
+"%2$d)."
+
+msgid "Serve a virtual /llms.txt for AI search engines"
+msgstr "Yapay zeka arama motorları için sanal bir /llms.txt dosyası sunun"
+
+msgid ""
+"Settings imported. API keys and passwords are not imported for security: "
+"please re-enter them manually. Reloading..."
+msgstr ""
+"Ayarlar içe aktarıldı. API anahtarları ve şifreler güvenlik amacıyla içe "
+"aktarılmaz: lütfen bunları manuel olarak yeniden girin. Yeniden "
+"yükleniyor..."
+
+msgid ""
+"Show the interactive onboarding tutorial when loading the plugin settings "
+"page."
+msgstr ""
+"Eklenti ayarları sayfasını yüklerken etkileşimli katılım eğitimini gösterin."
+
+msgid "Show tutorial on settings page load"
+msgstr "Ayarlar sayfası yüklenirken öğreticiyi göster"
+
+msgid "Showing %1$d–%2$d of %3$d"
+msgstr "%3$d'nin %1$d–%2$d'si gösteriliyor"
+
+msgid "Sort"
+msgstr "Sırala"
+
+msgid "Sort by"
+msgstr "Sırala"
+
+msgid "Sort direction"
+msgstr "Sıralama yönü"
+
+msgid "Source"
+msgstr "Kaynak"
+
+msgid "Source plugin"
+msgstr "Kaynak eklentisi"
+
+msgid "Start Import"
+msgstr "İçe aktarmayı başlat"
+
+msgid "Start New Import"
+msgstr "Yeni İçe Aktarmayı Başlat"
+
+msgid "State"
+msgstr "Eyalet"
+
+msgid "Step %1$d of %2$d"
+msgstr "%2$d'nin %1$d adımı"
+
+msgid ""
+"Stored encrypted, masked here, and excluded from settings export/import. "
+"Deliveries carry an X-PN-Signature: sha256=<hex> header (HMAC SHA-256 of the"
+" raw JSON body)."
+msgstr ""
+"Şifrelenmiş olarak saklanır, burada maskelenir ve ayarların içe/dışa "
+"aktarımından hariç tutulur. Teslimatlar bir X-PN İmzası taşır: sha256=<hex> "
+"başlığı (ham JSON gövdesinin HMAC SHA-256'sı)."
+
+msgid "Subject A"
+msgstr "Konu A"
+
+msgid "Subject B:"
+msgstr "Konu B:"
+
+msgid ""
+"Subject line recipients see. Leave empty to use the campaign title as the "
+"subject."
+msgstr ""
+"Konu satırı alıcıları görür. Konu olarak kampanya başlığını kullanmak için "
+"boş bırakın."
+
+msgid "Subscribe"
+msgstr "Abone ol"
+
+msgid "Subscribe form shortcode:"
+msgstr "Abonelik formu kısa kodu:"
+
+msgid "Subscriber"
+msgstr "Abone"
+
+msgid "Subscribers"
+msgstr "Aboneler"
+
+msgid "Subscribers now"
+msgstr "Şimdi aboneler"
+
+msgid "Subscription confirmed"
+msgstr "Abonelik onaylandı"
+
+msgid "Subscription, double opt-in and preference center"
+msgstr "Abonelik, çift katılım ve tercih merkezi"
+
+msgid "Suite Pro"
+msgstr "Suite Pro"
+
+msgid "Suite pages only"
+msgstr "Yalnızca süit sayfaları"
+
+msgid ""
+"Suite pages only applies the decorations where this suite shows its own "
+"interface. Whole platform applies them on every front-end and administration"
+" page of the site, theme buttons included. Turning it on in any one suite "
+"plugin turns it on for the whole platform."
+msgstr ""
+"Suite sayfalarında yalnızca bu süitin kendi arayüzünü gösterdiği "
+"dekorasyonlar uygulanır. Platformun tamamı bunları sitenin her ön uç ve "
+"yönetim sayfasında, tema düğmeleri de dahil olmak üzere uygular. Herhangi "
+"bir paket eklentisinde etkinleştirildiğinde tüm platform için "
+"etkinleştirilir."
+
+msgid "Tags"
+msgstr "Etiketler"
+
+msgid "Tags (comma separated)"
+msgstr "Etiketler (virgülle ayrılmış)"
+
+msgid "Tags found in ActiveCampaign"
+msgstr "ActiveCampaign'de bulunan etiketler"
+
+msgid "Tags found in Klaviyo"
+msgstr "Klaviyo'de bulunan etiketler"
+
+msgid "Tags found in MailPoet"
+msgstr "MailPoet'de bulunan etiketler"
+
+msgid "Tags found in Mailchimp"
+msgstr "Mailchimp'de bulunan etiketler"
+
+msgid "Tasks Manager"
+msgstr "Görev Yöneticisi"
+
+msgid "Test Connection"
+msgstr "Bağlantıyı Test Et"
+
+msgid "Testing connection..."
+msgstr "Bağlantı test ediliyor..."
+
+msgid "Thanks for subscribing."
+msgstr "Abone olduğunuz için teşekkür ederiz."
+
+msgid "Thanks, your subscription is confirmed."
+msgstr "Teşekkürler, aboneliğiniz onaylandı."
+
+msgid ""
+"The email sending process has been automatically paused due to %1$d consecutive errors.\n"
+"\n"
+"This usually indicates a server capacity issue or SMTP configuration problem.\n"
+"\n"
+"Please check your email server settings and use the Resend errors button to resume sending when the issue is resolved.\n"
+"\n"
+"Template ID: %2$s\n"
+"Template: %3$s\n"
+"\n"
+"Site: %4$s"
+msgstr ""
+"%1$d ardışık hatalar nedeniyle e-posta gönderme işlemi otomatik olarak duraklatıldı.\n"
+"\n"
+"Bu genellikle bir sunucu kapasitesi sorununa veya SMTP yapılandırma sorununa işaret eder.\n"
+"\n"
+"Lütfen e-posta sunucusu ayarlarınızı kontrol edin ve sorun çözüldüğünde gönderime devam etmek için Hataları yeniden gönder düğmesini kullanın.\n"
+"\n"
+"Şablon Kimliği: %2$s\n"
+"Şablon: %3$s\n"
+"\n"
+"Site: %4$s"
+
+msgid "The requested settings section could not be found."
+msgstr "İstenilen ayarlar bölümü bulunamadı."
+
+msgid ""
+"The segment was not saved: add at least one complete condition (for example "
+"a selected list, tag or product)."
+msgstr ""
+"Segment kaydedilmedi: En az bir tam koşul ekleyin (örneğin seçilen bir "
+"liste, etiket veya ürün)."
+
+msgid ""
+"The webhook URL was not saved: it must be a valid http:// or https:// URL."
+msgstr ""
+"Webhook URL'si kaydedilmedi: geçerli bir http:// veya https:// URL'si "
+"olmalıdır."
+
+msgid ""
+"This address is on the suppression list and was not subscribed. Suppressed "
+"addresses are never reactivated through this ability."
+msgstr ""
+"Bu adres engelleme listesinde ve abone olunmamış. Bastırılmış adresler bu "
+"yetenek aracılığıyla hiçbir zaman yeniden etkinleştirilmez."
+
+msgid ""
+"This confirmation link is invalid or has expired. Please subscribe again to "
+"get a new one."
+msgstr ""
+"Bu onay bağlantısı geçersiz veya süresi dolmuş. Yeni bir tane almak için "
+"lütfen tekrar abone olun."
+
+msgid "This email view link has expired."
+msgstr "Bu e-posta görüntüleme bağlantısının süresi doldu."
+
+msgid "This is a test of the email found in %1$s at line %2$d."
+msgstr "Bu, %1$s'de %2$d satırında bulunan e-postanın bir testidir."
+
+msgid ""
+"This link expires in %d hours. If you did not request this, ignore this "
+"email and nothing will happen."
+msgstr ""
+"Bu bağlantının süresi %d saat içinde doluyor. Bunu siz talep etmediyseniz bu"
+" e-postayı dikkate almayın; hiçbir şey olmayacaktır."
+
+msgid ""
+"This option sets the sender email that will appear in the emails that the "
+"system sends. Defaults to your site admin email."
+msgstr ""
+"Bu seçenek, sistemin gönderdiği e-postalarda görünecek gönderen e-postasını "
+"ayarlar. Varsayılan olarak site yöneticisi e-postanızdır."
+
+msgid ""
+"This option sets the sender name that will appear in the emails that the "
+"system sends. Defaults to your site name."
+msgstr ""
+"Bu seçenek, sistemin gönderdiği e-postalarda görünecek gönderenin adını "
+"belirler. Varsayılan olarak sitenizin adı kullanılır."
+
+msgid "Too many attempts. Please try again later."
+msgstr "Çok fazla deneme. Lütfen daha sonra tekrar deneyin."
+
+msgid "Total spent at least"
+msgstr "Toplam harcanan en az"
+
+msgid "Track opens and clicks under MailPN > Sendings"
+msgstr "MailPN > Gönderimler altında parça açılır ve tıklanır"
+
+msgid "UTM parameters"
+msgstr "UTM parametreleri"
+
+msgid "Unattributed"
+msgstr "İlişkilendirilmemiş"
+
+msgid "Unexpected response from Brevo."
+msgstr "Brevo'den beklenmeyen yanıt."
+
+msgid "Unexpected response from Klaviyo."
+msgstr "Klaviyo'den beklenmeyen yanıt."
+
+msgid "Unexpected response from Mailchimp."
+msgstr "Mailchimp'den beklenmeyen yanıt."
+
+msgid "Unsubscribe from all emails"
+msgstr "Tüm e-posta aboneliğini iptal et"
+
+msgid "Unsubscribe from all emails?"
+msgstr "Tüm e-posta aboneliğiniz iptal edilsin mi?"
+
+msgid "Unsubscribe rate (%s)"
+msgstr "Abonelikten çıkma oranı (%s)"
+
+msgid "Unsubscribed"
+msgstr "Abonelikten çıkıldı"
+
+msgid "Unsubscribed (%s)"
+msgstr "Abonelikten çıkıldı (%s)"
+
+msgid "Untitled segment"
+msgstr "Başlıksız segment"
+
+msgid "Update Campaign"
+msgstr "Kampanyayı Güncelle"
+
+msgid "Update Sending"
+msgstr "Gönderimi Güncelle"
+
+msgid "Updated"
+msgstr "Güncellendi"
+
+msgid "Updated existing user: %s"
+msgstr "Mevcut kullanıcı güncellendi: %s"
+
+msgid "Upload a file"
+msgstr "Bir dosya yükle"
+
+msgid "Upload a video"
+msgstr "Bir video yükle"
+
+msgid "Upload an audio file"
+msgstr "Bir ses dosyası yükleyin"
+
+msgid "Upload an image"
+msgstr "Bir resim yükle"
+
+msgid "Upload audio files"
+msgstr "Ses dosyalarını yükleyin"
+
+msgid "Upload files"
+msgstr "Dosyaları yükle"
+
+msgid "Upload images"
+msgstr "Resimleri yükle"
+
+msgid "Upload videos"
+msgstr "Video yükle"
+
+msgid ""
+"Use the personal preferences link from one of our emails to manage your "
+"subscription."
+msgstr ""
+"Aboneliğinizi yönetmek için e-postalarımızdan birindeki kişisel tercihler "
+"bağlantısını kullanın."
+
+msgid "Users > Profile > Application Passwords"
+msgstr "Kullanıcılar > Profil > Uygulama Şifreleri"
+
+msgid "UsersPN"
+msgstr "UsersPN"
+
+msgid ""
+"UsersPN is active, so channel credentials, channel switches and the per-"
+"plugin matrix are managed in UsersPN settings and are not duplicated here. "
+"This section only keeps the MailPN sending extras: test mode, Telegram "
+"default chat, WhatsApp template and SMS endpoint."
+msgstr ""
+"UsersPN etkin olduğundan kanal kimlik bilgileri, kanal anahtarları ve "
+"eklenti başına matris UsersPN ayarlarında yönetilir ve burada kopyalanmaz. "
+"Bu bölüm yalnızca MailPN gönderme ekstralarını tutar: test modu, Telegram "
+"varsayılan sohbet, WhatsApp şablonu ve SMS uç noktası."
+
+msgid "Using local MailPoet plugin data."
+msgstr "Yerel MailPoet eklenti verilerini kullanma."
+
+msgid "View Campaign"
+msgstr "Kampanyayı Görüntüle"
+
+msgid "View Sending"
+msgstr "Gönderimi Görüntüle"
+
+msgid "View campaigns"
+msgstr "Kampanyaları görüntüle"
+
+msgid ""
+"We could not process that subscription. Please check the email address and "
+"try again."
+msgstr ""
+"Bu aboneliği işleme koyamadık. Lütfen e-posta adresini kontrol edip tekrar "
+"deneyin."
+
+msgid "Webhook URL"
+msgstr "Web kancası URL'si"
+
+msgid "Webhook secret"
+msgstr "Web kancası sırrı"
+
+msgid "Welcome to MailPN"
+msgstr "MailPN'ye hoş geldiniz"
+
+msgid ""
+"When unchecked, imported users will not receive emails until manually "
+"enabled."
+msgstr ""
+"İşaretlenmediğinde, içe aktarılan kullanıcılar manuel olarak "
+"etkinleştirilene kadar e-posta almazlar."
+
+msgid "Whole platform"
+msgstr "Tüm platform"
+
+msgid "Winner"
+msgstr "Kazanan"
+
+msgid ""
+"With PN Cookies Manager active and consent not yet given, the cookie is set "
+"as soon as the visitor accepts analytics or advertising on the landing page."
+" Developers can override with the mailpn_attribution_consent filter."
+msgstr ""
+"PN Çerez Yöneticisi etkinken ve onay henüz verilmemişken, çerez, ziyaretçi "
+"açılış sayfasındaki analizleri veya reklamları kabul ettiği anda ayarlanır. "
+"Geliştiriciler mailpn_attribution_consent filtresiyle geçersiz kılabilir."
+
+msgid "Within days (0 = all time)"
+msgstr "Günler içinde (0 = tüm zamanlar)"
+
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+msgid ""
+"WooCommerce is not active: attribution stays inactive and no order data is "
+"recorded. The settings below apply as soon as WooCommerce is activated."
+msgstr ""
+"WooCommerce aktif değil: ilişkilendirme pasif kalır ve herhangi bir sipariş "
+"verisi kaydedilmez. Aşağıdaki ayarlar WooCommerce etkinleştirildiği anda "
+"geçerli olur."
+
+msgid "WooCommerce is not active: this condition matches nobody until it is."
+msgstr ""
+"WooCommerce aktif değil: bu durum, aktif olana kadar kimseyle eşleşmez."
+
+msgid "WooCommerce purchase"
+msgstr "WooCommerce satın alma"
+
+msgid "WooCommerce revenue attribution"
+msgstr "WooCommerce gelir ilişkilendirmesi"
+
+msgid "WordPress Role"
+msgstr "WordPress Rolü"
+
+msgid ""
+"You can replay this tutorial anytime with the \"Replay tutorial\" button at "
+"the bottom of this page."
+msgstr ""
+"Bu öğreticiyi, bu sayfanın alt kısmındaki \"Eğiticiyi tekrar oynat\" "
+"düğmesini kullanarak istediğiniz zaman tekrar oynatabilirsiniz."
+
+msgid "You have been unsubscribed from all emails."
+msgstr "Tüm e-posta aboneliğiniz iptal edildi."
+
+msgid "You have been unsubscribed."
+msgstr "Aboneliğiniz iptal edildi."
+
+msgid ""
+"You now know the basics of MailPN. Create your first campaign from the "
+"MailPN > Campaigns menu, then check results under MailPN > Statistics."
+msgstr ""
+"Artık MailPN'nin temellerini biliyorsunuz. MailPN > Kampanyalar menüsünden "
+"ilk kampanyanızı oluşturun, ardından MailPN > İstatistikler altında "
+"sonuçları kontrol edin."
+
+msgid "Your ActiveCampaign account API URL. Found in Settings > Developer."
+msgstr ""
+"ActiveCampaign hesabınızın API URL'si. Ayarlar > Geliştirici'de bulunur."
+
+msgid "Your ActiveCampaign account API key. Found in Settings > Developer."
+msgstr ""
+"ActiveCampaign hesap API anahtarınız. Ayarlar > Geliştirici'de bulunur."
+
+msgid "Your Brevo API key. Found in SMTP & API > API Keys."
+msgstr "Brevo API anahtarınız. SMTP ve API > API Anahtarları'nda bulunur."
+
+msgid "Your Klaviyo private API key. Found in Account > Settings > API Keys."
+msgstr ""
+"Klaviyo özel API anahtarınız. Hesap > Ayarlar > API Anahtarları'nda bulunur."
+
+msgid "Your Mailchimp API key. Found in Account > Extras > API keys."
+msgstr ""
+"Mailchimp API anahtarınız. Hesap > Ekstralar > API anahtarları bölümünde "
+"bulunur."
+
+msgid "Your email address"
+msgstr "E-posta adresiniz"
+
+msgid "Your name"
+msgstr "Adınız"
+
+msgid "Your preferences have been saved."
+msgstr "Tercihleriniz kaydedildi."
+
+msgid "activity"
+msgstr "aktivite"
+
+msgid "ask in the support forum"
+msgstr "destek forumunda sor"
+
+msgid "comercial@%s"
+msgstr "ticari@%s"
+
+msgid "consent"
+msgstr "rıza"
+
+msgid "days"
+msgstr "günler"
+
+msgid "has"
+msgstr "var"
+
+msgid "has not"
+msgstr "sahip değil"
+
+msgid "info@%s"
+msgstr "bilgi@%s"
+
+msgid "is in / has"
+msgstr "içinde / var"
+
+msgid "is not in / has not"
+msgstr "içinde değil / yok"
+
+msgid "list"
+msgstr "liste"
+
+msgid "llms.txt"
+msgstr "llms.txt"
+
+msgid "manage_options"
+msgstr "yönet_seçenekler"
+
+msgid "manage_options or edit_mailpn_mail"
+msgstr "Manage_options veya edit_mailpn_mail"
+
+msgid "manage_options, explicit consent required"
+msgstr "Manage_options, açık izin gerekli"
+
+msgid "not within the last"
+msgstr "son zamanlarda değil"
+
+msgid "optionally with list IDs and a name field:"
+msgstr "isteğe bağlı olarak liste kimlikleri ve bir ad alanıyla:"
+
+msgid "or"
+msgstr "veya"
+
+msgid "role"
+msgstr "rol"
+
+msgid "tag"
+msgstr "etiket"
+
+msgid "text"
+msgstr "metin"
+
+msgid ""
+"utm_campaign is the campaign title slug, overridable per campaign in the "
+"campaign editor."
+msgstr ""
+"utm_campaign, kampanya düzenleyicisinde kampanya başına geçersiz kılınabilen"
+" kampanya başlığı bilgisidir."
+
+msgid "utm_medium"
+msgstr "utm_medium"
+
+msgid "utm_source"
+msgstr "utm_source"
+
+msgid "within the last"
+msgstr "son içinde"
+
+msgid "In grace period"
+msgstr "Ek süre içinde"
+
+msgid "Suspended"
+msgstr "Askıya alındı"
+
+msgid "Invalid licence"
+msgstr "Geçersiz lisans"
+
+msgid "Not activated"
+msgstr "Etkinleştirilmedi"
+
+msgid "Licence status: %s"
+msgstr "Lisans durumu: %s"
+
+msgid "Plan: %s"
+msgstr "Planı: %s"
+
+msgid ""
+"No licence has been activated on this site yet, so there is no expiry date "
+"to count down."
+msgstr ""
+"Bu sitede henüz hiçbir lisans etkinleştirilmedi, dolayısıyla geri sayılacak "
+"bir son kullanma tarihi yok."
+
+msgid "The licence expired on %s."
+msgstr "Lisansın süresi %s tarihinde sona erdi."
+
+msgid "Grace period ends on %s."
+msgstr "Yetkisiz kullanım süresi %s tarihinde sona eriyor."
+
+msgid "Licence expires on %s."
+msgstr "Lisansın süresi %s tarihinde sona erer."
+
+msgid "Licence expired on %s."
+msgstr "Lisansın süresi %s tarihinde sona erdi."
+
+msgid "Lifetime licence: it does not expire."
+msgstr "Ömür boyu lisans: Süresi dolmaz."
+
+msgid "Sites in use: %1$d of %2$d"
+msgstr "Kullanılan siteler: %1$d / %2$d"
+
+msgid "Sites in use: %d (unlimited plan)"
+msgstr "Kullanılan siteler: %d (sınırsız plan)"
+
+msgid "Expired"
+msgstr "Süresi dolmuş"
+
+msgid "Cancelled"
+msgstr "İptal edildi"
+
+msgid "Revoked"
+msgstr "İptal edildi"
+
+msgid "day remaining"
+msgid_plural "days remaining"
+msgstr[0] "kalan gün"
+msgstr[1] "kalan gün sayısı"
+
+msgid "day of grace remaining"
+msgid_plural "days of grace remaining"
+msgstr[0] "kalan lütuf günü"
+msgstr[1] "kalan lütuf günleri"

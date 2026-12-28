@@ -1,351 +1,433 @@
 /**
- * MAILPN - Tutorial Onboarding Styles
- *
- * @package MAILPN
- * @since 1.0.0
+ * PN suite onboarding (shared pattern, generated from the BasePN seed).
+ * Only the step content, the suite list and the navigation are styled
+ * here; the popup shell itself comes from the plugin's popups styles.
  */
 
-/* Tutorial Overlay */
-.mailpn-tutorial-overlay {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba(0, 0, 0, 0.7);
-  z-index: 999998;
-  display: none;
+.mailpn-onboarding-progress {
+	margin: 0 0 8px;
+	font-size: 12px;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	opacity: 0.65;
 }
 
-/* Spotlight Effect */
-.mailpn-tutorial-spotlight {
-  position: fixed;
-  border: 3px solid var(--mailpn-color-main, #b84a00);
-  border-radius: 8px;
-  box-shadow: 0 0 0 9999px rgba(0, 0, 0, 0.35), 0 0 30px rgba(184, 74, 0, 0.9);
-  pointer-events: none;
-  z-index: 999999;
-  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-  display: none;
+.mailpn-onboarding-step h2 {
+	margin: 0 0 10px;
 }
 
-/* Tutorial Box */
-.mailpn-tutorial-box {
-  position: fixed;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  background: #ffffff;
-  border-radius: 12px;
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
-  z-index: 1000000;
-  max-width: 420px;
-  width: 90%;
-  max-height: 65vh;
-  display: flex;
-  flex-direction: column;
-  animation: mailpnTutorialSlideIn 0.3s ease-out;
+.mailpn-onboarding-points {
+	list-style: none;
+	margin: 14px 0 4px;
+	padding: 0;
 }
 
-@keyframes mailpnTutorialSlideIn {
-  from {
-    opacity: 0;
-    transform: translate(-50%, -45%);
-  }
-  to {
-    opacity: 1;
-    transform: translate(-50%, -50%);
-  }
+.mailpn-onboarding-points li {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin: 0 0 8px;
 }
 
-/* Tutorial Step */
-.mailpn-tutorial-step {
-  display: none;
-  overflow-y: auto;
+.mailpn-onboarding-points .material-icons-outlined {
+	font-size: 19px;
 }
 
-/* Tutorial Header */
-.mailpn-tutorial-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 20px 20px 14px;
-  border-bottom: 1px solid #e5e5e5;
-  flex-shrink: 0;
-  cursor: move;
-  user-select: none;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
+.mailpn-onboarding-actions {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin-top: 20px;
 }
 
-.mailpn-tutorial-header h2 {
-  margin: 0;
-  font-size: 18px;
-  font-weight: 600;
-  color: #1d2327;
+.mailpn-onboarding-actions [data-mailpn-ob-skip] {
+	margin-right: auto;
 }
 
-.mailpn-tutorial-skip {
-  background: none;
-  border: none;
-  color: #787c82;
-  cursor: pointer;
-  padding: 4px;
-  border-radius: 4px;
-  transition: all 0.2s ease;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+.mailpn-onboarding-suite {
+	margin-top: 16px;
+	max-height: 46vh;
+	overflow-y: auto;
 }
 
-.mailpn-tutorial-skip:hover {
-  background: #f0f0f1;
-  color: #1d2327;
+.mailpn-onboarding-suite-item {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 10px 0;
+	border-top: 1px solid rgba(127, 127, 127, 0.25);
 }
 
-.mailpn-tutorial-skip .material-icons-outlined {
-  font-size: 20px;
+.mailpn-onboarding-suite-info {
+	flex: 1 1 auto;
+	min-width: 0;
 }
 
-/* Tutorial Content */
-.mailpn-tutorial-content {
-  padding: 20px;
-  overflow-y: auto;
-  flex: 1;
-  min-height: 0;
+.mailpn-onboarding-suite-info p {
+	margin: 3px 0 0;
+	opacity: 0.75;
 }
 
-.mailpn-tutorial-content p {
-  margin: 0 0 16px;
-  font-size: 14px;
-  line-height: 1.6;
-  color: #50575e;
+.mailpn-onboarding-badge {
+	display: inline-block;
+	margin-left: 8px;
+	padding: 1px 8px;
+	border: 1px solid currentColor;
+	border-radius: 999px;
+	font-size: 11px;
+	vertical-align: middle;
+	white-space: nowrap;
 }
 
-.mailpn-tutorial-content p:last-child {
-  margin-bottom: 0;
+.mailpn-onboarding-badge-active {
+	color: #1a7f37;
 }
 
-/* Tutorial Features List */
-.mailpn-tutorial-features {
-  list-style: none;
-  padding: 0;
-  margin: 16px 0 0;
+.mailpn-onboarding-badge-installed {
+	color: #9a6700;
 }
 
-.mailpn-tutorial-features li {
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
-  padding: 8px 0;
-  font-size: 14px;
-  color: #50575e;
+.mailpn-onboarding-badge-available {
+	opacity: 0.6;
 }
 
-.mailpn-tutorial-features li .material-icons-outlined {
-  font-size: 20px;
-  color: var(--mailpn-color-main, #b84a00);
-  flex-shrink: 0;
-  margin-top: 2px;
+.mailpn-onboarding-badge-self {
+	opacity: 0.6;
 }
 
-/* Tutorial Tip */
-.mailpn-tutorial-tip {
-  background: #f0f6fc;
-  border: 1px solid #d0e4f7;
-  border-radius: 6px;
-  padding: 12px;
-  margin-top: 16px;
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
+.mailpn-onboarding-done .material-icons-outlined {
+	color: #1a7f37;
+	font-size: 22px;
 }
 
-.mailpn-tutorial-tip .material-icons-outlined {
-  font-size: 20px;
-  color: #0073aa;
-  flex-shrink: 0;
-  margin-top: 2px;
+.mailpn-onboarding-error {
+	color: #b3261e;
+	opacity: 1 !important;
 }
 
-.mailpn-tutorial-tip strong {
-  display: block;
-  margin-bottom: 4px;
-  color: #0073aa;
+.mailpn-onboarding-spinner {
+	display: inline-block;
+	width: 12px;
+	height: 12px;
+	border: 2px solid currentColor;
+	border-top-color: transparent;
+	border-radius: 50%;
+	vertical-align: -2px;
+	animation: mailpn-onboarding-spin 0.8s linear infinite;
 }
 
-/* Tutorial Content Scrollbar */
-.mailpn-tutorial-content::-webkit-scrollbar {
-  width: 6px;
+@keyframes mailpn-onboarding-spin {
+	to {
+		transform: rotate(360deg);
+	}
 }
 
-.mailpn-tutorial-content::-webkit-scrollbar-track {
-  background: #f0f0f1;
-  border-radius: 3px;
+/* The suite popup pattern pads its content only vertically, so the
+   onboarding body brings its own horizontal padding: nothing in the
+   tour touches or overflows the popup edges. */
+.mailpn-popup-content > .mailpn-onboarding-body {
+	padding: 0 28px;
 }
 
-.mailpn-tutorial-content::-webkit-scrollbar-thumb {
-  background: #c3c4c7;
-  border-radius: 3px;
-  transition: all 0.2s;
+.mailpn-onboarding-progressbar {
+	height: 6px;
+	margin: 0 0 18px;
+	border-radius: 999px;
+	background: rgba(127, 127, 127, 0.25);
+	overflow: hidden;
 }
 
-.mailpn-tutorial-content::-webkit-scrollbar-thumb:hover {
-  background: var(--mailpn-color-main, #b84a00);
+.mailpn-onboarding-progressbar-fill {
+	height: 100%;
+	border-radius: 999px;
+	background: #2271b1;
+	transition: width 0.25s ease;
 }
 
-/* Tutorial Footer */
-.mailpn-tutorial-footer {
-  padding: 14px 20px 20px;
-  border-top: 1px solid #e5e5e5;
-  flex-shrink: 0;
+/* Icon navigation with tooltips (replaces the old text buttons). */
+.mailpn-onboarding-nav {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 40px;
+	height: 40px;
+	padding: 0;
+	border: 1px solid rgba(127, 127, 127, 0.4);
+	border-radius: 50%;
+	background: transparent;
+	color: inherit;
+	cursor: pointer;
 }
 
-/* Tutorial Progress */
-.mailpn-tutorial-progress {
-  margin-bottom: 16px;
+/* The hidden attribute must always win over the button display. */
+.mailpn-onboarding-nav[hidden] {
+	display: none !important;
 }
 
-.mailpn-tutorial-progress-text {
-  display: block;
-  font-size: 12px;
-  color: #787c82;
-  margin-bottom: 8px;
-  font-weight: 500;
+.mailpn-onboarding-nav:hover {
+	background: rgba(127, 127, 127, 0.12);
 }
 
-.mailpn-tutorial-progress-bar {
-  height: 4px;
-  background: #e5e5e5;
-  border-radius: 2px;
-  overflow: hidden;
+.mailpn-onboarding-nav:disabled {
+	opacity: 0.45;
+	cursor: default;
 }
 
-.mailpn-tutorial-progress-fill {
-  height: 100%;
-  background: var(--mailpn-bg-color-main, #b84a00);
-  border-radius: 2px;
-  transition: width 0.4s ease;
+.mailpn-onboarding-nav .material-icons-outlined {
+	font-size: 20px;
+	pointer-events: none;
 }
 
-/* Tutorial Navigation */
-.mailpn-tutorial-navigation {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
+.mailpn-onboarding-nav::after {
+	content: attr(data-mailpn-ob-tip);
+	position: absolute;
+	bottom: calc(100% + 8px);
+	left: 50%;
+	transform: translateX(-50%);
+	padding: 4px 8px;
+	border-radius: 4px;
+	background: #1d2327;
+	color: #ffffff;
+	font-size: 12px;
+	line-height: 1.3;
+	white-space: nowrap;
+	opacity: 0;
+	pointer-events: none;
+	transition: opacity 0.15s ease;
+	z-index: 5;
 }
 
-.mailpn-tutorial-next,
-.mailpn-tutorial-prev,
-.mailpn-tutorial-finish {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  white-space: nowrap;
+.mailpn-onboarding-nav:hover::after,
+.mailpn-onboarding-nav:focus-visible::after {
+	opacity: 1;
 }
 
-.mailpn-tutorial-next .material-icons-outlined,
-.mailpn-tutorial-prev .material-icons-outlined,
-.mailpn-tutorial-finish .material-icons-outlined {
-  font-size: 18px;
+/* Real settings fields inside the steps. */
+.mailpn-onboarding-fields {
+	margin-top: 16px;
 }
 
-.mailpn-tutorial-prev {
-  margin-right: auto;
+.mailpn-onboarding-field {
+	margin: 0 0 12px;
 }
 
-/* Responsive */
-
-/* Medium screens (tablet/laptop with sidebar) */
-@media screen and (max-width: 1200px) {
-  .mailpn-tutorial-box {
-    /* Center on medium screens by default, but allow dragging */
-    max-width: 420px;
-    width: calc(100% - 40px);
-    max-height: 70vh;
-  }
-
-  .mailpn-tutorial-spotlight {
-    /* Hide spotlight on medium screens for better visibility */
-    display: none !important;
-  }
+.mailpn-onboarding-field > label {
+	display: block;
+	margin: 0 0 5px;
+	font-weight: 600;
 }
 
-/* Small screens (mobile) */
-@media screen and (max-width: 768px) {
-  .mailpn-tutorial-box {
-    max-width: calc(100% - 32px);
-    max-height: 75vh;
-  }
-
-  .mailpn-tutorial-spotlight {
-    display: none !important;
-  }
-
-  .mailpn-tutorial-header {
-    padding: 16px 16px 12px;
-  }
-
-  .mailpn-tutorial-header h2 {
-    font-size: 17px;
-  }
-
-  .mailpn-tutorial-content {
-    padding: 16px;
-  }
-
-  .mailpn-tutorial-footer {
-    padding: 12px 16px 16px;
-  }
-
-  .mailpn-tutorial-navigation {
-    flex-direction: column;
-    align-items: stretch;
-  }
-
-  .mailpn-tutorial-prev {
-    order: 2;
-    margin-right: 0;
-  }
-
-  .mailpn-tutorial-next,
-  .mailpn-tutorial-finish {
-    order: 1;
-  }
+.mailpn-onboarding-field input[type="text"],
+.mailpn-onboarding-field input[type="email"],
+.mailpn-onboarding-field input[type="url"],
+.mailpn-onboarding-field input[type="number"],
+.mailpn-onboarding-field input[type="password"],
+.mailpn-onboarding-field select {
+	width: 100%;
+	max-width: 420px;
 }
 
-/* Extra small screens */
+.mailpn-onboarding-field .mailpn-onboarding-toggle {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin: 0;
+	font-weight: 400;
+	cursor: pointer;
+}
+
+.mailpn-onboarding-hint {
+	margin: 4px 0 0;
+	font-size: 12px;
+	opacity: 0.7;
+}
+
+/* ---------- Setup hub: configuration status blocks ---------- */
+.mailpn-config-blocks {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+	gap: 16px;
+	margin-bottom: 24px;
+}
+.mailpn-config-block {
+	background: #fff;
+	padding: 10px;
+	border-radius: 8px;
+	border: 1px solid #ddd;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, .1);
+	transition: all .3s ease;
+	position: relative;
+	overflow: visible;
+}
+.mailpn-config-block:hover { box-shadow: 0 4px 12px rgba(0, 0, 0, .15); }
+.mailpn-config-block .mailpn-config-block-dot {
+	position: absolute;
+	top: -5px;
+	right: 5px;
+	width: 15px;
+	height: 15px;
+	border-radius: 50%;
+	z-index: 1;
+}
+.mailpn-config-block-dot-active { background-color: #00a32a; box-shadow: 0 0 0 2px rgba(0, 163, 42, .2); }
+.mailpn-config-block-dot-inactive { background-color: #d63638; box-shadow: 0 0 0 2px rgba(214, 54, 56, .2); }
+.mailpn-config-block-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	cursor: pointer;
+	user-select: none;
+	padding: 6px 4px;
+}
+.mailpn-config-block-title {
+	font-size: 14px;
+	font-weight: 600;
+	margin: 0;
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+.mailpn-config-block-title i { font-size: 20px; color: #787c82; }
+.mailpn-config-block-arrow { font-size: 20px; color: #a7aaad; transition: transform .2s; }
+.mailpn-config-block-body { display: none; padding: 10px 4px 4px; }
+.mailpn-config-block-item {
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-start;
+	padding: 6px 0;
+	border-bottom: 1px solid #f0f0f1;
+}
+.mailpn-config-block-label { font-size: 13px; font-weight: 500; }
+.mailpn-config-block-value { font-size: 13px; text-align: right; }
+.mailpn-config-block-value-muted { color: #a7aaad; font-style: italic; }
+.mailpn-config-block-desc { font-size: 13px; margin: 8px 0; }
+@media (max-width: 600px) {
+	.mailpn-config-blocks { grid-template-columns: 1fr; }
+}
+
+/* ---------- Setup hub: Quick Setup card ---------- */
+.mailpn-quick-setup {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+	padding: 24px;
+	border: 1px solid #dcdcde;
+	border-radius: 12px;
+	margin-bottom: 30px;
+	position: relative;
+}
+.mailpn-quick-setup-icon {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+	color: inherit;
+	opacity: .7;
+}
+.mailpn-quick-setup-icon .material-icons-outlined { font-size: 30px; }
+.mailpn-quick-setup-info { flex: 1; min-width: 0; }
+.mailpn-quick-setup-title { font-weight: 600; font-size: 15px; margin-bottom: 4px; }
+.mailpn-quick-setup-desc { font-size: 13px; }
+.mailpn-quick-setup-notice { margin-top: 10px; font-size: 13px; }
+.mailpn-quick-setup-action { flex-shrink: 0; }
+.mailpn-quick-setup-close {
+	position: absolute;
+	top: 8px;
+	right: 8px;
+	background: transparent;
+	border: 0;
+	padding: 4px;
+	cursor: pointer;
+	color: inherit;
+	opacity: .6;
+	line-height: 1;
+}
+.mailpn-quick-setup-close:hover { opacity: 1; }
+.mailpn-quick-setup-close .material-icons-outlined { font-size: 20px; }
 @media screen and (max-width: 600px) {
-  .mailpn-tutorial-box {
-    max-width: calc(100% - 24px);
-    max-height: 80vh;
-    margin: 12px;
-  }
-
-  .mailpn-tutorial-header h2 {
-    font-size: 16px;
-  }
-
-  .mailpn-tutorial-content {
-    padding: 14px;
-  }
-
-  .mailpn-tutorial-features li {
-    font-size: 13px;
-  }
-
-  .mailpn-tutorial-tip {
-    font-size: 13px;
-  }
+	.mailpn-quick-setup { flex-wrap: wrap; gap: 12px; }
+	.mailpn-quick-setup-action { width: 100%; text-align: right; }
 }
-/* pn-suite-tutorial-scroll-fix-20261220: internal scroll for the tutorial body. The step scrolls
-   inside the box while the header and footer stay pinned (sticky), so
-   the bottom options are always reachable, also on mobile. */
-.mailpn-tutorial-box { overflow: hidden; }
-.mailpn-tutorial-step { flex: 1 1 auto; min-height: 0; max-height: 100%; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; scrollbar-width: thin; }
-.mailpn-tutorial-header { position: sticky; top: 0; z-index: 3; background: #ffffff; flex-shrink: 0; }
-.mailpn-tutorial-footer { position: sticky; bottom: 0; z-index: 3; background: #ffffff; flex-shrink: 0; }
-.mailpn-tutorial-content { overflow: visible; flex: none; min-height: 0; }
-@media screen and (max-width: 768px) { .mailpn-tutorial-box { max-height: calc(100dvh - 24px); } }
+
+/* The Configure action of a status block: aligned to the right of
+   the block body, and a transparent text button like the rest of
+   the suite's actions. */
+.mailpn-config-block-actions { margin: 10px 0 2px; text-align: right; }
+/* Configure stays a transparent text button in the plugin colour in
+   every state. The base .mailpn-btn rule paints white text for the
+   filled button; over the transparent background that left the label
+   invisible on the white card until hover, so the colour, the full
+   transparency and the visibility are all pinned here. */
+.mailpn-config-block-configure,
+.mailpn-config-block-configure:visited {
+	background: transparent!important;
+	background-color: transparent!important;
+	border: none!important;
+	box-shadow: none!important;
+	text-shadow: none!important;
+	color: var(--mailpn-color-main)!important;
+	text-decoration: none!important;
+	opacity: 1!important;
+	visibility: visible!important;
+}
+.mailpn-config-block-configure:hover,
+.mailpn-config-block-configure:focus,
+.mailpn-config-block-configure:active {
+	background: transparent!important;
+	background-color: transparent!important;
+	border: none!important;
+	box-shadow: none!important;
+	text-shadow: none!important;
+	color: var(--mailpn-color-main)!important;
+	text-decoration: underline!important;
+	opacity: 1!important;
+	visibility: visible!important;
+}
+
+/* ---------- Rating block (settings screen, once per admin) ---------- */
+.mailpn-rating {
+	display: flex;
+	align-items: flex-start;
+	gap: 20px;
+	padding: 24px;
+	border: 1px solid #dcdcde;
+	border-radius: 12px;
+	margin-bottom: 30px;
+	background: #fff;
+}
+.mailpn-rating-icon {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+	color: #e6a817;
+}
+.mailpn-rating-icon .material-icons-outlined { font-size: 30px; }
+.mailpn-rating-main { flex: 1; min-width: 0; }
+.mailpn-rating-title { font-weight: 600; font-size: 15px; margin: 0 0 4px; }
+.mailpn-rating-desc { font-size: 13px; margin: 0 0 10px; }
+.mailpn-rating-stars { display: flex; gap: 2px; }
+.mailpn-rating-star {
+	background: transparent;
+	border: 0;
+	padding: 4px;
+	cursor: pointer;
+	line-height: 1;
+	color: #e6a817;
+}
+.mailpn-rating-star .material-icons-outlined { font-size: 30px; }
+.mailpn-rating-star:focus-visible {
+	outline: 2px solid #2271b1;
+	outline-offset: 2px;
+	border-radius: 4px;
+}
+.mailpn-rating-feedback { margin-top: 12px; }
+.mailpn-rating-label { display: block; font-size: 13px; margin-bottom: 6px; }
+.mailpn-rating-textarea { width: 100%; max-width: 640px; }
+.mailpn-rating-actions { margin-top: 8px; }
+.mailpn-rating-notice { margin-top: 10px; font-size: 13px; }
+.mailpn-rating-error { margin-top: 10px; font-size: 13px; color: #b32d2e; }
+@media screen and (max-width: 600px) {
+	.mailpn-rating { flex-wrap: wrap; gap: 12px; }
+}

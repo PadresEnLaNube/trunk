@@ -767,7 +767,7 @@ msgstr ""
 " ou Aucun), 5) Si votre serveur nécessite une authentification, activez "
 "« Authentification SMTP » et saisissez votre nom d'utilisateur et votre mot "
 "de passe (pour Gmail, vous devez utiliser un mot de passe d'application, et "
-"non votre mot de passe habituel), 6) Définissez éventuellement l'e-mail "
+"non votre mot de passe habituel), 6) Définissez, le cas échéant, l'e-mail "
 "d'expédition et le nom d'expéditeur qui apparaîtront comme expéditeur. Après"
 " la configuration, testez vos réglages en envoyant un e-mail de test."
 
@@ -8072,3 +8072,80 @@ msgstr "utm_source"
 #: includes/class-mailpn-phase2.php:1747
 msgid "within the last"
 msgstr "au cours des derniers"
+
+msgid "Cancelled"
+msgstr "Annulé"
+
+msgid "Expired"
+msgstr "Expirée"
+
+msgid "Grace period ends on %s."
+msgstr "La période de grâce se termine le %s."
+
+msgid "In grace period"
+msgstr "En période de grâce"
+
+msgid "Invalid licence"
+msgstr "Licence invalide"
+
+msgid "Licence expired on %s."
+msgstr "La licence a expiré le %s."
+
+msgid "Licence expires on %s."
+msgstr "La licence expire le %s."
+
+msgid "Licence status: %s"
+msgstr "Statut de la licence : %s"
+
+msgid "Lifetime licence: it does not expire."
+msgstr "Licence à vie : elle n'expire pas."
+
+msgid ""
+"No licence has been activated on this site yet, so there is no expiry date "
+"to count down."
+msgstr ""
+"Aucune licence n'a encore été activée sur ce site, il n'y a donc aucune date"
+" d'expiration à décompter."
+
+msgid "Not activated"
+msgstr "Non activée"
+
+msgid "Plan: %s"
+msgstr "Plan : %s"
+
+msgid "Read"
+msgstr "Lu"
+
+msgid "Revoked"
+msgstr "Révoquée"
+
+msgid "See less"
+msgstr "Voir moins"
+
+msgid "See more"
+msgstr "Voir plus"
+
+msgid "Sites in use: %1$d of %2$d"
+msgstr "Sites utilisés : %1$d sur %2$d"
+
+msgid "Sites in use: %d (unlimited plan)"
+msgstr "Sites utilisés : %d (formule illimitée)"
+
+msgid "Suspended"
+msgstr "Suspendue"
+
+msgid "The licence expired on %s."
+msgstr "La licence a expiré le %s."
+
+msgid "Unread"
+msgstr "Non lu"
+
+msgid "day of grace remaining"
+msgid_plural "days of grace remaining"
+msgstr[0] "jour de grâce restant"
+msgstr[1] "jours de grâce restants"
+
+msgid "day remaining"
+msgid_plural "days remaining"
+msgstr[0] "jour restant"
+msgstr[1] "jours restants"

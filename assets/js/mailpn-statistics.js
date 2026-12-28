@@ -1,6 +1,52 @@
 (function($) {
     'use strict';
 
+    // Corporate colors configured in the plugin settings, localized by
+    // PHP (mailpn_statistics_ajax.colors); the fallbacks are the same
+    // defaults the settings fields ship with.
+    function mailpnStatsColors() {
+        var fallback = { main: '#86b3ac', alt: '#6a9a94', blue: '#86b3ac', green: '#86b3ac' };
+        var configured = (typeof mailpn_statistics_ajax !== 'undefined' && mailpn_statistics_ajax.colors) || {};
+        var colors = {};
+        Object.keys(fallback).forEach(function(key) {
+            colors[key] = /^#[0-9a-fA-F]{6}$/.test(configured[key] || '') ? configured[key] : fallback[key];
+        });
+        return colors;
+    }
+
+    function mailpnHexToRgba(hex, alpha) {
+        var r = parseInt(hex.substring(1, 3), 16);
+        var g = parseInt(hex.substring(3, 5), 16);
+        var b = parseInt(hex.substring(5, 7), 16);
+        return 'rgba(' + r + ', ' + g + ', ' + b + ', ' + alpha + ')';
+    }
+
+    function mailpnEscapeHtml(text) {
+        return String(text).replace(/[&<>"']/g, function(ch) {
+            return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch];
+        });
+    }
+
+    // Wrap a long URL into lines of at most ~34 chars, breaking on
+    // slashes where possible, so a chart axis can show the full URL
+    // across several lines instead of a truncated label.
+    function mailpnWrapUrl(url) {
+        var parts = String(url).split(/(?<=[/&?=_-])/);
+        var lines = [];
+        var line = '';
+        parts.forEach(function(part) {
+            while (part.length > 34) {
+                if (line) { lines.push(line); line = ''; }
+                lines.push(part.substring(0, 34));
+                part = part.substring(34);
+            }
+            if ((line + part).length > 34) { lines.push(line); line = part; }
+            else { line += part; }
+        });
+        if (line) { lines.push(line); }
+        return lines;
+    }
+
     window.MAILPN_Statistics = {
         init: function() {
             this.bindEvents();
@@ -57,6 +103,7 @@
         },
 
         renderStatistics: function(data) {
+            var colors = mailpnStatsColors();
             var content = $('#mailpn-statistics-content');
             
             // Create statistics HTML
@@ -65,30 +112,30 @@
             // Summary cards
             html += '<div class="mailpn-statistics-summary">';
             html += '<div class="mailpn-stat-card">';
-            html += '<div class="mailpn-stat-card-icon"><i class="material-icons-outlined">email</i></div>';
+            html += '<div class="mailpn-stat-card-icon" style="background:' + colors.main + '"><i class="material-icons-outlined">email</i></div>';
             html += '<div class="mailpn-stat-card-content">';
-            html += '<div class="mailpn-stat-card-number">' + data.total_emails + '</div>';
+            html += '<div class="mailpn-stat-card-number" style="color:' + colors.main + '">' + data.total_emails + '</div>';
             html += '<div class="mailpn-stat-card-label">' + mailpn_statistics_ajax.i18n.total_emails + '</div>';
             html += '</div></div>';
             
             html += '<div class="mailpn-stat-card">';
-            html += '<div class="mailpn-stat-card-icon"><i class="material-icons-outlined">visibility</i></div>';
+            html += '<div class="mailpn-stat-card-icon" style="background:' + colors.main + '"><i class="material-icons-outlined">visibility</i></div>';
             html += '<div class="mailpn-stat-card-content">';
-            html += '<div class="mailpn-stat-card-number">' + data.opened_emails + '</div>';
+            html += '<div class="mailpn-stat-card-number" style="color:' + colors.main + '">' + data.opened_emails + '</div>';
             html += '<div class="mailpn-stat-card-label">' + mailpn_statistics_ajax.i18n.opened_emails + '</div>';
             html += '</div></div>';
             
             html += '<div class="mailpn-stat-card">';
-            html += '<div class="mailpn-stat-card-icon"><i class="material-icons-outlined">trending_up</i></div>';
+            html += '<div class="mailpn-stat-card-icon" style="background:' + colors.main + '"><i class="material-icons-outlined">trending_up</i></div>';
             html += '<div class="mailpn-stat-card-content">';
-            html += '<div class="mailpn-stat-card-number">' + data.open_rate + '%</div>';
+            html += '<div class="mailpn-stat-card-number" style="color:' + colors.main + '">' + data.open_rate + '%</div>';
             html += '<div class="mailpn-stat-card-label">' + mailpn_statistics_ajax.i18n.open_rate + '</div>';
             html += '</div></div>';
             
             html += '<div class="mailpn-stat-card">';
-            html += '<div class="mailpn-stat-card-icon"><i class="material-icons-outlined">link</i></div>';
+            html += '<div class="mailpn-stat-card-icon" style="background:' + colors.main + '"><i class="material-icons-outlined">link</i></div>';
             html += '<div class="mailpn-stat-card-content">';
-            html += '<div class="mailpn-stat-card-number">' + data.total_clicks + '</div>';
+            html += '<div class="mailpn-stat-card-number" style="color:' + colors.main + '">' + data.total_clicks + '</div>';
             html += '<div class="mailpn-stat-card-label">' + mailpn_statistics_ajax.i18n.total_clicks + '</div>';
             html += '</div></div>';
             html += '</div>';
@@ -128,7 +175,7 @@
                 
                 sortedUrls.forEach(function(url) {
                     html += '<tr>';
-                    html += '<td>' + (url.length > 50 ? url.substring(0, 50) + '...' : url) + '</td>';
+                    html += '<td class="mailpn-click-url">' + mailpnEscapeHtml(url) + '</td>';
                     html += '<td>' + data.clicks_by_url[url] + '</td>';
                     html += '</tr>';
                 });
@@ -146,6 +193,7 @@
         },
 
         renderCharts: function(data) {
+            var colors = mailpnStatsColors();
             // Sent vs Opened chart
             if (document.getElementById('mailpn-sent-opened-chart')) {
                 var sentOpenedCtx = document.getElementById('mailpn-sent-opened-chart').getContext('2d');
@@ -173,14 +221,14 @@
                         datasets: [{
                             label: mailpn_statistics_ajax.i18n.sent_emails,
                             data: sentData,
-                            borderColor: '#0073aa',
-                            backgroundColor: 'rgba(0, 115, 170, 0.1)',
+                            borderColor: colors.blue,
+                            backgroundColor: mailpnHexToRgba(colors.blue, 0.1),
                             tension: 0.1
                         }, {
                             label: mailpn_statistics_ajax.i18n.opened_emails,
                             data: openedData,
-                            borderColor: '#46b450',
-                            backgroundColor: 'rgba(70, 180, 80, 0.1)',
+                            borderColor: colors.green,
+                            backgroundColor: mailpnHexToRgba(colors.green, 0.1),
                             tension: 0.1
                         }]
                     },
@@ -206,31 +254,46 @@
                 var clickCounts = urls.map(function(url) {
                     return data.clicks_by_url[url];
                 });
-                
-                // Truncate long URLs for display
-                var displayUrls = urls.map(function(url) {
-                    return url.length > 30 ? url.substring(0, 30) + '...' : url;
-                });
-                
+
+                // Full URLs as labels: the axis wraps them across lines
+                // and the tooltip always carries the complete URL.
                 new Chart(clicksCtx, {
                     type: 'bar',
                     data: {
-                        labels: displayUrls,
+                        labels: urls,
                         datasets: [{
                             label: mailpn_statistics_ajax.i18n.clicks,
                             data: clickCounts,
-                            backgroundColor: '#0073aa',
-                            borderColor: '#005a87',
+                            backgroundColor: colors.main,
+                            borderColor: colors.alt,
                             borderWidth: 1
                         }]
                     },
                     options: {
                         responsive: true,
                         scales: {
+                            x: {
+                                ticks: {
+                                    autoSkip: false,
+                                    maxRotation: 0,
+                                    callback: function(value) {
+                                        return mailpnWrapUrl(urls[value]);
+                                    }
+                                }
+                            },
                             y: {
                                 beginAtZero: true,
                                 ticks: {
                                     stepSize: 1
+                                }
+                            }
+                        },
+                        plugins: {
+                            tooltip: {
+                                callbacks: {
+                                    title: function(items) {
+                                        return items.length ? urls[items[0].dataIndex] : '';
+                                    }
                                 }
                             }
                         }

@@ -1,0 +1,5733 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Filkers WooCommerce Marketing\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-07-31 14:12+0000\n"
+"PO-Revision-Date: 2026-12-28 07:00+0100\n"
+"Last-Translator: \n"
+"Language-Team: Español\n"
+"Language: bn_BD\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Domain: filkers\n"
+"X-Generator: PN suite i18n batch (machine first pass) 2026-12-28\n"
+"X-Loco-Version: 2.8.9; wp-7.1.2; php-8.3.33\n"
+
+msgid "\""
+msgstr "\""
+
+msgid "%d click"
+msgid_plural "%d clicks"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "%d day ago"
+msgid_plural "%d days ago"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "%d days"
+msgstr ""
+
+msgid "%d emails pending in queue"
+msgstr ""
+
+msgid "%d error occurred during sending."
+msgid_plural "%d errors occurred during sending."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "%d hour ago"
+msgid_plural "%d hours ago"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "%d hours"
+msgstr ""
+
+msgid "%d min"
+msgstr ""
+
+msgid "%d minute ago"
+msgid_plural "%d minutes ago"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "%d month"
+msgid_plural "%d months"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "%d recipients"
+msgstr ""
+
+msgid "%d sent"
+msgstr ""
+
+msgid "%d user"
+msgid_plural "%d users"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "%d user(s) have been assigned the %s role."
+msgstr ""
+
+msgid "%d user(s) have been removed from the %s role."
+msgstr ""
+
+msgid "%d week"
+msgid_plural "%d weeks"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "%s hour"
+msgid_plural "%s hours"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "%s minute"
+msgid_plural "%s minutes"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "%s slug"
+msgstr ""
+
+msgid "(dynamic)"
+msgstr "(ডিনামিক)"
+
+msgid "(from mail template)"
+msgstr "(আধুনিক টেমপ্লেট থেকে)"
+
+msgid "... and %d more"
+msgstr ""
+
+msgid "1 year"
+msgstr "১ বছর"
+
+msgid "24 h"
+msgstr "২৪ ঘন্টা"
+
+msgid "30 days"
+msgstr "৩০ দিন"
+
+msgid "7 days"
+msgstr "৭ দিন"
+
+msgid "[%s] Email sending stopped due to consecutive errors"
+msgstr ""
+
+msgid "Abandoned Cart"
+msgstr "পরিত্যাক্ত কার্ট"
+
+msgid "Abandoned cart email"
+msgstr "পরিত্যাক্ত কারটে ই-মেইল"
+
+msgid "Accept and resend"
+msgstr "স্বীকার এবং পাঠানো হবে"
+
+msgid "Account verification code"
+msgstr "অ্যাকাউন্টের কোড যাচাই করুন"
+
+msgid "Action"
+msgstr "কাজ"
+
+msgid "Actions"
+msgstr "কাজ"
+
+msgid "Activate"
+msgstr "সক্রিয় করুন"
+
+msgid "Activating..."
+msgstr "কর্ম চলছে..."
+
+msgid "Active"
+msgstr "সক্রিয়"
+
+msgid "Active — triggered automatically by events."
+msgstr "সক্রিয় — ঘটনার দ্বারা স্বয়ংক্রিয়ভাবে পরিচালিত ।"
+
+msgid ""
+"Add a TXT record to your DNS: \"v=spf1 mx a ~all\" or contact your hosting "
+"provider to configure SPF."
+msgstr ""
+"আপনার DNS-এ একটি CLLE রেকর্ড যোগ করুন: \"v= Ifffsf1 mx\" or alleries allerss"
+" fileferies কনফিগার করতে অথবা SPFPer পরিসেবা ব্যবহার করুন।"
+
+msgid "Add audio"
+msgstr "অডিও যোগ করুন"
+
+msgid "Add audios"
+msgstr "অডিও যোগ করুন"
+
+msgid "Add custom CSS rules for the plugin front-end elements."
+msgstr ""
+"প্লাগ- ইন সংক্রান্ত পূর্ববর্তী তথ্যের জন্য স্বনির্বাচিত CSS নিয়ম যোগ করুন ।"
+
+msgid "Add element"
+msgstr "উপাদান যোগ করো"
+
+msgid "Add file"
+msgstr "ফাইল যোগ করুন"
+
+msgid "Add files"
+msgstr "ফাইল যোগ করুন"
+
+msgid "Add image"
+msgstr "ছবি যোগ করুন"
+
+msgid "Add images"
+msgstr "ছবি যোগ করুন"
+
+msgid "Add legal information and company details"
+msgstr "বৈধ তথ্য এবং কোম্পানির বিবরণ যোগ করুন"
+
+msgid "Add New Mail category"
+msgstr "নতুন মেইল বিভাগ যোগ করুন"
+
+msgid "Add new Mail record"
+msgstr "নতুন মেইল রেকর্ড করো"
+
+msgid "Add New Mail Record category"
+msgstr "নতুন মেইল রেকর্ডার যোগ করুন"
+
+msgid "Add new Mail template"
+msgstr "নতুন মেইল টেমপ্লেট তৈরি করো"
+
+msgid "Add video"
+msgstr "ভিডিও যোগ করুন"
+
+msgid "Add videos"
+msgstr "ভিডিও যোগ করুন"
+
+msgid "Advanced Header Analysis"
+msgstr "উচ্চ পর্যায়ের শীর্ষচরণ বিশ্লেষণ"
+
+msgid "Advanced Header Analysis (Optional)"
+msgstr "উচ্চ পর্যায়ের শীর্ষচরণ বিশ্লেষণ (প্রজেক্ট)"
+
+msgid "AJAX type not specified"
+msgstr "এভাএক্স ধরন নির্ধারিত হয়নি"
+
+msgid ""
+"All design changes are reflected instantly in both desktop and mobile views."
+msgstr ""
+"বিভিন্ন নকশার পরিবর্তন সঙ্গে সঙ্গে ডেস্কটপ ও মোবাইল ভিউতে প্রতিফলিত হয়েছে ।"
+
+msgid "All done! You have been unsubscribed."
+msgstr "সব শেষ! আপনি আন-সাবস্ক্রাইব করা হয়েছে!"
+
+msgid "All Mail categories"
+msgstr "সমস্ত মেইল"
+
+msgid "All Mail Record categories"
+msgstr "সব মেইল রেকর্ড করেই লেখা হবে"
+
+msgid "All Mail records"
+msgstr "সকল মেইল রেকর্ড"
+
+msgid "All Mail templates"
+msgstr "& সব বার্তা আবর্জনা ফোল্ডারে পাঠাও"
+
+msgid "All mail templates"
+msgstr "& বদলাও"
+
+msgid "All mail types"
+msgstr "সমস্ত মেইল লেখার ধরন"
+
+msgid "All rights reserved"
+msgstr "সংরক্ষিত"
+
+msgid "All time"
+msgstr "সব সময়"
+
+msgid "All users"
+msgstr "সকল ব্যবহারকারী"
+
+msgid "All-time trend"
+msgstr "সব সময় ধারা"
+
+msgid ""
+"Allow specific email addresses to receive emails even if their domain is "
+"excluded."
+msgstr ""
+"ই-মেইল ঠিকানা ব্যবহার করে ই-মেইল ঠিকানা প্রাপ্ত করা যাবে যদি তাদের ডোমেইন "
+"উপেক্ষা করা হয়।"
+
+msgid ""
+"Also there are new contents to be published in the future and sent by email."
+msgstr "ভবিষ্যতে এ ধরনের নতুন বিষয় প্রকাশিত হবে এবং ইমেইলে পাঠানো হবে।"
+
+msgid "Alternative background color"
+msgstr "বিকল্প পটভূমির রং"
+
+msgid "Alternative border color"
+msgstr "বিকল্প সীমানার রং"
+
+msgid "Alternative color"
+msgstr "বিকল্প রং"
+
+msgid "An error has occurred. Please try again in a few minutes."
+msgstr "ত্রুটি দেখা দিয়েছে। অনুগ্রহ করে পুনরায় প্রচেষ্টা করুন।"
+
+msgid "An error occurred while checking the Mail."
+msgstr "মেইল পরীক্ষা করার সময় একটি ত্রুটি দেখা দিয়েছে।"
+
+msgid "An error occurred while getting the errors list."
+msgstr "ত্রুটি দেখা দিয়েছে।"
+
+msgid "An error occurred while resending the errors."
+msgstr "সমস্যা উৎপন্ন হয়েছে"
+
+msgid "An error occurred while resending the mail."
+msgstr "বার্তা পাঠানোর সময় ত্রুটি দেখা দিয়েছে।"
+
+msgid "Analyze Headers"
+msgstr "হেডার প্রিন্ট করা হবে"
+
+msgid ""
+"Analyze your email configuration to ensure maximum deliverability and avoid "
+"spam filters. This tool checks DNS records (SPF, DKIM, DMARC), blacklists, "
+"and email content."
+msgstr ""
+"সর্বাধিক প্রয়োজনীয় কনফিগারেশন সনাক্ত ও স্প্যাম ফিল্টার এড়িয়ে যেতে আপনার "
+"ইমেইল কনফিগারেশন বিশ্লেষণ করুন। এই সরঞ্জামটি ডি.এম.পি, ডি.সি, ডি.এম., এবং "
+"ই-মেইল ঠিকানা চিহ্নিত করুন।"
+
+msgid "Analyzing email configuration..."
+msgstr "ই- মেইল কনফিগারেশন পরীক্ষা করা হচ্ছে..."
+
+msgid "and spacing to match your brand."
+msgstr "আর তোমার ব্র্যান্ডের সাথে মিল করার জন্য."
+
+msgid "Any content you publish in the post type selected will be sent."
+msgstr "নির্বাচিত সকল বস্তু নির্বাচিত নির্বাচিত স্থানে কপি করা হবে।"
+
+msgid "Are you sure you want to clear the error log?"
+msgstr "আপনি কি নিশ্চিতরূপে লগ-আউট করতে ইচ্ছুক?"
+
+msgid ""
+"Are you sure you want to hide the banner image? You can re-enable it in "
+"System settings."
+msgstr ""
+"আপনি কি নিশ্চিতরূপে ব্যানারটি আড়াল করতে ইচ্ছুক? আপনি সিস্টেম সেটিংস- এ "
+"পুনরায় সক্রিয় করতে পারেন ।"
+
+msgid "Are you sure you want to remove this email from the queue?"
+msgstr "আপনি কি নিশ্চিতরূপে এই ই-মেইলটি সারি থেকে সরিয়ে ফেলতে ইচ্ছুক?"
+
+msgid ""
+"Are you sure you want to resume the queue? Make sure you have fixed the "
+"issue that caused the errors."
+msgstr ""
+
+msgid "Assign %s Role"
+msgstr ""
+
+msgid "Atleast 8 Character"
+msgstr "অন্তত ৮ অক্ষর"
+
+msgid "Auto-delete old mail records"
+msgstr "স্বয়ংক্রিয়রূপে পুরোনো মেইল মুছে ফেলা হবে"
+
+msgid ""
+"Automatically checks your email configuration including DNS records (SPF, "
+"DKIM, DMARC, MX), SMTP settings, and sender configuration. Provides a "
+"deliverability score (0-100) and specific recommendations for improving "
+"email delivery and avoiding spam filters."
+msgstr ""
+"ডি.এম.সি, DKM, DMC, SMTP এবং প্রেরক কনফিগারেশন সহ স্বয়ংক্রিয়ভাবে আপনার "
+"ই-মেইল কনফিগারেশন পরীক্ষা করুন। কোনো ধরনের ই-মেইল ঠিকানাসহ বিভিন্ন ধরনের "
+"ই-মেইল কনফিগারেশন রয়েছে এবং স্প্যাম ফিল্টার পরিত্যাগ করা বাঞ্ছনীয়।"
+
+msgid ""
+"Automatically delete mail records older than the specified number of days to"
+" save database space."
+msgstr ""
+"তথ্য সংরক্ষণের জন্য চিহ্নিত সংখ্যক দিন অতিক্রান্ত হলে স্বয়ংক্রিয়ভাবে "
+"পরিবর্তিত হবে।"
+
+msgid ""
+"Automatically wrap all WooCommerce emails (order confirmations, shipping "
+"notifications, etc.) with the MailPN email template. Requires WooCommerce "
+"plugin to be active. Adds header/footer, applies custom styling, and logs "
+"all sends."
+msgstr ""
+
+msgid ""
+"Automatically wrap all WordPress core emails (password change, email change,"
+" admin notifications, etc.) with the MailPN email template. Adds "
+"header/footer, makes links clickable, removes [Site Name] from subjects, and"
+" logs all sends."
+msgstr ""
+
+msgid "Back"
+msgstr "পূর্ববর্তী"
+
+msgid "Background color for buttons in emails. Default: #2271b1"
+msgstr "ইমেইলে ব্যবহৃত পটভূমির রং। ডিফল্ট: #২২৭১b1"
+
+msgid "Background color for email footer section. Default: #ffffff (white)"
+msgstr "ই- মেইল ফুটারের জন্য ব্যবহৃত পটভূমির রং। ডিফল্ট: #Fafff (সাদা)"
+
+msgid "Background color for email header section. Default: #ffffff (white)"
+msgstr "ই-মেইল হেডারের পটভূমির রং। ডিফল্ট রং: #Fafff (সাদা)"
+
+msgid "Background color for the email content. Default: #ffffff (white)"
+msgstr "পটভূমির রঙের সাথে ব্যবহারের জন্য পটভূমির রং।"
+
+msgid "Base font size for desktop email viewing. Default: 14px"
+msgstr ""
+"ডেস্কটপ প্রদর্শনের জন্য ব্যবহারযোগ্য বেস ফন্ট। ডিফল্ট ফন্টের মাপ: 14xx"
+
+msgid ""
+"Base font size for mobile email viewing (screens under 600px). Default: 14px"
+msgstr ""
+"মোবাইল ই- মেইল প্রদর্শনের ক্ষেত্রে ব্যবহারযোগ্য বেস ফন্ট (পর্দার ছবি "
+"৬০০-পেক্সের অধীন)। ডিফল্ট: ১৪x"
+
+msgid "Based on current rate limit:"
+msgstr "বর্তমান সীমা অনুযায়ী চিহ্নিত মাত্রা:"
+
+msgid "Batch"
+msgstr "Batch (ব্যাচ)"
+
+msgid "Blacklist Check"
+msgstr "কালোতালিকা চেক"
+
+msgid ""
+"Border radius for buttons. 0 = square, higher values = more rounded. "
+"Default: 4px"
+msgstr ""
+"বাটন- এর জন্য প্রান্তের (০ = 0, সর্বোচ্চ মান = আরো বেশি = ডিফল্ট: 4.x."
+
+msgid "Button Background Color"
+msgstr "বাটনের পটভূমির রং"
+
+msgid "Button Border Radius (px)"
+msgstr "বাটন বোল্ড (pix)"
+
+msgid "Button Example"
+msgstr "বাটনের উদাহরণ"
+
+msgid "Button Text Color"
+msgstr "বাটনের রং"
+
+msgid "Cancel"
+msgstr "বাতিল"
+
+msgid "Changes will be reflected in"
+msgstr "পরিবর্তন প্রতিফলিত হবে"
+
+msgid "Check Deliverability"
+msgstr "বানান পরীক্ষা করুন"
+
+msgid ""
+"Check our documentation or use the tooltips throughout the interface for "
+"guidance."
+msgstr ""
+"সহায়িকার জন্য ডকুমেন্টেশন প্রস্তুতকারক অথবা টুল-টিপ ব্যবহার করতে হলে এই "
+"টুলটিপ ব্যবহার করুন।"
+
+msgid "Clear Log"
+msgstr "লগ মুছে ফেলুন"
+
+msgid "Clearing..."
+msgstr "মুছে ফেলা হচ্ছে..."
+
+msgid "Click \"Open Mail-Tester\" to get a unique test email address"
+msgstr ""
+"একটি স্বতন্ত্র ই-মেইল ঠিকানা প্রাপ্ত করার জন্য \" দিয়েছি-অতএব\" ক্লিক করুন"
+
+msgid ""
+"Click \"Resend errors\" button below to retry sending to all failed "
+"recipients."
+msgstr ""
+"\"বাতিল\" বাটন- এ ক্লিক করুন । সকল প্রাপকদের জন্য একটি \"বাতিল\" বাটন ক্লিক "
+"করুন ।"
+
+msgid "Click rate (%s)"
+msgstr ""
+
+msgid "Click Statistics"
+msgstr "পরিসংখ্যান"
+
+msgid "Click tracking table not available."
+msgstr "ট্র্যাকের নাম উপলব্ধ নেই ।"
+
+msgid "Clicked URL"
+msgstr "URL দেখতে ক্লিক করুন"
+
+msgid "Clicks"
+msgstr "ক্লিক"
+
+msgid "Clicks (%s)"
+msgstr ""
+
+msgid "Clicks by URL"
+msgstr "URLগুলি ক্লিক করে satting"
+
+msgid "Clicks Details"
+msgstr "ক্লিকের বিবরণ"
+
+msgid "Close"
+msgstr "বন্ধ"
+
+msgid "Color for links in emails. Default: #2271b1"
+msgstr "ই-মেইলের মধ্যে ব্যবহারযোগ্য রঙ। ডিফল্ট: 2271bbi1"
+
+msgid "Color schemes"
+msgstr "রংয়ের বিন্যাস"
+
+msgid "Colors"
+msgstr "রং"
+
+msgid "Configure Email Contents"
+msgstr "ই- মেইল ঠিকানা & কনফিগার করো..."
+
+msgid "Configure Return-Path header for better bounce handling."
+msgstr ""
+"আরো ভালোভাবে অ্যাক্টিভ ম্যানেজমেন্টের জন্য ফেরত দেওয়া/ আউটপুট হেডার কনফিগার"
+" করো ।"
+
+msgid "Configure sender name and email address"
+msgstr "বার্তা ক্ষেত্রের নাম ও ই-মেইল ঠিকানা কনফিগার করুন"
+
+msgid "Configure SMTP host, port, and security"
+msgstr "SMTP হোস্ট, পোর্ট, এবং নিরাপত্তা কনফিগার করুন"
+
+msgid ""
+"Configure SMTP in Settings → SMTP Configuration. Use services like Gmail, "
+"SendGrid, or Mailgun for better deliverability."
+msgstr ""
+
+msgid ""
+"Configure SMTP settings to ensure reliable email delivery. Connect to Gmail,"
+" Outlook, or any custom SMTP server."
+msgstr ""
+
+msgid "Configure the design of the plugin."
+msgstr "প্লাগ-ইনের নকশা কনফিগার করুন।"
+
+msgid ""
+"Configure the URL slugs for the custom post types registered by this plugin."
+msgstr ""
+"এই প্লাগ- ইনের দ্বারা নিবন্ধিত স্বনির্বাচিত পোস্ট টাইপের জন্য ইউ- আর- এল- "
+"টি- এল কনফিগার করো কনফিগার করো ।"
+
+msgid ""
+"Configure your SMTP server settings for sending emails. To set up SMTP: 1) "
+"Enable SMTP by checking the \"Enable SMTP\" checkbox, 2) Enter your SMTP "
+"Host (e.g., smtp.gmail.com for Gmail, smtp.mail.yahoo.com for Yahoo), 3) Set"
+" the SMTP Port (commonly 587 for TLS or 465 for SSL), 4) Select the Security"
+" type (TLS, SSL, or None), 5) If your server requires authentication, enable"
+" \"SMTP Authentication\" and enter your Username and Password (for Gmail, "
+"you must use an App Password, not your regular password), 6) Optionally set "
+"the From Email and From Name that will appear as the sender. After "
+"configuration, test your settings by sending a test email."
+msgstr ""
+
+msgid "Configured"
+msgstr "কনফিগার করা হয়েছে"
+
+msgid "Configured: %s"
+msgstr ""
+
+msgid "Consecutive errors"
+msgstr "আর্গুমেন্ট"
+
+msgid "Consecutive errors limit"
+msgstr "আর্গুমেন্টের ক্ষেত্রে বিশেষ সীমা"
+
+msgid ""
+"Consider adding a text/plain version alongside HTML for better compatibility"
+" and deliverability. Many spam filters prefer multipart emails."
+msgstr ""
+"দ্রুত পূর্বতন ভার্চুয়াল ফিরিশ্‌তাসহ HTML/সাধারণের সাথে একটি টেক্সট সংস্করণ "
+"যোগ করুন। অনেক স্প্যাম ফিল্টার  ই-মেইল ঠিকানাটি বেশি পছন্দ হয়।"
+
+msgid ""
+"Consider disabling \"Enable open tracking\" in Settings → Email mechanics to"
+" improve deliverability. Spam filters penalize JavaScript in emails."
+msgstr ""
+
+msgid ""
+"Contact your email provider or hosting to enable DKIM signing. They will "
+"provide DNS records to add to your domain."
+msgstr ""
+"আপনার ইমেইল সরবরাহকারী অথবা হোস্ট- এর সাথে যোগাযোগ করুন । তারা ডি- এম- আই- "
+"ডি স্বাক্ষর করতে ডি- আই- ডি সাইন করতে প্রোটোকল করবেন । আপনার ডোমেনে যোগাযোগ "
+"করতে DNS রেকর্ড দেবেন ।"
+
+msgid "Contact your hosting provider to configure MX records for your domain."
+msgstr ""
+"আপনার ডোমেইন- এর জন্য হোস্ট- এর পরিচিতি কনফিগার করতে MX রেকর্ড কনফিগার করতে "
+"আপনার নেটওয়ার্ক ইন্টারফেসের সাথে যোগাযোগ করুন ।"
+
+msgid "Content"
+msgstr "বিষয়বস্তু"
+
+msgid "Content from mail template"
+msgstr "& বদলাও"
+
+msgid "Content from mail template (queued)"
+msgstr ""
+"মেইল থেকে বিষয়বস্তু ডাউনলোড করার জন্য চিহ্নিত করুন (uued image of source)"
+
+msgid "Control sending rates and daily limits"
+msgstr "নিয়ন্ত্রণ হার এবং প্রতিদিনের সীমা নির্ধারণ করুন"
+
+msgid "Cookie consent and GDPR compliance."
+msgstr "কুকির সম্মতি এবং পারাপার।"
+
+msgid "Copy the email address (e.g., test-xxxxx@srv1.mail-tester.com)"
+msgstr "ই-মেইল ঠিকানা (যেমন,x-xx-x200@gnome.com) কপি করুন।"
+
+msgid ""
+"Could not detect SPF validation in headers. This might indicate the headers "
+"are incomplete."
+msgstr ""
+"হেডারের মধ্যে SPPI সন্ধান করতে ব্যর্থ। হেডার হেডার সম্ভবত এটি অসম্পূর্ণ "
+"হিসাবে চিহ্নিত করা হয়।"
+
+msgid "CPT Slugs"
+msgstr "CPT স্ল্যাম"
+
+msgid "Create and manage unlimited email templates"
+msgstr "অসীম ই-মেইল টেমপ্লেট তৈরি এবং তৈরি করুন"
+
+msgid "Create email templates under \"Mail\" menu"
+msgstr ""
+"\"বার্তা\" মেনুর মধ্যে উপস্থিত ই- মেইলের বার্তাগুলিকে ই- মেইল টেমপ্লেট রূপে "
+"তৈরি করা হবে"
+
+msgid "Create new password"
+msgstr "নতুন পাসওয়ার্ড লিখুন"
+
+msgid "Created Date"
+msgstr "নির্মান তারিখ"
+
+msgid "CRM with AI-powered WhatsApp and Instagram chat."
+msgstr ""
+
+msgid "Custom CSS"
+msgstr "স্বনির্ধারিত CSS"
+
+msgid "Custom Email"
+msgstr "স্বনির্ধারিত ই-মেইল"
+
+msgid "Custom Password reset email"
+msgstr ""
+"স্বনির্ধারিত পাসওয়ার্ড রি- সেট স্বয়ংক্রিয়ভাবে পুনরায় নির্ধারণের ব্যবস্থা"
+
+msgid "Custom reasons to receive email block"
+msgstr "ই- মেইল বন্ধ করার স্বনির্ধারিত কারণ"
+
+msgid "Customize Email Design"
+msgstr "ই-মেইলের বিন্যাস নিজস্ব পছন্দ অনুযায়ী বিন্যাস করুন"
+
+msgid ""
+"Customize the appearance of your emails including fonts, colors, and "
+"formats."
+msgstr "ফন্টের রং, রং এবং বিন্যাস সম্পর্কিত মেইলের চেহারা নিজস্ব পছন্দ করুন।"
+
+msgid "Daily"
+msgstr "দিন"
+
+msgid "Date"
+msgstr "তারিখ"
+
+msgid "Date and Time Sent"
+msgstr "তারিখ ও সময়"
+
+msgid "Date and time when email was sent"
+msgstr "তারিখ ও সময়"
+
+msgid "Date sent"
+msgstr "তারিখে প্রেরিত"
+
+msgid "Date:"
+msgstr "তারিখ:"
+
+msgid "Days"
+msgstr "দিন"
+
+msgid "Days to keep mail records"
+msgstr "যে সকল বার্তা পড়া-হয়েছে সেগুলো লেখা হবে"
+
+msgid "Default text color for email content. Default: #333333"
+msgstr "ই-মেইলের মধ্যে ব্যবহারযোগ্য ডিফল্ট রং।"
+
+msgid ""
+"Default values are already optimized for good readability on both desktop "
+"and mobile devices."
+msgstr ""
+"ডেস্কটপ ও মোবাইল ডিভাইসের ক্ষেত্রে ভাল মানের ডিফল্ট মান বর্তমানে নিষ্ক্রিয় "
+"করা হয়েছে।"
+
+msgid "Delay unit"
+msgstr "সময় নিরীক্ষণের একক"
+
+msgid "Delay value"
+msgstr "স্বয়ংক্রিয়ভাবে মান"
+
+msgid "Deleted user"
+msgstr "মুছে ফেলা হয়েছে"
+
+msgid "Deleted user."
+msgstr "মুছে ফেলা হয়েছে।"
+
+msgid "Deliverability Analysis"
+msgstr "নিষ্ক্রিয় বিশ্লেষণ"
+
+msgid "Deliverability Score"
+msgstr "উদ্ধারযোগ্য স্কোর"
+
+msgid "Deliverability Test from %s"
+msgstr ""
+
+msgid "Design"
+msgstr "ডিজাইন"
+
+msgid "Desktop"
+msgstr "ডেস্কটপ"
+
+msgid "Desktop Font Size (px)"
+msgstr "ডেস্কটপে ব্যবহৃত ফন্টের মাপ (pxix)"
+
+msgid "DKIM record found"
+msgstr "DKIM রেকর্ড পাওয়া গিয়েছে"
+
+msgid "DKIM record not found. DKIM helps prevent email spoofing."
+msgstr "DKIIM এর রেকর্ড পাওয়া যায়নি ইমেইলের সাহায্যে।"
+
+msgid "DKIM result not found in headers"
+msgstr "হেডারের মধ্যে DKI ফলাফল পাওয়া যায়নি"
+
+msgid "DKIM Result: %s"
+msgstr ""
+
+msgid ""
+"DKIM signature not detected. Consider enabling DKIM signing for better email"
+" authentication."
+msgstr ""
+"DKIM স্বাক্ষর পাওয়া যায়নি । আরও ভাল ই-মেইল অনুমোদনের জন্য DKIME স্বাক্ষর "
+"পরীক্ষা করুন ।"
+
+msgid ""
+"DKIM signature verification failed. Ensure DKIM is properly configured on "
+"your email server."
+msgstr ""
+"DKIM স্বাক্ষর যাচাই করতে ব্যর্থ। ই-মেইল সার্ভারের মধ্যে ডি- আই- ডি নিশ্চিত "
+"হোন।"
+
+msgid "DMARC not configured. Recommended for better deliverability."
+msgstr "DMRAC কনফিগার করা হয়নি। ভাল ভাবে উদ্ধারের জন্য প্রস্তাবিত"
+
+msgid "DMARC policy configured"
+msgstr "DMRAC পলিসি কনফিগার করা হয়েছে"
+
+msgid "DMARC Result: %s"
+msgstr ""
+
+msgid "DMARC validation failed. Review your DMARC policy and alignment."
+msgstr "DMRAC পলিসি এবং দিশা পর্যালোচনা করতে ব্যর্থ ।"
+
+msgid "DNS Records"
+msgstr "ডি. এন. এস. রেকর্ডComment"
+
+msgid "Draft"
+msgstr "খসড়া"
+
+msgid "Dynamic content ($%s)"
+msgstr ""
+
+msgid "Each day"
+msgstr "প্রতিদিন"
+
+msgid "Each hour"
+msgstr "প্রতি ঘন্টা"
+
+msgid "Each month"
+msgstr "প্রতি মাস"
+
+msgid "Each new content"
+msgstr "নতুন বিষয়বস্তু"
+
+msgid "Each week"
+msgstr "প্রতি সপ্তাহে"
+
+msgid "Each year"
+msgstr "প্রতি বছর"
+
+msgid "Edit audio"
+msgstr "অডিও সম্পাদনা"
+
+msgid "Edit audios"
+msgstr "অডিও সম্পাদনা"
+
+msgid "Edit file"
+msgstr "ফাইল সম্পাদনা"
+
+msgid "Edit files"
+msgstr "ফাইল সম্পাদনা"
+
+msgid "Edit image"
+msgstr "ছবি সম্পাদনা"
+
+msgid "Edit images"
+msgstr "ছবি সম্পাদনা"
+
+msgid "Edit Mail category"
+msgstr "মেইল সম্পাদনা"
+
+msgid "Edit Mail record"
+msgstr "মেইল রেকর্ড সম্পাদনা করুন"
+
+msgid "Edit Mail Record category"
+msgstr "মেইল রেকর্ড সম্পাদনা করুন"
+
+msgid "Edit Mail template"
+msgstr "বার্তা ক্ষেত্রের & উপরে"
+
+msgid "Edit video"
+msgstr "ভিডিও সম্পাদনা"
+
+msgid "Edit videos"
+msgstr "ভিডিও সম্পাদনা"
+
+msgid ""
+"Effortlessly manage your email campaigns with our WordPress Email Management"
+" Plugin. Schedule, send, and track emails directly from your dashboard to "
+"engage your audience like never before."
+msgstr ""
+
+msgid "Email"
+msgstr "ই-মেইল"
+
+msgid ""
+"Email added to queue for retry. It will be sent at the next processing "
+"cycle."
+msgstr ""
+"পুনরায় প্রচেষ্টার জন্য ই-মেইল যোগ করা হয়েছে । পরবর্তী প্রক্রিয়াতে এটি "
+"প্রেরিত হবে ।"
+
+msgid "Email address"
+msgstr ""
+
+msgid "Email after purchase"
+msgstr "ই- মেইল কেনার পরে"
+
+msgid "Email Background Color"
+msgstr "ই-মেইলের পটভূমির রং"
+
+msgid "Email configuration error"
+msgstr "ই-মেইল কনফিগারেশন সংক্রান্ত ত্রুটি"
+
+msgid "Email Configuration:"
+msgstr "ই-মেইল কনফিগারেশন:"
+
+msgid "Email content"
+msgstr "ই-মেইলের বিষয়বস্তু"
+
+msgid "Email content not available."
+msgstr "ই-মেইল উপলব্ধ নেই ।"
+
+msgid "Email contents"
+msgstr "ই-মেইলের বিষয়বস্তু"
+
+msgid "Email contents after password creation link"
+msgstr "পাসওয়ার্ডের তথ্য সম্পূর্ণ করার পরে ই-মেইলের বিষয়বস্তু"
+
+msgid "Email contents after reset password link"
+msgstr "পাসওয়ার্ড লেখার পরে ই-মেইলের বিষয়বস্তু পুনরায় লোড করা হবে"
+
+msgid "Email contents before password creation link"
+msgstr "পাসওয়ার্ড লেখার পূর্বে ই-মেইলের বিষয়বস্তু"
+
+msgid "Email contents before reset password link"
+msgstr "পাসওয়ার্ড লেখার পূর্বে ই-মেইল ঠিকানা"
+
+msgid "Email Deliverability Test"
+msgstr "ই-মেইল সরবরাহের ক্ষমতা পরীক্ষা"
+
+msgid "Email Design"
+msgstr "ই-মেইল ডিজাইন"
+
+msgid "Email distribution"
+msgstr "ই-মেইলের ইনস্টলেশন"
+
+msgid "Email error log cleared successfully"
+msgstr "ই-মেইল লগ-ইন সফলভাবে বন্ধ হয়েছে"
+
+msgid "Email Font Family"
+msgstr "ই-মেইলের ফন্ট সংকলন"
+
+msgid "Email Headers"
+msgstr "ই-মেইল হেডার"
+
+msgid "Email headers (From, Reply-To, CC, BCC)"
+msgstr "ই-মেইল হেডার (০, প্রাপক ও ক্রমবিন্যাসের ঠিকানা)"
+
+msgid "Email HTML Content"
+msgstr "HTML বিষয়বস্তু"
+
+msgid "Email HTML content"
+msgstr "HTML বিষয়বস্তু"
+
+msgid "Email legal address"
+msgstr ""
+
+msgid "Email max width (px)"
+msgstr "প্রস্থ (প)"
+
+msgid "Email mechanics"
+msgstr "ই-মেইল মেকানিক্স"
+
+msgid "Email not found."
+msgstr "ই-মেইল পাওয়া যায়নি।"
+
+msgid "Email not sent. Errors have been found."
+msgstr "ই- মেইল পাঠানো যায়নি । ত্রুটি পাওয়া গেছে ।"
+
+msgid "Email Notifications"
+msgstr "ই- মেইল বিজ্ঞপ্তি"
+
+msgid "Email plain text content"
+msgstr "প্লেইন-টেক্সট টেক্সট"
+
+msgid "Email Scanner - Test Email"
+msgstr "ই-মেইল স্ক্যানার - পরীক্ষা"
+
+msgid "Email Security & Deliverability"
+msgstr "ই- নিরাপত্তা & ক্ষমতা"
+
+msgid "Email sending failed"
+msgstr "ই-মেইল প্রেরণ করতে ব্যর্থ"
+
+msgid "Email sent by email address."
+msgstr "ই-মেইল ঠিকানা ব্যবহার করে"
+
+msgid "Email sent from code"
+msgstr "কোড থেকে ই-মেইল ঠিকানা প্রাপ্ত হয়েছে"
+
+msgid "Email Statistics"
+msgstr "ই-মেইল সংক্রান্ত পরিসংখ্যান"
+
+msgid "Email Subject"
+msgstr "ই-মেইল ঠিকানা"
+
+msgid "Email subject line"
+msgstr "ই-মেইল ঠিকানা"
+
+msgid "Email subtitle"
+msgstr "ই-মেইলের মাধ্যমে কল"
+
+msgid "Email template is not available or not published"
+msgstr "ই- টেমপ্লেট উপলব্ধ নয় অথবা প্রকাশ করা সম্ভব নয়"
+
+msgid "Email Text Content"
+msgstr "ই-মেইলের সামগ্রী"
+
+msgid "Email type"
+msgstr "ই-মেইলের ধরন"
+
+msgid "Email verification code"
+msgstr "ই-মেইলের কোড যাচাই করুন"
+
+msgid "emails every 10 min"
+msgstr "প্রতি ১০ মিনিট অন্তর অন্তর অন্তর মেইল পাঠানো হবে"
+
+msgid "emails every 10 minutes"
+msgstr "প্রতি ১০ মিনিট"
+
+msgid "emails every ten minutes"
+msgstr "প্রতি দশ মিনিট"
+
+msgid "Emails opened"
+msgstr "ই-মেইল খোলা হয়েছে"
+
+msgid "Emails opened (%s)"
+msgstr ""
+
+msgid "Emails sent"
+msgstr "ই-মেইল প্রেরণ করা হয়েছে"
+
+msgid "emails sent"
+msgstr "ই-মেইল প্রেরণ করা হয়েছে"
+
+msgid "Emails sent (%s)"
+msgstr ""
+
+msgid "Emails sent as HTML only"
+msgstr "HTML রূপে বার্তা প্রেরণ করুন"
+
+msgid "Emails sent every ten minutes"
+msgstr "প্রতি দশ মিনিটে ই-মেইল পাঠাতে হবে"
+
+msgid "emails/day"
+msgstr "ই- মেইল"
+
+msgid "Enable click tracking"
+msgstr "অনুসরণ বন্ধ করা হবে"
+
+msgid "Enable delayed sending"
+msgstr "স্বয়ংক্রিয়ভাবে বার্তাগুলিকে বিচ্ছিন্ন করা হবে"
+
+msgid "Enable if your SMTP server requires authentication."
+msgstr "আপনার SMTP সার্ভারে অনুমোদন করতে হলে এই অপশন সক্রিয় করা আবশ্যক।"
+
+msgid "Enable open tracking"
+msgstr "অনুসরণ বন্ধ করা হবে"
+
+msgid "Enable SMTP"
+msgstr "SMTP সক্রিয় করা হবে"
+
+msgid ""
+"Enable SMTP for sending emails instead of using the default mail() function."
+msgstr "ডিফল্ট মেইল প্রেরণের সময় gedit-র দ্বারা মেইল প্রেরণ করা হবে।"
+
+msgid "Enhance your workflow with these companion plugins."
+msgstr "এই সঙ্গী প্লাগইনের সাথে তোমার কাজের ধারা বাড়িয়ে দাও."
+
+msgid "Enter delay value"
+msgstr "মান প্রবেশের বিলম্ব"
+
+msgid "Enter email or name..."
+msgstr "ই- মেইল ঠিকানা অথবা নাম লিখুন..."
+
+msgid "Enterprise legal name"
+msgstr "এন্টারপ্রাইজ বৈধ নাম"
+
+msgid "Error activating plugin."
+msgstr "প্লাগ-ইন সক্রিয় করতে সমস্যা।"
+
+msgid "Error Details"
+msgstr "ত্রুটির বিবরণ"
+
+msgid "Error exporting settings."
+msgstr "নোট সংক্রান্ত বৈশিষ্ট্য এক্সপোর্ট করতে সমস্যা হয়েছে।"
+
+msgid "Error importing settings."
+msgstr "ইম্পোর্ট করার সময় ত্রুটি দেখা দিয়েছে।"
+
+msgid "Error installing plugin."
+msgstr "প্লাগ-ইন ইনস্টল করতে সমস্যা।"
+
+msgid "Error log has been cleared"
+msgstr "লগ-ইন করতে সমস্যা।"
+
+msgid "Error Message"
+msgstr "ত্রুটির বার্তা"
+
+msgid "Error message if email failed to send"
+msgstr "বার্তা পাঠাতে ব্যর্থ"
+
+msgid "Error saving form."
+msgstr "ফর্ম সংরক্ষণ করতে ত্রুটি ।"
+
+msgid "Estimated completion: %s (%s)"
+msgstr ""
+
+msgid "Estimated daily capacity"
+msgstr "আনুমানিক প্রতিদিনের ক্ষমতা"
+
+msgid "Every 10 minutes"
+msgstr "প্রতি ১০ মিনিট"
+
+msgid "Everybody will receive"
+msgstr "সবাই পাবে"
+
+msgid "Exception emails"
+msgstr "এক্সেপশন"
+
+msgid "Exception emails addresses"
+msgstr "বিভিন্ন ঠিকানা"
+
+msgid "Exception emails addresses list"
+msgstr "বিভিন্ন ঠিকানা তালিকা"
+
+msgid "Exception emails domains"
+msgstr "ডোমেইনের ডোমেইন"
+
+msgid "Exception emails domains list"
+msgstr "এক্সেপশন ডোমেইন তালিকা"
+
+msgid "Expires: %s"
+msgstr ""
+
+msgid "Export settings"
+msgstr "এক্সপোর্টের বৈশিষ্ট্য"
+
+msgid "External Service Test"
+msgstr "বহিস্থিত পরিসেবা পরীক্ষা"
+
+msgid "External Service Test (Optional)"
+msgstr "বহিস্থিত সার্ভিস পরীক্ষা (প্রসেস)"
+
+msgid "Failed"
+msgstr "ব্যর্থ"
+
+msgid "Failed to send"
+msgstr "বার্তা পাঠাতে ব্যর্থ"
+
+msgid "Failed to send test email"
+msgstr "ইমেইল পাঠাতে ব্যর্থ"
+
+msgid "Features included:"
+msgstr "বৈশিষ্ট্য:"
+
+msgid "File"
+msgstr "ফাইল"
+
+msgid "Finish Tutorial"
+msgstr "প্রশিক্ষণ- পর্ব"
+
+msgid "First of all, access the url below and use any of these credentials:"
+msgstr ""
+"প্রথমত, নিম্নলিখিত ইউ. আর. এল-এর ব্যবহার এবং এই সব পরিচয়গুলি ব্যবহার করো:"
+
+msgid "Follow us to keep in touch."
+msgstr "আমাদের সাথে যোগাযোগ রাখতে চলুন।"
+
+msgid "Font size for H1 headings. Default: 22px"
+msgstr "H1 শিরোনামের ফন্ট। ডিফল্ট: ২২xx"
+
+msgid "Font size for H2 headings. Default: 18px"
+msgstr "H2 র চলন্ত অবস্থায় ফন্টের মাপ। ডিফল্ট: ১৮xx"
+
+msgid "Font size for H3 headings. Default: 16px"
+msgstr "H3 শিরোনামের জন্য ফন্টের মাপ । ডিফল্ট: ১৬.x"
+
+msgid "fonts, sizes, colors"
+msgstr "ফন্ট, মাপ, রং"
+
+msgid "Footer Background Color"
+msgstr "ফুটারের পটভূমির রং"
+
+msgid "Footer Text Color"
+msgstr "ফুটার-এ ব্যবহৃত রং"
+
+msgid "Force send now"
+msgstr "বলপূর্বক অবিলম্বে প্রেরণ করা হবে"
+
+msgid "Format all WooCommerce emails"
+msgstr ""
+
+msgid "Format all WordPress emails"
+msgstr ""
+
+msgid "Found"
+msgstr "পাওয়া গিয়েছে"
+
+msgid "Found %d email send(s) through mailpn"
+msgstr ""
+
+msgid "From Email (SMTP)"
+msgstr "ই-মেইল থেকে (SMTP)"
+
+msgid "From email not configured or invalid"
+msgstr "ই-মেইল ও কনফিগার করা হয়নি"
+
+msgid "From Name (SMTP)"
+msgstr "নাম (SMTP)"
+
+msgid "From time to time"
+msgstr "♪ সময় হয়েছে ♪"
+
+msgid "From:"
+msgstr "উৎস:"
+
+msgid "Full SMTP configuration and customization"
+msgstr "SMTP কনফিগারেশন ও স্বনির্ধারিত বৈশিষ্ট্য"
+
+msgid "General plugin settings, slugs, and user roles."
+msgstr "সাধারণ প্লাগ-ইন, standavin ও ব্যবহারকারীদের ভূমিকা।"
+
+msgid "Get Started"
+msgstr "প্রারম্ভকাল"
+
+msgid "Global Error Log"
+msgstr "গ্লোবাল লগ সংক্রান্ত ত্রুটি"
+
+msgid "Go back to Mail-Tester and click \"Then check your score\" to see results"
+msgstr "\"তুমি\" মেনুর মধ্যে ফেরত যাও ও তারপর আবার চেষ্টা করুন"
+
+msgid ""
+"Go back to Mail-Tester and click \"Then check your score\" to see your "
+"deliverability report."
+msgstr "মেইল পরীক্ষা করে \"আপনার স্কোর পরীক্ষা করে দেখুন\" প্রতিবেদনটা দেখুন।"
+
+msgid "Go to MailPN templates"
+msgstr ""
+
+msgid "Go to Settings → Email contents and configure \"From Email\" field."
+msgstr ""
+"\" প্রেরিত\" ই-মেইল ঠিকানাগুলির ক্ষেত্রে মান লিখুন এবং \"mail mail থেকে "
+"আরম্ভ করা হবে।"
+
+msgid ""
+"Go to Settings → Email contents and configure a valid email address in "
+"\"From Email\" field."
+msgstr ""
+"\"mail-junk-hook\" ইমেইল ঠিকানা বই এবং ই-মেইল ঠিকানার বৈধ ই-মেইল ঠিকানা "
+"ব্যবহার করে একটি বৈধ ই-মেইল ঠিকানা লিখুন।"
+
+msgid "Go to templates"
+msgstr "টেমপ্লেটে যাও"
+
+msgid "H1 Heading Size (px)"
+msgstr "H1 শিরোনাম (projects)"
+
+msgid "H2 Heading Size (px)"
+msgstr "H2 শিরোনাম (phx)"
+
+msgid "H3 Heading Size (px)"
+msgstr "H3 শিরোনাম (projects)"
+
+msgid "Header & Footer"
+msgstr "হেডার (Cant)"
+
+msgid "Header Background Color"
+msgstr "পটভূমির রং"
+
+msgid "Headers"
+msgstr "শীর্ষচরণ"
+
+msgid "Hello"
+msgstr "হ্যালো"
+
+msgid "Hide image"
+msgstr "ছবি আড়াল করা হবে"
+
+msgid "History"
+msgstr "ব্রাউজ-ইতিহাস"
+
+msgid "Host is empty"
+msgstr "হোস্ট ফাঁকা"
+
+msgid "Hourly"
+msgstr "প্রতি ঘন্টায়"
+
+msgid "Hours"
+msgstr "ঘন্টা"
+
+msgid "hours"
+msgstr "ঘন্টা"
+
+msgid "How to get email headers:"
+msgstr "ই- মেইল ঠিকানা:"
+
+msgid "How to use Mail-Tester:"
+msgstr "মেইল-পাঠের সূচনার অনুরোধ জানানো হয়েছে:"
+
+msgid "https://padresenlanube.com/"
+msgstr "https://padresenlanube.com/"
+
+msgid "https://padresenlanube.com/plugins/mailpn/"
+msgstr "https://padresenlanube.com/plugins/mailpn/"
+
+msgid "ID of the post/page where the email was sent from"
+msgstr "ই-মেইল ঠিকানার ID:"
+
+msgid ""
+"If enabled, the welcome email will be sent after a specified delay instead "
+"of immediately upon user registration."
+msgstr ""
+"সক্রিয় থাকলে, ব্যবহারকারীকে ব্যবহারকারীর নিবন্ধন না করে সরাসরি একটি সময় পর"
+" মেইল পাঠানো হবে।"
+
+msgid ""
+"If multiple welcome emails target the same user through different roles, "
+"only the first priority email will be sent. This prevents users with "
+"multiple roles from receiving duplicate welcome sequences."
+msgstr ""
+"একাধিক ই-মেইল প্রাপ্ত হলে, পৃথক ভূমিকা সহ একই মেইলের মাধ্যমে ব্যবহারকারীকে "
+"প্রেরিত হবে। প্রথম প্রথম অগ্রাধিকারপ্রাপ্ত ই-মেইল ঠিকানা ব্যবহারকারীদের "
+"পাঠানো সম্ভব হবে। একাধিক অনুরূপ বার্তা প্রাপ্ত করার ফলে ব্যবহারকারীকে অনুরূপ"
+" আচরণ থেকে প্রাপ্ত করার সুবিধা উপলব্ধ করা হয়।"
+
+msgid ""
+"If you activate this option the plugin will remove all options on "
+"deactivation. Please, be careful. This process cannot be undone."
+msgstr ""
+"এই বিকল্প সক্রিয় করা হলে, সর্বধরনের মাউন্ট পয়েন্টের তালিকা থেকে সমস্ত তথ্য"
+" মুছে ফেলা হবে । উল্লেখ্য, এই কর্ম বাতিল করা যাবে না ।"
+
+msgid ""
+"If you complete this field the contents after the password creation link of "
+"the email will be customized with your information."
+msgstr ""
+"যদি আপনি এই তথ্যকে 'অংশিত' হিসেবে চিহ্নিত করেন তাহলে এই তথ্যকে বর্তমান "
+"সম্পর্কিত বিস্তারিত তথ্য দিয়ে পাঠানো হলে আপনার নির্বাচিত হয়ে যাবে।"
+
+msgid ""
+"If you complete this field the contents after the reset password link of the"
+" email will be customized with your information."
+msgstr ""
+"যদি আপনি এই ক্ষেত্রটি সম্পূর্ণ করেন তবে আপনার পাসওয়ার্ড কিভাবে আর "
+"পাসওয়ার্ড এর সঙ্গে যুক্ত হবে তা নির্ধারণ করে দিন।"
+
+msgid ""
+"If you complete this field the contents before the password creation link of"
+" the email will be customized with your information."
+msgstr ""
+"যদি আপনি এই কাজে কিছু না করেন তবে আপনার মেইলের বিষয়বস্তু এবং করব প্রতি তৈরি"
+" হওয়ার আগে তা এই অপশন পরিবর্তিত হবে।"
+
+msgid ""
+"If you complete this field the contents before the reset password link of "
+"the email will be customized with your information."
+msgstr ""
+"যদি আপনি এই ক্ষেত্রটির মধ্যে ' অ্যাপ্লিকেশন' শব্দটি সম্পূর্ণ করেছেন তাহলে "
+"আপনার তথ্য অনুযায়ী নির্ধারিত হয়ে যাবে।"
+
+msgid "If you didn't make this request, ignore this email or"
+msgstr "এই অনুরোধ না করলে, ই-মেইল অগ্রাহ্য করুন অথবা উপেক্ষা করুন"
+
+msgid ""
+"If you select this option, the email will be active only in the temporal "
+"frame selected, after the date and time start, and before the date and time "
+"end."
+msgstr ""
+"যদি আপনি নির্বাচন করেন, শুধুমাত্র এই অপশনটি নির্বাচিত হলে ঘড়ি বা তারিখ ও "
+"সময় প্রদর্শিত হবে ।"
+
+msgid ""
+"If you turn on this options the system will activate users notifications "
+"automatically on new accounts creation. It implieas that contacts will "
+"receive platform communications from the their user creation. Please, take "
+"into account to add this feature in your policies pages."
+msgstr ""
+"এই অপশন- টি চালু করা থাকলে সিস্টেমের নতুন অ্যাকাউন্ট তৈরি করার সময় "
+"ব্যবহারকারীদের স্বয়ংক্রিয় ভাবে বিজ্ঞপ্তি সক্রিয় করবে । এটি নির্ভর করে যে,"
+" তাদের ব্যবহারকারী তৈরি করার মাধ্যমে যোগাযোগ ব্যবস্থা থেকে যোগাযোগ লাভ করবে "
+"। দয়া করে আপনার পলিসির এই বৈশিষ্ট্যটি যোগ করতে বলুন ।"
+
+msgid "Imminent"
+msgstr "& পারমাণবিক নিউক্লিয়াস"
+
+msgid "Import settings"
+msgstr "চিহ্নিত স্থানে ইম্পোর্ট:"
+
+msgid "In a specific date"
+msgstr "নির্দিষ্ট তারিখের মধ্যে"
+
+msgid "In a specific day each month"
+msgstr "প্রতি মাসে নির্দিষ্ট সংখ্যক দিন"
+
+msgid "In a specific day each week"
+msgstr "প্রতি সপ্তাহে একটি নির্দিষ্ট দিন"
+
+msgid "In a specific hour each day"
+msgstr "প্রতিদিন এক নির্দিষ্ট সময়ে"
+
+msgid "In a specific minute each hour"
+msgstr "প্রতি ঘন্টায়"
+
+msgid "In a specific month each year"
+msgstr "প্রতি মাসে"
+
+msgid "In a specific week each year"
+msgstr "প্রতি সপ্তাহে বিশেষ করে"
+
+msgid "In queue"
+msgstr "সারিতে"
+
+msgid "Inline HTML content"
+msgstr "ইনলাইন vCard"
+
+msgid "Install"
+msgstr "ইনস্টল করুন"
+
+msgid "Installing..."
+msgstr "ইনস্টল করা হয়েছে..."
+
+msgid "Invalid email template."
+msgstr "ই- মেইল টেমপ্লেট"
+
+msgid "Invalid JSON file."
+msgstr "অবৈধ JSON ফাইল ।"
+
+msgid "Invalid parameters."
+msgstr "অবৈধ পরামিতি।"
+
+msgid "Invalid record data"
+msgstr "অকার্যকর রেকর্ড তথ্য"
+
+msgid "Invalid role specified."
+msgstr "অবৈধ ভূমিকা উল্লেখ করা হয়েছে ।"
+
+msgid "Invalid token."
+msgstr "অবৈধ টোকেন।"
+
+msgid "Invalid user."
+msgstr "অবৈধ ব্যবহারকারী।"
+
+msgid "IP address of originating server"
+msgstr "যে কোন একটি সার্ভার থেকে ইন্টারনেট অ্যাড্রেস"
+
+msgid ""
+"It looks like the link followed has expired. Please, set your notification "
+"preferences."
+msgstr ""
+"মনে হচ্ছে লিঙ্কের মেয়াদ শেষ হয়ে গেছে। অনুগ্রহ করে আপনার সূচনাবার্তা "
+"সংক্রান্ত পছন্দ নির্ধারণ করুন।"
+
+msgid "Just now"
+msgstr "এখন"
+
+msgid "Last 24 hours"
+msgstr "গত ২৪ ঘন্টা"
+
+msgid "Last 24 hours trend"
+msgstr "গত ২৪ ঘন্টা ধারা"
+
+msgid "Last 30 days"
+msgstr "গত ৩০ দিন"
+
+msgid "Last 30 days trend"
+msgstr "গত ৩০ দিন ধরে চলতে থাকা ধারা"
+
+msgid "Last 7 days"
+msgstr "গত ৭ দিন"
+
+msgid "Last 7 days trend"
+msgstr "গত ৭ দিনের ধারা"
+
+msgid "Last scan: %s"
+msgstr ""
+
+msgid "Last sent"
+msgstr "সর্বশেষ প্রেরিত"
+
+msgid "Last sent: %s"
+msgstr ""
+
+msgid "Last year"
+msgstr "গত বছর"
+
+msgid "Last year trend"
+msgstr "গত বছর প্রচলিত"
+
+msgid "Legal name"
+msgstr "লিগাল নাম"
+
+msgid ""
+"Let us guide you through the main features of this powerful email management"
+" plugin."
+msgstr ""
+"এই ই-মেইল ব্যবস্থাপনার মূল বৈশিষ্ট্যের সাহায্যে আসুন আমরা আপনাদের পরিচালিত "
+"করি।"
+
+msgid "Line"
+msgstr "লাইন"
+
+msgid "Line Height"
+msgstr "লাইন উচ্চতা"
+
+msgid ""
+"Line height for email content. Use decimals like 1.4 or percentages like "
+"140%. Default: 1.4"
+msgstr ""
+"ই-মেইল বিষয়বস্তুর জন্য ব্যবহৃত লাইনের উচ্চতা। উদাহরণ: 1. string অথবা 1. 1. "
+"like না মান হল 4."
+
+msgid "Link Color"
+msgstr "লিংকের রং"
+
+msgid "List-Unsubscribe header configured for all emails"
+msgstr "সব ই-মেইলের জন্য ই-মেইলের হেডার কনফিগার করা হয়েছে।"
+
+msgid "Live Preview"
+msgstr "লাইভ প্রাকদর্শন"
+
+msgid "Live Preview:"
+msgstr "লাইভ প্রাকদর্শন:"
+
+msgid "Load all {count} errors"
+msgstr ""
+
+msgid "Load more"
+msgstr "অতিরিক্ত ভার"
+
+msgid "Loading"
+msgstr "লোড করা হচ্ছে"
+
+msgid "Loading error details..."
+msgstr "ত্রুটি সংক্রান্ত বিবরণ লোড করতে সমস্যা:"
+
+msgid "Loading statistics..."
+msgstr "পরিসংখ্যান লোড করা হচ্ছে..."
+
+msgid "Loading..."
+msgstr "লোড করা হচ্ছে..."
+
+msgid "Login"
+msgstr "লগ-ইন করুন"
+
+msgid "Lowercase & Uppercase"
+msgstr ""
+
+msgid "Mail addressee"
+msgstr "মেইল"
+
+msgid "Mail attachments"
+msgstr "মেইল বার্তায় সরাসরি vCard প্রদর্শন করুন।"
+
+msgid "Mail categories"
+msgstr "মেইলের শ্রেণীবিভাগ"
+
+msgid "Mail details"
+msgstr "মেইল সংক্রান্ত বিবরণ"
+
+msgid "Mail HTML content"
+msgstr "HTML মেইল"
+
+msgid "Mail Method:"
+msgstr "মেইলের পদ্ধতি"
+
+msgid "Mail record"
+msgstr "মেইল রেকর্ড"
+
+msgid "Mail Record categories"
+msgstr "মেইল রেকর্ড সংক্রান্ত বিবরণ"
+
+msgid "Mail record description"
+msgstr "মেইল রেকর্ড সংক্রান্ত বিবরণ"
+
+msgid "Mail records"
+msgstr "মেইল রেকর্ড"
+
+msgid ""
+"Mail records older than this number of days will be permanently deleted. "
+"Minimum: 30 days."
+msgstr ""
+"এই সংখ্যক দিন স্থায়ীরূপে মুছে ফেলা হবে। এই সংখ্যক দিন পূর্বে নির্ধারিত "
+"সময়সীমা স্থায়ীরূপে মুছে যাবে।"
+
+msgid "Mail sending end date"
+msgstr "মেইল থেকে সভায় পরিবর্তন"
+
+msgid "Mail sending end time"
+msgstr "মেইল প্রেরণের সময় Evolution পুনরায় আরম্ভ করা হবে।"
+
+msgid "Mail sending start date"
+msgstr "মেইল প্রেরণের সময় Evolution পুনরায় আরম্ভ করা হবে।"
+
+msgid "Mail sending start time"
+msgstr "মেইল প্রেরণের সময় যে কোনো ত্রুটি দেখা দিয়েছে।"
+
+msgid "Mail subject"
+msgstr "বিষয়"
+
+msgid "Mail Template"
+msgstr "মেইল & বদলাও"
+
+msgid "Mail template"
+msgstr "বার্তা ক্ষেত্রের & উপরে"
+
+msgid "Mail template description"
+msgstr "মেইল & বদলাও"
+
+msgid "Mail template details"
+msgstr "মেইল & বদলাও"
+
+msgid "Mail templates"
+msgstr "& বদলাও"
+
+msgid "Mail Type"
+msgstr "মেইল"
+
+msgid "Mailing Manager"
+msgstr "মেইলিং-লিস্ট পরিচালন ব্যবস্থা"
+
+msgid "Mailing Manager - MAILPN Settings"
+msgstr "মেইলিং- লিস্ট পরিচালন ব্যবস্থা - MSEPN সংক্রান্ত বৈশিষ্ট্য"
+
+msgid "Mailing Manager - PN"
+msgstr "মেইলিং- লিস্ট- এ আর্কাইভ সংরক্ষণ করো"
+
+msgid "Mailing Manager - PN Role"
+msgstr "মেইলিং-লিস্ট পরিচালন ব্যবস্থা - পি- এন ভূমিকা"
+
+msgid "Main background color"
+msgstr "পটভূমির রং"
+
+msgid "Main blue color"
+msgstr "প্রধান নীল রং"
+
+msgid "Main border color"
+msgstr "সীমানার রং"
+
+msgid "Main color"
+msgstr "প্রধান রং"
+
+msgid "Main green color"
+msgstr "মেইন সবুজ রং"
+
+msgid "Manage subscription"
+msgstr ""
+
+msgid ""
+"Manage users who have email notifications enabled. Search for users, enable "
+"or disable their notifications, and view their sending history."
+msgstr ""
+"যেসব ব্যবহারকারী ই-মেইল বিজ্ঞপ্তি সক্রিয় করে তাদের প্রদর্শন ব্যবস্থা "
+"সক্রিয় করুন। এই বৈশিষ্ট্য সক্রিয় অথবা নিষ্ক্রিয় করার জন্য তাদের "
+"বিজ্ঞপ্তিগুলি, এবং তাদের পূর্ববর্তী তথ্য প্রদর্শন ও প্রদর্শন ব্যবস্থা "
+"নিষ্ক্রিয় করুন।"
+
+msgid ""
+"Manage which users have the Mailing Manager role. Users with this role can "
+"manage email campaigns and settings."
+msgstr ""
+"এই ভূমিকার মাধ্যমে ব্যবহারকারীদেরকে ই-মেইল প্রচারণা এবং বৈশিষ্ট্য পরিচালনা "
+"করা যাবে।"
+
+msgid "Maps to --mailpn-bg-color-main"
+msgstr "প্রডাক্ট ম্যাপ --  প্রঃঃ রং- অতএব সকল ডাউনলোড করো"
+
+msgid "Maps to --mailpn-bg-color-main-alt"
+msgstr "--mail-প্ল্যান-ছবি-প্রসেস-এর ট্র্যাক"
+
+msgid "Maps to --mailpn-border-color-main"
+msgstr "--mail-junk- অব-আইকন attermine-এ ব্লকিং"
+
+msgid "Maps to --mailpn-border-color-main-alt"
+msgstr "--mail-junk- অব-স্ট্যাপ-এ ম্যাপ"
+
+msgid "Maps to --mailpn-color-main"
+msgstr "প্রমত্তর-প্ল্যাট-পং-পংঙীয় বিন্যাসে পোর্ট"
+
+msgid "Maps to --mailpn-color-main-alt"
+msgstr "--mail-junk-format-formatীপক-পয় বিন্যাসের ব্লক"
+
+msgid "Maps to --mailpn-color-main-blue"
+msgstr "--mail-junk-format-format-রঙঙীয় ম্যাপ"
+
+msgid "Maps to --mailpn-color-main-green"
+msgstr "-- mail-junk-format  ইয়োবয়িং-প্রযোজ্য"
+
+msgid "Mark all as read"
+msgstr "সমস্ত বার্তা পড়া-হয়েছে হিসাবে চিহ্নিত করা হবে"
+
+msgid "Mark as read"
+msgstr "সমস্ত বার্তা পড়া-হয়েছে হিসাবে চিহ্নিত করা হবে"
+
+msgid "Mark as unread"
+msgstr "অপঠিত হিসাবে চিহ্নিত করো"
+
+msgid "Maximum emails sent per day"
+msgstr "প্রতিদিন পাঠানো সব ই-মেইলের মাধ্যমে প্রেরিত বার্তা"
+
+msgid ""
+"Maximum width for the email on large screens. The email will be responsive "
+"and adapt to smaller screens. Default: 700"
+msgstr ""
+"বড় পর্দায় মেইলের সর্বোচ্চ প্রস্থ। ই-মেইলের মাধ্যমে ছোট পর্দার ক্ষেত্রে "
+"প্রযোজ্য ও ছোট মাপের সাথে খাপ খাওয়ানো হবে ও মাপ পরিবর্তন করা হবে। ডিফল্ট: "
+"৭০০:"
+
+msgid "Minutes"
+msgstr "মিনিট"
+
+msgid "Missing email ID."
+msgstr "অনুপস্থিত ই-মেইল ID।"
+
+msgid "Missing record ID"
+msgstr "অনুপস্থিত রেকর্ডের ID"
+
+msgid "Missing required parameters"
+msgstr "আবশ্যক পরামিতি অনুপস্থিত"
+
+msgid "Missing required parameters."
+msgstr "আবশ্যক পরামিতি অনুপস্থিত।"
+
+msgid "Mobile"
+msgstr "মোবাইল"
+
+msgid "Mobile Font Size (px)"
+msgstr "মোবাইল ফন্টের মাপ (pix)"
+
+msgid "Monitor email activity in the Dashboard"
+msgstr "ড্যাশবোর্ড- এ ইমেল কর্ম নিরীক্ষণ করুন"
+
+msgid "Monthly"
+msgstr "মাস অনুযায়ী"
+
+msgid "Months"
+msgstr "মাস"
+
+msgid "MX records configured"
+msgstr "MX রেকর্ড কনফিগার করা হয়েছে"
+
+msgid "MX records not found"
+msgstr "এম. জি. রেকর্ড পাওয়া যায় নি"
+
+msgid "Need help?"
+msgstr "সাহায্য লাগবে?"
+
+msgid "Network error"
+msgstr "নেটওয়ার্ক সংক্রান্ত ত্রুটি"
+
+msgid "New Mail category"
+msgstr "নতুন মেইল বিভাগ"
+
+msgid "New Mail Record category"
+msgstr "নতুন মেইল রেকর্ডার বিভাগ"
+
+msgid "New user"
+msgstr "নতুন ব্যবহারকারী"
+
+msgid "New user creation welcome email"
+msgstr "নতুন ব্যবহারকারী তৈরি করলে ই-মেইলের মাধ্যমে স্বাগতম"
+
+msgid "New users active notifications"
+msgstr "নতুন ব্যবহারকারীদের ক্ষেত্রে সক্রিয় ব্যবহারকারী"
+
+msgid "Newsletter"
+msgstr "সংবাদল"
+
+msgid "Newsletter welcome email"
+msgstr "সংবাদ- মেইলের মাধ্যমে স্বাগতম"
+
+msgid "Next"
+msgstr "পরবর্তী"
+
+msgid "Next Batch"
+msgstr "পরবর্তী Batch"
+
+msgid "Next send:"
+msgstr "পরবর্তী পাঠাতে:"
+
+msgid "Next: %s"
+msgstr ""
+
+msgid "No"
+msgstr "না"
+
+msgid "No content available"
+msgstr "কোনো বর্ণনা বিদ্যমান নেই"
+
+msgid "No data for this period."
+msgstr "এই সময়ের জন্য কোনো তথ্য উপস্থিত নেই।"
+
+msgid "No email configured. Configure email in settings first."
+msgstr "কোনো ই- মেইল কনফিগার করা হয়নি । প্রথমে ই- মেইল কনফিগার করো..."
+
+msgid "No email sends found through the mailpn system."
+msgstr "ই-মেইলের মাধ্যমে স্বয়ংক্রিয়ভাবে বার্তা পাঠানো হবে না।"
+
+msgid "No emails pending in queue"
+msgstr "লাইনে কোন ই-মেইলই নেই"
+
+msgid "No emails sent in the last 7 days."
+msgstr "গত ৭ দিনে কোন ইমেইল পাঠানো হয়নি।"
+
+msgid "No error details available"
+msgstr "ত্রুটিবিহীন বার্তা"
+
+msgid "No errors in log"
+msgstr "লগের মধ্যে ত্রুটি"
+
+msgid "No file found"
+msgstr "একটিও ফাইল পাওয়া যায়নি"
+
+msgid "No file uploaded"
+msgstr "কোনো ফাইল আপলোড করা হয়নি"
+
+msgid "No headers provided"
+msgstr "কোনো হেডার পাওয়া যায়নি"
+
+msgid "No images uploaded"
+msgstr "কোন ছবি নেই"
+
+msgid "No mail server configured (sendmail_path or mail() function)"
+msgstr "মেইল সার্ভার (ga_ রহমান অথবা 2003) কনফিগার করা মেইল ঠিকানা নয়"
+
+msgid ""
+"No newsletter welcome emails configured in MailPN. Please, create one to "
+"make the newsletter work correctly."
+msgstr ""
+
+msgid "No notifications found."
+msgstr "কোনো বিজ্ঞপ্তি পাওয়া যায়নি।"
+
+msgid "No pending scheduled emails."
+msgstr "কোনো ধরনের রিপোর্ট উপস্থিত নেই।"
+
+msgid "No scan results yet. Click the button above to scan."
+msgstr ""
+"কোন স্ক্যান ফলাফল পাওয়া যায়নি । স্ক্যান করার জন্য উপরের বাটন ক্লিক করুন ।"
+
+msgid ""
+"No scheduled sends at this time. Emails will be sent when new users "
+"register."
+msgstr ""
+"এই মুহূর্তে কোনো সূচনা প্রদান করা হবে না। নতুন ব্যবহারকারীদের নিবন্ধনের সময়"
+" এই ই-মেইল প্রেরিত হবে।"
+
+msgid "No users currently have the %s role."
+msgstr ""
+
+msgid "No users selected."
+msgstr "কোনো ব্যবহারকারী নির্বাচিত হয়নি ।"
+
+msgid "None"
+msgstr "শূণ্য"
+
+msgid "Not configured"
+msgstr "কনফিগার করা হয়নি"
+
+msgid "Not found"
+msgstr "পাওয়া যায়নি"
+
+msgid "Not Mail record found"
+msgstr "মেইল রেকর্ড অনুপস্থিত"
+
+msgid "Not Mail record found in Trash"
+msgstr "আবর্জনার বাক্সে মেইল রেকর্ড পাওয়া যায়নি"
+
+msgid "Not Mail template found"
+msgstr "মেইল ফিল্টার ব্যর্থ"
+
+msgid "Not Mail template found in Trash"
+msgstr "আবর্জনার বাক্সে মেইল পাওয়া যায়নি"
+
+msgid "Not opened"
+msgstr "খোলা হয়নি"
+
+msgid "Notification status updated successfully."
+msgstr "বিজ্ঞপ্তি সাফল্যের সাথে আপডেট করা হয়েছে।"
+
+msgid "Notifications"
+msgstr "সূচনাবার্তা"
+
+msgid "Number (0-9)"
+msgstr "সংখ্যা (০-৯)"
+
+msgid "of"
+msgstr "এর"
+
+msgid "One time email"
+msgstr "একবার লগ-ইন করলে"
+
+msgid "One-time email"
+msgstr "একটি ই-মেইল"
+
+msgid "Only send once"
+msgstr "শুধুমাত্র একবার প্রেরণ করা হবে"
+
+msgid "Only specific users will receive"
+msgstr "শুধুমাত্র সুনির্দিষ্ট ব্যবহারকারী দ্বারা প্রাপ্ত হবে"
+
+msgid "Only users with specific role will receive"
+msgstr "শুধুমাত্র সুনির্দিষ্ট ভূমিকাসহ ব্যবহারকারীদের গ্রহণ করা হবে"
+
+msgid "Open email → Click three dots (⋮) → Show original"
+msgstr ""
+"RFC তিন ক্লিক দ্বারা TNEF প্রাপ্ত RFC TNEF-র মাধ্যমে RFC রুণা ভট্টাচার্য্য "
+"(ডিফল্ট মান হল)"
+
+msgid "Open email → File → Properties → Copy from \"Internet headers\""
+msgstr ""
+"রত \" Netscape- ভীত-ফাইল খুলুন\" শীর্ষক ফাইলগুলিকে ই-মেইল ঠিকানা থেকে কপি "
+"করুন"
+
+msgid "Open email → More → View raw message"
+msgstr "RFC wdfs  ছাড়া ই-মেইল ঠিকানা প্রদর্শন করুন"
+
+msgid "Open Mail-Tester"
+msgstr "মেইল-পাঠের সূচনা ব্যবস্থা"
+
+msgid "Open rate"
+msgstr "খোলা মাত্রা"
+
+msgid "Open rate (%s)"
+msgstr ""
+
+msgid "Open tracking disabled - no JavaScript in emails"
+msgstr ""
+
+msgid ""
+"Open tracking enabled - uses inline JavaScript which may affect spam score"
+msgstr ""
+
+msgid "Opened"
+msgstr "খোলা হয়েছে"
+
+msgid "Opened emails"
+msgstr "ই-মেইল খুলুন"
+
+msgid "Oppps! We are not able to unsubscribe your account."
+msgstr "আমরা আপনার অ্যাকাউন্ট পুনরুদ্ধার করতে সক্ষম নই।"
+
+msgid ""
+"Optional subtitle that will be displayed below the title in the email body."
+msgstr "ই-মেইলের মধ্যে প্রদর্শনযোগ্য ঐচ্ছিক শিরোনাম।"
+
+msgid "Order Complete"
+msgstr "& কপি করো"
+
+msgid "Order Confirmation"
+msgstr "অনুমোদন"
+
+msgid "Order element"
+msgstr "বস্তুর অনুক্রম"
+
+msgid "Ordered element"
+msgstr "স্বত্বার এলিমেন্ট"
+
+msgid "Padres en la Nube"
+msgstr "Padres en la Nube"
+
+msgid "Parent Mail category"
+msgstr "ঊর্ধ্বতন মেইল বিভাগ"
+
+msgid "Parent Mail category:"
+msgstr "ঊর্ধ্বতন মেইল শ্রেণী:"
+
+msgid "Parent Mail record"
+msgstr "ঊর্ধ্বতন মেইল রেকর্ড"
+
+msgid "Parent Mail Record category"
+msgstr "ঊর্ধ্বতন মেইল রেকর্ডের বিভাগ"
+
+msgid "Parent Mail Record category:"
+msgstr "ঊর্ধ্বতন মেইল রেকর্ডের নথিপত্র:"
+
+msgid "Parent Mail template"
+msgstr "ঊর্ধ্বতন মেইল টেমপ্লেট"
+
+msgid "Passed"
+msgstr "সফল"
+
+msgid "Password is empty"
+msgstr "পাসওয়ার্ড ফাঁকা"
+
+msgid "Password Reset"
+msgstr "পাসওয়ার্ড পুনরায় নির্ধারণ করুন"
+
+msgid "Password reset"
+msgstr "পাসওয়ার্ড পুনরায় নির্ধারণ"
+
+msgid "Password reset email"
+msgstr "পাসওয়ার্ড সঠিক নয়।Password strength"
+
+msgid "Password strength checker"
+msgstr "পাসওয়ার্ড সঠিক নয়"
+
+msgid "Paste complete email headers here:"
+msgstr "নির্বাচিত বার্তাগুলি মুছে ফেলুন"
+
+msgid "Paste email headers"
+msgstr ""
+
+msgid "Paste it below and click \"Send Test Email\""
+msgstr "এটি নীচে পেস্ট করুন এবং \"এক্স যাচাই করুন\" ক্লিক করুন"
+
+msgid "Paste the test email address:"
+msgstr "ই- মেইল ঠিকানা:"
+
+msgid "Paused"
+msgstr "সাময়িক বিরতি চলছে"
+
+msgid "Paused due to consecutive errors"
+msgstr "যদি সক্রিয় থাকে, ত্রুটির কারণে স্থগিত রাখা হয়েছে"
+
+msgid "Paused due to daily limit"
+msgstr "প্রতিদিন সীমা জারি করার জন্য সাময়িক বিরতি"
+
+msgid "Pending Emails"
+msgstr "অসমাপ্ত বার্তা পাওয়া গেছে"
+
+msgid "Pending registrations (%d)"
+msgstr ""
+
+msgid "Pending scheduled"
+msgstr "অসমাপ্ত"
+
+msgid "Pending Scheduled Emails"
+msgstr "অসমাপ্ত বার্তা প্রাপ্ত হয়েছে"
+
+msgid "per hour"
+msgstr "প্রতি ঘন্টায়"
+
+msgid "Period:"
+msgstr "প্রদানের তারিখ:"
+
+msgid "Periodic email"
+msgstr "নিয়মিত মেইল"
+
+msgid "Periodic time email"
+msgstr "নিয়মিত প্রদান"
+
+msgid ""
+"Personalize the appearance of your emails with fonts, colors, and styles. "
+"See changes in real-time with the live preview."
+msgstr ""
+"ফন্ট, রং এবং স্টাইলের মাধ্যমে আপনার ইমেইলের চেহারা ব্যক্তিগত ভাবে প্রকাশ "
+"করুন ।"
+
+msgid "Please create a new user or login to save the information."
+msgstr ""
+"অনুগ্রহ করে নতুন ব্যবহারকারীর তথ্য সংরক্ষণ করুন অথবা লগ- ইন করার জন্য একটি "
+"নতুন ব্যবহারকারী অথবা লগ- ইন করুন ।"
+
+msgid "Please enter a search term."
+msgstr "অনুগ্রহ করে অনুসন্ধানের উদ্দেশ্যে একটি শব্দ লিখুন।"
+
+msgid "Please provide a valid email address"
+msgstr "অনুগ্রহ করে একটি বৈধ ই-মেইল ঠিকানা লিখুন"
+
+msgid "please report it"
+msgstr "রিপোর্ট করুন"
+
+msgid "Please, login to edit your preferences."
+msgstr "অনুগ্রহ করে, পছন্দসই বৈশিষ্ট্য সম্পাদনা করুন।"
+
+msgid "Plugin"
+msgstr "প্লাগ-ইন"
+
+msgid "Plugin Email Scanner"
+msgstr "প্লাগ- ইন ই- মেইল স্ক্যানার"
+
+msgid "Plugin main Banner"
+msgstr "প্লাগ-ইন প্রধান ব্যানার"
+
+msgid "Port is empty"
+msgstr "পোর্ট ফাঁকা"
+
+msgid "Post creation failed, could not find original post:"
+msgstr "পোস্ট করতে ব্যর্থ, মূল পোস্ট পাওয়া যায়নি:"
+
+msgid "Post not found"
+msgstr "পোস্ট করা হয়নি"
+
+msgctxt "Post Type general name"
+msgid "Mail records"
+msgstr "মেইল রেকর্ড"
+
+msgctxt "Post Type general name"
+msgid "Mail templates"
+msgstr "& বদলাও"
+
+msgctxt "Post Type singular name"
+msgid "Mail record"
+msgstr "মেইল রেকর্ড"
+
+msgctxt "Post Type singular name"
+msgid "Mail template"
+msgstr "বার্তা ক্ষেত্রের & উপরে"
+
+msgid "Priority welcome email"
+msgstr "গুরুত্বপূর্ণ ই-মেইল"
+
+msgid "Processing queue"
+msgstr "প্রসেসের সারি"
+
+msgid "Processing..."
+msgstr "প্রসেস করা হচ্ছে..."
+
+msgid "Programmatic email (inline content)"
+msgstr "প্রোগ্রাম বিষয়ক ই-মেইল (ইনলাইন) উপাদান"
+
+msgid "Publish or update to begin sending."
+msgstr "আপডেট অথবা আপডেট আরম্ভ করার জন্য বাইন্ড করুন।"
+
+msgid "Published content email"
+msgstr "ই-মেইলের মধ্যে অন্তর্ভুক্ত বিষয়বস্তু:"
+
+msgid "Queue Details"
+msgstr "সারি সংক্রান্ত বিবরণ"
+
+msgid "Queue Paused"
+msgstr "সারি স্থগিত"
+
+msgid "Queue resumed successfully"
+msgstr "সারি সফলভাবে ফাঁকা"
+
+msgid "Queue Status"
+msgstr "সারিভুক্ত"
+
+msgid "Rate limit"
+msgstr "হার"
+
+msgid "Re-scan"
+msgstr "পুনরায় নির্ধারণ করুন"
+
+msgid "Read"
+msgstr "পড়ো"
+
+msgid "Ready"
+msgstr "প্রস্তুত"
+
+msgid "real-time"
+msgstr "বাস্তব সময়"
+
+msgid "Recent errors from all email sending attempts"
+msgstr "ই- মেইল থেকে & উত্তর"
+
+msgid "Recipient"
+msgstr "প্রাপকতালিকা"
+
+msgid "Recipient Email"
+msgstr "ই-মেইল প্রাপকের ই-মেইল"
+
+msgid "Recipient email address"
+msgstr "ই-মেইল ঠিকানা (ঐচ্ছিক)"
+
+msgid "Recommended"
+msgstr "প্রস্তাবিত"
+
+msgid "Recommended Plugins"
+msgstr "প্রস্তাবিত প্লাগ-ইন"
+
+msgid "Recommended plugins"
+msgstr "প্রস্তাবিত প্লাগ-ইন"
+
+msgid "Record ID"
+msgstr "রেকর্ড ID"
+
+msgid "Remove %s Role"
+msgstr ""
+
+msgid "Remove element"
+msgstr "উপাদান মুছে ফেলুন"
+
+msgid "Remove from queue"
+msgstr "সারি থেকে সরিয়ে ফেলুন"
+
+msgid "Remove plugin options on deactivation"
+msgstr "বনিত হলে প্লাগিন সংক্রান্ত বিকল্প"
+
+msgid "Required field"
+msgstr "আবশ্যক মান"
+
+msgid "Resend emails with errors"
+msgstr "ত্রুটির কারণে ই- মেইল পাঠানো হচ্ছে"
+
+msgid "Resend errors"
+msgstr "সমস্যা উৎপন্ন হয়েছে"
+
+msgid "Resend to all"
+msgstr "সব অ- ফোল্ডারে স্থানান্তর করো"
+
+msgid "Reset your password"
+msgstr "পাসওয়ার্ড পুনরায় লিখুন"
+
+msgid "Responsive design"
+msgstr "বিপরীত গঠন"
+
+msgid "Result"
+msgstr "ফলাফল"
+
+msgid "Resume Queue"
+msgstr "সারিভুক্ত"
+
+msgid "Resuming..."
+msgstr "পুনরায় চালু করা হচ্ছে..."
+
+msgid "Retry"
+msgstr "পুনরায় চেষ্টা করুন"
+
+msgid "Return-Path configured: %s"
+msgstr ""
+
+msgid "Return-Path not found"
+msgstr "ব্যাক-এন্ড পাওয়া যায়নি"
+
+msgid "Roles receiving the email"
+msgstr "ই-মেইল গ্রহণ করুন"
+
+msgid "Roles receiving this email"
+msgstr "ভূমিকা প্রাপ্ত করে এই ই-মেইল প্রাপ্ত করা হবে"
+
+msgid "Save options"
+msgstr "বিকল্প সংরক্ষণ করুন"
+
+msgid "Saved successfully"
+msgstr "সাফল্যের সাথে সংরক্ষিত হয়েছে"
+
+msgid ""
+"Scan all active plugins for wp_mail() calls to identify which plugins send "
+"emails."
+msgstr "AP_mail_addressbook কি-র সাহায্যে অবাঞ্ছিত বার্তা অনুসন্ধান করা হবে।"
+
+msgid "Scan Plugins for Emails"
+msgstr "ই-মেইলের জন্য প্লাগ- ইন অনুসন্ধান করুন"
+
+msgid "Scanner Test: %s (line %d)"
+msgstr ""
+
+msgid "Schedule and queue email delivery"
+msgstr "নির্ধারিত এবং সারির ই-মেইল শেয়ার"
+
+msgid "Scheduled"
+msgstr "নির্ধারিত"
+
+msgid "Scheduled Date"
+msgstr "তারিখে নির্ধারিত"
+
+msgid "Scheduled date"
+msgstr "নির্ধারিত তারিখ"
+
+msgid "Scheduled for"
+msgstr "উল্লিখিত সময় অবধি"
+
+msgid "Scheduled sends (%d)"
+msgstr ""
+
+msgid "Scheduled — will be sent on the next cron cycle."
+msgstr "নির্ধারিত — পরবর্তী চক্রে প্রেরিত হবে ।"
+
+msgid "Scheduled: %s"
+msgstr ""
+
+msgid "Search"
+msgstr "অনুসন্ধান"
+
+msgid "Search emails..."
+msgstr "ই-মেইল অনুসন্ধান করুন..."
+
+msgid "Search Mail categories"
+msgstr "মেইলের মাধ্যমে অনুসন্ধান করা হবে"
+
+msgid "Search Mail Record categories"
+msgstr "মেইল রেকর্ড অনুযায়ী অনুসন্ধান"
+
+msgid "Search Mail records"
+msgstr "মেইল ফাইল মুছে ফেলুন"
+
+msgid "Search Mail templates"
+msgstr "বার্তা ক্ষেত্রের & উপরে"
+
+msgid "Search user by email or name:"
+msgstr "ই-মেইল, পরিচিতি ও কর্মতালিকা এখানে অনুসন্ধান করুন:"
+
+msgid "Searching users..."
+msgstr "ব্যবহারকারী অনুসন্ধান করা হচ্ছে..."
+
+msgid "Secondary Subtitle (H2)"
+msgstr "দ্বিতীয় সংগ্রহস্থল (H2)"
+
+msgid "Security check failed."
+msgstr "নিরাপত্তা পরীক্ষা বিফল হয়েছে।"
+
+msgid "Security check failed: invalid nonce"
+msgstr "নিরাপত্তা পরীক্ষা করতে ব্যর্থ: অবৈধ কর্ম"
+
+msgid "Security check failed: Invalid nonce."
+msgstr "নিরাপত্তা পরীক্ষা করতে ব্যর্থ: বৈধ নয় ।"
+
+msgid "Security check failed: Nonce is required."
+msgstr "নিরাপত্তা পরীক্ষা করতে ব্যর্থ: কোনো এক্সটেনশন উল্লেখ করা নেই।"
+
+msgid "Select an option"
+msgstr "একটি বিকল্প নির্বাচন করুন"
+
+msgid "Select audio"
+msgstr "অডিও নির্বাচন করুন"
+
+msgid "Select audios"
+msgstr "অডিও নির্বাচন করুন"
+
+msgid "Select file"
+msgstr "ফাইল নির্বাচন করুন"
+
+msgid "Select files"
+msgstr "ফাইল নির্বাচন করুন"
+
+msgid "Select image"
+msgstr "ছবি নির্বাচন করুন"
+
+msgid "Select images"
+msgstr "ছবি নির্বাচন করুন"
+
+msgid "Select the font family for email content."
+msgstr "ই- মেইলের জন্য ফন্ট নির্বাচন করুন ।"
+
+msgid "Select time unit"
+msgstr "সময় নির্বাচন করুন"
+
+msgid "Select Users"
+msgstr "ব্যবহারকারী নির্বাচন করুন"
+
+msgid "Select video"
+msgstr "ভিডিও নির্বাচন করুন"
+
+msgid "Select videos"
+msgstr "ভিডিও নির্বাচন করুন"
+
+msgid "Send"
+msgstr "প্রেরণ"
+
+msgid "Send a custom Password reset email instead of the WP template."
+msgstr ""
+"WP টেমপ্লেটের পরিবর্তে স্বনির্বাচিত পাসওয়ার্ড রি- সেট করে পুনরায় একটি "
+"স্বনির্বাচিত পাসওয়ার্ড রি- সেট করো ।"
+
+msgid "Send a New user creation welcome email instead of the WP template."
+msgstr ""
+"ওয়েবের খসড়া ফোল্ডার তৈরি করতে নতুন ব্যবহারকারীর তৈরি করা ই- মেইলকে স্বাগত "
+"জানানো হবে।"
+
+msgid ""
+"Send a test email to yourself, then copy and paste the complete email "
+"headers here for deep analysis. This will check authentication results, DKIM"
+" signatures, SPF validation, and more."
+msgstr ""
+"গভীর বিশ্লেষণের জন্য নিজের ই-মেইল ঠিকানা কপি করে, পরে তা কপি করে অথবা ই-মেইল"
+" ঠিকানা লিখুন। এই কর্মের ফলাফল, DKIMP, SPPI নির্বাচিত ও আরও বেশি সময় "
+"পরীক্ষা করা হবে।"
+
+msgid ""
+"Send an email to the administrator account whenever an error is produced on "
+"sending. It can reduce dramatically the number of emails sent to the users."
+msgstr ""
+"একটি ত্রুটি উৎপন্ন হওয়ার পরে অ্যাকাউন্টের নাম পাঠাও । এতে ব্যবহারকারীর কাছে"
+" নাটকীয়ভাবে ইমেইলের সংখ্যাগুলো হ্রাস পেতে পারে ।"
+
+msgid "Send errors to admin account"
+msgstr "অ্যাকাউন্ট প্রেরণের সময় একটি ত্রুটির সূচনা প্রেরণ করা হবে"
+
+msgid "Send history"
+msgstr "পূর্ববর্তী তথ্য প্রেরণ করুন"
+
+msgid "Send overview"
+msgstr "সংক্ষিপ্ত বিবরণ পাঠান"
+
+msgid "Send Test"
+msgstr "পরীক্ষা"
+
+msgid "Send Test Email"
+msgstr "ই- মেইল পাঠাও"
+
+msgid "Send test email"
+msgstr "ই-মেইল প্রেরণ করুন"
+
+msgid "Sender email (From) is not configured in plugin settings"
+msgstr ""
+"মেইল সংক্রান্ত মধ্যে প্রেরকের ই-মেইল কনফিগার করা হবে না (প্রেরক, বর্ষপঞ্জি)"
+
+msgid "Sending delay"
+msgstr "প্রেরণ করার পরে বিলম্ব (_c)"
+
+msgid "Sending Limits"
+msgstr "সীমা"
+
+msgid "Sending now"
+msgstr "এখন পাঠানো হচ্ছে"
+
+msgid "Sending period"
+msgstr "পাসওয়ার্ড:"
+
+msgid ""
+"Sending stopped automatically due to %d consecutive errors (limit: %d)."
+msgstr ""
+
+msgid "Sending tomorrow"
+msgstr "আগামীকাল পাঠানো হচ্ছে"
+
+msgid "Sending..."
+msgstr "প্রেরিত হচ্ছে..."
+
+msgid "Sendings"
+msgstr "আরোহী"
+
+msgid ""
+"sendmail_path is not configured on this server — PHP mail() may not work"
+msgstr ""
+
+msgid "Sends to your email, bypassing queue"
+msgstr "লাইনে নাক দিয়ে ইমেইল পাঠিয়ে দাও"
+
+msgid "Sent"
+msgstr "প্রেরণ করা বস্তু"
+
+msgid "Sent emails"
+msgstr "ই-মেইল"
+
+msgid "sent from the MAILPN plugin. You can customize the"
+msgstr ""
+"MAIL FP প্লাগ- ইন থেকে প্রেরিত হয়েছে । আপনি স্বনির্বাচিতরূপে মাপ নির্ধারণ "
+"করতে পারেন"
+
+msgid "Sent from:"
+msgstr "প্রেরিত হয়েছে:"
+
+msgid "Sent successfully"
+msgstr "সাফল্যের সাথে প্রেরণ করা হয়েছে"
+
+msgid "Sent today"
+msgstr "আজ প্রেরিত হয়েছে"
+
+msgid "Sent vs Opened"
+msgstr "প্রেরিত হয়েছে"
+
+msgid "Server IP"
+msgstr "সার্ভারের IP"
+
+msgid "Server IP Address"
+msgstr "সার্ভারের ঠিকানা"
+
+msgid "Set authentication credentials"
+msgstr "পরিচয় প্রমাণ প্রক্রিয়া ব্যর্থ"
+
+msgid ""
+"Set the addresses that will be excluded from the email sending. You can set "
+"the addresses separated by commas."
+msgstr ""
+"উল্লিখিত ঠিকানা থেকে প্রাপ্ত ঠিকানা এইখানে লিখুন। ঠিকানা কমা চিহ্ন দ্বারা "
+"বিভাজিত করার উদ্দেশ্যে এই ঠিকানাগুলি দ্বারা বিভাজিত করা যাবে।"
+
+msgid ""
+"Set the domains that will be excluded from the email sending. You can set "
+"the domains separated by commas."
+msgstr ""
+"পাঠানো মেইল থেকে যে ডোমেইনকে অন্তর্ভুক্ত করা হবে, সেগুলির নাম লিখুন। এর ফলে,"
+" কমা চিহ্ন দ্বারা কমা চিহ্ন দ্বারা বিভাজিত করা ডোমেইনগুলি সীমা থেকে পৃথক করে"
+" লেখা যাবে।"
+
+msgid ""
+"Set the email addresses or domains that will be excluded from the email "
+"sending."
+msgstr ""
+"ই-মেইল ঠিকানা অথবা ডোমেইনের নাম উল্লেখ করার উদ্দেশ্যে ই-মেইল ঠিকানা লিখুন।"
+
+msgid ""
+"Set the email addresses that will be allowed to receive emails even if their"
+" domain is excluded."
+msgstr "ই-মেইল ঠিকানা ব্যবহার করে ই-মেইল ঠিকানা লিখুন।"
+
+msgid ""
+"Set the maximum number of consecutive errors allowed before stopping the "
+"sending process. When this limit is reached, the queue will be paused and an"
+" email will be sent to the administrator. Default: 10, Minimum: 1."
+msgstr ""
+"প্রক্রিয়া বন্ধ করার পূর্বে ব্যবহৃত সর্বোচ্চ সংখ্যক বার সমস্যা চিহ্নিত করুন "
+"। এই সীমা অতিক্রান্ত হলে, সারি স্থগিত থাকবে ও একটি ই- মেইল প্রেরণের সময় "
+"প্রেরণের সময় নির্বাচিত হবে । ডিফল্ট: ১০: সর্বনিম্ন, ১"
+
+msgid ""
+"Set the maximum number of emails that can be sent per day. Check your mail "
+"server settings and the system will automatically be adjusted to this "
+"number. Default is 500."
+msgstr ""
+"প্রতি দিন যে সব মেইলের সর্বোচ্চ সংখ্যা উল্লেখ করা যায় সেই সব মেইল সার্ভারের"
+" মধ্যে রাখ । সার্ভারের ঠিকানা পরীক্ষা করে দেখুন যে, এই সংখ্যাটির সঙ্গে "
+"স্বয়ংক্রিয়ভাবে পরিবর্তন করা হবে । ডিফল্ট মান হল 5 ।"
+
+msgid ""
+"Set the number of emails that the system will send every 10 minutes. Default"
+" emails sent will be 5."
+msgstr ""
+"সিস্টেমের ই-মেইল ঠিকানার সংখ্যা নির্ধারণ করুন। প্রতি ১০ মিনিটের মধ্যে "
+"নির্বাচিত ই-মেইল প্রেরণ করা হবে।"
+
+msgid "Set the way in which the emails will be sent."
+msgstr "যে কোন ওয়েবপেজকে ই-মেইল পাঠানো হবে তা নির্ধারণ করে ।"
+
+msgid ""
+"Set up your email sender information, header and footer images, and legal "
+"details."
+msgstr "আপনার ই-মেইল তথ্য, হেডার ও ফুটার সংক্রান্ত তথ্য নির্ধারণ করুন।"
+
+msgid "Settings"
+msgstr "বৈশিষ্ট্য"
+
+msgid "Settings imported successfully. Reloading..."
+msgstr "সাফল্যের সাথে ইম্পোর্ট করা হয়েছে । পুনরায় লোড করা হচ্ছে..."
+
+msgid "Shortcodes"
+msgstr "শর্ট কোড"
+
+msgid "Show code context"
+msgstr "কোডের প্রসঙ্গ দেখান"
+
+msgid "Show settings banner image"
+msgstr "ছবি প্রদর্শন সংক্রান্ত বৈশিষ্ট্য প্রদর্শন করা হবে"
+
+msgid "Show the banner image at the top of the settings page."
+msgstr "পৃষ্ঠার মধ্যে ব্যানারটি উপরে প্রদর্শনের জন্য উপলব্ধ করা হবে।"
+
+msgid "Showing"
+msgstr "প্রদর্শন করা হচ্ছে"
+
+msgid "Showing first 10 of {count}"
+msgstr ""
+
+msgid "Showing first 30 of {count}"
+msgstr ""
+
+msgid "Showing {showing} of {total} errors"
+msgstr ""
+
+msgid "Site:"
+msgstr "সাইট:"
+
+msgid "Skip tutorial"
+msgstr "প্রশিক্ষণ- পর্ব সম্পাদন করো"
+
+msgid "SMTP Authentication"
+msgstr "SMTP অনুমোদন ব্যবস্থা"
+
+msgid "SMTP Configuration"
+msgstr "SMTP কনফিগারেশন"
+
+msgid "SMTP enabled (%s:%s with %s)"
+msgstr ""
+
+msgid "SMTP Host"
+msgstr "SMTP হোস্ট"
+
+msgid "SMTP Host is empty"
+msgstr "SMTP হোস্ট ফাঁকা"
+
+msgid "SMTP is disabled, using server PHP mail()"
+msgstr ""
+
+msgid ""
+"SMTP is enabled and configured. The server may have rejected the connection "
+"or the credentials may be incorrect"
+msgstr ""
+"SMTP সক্রিয় করা হয়েছে ও কনফিগার করা হয়েছে। সম্ভবত সার্ভারের সাথে সংযোগ "
+"বিচ্ছিন্ন হয়েছে অথবা হোস্ট-নেম সঠিক নয়।"
+
+msgid "SMTP is enabled but has configuration issues"
+msgstr "SMTP সক্রিয় রয়েছে কিন্তু কনফিগারেশন সংক্রান্ত সমস্যা রয়েছে"
+
+msgid ""
+"SMTP not configured. Using PHP mail() function may have lower "
+"deliverability."
+msgstr ""
+
+msgid "SMTP Password"
+msgstr "SMTP পাসওয়ার্ড"
+
+msgid "SMTP Password is empty"
+msgstr "SMTP পাসওয়ার্ড ফাঁকা"
+
+msgid "SMTP Port"
+msgstr "SMTP পোর্ট"
+
+msgid "SMTP Port is empty"
+msgstr "SMTP পোর্ট ফাঁকা"
+
+msgid "SMTP Security"
+msgstr "SMTP নিরাপত্তা"
+
+msgid "SMTP Username"
+msgstr "SMTP ব্যবহারকারীর নাম"
+
+msgid "SMTP Username is empty"
+msgstr "SMTP ব্যবহারকারীর নাম ফাঁকা"
+
+msgid "SMTP:"
+msgstr "SMTP:"
+
+msgid "Sorry, you are not allowed to access this endpoint."
+msgstr "দুঃখিত, এই সংযোগটিকে ব্যবহারের জন্য অনুমোদিত হওয়া সম্ভব নয়।"
+
+msgid "Source file not found."
+msgstr "উৎস ফাইল পাওয়া যায়নি।"
+
+msgid "Source post/page ID"
+msgstr "উৎস পোস্ট/অাউট ID"
+
+msgid "Special Character (!@#$%^&*)"
+msgstr "বিশেষ অক্ষর (! @ label% 1^00 ও 00"
+
+msgid "Specific users"
+msgstr "সুনির্দিষ্ট ব্যবহারকারী"
+
+msgid "SPF record found and configured"
+msgstr "SPF রেকর্ড পাওয়া গেছে ও কনফিগার করা হয়েছে"
+
+msgid "SPF record not found. Add an SPF record to authorize your server."
+msgstr "SPF রেকর্ড পাওয়া যায়নি। আপনার সার্ভারে SPF রেকর্ড যোগ করুন।"
+
+msgid "SPF result not found in headers"
+msgstr "হেডারগুলি বিন্যাসে পাওয়া যায়নি"
+
+msgid "SPF Result: %s"
+msgstr ""
+
+msgid ""
+"SPF validation failed. Check your SPF records and ensure your sending server"
+" is authorized."
+msgstr ""
+"SPFPকরণ কার্যকর করতে ব্যর্থ । আপনার SPF রেকর্ড পরীক্ষা করুন এবং আপনার "
+"সার্ভার পরিচয় করিয়ে দিন।"
+
+msgid "SSL"
+msgstr "এস- এস- এল"
+
+msgid "Statistics"
+msgstr "পরিসংখ্যান"
+
+msgid "Status"
+msgstr "অবস্থা"
+
+msgid "Step %d of %d"
+msgstr ""
+
+msgid "Subject"
+msgstr "বিষয়"
+
+msgid "Subscribe again"
+msgstr "সাবস্ক্রাইব করা"
+
+msgid "Successfully sent."
+msgstr "সাফল্যের সাথে প্রেরিত হয়েছে।"
+
+msgid "Suggestion"
+msgstr "প্রস্তাবসমূহ"
+
+msgid "System"
+msgstr "সিস্টেম"
+
+msgid "Task and project management."
+msgstr "কাজ আর প্রজেক্ট পরিচালনা।"
+
+msgctxt "Taxonomy general name"
+msgid "Mail categories"
+msgstr "মেইলের শ্রেণীবিভাগ"
+
+msgctxt "Taxonomy general name"
+msgid "Mail Record categories"
+msgstr "মেইল রেকর্ড সংক্রান্ত বিবরণ"
+
+msgctxt "Taxonomy singular name"
+msgid "Mail category"
+msgstr "মেইল & পরীক্ষা করো"
+
+msgctxt "Taxonomy singular name"
+msgid "Mail Record category"
+msgstr "মেইল রেকর্ড শ্রেণী"
+
+msgid "Technical Details"
+msgstr "প্রযুক্তিগত বিবরণ"
+
+msgid "Template"
+msgstr "টেমপ্লেটঁদ"
+
+msgid "Templates"
+msgstr "টেমপ্লেট"
+
+msgid "Templates in Queue"
+msgstr "& বদলাও"
+
+msgid "Tertiary Heading (H3)"
+msgstr "তৃতীয় শিরোনাম (আরবী)"
+
+msgid "Test email"
+msgstr "ই-মেইল পরীক্ষা করুন"
+
+msgid "test email"
+msgstr "ই-মেইল পরীক্ষা করুন"
+
+msgid "Test Email - Main Title (H1)"
+msgstr "পরীক্ষামূলক ই-মেইল - মূল (H11)"
+
+msgid "Test email content"
+msgstr "ই- মেইলের জন্য পরীক্ষা"
+
+msgid "Test email from MAILPN"
+msgstr "MAIL FPN থেকে ই-মেইল পরীক্ষা করুন"
+
+msgid "Test email sent successfully"
+msgstr "সাফল্যের সাথে ই-মেইল প্রেরণ করা হয়েছে"
+
+msgid "Test email sent successfully to"
+msgstr "সাফল্যের সাথে ই-মেইল প্রেরণ করা হয়েছে"
+
+msgid "Test email sent successfully to %s. Check Mail-Tester for results."
+msgstr ""
+
+msgid "Test with Mail-Tester"
+msgstr "মেইল পরীক্ষা করো"
+
+msgid "Testing"
+msgstr "পরীক্ষা"
+
+msgid "Text Color"
+msgstr "হরফের রং"
+
+msgid "Text color for buttons in emails. Default: #ffffff (white)"
+msgstr "ইমেইলে ব্যবহৃত টেক্সটের রং। ডিফল্ট মান হল: 'fa' (Serif)"
+
+msgid "Text color for email footer. Default: #6c757d"
+msgstr "ই- মেইলের জন্য ব্যবহৃত রং। ডিফল্ট: #65777d"
+
+msgid "Thank you!"
+msgstr "ধন্যবাদ!"
+
+msgid "The email address that will be used as the sender when using SMTP."
+msgstr "SMTP সহযোগে প্রেরকের ক্ষেত্রে চিহ্নিত ই-মেইল ঠিকানা ব্যবহার করা হবে।"
+
+msgid ""
+"The email sending process has been automatically paused due to %d consecutive errors.\n"
+"\n"
+"This usually indicates a server capacity issue or SMTP configuration problem.\n"
+"\n"
+"Please check your email server settings and use the 'Resend errors' button to resume sending when the issue is resolved.\n"
+"\n"
+"Template ID: %s\n"
+"Template: %s\n"
+"\n"
+"Site: %s"
+msgstr ""
+
+msgid ""
+"The following %d email(s) had errors during sending. Click \"Accept\" to "
+"retry sending to these recipients."
+msgstr ""
+
+msgid "The hostname of your SMTP server."
+msgstr "আপনার SMTP সার্ভারের হোস্ট-নেম।"
+
+msgid ""
+"The mail queue is paused. This may be due to reaching the daily sending "
+"limit."
+msgstr ""
+"মেইল সারি স্থগিত রয়েছে। সাধারণতঃ দৈনিক সীমা প্রাপ্তির উদ্দেশ্যে এই সমস্যা "
+"দেখা দিতে পারে।"
+
+msgid "The name that will be used as the sender when using SMTP."
+msgstr "SMTP সহযোগে ব্যবহারের সময় ব্যবহৃত নাম।"
+
+msgid ""
+"The number of time units to wait before sending the abandoned cart email."
+msgstr ""
+"পরিত্যক্ত cart ইমেইল পাঠানোর জন্য উল্লিখিত সময়, সময়ের অঞ্চল অনুযায়ী "
+"ধার্য।"
+
+msgid ""
+"The number of time units to wait before sending the email after purchase."
+msgstr ""
+"ক্রয়ের পর যে সংখ্যক সময় ব্যয় হবে, তা জানার জন্য যে সময় ব্যয় করা হবে।"
+
+msgid "The number of time units to wait before sending the welcome email."
+msgstr ""
+"মেইল পাঠানোর আগে যে সময় ব্যয় করা হবে তা নির্ধারণের জন্য চিহ্নিত সময়ের "
+"অঞ্চল।"
+
+msgid ""
+"The original email content is generated dynamically and could not be fully "
+"reconstructed for this test."
+msgstr ""
+"মূল ইমেইলের বিষয়বস্তুকে সক্রিয় করা হয়েছে এবং এই পরীক্ষার জন্য "
+"সম্পূর্ণরূপে নতুন করে তৈরি করা সম্ভব হয়নি।"
+
+msgid ""
+"The port number of your SMTP server. Common ports: 587 (TLS), 465 (SSL)."
+msgstr "আপনার SMTP সার্ভারের পোর্ট সংখ্যা। সাধারণ পোর্ট: ৫৬ (TLS), ৪৬৫ (SSL)।"
+
+msgid "The security type for your SMTP connection."
+msgstr "আপনার SMTP সংযোগের ধরন"
+
+msgid "The time unit for the delay period."
+msgstr "সময় নির্ধারণ করতে ব্যবহৃত সময়ের অঞ্চলের মানক।"
+
+msgid "This email content is loaded dynamically from post meta: %s"
+msgstr ""
+
+msgid "This email is not a periodic email."
+msgstr "ই-মেইল ই-মেইল ই-মেইল কোনো নিয়মিত এনক্রিপশনকারী নয় ।"
+
+msgid ""
+"This email is triggered automatically by events (new users, purchases, "
+"etc.)."
+msgstr ""
+"এই ইমেইল স্বয়ংক্রিয়ভাবে চালু হয় (নতুন ব্যবহারকারীদের, ক্রয় ইত্যাদি)।"
+
+msgid "This email was sent using MailPN plugin for WordPress."
+msgstr ""
+
+msgid "This is a"
+msgstr "এটা"
+
+msgid ""
+"This is a one-time email. Use \"Resend All\" from the tools to send it "
+"again."
+msgstr ""
+"এটি একটি ই-মেইল। \"অভিযান\" ব্যবহার করে আবার এটি পাঠাতে \"রেক্ট\" ব্যবহার "
+"করুন।"
+
+msgid ""
+"This is a recurring email. It will be sent again automatically based on the "
+"configured period."
+msgstr ""
+"এই ই- মেইল পাঠানো হবে । কনফিগার করার পরে, ব্যবহারকারীকে পুনরায় প্রেরিত হবে "
+"।"
+
+msgid "This is a test email sent from %s to verify email deliverability."
+msgstr ""
+
+msgid "This is a test of the email found in %s at line %d."
+msgstr ""
+
+msgid "This is a test to verify all formatting styles are applied correctly."
+msgstr ""
+"সকল বিন্যাস পরীক্ষা করা হয়েছে এমন একটি পরীক্ষা পরীক্ষা করে দেখতে হবে ।"
+
+msgid ""
+"This is the theoretical maximum. The actual daily limit below may be lower "
+"based on your email server capacity."
+msgstr ""
+"এটি হল তাত্ত্বিক সার্ভার । আপনার ই- মেইল সার্ভারের মধ্যে প্রকৃত সীমা ।"
+
+msgid "This option sets the slug of the %1$s pages."
+msgstr ""
+
+msgid "This options section sets information that the email will be showing."
+msgstr ""
+"এই অপশন- সে তথ্য দেয় যে, ই- মেইল প্রদর্শন করার সময় তার নাম দেখানো হবে ।"
+
+msgid ""
+"This usually indicates a server capacity issue or SMTP configuration "
+"problem."
+msgstr "এই সার্ভার দ্বারা A man অথবা SMTP কনফিগারেশন সমস্যা নির্দেশ করে।"
+
+msgid "This will overwrite your current settings. Continue?"
+msgstr "এটি প্রতি নতুন টি বর্তমান বৈশিষ্ট্যাবলী প্রতি সম্পাদন টি আপনার."
+
+msgid "Time email"
+msgstr "ই-মেইল"
+
+msgid "Time remaining"
+msgstr "অবশিষ্ট সময়"
+
+msgid "Timestamp"
+msgstr "সময় নির্দেশ করতে ব্যবহৃত"
+
+msgid "Tip:"
+msgstr "পরামর্শ:"
+
+msgid "Title"
+msgstr "শিরোনাম"
+
+msgid "TLS"
+msgstr "টি- এল- এস"
+
+msgid "Total clicks"
+msgstr "মোট মান"
+
+msgid "Total Clicks:"
+msgstr "মোট ক্লিক:"
+
+msgid "Total emails"
+msgstr "ই-মেইল"
+
+msgid "Total errors"
+msgstr "সর্বমোট ত্রুটি"
+
+msgid "Total pending"
+msgstr "সর্বমোট চার্জ"
+
+msgid "Total sent"
+msgstr "সর্বমোট প্রেরিত"
+
+msgid ""
+"Track clicks on links in emails to gather statistics about user engagement."
+msgstr ""
+"ব্যবহারকারী যুক্ততার তথ্য একত্রিত করার জন্য ই-মেইলের মধ্যে লিঙ্ক ক্লিক করুন।"
+
+msgid "Track email opens and clicks"
+msgstr "ই-মেইল, খুলুন ও ক্লিক করে"
+
+msgid "Track opens and clicks in email records"
+msgstr "ই-মেইল রেকর্ডে ট্র্যাক খুলুন"
+
+msgid ""
+"Track when recipients open emails using a tracking pixel. Warning: Uses "
+"inline JavaScript which may affect spam score. Disable if you prioritize "
+"deliverability over tracking."
+msgstr ""
+
+msgid "Type"
+msgstr "ধরন"
+
+msgid "Typography"
+msgstr "তিপ্লিপোগ্রাফি"
+
+msgid "Typography customization"
+msgstr "টাইপ্লিপোগ্রাফি প্রথা"
+
+msgid "Unauthorized access"
+msgstr "অনুমোদিত নয়"
+
+msgid "Unauthorized access."
+msgstr "অনুমতি ছাড়া."
+
+msgid "Unique URLs:"
+msgstr "স্বতন্ত্র URL:"
+
+msgid "Unknown AJAX type"
+msgstr "অজানা এভাএক্স টাইপName"
+
+msgid "Unknown Email"
+msgstr "অজানা ই-মেইল"
+
+msgid "Unknown User"
+msgstr "অজানা ব্যবহারকারী"
+
+msgid "Unknown user"
+msgstr "অজানা ব্যবহারকারী"
+
+msgid "Unread"
+msgstr "অপঠিত"
+
+msgid "Unset email type."
+msgstr "ums'র ক্ষেত্রে মান বাতিল করুন।"
+
+msgid "Unsubscribe"
+msgstr "থেকে"
+
+msgid "Upcoming scheduled sends"
+msgstr "যে কোনো সময় খোলা হবে"
+
+msgid "Upcoming sends"
+msgstr "পরবর্তী বার্তা"
+
+msgid "Update Mail category"
+msgstr "মেইল আপডেট করার বিভাগ"
+
+msgid "Update Mail record"
+msgstr "মেইল রেকর্ড আপডেট করো"
+
+msgid "Update Mail Record category"
+msgstr "মেইল রেকর্ড আপডেট করুন"
+
+msgid "Update Mail template"
+msgstr "মেইল টেমপ্লেট আপডেট করুন"
+
+msgid "Upload header and footer images for branding"
+msgstr "ব্র্যান্ডিং করার জন্য ছবি ও ফুটার ছাপা হবে"
+
+msgid "URL"
+msgstr "ইউ.আর.এল."
+
+msgid ""
+"Use external services like Mail-Tester to get a comprehensive spam score and"
+" detailed deliverability report."
+msgstr ""
+"একটি বিস্তারিত স্প্যাম স্কোর পেতে এবং বিস্তারিত প্রতিবেদন সরবরাহ করতে "
+"বহিস্থিত সার্ভিস ব্যবহার করুন।"
+
+msgid "Use SMTP for native WordPress emails"
+msgstr ""
+
+msgid ""
+"Use the test email feature to verify your SMTP configuration before sending "
+"to users."
+msgstr ""
+"ব্যবহারকারীদের মেইল প্রেরণের পূর্বে SMTP কনফিগারেশন প্রয়োগ করার জন্য "
+"স্বয়ংক্রিয়ভাবে এই বৈশিষ্ট্য ব্যবহার করা হবে।"
+
+msgid "User"
+msgstr "ব্যবহারকারী"
+
+msgid "User #%d (deleted)"
+msgstr ""
+
+msgid "User management and registration forms."
+msgstr "ব্যবহারকারী ব্যবস্থাপনা এবং নিবন্ধন ফর্ম।"
+
+msgid "User not found"
+msgstr "ব্যবহারকারীকে খুঁজে পাওয়া যায়নি"
+
+msgid "User not found."
+msgstr "ব্যবহারকারী পাওয়া যায়নি।"
+
+msgid "User Roles"
+msgstr "ব্যবহারকারীর ভূমিকা"
+
+msgid "Username"
+msgstr "ব্যবহারকারীর নাম"
+
+msgid "Username is empty"
+msgstr "ব্যবহারকারীর নাম ফাঁকা"
+
+msgid "Users Receiving Emails"
+msgstr "ই-মেইল আহরণ করা হচ্ছে"
+
+msgid "Users receiving the email"
+msgstr "ব্যবহারকারীদের ইমেইল প্রাপ্ত করতে ত্রুটি।"
+
+msgid "Users with %s Role"
+msgstr ""
+
+msgid "View"
+msgstr "প্রদর্শন"
+
+msgid "View content"
+msgstr "বিষয়বস্তু প্রদর্শন"
+
+msgid "View Details"
+msgstr "বিস্তারিত দেখুন"
+
+msgid "View Full Log"
+msgstr "সম্পূর্ণ লগ প্রদর্শন করা হবে"
+
+msgid "View in browser"
+msgstr "ব্রাউজারের মধ্যে প্রদর্শন করা হবে"
+
+msgid "View Mail record"
+msgstr "মেইল রেকর্ড ভিউ"
+
+msgid "View Mail template"
+msgstr "বার্তা ক্ষেত্রের & উপরে"
+
+msgid "View Queue Details"
+msgstr "সারি সংক্রান্ত বিবরণ প্রদর্শন করা হবে"
+
+msgid "View Statistics"
+msgstr "পরিসংখ্যান"
+
+msgid "View submissions"
+msgstr "জমা দেওয়া দৃশ্য"
+
+msgid "Waiting for first send"
+msgstr "প্রথম পাঠানোর জন্য অপেক্ষা করা হচ্ছে"
+
+msgid "Waiting for trigger"
+msgstr "ট্রিগারের জন্য অপেক্ষা করা হচ্ছে"
+
+msgid "Warning"
+msgstr "সতর্কবার্তা"
+
+msgid ""
+"We have received a request to reset the password for your account. If you "
+"made this request, click the link below to change your password:"
+msgstr ""
+"আপনার অ্যাকাউন্টের পাসওয়ার্ড পরিবর্তনের জন্য একটি অনুরোধ জানানো হয়েছে । "
+"যদি আপনি এই অনুরোধ করেন, তবে এর জন্য নীচে আপনার পাসওয়ার্ড পরিবর্তন করুন:"
+
+msgid "Weekly"
+msgstr "সপ্তাহ"
+
+msgid "Weeks"
+msgstr "সপ্তাহ"
+
+msgid "Welcome Email"
+msgstr "স্বাগতম ই-মেইল"
+
+msgid "Welcome email"
+msgstr "স্বাগতম বার্তা"
+
+msgid "Welcome to Mailing Manager - PN"
+msgstr "মেইলিং- লিস্ট- এ স্বাগতম - পিএন"
+
+msgid ""
+"When enabled, all native WordPress emails (password recovery, new user "
+"notification, comment notifications, admin notifications, etc.) will be sent"
+" via your SMTP server instead of the default PHP mail(). Requires SMTP to be"
+" enabled and configured above."
+msgstr ""
+
+msgid "When will it be sent?"
+msgstr "কখন এটা পাঠানো হবে?"
+
+msgid "Which content will be sent?"
+msgstr "কোন বিষয়বস্তু পাঠানো হবে?"
+
+msgid "while you adjust the options."
+msgstr "আপনি যখন অপশন সমন্বয় করতে চান"
+
+msgid "Whitelist addresses from excluded domains"
+msgstr "ডোমেইন বহির্ভূত ডোমেইনের ঠিকানা"
+
+msgid "Whitelisted email addresses"
+msgstr "সাদা- ইমেইল ঠিকানা"
+
+msgid "Will resume at"
+msgstr "পুনরারম্ভ হবে"
+
+msgid "WooCommerce abandoned cart email"
+msgstr ""
+
+msgid "WooCommerce purchase email"
+msgstr ""
+
+msgid "Yearly"
+msgstr "বছর"
+
+msgid "Years"
+msgstr "বছর"
+
+msgid "Yes"
+msgstr "হ্যাঁ"
+
+msgid "You are not authorized to perform this action."
+msgstr "এই কাজ করার জন্য আপনার পর্যাপ্ত অনুমতি নেই ।"
+
+msgid ""
+"You can include several files to be sent with this email as attachments. To "
+"see the files here, please upload them in the library and then refresh this "
+"page."
+msgstr ""
+"এখানে ফাইল দেখতে চাইলে এখানে ক্লিক করুন । এর পর এই পাতাটি নতুন করে আপলোড করা"
+" হবে এবং তারপর এই পাতাটি নতুন করে ডাউনলোড করা হবে ।"
+
+msgid ""
+"You can set complete domains that will be excluded from the email sending."
+msgstr "ই- মেইল থেকে প্রাপ্ত সূচনাবার্তা আঁকা হবে না ।"
+
+msgid ""
+"You can set the addresses that will be excluded from the email sending."
+msgstr ""
+"আপনি যে ঠিকানা থেকে ই-মেইল ঠিকানা উল্লেখ না করে ঐ ঠিকানাগুলি সংরক্ষণ করতে "
+"পারবেন না।"
+
+msgid "You do not have permission to access this feature."
+msgstr "আপনার এই বৈশিষ্ট্য ব্যবহারের জন্য অনুমতি নেই।"
+
+msgid "You do not have permission to manage user roles."
+msgstr "ব্যবহারকারী দ্বারা আপনার ভূমিকা পরিচালনার অনুমতি নেই।"
+
+msgid "You do not have permission to perform this action."
+msgstr "এই কর্ম সঞ্চালনের জন্য পর্যাপ্ত অনুমতি আপনার নেই।"
+
+msgid "You do not have permission."
+msgstr "আপনার পর্যাপ্ত অনুমতি নেই।"
+
+msgid "You have %d unread email notification"
+msgid_plural "You have %d unread email notifications"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid ""
+"You have a new user created on our platform. Please create a strong password"
+" to login."
+msgstr ""
+"আপনারে একটি নতুন ব্যবহারকারী তৈরি করেছেন। অনুগ্রহ করে লগ-ইন করার জন্য "
+"অনুগ্রহ করে একটি শক্তিশালী পাসওয়ার্ড লিখুন।"
+
+msgid "You must be logged in to view notifications."
+msgstr "সূচনাবার্তার মধ্যে প্রদর্শনযোগ্য সূচনাবার্তা প্রদর্শিত হবে।"
+
+msgid ""
+"You now know the basics of Mailing Manager - PN. Start by creating your "
+"first email template or configuring your SMTP settings."
+msgstr ""
+"এখন আপনি মেইলিং- লিস্ট ম্যানেজারের মূল উদ্দেশ্য জানতে পারবেন। প্রথম ইমেইল "
+"টেমপ্লেট তৈরি করে অথবা আপনার SMTP বৈশিষ্ট্য কনফিগার করতে পারেন।"
+
+msgid "You receive this email for your relationship with the project."
+msgstr "এই প্রকল্পের সাথে আপনার সম্পর্কের জন্য এই ইমেইলটি পাবেন।"
+
+msgid "You're All Set!"
+msgstr "তুমি সব সেট!"
+
+msgid ""
+"Your email triggered spam filters. Review content for spam keywords, ensure "
+"proper authentication, and check blacklists."
+msgstr ""
+"আপনার ইমেইল স্প্যাম ফিল্টারকে মেক- এ ব্যবস্থাপনা করা হয়েছে। স্প্যাম কী, "
+"সঠিক অনুমোদন এবং চেককৃত চেকলিস্ট।"
+
+msgid ""
+"Your SMTP password or app password. For Gmail, you MUST use an App Password "
+"(not your regular password). To create an App Password: 1) Enable 2-Factor "
+"Authentication on your Google Account, 2) Go to Security → App passwords, 3)"
+" Generate a password for \"Mail\"."
+msgstr ""
+
+msgid "Your SMTP username or email address."
+msgstr "আপনার SMTP ব্যবহারকারীর নাম অথবা ই-মেইল ঠিকানা।"
+
+msgid "your@email.com"
+msgstr "আপনার ই-মেইল.com."
+
+msgid "Every 5 minutes (MailPN notifications)"
+msgstr ""
+
+msgid "Notification channels"
+msgstr "চ্যানেল"
+
+msgid "•••••••• (saved, leave blank to keep)"
+msgstr "• • • অসংরক্ষিত পরিবর্তন"
+
+msgid "Enter the value"
+msgstr "মান লিখুন"
+
+msgid "Remove saved value"
+msgstr "সংরক্ষিত মান মুছে ফেলুন"
+
+msgid "You do not have permission to access this page."
+msgstr "আপনার এই ওয়েবপেজটি দেখার জন্য পর্যাপ্ত অনুমতি নেই।"
+
+msgid "Telegram"
+msgstr "Telegram"
+
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+msgid "SMS"
+msgstr "এস- এম- এসComment"
+
+msgid ""
+"PN suite plugins fire the pn_notification_event action for transactional "
+"notifications. MailPN delivers each event through the channels every user "
+"opted into: email is on by default, Telegram, WhatsApp and SMS are off until"
+" the user enables them and records a destination. Preferences, consent and "
+"per-channel unsubscribes are checked when queueing and again before sending."
+msgstr ""
+
+msgid ""
+"Provider tokens are stored encrypted in the shared pn_suite_integrations "
+"option, masked here, and never included in settings export or import."
+msgstr ""
+"dn_interfaces in strisation বিকল্পের মধ্যে সংরক্ষণ করা হয়, এবং কখনো "
+"এক্সপোর্ট অথবা আমদানি করা হয়নি।"
+
+msgid "Notification channel settings saved."
+msgstr "বিজ্ঞপ্তির বৈশিষ্ট্য সংরক্ষণ করা হয়েছে।"
+
+msgid ""
+"Test notifications queued for %d channel(s). Check the send log below; in "
+"test mode nothing leaves this site."
+msgstr ""
+
+msgid ""
+"The SMS endpoint was not saved: it must be an https:// URL (http:// is only "
+"accepted for localhost)."
+msgstr ""
+
+msgid "General"
+msgstr "সাধারণ"
+
+msgid "Test mode"
+msgstr "পরীক্ষা মোড"
+
+msgid "Log notifications instead of sending them"
+msgstr "বার্তা পাঠের পরে লগ-ইনের সূচনা প্রদানের পরিবর্তে লগ-ইন করুন"
+
+msgid ""
+"While test mode is on, no provider is contacted, email included. Every "
+"would-be send is recorded in the log below with status \"test\"."
+msgstr ""
+"যদিও পরীক্ষা মোড সক্রিয় করা নেই, তবে কোনো পরিসেবা সংযুক্ত ব্যবহারকারী, "
+"ই-মেইল ঠিকানা যোগ করা যায়নি। প্রত্যেক ব্যক্তি নিজে থেকে লগ-ইন করলে নিচের "
+"\"Tpic\" ঠিকানায় পাঠানো হবে।"
+
+msgid "Enabled channels"
+msgstr "সক্রিয় চ্যানেল"
+
+msgid ""
+"A disabled channel never sends, whatever the user preferences say. Email "
+"uses your existing MailPN sender, template and SMTP settings."
+msgstr ""
+
+msgid "Bot token"
+msgstr "বোট টোকেন"
+
+msgid ""
+"Create a bot with @BotFather and paste its token. Users must start a chat "
+"with the bot before it can message them."
+msgstr ""
+"@বোটপিড এবং এর টোকেন পেস্ট করুন। এর মাধ্যমে ব্যবহারকারীদেরকে তাদের বার্তা "
+"পাঠানোর আগে রোবটকে অবশ্যই একটি কথোপকথন শুরু করতে হবে।"
+
+msgid "Default chat ID"
+msgstr "ডিফল্ট চ্যাট ক্লায়েন্ট ID"
+
+msgid ""
+"Optional fallback chat (for example your admin chat or a group) used when a "
+"user has no Telegram destination of their own. A per-user chat ID always "
+"wins."
+msgstr ""
+
+msgid "Access token"
+msgstr "টোকেন অ্যাক্সেস"
+
+msgid ""
+"Permanent token of your Meta app / WhatsApp Business account (WhatsApp Cloud"
+" API)."
+msgstr ""
+
+msgid "Phone number ID"
+msgstr "ফোন নম্বর"
+
+msgid ""
+"The phone number ID from Meta WhatsApp Manager (not the phone number "
+"itself)."
+msgstr ""
+
+msgid "Approved template name"
+msgstr "নাম দিয়ে তৈরি করো"
+
+msgid ""
+"Name of an approved message template. Required to start a conversation "
+"outside the 24-hour customer window; without it, free-form text is sent and "
+"only works inside that window."
+msgstr ""
+"একটি অনুমোদন বার্তা টেমপ্লেট- এর নাম । ২৪ ঘন্টার পর ঘন্টা গ্রাহক উইন্ডো থেকে"
+" একটি আড্ডা শুরু করতে হবে; না ছাড়া, বিনামূল্যে--ফর্ম টেক্সট পাঠানো হয় এবং "
+"শুধুমাত্র জানালার মধ্যে কাজ করে ।"
+
+msgid "Template language"
+msgstr "ফোল্ডার- এর বিষয়বস্তু:"
+
+msgid "Language code of the approved template, for example en_US or es_ES."
+msgstr "অনুমোদন টেমপ্লেটের ভাষার কোড, যেমন en_Se_sevis বা E_se_sevis।"
+
+msgid "Template parameters"
+msgstr "টেমপ্লেটের পরামিতি"
+
+msgid ""
+"Comma-separated body parameters of the template, in order. Placeholders: "
+"{title}, {body}, {url}, {site_name}, {user_name}. Match them to the "
+"variables of your approved template."
+msgstr ""
+
+msgid "Graph API version"
+msgstr "গ্রাফ API সংস্করণ"
+
+msgid "Meta Graph API version used for the Cloud API endpoint."
+msgstr ""
+
+msgid "Account SID"
+msgstr "অ্যাকাউন্ট"
+
+msgid ""
+"Twilio account SID (or the account id of your Twilio-compatible provider)."
+msgstr ""
+
+msgid "Auth token"
+msgstr "পরিচয় প্রমাণ করো"
+
+msgid ""
+"Twilio auth token (or compatible provider token). Sent as HTTP Basic auth "
+"together with the account SID."
+msgstr ""
+
+msgid "From number or Messaging Service SID"
+msgstr "নম্বর অথবা মেসেজিং সার্ভিস SID থেকে"
+
+msgid ""
+"Sender phone number in E.164 format, an alphanumeric sender ID where "
+"supported, or a Messaging Service SID starting with MG."
+msgstr ""
+"book64-এর মধ্যে প্রেরকের ফোন নম্বর, যা একটি পডর প্রাপ্ত তথ্য যা Objectutory "
+"অথবা adyRecdy সহযোগে আরম্ভ হবে।"
+
+msgid "Endpoint"
+msgstr ""
+
+msgid ""
+"Leave blank for Twilio. For a Twilio-compatible provider, enter its Messages"
+" endpoint; {account_sid} is replaced with the account SID above."
+msgstr ""
+
+msgid "Save notification channel settings"
+msgstr "চলমান চ্যানেল সংক্রান্ত বৈশিষ্ট্য সংরক্ষণ করা হবে"
+
+msgid "Send a test to yourself"
+msgstr "নিজের জন্য পরীক্ষা করে দেখুন"
+
+msgid ""
+"Queues a test notification for your own account on every enabled, configured"
+" channel, ignoring your per-event preferences but respecting unsubscribes "
+"and test mode. Set your destinations under Users > Profile > Notification "
+"destinations first."
+msgstr ""
+"প্রতি আপনার নিজের সক্রিয় সক্রিয় করা জন্য একটি পরীক্ষামূলক সূচনাবার্তা "
+"ধার্য করা হবে । বিভিন্ন ক্ষেত্রে প্রতি আপনার নির্ধারিত অবস্থায় প্রতি প্রতি "
+"প্রতি নিজস্ব পছন্দ উপেক্ষা করা হবে, কিন্তু নির্ধারিত মান অনুসারে এই তালিকা "
+"থেকে আপনার গন্তব্যটি সরিয়ে ফেলা হবে ও পরীক্ষা করে পরীক্ষা করুন । "
+"ব্যবহারকারী > প্রোফাইলের জন্য প্রথমে আপনার গন্তব্য চিহ্নিত করুন ।"
+
+msgid "Send test notification to me"
+msgstr "[ পাদটীকা]"
+
+msgid "Pending"
+msgstr "অসমাপ্ত"
+
+msgid "Sending"
+msgstr "আরোহী"
+
+msgid "Skipped"
+msgstr "উপেক্ষিত"
+
+msgid "Test (not sent)"
+msgstr "পরীক্ষা করুন (Notify story অনুপস্থিত)"
+
+msgid "Send log"
+msgstr "লগ যোগ করুন"
+
+msgid ""
+"The log keeps no phone numbers, chat IDs or tokens: destinations are stored "
+"as hashes and provider errors as codes. Sent, skipped and test entries are "
+"deleted after 30 days."
+msgstr ""
+"লগ-ইনের ক্ষেত্রে কোনো ফোন নম্বর বা টোকেন সংরক্ষণ করা হয় না। কারণ siper ও "
+"data-র অনুরূপ রূপে সংরক্ষণ করা হয়। URL-র মাধ্যমে schive, সেকেন্ডে লেখা এবং "
+"সেকেন্ডে ধার্য তথ্য সংরক্ষণ করা হয়েছে।"
+
+msgid "Plugin / event"
+msgstr "প্লাগ-ইন / প্রদেশ"
+
+msgid "Channel"
+msgstr "চ্যানেল"
+
+msgid "Attempts"
+msgstr ""
+
+msgid "Error code"
+msgstr "ভুল কোড"
+
+msgid "MailPN test notification"
+msgstr ""
+
+msgid ""
+"This is a test notification from MailPN. If you can read it, this channel is"
+" configured correctly."
+msgstr ""
+
+msgid "Notification destinations"
+msgstr ""
+
+msgid ""
+"Where PN suite notifications can reach you besides email. A channel only "
+"sends when you also enable it for the event in your notification "
+"preferences; unchecking consent unsubscribes you from that channel "
+"immediately."
+msgstr ""
+"PN স্যুইট বিজ্ঞপ্তি আপনার সাথে ই-মেইল প্রেরণ করতে পারেন। এটি সক্রিয় করার "
+"সময় আপনার সূচনাবার্তাস্বরূপ একটি চ্যানেল এটি সক্রিয় করতে পারে; অনুরূপরূপে "
+"তথ্য জানার জন্য সংশ্লিষ্ট চ্যানেল থেকে আপনার সাথে বিনা অনুমোদন প্রণালী "
+"ব্যবহার করুন।"
+
+msgid "Telegram chat ID"
+msgstr ""
+
+msgid "I agree to receive notifications by Telegram"
+msgstr ""
+
+msgid "Start a chat with the site bot first, then enter your numeric chat ID."
+msgstr ""
+"প্রথমে আপনার আড্ডার দিন। প্রথমে পাসওয়ার্ড লিখুন, তবে অনুগ্রহ করে আপনার "
+"আড্ডার ID লিখুন।"
+
+msgid "WhatsApp number"
+msgstr ""
+
+msgid "I agree to receive notifications by WhatsApp"
+msgstr ""
+
+msgid "International format with country code, for example +34600000000."
+msgstr ""
+"যেমন উদাহরণ হিসেবে বলা যায়, দেশের কোডের আন্তর্জাতিক বিন্যাস +৩৬০০০০০০০০।"
+
+msgid "SMS number"
+msgstr "SM সংখ্যা"
+
+msgid "I agree to receive notifications by SMS"
+msgstr "এসএমএসের মাধ্যমে আমি সংবাদ পেতে রাজি"
+
+msgid "International format with country code. Carrier charges may apply."
+msgstr "আন্তর্জাতিকভাবে দেশের কোডের সাথে সম্পর্কিত।"
+
+msgid "Email notifications"
+msgstr "ই-মেইল বিজ্ঞপ্তি"
+
+msgid "I agree to receive transactional notifications by email"
+msgstr "ই-মেইলের মাধ্যমে ট্রানসাকশন বিজ্ঞপ্তি প্রাপ্ত করার জন্য আমি একমত"
+
+msgid ""
+"Unchecking unsubscribes you from transactional suite notifications by email."
+" Newsletter preferences are managed separately."
+msgstr ""
+"মেইল থেকে সম্প্রচার করা আন-ইনস্টলিং থেকে আন-সাবস্ক্রাইব করা হচ্ছে। নিউজলেট "
+"সংক্রান্ত পছন্দ ভিন্ন মান প্রয়োগ করে ডিফল্টরূপে এই সমস্ত তথ্য পৃথকরূপে "
+"প্রয়োগ করা সম্ভব।"
+
+msgid ""
+"PN suite plugins fire the pn_notification_event action for transactional "
+"notifications. Preferences are per channel and per event, and they live in "
+"one place only: the UsersPN profile popup and settings, kept in sync. MailPN"
+" respects that single source and only sends; preferences, consent and per-"
+"channel unsubscribes are checked when queueing and again before sending."
+msgstr ""
+
+msgid ""
+"UsersPN is active, so channel credentials, channel switches and the per-"
+"plugin matrix are managed in UsersPN settings and are not duplicated here. "
+"This page only keeps the MailPN sending extras: test mode, Telegram default "
+"chat, WhatsApp template and SMS endpoint."
+msgstr ""
+
+msgid "Open UsersPN settings"
+msgstr ""
+
+msgid ""
+"UsersPN is not active, so the fallback credentials below are used. They are "
+"stored encrypted in the shared pn_suite_integrations option, masked here, "
+"and never included in settings export or import. When UsersPN is active, its"
+" suite integrations take precedence and these fields are hidden."
+msgstr ""
+
+msgid ""
+"Leave blank for Twilio. For a Twilio-compatible provider, enter its Messages"
+" endpoint; {account_sid} is replaced with the configured account SID."
+msgstr ""
+
+msgid ""
+"Queues a test notification for your own account on every enabled, configured"
+" channel, ignoring your per-event preferences but respecting consent, "
+"unsubscribes and test mode. Set your destinations and consent in the UsersPN"
+" profile popup first."
+msgstr ""
+
+msgctxt "Post Type general name"
+msgid "Campaigns"
+msgstr "প্রচারাভিযান"
+
+msgctxt "Post Type singular name"
+msgid "Campaign"
+msgstr "প্রচারাভিযানName"
+
+msgctxt "Post Type general name"
+msgid "Sendings"
+msgstr "আরোহী"
+
+msgctxt "Post Type singular name"
+msgid "Sending"
+msgstr "আরোহী"
+
+msgid "WooCommerce product buyers"
+msgstr ""
+
+msgid "Content shortcodes"
+msgstr "বিষয়বস্তু সংক্ষিপ্ত কোড"
+
+msgid "Product whose buyers will receive the email"
+msgstr "যে সমস্ত ক্রেতা ই-মেইল গ্রহণ করবে, তাদের উৎপাদন হবে।"
+
+msgid ""
+"The email is sent once to everyone who has bought this product, registered "
+"customers and guest checkouts alike. Unsubscribed and suppressed addresses "
+"are always excluded."
+msgstr ""
+"ইমেইলটি একবার সবাইকে পাঠানো হয় যারা এই পণ্য কিনে নিয়েছেন, নিবন্ধিত গ্রাহক "
+"আর অতিথি চেকআউটের মাধ্যমে।"
+
+msgid "Users who bought a product"
+msgstr "যে কোন ব্যবহারকারী পণ্য কিনেছেন"
+
+msgid "Users who bought from a category"
+msgstr "যে সমস্ত ব্যবহারকারী শ্রেণী থেকে কিনে নিয়েছে"
+
+msgid "Category whose buyers will receive the email"
+msgstr "যে সব ক্রেতা ই-মেইল গ্রহণ করবে"
+
+msgid ""
+"Every registered user who has bought this product will receive the email. "
+"Guest checkouts without an account are not included. Unsubscribed and "
+"suppressed addresses are always excluded."
+msgstr ""
+"এই পণ্যের প্রত্যেক নিবন্ধনকৃত ব্যবহারকারী, যারা এই পণ্যের ই-মেইল গ্রহণ "
+"করেছে, তারা কোন অ্যাকাউন্ট ছাড়া প্রবেশ করবে না। সংরক্ষণ করে এবং তাকে অপসারণ"
+" করা হয় না।"
+
+msgid ""
+"Every registered user who has bought any product from this category will "
+"receive the email. Guest checkouts without an account are not included. "
+"Unsubscribed and suppressed addresses are always excluded."
+msgstr ""
+"এই বিভাগ থেকে যে কোন পণ্য কিনলে সে সব পণ্য কিনে নিয়েছে তার মধ্যে কোন "
+"অ্যাকাউন্ট ছাড়া, Msctআউট অন্তর্ভুক্ত করা হয়নি এবং তাকে সকল ক্ষেত্রে তা "
+"প্রকাশ করা হবে।"
+
+msgid ""
+"Membership is recalculated when the campaign is sent. Pick a saved segment "
+"or create a new one below without leaving this screen."
+msgstr ""
+"নির্বাচন যখন শুরু হবে তখন সদস্যগণ আবার বেঁচে উঠবে। একটি সংরক্ষিত অংশ বেছে "
+"নিন অথবা এই পর্দা ছেড়ে না দিয়ে নিচের একটি নতুন অংশ তৈরি করুন।"
+
+msgid ""
+"When you are ready, send the email from here or with the publish button: you"
+" will first see a summary of who receives it, when and with what settings, "
+"and nothing is sent until you confirm."
+msgstr ""
+"আপনি যখন প্রস্তুত, এখানে থেকে ই- মেইল পাঠাতে পারেন অথবা প্রকাশ করতে: আপনি "
+"প্রথমে সেই ইমেইলটি দেখবেন কে গ্রহণ করবে, কখন এবং কখন কি বৈশিষ্ট্য পাবেন এবং "
+"কোন কিছু পাঠানো হবে, যতক্ষণ না আপনি নিশ্চিত করতে পারেন।"
+
+msgid "Send the email"
+msgstr "ই-মেইল প্রেরণ করুন"
+
+msgid "Review before sending"
+msgstr "পাঠাবার পূর্বে অনুগ্রহ করে অপেক্ষা করুন"
+
+msgid "Preparing the summary…"
+msgstr "সারসংক্ষেপ তৈরি করা হচ্ছে..."
+
+msgid "Confirm and send"
+msgstr "নিশ্চিত করুন এবং প্রেরণ করুন"
+
+msgid ""
+"The summary could not be prepared, so nothing has been sent. Please try "
+"again."
+msgstr "সারসংক্ষেপ তৈরি করা যায়নি। অনুগ্রহ করে পুনরায় প্রচেষ্টা করুন।"
+
+msgid "Recipients"
+msgstr "প্রাপকতালিকা"
+
+msgid "No recipients match this campaign right now."
+msgstr "এই মুহূর্তে কোনো হোস্টের সাথে এই প্রচারণা ম্যাচের মিল পাওয়া যায়নি।"
+
+msgid "… and %d more"
+msgstr ""
+
+msgid "Reply to"
+msgstr "প্রত্যুত্তর"
+
+msgid "Total recipients"
+msgstr "শুধুমাত্র সাব-স্ক্রাইব করা ফোল্ডার"
+
+msgid "From"
+msgstr "প্রেরক"
+
+msgid "Distribution"
+msgstr "ডিস্ট্রিবিউশন"
+
+msgid "%d user selected"
+msgid_plural "%d users selected"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Scheduled for %s."
+msgstr ""
+
+msgid "Only inside the campaign time window: from %1$s to %2$s."
+msgstr ""
+
+msgid ""
+"This campaign was already sent: publishing it again will not send it a "
+"second time."
+msgstr ""
+"ইতোমধ্যে এই প্রচারণা শুরু হয়েছে: এটি আবার প্রকাশ করা হয়েছে, যা দ্বিতীয়বার"
+" পাঠ করবে না।"
+
+msgid "This campaign is already in the sending queue."
+msgstr "ইতোমধ্যে এই প্রচারণা লাইনে দাঁড়িয়ে আছে।"
+
+msgid "Immediately, as soon as you confirm."
+msgstr "যত তাড়াতাড়ি সম্ভব নিশ্চিত হতে হবে."
+
+msgid "It joins the sending queue as soon as you confirm."
+msgstr "আপনারা নিশ্চিত করে বলছি, এটা সারিতে যত তাড়াতাড়ি সম্ভব পাঠিয়ে দিবে।"
+
+msgid "It joins the sending queue at the scheduled time, %s."
+msgstr ""
+
+msgid ""
+"The sending queue is currently paused; it is projected to resume on %s."
+msgstr ""
+
+msgid "Projected sending: all emails in the first queue run, at %s."
+msgstr ""
+
+msgid "Projected sending: first email (%1$s), last email (%2$s)."
+msgstr ""
+
+msgid "%d email is already waiting in the queue ahead of this campaign."
+msgid_plural ""
+"%d emails are already waiting in the queue ahead of this campaign."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid ""
+"Sending limits applied: at most %1$d emails every 10 minutes and %2$d per "
+"day."
+msgstr ""
+
+msgid ""
+"A/B test: a sample of %1$d recipients is sent first; the remaining %2$d "
+"recipients are queued after a %3$d-hour wait once the sample has been sent."
+msgid_plural ""
+"A/B test: a sample of %1$d recipients is sent first; the remaining %2$d "
+"recipients are queued after a %3$d-hour wait once the sample has been sent."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid ""
+"%d recipient falls outside the campaign time window and would not receive "
+"the email."
+msgid_plural ""
+"%d recipients fall outside the campaign time window and would not receive "
+"the email."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Outside the time window"
+msgstr "সময় প্রধান উইন্ডোর বাইরে"
+
+msgid "Repeatedly: %s."
+msgstr ""
+
+msgid "Each time new content is published."
+msgstr "প্রতি বার নতুন বিষয়বস্তু প্রকাশিত হয় ।"
+
+msgid "From time to time: %s."
+msgstr ""
+
+msgid "On the specific date pattern chosen in the campaign settings."
+msgstr "নির্বাচন সংক্রান্ত নির্বাচিত তারিখের বিন্যাস ।"
+
+msgid "When new content is published, as configured in the campaign settings."
+msgstr ""
+"নতুন বিষয়বস্তু প্রকাশ করা হলে, প্রচারণার বৈশিষ্ট্যের সাথে সাথে তা কনফিগার "
+"করা হবে।"
+
+msgid "When a new user registers, after a delay of %1$s %2$s."
+msgstr ""
+
+msgid "When a new user registers."
+msgstr "নতুন ব্যবহারকারীর নিবন্ধন যখন করা হয়।"
+
+msgid "When a visitor subscribes to the newsletter."
+msgstr "যখন একজন অতিথি সংবাদ পত্রে উপস্থিত হন।"
+
+msgid "After each purchase, with a delay of %1$s %2$s."
+msgstr ""
+
+msgid "After each purchase."
+msgstr "প্রত্যেক ক্রয়ের পর"
+
+msgid "After a cart is abandoned, with a delay of %1$s %2$s."
+msgstr ""
+
+msgid "After a cart is abandoned."
+msgstr "একটা গাড়ি পরিত্যক্ত হওয়ার পর"
+
+msgid "When it is triggered from code, once per recipient."
+msgstr "কোড থেকে যখন শুরু হয়, প্রতি প্রাপকের মধ্যেই."
+
+msgid "When it is triggered from code."
+msgstr "কোড থেকে বের হওয়ার পর থেকে এটা বের হয়ে আসে।"
+
+msgid "When a user requests it."
+msgstr "যখন একজন ব্যবহারকারী অনুরোধ করে।"
+
+msgid "According to the campaign type settings."
+msgstr "প্রচারণার ধরণ অনুসারে।"
+
+msgid "MailPN email template"
+msgstr ""
+
+msgid "Segment created and selected."
+msgstr "রেখাংশ তৈরি এবং নির্বাচিত।"
+
+msgid ""
+"The segment could not be created. Please review the conditions and try "
+"again."
+msgstr ""
+"রেখাংশের আকার তৈরি করা যায় নি। অনুগ্রহ করে অবস্থা পর্যালোচনা করে পুনরায় "
+"প্রচেষ্টা করুন।"
+
+msgid "The segment could not be saved. Please try again."
+msgstr "রেখাংশ সংরক্ষণ করা যায় নি । অনুগ্রহপূর্বক পুনরায় প্রচেষ্টা করুন ।"
+
+msgid "Create new segment"
+msgstr "নতুন রেখাংশ তৈরি করো"
+
+msgid "Enabled"
+msgstr "সক্রিয়"
+
+msgid "Disabled"
+msgstr "নিষ্ক্রিয়"
+
+msgid "Managed in UsersPN settings"
+msgstr ""
+
+msgid ""
+"While test mode is on, no provider is contacted, email included. Every "
+"would-be send is recorded in the send log of the Notification channels page "
+"with status \"test\"."
+msgstr ""
+"পরীক্ষা মোড সক্রিয় থাকলে, কোনো পরিসেবা উপলব্ধকারীর মধ্যে অন্তর্ভুক্ত না করা"
+" হলে ই-মেইল ঠিকানারীত সকল উইন্ডোকে পাঠানো হয়।"
+
+msgid ""
+"Channels the PN suite uses for transactional notifications. Per-user "
+"preferences and destinations stay in UsersPN; this section holds the channel"
+" switches, the test mode, the MailPN sending extras and, while UsersPN is "
+"not active, the fallback credentials."
+msgstr ""
+
+msgid "Create segment"
+msgstr "রেখাংশ নির্মাণ করো"
+
+msgid "Add condition"
+msgstr "অবস্থা যোগ করুন"
+
+msgid "Subscribers now:"
+msgstr "গ্রাহক:"
+
+msgid "All conditions (AND)"
+msgstr "সকল অবস্থা (সাধারণ)"
+
+msgid "Any condition (OR)"
+msgstr "যে কোন অবস্থা (সংক্ষিপ্ত)"
+
+msgid "Match"
+msgstr "মেলান"
+
+msgid "Segment name"
+msgstr "রেখাংশের নাম"
+
+msgid "When"
+msgstr "যখন"
+
+msgid "utm_campaign (optional)"
+msgstr "পেছনে-টেম (_m)"
+
+msgid ""
+"Leave empty to use the campaign title slug. Global UTM and attribution "
+"settings live under MailPN > Campaign features."
+msgstr ""
+
+msgid "A/B test the subject line"
+msgstr "একটিB বিষয় পরীক্ষা করো"
+
+msgid ""
+"One-time campaigns only. Subject A is the campaign subject (or its title "
+"when no subject is set). A sample of recipients receives A or B first; after"
+" the wait window the rest automatically receives the winner. Suppression, "
+"unsubscribe and sending limits apply as in a normal send."
+msgstr ""
+"শুধুমাত্র একটি পরীক্ষাযোগ্য প্রচারণা (অথবা বিষয় উল্লেখ না করার একটি "
+"শিরোনাম)। কোনো বস্তু নির্দিষ্ট করার সময় একটি বিশেষ কিছু নির্ধারণ করা হয়; "
+"পরে একটি প্রাপক উল্লেখ করা হয়; পরবর্তী উইন্ডো স্বয়ংক্রিয়রূপে প্রাপ্ত "
+"হওয়ার পরে খেলোয়াড়কে প্রেরণ করা হবে এবং সাধারণ প্রেরণের ক্ষেত্রে প্রযোজ্য "
+"।"
+
+msgid "Subject B"
+msgstr "বিষয়"
+
+msgid "Test sample (%)"
+msgstr ""
+
+msgid "Winning metric"
+msgstr "নীল রঙ"
+
+msgid "Click rate"
+msgstr "ক্লিকের হার"
+
+msgid "Wait (hours)"
+msgstr "অপেক্ষা করো (ঘন্টা)"
+
+msgid "Test state:"
+msgstr "পরীক্ষা অবস্থা:"
+
+msgid "too few recipients for a split, sent with subject A."
+msgstr "একটি বিভক্ত করার জন্য খুব কম প্রাপক, বিষয় উল্লেখ করা আবশ্যক।"
+
+msgid "winner: %s"
+msgstr ""
+
+msgid ""
+"A: %1$d sent, %2$d opens, %3$d clicks. B: %4$d sent, %5$d opens, %6$d "
+"clicks."
+msgstr ""
+
+msgid "Decide winner now and send the rest"
+msgstr "বিজয়ী সিদ্ধান্ত নিন এবং বাকি পাঠাতে"
+
+msgid "Reset test (allow a new A/B test on next send)"
+msgstr "পরবর্তী পাঠাতে একটি নতুন/B এ ক্লিক রি- সেট করুন ( পরবর্তী পাঠাও:)"
+
+msgid "Global UTM and attribution settings"
+msgstr "গ্লোবাল ইউ.এম. আর এ- এর সেটিংস"
+
+msgid ""
+"Alternative subject for the A/B test. A sample of the recipients (the test "
+"sample percentage below) is split evenly between subject A — the campaign "
+"subject in Campaign details, or the campaign title when you leave it empty —"
+" and this subject B. After the wait, the subject with the better rate for "
+"the winning metric (opens or clicks) is automatically sent to the remaining "
+"recipients."
+msgstr ""
+"A/B পরীক্ষার বিকল্প বস্তু। প্রাপকদের নাম হিসাবে একটি নমুনাের (নীচের "
+"পরীক্ষামূলক শতাংশ) মধ্যে একটিও বিভাজন করা হয়। কোনো ধরনের প্রচারণার বিষয় "
+"সম্বন্ধে বিস্তারিত বিবরণের জন্য অথবা এই প্ল্যাটফর্ম ফাঁকা অবস্থায় - এই "
+"শিরোনামটি ফাঁকা থাকলে, এবং সমাধান করার পর, বিজয়ী হওয়ার জন্য (অথবা ক্লিক) "
+"আরো ভালো ফলাফল পাঠানো হবে (যেমন স্বয়ংক্রিয়ভাবে প্রেরিত/ স্বয়ংক্রিয়ভাবে "
+"সংযুক্ত করা হয়)।"
+
+msgid "Simulate send"
+msgstr "প্রেরণের অনুকরণ"
+
+msgid "This is a simulation: nothing will be sent."
+msgstr "এটি একটি সিমুলেশন: কিছু পাঠানো হবে না।"
+
+msgid ""
+"Leave empty to use the campaign title slug. Global UTM and attribution "
+"settings live in the Campaign features section of MailPN Settings."
+msgstr ""
+
+msgid "%1$d user(s) have been assigned the %2$s role."
+msgstr ""
+
+msgid "%1$d user(s) have been removed from the %2$s role."
+msgstr ""
+
+msgid "%d items"
+msgstr ""
+
+msgid "%s decoration"
+msgstr ""
+
+msgid "@%s"
+msgstr "@%s"
+
+msgid ""
+"A campaign click stores a signed first-party cookie (mailpn_attr, campaign "
+"id only, no personal data; last click wins). Checkout copies the campaign to"
+" the order. Disclose this cookie in your cookie policy."
+msgstr ""
+"একটি প্রচারণা প্রথম পক্ষের কুকি ( ইমেইলে) দোকান সংরক্ষণ করে একটি বিজ্ঞাপনী "
+"ক্লিক করে যা সই করে ( ইমেইলএন_এন_আইডি, কেবল ব্যক্তিগত তথ্য নয়; শেষ ক্লিক "
+"করে)। আপনার কুকি পলিসিতে এই কুকিটি কপি করুন।"
+
+msgid ""
+"A consent source is required (where consent was captured, e.g. \"checkout-"
+"form\")."
+msgstr ""
+"একটি অনুমতিের উৎস আবশ্যক (যেখানে কোনো বাইনারি সনাক্ত করা হয়নি, equotation-"
+"applet)।"
+
+msgid "A valid email address is required."
+msgstr "একটি বৈধ ই-মেইল ঠিকানা উল্লেখ করা আবশ্যক।"
+
+msgid "A/B subject tests"
+msgstr "একটিB পরীক্ষা/ পরীক্ষা/ বিচারযোগ্য"
+
+msgid "AC List #%d"
+msgstr ""
+
+msgid ""
+"AI crawlers are not blocked by default. To opt out, block them in "
+"robots.txt, for example:"
+msgstr ""
+"AI ক্রলাররা ডিফল্ট ভাবে ব্লক করা হয় নি । রোবটরা সরিয়ে ফেলতে, উদাহরণস্বরূপ:"
+
+msgid "AI integration settings saved."
+msgstr "AI-র সাথে যোগাযোগ সংক্রান্ত বৈশিষ্ট্য সংরক্ষণ করা হয়েছে।"
+
+msgid "AI integrations"
+msgstr "AI সংক্রান্ত তথ্য"
+
+msgid "AI search summary"
+msgstr "AI সংক্রান্ত সংক্ষিপ্ত তথ্য"
+
+msgid "API Key: %s"
+msgstr ""
+
+msgid "API URL must use HTTPS."
+msgstr "API URL- র ক্ষেত্রে HTTPS ব্যবহার করা আবশ্যক।"
+
+msgid "API credentials not configured."
+msgstr "API পরিচয় প্রমাণ করা হয়নি।"
+
+msgid "API key is not configured."
+msgstr "API- কি কনফিগার করা হয়নি ।"
+
+msgid "Abilities and endpoints"
+msgstr "একতা এবং সমাপ্তি"
+
+msgid ""
+"Abilities provided by the PN Suite plugins (MailPN, PN Customers Manager, "
+"UsersPN, PN Tasks Manager, PN Cookies Manager, PN Learning Manager)."
+msgstr ""
+
+msgid "Ability"
+msgstr "ক্ষমতা"
+
+msgid ""
+"Activate WooCommerce to see orders and revenue attributed to campaigns."
+msgstr ""
+
+msgid "ActiveCampaign"
+msgstr "ActiveCampaign"
+
+msgid "ActiveCampaign API Key"
+msgstr ""
+
+msgid "ActiveCampaign API URL"
+msgstr ""
+
+msgid "ActiveCampaign API error %1$d: %2$s"
+msgstr ""
+
+msgid "ActiveCampaign Connection"
+msgstr ""
+
+msgid "ActiveCampaign List"
+msgstr ""
+
+msgid "Add MailPN subscriber"
+msgstr ""
+
+msgid ""
+"Add a TXT record at \"_dmarc.%1$s\" with value: \"v=DMARC1; p=none; "
+"rua=mailto:%2$s\""
+msgstr ""
+
+msgid "Add new Campaign"
+msgstr "নতুন প্রচারাভিযান যোগ করুন"
+
+msgid "Add new Sending"
+msgstr "নতুন পাঠানো হচ্ছে"
+
+msgid ""
+"Add utm_source, utm_medium and utm_campaign to campaign links when sending"
+msgstr "আপডেট করার সময় utsource, sttput ও mpc_int প্রয়োগ করুন (_m)"
+
+msgid "Address (for example: comercial@%s)"
+msgstr ""
+
+msgid "Address (for example: info@%s)"
+msgstr ""
+
+msgid ""
+"Agency reports: branded printable HTML (Print to PDF) with cookie-consent "
+"aggregates and the CRM pipeline"
+msgstr ""
+"এজেন্সির রিপোর্ট: কুকি-প্রজেক্টের মাধ্যমে চিহ্নিত HTML (PDP) ও CRM পাইপলাইন "
+"সহ অন্যান্য কুকির পার্সিং দ্বারা চিহ্নিত"
+
+msgid "All Campaigns"
+msgstr "সকল প্রচারণা"
+
+msgid "All Sendings"
+msgstr "শুধুমাত্র ছোট থেকে বড়"
+
+msgid "All http(s) links"
+msgstr "সকল লিঙ্ক"
+
+msgid "All source plugins"
+msgstr "সকল সোর্স প্লাগ-ইন"
+
+msgid "Almost done: check your inbox and confirm your subscription."
+msgstr ""
+"প্রায় হয়ে গেছে: আপনার ইনবক্স চেক করুন এবং আপনার গ্রাহকের ব্যাপারে নিশ্চিত "
+"হোন।"
+
+msgid "Always on"
+msgstr "সর্বদা উপরে রাখা হবে"
+
+msgid "Always require PN Cookies Manager consent"
+msgstr "সর্বদা PN কুকি ব্যবস্থাপক অনুমতি প্রয়োজন"
+
+msgid "Amount"
+msgstr "পরিমাণ"
+
+msgid "Apply to"
+msgstr "প্রয়োগ করুন"
+
+msgid "Are you sure you want to delete this list? Members will be unlinked."
+msgstr "আপনি কি নিশ্চিতরূপে এই তালিকা মুছে ফেলতে ইচ্ছুক? unlinking"
+
+msgid "Ascending"
+msgstr "আরোহী"
+
+msgid "At most once a month"
+msgstr "প্রতি মাসে একবার"
+
+msgid "At most once a week"
+msgstr "প্রতি সপ্তাহে একবার"
+
+msgid "Attribute WooCommerce orders to the campaign that brought the buyer"
+msgstr ""
+
+msgid "Attributes found in Brevo"
+msgstr ""
+
+msgid "Attribution"
+msgstr "এট্রিবিউশন"
+
+msgid "Attribution window (days)"
+msgstr "& এট্রিবিউশন- টাইম- আউট"
+
+msgid ""
+"Auto: require PN Cookies Manager analytics/advertising consent when "
+"available"
+msgstr "অটো: যখন অনুমতি পাওয়া যাবে তখন পিএন কুকির ব্যবস্থাপকের অনুমতি দরকার"
+
+msgid "Automatic (in season)"
+msgstr "স্বয়ংক্রিয় (ইন সময়)"
+
+msgid "Automatic UTM"
+msgstr "স্বয়ংক্রিয় UM"
+
+msgid ""
+"Automatic UTM parameters on campaign links, WooCommerce revenue attribution "
+"per campaign, and A/B subject testing (configured per campaign in the "
+"campaign editor)."
+msgstr ""
+
+msgid ""
+"Automatic shows it from %1$s to %2$s. Always on shows it all year. Off never"
+" shows it."
+msgstr ""
+
+msgid ""
+"Automation hooks for the PN suite: pn_automation_trigger fires with "
+"mailpn.campaign_opened, mailpn.campaign_clicked and "
+"mailpn.subscriber_confirmed (IDs and timestamps only, no personal data)."
+msgstr ""
+"PN_phortsel: স্বয়ংক্রিয়ভাবে অফলাইন অবস্থায় থাকা কল চলাকালীন "
+"স্বয়ংক্রিয়ভাবে সনাক্ত করা হয়। স্বয়ংক্রিয়ভাবে মেইল, মেইল ও মেইলের "
+"মাধ্যমে মেইল ফিল্টার করা হয়। স্বয়ংক্রিয়ভাবে সংযোগের ক্ষেত্রে প্রযোজ্য "
+"তথ্য শুধুমাত্র ব্যক্তিগত তথ্য নয়।"
+
+msgid "Bought from category"
+msgstr "বিভাগ থেকে প্রাপ্ত হয়েছে"
+
+msgid "Bought product"
+msgstr "পণ্য"
+
+msgid "Bounce rate (%s)"
+msgstr ""
+
+msgid "Bounced"
+msgstr "ইনগলউড"
+
+msgid "Bounced (%s)"
+msgstr ""
+
+msgid "Brevo"
+msgstr "Brevo"
+
+msgid "Brevo API Key"
+msgstr ""
+
+msgid "Brevo API error %1$d: %2$s"
+msgstr ""
+
+msgid "Brevo Connection"
+msgstr ""
+
+msgid "Brevo List"
+msgstr ""
+
+msgid "Brevo List %s"
+msgstr ""
+
+msgid "Button text"
+msgstr "বাটনের লেখা"
+
+msgid "Campaign"
+msgstr "প্রচারাভিযানName"
+
+msgid "Campaign already imported: %s"
+msgstr ""
+
+msgid "Campaign details"
+msgstr "প্রচারাভিযান সংক্রান্ত বিবরণ"
+
+msgid "Campaign feature settings saved."
+msgstr "প্রচারাভিযান বৈশিষ্ট্য সংরক্ষণ করা হয়েছে।"
+
+msgid "Campaign features"
+msgstr "প্রচারাভিযান বৈশিষ্ট্য"
+
+msgid "Campaign features: UTM & A/B subject test"
+msgstr "প্রচারাভিযান বৈশিষ্ট্য: UM এবং AB/BM পরীক্ষা"
+
+msgid "Campaign has no ID."
+msgstr "প্রচারাভিযানে কোন ID নেই।"
+
+msgid "Campaigns"
+msgstr "প্রচারাভিযান"
+
+msgid "Category"
+msgstr "শ্রেণীবিভাগ"
+
+msgid "Check MailPN suppression list"
+msgstr ""
+
+msgid "Checking MailPoet..."
+msgstr ""
+
+msgid "Checking connection..."
+msgstr "সংযোগ পরীক্ষা করা হচ্ছে..."
+
+msgid "Christmas"
+msgstr "ক্রিসমাস"
+
+msgid "Click to choose or drag and drop the file here"
+msgstr "ফাইল টেনে এনে ছেড়ে দিন অথবা ফোল্ডার টেনে এনে ফেলুন"
+
+msgid "Click to choose or drag and drop the files here"
+msgstr "ফাইল টেনে এনে ছেড়ে দেওয়ার জন্য ক্লিক করুন অথবা টেনে এনে ফেলুন"
+
+msgid "Clicked"
+msgstr "ক্লিক করা হয়েছে"
+
+msgid "Condition"
+msgstr "মানজানিলো"
+
+msgid ""
+"Conditional automations for the CRM (field/operator/value conditions and "
+"trigger-wide gates) alongside your email journeys"
+msgstr ""
+"CRM (ফিল্ড/বন্ধ্য) ক্ষেত্রে অর্থ home/value অবস্থার জন্য চিহ্নিত করা হবে এবং"
+" আপনার ইমেইল- এর পাশাপাশি wide-ও কয়েকটি গেটের পাশে স্বয়ংক্রিয়ভাবে "
+"অনুসন্ধান করা হবে।"
+
+msgid "Conditions"
+msgstr "পরিস্থিতি"
+
+msgid "Configure Mapping"
+msgstr "ম্যাপিং কনফিগার করুন"
+
+msgid "Configure your ActiveCampaign API URL and Key in %s first."
+msgstr ""
+
+msgid "Configure your Brevo API Key in %s first."
+msgstr ""
+
+msgid "Configure your Klaviyo API Key in %s first."
+msgstr ""
+
+msgid "Configure your Mailchimp API Key in %s first."
+msgstr ""
+
+msgid "Confirm subscription"
+msgstr "packagekitdd"
+
+msgid "Confirm that you want to receive our emails."
+msgstr "নিশ্চিত করো যে তুমি আমাদের ইমেইলগুলো পাবে।"
+
+msgid "Confirm your subscription to %s"
+msgstr ""
+
+msgid "Confirmation link expiry (hours)"
+msgstr "মেয়াদপূর্তীর নির্দেশক লিঙ্ক (ডিফল্ট মান)"
+
+msgid "Connected"
+msgstr "পরিচিতির সাথে সংযোগ করা হয়েছে"
+
+msgid "Connection failed."
+msgstr "সংযোগ বিফল ।"
+
+msgid "Connection successful!"
+msgstr "সংযোগ সফল!"
+
+msgid "Connection successful."
+msgstr "সংযোগ স্থাপন করা হচ্ছে"
+
+msgid "Consent"
+msgstr "সীমা"
+
+msgid "Consent source"
+msgstr "বিকল্প"
+
+msgid "Contacts"
+msgstr "পরিচিতি"
+
+msgid "Cookie category"
+msgstr "কুকি বিভাগ"
+
+msgid ""
+"Cookie consent is recorded per user when a logged-in visitor has given it in"
+" the PN Cookies Manager banner; subscribers with no record count as not "
+"granted."
+msgstr ""
+"পিএন কুকির ব্যানারে এটি দেওয়া হলে কুকি সম্মতি ব্যবহারকারীদের কাছে রেকর্ড "
+"করা হয়।"
+
+msgid "Cookies Manager"
+msgstr "কুকি ব্যবস্থাপক"
+
+msgid "Copy %s shortcode"
+msgstr ""
+
+msgid "Could not connect to MailPoet."
+msgstr ""
+
+msgid "Could not parse ActiveCampaign API response."
+msgstr ""
+
+msgid "Could not parse Brevo API response."
+msgstr ""
+
+msgid "Could not parse Klaviyo API response."
+msgstr ""
+
+msgid "Could not parse Mailchimp API response."
+msgstr ""
+
+msgid "Create Distribution List"
+msgstr "বিতরণ তালিকা তৈরি করো"
+
+msgid "Create List"
+msgstr "তালিকা তৈরি করুন"
+
+msgid "Create a new segment instead"
+msgstr "একটি নতুন রেখাংশ তৈরি করো"
+
+msgid ""
+"Create credentials for agents under %s and send them as HTTP Basic auth."
+msgstr ""
+
+msgid "Create your first campaign"
+msgstr "আপনার প্রথম প্রচারণা তৈরি করুন"
+
+msgid "Create your first campaign (MailPN > Campaigns > Add new)"
+msgstr ""
+
+msgid "Create your first segment"
+msgstr "প্রথম রেখাংশ তৈরি করো"
+
+msgid "Created"
+msgstr "নির্মাণের সময়"
+
+msgid "Created new user: %s"
+msgstr ""
+
+msgid "Customers Manager"
+msgstr "গ্রাহক ম্যানেজার"
+
+msgid "Decoration scope"
+msgstr "বিষুবলম্ব"
+
+msgid "Default content"
+msgstr "ডিফল্ট বস্তু"
+
+msgid "Default title"
+msgstr "পূর্বনির্ধারিত শিরোনাম"
+
+msgid "Delete"
+msgstr "মুছে ফেলুন"
+
+msgid "Delete this segment?"
+msgstr "এই রেখাংশটি মুছে ফেলা হবে কি?"
+
+msgid "Descending"
+msgstr "বড় থেকে ছোট"
+
+msgid "Discovery index (public, schemas only)"
+msgstr "ডিসকভার ইনডেক্স (গণ, স্কীমা)"
+
+msgid "Distribution Lists"
+msgstr "বিতরণ তালিকা"
+
+msgid "Do you want to unsubscribe from our emails?"
+msgstr "আপনি কি আমাদের ইমেইল থেকে আন-সাবস্ক্রাইব করতে চান?"
+
+msgid "Domain (for example: @%s)"
+msgstr ""
+
+msgid "Done"
+msgstr "সম্পন্ন"
+
+msgid "Double opt-in"
+msgstr "ডাবল-সিন"
+
+msgid "Dynamic segment receiving the email"
+msgstr "ডাইনামিক রেখাংশ ই- মেইল গ্রহণ করতে পারে"
+
+msgid ""
+"Dynamic segments store only their conditions: membership is recalculated "
+"when a campaign is sent, so it always reflects current lists, tags, "
+"activity, purchases and consent. Suppressed addresses, pending double opt-in"
+" subscribers and users who turned notifications off are never included. Use "
+"a segment as a campaign destination with Email distribution = Dynamic "
+"segment in the campaign editor."
+msgstr ""
+"পরিবর্তনশীল অংশগুলো শুধুমাত্র তাদের শর্তগুলো সংরক্ষণ করে: কোনো প্রচারণা "
+"পাঠানোর সময় সদস্যগণ একে অপরকে সমাহিত করা হয়, তাই এটা সবসময় বর্তমান "
+"তালিকা, ট্যাগ, কাজ, কাজকর্ম এবং সম্মতির প্রতি ইঙ্গিত করে।"
+
+msgid "Edit"
+msgstr "সম্পাদনা"
+
+msgid "Edit Campaign"
+msgstr "প্রচারাভিযান সম্পাদনা করুন"
+
+msgid "Edit Sending"
+msgstr "ছোট থেকে বড়"
+
+msgid "Edit segment"
+msgstr "রেখাংশ সম্পাদনা করো"
+
+msgid "Email activity"
+msgstr "ই-মেইল সংক্রান্ত কর্ম"
+
+msgid "Email address is on the suppression list."
+msgstr "ই-মেইল ঠিকানা দমনকারী তালিকায় আছে।"
+
+msgid "Email preferences"
+msgstr "ই-মেইল সংক্রান্ত পছন্দ"
+
+msgid "Email preferences for %s"
+msgstr ""
+
+msgid "Email subject"
+msgstr "ই-মেইল ঠিকানা"
+
+msgid "Enable ActiveCampaign integration to import contacts and campaigns."
+msgstr ""
+
+msgid ""
+"Enable Brevo (formerly Sendinblue) integration to import contacts and "
+"campaigns."
+msgstr ""
+
+msgid "Enable Klaviyo integration to import contacts and campaigns."
+msgstr ""
+
+msgid ""
+"Enable MailPoet integration to import subscribers and newsletters. Requires "
+"the MailPoet plugin to be active."
+msgstr ""
+
+msgid "Enable Mailchimp integration to import contacts and campaigns."
+msgstr ""
+
+msgid "Enable abilities, REST endpoints, webhooks and llms.txt"
+msgstr "ক্ষমতা সক্রিয় করো, RSOT শেষ বিন্দু, ওয়েব এবং এল-লাইন"
+
+msgid "Enable the MailPoet integration in %s first."
+msgstr ""
+
+msgid "Enter a secret"
+msgstr "একটি গোপন সংযোগ লিখুন"
+
+msgid "Enter list name..."
+msgstr "তালিকার নাম লিখুন:"
+
+msgid "Errors"
+msgstr "ত্রুটি"
+
+msgid "Estimated completion: %1$s (%2$s)"
+msgstr ""
+
+msgid "Event"
+msgstr "ইভেন্ট"
+
+msgid "Every campaign"
+msgstr "প্রতিটি প্রচারণা"
+
+msgid ""
+"Explicit consent is required: pass consent as boolean true only when the "
+"person consented to receive newsletters."
+msgstr ""
+"এই বিষয়ে প্রাথমিক সম্মতি প্রয়োজন: একমাত্র যখন ব্যক্তি সংবাদ ইলচারস পেতে "
+"রাজি হন তখন তার জন্য কেবল বুলিয়ান হিসেবে পাস করা হয়।"
+
+msgid "Filter"
+msgstr "ফিল্টার"
+
+msgid "Filter by recipient"
+msgstr "প্রাপক"
+
+msgid "Filter by source plugin"
+msgstr "ফিল্টার করার যোগ্য প্লাগ-ইন"
+
+msgid "Filter by template"
+msgstr "ফোল্ডার- এর বিষয়বস্তু:"
+
+msgid "Filter by type"
+msgstr "ফিল্টার ধরন অনুসারে"
+
+msgid "From email address"
+msgstr ""
+
+msgid "From name"
+msgstr "নাম:"
+
+msgid "Go to Imports page"
+msgstr "ইম্পোর্ট করার জন্য চিহ্নিত পৃষ্ঠায় চলুন"
+
+msgid "Granted"
+msgstr "অ‌ধাতু"
+
+msgid "Halloween"
+msgstr "হ্যালোইন"
+
+msgid "Has bought anything"
+msgstr "কিছু কিনছে"
+
+msgid "Has role"
+msgstr "ভূমিকা আছে"
+
+msgid "Has tag"
+msgstr "ট্যাগ আছে"
+
+msgid "How often"
+msgstr "কত বার"
+
+msgid "Import Complete"
+msgstr "ইম্পোর্ট কর্ম সমাপ্ত হয়নি"
+
+msgid "Import History"
+msgstr "পূর্ববর্তী তথ্য ইম্পোর্ট করুন"
+
+msgid "Import contacts and campaigns from external email marketing platforms."
+msgstr ""
+"বহিস্থিত ই-মেইল মার্কেটিং প্ল্যাটফর্ম থেকে পরিচিতি এবং প্রচারণা আমদানি করুন।"
+
+msgid "Import contacts and campaigns from your ActiveCampaign account."
+msgstr ""
+
+msgid "Import contacts and campaigns from your Brevo account."
+msgstr ""
+
+msgid "Import contacts and campaigns from your Klaviyo account."
+msgstr ""
+
+msgid "Import contacts and campaigns from your Mailchimp account."
+msgstr ""
+
+msgid "Import settings file"
+msgstr "চিহ্নিত স্থানে ইম্পোর্ট করুন:"
+
+msgid "Import subscribers and newsletters from your MailPoet plugin."
+msgstr ""
+
+msgid "Imported Campaign"
+msgstr "ইম্পোর্ট করা প্রচারাভিযান"
+
+msgid "Imported Newsletter"
+msgstr "ইম্পোর্ট করা সংবাদলেচার"
+
+msgid "Imported campaign: %s"
+msgstr ""
+
+msgid "Imported campaigns"
+msgstr "ইম্পোর্ট করা প্রচারণা"
+
+msgid "Imported contacts"
+msgstr "ইম্পোর্ট করা পরিচিতি"
+
+msgid "Imported newsletter: %s"
+msgstr ""
+
+msgid "Imported newsletters"
+msgstr "ইম্পোর্ট করা সংবাদ বর্তনণ"
+
+msgid "Imported subscribers"
+msgstr "ইম্পোর্ট করা গ্রাহক"
+
+msgid "Importing campaigns..."
+msgstr "ইম্পোর্ট করা হচ্ছে..."
+
+msgid "Importing contacts..."
+msgstr "পরিচিতি অপসারণ করা যাচ্ছে না"
+
+msgid "Importing newsletters..."
+msgstr "সংবাদ আহরণ করা হচ্ছে..."
+
+msgid "Importing subscribers..."
+msgstr "গ্রাহকের সংখ্যা:"
+
+msgid "Importing..."
+msgstr "ইম্পোর্ট করা হচ্ছে..."
+
+msgid "Imports"
+msgstr "ইম্পোর্ট"
+
+msgid "In distribution list"
+msgstr "ডিস্ট্রিবিউশনের তালিকা"
+
+msgid "Invalid ActiveCampaign API URL."
+msgstr ""
+
+msgid "Invalid Mailchimp API key format."
+msgstr ""
+
+msgid "Invalid email address."
+msgstr ""
+
+msgid "Invalid import type."
+msgstr "অবৈধ ধরন।"
+
+msgid "Invalid list."
+msgstr "অবৈধ তালিকা।"
+
+msgid "Invalid preferences link."
+msgstr "পছন্দসই মান সংক্রান্ত লিংক।"
+
+msgid "Invalid tracking link."
+msgstr "লিঙ্কার লিঙ্ক বৈধ নয়।"
+
+msgid "Invalid unsubscribe link."
+msgstr "অবৈধ লিংক।"
+
+msgid "Klaviyo"
+msgstr "Klaviyo"
+
+msgid "Klaviyo API error %1$d: %2$s"
+msgstr ""
+
+msgid "Klaviyo Connection"
+msgstr ""
+
+msgid "Klaviyo List"
+msgstr ""
+
+msgid "Klaviyo List %s"
+msgstr ""
+
+msgid "Klaviyo Private API Key"
+msgstr ""
+
+msgid "LMS with online courses, quizzes and certificates."
+msgstr "এলএমএস অনলাইন কোর্স, কুইজেজ এবং সার্টিফিকেটসহ।"
+
+msgid "Last import"
+msgstr "সর্বশেষ ইম্পোর্ট"
+
+msgid "Learning Manager"
+msgstr "শিক্ষা ব্যবস্থাপক"
+
+msgid ""
+"Let AI search engines and user agents discover and safely operate MailPN: "
+"WordPress Abilities, REST endpoints with OpenAPI discovery, signed outgoing "
+"webhooks and a virtual llms.txt. Authenticate agents with WordPress "
+"Application Passwords; write abilities always require an authenticated user "
+"with the right capability, and no personal data is exposed anonymously."
+msgstr ""
+
+msgid ""
+"Links that already carry a utm_* parameter keep their own value for that "
+"parameter. Unsubscribe, view-in-browser and tracking links are never "
+"decorated; with click tracking on, the UTM parameters travel inside the "
+"signed destination URL."
+msgstr ""
+"লিংক দ্বারা চিহ্নিত propt_* পরামিতির ক্ষেত্রে নিজের মান অন্য ক্ষেত্রে ধার্য "
+"করা হয়। ভিন্ন পরামিতির ক্ষেত্রে উপস্থিত লিংকের মান পুনরায় ধার্য করা হয় না"
+" ও অনুসরণ নিরীক্ষণের উদ্দেশ্যে চিহ্নিত করা হয় না; QMT পরামিতির মধ্যে "
+"উপস্থিত URL-র মধ্যে উপস্থিত লিংকের সাথে যুক্ত UT-MPL উৎপন্ন URL-র মধ্যে "
+"প্রয়োগ করা হয়।"
+
+msgid "Links to this site only"
+msgstr "এই সাইটের লিংক খুলুন"
+
+msgid "List Name"
+msgstr "তালিকার নাম"
+
+msgid "List name is required."
+msgstr "তালিকার নাম উল্লেখ করা আবশ্যক।"
+
+msgid "Lists"
+msgstr "তালিকা"
+
+msgid "Lists and topics"
+msgstr "তালিকা এবং বিষয়"
+
+msgid "Loading data from ActiveCampaign..."
+msgstr ""
+
+msgid "Loading data from Brevo..."
+msgstr ""
+
+msgid "Loading data from Klaviyo..."
+msgstr ""
+
+msgid "Loading data from MailPoet..."
+msgstr ""
+
+msgid "Loading data from Mailchimp..."
+msgstr ""
+
+msgid "Loading history..."
+msgstr "পূর্ববর্তী তথ্য লোড করা হচ্ছে..."
+
+msgid "Loading lists and tags..."
+msgstr "ট্যাগ এবং ট্যাগ লোড করা হচ্ছে..."
+
+msgid "Loading lists..."
+msgstr "তালিকা লোড করা হচ্ছে..."
+
+msgid "Loading members..."
+msgstr "লোড করা হচ্ছে..."
+
+msgid "MC List %s"
+msgstr ""
+
+msgid "MP List #%d"
+msgstr ""
+
+msgid "Mail Manager"
+msgstr "মেইল ব্যবস্থাপক"
+
+msgid "Mail Manager Settings"
+msgstr "মেইল সংক্রান্ত বৈশিষ্ট্য"
+
+msgid "MailPN"
+msgstr "MailPN"
+
+msgid "MailPN Role"
+msgstr ""
+
+msgid "MailPN campaign or automation"
+msgstr ""
+
+msgid "MailPN campaign statistics"
+msgstr ""
+
+msgid "MailPN campaign:"
+msgstr ""
+
+msgid ""
+"MailPN free stays complete: every current feature keeps working without Pro,"
+" with nothing locked, time-limited or quota-limited."
+msgstr ""
+
+msgid "MailPN newsletter"
+msgstr ""
+
+msgid "MailPN sending record"
+msgstr ""
+
+msgid "MailPoet"
+msgstr "MailPoet"
+
+msgid "MailPoet Connection"
+msgstr ""
+
+msgid "MailPoet List"
+msgstr ""
+
+msgid "MailPoet active"
+msgstr ""
+
+msgid "MailPoet integration not enabled."
+msgstr ""
+
+msgid "MailPoet is active and responding!"
+msgstr ""
+
+msgid "MailPoet newsletters table not found."
+msgstr ""
+
+msgid "MailPoet plugin is not active."
+msgstr ""
+
+msgid "Mailchimp"
+msgstr "Mailchimp"
+
+msgid "Mailchimp API Key"
+msgstr ""
+
+msgid "Mailchimp API error %1$d: %2$s"
+msgstr ""
+
+msgid "Mailchimp Audience"
+msgstr ""
+
+msgid "Mailchimp Connection"
+msgstr ""
+
+msgid "Manage email preferences"
+msgstr "ই-মেইল সংক্রান্ত বৈশিষ্ট্য পরিচালনা"
+
+msgid ""
+"Manage which users have the MailPN role. Users with this role can manage "
+"email campaigns and settings."
+msgstr ""
+
+msgid "Manage your email preferences"
+msgstr "আপনার ইমেইল পরিচালনা করুন"
+
+msgid "Manual"
+msgstr "ব্যবহারকারী দ্বারা"
+
+msgid "Map ActiveCampaign Lists to WordPress Roles"
+msgstr ""
+
+msgid "Map Brevo Lists to WordPress Roles"
+msgstr ""
+
+msgid "Map Klaviyo Lists to WordPress Roles"
+msgstr ""
+
+msgid "Map MailPoet Lists to WordPress Roles"
+msgstr ""
+
+msgid "Map Mailchimp Audiences to WordPress Roles"
+msgstr ""
+
+msgid ""
+"Master switch for this plugin's seasonal decorations. When it is on, the "
+"decoration of the current period is applied automatically on its dates. "
+"Below you can also force one decoration all year or turn a period off."
+msgstr ""
+"এই প্লাগ- ইনের সময়ের বৈশিষ্ট্য অনুযায়ী নির্ধারিত কালের মধ্যে, বর্তমান "
+"সময়ের প্রয়োগ করা হয় । এই সময়ের মধ্যে তারিখের বিন্যাস প্রয়োগ করা হয় । "
+"নীচে আপনি প্রতি বছর একটি করে ক্লিক করেও জোর করে তৈরি করতে পারেন অথবা একটি "
+"নির্দিষ্ট সময় পরে প্রস্থান করতে পারেন ।"
+
+msgid "Members"
+msgstr "সদস্য"
+
+msgid ""
+"Membership is recalculated when the campaign is sent. Create segments under "
+"MailPN > Segments & preferences."
+msgstr ""
+
+msgid "Monitor email activity under MailPN > Statistics"
+msgstr ""
+
+msgid "More coming soon"
+msgstr "আরো শীঘ্রই আসছে"
+
+msgid "More import sources will be available in future updates."
+msgstr "ভবিষ্যতে আপডেট উপলব্ধ হবে।"
+
+msgid "Name"
+msgstr "নাম"
+
+msgid "Network error. Please try again."
+msgstr "নেটওয়ার্ক ত্রুটি । অনুগ্রহ করে পুনরায় প্রচেষ্টা করুন ।"
+
+msgid "Never require consent (first-party cookie)"
+msgstr "কখনোই সম্মতির প্রয়োজন হবে না (প্রথম-পরিবার কুকি)"
+
+msgid "New Import"
+msgstr "নতুন ইম্পোর্ট"
+
+msgid "New segment"
+msgstr "নতুন রেখাংশ"
+
+msgid "Newsletter already imported: %s"
+msgstr ""
+
+msgid "Newsletter and email marketing with SMTP delivery."
+msgstr "SMTP সরবরাহের মাধ্যমে সংবাদ এবং ইমেইল মার্কেটিং।"
+
+msgid "Newsletter has no ID."
+msgstr "নিউজলেটের কোনো ID নেই।"
+
+msgid "Newsletters"
+msgstr "সংবাদজ"
+
+msgid ""
+"No A/B tests yet. Enable one in a one-time campaign editor: subject B, "
+"sample percentage, winning metric and wait window. The sample is sent first "
+"and the rest automatically receives the winning subject."
+msgstr ""
+"কোনো/B পরীক্ষা এখনো হয়নি। একটি টাইম প্রচারাভিযান সম্পাদক সক্রিয় করুন। এটি "
+"একটি একবারও সক্রিয় করা হবে: B, সংখ্যা, সংখ্যা, জয়-লাইন এবং উইন্ডো প্রথমে "
+"প্রেরিত হয় এবং বাকি জয় বস্তু স্বয়ংক্রিয়ভাবে জয়টি গ্রহণ করা হয়।"
+
+msgid "No Campaign found"
+msgstr "কোন প্রচারণা পাওয়া যায়নি"
+
+msgid "No Campaign found in Trash"
+msgstr "আবর্জনার মধ্যে কোনো প্রচারাভিযান পাওয়া যায়নি"
+
+msgid "No MailPN campaign (mailpn_mail) exists with that ID."
+msgstr "কোনো MailPN (মেইল ঠিকানার সঙ্গে ইমেইল করুন)।"
+
+msgid "No Sending found"
+msgstr "পাঠানো হয়নি এমন কোন পাঠানো হচ্ছে"
+
+msgid "No Sending found in Trash"
+msgstr "আবর্জনার বাক্সে কোনো বস্তু পাওয়া যায়নি"
+
+msgid ""
+"No attributed orders yet. Orders placed within the attribution window after "
+"a campaign click will appear here."
+msgstr ""
+"কোন অর্ডার এখনো দেয়া হয়নি । একটি প্রচারণা ক্লিকের পর কর্তৃপক্ষের আদেশ "
+"অনুসারে উইন্ডোকে রাখা হবে ।"
+
+msgid "No conditions (all reachable subscribers)"
+msgstr "কোনো শর্ত (কোন নির্দিষ্ট করা হয়নি) গ্রাহক"
+
+msgid "No data for this period yet."
+msgstr "এই সময়ের মধ্যে কোনো তথ্য উপস্থিত নেই।"
+
+msgid "No distribution lists found. Create one to get started."
+msgstr ""
+"ডিস্ট্রিবিউশনের তালিকা পাওয়া যায়নি। একটি শুরু করার জন্য একটি তালিকা তৈরি "
+"করা আবশ্যক।"
+
+msgid ""
+"No distribution lists yet: create them under MailPN > Distribution Lists."
+msgstr ""
+
+msgid "No imports have been performed yet."
+msgstr "ইম্পোর্ট করা হয়নি।"
+
+msgid "No lists found. Contacts will be imported as subscribers."
+msgstr "অনুপস্থিত পরিচিতিদের তালিকা ইম্পোর্ট করা হবে।"
+
+msgid "No lists or tags found. Contacts will be imported as subscribers."
+msgstr ""
+"কোনো তালিকা বা ট্যাগ পাওয়া যায়নি। পরিচিতি তালিকায় উপস্থিত রয়েছে কি না তা"
+" ইম্পোর্ট করা হবে।"
+
+msgid "No lists or tags found. Subscribers will be imported as subscribers."
+msgstr ""
+"কোনো তালিকা বা ট্যাগ পাওয়া যায়নি। সাবস্ক্রাইব করা হলে, গ্রাহক হিসেবে "
+"সাবস্ক্রাইব করা হবে।"
+
+msgid "No members in this list."
+msgstr "তালিকার মধ্যে কোনো সদস্য নেই।"
+
+msgid "No page: use the built-in signed link page"
+msgstr "না, নির্মিত ওয়েবপেজ ব্যবহার করুন"
+
+msgid "No segments yet. Create the first one below."
+msgstr "কোন অংশ এখনো নেই । নিচেরটা আগে তৈরি করো ।"
+
+msgid "No unread email notifications."
+msgstr "কোন অপঠিত বার্তা নেই"
+
+msgid "Not granted / unknown"
+msgstr "অনুমতি প্রদান করা হয়নি"
+
+msgid "Off"
+msgstr "বন্ধ"
+
+msgid ""
+"One licence for the whole suite (1, 5 or unlimited sites), with signed "
+"updates from padresenlanube.com"
+msgstr ""
+"পুরো স্যুইটের জন্য একটি লাইসেন্স (১, ৫ বা অসীম স্থান), যার মধ্যে "
+"প্যাডেসেনলানবেবি থেকে স্বাক্ষর করা হয়েছে।"
+
+msgid "Only a dynamic segment will receive"
+msgstr "শুধুমাত্র একটি অবিরাম অংশ গ্রহণ করা হবে"
+
+msgid "Open email queue status, %d pending"
+msgstr ""
+
+msgid "OpenAPI document (public, schemas only)"
+msgstr "OpenAPI নথিসমূহ (শুধুমাত্র পাবলিক, স্কীমা)"
+
+msgid "Opened or clicked"
+msgstr "ক্লিক করা হয়েছে অথবা ক্লিক করা হয়েছে"
+
+msgid "Operator"
+msgstr "অপারেটর"
+
+msgid ""
+"Optional. Put the [mailpn-preferences] shortcode on that page; signed links "
+"from emails will land there. Without a page, the signed link renders the "
+"form by itself. Subscribers choose lists/topics and frequency (every "
+"campaign, weekly or monthly) without logging in; every change is audited on "
+"their user record."
+msgstr ""
+
+msgid "Orders"
+msgstr "& উপধরন:"
+
+msgid "PN Analytics"
+msgstr "পি. এন. এনালাইসিস"
+
+msgid "PN Code Bridge"
+msgstr "PN কোড ব্রিজ"
+
+msgid "PN Cookies Manager"
+msgstr "PN কুকি ব্যবস্থাপক"
+
+msgid "PN Customers Manager"
+msgstr "PN গ্রাহক ম্যানেজার"
+
+msgid "PN Learning Manager"
+msgstr "PN শেখা ব্যবস্থাপক"
+
+msgid "PN Plugins Manager"
+msgstr "PN প্লাগ- ইন পরিচালন ব্যবস্থা"
+
+msgid "PN Suite"
+msgstr "PN সুইট"
+
+msgid "PN Suite Pro"
+msgstr ""
+
+msgid ""
+"PN Suite Pro is a separate add-on for the whole PN suite, sold and installed"
+" outside WordPress.org. For MailPN it adds:"
+msgstr ""
+
+msgid ""
+"PN Suite Pro is active on this site, so there is nothing to upgrade here."
+msgstr ""
+
+msgid "PN Tasks Manager"
+msgstr "PN কাজ ব্যবস্থাপক"
+
+msgid "Parent Campaign"
+msgstr "ঊর্ধ্বতন প্রচারণা"
+
+msgid "Parent Sending"
+msgstr "ঊর্ধ্বতন পাঠানো হচ্ছে"
+
+msgid ""
+"Pending subscribers receive no campaigns or welcome emails until they "
+"confirm. Confirmation links are signed, expire, and only confirm on POST so "
+"mail scanners cannot confirm by following the link."
+msgstr ""
+"অসমাপ্ত গ্রাহকরা কোন প্রচারণা বা ইমেইল গ্রহণ না করে কোন মেইল গ্রহণ করতে "
+"পারবে না । অনুমোদন করা না হলে নিশ্চিত করা হবে যে লিঙ্কের মাধ্যমে সংযুক্ত করা"
+" হবে এবং এতে কোন মেইল স্ক্যানার নেই।"
+
+msgid "Permission"
+msgstr "অনুমতি"
+
+msgid "Please confirm that you want to receive our emails."
+msgstr "দয়া করে নিশ্চিত করুন যে, আপনি আমাদের ইমেইল গ্রহণ করতে চান।"
+
+msgid "Please enter a list name."
+msgstr "অনুগ্রহ করে একটি নাম লিখুন ।"
+
+msgid ""
+"Please install and activate the MailPoet plugin to use this import source."
+msgstr ""
+
+msgid "Preference center page"
+msgstr "পছন্দ সংক্রান্ত পৃষ্ঠার তথ্য"
+
+msgid ""
+"Pricing placeholder: plans and pricing will be published at "
+"padresenlanube.com."
+msgstr "প্রক্রয়: প্যাডেসেনলানবে."
+
+msgid "Priority support"
+msgstr "(নিম্ন মাত্রার গুরুত্ব)"
+
+msgid "Pro active"
+msgstr "সক্রিয়"
+
+msgid ""
+"Processing and completed orders, most recent 1000 attributed orders. Revenue"
+" is the order total at purchase time."
+msgstr ""
+"সিদ্ধান্ত নেওয়ার এবং শেষ করার আদেশ দেওয়া হয়, তবে সাম্প্রতিক ১০০০টি "
+"বৈশিষ্ট্যসূচক নির্দেশে বলা হয় ।"
+
+msgid ""
+"Processing and completed orders. Product/category/amount fields only apply "
+"to the matching purchase type."
+msgstr ""
+"প্রসেসিং এবং তৈরি করা । উত্‍স/cnd/camp/ এবং/A ক্ষেত্রে শুধুমাত্র মিলের "
+"পরিমাণ উল্লেখ করা হয় ।"
+
+msgid "Product ID"
+msgstr "উৎপাদন ID"
+
+msgid "Public"
+msgstr "পাবলিক"
+
+msgid ""
+"Public read (discovery index, OpenAPI, llms.txt) is on by default and "
+"contains schemas only. Turning this off disables the whole AI layer for "
+"MailPN."
+msgstr ""
+
+msgid "Public, disableable above"
+msgstr "সার্বজনীন, চিহ্নিত মান নিষ্ক্রিয় করা হয়েছে"
+
+msgid "Purchase"
+msgstr "কিনুন"
+
+msgid "REST endpoint"
+msgstr "নতুন সমাপ্তি"
+
+msgid "Read the documentation"
+msgstr "নথিপত্র পড়ুন"
+
+msgid ""
+"Receives subscriber.unsubscribed and email.bounced events as signed JSON "
+"POSTs. Both URL and secret are required; unsigned deliveries are never sent."
+msgstr ""
+"সাবস্ক্রাইব করা গ্রাহকের কল. আন-সাবস্ক্রাইব এবং ই- মেইল ঠিকানা। স্বাক্ষরকৃত "
+"JSON Pepuss এবং গোপন করা ইভেন্টের সাহায্যে স্বাক্ষর করা হয়; উভয়ই ইউআরএল ও "
+"গোপন তথ্য প্রয়োজন; কিন্তু কোনো প্রেরিত হয়নি।"
+
+msgid "Recent subscription changes (audit)"
+msgstr "সম্প্রতি ব্যবহৃত সাবস্ক্রিপশন (ডিলি)"
+
+msgid "Remove"
+msgstr "অপসারণ"
+
+msgid "Remove %s"
+msgstr ""
+
+msgid "Remove saved secret"
+msgstr "গোপন তথ্য মুছে ফেলুন"
+
+msgid "Remove this member from the list?"
+msgstr "তালিকা থেকে এই সদস্যটি মুছে ফেলা হবে কি?"
+
+msgid "Replace file"
+msgstr "পরিবর্তন করা হবে"
+
+msgid "Replay the onboarding tutorial"
+msgstr "বোর্ড- এ পুনরায় খেলুন..."
+
+msgid "Require email confirmation for new subscribers from the subscribe form"
+msgstr "সাবস্ক্রাইব করা ব্যবহারকারীর নতুন গ্রাহকের জন্য মেইল নিশ্চিত করতে হবে"
+
+msgid "Revenue"
+msgstr "রেভেনিউ"
+
+msgid "Revenue by campaign"
+msgstr "প্রচারণা দ্বারা রেভেনে"
+
+msgid "Roles"
+msgstr "ভূমিকা"
+
+msgid "SMTP enabled (%1$s:%2$s with %3$s)"
+msgstr ""
+
+msgid "Save"
+msgstr "সংরক্ষণ"
+
+msgid "Save AI integration settings"
+msgstr "AI সংক্রান্ত বৈশিষ্ট্য সংরক্ষণ করা হবে"
+
+msgid "Save campaign feature settings"
+msgstr "প্রিন্টের বৈশিষ্ট্য সংরক্ষণ করুন"
+
+msgid "Save preferences"
+msgstr "পছন্দসই বৈশিষ্ট্য সংরক্ষণ করুন"
+
+msgid "Save segment"
+msgstr "রেখাংশ সংরক্ষণ করো"
+
+msgid "Save subscription settings"
+msgstr "সাবস্ক্রিপশনের বৈশিষ্ট্য সংরক্ষণ করা হবে"
+
+msgid "Saved."
+msgstr "সংরক্ষিত।"
+
+msgid "Scanner Test: %1$s (line %2$d)"
+msgstr ""
+
+msgid "Search Campaigns"
+msgstr "অনুসন্ধান প্রচারাভিযান"
+
+msgid "Search Sendings"
+msgstr "প্রেরণ"
+
+msgid "Search…"
+msgstr "অনুসন্ধান..."
+
+msgid "Seasonal decorations"
+msgstr "সিরাপ্ট তৈরি"
+
+msgid "See less"
+msgstr "কম দেখুন"
+
+msgid "See more"
+msgstr "আরো দেখুন"
+
+msgid "See PN Suite Pro at padresenlanube.com"
+msgstr ""
+
+msgid ""
+"Segment deleted. Campaigns pointing to it will reach nobody until you pick "
+"another destination."
+msgstr ""
+"কোন কোন কিছু মুছে ফেলা হয়েছে। প্রচারাভিযান নির্দেশ করছে, যতক্ষণ না আপনি "
+"অন্য গন্তব্য বেছে নেবেন।"
+
+msgid "Segments"
+msgstr "রেখাংশ"
+
+msgid "Segments & preferences"
+msgstr "রেখাংশ সংক্রান্ত পছন্দ"
+
+msgid "Select What to Import"
+msgstr "ইম্পোর্ট করার উদ্দেশ্যে কি নির্বাচন করুন"
+
+msgid "Select category"
+msgstr "বিভাগ নির্বাচন করুন"
+
+msgid "Send me the newsletter"
+msgstr "আমাকে খবর দাও"
+
+msgid ""
+"Sending stopped automatically due to %1$d consecutive errors (limit: %2$d)."
+msgstr ""
+
+msgid "Serve a virtual /llms.txt for AI search engines"
+msgstr "AI সার্চ ইঞ্জিনের জন্য একটি ভার্চুয়াল /lmers কনফিগার করুন"
+
+msgid ""
+"Settings imported. API keys and passwords are not imported for security: "
+"please re-enter them manually. Reloading..."
+msgstr ""
+"অনুগ্রহ করে Serbers ইম্পোর্ট করুন: নিরাপত্তার জন্য API এবং পাসওয়ার্ড "
+"ইম্পোর্ট করা হয়নি। অনুগ্রহ করে নিম্নলিখিত URL-র মধ্যে পুনরায় স্থাপন "
+"করুন..."
+
+msgid ""
+"Show the interactive onboarding tutorial when loading the plugin settings "
+"page."
+msgstr ""
+"প্লাগ-ইন সংক্রান্ত বৈশিষ্ট্য লোড করার সময় ওয়েব-বক্সের ইন্টারেক্টিভ "
+"প্রদর্শন করা হবে ।"
+
+msgid "Show tutorial on settings page load"
+msgstr "সেটিংস সেটিংস- এর জন্য প্রশিক্ষণ- পর্ব খোলো"
+
+msgid "Showing %1$d–%2$d of %3$d"
+msgstr ""
+
+msgid "Sort"
+msgstr "ক্রমবিন্যাস"
+
+msgid "Sort by"
+msgstr "ক্রমবিন্যাস করা হবে"
+
+msgid "Sort direction"
+msgstr "ক্রমবিন্যাসের দিক"
+
+msgid "Source"
+msgstr "উৎস"
+
+msgid "Source plugin"
+msgstr "প্লাগ-ইন"
+
+msgid "Start Import"
+msgstr "ইম্পোর্ট আরম্ভ"
+
+msgid "Start New Import"
+msgstr "নতুন ইম্পোর্ট আরম্ভ করুন"
+
+msgid "State"
+msgstr "অবস্থা"
+
+msgid "Step %1$d of %2$d"
+msgstr ""
+
+msgid ""
+"Stored encrypted, masked here, and excluded from settings export/import. "
+"Deliveries carry an X-PN-Signature: sha256=<hex> header (HMAC SHA-256 of the"
+" raw JSON body)."
+msgstr ""
+
+msgid "Subject A"
+msgstr "বিষয়"
+
+msgid "Subject B:"
+msgstr "বিষয়:"
+
+msgid ""
+"Subject line recipients see. Leave empty to use the campaign title as the "
+"subject."
+msgstr ""
+"বিষয় অনুযায়ী প্রদর্শন উদ্দেশ্যে বিষয়। বিষয় বস্তু রূপে ধার্য না হলে এই "
+"শিরোনামটি মুছে ফেলা হবে।"
+
+msgid "Subscribe"
+msgstr "সাবস্ক্রাইব করা"
+
+msgid "Subscribe form shortcode:"
+msgstr "সাবস্ক্রাইব করা অনুমোদন কোড:"
+
+msgid "Subscriber"
+msgstr "সাবস্ক্রাইব করা"
+
+msgid "Subscribers"
+msgstr "সাবস্ক্রাইব করা"
+
+msgid "Subscribers now"
+msgstr "সাবস্ক্রাইব করা"
+
+msgid "Subscription confirmed"
+msgstr "সাবস্ক্রিপশন নিশ্চিত করা হয়েছে"
+
+msgid "Subscription, double opt-in and preference center"
+msgstr "সাবস্ক্রিপশন, ডাবল- পয়েন্ট ও পছন্দ কেন্দ্র"
+
+msgid "Suite Pro"
+msgstr "Suite Pro"
+
+msgid "Suite pages only"
+msgstr "শুধুমাত্র অ্যাপ্লিকেশন দ্বারা পৃষ্ঠা প্রদর্শিত হবে"
+
+msgid ""
+"Suite pages only applies the decorations where this suite shows its own "
+"interface. Whole platform applies them on every front-end and administration"
+" page of the site, theme buttons included. Turning it on in any one suite "
+"plugin turns it on for the whole platform."
+msgstr ""
+"স্যুটের ডিজাইনগুলো শুধুমাত্র নিজস্ব ইন্টারফেসগুলো ব্যবহার করে। এই "
+"প্ল্যাটফর্মটি ব্যবহার করে সাইটটির সামনের এবং প্রশাসন পাতায় তাদের সম্পূর্ণ "
+"প্রয়োগ করা হবে। থিম বাটন যুক্ত যেকোন একটি প্লাগইনে সেটিকে সম্পূর্ণ "
+"প্ল্যাটফর্মে চালু করা হবে।"
+
+msgid "Tags"
+msgstr "ট্যাগ"
+
+msgid "Tags (comma separated)"
+msgstr "ট্যাগ (mid)"
+
+msgid "Tags found in ActiveCampaign"
+msgstr ""
+
+msgid "Tags found in Klaviyo"
+msgstr ""
+
+msgid "Tags found in MailPoet"
+msgstr ""
+
+msgid "Tags found in Mailchimp"
+msgstr ""
+
+msgid "Tasks Manager"
+msgstr "কাজ ব্যবস্থাপক"
+
+msgid "Test Connection"
+msgstr "সংযোগ পরীক্ষা করুন"
+
+msgid "Testing connection..."
+msgstr "সংযোগ পরীক্ষা করা হচ্ছে..."
+
+msgid "Thanks for subscribing."
+msgstr "সাবস্ক্রাইব করার জন্য ধন্যবাদ।"
+
+msgid "Thanks, your subscription is confirmed."
+msgstr "ধন্যবাদ, আপনার গ্রাহকের কাছে নিশ্চিত."
+
+msgid ""
+"The email sending process has been automatically paused due to %1$d consecutive errors.\n"
+"\n"
+"This usually indicates a server capacity issue or SMTP configuration problem.\n"
+"\n"
+"Please check your email server settings and use the Resend errors button to resume sending when the issue is resolved.\n"
+"\n"
+"Template ID: %2$s\n"
+"Template: %3$s\n"
+"\n"
+"Site: %4$s"
+msgstr ""
+
+msgid "The requested settings section could not be found."
+msgstr "অনুরোধ করা বৈশিষ্ট্যের তালিকা পাওয়া যায়নি ।"
+
+msgid ""
+"The segment was not saved: add at least one complete condition (for example "
+"a selected list, tag or product)."
+msgstr ""
+"এই রেখাংশটি সংরক্ষিত নয়: অন্তত একটি markd (উদাহরণ, ট্যাগ অথবা  সর্নোমের "
+"জন্য) ।"
+
+msgid ""
+"The webhook URL was not saved: it must be a valid http:// or https:// URL."
+msgstr ""
+
+msgid ""
+"This address is on the suppression list and was not subscribed. Suppressed "
+"addresses are never reactivated through this ability."
+msgstr ""
+"এই ঠিকানাটি দমনের তালিকায় উপস্থিত রয়েছে এবং সাবস্ক্রাইব করা হয়নি । "
+"চিহ্নিত ঠিকানাগুলি এই ক্ষমতা দ্বারা পুনরায় স্থাপন করা সম্ভব হবে না ।"
+
+msgid ""
+"This confirmation link is invalid or has expired. Please subscribe again to "
+"get a new one."
+msgstr ""
+"অবৈধ লিঙ্কের অবস্থা। অনুগ্রহ করে নতুন পরিচয় প্রাপ্ত করার প্রচেষ্টা করুন।"
+
+msgid "This email view link has expired."
+msgstr "ই-মেইলের লিঙ্ক দ্বারা চিহ্নিত"
+
+msgid "This is a test of the email found in %1$s at line %2$d."
+msgstr ""
+
+msgid ""
+"This link expires in %d hours. If you did not request this, ignore this "
+"email and nothing will happen."
+msgstr ""
+
+msgid ""
+"This option sets the sender email that will appear in the emails that the "
+"system sends. Defaults to your site admin email."
+msgstr ""
+"এই বিকল্পের সাহায্যে মেইল প্রেরণের সময় যে সমস্ত ই-মেইল ঠিকানা আপনার প্রদান "
+"করা হবে। ই-মেইল ঠিকানা আপনার মধ্যে প্রেরকের ই-মেইল ঠিকানা চিহ্নিত হবে।"
+
+msgid ""
+"This option sets the sender name that will appear in the emails that the "
+"system sends. Defaults to your site name."
+msgstr "নাম পরিবর্তনের সময়, নাম যে কোনো নাম ব্যবহার করা হবে ।"
+
+msgid "Too many attempts. Please try again later."
+msgstr "অত্যাধিক চেষ্টা করেছি । কিছুক্ষণ পর আবার চেষ্টা করুন ।"
+
+msgid "Total spent at least"
+msgstr "সর্বমোট ব্যয় হওয়া সত্ত্বেও"
+
+msgid "Track opens and clicks under MailPN > Sendings"
+msgstr ""
+
+msgid "UTM parameters"
+msgstr "UM (টিএম) পরামিতি"
+
+msgid "Unattributed"
+msgstr "অনুমতি প্রদান করা হয়নি"
+
+msgid "Unexpected response from Brevo."
+msgstr ""
+
+msgid "Unexpected response from Klaviyo."
+msgstr ""
+
+msgid "Unexpected response from Mailchimp."
+msgstr ""
+
+msgid "Unsubscribe from all emails"
+msgstr "ই-মেইল থেকে আনসাবস্ক্রাইব করুন"
+
+msgid "Unsubscribe from all emails?"
+msgstr "সব ই-মেইল থেকে আনসাবস্ক্রাইব করা হবে?"
+
+msgid "Unsubscribe rate (%s)"
+msgstr ""
+
+msgid "Unsubscribed"
+msgstr "থেকে আনসাবস্ক্রাইব"
+
+msgid "Unsubscribed (%s)"
+msgstr ""
+
+msgid "Untitled segment"
+msgstr "শিরোনামহীন রেখাংশ"
+
+msgid "Update Campaign"
+msgstr "আপডেট প্রচারণা"
+
+msgid "Update Sending"
+msgstr "আপডেট পাঠানো হচ্ছে"
+
+msgid "Updated"
+msgstr "আপডেট করা হয়েছে"
+
+msgid "Updated existing user: %s"
+msgstr ""
+
+msgid "Upload a file"
+msgstr "একটি ফাইল আপলোড করুন"
+
+msgid "Upload a video"
+msgstr "একটি ভিডিও আপলোড করুন"
+
+msgid "Upload an audio file"
+msgstr "একটি অডিও ফাইল আপলোড করুন"
+
+msgid "Upload an image"
+msgstr "ছবি একটি ছবি আপলোড করুন"
+
+msgid "Upload audio files"
+msgstr "অডিও ফাইল আপলোড করুন"
+
+msgid "Upload files"
+msgstr "ফাইল আপলোড করুন"
+
+msgid "Upload images"
+msgstr "ছবি আপলোড করুন"
+
+msgid "Upload videos"
+msgstr "ভিডিও আপলোড করুন"
+
+msgid ""
+"Use the personal preferences link from one of our emails to manage your "
+"subscription."
+msgstr ""
+"আমার পছন্দের একটি লিঙ্ক ব্যবহার করো যেখানে আপনার সাবস্ক্রিপশনকে পরিচালনা "
+"করতে হবে।"
+
+msgid "Users > Profile > Application Passwords"
+msgstr "ব্যবহারকারীদের > প্রোফাইল > অ্যাপ্লিকেশন পাসওয়ার্ড"
+
+msgid "UsersPN"
+msgstr "UsersPN"
+
+msgid ""
+"UsersPN is active, so channel credentials, channel switches and the per-"
+"plugin matrix are managed in UsersPN settings and are not duplicated here. "
+"This section only keeps the MailPN sending extras: test mode, Telegram "
+"default chat, WhatsApp template and SMS endpoint."
+msgstr ""
+
+msgid "Using local MailPoet plugin data."
+msgstr ""
+
+msgid "View Campaign"
+msgstr "প্রদর্শন প্রচারণাName"
+
+msgid "View Sending"
+msgstr "ছোট থেকে বড়"
+
+msgid "View campaigns"
+msgstr "প্রদর্শন নির্বাচন:"
+
+msgid ""
+"We could not process that subscription. Please check the email address and "
+"try again."
+msgstr ""
+"packagekitd পরিসেবা আরম্ভ করতে ব্যর্থ। অনুগ্রহ করে ই-মেইল ঠিকানা পরীক্ষা করে"
+" পুনরায় প্রচেষ্টা করুন।"
+
+msgid "Webhook URL"
+msgstr "ওয়েব ইউ.আর.এল."
+
+msgid "Webhook secret"
+msgstr "ওয়েব ইন্সপেক্টর গোপনীয়"
+
+msgid "Welcome to MailPN"
+msgstr ""
+
+msgid ""
+"When unchecked, imported users will not receive emails until manually "
+"enabled."
+msgstr ""
+"ব্যবহারকারী দ্বারা সক্রিয় না করা হলে, ব্যবহারকারীকে ই-মেইল গ্রহণ করা হবে না"
+" ।"
+
+msgid "Whole platform"
+msgstr "সম্পূর্ণ প্ল্যাটফর্ম"
+
+msgid "Winner"
+msgstr "বিজয়ী"
+
+msgid ""
+"With PN Cookies Manager active and consent not yet given, the cookie is set "
+"as soon as the visitor accepts analytics or advertising on the landing page."
+" Developers can override with the mailpn_attribution_consent filter."
+msgstr ""
+"PN কুকি ব্যবস্থাপক সক্রিয় এবং এখনও অনুমতি না দেয়া হলেও, অবতরণ পাতায় "
+"অতিথিরা যখন এ্যন্টলিটিক অথবা বিজ্ঞাপন গ্রহণ করেন, তখন কুকি স্থাপন করা হয় ।"
+
+msgid "Within days (0 = all time)"
+msgstr "(১ = সব সময়)"
+
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+msgid ""
+"WooCommerce is not active: attribution stays inactive and no order data is "
+"recorded. The settings below apply as soon as WooCommerce is activated."
+msgstr ""
+
+msgid "WooCommerce is not active: this condition matches nobody until it is."
+msgstr ""
+
+msgid "WooCommerce purchase"
+msgstr ""
+
+msgid "WooCommerce revenue attribution"
+msgstr ""
+
+msgid "WordPress Role"
+msgstr ""
+
+msgid ""
+"You can replay this tutorial anytime with the \"Replay tutorial\" button at "
+"the bottom of this page."
+msgstr ""
+"আপনি যে কোন সময় এই প্রশিক্ষণ পর্বের সর্বোচ্চ আকার পুনরায় চালু করতে পারেন, "
+"এই পাতাটির নিচের অংশে আপনি এই প্রশিক্ষণটির “রেকাবেচ” বাটন দিয়ে শুরু করতে "
+"পারেন ।"
+
+msgid "You have been unsubscribed from all emails."
+msgstr "আপনি সব মেইল থেকে আন-সাবস্ক্রাইব করা হয়েছে।"
+
+msgid "You have been unsubscribed."
+msgstr "তোমাকে আবার আন-সাবস্ক্রাইব করা হয়েছে।"
+
+msgid ""
+"You now know the basics of MailPN. Create your first campaign from the "
+"MailPN > Campaigns menu, then check results under MailPN > Statistics."
+msgstr ""
+
+msgid "Your ActiveCampaign account API URL. Found in Settings > Developer."
+msgstr ""
+
+msgid "Your ActiveCampaign account API key. Found in Settings > Developer."
+msgstr ""
+
+msgid "Your Brevo API key. Found in SMTP & API > API Keys."
+msgstr ""
+
+msgid "Your Klaviyo private API key. Found in Account > Settings > API Keys."
+msgstr ""
+
+msgid "Your Mailchimp API key. Found in Account > Extras > API keys."
+msgstr ""
+
+msgid "Your email address"
+msgstr "আপনার ইমেইল ঠিকানা:"
+
+msgid "Your name"
+msgstr "আপনার নাম"
+
+msgid "Your preferences have been saved."
+msgstr "আপনার পছন্দ সংরক্ষণ করা হয়েছে।"
+
+msgid "activity"
+msgstr "কর্ম"
+
+msgid "ask in the support forum"
+msgstr "সমর্থন ফোরামে জিজ্ঞাসা"
+
+msgid "comercial@%s"
+msgstr ""
+
+msgid "consent"
+msgstr "অনুমতি"
+
+msgid "days"
+msgstr "দিন"
+
+msgid "has"
+msgstr "আছে"
+
+msgid "has not"
+msgstr "নয়"
+
+msgid "info@%s"
+msgstr ""
+
+msgid "is in / has"
+msgstr "- এর মধ্যে আছে"
+
+msgid "is not in / has not"
+msgstr "এই নামের মধ্যে নেই"
+
+msgid "list"
+msgstr "তালিকা"
+
+msgid "llms.txt"
+msgstr "ঘর"
+
+msgid "manage_options"
+msgstr "সার্ভার সংক্রান্ত বিকল্প:(_o)"
+
+msgid "manage_options or edit_mailpn_mail"
+msgstr "নিজের ক্ষেত্রে বার্তা প্রেরণ অথবা সম্পাদনা করুন (_m)"
+
+msgid "manage_options, explicit consent required"
+msgstr "ডেস্কটপ সংক্রান্ত বিকল্প, স্পষ্ট সম্মতি উল্লেখ করা হবে (_o)"
+
+msgid "not within the last"
+msgstr "শেষটার মধ্যে নয়"
+
+msgid "optionally with list IDs and a name field:"
+msgstr "ID ও তালিকার মধ্যে একটি মুক্ত ID উপস্থিত রয়েছে:"
+
+msgid "or"
+msgstr "অথবা"
+
+msgid "role"
+msgstr "ভূমিকা"
+
+msgid "tag"
+msgstr "ট্যাগ"
+
+msgid "text"
+msgstr "টেক্সট"
+
+msgid ""
+"utm_campaign is the campaign title slug, overridable per campaign in the "
+"campaign editor."
+msgstr ""
+"প্রচারণা সম্পাদককে কানম_সি_কোতি’র প্রচারণা শিরোনামে একটি প্রচারণামূলক "
+"শিরোনাম রয়েছে।"
+
+msgid "utm_medium"
+msgstr "mu (_u)"
+
+msgid "utm_source"
+msgstr "সামগ্রী (_u)"
+
+msgid "within the last"
+msgstr "শেষ পর্যন্ত"
+
+msgid "In grace period"
+msgstr "শুভকালের জন্য"
+
+msgid "Suspended"
+msgstr "স্থগিত অবস্থা স্থাপন করা হয়েছে"
+
+msgid "Invalid licence"
+msgstr "অবৈধ লাইসেন্স"
+
+msgid "Not activated"
+msgstr "সক্রিয় করা হয়নি"
+
+msgid "Licence status: %s"
+msgstr ""
+
+msgid "Plan: %s"
+msgstr ""
+
+msgid ""
+"No licence has been activated on this site yet, so there is no expiry date "
+"to count down."
+msgstr ""
+"এই সাইটে কোনো লাইসেন্স চালু করা হয়নি, তাই এখানে মেয়াদপূর্তীর তারিখ গণনা "
+"করা হয়নি।"
+
+msgid "The licence expired on %s."
+msgstr ""
+
+msgid "Grace period ends on %s."
+msgstr ""
+
+msgid "Licence expires on %s."
+msgstr ""
+
+msgid "Licence expired on %s."
+msgstr ""
+
+msgid "Lifetime licence: it does not expire."
+msgstr "মেয়াদ উত্তীর্ণ: এটা মেয়াদের শেষ হয় না।"
+
+msgid "Sites in use: %1$d of %2$d"
+msgstr ""
+
+msgid "Sites in use: %d (unlimited plan)"
+msgstr ""
+
+msgid "Expired"
+msgstr "মেয়াদ উত্তীর্ণ"
+
+msgid "Cancelled"
+msgstr "বাতিল করা হয়েছে"
+
+msgid "Revoked"
+msgstr "প্রত্যাখ্যাত"
+
+msgid "day remaining"
+msgid_plural "days remaining"
+msgstr[0] "অবশিষ্ট দিন"
+msgstr[1] "অবশিষ্ট দিন"
+
+msgid "day of grace remaining"
+msgid_plural "days of grace remaining"
+msgstr[0] "আশীর্বাদের দিন"
+msgstr[1] "আশীর্বাদের দিন অবশিষ্ট"

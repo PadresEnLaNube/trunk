@@ -52,6 +52,7 @@ body.mailpn-seasonal-christmas {
 	--mailpn-seasonal-cap-4: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 14' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ffffff'/%3E%3Cstop offset='.55' stop-color='%23f7f7f7'/%3E%3Cstop offset='1' stop-color='%23e8e8e8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0 14L0 6.2 Q46 4.6 69 5.8 Q92 6.9 114 6 Q136 5 158 4.5 Q180 3.9 202 5.1 Q224 6.3 244 5.6 Q264 4.9 282 5.9 L300 6.9L300 14Z' fill='url(%23g)'/%3E%3C/svg%3E");
 	--mailpn-seasonal-cap-5: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 14' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ffffff'/%3E%3Cstop offset='.55' stop-color='%23f7f7f7'/%3E%3Cstop offset='1' stop-color='%23e8e8e8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0 14L0 7.2 Q22 4.6 31.5 5.8 Q41 6.9 52 5.4 Q63 3.9 74 5 Q85 6.1 96 5.2 Q107 4.3 118 5.8 Q129 7.3 140 6 Q151 4.7 162 5.7 Q173 6.7 184 5.2 Q195 3.7 206 4.8 Q217 5.9 228 6.7 Q239 7.5 250 6 Q261 4.5 271 5.4 Q281 6.3 290.5 5.8 L300 5.2L300 14Z' fill='url(%23g)'/%3E%3C/svg%3E");
 	--mailpn-seasonal-cap-6: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 14' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ffffff'/%3E%3Cstop offset='.55' stop-color='%23f7f7f7'/%3E%3Cstop offset='1' stop-color='%23e8e8e8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0 14L0 5.6 Q30 7.9 44 8.3 Q58 8.7 73 7.6 Q88 6.5 103 7.1 Q118 7.7 132 6.5 Q146 5.3 159 6.1 Q172 6.9 186 5.5 Q200 4.1 213 3.5 Q226 3 240 4.2 Q254 5.5 266 4.8 Q278 4.1 289 5.2 L300 6.4L300 14Z' fill='url(%23g)'/%3E%3C/svg%3E");
+	--mailpn-seasonal-tongue: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 12' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ffffff'/%3E%3Cstop offset='.55' stop-color='%23f7f7f7'/%3E%3Cstop offset='1' stop-color='%23e8e8e8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0 0h24v3.2c0 2.8-1.5 4.4-3.3 5.9C18.6 10.9 15.5 12 12 12s-6.6-1.1-8.7-2.9C1.5 7.6 0 6 0 3.2Z' fill='url(%23g)'/%3E%3C/svg%3E");
 }
 
 /* ------------------------------------------------------------------
@@ -240,39 +241,32 @@ body.mailpn-seasonal-christmas .mailpn-popup :where(button, .button, .btn):not([
 	top: -10px;
 	left: 0;
 	right: 0;
-	height: 13px;
+	height: 20px;
 	filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.18));
-	background-image: var(--mailpn-seasonal-cap-1);
-	background-size: 100% 100%;
-	background-position: bottom left;
+	background-image: var(--mailpn-seasonal-cap-1), var(--mailpn-seasonal-tongue);
+	background-size: 100% 13px, var(--pn-seasonal-tongue-w, 0px) var(--pn-seasonal-tongue-h, 0px);
+	background-position: top left, var(--pn-seasonal-tongue-x, 50%) 8px;
 }
 body.mailpn-seasonal-christmas .mailpn-popup :where(button, .button, .btn):not([class*="-popup-close"]):not([class*="-panel-close"]).pn-seasonal-cap-v2::before {
-	background-image: var(--mailpn-seasonal-cap-2);
+	background-image: var(--mailpn-seasonal-cap-2), var(--mailpn-seasonal-tongue);
 }
 body.mailpn-seasonal-christmas .mailpn-popup :where(button, .button, .btn):not([class*="-popup-close"]):not([class*="-panel-close"]).pn-seasonal-cap-v3::before {
-	background-image: var(--mailpn-seasonal-cap-3);
+	background-image: var(--mailpn-seasonal-cap-3), var(--mailpn-seasonal-tongue);
 }
 body.mailpn-seasonal-christmas .mailpn-popup :where(button, .button, .btn):not([class*="-popup-close"]):not([class*="-panel-close"]).pn-seasonal-cap-v4::before {
-	background-image: var(--mailpn-seasonal-cap-4);
+	background-image: var(--mailpn-seasonal-cap-4), var(--mailpn-seasonal-tongue);
 }
 body.mailpn-seasonal-christmas .mailpn-popup :where(button, .button, .btn):not([class*="-popup-close"]):not([class*="-panel-close"]).pn-seasonal-cap-v5::before {
-	background-image: var(--mailpn-seasonal-cap-5);
+	background-image: var(--mailpn-seasonal-cap-5), var(--mailpn-seasonal-tongue);
 }
 body.mailpn-seasonal-christmas .mailpn-popup :where(button, .button, .btn):not([class*="-popup-close"]):not([class*="-panel-close"]).pn-seasonal-cap-v6::before {
-	background-image: var(--mailpn-seasonal-cap-6);
+	background-image: var(--mailpn-seasonal-cap-6), var(--mailpn-seasonal-tongue);
 }
 body.mailpn-seasonal-christmas .mailpn-popup :where(button, .button, .btn):not([class*="-popup-close"]):not([class*="-panel-close"]).pn-seasonal-cap-flip::before {
 	transform: scaleX(-1);
 }
 body.mailpn-seasonal-christmas .mailpn-popup :where(button, .button, .btn):not([class*="-popup-close"]):not([class*="-panel-close"]).pn-seasonal-cap-none::before {
 	content: none;
-}
-
-/* Seasonal accent on the plugin's solid main buttons (never on
- * the transparent variant, and never on text: contrast is
- * untouched). */
-body[class*="mailpn-seasonal-"] .mailpn-btn:not([class*="-btn-transparent"]) {
-	box-shadow: inset 0 -3px 0 var(--mailpn-seasonal-3);
 }
 /* A strip of snow (Christmas) or a spiderweb (Halloween) on
  * every one of the plugin's own buttons, transparent variants
@@ -313,26 +307,26 @@ body.mailpn-seasonal-christmas .mailpn-btn::before {
 	top: -10px;
 	left: 0;
 	right: 0;
-	height: 13px;
+	height: 20px;
 	filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.18));
-	background-image: var(--mailpn-seasonal-cap-1);
-	background-size: 100% 100%;
-	background-position: bottom left;
+	background-image: var(--mailpn-seasonal-cap-1), var(--mailpn-seasonal-tongue);
+	background-size: 100% 13px, var(--pn-seasonal-tongue-w, 0px) var(--pn-seasonal-tongue-h, 0px);
+	background-position: top left, var(--pn-seasonal-tongue-x, 50%) 8px;
 }
 body.mailpn-seasonal-christmas .mailpn-btn.pn-seasonal-cap-v2::before {
-	background-image: var(--mailpn-seasonal-cap-2);
+	background-image: var(--mailpn-seasonal-cap-2), var(--mailpn-seasonal-tongue);
 }
 body.mailpn-seasonal-christmas .mailpn-btn.pn-seasonal-cap-v3::before {
-	background-image: var(--mailpn-seasonal-cap-3);
+	background-image: var(--mailpn-seasonal-cap-3), var(--mailpn-seasonal-tongue);
 }
 body.mailpn-seasonal-christmas .mailpn-btn.pn-seasonal-cap-v4::before {
-	background-image: var(--mailpn-seasonal-cap-4);
+	background-image: var(--mailpn-seasonal-cap-4), var(--mailpn-seasonal-tongue);
 }
 body.mailpn-seasonal-christmas .mailpn-btn.pn-seasonal-cap-v5::before {
-	background-image: var(--mailpn-seasonal-cap-5);
+	background-image: var(--mailpn-seasonal-cap-5), var(--mailpn-seasonal-tongue);
 }
 body.mailpn-seasonal-christmas .mailpn-btn.pn-seasonal-cap-v6::before {
-	background-image: var(--mailpn-seasonal-cap-6);
+	background-image: var(--mailpn-seasonal-cap-6), var(--mailpn-seasonal-tongue);
 }
 body.mailpn-seasonal-christmas .mailpn-btn.pn-seasonal-cap-none::before {
 	content: none;
@@ -573,26 +567,26 @@ body.pn-seasonal-global-christmas :where(button, .button, .btn, .wp-block-button
 	top: -10px;
 	left: 0;
 	right: 0;
-	height: 13px;
+	height: 20px;
 	filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.18));
-	background-image: var(--mailpn-seasonal-cap-1);
-	background-size: 100% 100%;
-	background-position: bottom left;
+	background-image: var(--mailpn-seasonal-cap-1), var(--mailpn-seasonal-tongue);
+	background-size: 100% 13px, var(--pn-seasonal-tongue-w, 0px) var(--pn-seasonal-tongue-h, 0px);
+	background-position: top left, var(--pn-seasonal-tongue-x, 50%) 8px;
 }
 body.pn-seasonal-global-christmas :where(button, .button, .btn, .wp-block-button__link, .elementor-button, .ast-button).pn-seasonal-cap-v2::before {
-	background-image: var(--mailpn-seasonal-cap-2);
+	background-image: var(--mailpn-seasonal-cap-2), var(--mailpn-seasonal-tongue);
 }
 body.pn-seasonal-global-christmas :where(button, .button, .btn, .wp-block-button__link, .elementor-button, .ast-button).pn-seasonal-cap-v3::before {
-	background-image: var(--mailpn-seasonal-cap-3);
+	background-image: var(--mailpn-seasonal-cap-3), var(--mailpn-seasonal-tongue);
 }
 body.pn-seasonal-global-christmas :where(button, .button, .btn, .wp-block-button__link, .elementor-button, .ast-button).pn-seasonal-cap-v4::before {
-	background-image: var(--mailpn-seasonal-cap-4);
+	background-image: var(--mailpn-seasonal-cap-4), var(--mailpn-seasonal-tongue);
 }
 body.pn-seasonal-global-christmas :where(button, .button, .btn, .wp-block-button__link, .elementor-button, .ast-button).pn-seasonal-cap-v5::before {
-	background-image: var(--mailpn-seasonal-cap-5);
+	background-image: var(--mailpn-seasonal-cap-5), var(--mailpn-seasonal-tongue);
 }
 body.pn-seasonal-global-christmas :where(button, .button, .btn, .wp-block-button__link, .elementor-button, .ast-button).pn-seasonal-cap-v6::before {
-	background-image: var(--mailpn-seasonal-cap-6);
+	background-image: var(--mailpn-seasonal-cap-6), var(--mailpn-seasonal-tongue);
 }
 body.pn-seasonal-global-christmas :where(button, .button, .btn, .wp-block-button__link, .elementor-button, .ast-button).pn-seasonal-cap-none::before {
 	content: none;

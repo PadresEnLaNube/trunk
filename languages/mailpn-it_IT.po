@@ -7374,3 +7374,80 @@ msgstr ""
 #: includes/class-mailpn-seasonal.php:124
 msgid "Whole platform"
 msgstr "Intera piattaforma"
+
+msgid "Cancelled"
+msgstr "Annullato"
+
+msgid "Expired"
+msgstr "Scaduta"
+
+msgid "Grace period ends on %s."
+msgstr "Il periodo di grazia termina il %s."
+
+msgid "In grace period"
+msgstr "In periodo di grazia"
+
+msgid "Invalid licence"
+msgstr "Licenza non valida"
+
+msgid "Licence expired on %s."
+msgstr "La licenza è scaduta il %s."
+
+msgid "Licence expires on %s."
+msgstr "La licenza scade il %s."
+
+msgid "Licence status: %s"
+msgstr "Stato della licenza: %s"
+
+msgid "Lifetime licence: it does not expire."
+msgstr "Licenza a vita: non scade."
+
+msgid ""
+"No licence has been activated on this site yet, so there is no expiry date "
+"to count down."
+msgstr ""
+"Non è ancora stata attivata alcuna licenza su questo sito, quindi non c'è "
+"nessuna data di scadenza da conteggiare."
+
+msgid "Not activated"
+msgstr "Non attivata"
+
+msgid "Plan: %s"
+msgstr "Piano: %s"
+
+msgid "Read"
+msgstr "Leggi"
+
+msgid "Revoked"
+msgstr "Revocata"
+
+msgid "See less"
+msgstr "Mostra meno"
+
+msgid "See more"
+msgstr "Mostra di più"
+
+msgid "Sites in use: %1$d of %2$d"
+msgstr "Siti in uso: %1$d di %2$d"
+
+msgid "Sites in use: %d (unlimited plan)"
+msgstr "Siti in uso: %d (piano illimitato)"
+
+msgid "Suspended"
+msgstr "Sospesa"
+
+msgid "The licence expired on %s."
+msgstr "La licenza è scaduta il %s."
+
+msgid "Unread"
+msgstr "non leggere"
+
+msgid "day of grace remaining"
+msgid_plural "days of grace remaining"
+msgstr[0] "giorno di grazia rimanente"
+msgstr[1] "giorni di grazia rimanenti"
+
+msgid "day remaining"
+msgid_plural "days remaining"
+msgstr[0] "giorno rimanente"
+msgstr[1] "giorni rimanenti"

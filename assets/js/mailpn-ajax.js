@@ -71,7 +71,7 @@
           MAILPN_Popups.open($('#userspn-profile-popup'));
           $('#userspn-login input#user_login').focus();
         }else if (response_json['error_key'] != '') {
-          mailpn_get_main_message(mailpn_i18n.an_error_has_occurred);
+          mailpn_get_main_message(response_json['error_content'] || response_json['error_message'] || mailpn_i18n.an_error_has_occurred);
         }else {
           mailpn_get_main_message(mailpn_i18n.saved_successfully);
         }
@@ -96,11 +96,20 @@
         }
 
         mailpn_btn.removeClass('mailpn-link-disabled').siblings('.mailpn-waiting').addClass('mailpn-display-none')
-      }).fail(function() {
+      }).fail(function(jqXHR) {
         // Transport-level failure: recover the button and its loader
         // exactly as on success, and tell the admin it did not save.
+        // Prefer the server's own error text when it sent one.
         mailpn_btn.removeClass('mailpn-link-disabled').siblings('.mailpn-waiting').addClass('mailpn-display-none');
-        mailpn_get_main_message(mailpn_i18n.an_error_has_occurred);
+        var mailpn_fail_message = mailpn_i18n.an_error_has_occurred;
+        var mailpn_fail_json = jqXHR && jqXHR.responseJSON;
+        if (!mailpn_fail_json && jqXHR && jqXHR.responseText) {
+          try { mailpn_fail_json = $.parseJSON(jqXHR.responseText); } catch (e) { mailpn_fail_json = null; }
+        }
+        if (mailpn_fail_json && (mailpn_fail_json['error_content'] || mailpn_fail_json['error_message'])) {
+          mailpn_fail_message = mailpn_fail_json['error_content'] || mailpn_fail_json['error_message'];
+        }
+        mailpn_get_main_message(mailpn_fail_message);
       });
 
       delete window['mailpn_window_vars'];

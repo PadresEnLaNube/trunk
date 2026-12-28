@@ -41,17 +41,21 @@
  *   alone does not block these transactional notifications (use the
  *   per-channel unsubscribe for that).
  *
- * Provider credentials are read from the existing suite integrations
- * managed in UsersPN settings (`userspn_suite_*` secret options +
- * `userspn_suite_notification_integrations`, including its per-channel
- * switch and per-plugin matrix) whenever they are set; MailPN does not
- * duplicate them. The shared `pn_suite_integrations` option (nested
- * `telegram` / `whatsapp` / `sms` / `notifications` keys) is only the
- * fallback for sites without UsersPN, plus the sending extras UsersPN
- * does not own (WhatsApp template, SMS endpoint, Telegram default chat,
- * test mode). Fallback tokens are stored encrypted per field with the
- * existing `enc:v1:` pattern (MAILPN_Secrets), masked in the admin UI,
- * and never included in the MailPN settings export/import.
+ * Provider credentials, the per-channel switches and the per-plugin
+ * matrix live in one place only since 1.0.228: the shared
+ * `pn_suite_integrations` option (nested `telegram` / `whatsapp` /
+ * `sms` / `notifications` / `plugins` keys), edited in the
+ * "Notification channels" section of the MailPN settings page.
+ * Before 1.0.228 they were managed in UsersPN settings
+ * (`userspn_suite_*` secret options +
+ * `userspn_suite_notification_integrations`); a one-time migration
+ * (maybe_migrate_userspn_channel_config()) copies whatever was
+ * configured there into the suite option, so no site loses its
+ * tokens or switches. Per-user preferences, destinations and
+ * consent stay in UsersPN (profile popup), unchanged. Tokens are
+ * stored encrypted per field with the existing `enc:v1:` pattern
+ * (MAILPN_Secrets), masked in the admin UI, and never included in
+ * the MailPN settings export/import.
  *
  * Delivery goes through a queue table processed by WP-Cron with retries and
  * exponential backoff. The queue doubles as the send log: it stores the
@@ -60,8 +64,10 @@
  * (`notifications.test_mode` in the suite option, mirrored to the
  * `mailpn_notifications_test_mode` option) records would-be sends as
  * `test` rows and never contacts a provider, email included.
- * Email itself uses the existing MailPN flow: wp_mail() with the MailPN
- * template wrapper, sender identity and SMTP configuration.
+ * Email itself goes through the MailPN dispatcher
+ * (MAILPN_Mailing::mailpn_sender), so notification emails carry the
+ * site template and are recorded in the Sendings log like every
+ * other MailPN send.
  *
  * @link       padresenlanube.com/
  * @since      1.0.139
@@ -93,9 +99,16 @@ class MAILPN_Multichannel {
     add_action('admin_init', [__CLASS__, 'maybe_create_table']);
     add_action('mailpn_cron_daily', [__CLASS__, 'cleanup_log']);
 
-    add_action('admin_menu', [__CLASS__, 'register_settings_page'], 30);
+    // Since 1.0.224 the standalone "Notification channels" page is
+    // retired: everything lives in the "Notification channels"
+    // section of the MailPN settings page and the old URL redirects
+    // to it. The admin-post handlers are kept for stale forms and
+    // now land on the section too.
+    add_action('wp_admin_page_not_found', [__CLASS__, 'redirect_legacy_page']);
+    add_action('admin_init', [__CLASS__, 'redirect_legacy_page']);
     add_action('admin_post_mailpn_notifications_save_settings', [__CLASS__, 'save_settings']);
     add_action('admin_post_mailpn_notifications_send_test', [__CLASS__, 'send_test']);
+    add_action('wp_ajax_mailpn_notifications_send_test', [__CLASS__, 'ajax_send_test']);
 
     // Settings page section (1.0.164): the "Notification channels"
     // section of the MailPN settings page posts through the
@@ -140,6 +153,7 @@ class MAILPN_Multichannel {
    * may have written (telegram_bot_token, whatsapp_token, sms_auth_token…).
    */
   public static function integrations() {
+    self::maybe_migrate_userspn_channel_config();
     $raw = self::raw_integrations();
     $get = function ($section, $key, $aliases = []) use ($raw) {
       if (isset($raw[$section]) && is_array($raw[$section]) && isset($raw[$section][$key]) && is_scalar($raw[$section][$key])) {
@@ -163,11 +177,13 @@ class MAILPN_Multichannel {
     $integrations = [
       'telegram' => [
         'bot_token' => self::decrypt($get('telegram', 'bot_token', ['telegram_bot_token', 'telegram_token'])),
+        'bot_username' => $get('telegram', 'bot_username'),
         'default_chat_id' => $get('telegram', 'default_chat_id', ['telegram_chat_id', 'telegram_default_chat_id']),
       ],
       'whatsapp' => [
         'access_token' => self::decrypt($get('whatsapp', 'access_token', ['whatsapp_access_token', 'whatsapp_token'])),
         'phone_number_id' => $get('whatsapp', 'phone_number_id', ['whatsapp_phone_number_id']),
+        'business_account_id' => $get('whatsapp', 'business_account_id'),
         'template_name' => $get('whatsapp', 'template_name', ['whatsapp_template_name', 'whatsapp_template']),
         'template_language' => $get('whatsapp', 'template_language', ['whatsapp_template_language']) ?: 'en_US',
         'template_parameters' => $get('whatsapp', 'template_parameters', ['whatsapp_template_parameters']) ?: '{title},{body}',
@@ -185,38 +201,6 @@ class MAILPN_Multichannel {
       ],
     ];
 
-    // Existing suite integrations managed in UsersPN settings take
-    // precedence; pn_suite_integrations above is only the fallback.
-    $suite = self::userspn_suite_config();
-    if ($suite !== null) {
-      $secret = function ($key) {
-        if (class_exists('USERSPN_Security') && method_exists('USERSPN_Security', 'get_secret_option')) {
-          return (string) USERSPN_Security::get_secret_option($key);
-        }
-        $stored = get_option($key, '');
-        // Without UsersPN its enc:v1: values cannot be decrypted here
-        // (different key derivation); plain legacy values still work.
-        return is_string($stored) && strpos($stored, 'enc:v1:') !== 0 ? $stored : '';
-      };
-      $overrides = [
-        ['telegram', 'bot_token', $secret('userspn_suite_telegram_bot_token')],
-        ['whatsapp', 'access_token', $secret('userspn_suite_whatsapp_access_token')],
-        ['whatsapp', 'phone_number_id', isset($suite['channels']['whatsapp']['phone_number_id']) ? (string) $suite['channels']['whatsapp']['phone_number_id'] : ''],
-        ['sms', 'account_sid', $secret('userspn_suite_sms_twilio_account_sid')],
-        ['sms', 'auth_token', $secret('userspn_suite_sms_twilio_auth_token')],
-        ['sms', 'from', isset($suite['channels']['sms']['from_number']) ? (string) $suite['channels']['sms']['from_number'] : ''],
-      ];
-      foreach ($overrides as $override) {
-        if ($override[2] !== '') {
-          $integrations[$override[0]][$override[1]] = $override[2];
-        }
-      }
-      foreach (['telegram', 'whatsapp', 'sms'] as $channel) {
-        if (isset($suite['channels'][$channel]['enabled']) && empty($suite['channels'][$channel]['enabled'])) {
-          $integrations['notifications']['channels'][$channel] = false;
-        }
-      }
-    }
     return $integrations;
   }
 
@@ -224,6 +208,123 @@ class MAILPN_Multichannel {
   public static function userspn_suite_config() {
     $config = get_option('userspn_suite_notification_integrations', null);
     return is_array($config) ? $config : null;
+  }
+
+  /**
+   * Whether $plugin may send on $channel right now, from the
+   * MailPN-owned suite configuration only: the channel switch, the
+   * per-plugin matrix and complete credentials. Email is always
+   * available. Since 1.0.228 this is the single site-level gate;
+   * UsersPN's channel_available() delegates here when MailPN is
+   * active, so the profile popup shows the same state.
+   */
+  public static function channel_available_for($plugin, $channel, $integrations = null) {
+    $channel = sanitize_key((string) $channel);
+    if ($channel === 'email') {
+      return true;
+    }
+    if (!in_array($channel, ['telegram', 'whatsapp', 'sms'], true)) {
+      return false;
+    }
+    $integrations = $integrations === null ? self::integrations() : $integrations;
+    if (empty($integrations['notifications']['channels'][$channel])) {
+      return false;
+    }
+    $raw = self::raw_integrations();
+    $plugin = sanitize_key((string) $plugin);
+    if (isset($raw['plugins'][$plugin][$channel]) && empty($raw['plugins'][$plugin][$channel])) {
+      return false;
+    }
+    return self::channel_configured($channel, $integrations);
+  }
+
+  /**
+   * One-time migration (1.0.228): channel configuration used to be
+   * managed in UsersPN settings (userspn_suite_notification_
+   * integrations + userspn_suite_* secret options) and is now
+   * edited only here. Whatever was configured there is copied into
+   * the shared pn_suite_integrations option — only into fields
+   * that are still empty here, so nothing already configured in
+   * MailPN is ever overwritten — and the legacy store is left in
+   * place, untouched, as a read-only fallback record. Secrets are
+   * decrypted through UsersPN's own vault while it is available
+   * and re-encrypted with MailPN's; without UsersPN, plain legacy
+   * values still migrate and enc:v1: ones are skipped (they cannot
+   * be decrypted here). Runs once per site (option flag), lazily,
+   * the first time the configuration is read after the update.
+   */
+  public static function maybe_migrate_userspn_channel_config() {
+    static $done = false;
+    if ($done) {
+      return;
+    }
+    $done = true;
+    if (get_option('mailpn_channels_centralized_v1', '') === '1') {
+      return;
+    }
+    $suite = self::userspn_suite_config();
+    if ($suite === null) {
+      update_option('mailpn_channels_centralized_v1', '1');
+      return;
+    }
+    $secret = function ($key) {
+      if (class_exists('USERSPN_Security') && method_exists('USERSPN_Security', 'get_secret_option')) {
+        return (string) USERSPN_Security::get_secret_option($key);
+      }
+      $stored = get_option($key, '');
+      return is_string($stored) && strpos($stored, 'enc:v1:') !== 0 ? $stored : '';
+    };
+    $raw = self::raw_integrations();
+    foreach (['telegram', 'whatsapp', 'sms', 'notifications'] as $section) {
+      if (!isset($raw[$section]) || !is_array($raw[$section])) {
+        $raw[$section] = [];
+      }
+    }
+    $changed = false;
+    $fill = function (&$target, $value, $encrypt = false) use (&$changed) {
+      if ($value !== '' && (!isset($target) || !is_scalar($target) || (string) $target === '')) {
+        $target = $encrypt ? self::encrypt($value) : $value;
+        $changed = true;
+      }
+    };
+    $fill($raw['telegram']['bot_token'], $secret('userspn_suite_telegram_bot_token'), true);
+    $fill($raw['telegram']['bot_username'], isset($suite['channels']['telegram']['bot_username']) ? (string) $suite['channels']['telegram']['bot_username'] : '');
+    $fill($raw['whatsapp']['access_token'], $secret('userspn_suite_whatsapp_access_token'), true);
+    $fill($raw['whatsapp']['phone_number_id'], isset($suite['channels']['whatsapp']['phone_number_id']) ? preg_replace('/\D+/', '', (string) $suite['channels']['whatsapp']['phone_number_id']) : '');
+    $fill($raw['whatsapp']['business_account_id'], isset($suite['channels']['whatsapp']['business_account_id']) ? (string) $suite['channels']['whatsapp']['business_account_id'] : '');
+    $fill($raw['sms']['account_sid'], $secret('userspn_suite_sms_twilio_account_sid'));
+    $fill($raw['sms']['auth_token'], $secret('userspn_suite_sms_twilio_auth_token'), true);
+    $fill($raw['sms']['from'], isset($suite['channels']['sms']['from_number']) ? (string) $suite['channels']['sms']['from_number'] : '');
+    if (!isset($raw['notifications']['channels']) || !is_array($raw['notifications']['channels'])) {
+      $raw['notifications']['channels'] = [];
+    }
+    foreach (['telegram', 'whatsapp', 'sms'] as $channel) {
+      if (!isset($raw['notifications']['channels'][$channel]) && isset($suite['channels'][$channel]['enabled'])) {
+        $raw['notifications']['channels'][$channel] = !empty($suite['channels'][$channel]['enabled']);
+        $changed = true;
+      }
+    }
+    if ((empty($raw['plugins']) || !is_array($raw['plugins'])) && !empty($suite['plugins']) && is_array($suite['plugins'])) {
+      $matrix = [];
+      foreach ($suite['plugins'] as $plugin => $plugin_channels) {
+        if (!is_array($plugin_channels)) {
+          continue;
+        }
+        foreach (['telegram', 'whatsapp', 'sms'] as $channel) {
+          if (isset($plugin_channels[$channel])) {
+            $matrix[sanitize_key((string) $plugin)][$channel] = (bool) $plugin_channels[$channel];
+          }
+        }
+      }
+      if ($matrix) {
+        $raw['plugins'] = $matrix;
+        $changed = true;
+      }
+    }
+    if ($changed) {
+      update_option(self::OPTION_INTEGRATIONS, $raw);
+    }
+    update_option('mailpn_channels_centralized_v1', '1');
   }
 
   /** True when UsersPN is active and owns preferences/consent. */
@@ -258,6 +359,80 @@ class MAILPN_Multichannel {
       return $integrations['sms']['account_sid'] !== '' && $integrations['sms']['auth_token'] !== '' && $integrations['sms']['from'] !== '';
     }
     return false;
+  }
+
+  /**
+   * WhatsApp channel status for display and for other PN plugins
+   * (public API, since 1.0.243). Never returns credentials.
+   *
+   * @return array{configured: bool, enabled: bool, error: string}
+   *   error is '' when the channel can send, otherwise a stable code:
+   *   'whatsapp_not_configured' or 'whatsapp_channel_disabled'.
+   */
+  public static function whatsapp_status() {
+    $integrations = self::integrations();
+    $configured = self::channel_configured('whatsapp', $integrations);
+    $enabled = !isset($integrations['notifications']['channels']['whatsapp'])
+      || !empty($integrations['notifications']['channels']['whatsapp']);
+    $error = '';
+    if (!$configured) {
+      $error = 'whatsapp_not_configured';
+    } elseif (!$enabled) {
+      $error = 'whatsapp_channel_disabled';
+    }
+    return ['configured' => $configured, 'enabled' => $enabled, 'error' => $error];
+  }
+
+  /**
+   * Send one WhatsApp message through the WhatsApp Cloud API driver
+   * (public API, since 1.0.243), e.g. for a CRM automation step.
+   *
+   * This is a direct, administrator-configured send: per-user
+   * notification preferences and consent metas do NOT apply (they
+   * govern pn_notification_event notifications, not automations the
+   * site administrator built). The channel switch and the stored
+   * credentials DO apply. In test mode no provider is contacted and
+   * the result reports 'test' => true. Failures are always returned
+   * as a stable error code — never a fake success: without stored
+   * credentials the result is 'whatsapp_not_configured'.
+   *
+   * @param string $phone   Recipient phone (any format; digits only are sent).
+   * @param string $message Message text. When an approved template is
+   *                        configured it is sent as the template's
+   *                        {body} parameter, as in notification sends.
+   * @param int    $user_id Optional recipient user ID (template
+   *                        {user_name} parameter only).
+   * @return array{ok: bool, error: string, provider_id: string, test: bool}
+   */
+  public static function send_whatsapp_message($phone, $message, $user_id = 0) {
+    $status = self::whatsapp_status();
+    if ($status['error'] !== '') {
+      return ['ok' => false, 'error' => $status['error'], 'provider_id' => '', 'test' => false];
+    }
+    $to = preg_replace('/\D+/', '', (string) $phone);
+    if ($to === '') {
+      return ['ok' => false, 'error' => 'whatsapp_no_recipient', 'provider_id' => '', 'test' => false];
+    }
+    if (trim((string) $message) === '') {
+      return ['ok' => false, 'error' => 'whatsapp_empty_message', 'provider_id' => '', 'test' => false];
+    }
+    if (self::test_mode()) {
+      return ['ok' => true, 'error' => '', 'provider_id' => 'test', 'test' => true];
+    }
+    $row = (object) [
+      'user_id' => (int) $user_id,
+      'title' => '',
+      'body' => (string) $message,
+      'url' => '',
+      'plugin' => 'mailpn',
+      'event' => 'automation_whatsapp',
+    ];
+    $integrations = self::integrations();
+    $result = self::send_whatsapp($integrations['whatsapp'], $to, $row);
+    if (!empty($result['ok'])) {
+      return ['ok' => true, 'error' => '', 'provider_id' => isset($result['provider_id']) ? (string) $result['provider_id'] : '', 'test' => false];
+    }
+    return ['ok' => false, 'error' => isset($result['error']) ? (string) $result['error'] : 'whatsapp_send_failed', 'provider_id' => '', 'test' => false];
   }
 
   private static function to_bool($value) {
@@ -516,29 +691,27 @@ class MAILPN_Multichannel {
       if (self::destination($user_id, $channel, $integrations) === '') {
         return [false, 'no_destination'];
       }
-      if (!USERSPN_Notifications::channel_available($plugin, $channel)
-        && !self::channel_configured($channel, $integrations)) {
-        return [false, 'not_configured'];
+      if (!self::channel_available_for($plugin, $channel, $integrations)) {
+        // Site-level gate (channel switch, per-plugin matrix and
+        // credentials) is MailPN's own configuration since 1.0.228.
+        return [false, empty($integrations['notifications']['channels'][$channel]) ? 'channel_disabled' : 'not_configured'];
       }
       if (!function_exists('userspn_notification_allowed')
         || !userspn_notification_allowed($user_id, $plugin, $event, $channel)) {
-        // UsersPN says no (e.g. its channel switch or per-plugin matrix
-        // is off) even though a fallback credential exists here.
-        if (!USERSPN_Notifications::channel_available($plugin, $channel)) {
-          return [false, 'channel_disabled'];
-        }
+        // UsersPN says no on per-user grounds (preference, master
+        // switch, destination or consent — all user data, checked
+        // above as well); the site-level gate already passed.
         return [false, 'preference_off'];
       }
     } else {
       if (empty($integrations['notifications']['channels'][$channel])) {
         return [false, 'channel_disabled'];
       }
-      // Per-plugin matrix from the existing UsersPN suite integrations,
-      // respected even when UsersPN itself is inactive.
-      $suite = self::userspn_suite_config();
-      if ($channel !== 'email' && $suite !== null
-        && isset($suite['plugins'][$plugin][$channel]) && empty($suite['plugins'][$plugin][$channel])) {
-        return [false, 'channel_disabled'];
+      // Per-plugin matrix and credentials from the suite option
+      // (MailPN-owned since 1.0.228), respected even when UsersPN
+      // itself is inactive.
+      if (!self::channel_available_for($plugin, $channel, $integrations)) {
+        return [false, 'not_configured'];
       }
       if (!$force && self::master_blocked($user_id)) {
         return [false, 'preference_off'];
@@ -945,18 +1118,49 @@ class MAILPN_Multichannel {
   }
 
   private static function send_email($destination, $row) {
-    // Existing MailPN flow: wp_mail() picks up the MailPN template wrapper,
-    // sender identity and SMTP configuration.
+    // Route through the MailPN dispatcher (MAILPN_Mailing::mailpn_sender,
+    // the same flow campaigns and every suite plugin use): the
+    // notification email carries the site template and is recorded in
+    // the Sendings log (mailpn_rec) with its origin plugin, instead of
+    // leaving as a bare wp_mail that never appears there.
     $subject = self::decode_entities($row->title !== '' ? $row->title : get_bloginfo('name'));
-    $message = $row->body;
-    if ($row->url !== '') {
-      $message .= ($message !== '' ? "\n\n" : '') . $row->url;
+    if (!class_exists('MAILPN_Mailing') || !method_exists('MAILPN_Mailing', 'mailpn_sender')) {
+      // Dispatcher unavailable (partial install): keep the previous
+      // plain wp_mail behaviour rather than dropping the alert.
+      $message = $row->body;
+      if ($row->url !== '') {
+        $message .= ($message !== '' ? "\n\n" : '') . $row->url;
+      }
+      $headers = ['X-PN-Notification: ' . $row->plugin . '/' . $row->event];
+      $sent = wp_mail($destination, $subject, $message, $headers);
+      return $sent
+        ? ['ok' => true, 'provider_id' => '']
+        : ['ok' => false, 'retryable' => true, 'error' => 'wp_mail_failed'];
     }
-    $headers = ['X-PN-Notification: ' . $row->plugin . '/' . $row->event];
-    $sent = wp_mail($destination, $subject, $message, $headers);
-    return $sent
-      ? ['ok' => true, 'provider_id' => '']
-      : ['ok' => false, 'retryable' => true, 'error' => 'wp_mail_failed'];
+    $html = '';
+    if ($row->body !== '') {
+      $html .= '<p>' . nl2br(esc_html($row->body)) . '</p>';
+    }
+    if ($row->url !== '') {
+      $html .= '<p><a href="' . esc_url($row->url) . '">' . esc_html($row->url) . '</a></p>';
+    }
+    $user_id = intval($row->user_id);
+    $mailpn = new MAILPN_Mailing();
+    $result = $mailpn->mailpn_sender([
+      'mailpn_user_to' => $user_id > 0 ? $user_id : $destination,
+      'mailpn_subject' => $subject,
+      'mailpn_type'    => 'notification_' . str_replace('-', '_', sanitize_key($row->plugin . '_' . $row->event)),
+      'mailpn_source'  => $row->plugin,
+    ], $html);
+    if (true === $result) {
+      return ['ok' => true, 'provider_id' => ''];
+    }
+    if ('skipped' === $result) {
+      // MailPN refused the recipient (suppression, exception list or
+      // the recipient's own mail gates): retrying cannot change that.
+      return ['ok' => false, 'retryable' => false, 'error' => 'mailpn_skipped'];
+    }
+    return ['ok' => false, 'retryable' => true, 'error' => 'mailpn_send_failed'];
   }
 
   private static function send_telegram($config, $destination, $row) {
@@ -1109,250 +1313,41 @@ class MAILPN_Multichannel {
   }
 
   /* ──────────────────────────────────
-     Admin settings page
+     Admin settings (the "Notification channels" section of the
+     MailPN settings page; the standalone page is retired since
+     1.0.224 and its URL redirects to the section)
      ────────────────────────────────── */
 
-  public static function register_settings_page() {
-    add_submenu_page(
-      'mailpn_options',
-      esc_html__('Notification channels', 'mailpn'),
-      esc_html__('Notification channels', 'mailpn'),
-      'manage_options',
-      'mailpn_notification_channels',
-      [__CLASS__, 'render_settings_page']
-    );
+  /**
+   * URL of the "Notification channels" section of the MailPN
+   * settings page. The section wrapper carries this id in the
+   * settings page markup, so the fragment lands the admin on it.
+   */
+  public static function settings_url() {
+    return admin_url('admin.php?page=mailpn_options') . '#mailpn_section_notifications_start';
   }
 
-  private static function secret_field($name, $label, $is_set, $description) {
-    ?>
-    <tr>
-      <th scope="row"><label for="<?php echo esc_attr($name); ?>"><?php echo esc_html($label); ?></label></th>
-      <td>
-        <input type="password" class="regular-text" id="<?php echo esc_attr($name); ?>" name="<?php echo esc_attr($name); ?>"
-               value="" autocomplete="new-password"
-               placeholder="<?php echo $is_set ? esc_attr__('•••••••• (saved, leave blank to keep)', 'mailpn') : esc_attr__('Enter the value', 'mailpn'); ?>" />
-        <?php if ($is_set) : ?>
-          <label>
-            <input type="checkbox" name="<?php echo esc_attr($name); ?>_clear" value="1" />
-            <?php esc_html_e('Remove saved value', 'mailpn'); ?>
-          </label>
-        <?php endif; ?>
-        <p class="description"><?php echo esc_html($description); ?></p>
-      </td>
-    </tr>
-    <?php
-  }
-
-  private static function text_field($name, $label, $value, $description, $placeholder = '') {
-    ?>
-    <tr>
-      <th scope="row"><label for="<?php echo esc_attr($name); ?>"><?php echo esc_html($label); ?></label></th>
-      <td>
-        <input type="text" class="regular-text" id="<?php echo esc_attr($name); ?>" name="<?php echo esc_attr($name); ?>"
-               value="<?php echo esc_attr($value); ?>" placeholder="<?php echo esc_attr($placeholder); ?>" />
-        <p class="description"><?php echo esc_html($description); ?></p>
-      </td>
-    </tr>
-    <?php
-  }
-
-  public static function render_settings_page() {
-    if (!current_user_can('manage_options')) {
-      wp_die(esc_html__('You do not have permission to access this page.', 'mailpn'));
+  /**
+   * Redirect shim for the retired standalone page: bookmarks and
+   * old links to admin.php?page=mailpn_notification_channels land
+   * on the "Notification channels" section of the settings page
+   * instead of an error screen. Runs on
+   * wp_admin_page_not_found (since WP 7.2 the menu resolution
+   * dies with a 404 for unknown pages before admin_init can run)
+   * and on admin_init as a fallback for older WordPress versions.
+   * The page check makes it a no-op for any other unknown admin
+   * page.
+   */
+  public static function redirect_legacy_page() {
+    global $pagenow;
+    if ($pagenow !== 'admin.php'
+      || !isset($_GET['page']) || !is_string($_GET['page']) // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only routing check.
+      || sanitize_key(wp_unslash($_GET['page'])) !== 'mailpn_notification_channels') { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only routing check.
+      return;
     }
-    self::maybe_create_table();
-    $integrations = self::integrations();
-    $userspn_authority = self::userspn_is_authority();
-    $channel_labels = [
-      'email' => __('Email', 'mailpn'),
-      'telegram' => __('Telegram', 'mailpn'),
-      'whatsapp' => __('WhatsApp', 'mailpn'),
-      'sms' => __('SMS', 'mailpn'),
-    ];
-    ?>
-    <div class="wrap">
-      <h1><?php esc_html_e('Notification channels', 'mailpn'); ?></h1>
-      <p><?php esc_html_e('PN suite plugins fire the pn_notification_event action for transactional notifications. Preferences are per channel and per event, and they live in one place only: the UsersPN profile popup and settings, kept in sync. MailPN respects that single source and only sends; preferences, consent and per-channel unsubscribes are checked when queueing and again before sending.', 'mailpn'); ?></p>
-      <?php if ($userspn_authority) : ?>
-        <p>
-          <?php esc_html_e('UsersPN is active, so channel credentials, channel switches and the per-plugin matrix are managed in UsersPN settings and are not duplicated here. This page only keeps the MailPN sending extras: test mode, Telegram default chat, WhatsApp template and SMS endpoint.', 'mailpn'); ?>
-          <a href="<?php echo esc_url(admin_url('admin.php?page=userspn_options')); ?>"><?php esc_html_e('Open UsersPN settings', 'mailpn'); ?></a>
-        </p>
-      <?php else : ?>
-        <p><?php esc_html_e('UsersPN is not active, so the fallback credentials below are used. They are stored encrypted in the shared pn_suite_integrations option, masked here, and never included in settings export or import. When UsersPN is active, its suite integrations take precedence and these fields are hidden.', 'mailpn'); ?></p>
-      <?php endif; ?>
-
-      <?php if (isset($_GET['updated'])) : ?>
-        <div class="notice notice-success is-dismissible"><p><?php esc_html_e('Notification channel settings saved.', 'mailpn'); ?></p></div>
-      <?php endif; ?>
-      <?php if (isset($_GET['test_queued'])) : ?>
-        <div class="notice notice-success is-dismissible"><p>
-          <?php
-          echo esc_html(sprintf(
-            /* translators: %d: number of test notifications queued */
-            __('Test notifications queued for %d channel(s). Check the send log below; in test mode nothing leaves this site.', 'mailpn'),
-            intval($_GET['test_queued'])
-          ));
-          ?>
-        </p></div>
-      <?php endif; ?>
-      <?php if (isset($_GET['error']) && sanitize_key(wp_unslash($_GET['error'])) === 'sms_endpoint') : ?>
-        <div class="notice notice-error is-dismissible"><p><?php esc_html_e('The SMS endpoint was not saved: it must be an https:// URL (http:// is only accepted for localhost).', 'mailpn'); ?></p></div>
-      <?php endif; ?>
-
-      <form method="post" action="<?php echo esc_url(admin_url('admin-post.php')); ?>">
-        <input type="hidden" name="action" value="mailpn_notifications_save_settings" />
-        <?php wp_nonce_field('mailpn_notifications_settings'); ?>
-
-        <h2><?php esc_html_e('General', 'mailpn'); ?></h2>
-        <table class="form-table" role="presentation">
-          <tr>
-            <th scope="row"><?php esc_html_e('Test mode', 'mailpn'); ?></th>
-            <td>
-              <label>
-                <input type="checkbox" name="mailpn_notifications_test_mode" value="on" <?php checked($integrations['notifications']['test_mode']); ?> />
-                <?php esc_html_e('Log notifications instead of sending them', 'mailpn'); ?>
-              </label>
-              <p class="description"><?php esc_html_e('While test mode is on, no provider is contacted, email included. Every would-be send is recorded in the log below with status "test".', 'mailpn'); ?></p>
-            </td>
-          </tr>
-          <?php if (!$userspn_authority) : ?>
-          <tr>
-            <th scope="row"><?php esc_html_e('Enabled channels', 'mailpn'); ?></th>
-            <td>
-              <?php foreach (self::CHANNELS as $channel) : ?>
-                <label style="margin-right:1em">
-                  <input type="checkbox" name="mailpn_notifications_channel_<?php echo esc_attr($channel); ?>" value="on"
-                         <?php checked(!empty($integrations['notifications']['channels'][$channel])); ?> />
-                  <?php echo esc_html($channel_labels[$channel]); ?>
-                </label>
-              <?php endforeach; ?>
-              <p class="description"><?php esc_html_e('A disabled channel never sends, whatever the user preferences say. Email uses your existing MailPN sender, template and SMTP settings.', 'mailpn'); ?></p>
-              <input type="hidden" name="mailpn_notifications_channels_present" value="1" />
-            </td>
-          </tr>
-          <?php endif; ?>
-        </table>
-
-        <h2><?php esc_html_e('Telegram', 'mailpn'); ?></h2>
-        <table class="form-table" role="presentation">
-          <?php
-          if (!$userspn_authority) {
-            self::secret_field(
-              'mailpn_notifications_telegram_bot_token',
-            __('Bot token', 'mailpn'),
-            $integrations['telegram']['bot_token'] !== '',
-              __('Create a bot with @BotFather and paste its token. Users must start a chat with the bot before it can message them.', 'mailpn')
-            );
-          }
-          self::text_field(
-            'mailpn_notifications_telegram_default_chat_id',
-            __('Default chat ID', 'mailpn'),
-            $integrations['telegram']['default_chat_id'],
-            __('Optional fallback chat (for example your admin chat or a group) used when a user has no Telegram destination of their own. A per-user chat ID always wins.', 'mailpn')
-          );
-          ?>
-        </table>
-
-        <h2><?php esc_html_e('WhatsApp', 'mailpn'); ?></h2>
-        <table class="form-table" role="presentation">
-          <?php
-          if (!$userspn_authority) {
-            self::secret_field(
-              'mailpn_notifications_whatsapp_access_token',
-            __('Access token', 'mailpn'),
-            $integrations['whatsapp']['access_token'] !== '',
-            __('Permanent token of your Meta app / WhatsApp Business account (WhatsApp Cloud API).', 'mailpn')
-          );
-          self::text_field(
-            'mailpn_notifications_whatsapp_phone_number_id',
-            __('Phone number ID', 'mailpn'),
-            $integrations['whatsapp']['phone_number_id'],
-              __('The phone number ID from Meta WhatsApp Manager (not the phone number itself).', 'mailpn')
-            );
-          }
-          self::text_field(
-            'mailpn_notifications_whatsapp_template_name',
-            __('Approved template name', 'mailpn'),
-            $integrations['whatsapp']['template_name'],
-            __('Name of an approved message template. Required to start a conversation outside the 24-hour customer window; without it, free-form text is sent and only works inside that window.', 'mailpn')
-          );
-          self::text_field(
-            'mailpn_notifications_whatsapp_template_language',
-            __('Template language', 'mailpn'),
-            $integrations['whatsapp']['template_language'],
-            __('Language code of the approved template, for example en_US or es_ES.', 'mailpn'),
-            'en_US'
-          );
-          self::text_field(
-            'mailpn_notifications_whatsapp_template_parameters',
-            __('Template parameters', 'mailpn'),
-            $integrations['whatsapp']['template_parameters'],
-            __('Comma-separated body parameters of the template, in order. Placeholders: {title}, {body}, {url}, {site_name}, {user_name}. Match them to the variables of your approved template.', 'mailpn'),
-            '{title},{body}'
-          );
-          self::text_field(
-            'mailpn_notifications_whatsapp_api_version',
-            __('Graph API version', 'mailpn'),
-            $integrations['whatsapp']['api_version'],
-            __('Meta Graph API version used for the Cloud API endpoint.', 'mailpn'),
-            'v21.0'
-          );
-          ?>
-        </table>
-
-        <h2><?php esc_html_e('SMS', 'mailpn'); ?></h2>
-        <table class="form-table" role="presentation">
-          <?php
-          if (!$userspn_authority) {
-            self::text_field(
-              'mailpn_notifications_sms_account_sid',
-            __('Account SID', 'mailpn'),
-            $integrations['sms']['account_sid'],
-            __('Twilio account SID (or the account id of your Twilio-compatible provider).', 'mailpn')
-          );
-          self::secret_field(
-            'mailpn_notifications_sms_auth_token',
-            __('Auth token', 'mailpn'),
-            $integrations['sms']['auth_token'] !== '',
-            __('Twilio auth token (or compatible provider token). Sent as HTTP Basic auth together with the account SID.', 'mailpn')
-          );
-          self::text_field(
-            'mailpn_notifications_sms_from',
-            __('From number or Messaging Service SID', 'mailpn'),
-            $integrations['sms']['from'],
-              __('Sender phone number in E.164 format, an alphanumeric sender ID where supported, or a Messaging Service SID starting with MG.', 'mailpn')
-            );
-          }
-          self::text_field(
-            'mailpn_notifications_sms_endpoint',
-            __('Endpoint', 'mailpn'),
-            $integrations['sms']['endpoint'],
-            __('Leave blank for Twilio. For a Twilio-compatible provider, enter its Messages endpoint; {account_sid} is replaced with the configured account SID.', 'mailpn'),
-            'https://api.twilio.com/2010-04-01/Accounts/{account_sid}/Messages.json'
-          );
-          ?>
-        </table>
-
-        <?php submit_button(__('Save notification channel settings', 'mailpn')); ?>
-      </form>
-
-      <h2><?php esc_html_e('Send a test to yourself', 'mailpn'); ?></h2>
-      <p><?php esc_html_e('Queues a test notification for your own account on every enabled, configured channel, ignoring your per-event preferences but respecting consent, unsubscribes and test mode. Set your destinations and consent in the UsersPN profile popup first.', 'mailpn'); ?></p>
-      <form method="post" action="<?php echo esc_url(admin_url('admin-post.php')); ?>">
-        <input type="hidden" name="action" value="mailpn_notifications_send_test" />
-        <?php wp_nonce_field('mailpn_notifications_test'); ?>
-        <?php submit_button(__('Send test notification to me', 'mailpn'), 'secondary'); ?>
-      </form>
-
-      <?php self::render_log($channel_labels); ?>
-    </div>
-    <?php
+    wp_safe_redirect(self::settings_url());
+    exit;
   }
-
-  /* ──────────────────────────────────
-     Settings page section (1.0.164)
-     ────────────────────────────────── */
 
   private static function section_text_field($name, $label, $value, $description, $placeholder = '') {
     ?>
@@ -1371,9 +1366,15 @@ class MAILPN_Multichannel {
     ?>
     <div class="mailpn-mb-20">
       <label for="<?php echo esc_attr($name); ?>" class="mailpn-mb-10 mailpn-display-block"><strong><?php echo esc_html($label); ?></strong></label>
-      <input type="password" class="mailpn-input mailpn-width-100-percent" id="<?php echo esc_attr($name); ?>" name="<?php echo esc_attr($name); ?>"
-             value="" autocomplete="new-password"
-             placeholder="<?php echo $is_set ? esc_attr__('•••••••• (saved, leave blank to keep)', 'mailpn') : esc_attr__('Enter the value', 'mailpn'); ?>" />
+      <?php /* Eye-only show/hide toggle (Forms password pattern): no strength meter in admin settings. The stored value is never printed; the field submits empty to keep it, and a mask-only value is rejected on save (anti-mask guard in store_integrations_from_values()). */ ?>
+      <div class="mailpn-password-input mailpn-position-relative">
+        <input type="password" class="mailpn-input mailpn-width-100-percent" id="<?php echo esc_attr($name); ?>" name="<?php echo esc_attr($name); ?>"
+               value="" autocomplete="off"
+               placeholder="<?php echo $is_set ? esc_attr__('•••••••• (saved, leave blank to keep)', 'mailpn') : esc_attr__('Enter the value', 'mailpn'); ?>" />
+        <a href="#" class="mailpn-show-pass mailpn-cursor-pointer mailpn-tooltip" role="button" aria-pressed="false" title="<?php esc_attr_e('Show password', 'mailpn'); ?>" aria-label="<?php esc_attr_e('Show password', 'mailpn'); ?>" data-mailpn-show-label="<?php esc_attr_e('Show password', 'mailpn'); ?>" data-mailpn-hide-label="<?php esc_attr_e('Hide password', 'mailpn'); ?>">
+          <i class="material-icons-outlined mailpn-font-size-20 mailpn-vertical-align-middle" aria-hidden="true">visibility</i>
+        </a>
+      </div>
       <?php if ($is_set) : ?>
         <label class="mailpn-display-block mailpn-mt-10">
           <input type="checkbox" name="<?php echo esc_attr($name); ?>_clear" value="1" />
@@ -1420,7 +1421,6 @@ class MAILPN_Multichannel {
    */
   public static function render_settings_section_fields() {
     $integrations = self::integrations();
-    $userspn_authority = self::userspn_is_authority();
     $channel_labels = [
       'email' => __('Email', 'mailpn'),
       'telegram' => __('Telegram', 'mailpn'),
@@ -1430,27 +1430,17 @@ class MAILPN_Multichannel {
     ?>
     <input type="hidden" name="mailpn_notifications_section_present" value="1" />
     <p><?php esc_html_e('PN suite plugins fire the pn_notification_event action for transactional notifications. Preferences are per channel and per event, and they live in one place only: the UsersPN profile popup and settings, kept in sync. MailPN respects that single source and only sends; preferences, consent and per-channel unsubscribes are checked when queueing and again before sending.', 'mailpn'); ?></p>
-    <?php if ($userspn_authority) : ?>
-      <p>
-        <?php esc_html_e('UsersPN is active, so channel credentials, channel switches and the per-plugin matrix are managed in UsersPN settings and are not duplicated here. This section only keeps the MailPN sending extras: test mode, Telegram default chat, WhatsApp template and SMS endpoint.', 'mailpn'); ?>
-        <a href="<?php echo esc_url(admin_url('admin.php?page=userspn_options')); ?>"><?php esc_html_e('Open UsersPN settings', 'mailpn'); ?></a>
-      </p>
-      <div class="mailpn-mb-20">
-        <?php foreach (self::CHANNELS as $channel) : ?>
-          <p>
-            <strong><?php echo esc_html($channel_labels[$channel]); ?>:</strong>
-            <?php echo esc_html(!empty($integrations['notifications']['channels'][$channel]) ? __('Enabled', 'mailpn') : __('Disabled', 'mailpn')); ?>
-            ·
-            <?php echo esc_html(self::channel_configured($channel, $integrations) ? __('Configured', 'mailpn') : __('Not configured', 'mailpn')); ?>
-            <?php if ($channel !== 'email') : ?>
-              · <?php esc_html_e('Managed in UsersPN settings', 'mailpn'); ?>
-            <?php endif; ?>
-          </p>
-        <?php endforeach; ?>
-      </div>
-    <?php else : ?>
-      <p><?php esc_html_e('UsersPN is not active, so the fallback credentials below are used. They are stored encrypted in the shared pn_suite_integrations option, masked here, and never included in settings export or import. When UsersPN is active, its suite integrations take precedence and these fields are hidden.', 'mailpn'); ?></p>
-    <?php endif; ?>
+    <p><?php esc_html_e('Channel configuration for the whole suite lives here only since MailPN 1.0.228: credentials, channel switches and the per-plugin matrix below. Anything configured in the old UsersPN \u201cSuite integrations\u201d panel was copied here automatically; that panel no longer exists. Per-user preferences, destinations and consent stay in the UsersPN profile popup, which reads this same configuration.', 'mailpn'); ?></p>
+    <div class="mailpn-mb-20">
+      <?php foreach (self::CHANNELS as $channel) : ?>
+        <p>
+          <strong><?php echo esc_html($channel_labels[$channel]); ?>:</strong>
+          <?php echo esc_html(!empty($integrations['notifications']['channels'][$channel]) ? __('Enabled', 'mailpn') : __('Disabled', 'mailpn')); ?>
+          ·
+          <?php echo esc_html(self::channel_configured($channel, $integrations) ? __('Configured', 'mailpn') : __('Not configured', 'mailpn')); ?>
+        </p>
+      <?php endforeach; ?>
+    </div>
 
     <h3><?php esc_html_e('General', 'mailpn'); ?></h3>
     <?php
@@ -1458,10 +1448,10 @@ class MAILPN_Multichannel {
       'mailpn_notifications_test_mode',
       __('Log notifications instead of sending them', 'mailpn'),
       !empty($integrations['notifications']['test_mode']),
-      __('While test mode is on, no provider is contacted, email included. Every would-be send is recorded in the send log of the Notification channels page with status "test".', 'mailpn')
+      __('While test mode is on, no provider is contacted, email included. Every would-be send is recorded in the send log below with status "test".', 'mailpn')
     );
     ?>
-    <?php if (!$userspn_authority) : ?>
+    <?php // Channel switches (always editable here since 1.0.228). ?>
       <input type="hidden" name="mailpn_notifications_channels_present" value="1" />
       <p><strong><?php esc_html_e('Enabled channels', 'mailpn'); ?></strong></p>
       <?php
@@ -1474,11 +1464,10 @@ class MAILPN_Multichannel {
       }
       ?>
       <p class="description"><?php esc_html_e('A disabled channel never sends, whatever the user preferences say. Email uses your existing MailPN sender, template and SMTP settings.', 'mailpn'); ?></p>
-    <?php endif; ?>
 
     <h3><?php esc_html_e('Telegram', 'mailpn'); ?></h3>
     <?php
-    if (!$userspn_authority) {
+    {
       self::section_secret_field(
         'mailpn_notifications_telegram_bot_token',
         __('Bot token', 'mailpn'),
@@ -1486,6 +1475,12 @@ class MAILPN_Multichannel {
         __('Create a bot with @BotFather and paste its token. Users must start a chat with the bot before it can message them.', 'mailpn')
       );
     }
+    self::section_text_field(
+      'mailpn_notifications_telegram_bot_username',
+      __('Bot username (optional)', 'mailpn'),
+      $integrations['telegram']['bot_username'],
+      __('Shown to users so they know which bot to message first to get their chat ID, for example @MySiteBot.', 'mailpn')
+    );
     self::section_text_field(
       'mailpn_notifications_telegram_default_chat_id',
       __('Default chat ID', 'mailpn'),
@@ -1496,7 +1491,7 @@ class MAILPN_Multichannel {
 
     <h3><?php esc_html_e('WhatsApp', 'mailpn'); ?></h3>
     <?php
-    if (!$userspn_authority) {
+    {
       self::section_secret_field(
         'mailpn_notifications_whatsapp_access_token',
         __('Access token', 'mailpn'),
@@ -1510,6 +1505,12 @@ class MAILPN_Multichannel {
         __('The phone number ID from Meta WhatsApp Manager (not the phone number itself).', 'mailpn')
       );
     }
+    self::section_text_field(
+      'mailpn_notifications_whatsapp_business_account_id',
+      __('WhatsApp Business account ID (optional)', 'mailpn'),
+      $integrations['whatsapp']['business_account_id'],
+      __('From Meta for Developers, under WhatsApp &gt; API Setup. Digits only.', 'mailpn')
+    );
     self::section_text_field(
       'mailpn_notifications_whatsapp_template_name',
       __('Approved template name', 'mailpn'),
@@ -1541,7 +1542,7 @@ class MAILPN_Multichannel {
 
     <h3><?php esc_html_e('SMS', 'mailpn'); ?></h3>
     <?php
-    if (!$userspn_authority) {
+    {
       self::section_text_field(
         'mailpn_notifications_sms_account_sid',
         __('Account SID', 'mailpn'),
@@ -1569,7 +1570,59 @@ class MAILPN_Multichannel {
       'https://api.twilio.com/2010-04-01/Accounts/{account_sid}/Messages.json'
     );
     ?>
+    <h3><?php esc_html_e('Per-plugin access', 'mailpn'); ?></h3>
     <?php
+    $matrix_raw = self::raw_integrations();
+    $matrix = (isset($matrix_raw['plugins']) && is_array($matrix_raw['plugins'])) ? $matrix_raw['plugins'] : [];
+    $matrix_catalog = (array) apply_filters('pn_notification_catalog', []);
+    $matrix_plugins = array_keys($matrix_catalog);
+    foreach (array_keys($matrix) as $matrix_slug) {
+      if (!in_array($matrix_slug, $matrix_plugins, true)) {
+        $matrix_plugins[] = $matrix_slug;
+      }
+    }
+    if (!$matrix_plugins) {
+      $matrix_plugins = ['pn-customers-manager', 'mailpn', 'pn-tasks-manager', 'pn-cookies-manager', 'pn-learning-manager', 'userspn', 'pn-suite-pro', 'pn-analytics'];
+    }
+    sort($matrix_plugins);
+    ?>
+    <p class="description"><?php esc_html_e('Which plugins may use each connected channel. Email is always available so transactional notices keep working; users still choose per event in their profile. Moved here from the retired UsersPN panel in 1.0.228.', 'mailpn'); ?></p>
+    <input type="hidden" name="mailpn_notifications_matrix_present" value="1" />
+    <input type="hidden" name="mailpn_notifications_matrix_plugins" value="<?php echo esc_attr(implode(',', $matrix_plugins)); ?>" />
+    <table class="widefat striped">
+      <thead>
+        <tr>
+          <th><?php esc_html_e('Plugin', 'mailpn'); ?></th>
+          <th><?php esc_html_e('Telegram', 'mailpn'); ?></th>
+          <th><?php esc_html_e('WhatsApp', 'mailpn'); ?></th>
+          <th><?php esc_html_e('SMS', 'mailpn'); ?></th>
+        </tr>
+      </thead>
+      <tbody>
+        <?php foreach ($matrix_plugins as $matrix_slug) : ?>
+          <?php $matrix_label = isset($matrix_catalog[$matrix_slug]['label']) ? $matrix_catalog[$matrix_slug]['label'] : $matrix_slug; ?>
+          <tr>
+            <td><?php echo esc_html($matrix_label); ?></td>
+            <?php foreach (['telegram', 'whatsapp', 'sms'] as $matrix_channel) : ?>
+              <td>
+                <input type="checkbox" name="mailpn_notifications_matrix[<?php echo esc_attr($matrix_slug); ?>][<?php echo esc_attr($matrix_channel); ?>]" value="1" <?php checked(!isset($matrix[$matrix_slug][$matrix_channel]) || !empty($matrix[$matrix_slug][$matrix_channel])); ?> aria-label="<?php echo esc_attr(sprintf(/* translators: 1: plugin name, 2: channel name. */ __('%1$s may use %2$s', 'mailpn'), $matrix_label, $channel_labels[$matrix_channel])); ?>" />
+              </td>
+            <?php endforeach; ?>
+          </tr>
+        <?php endforeach; ?>
+      </tbody>
+    </table>
+
+    <h3><?php esc_html_e('Send a test to yourself', 'mailpn'); ?></h3>
+    <p><?php esc_html_e('Queues a test notification for your own account on every enabled, configured channel, ignoring your per-event preferences but respecting consent, unsubscribes and test mode. Set your destinations and consent in the UsersPN profile popup first.', 'mailpn'); ?></p>
+    <p>
+      <button type="button" class="mailpn-btn mailpn-btn-mini" id="mailpn-notifications-send-test"><?php esc_html_e('Send test notification to me', 'mailpn'); ?></button>
+      <span id="mailpn-notifications-send-test-result" role="status"></span>
+    </p>
+    <?php
+    // The send log lived only on the retired standalone page
+    // until 1.0.224; the section now renders it too (same table).
+    self::render_log($channel_labels);
   }
 
   private static function render_log($channel_labels) {
@@ -1698,6 +1751,12 @@ class MAILPN_Multichannel {
       $value = isset($values[$field]) && is_string($values[$field])
         ? trim($values[$field]) // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Provider token kept verbatim, encrypted at rest, never logged or returned.
         : '';
+      // Anti-mask guard (1.0.243): a value made only of mask glyphs
+      // (bullets/asterisks, as a browser or password manager may submit
+      // for a masked field) is not a credential — keep the stored one.
+      if ($value !== '' && preg_match('/^[•*·.\s]+$/u', $value)) {
+        return null;
+      }
       return $value === '' ? null : $value;
     };
 
@@ -1706,6 +1765,7 @@ class MAILPN_Multichannel {
       $raw['telegram']['bot_token'] = $telegram_token === '' ? '' : self::encrypt($telegram_token);
     }
     $set_text($raw['telegram']['default_chat_id'], 'mailpn_notifications_telegram_default_chat_id');
+    $set_text($raw['telegram']['bot_username'], 'mailpn_notifications_telegram_bot_username');
 
     $whatsapp_token = $secret('mailpn_notifications_whatsapp_access_token');
     if ($whatsapp_token !== null) {
@@ -1715,6 +1775,7 @@ class MAILPN_Multichannel {
     if ($phone_number_id !== null) {
       $raw['whatsapp']['phone_number_id'] = preg_replace('/\D+/', '', $phone_number_id);
     }
+    $set_text($raw['whatsapp']['business_account_id'], 'mailpn_notifications_whatsapp_business_account_id');
     $set_text($raw['whatsapp']['template_name'], 'mailpn_notifications_whatsapp_template_name');
     $template_language = $text('mailpn_notifications_whatsapp_template_language');
     if ($template_language !== null) {
@@ -1759,6 +1820,21 @@ class MAILPN_Multichannel {
       $raw['sms']['endpoint'] = $endpoint;
     }
 
+    // Per-plugin matrix (1.0.228): only the plugins rendered in the
+    // section are rewritten, each channel explicitly on or off.
+    if (isset($values['mailpn_notifications_matrix_present'])) {
+      $matrix_slugs = array_filter(array_map('sanitize_key', explode(',', isset($values['mailpn_notifications_matrix_plugins']) && is_string($values['mailpn_notifications_matrix_plugins']) ? $values['mailpn_notifications_matrix_plugins'] : '')));
+      $matrix_submitted = (isset($values['mailpn_notifications_matrix']) && is_array($values['mailpn_notifications_matrix'])) ? $values['mailpn_notifications_matrix'] : [];
+      if (!isset($raw['plugins']) || !is_array($raw['plugins'])) {
+        $raw['plugins'] = [];
+      }
+      foreach ($matrix_slugs as $matrix_slug) {
+        foreach (['telegram', 'whatsapp', 'sms'] as $matrix_channel) {
+          $raw['plugins'][$matrix_slug][$matrix_channel] = !empty($matrix_submitted[$matrix_slug][$matrix_channel]);
+        }
+      }
+    }
+
     $test_mode = !empty($values['mailpn_notifications_test_mode']);
     $raw['notifications']['test_mode'] = $test_mode;
     if (array_key_exists('mailpn_notifications_channels_present', $values)) {
@@ -1789,8 +1865,10 @@ class MAILPN_Multichannel {
     }
     $error = self::store_integrations_from_values($values);
 
-    $redirect = admin_url('admin.php?page=mailpn_notification_channels');
-    $redirect = add_query_arg($error !== '' ? ['error' => $error] : ['updated' => 1], $redirect);
+    $redirect = self::settings_url();
+    if ($error !== '') {
+      $redirect = add_query_arg('mailpn_notifications_error', $error, $redirect);
+    }
     wp_safe_redirect($redirect);
     exit;
   }
@@ -1825,30 +1903,64 @@ class MAILPN_Multichannel {
     self::store_integrations_from_values($key_value);
   }
 
-  public static function send_test() {
-    if (!current_user_can('manage_options')) {
-      wp_die(esc_html__('You do not have permission to access this page.', 'mailpn'));
-    }
-    check_admin_referer('mailpn_notifications_test');
+  /**
+   * Queue the "test notification to yourself" for the current
+   * admin on every enabled, configured channel. Single code path
+   * since 1.0.224, shared by the legacy admin-post handler and by
+   * the settings section button (AJAX).
+   *
+   * @return int Number of channels the test was queued on.
+   */
+  public static function queue_test_notification() {
     $queued = self::notify(
       'mailpn',
       'test',
       get_current_user_id(),
       __('MailPN test notification', 'mailpn'),
       __('This is a test notification from MailPN. If you can read it, this channel is configured correctly.', 'mailpn'),
-      admin_url('admin.php?page=mailpn_notification_channels'),
+      self::settings_url(),
       true
     );
     $count = 0;
-    foreach ($queued as $id) {
+    foreach ((array) $queued as $id) {
       if ($id > 0) {
         $count++;
       }
     }
+    return $count;
+  }
+
+  public static function send_test() {
+    if (!current_user_can('manage_options')) {
+      wp_die(esc_html__('You do not have permission to access this page.', 'mailpn'));
+    }
+    check_admin_referer('mailpn_notifications_test');
+    $count = self::queue_test_notification();
     wp_safe_redirect(add_query_arg(
-      ['test_queued' => $count],
-      admin_url('admin.php?page=mailpn_notification_channels')
+      ['mailpn_test_queued' => $count],
+      self::settings_url()
     ));
     exit;
+  }
+
+  /** Settings section "Send a test to yourself" button (AJAX). */
+  public static function ajax_send_test() {
+    if (!current_user_can('manage_options')) {
+      wp_send_json_error(['message' => 'forbidden'], 403);
+    }
+    $nonce = isset($_POST['nonce']) && is_string($_POST['nonce'])
+      ? sanitize_text_field(wp_unslash($_POST['nonce'])) : '';
+    if (!wp_verify_nonce($nonce, 'mailpn_notifications_send_test')) {
+      wp_send_json_error(['message' => 'invalid_nonce'], 403);
+    }
+    $count = self::queue_test_notification();
+    wp_send_json_success([
+      'count' => $count,
+      'message' => sprintf(
+        /* translators: %d: number of channels the test was queued on */
+        __('Test notifications queued for %d channel(s). Check the send log below; in test mode nothing leaves this site.', 'mailpn'),
+        $count
+      ),
+    ]);
   }
 }

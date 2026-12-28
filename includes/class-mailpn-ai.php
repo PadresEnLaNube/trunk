@@ -94,8 +94,13 @@ class MAILPN_AI {
     add_filter('query_vars', [__CLASS__, 'add_llms_query_var']);
     add_action('template_redirect', [__CLASS__, 'serve_llms_txt'], 5);
 
-    // Admin settings ("AI integrations" submenu under MailPN).
-    add_action('admin_menu', [__CLASS__, 'register_settings_page'], 20);
+    // Admin settings: since 1.0.224 the AI integrations live in the
+    // MailPN settings page as the "AI Integrations" subsection of the
+    // new "Integrations" section; the standalone submenu page is
+    // retired and its URL redirects to that section.
+    add_action('mailpn_form_save', [__CLASS__, 'handle_options_form_save'], 20, 5);
+    add_action('wp_admin_page_not_found', [__CLASS__, 'redirect_legacy_page']);
+    add_action('admin_init', [__CLASS__, 'redirect_legacy_page']);
     add_action('admin_post_mailpn_ai_save_settings', [__CLASS__, 'save_settings']);
 
     // Outgoing webhooks. Unsubscribe is observed through the meta the
@@ -1172,165 +1177,186 @@ class MAILPN_AI {
   }
 
   /* ──────────────────────────────────
-     Admin settings
+     Admin settings (since 1.0.224 the AI integrations live in the
+     MailPN settings page, "Integrations" section, "AI Integrations"
+     subsection; the standalone page is retired and redirects there)
      ────────────────────────────────── */
 
-  public static function register_settings_page() {
-    add_submenu_page(
-      'mailpn_options',
-      esc_html__('AI integrations', 'mailpn'),
-      esc_html__('AI integrations', 'mailpn'),
-      'manage_options',
-      'mailpn_ai_integrations',
-      [__CLASS__, 'render_settings_page']
-    );
+  /**
+   * URL of the AI Integrations subsection of the MailPN settings
+   * page. The subsection wrapper carries this id in the settings
+   * page markup, so the fragment lands the admin on it.
+   */
+  public static function settings_url() {
+    return admin_url('admin.php?page=mailpn_options') . '#mailpn_section_integrations_start';
   }
 
-  public static function render_settings_page() {
-    if (!current_user_can('manage_options')) {
-      wp_die(esc_html__('You do not have permission to access this page.', 'mailpn'));
+  /**
+   * Redirect shim for the retired standalone page: bookmarks and
+   * old links to admin.php?page=mailpn_ai_integrations land on the
+   * AI Integrations subsection of the settings page instead of an
+   * error screen. Runs on wp_admin_page_not_found (since WP 7.2
+   * the menu resolution dies with a 404 for unknown pages before
+   * admin_init can run) and on admin_init as a fallback for older
+   * WordPress versions. The page check makes it a no-op for any
+   * other unknown admin page.
+   */
+  public static function redirect_legacy_page() {
+    global $pagenow;
+    if ($pagenow !== 'admin.php'
+      || !isset($_GET['page']) || !is_string($_GET['page']) // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only routing check.
+      || sanitize_key(wp_unslash($_GET['page'])) !== 'mailpn_ai_integrations') { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only routing check.
+      return;
     }
-    $enabled = self::enabled();
-    $llms_enabled = get_option(self::OPTION_LLMS_ENABLED, 'on') === 'on';
+    wp_safe_redirect(self::settings_url());
+    exit;
+  }
+
+  /**
+   * Fields of the "AI Integrations" subsection, rendered through
+   * the MAILPN_Forms class inside the MailPN settings page. Field
+   * names are the ones the retired standalone page used, and the
+   * values live in the same options as before (the webhook secret
+   * is never printed: it renders empty with a masked placeholder).
+   * The generic options save ignores these names (they are not
+   * settings keys of their own section entry) and
+   * handle_options_form_save() stores them on mailpn_form_save.
+   */
+  public static function render_settings_section_fields() {
     $webhook_url = get_option(self::OPTION_WEBHOOK_URL, '');
     $webhook_url = is_string($webhook_url) ? $webhook_url : '';
     $secret_is_set = get_option(self::OPTION_WEBHOOK_SECRET, '') !== '';
     ?>
-    <div class="wrap">
-      <h1><?php esc_html_e('AI integrations', 'mailpn'); ?></h1>
-      <p><?php esc_html_e('Let AI search engines and user agents discover and safely operate MailPN: WordPress Abilities, REST endpoints with OpenAPI discovery, signed outgoing webhooks and a virtual llms.txt. Authenticate agents with WordPress Application Passwords; write abilities always require an authenticated user with the right capability, and no personal data is exposed anonymously.', 'mailpn'); ?></p>
-
-      <?php if (isset($_GET['updated'])) : ?>
-        <div class="notice notice-success is-dismissible"><p><?php esc_html_e('AI integration settings saved.', 'mailpn'); ?></p></div>
+    <input type="hidden" name="mailpn_ai_section_present" value="1" />
+    <p><?php esc_html_e('Let AI search engines and user agents discover and safely operate MailPN: WordPress Abilities, REST endpoints with OpenAPI discovery, signed outgoing webhooks and a virtual llms.txt. Authenticate agents with WordPress Application Passwords; write abilities always require an authenticated user with the right capability, and no personal data is exposed anonymously.', 'mailpn'); ?></p>
+    <?php
+    $mailpn_ai_fields = [
+      [
+        'id' => self::OPTION_ENABLED,
+        'class' => 'mailpn-input mailpn-width-100-percent',
+        'input' => 'input',
+        'type' => 'checkbox',
+        'label' => __('AI integrations', 'mailpn'),
+        'value' => 'on',
+        'description' => __('Enable abilities, REST endpoints, webhooks and llms.txt. Public read (discovery index, OpenAPI, llms.txt) is on by default and contains schemas only. Turning this off disables the whole AI layer for MailPN.', 'mailpn'),
+      ],
+      [
+        'id' => self::OPTION_LLMS_ENABLED,
+        'class' => 'mailpn-input mailpn-width-100-percent',
+        'input' => 'input',
+        'type' => 'checkbox',
+        'label' => __('llms.txt', 'mailpn'),
+        'value' => 'on',
+        'description' => __('Serve a virtual /llms.txt for AI search engines. AI crawlers are not blocked by default; to opt out, block them in robots.txt, for example: User-agent: GPTBot, Disallow: /', 'mailpn'),
+      ],
+      [
+        'id' => self::OPTION_WEBHOOK_URL,
+        'class' => 'mailpn-input mailpn-width-100-percent',
+        'input' => 'input',
+        'type' => 'url',
+        'label' => __('Webhook URL', 'mailpn'),
+        'placeholder' => 'https://example.com/hooks/mailpn',
+        'description' => __('Receives subscriber.unsubscribed and email.bounced events as signed JSON POSTs. Both URL and secret are required; unsigned deliveries are never sent.', 'mailpn'),
+      ],
+    ];
+    foreach ($mailpn_ai_fields as $mailpn_ai_field) {
+      MAILPN_Forms::mailpn_input_wrapper_builder($mailpn_ai_field, 'option', 0, 0, 'half');
+    }
+    ?>
+    <div class="mailpn-field">
+      <label for="mailpn_ai_webhook_secret"><?php esc_html_e('Webhook secret', 'mailpn'); ?></label>
+      <input type="password" class="mailpn-input mailpn-width-100-percent" id="mailpn_ai_webhook_secret" name="mailpn_ai_webhook_secret"
+             value="" autocomplete="new-password"
+             placeholder="<?php echo $secret_is_set ? esc_attr__('•••••••• (saved, leave blank to keep)', 'mailpn') : esc_attr__('Enter a secret', 'mailpn'); ?>" />
+      <?php if ($secret_is_set) : ?>
+        <label>
+          <input type="checkbox" name="mailpn_ai_webhook_secret_clear" value="1" />
+          <?php esc_html_e('Remove saved secret', 'mailpn'); ?>
+        </label>
       <?php endif; ?>
-      <?php if (isset($_GET['error']) && is_string($_GET['error']) && sanitize_key(wp_unslash($_GET['error'])) === 'webhook_url') : ?>
-        <div class="notice notice-error is-dismissible"><p><?php esc_html_e('The webhook URL was not saved: it must be a valid http:// or https:// URL.', 'mailpn'); ?></p></div>
-      <?php endif; ?>
-
-      <form method="post" action="<?php echo esc_url(admin_url('admin-post.php')); ?>">
-        <input type="hidden" name="action" value="mailpn_ai_save_settings" />
-        <?php wp_nonce_field('mailpn_ai_settings'); ?>
-        <table class="form-table" role="presentation">
-          <tr>
-            <th scope="row"><?php esc_html_e('AI integrations', 'mailpn'); ?></th>
-            <td>
-              <label>
-                <input type="checkbox" name="mailpn_ai_enabled" value="on" <?php checked($enabled); ?> />
-                <?php esc_html_e('Enable abilities, REST endpoints, webhooks and llms.txt', 'mailpn'); ?>
-              </label>
-              <p class="description"><?php esc_html_e('Public read (discovery index, OpenAPI, llms.txt) is on by default and contains schemas only. Turning this off disables the whole AI layer for MailPN.', 'mailpn'); ?></p>
-            </td>
-          </tr>
-          <tr>
-            <th scope="row"><?php esc_html_e('llms.txt', 'mailpn'); ?></th>
-            <td>
-              <label>
-                <input type="checkbox" name="mailpn_ai_llms_enabled" value="on" <?php checked($llms_enabled); ?> />
-                <?php esc_html_e('Serve a virtual /llms.txt for AI search engines', 'mailpn'); ?>
-              </label>
-              <p class="description">
-                <?php esc_html_e('AI crawlers are not blocked by default. To opt out, block them in robots.txt, for example:', 'mailpn'); ?>
-                <code>User-agent: GPTBot</code> <code>Disallow: /</code>
-              </p>
-            </td>
-          </tr>
-          <tr>
-            <th scope="row"><label for="mailpn_ai_webhook_url"><?php esc_html_e('Webhook URL', 'mailpn'); ?></label></th>
-            <td>
-              <input type="url" class="regular-text" id="mailpn_ai_webhook_url" name="mailpn_ai_webhook_url"
-                     value="<?php echo esc_attr($webhook_url); ?>" placeholder="https://example.com/hooks/mailpn" />
-              <p class="description"><?php esc_html_e('Receives subscriber.unsubscribed and email.bounced events as signed JSON POSTs. Both URL and secret are required; unsigned deliveries are never sent.', 'mailpn'); ?></p>
-            </td>
-          </tr>
-          <tr>
-            <th scope="row"><label for="mailpn_ai_webhook_secret"><?php esc_html_e('Webhook secret', 'mailpn'); ?></label></th>
-            <td>
-              <input type="password" class="regular-text" id="mailpn_ai_webhook_secret" name="mailpn_ai_webhook_secret"
-                     value="" autocomplete="new-password"
-                     placeholder="<?php echo $secret_is_set ? esc_attr__('•••••••• (saved, leave blank to keep)', 'mailpn') : esc_attr__('Enter a secret', 'mailpn'); ?>" />
-              <?php if ($secret_is_set) : ?>
-                <label>
-                  <input type="checkbox" name="mailpn_ai_webhook_secret_clear" value="1" />
-                  <?php esc_html_e('Remove saved secret', 'mailpn'); ?>
-                </label>
-              <?php endif; ?>
-              <p class="description"><?php esc_html_e('Stored encrypted, masked here, and excluded from settings export/import. Deliveries carry an X-PN-Signature: sha256=<hex> header (HMAC SHA-256 of the raw JSON body).', 'mailpn'); ?></p>
-            </td>
-          </tr>
-        </table>
-        <?php submit_button(__('Save AI integration settings', 'mailpn')); ?>
-      </form>
-
-      <h2><?php esc_html_e('Abilities and endpoints', 'mailpn'); ?></h2>
-      <table class="widefat striped">
-        <thead>
-          <tr>
-            <th><?php esc_html_e('Ability', 'mailpn'); ?></th>
-            <th><?php esc_html_e('REST endpoint', 'mailpn'); ?></th>
-            <th><?php esc_html_e('Permission', 'mailpn'); ?></th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><code>pn/campaign-stats</code></td>
-            <td><code>GET <?php echo esc_html(rest_url('pn/v1/campaign-stats')); ?></code></td>
-            <td><?php esc_html_e('manage_options or edit_mailpn_mail', 'mailpn'); ?></td>
-          </tr>
-          <tr>
-            <td><code>pn/subscriber-add</code></td>
-            <td><code>POST <?php echo esc_html(rest_url('pn/v1/subscriber-add')); ?></code></td>
-            <td><?php esc_html_e('manage_options, explicit consent required', 'mailpn'); ?></td>
-          </tr>
-          <tr>
-            <td><code>pn/suppression-check</code></td>
-            <td><code>POST <?php echo esc_html(rest_url('pn/v1/suppression-check')); ?></code></td>
-            <td><?php esc_html_e('manage_options', 'mailpn'); ?></td>
-          </tr>
-          <tr>
-            <td><?php esc_html_e('Discovery index (public, schemas only)', 'mailpn'); ?></td>
-            <td><code>GET <?php echo esc_html(rest_url('pn/v1/abilities')); ?></code></td>
-            <td><?php esc_html_e('Public', 'mailpn'); ?></td>
-          </tr>
-          <tr>
-            <td><?php esc_html_e('OpenAPI document (public, schemas only)', 'mailpn'); ?></td>
-            <td><code>GET <?php echo esc_html(rest_url('pn/v1/openapi.json')); ?></code></td>
-            <td><?php esc_html_e('Public', 'mailpn'); ?></td>
-          </tr>
-          <tr>
-            <td><?php esc_html_e('AI search summary', 'mailpn'); ?></td>
-            <td><code>GET <?php echo esc_html(home_url('/llms.txt')); ?></code></td>
-            <td><?php esc_html_e('Public, disableable above', 'mailpn'); ?></td>
-          </tr>
-        </tbody>
-      </table>
-      <p>
-        <?php
-        echo wp_kses(
-          sprintf(
-            /* translators: %s: link to the Application Passwords section of the profile screen */
-            esc_html__('Create credentials for agents under %s and send them as HTTP Basic auth.', 'mailpn'),
-            '<a href="' . esc_url(admin_url('profile.php#application-passwords')) . '">' . esc_html__('Users > Profile > Application Passwords', 'mailpn') . '</a>'
-          ),
-          ['a' => ['href' => []]]
-        );
-        ?>
-      </p>
+      <p class="description"><?php esc_html_e('Stored encrypted, masked here, and excluded from settings export/import. Deliveries carry an X-PN-Signature: sha256=<hex> header (HMAC SHA-256 of the raw JSON body).', 'mailpn'); ?></p>
     </div>
+    <h3><?php esc_html_e('Abilities and endpoints', 'mailpn'); ?></h3>
+    <table class="widefat striped">
+      <thead>
+        <tr>
+          <th><?php esc_html_e('Ability', 'mailpn'); ?></th>
+          <th><?php esc_html_e('REST endpoint', 'mailpn'); ?></th>
+          <th><?php esc_html_e('Permission', 'mailpn'); ?></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>pn/campaign-stats</code></td>
+          <td><code>GET <?php echo esc_html(rest_url('pn/v1/campaign-stats')); ?></code></td>
+          <td><?php esc_html_e('manage_options or edit_mailpn_mail', 'mailpn'); ?></td>
+        </tr>
+        <tr>
+          <td><code>pn/subscriber-add</code></td>
+          <td><code>POST <?php echo esc_html(rest_url('pn/v1/subscriber-add')); ?></code></td>
+          <td><?php esc_html_e('manage_options, explicit consent required', 'mailpn'); ?></td>
+        </tr>
+        <tr>
+          <td><code>pn/suppression-check</code></td>
+          <td><code>POST <?php echo esc_html(rest_url('pn/v1/suppression-check')); ?></code></td>
+          <td><?php esc_html_e('manage_options', 'mailpn'); ?></td>
+        </tr>
+        <tr>
+          <td><?php esc_html_e('Discovery index (public, schemas only)', 'mailpn'); ?></td>
+          <td><code>GET <?php echo esc_html(rest_url('pn/v1/abilities')); ?></code></td>
+          <td><?php esc_html_e('Public', 'mailpn'); ?></td>
+        </tr>
+        <tr>
+          <td><?php esc_html_e('OpenAPI document (public, schemas only)', 'mailpn'); ?></td>
+          <td><code>GET <?php echo esc_html(rest_url('pn/v1/openapi.json')); ?></code></td>
+          <td><?php esc_html_e('Public', 'mailpn'); ?></td>
+        </tr>
+        <tr>
+          <td><?php esc_html_e('AI search summary', 'mailpn'); ?></td>
+          <td><code>GET <?php echo esc_html(home_url('/llms.txt')); ?></code></td>
+          <td><?php esc_html_e('Public, disableable above', 'mailpn'); ?></td>
+        </tr>
+      </tbody>
+    </table>
+    <p>
+      <?php
+      echo wp_kses(
+        sprintf(
+          /* translators: %s: link to the Application Passwords section of the profile screen */
+          esc_html__('Create credentials for agents under %s and send them as HTTP Basic auth.', 'mailpn'),
+          '<a href="' . esc_url(admin_url('profile.php#application-passwords')) . '">' . esc_html__('Users > Profile > Application Passwords', 'mailpn') . '</a>'
+        ),
+        ['a' => ['href' => []]]
+      );
+      ?>
+    </p>
     <?php
   }
 
-  public static function save_settings() {
-    if (!current_user_can('manage_options')) {
-      wp_die(esc_html__('You do not have permission to access this page.', 'mailpn'));
-    }
-    check_admin_referer('mailpn_ai_settings');
-
-    update_option(self::OPTION_ENABLED, isset($_POST['mailpn_ai_enabled']) ? 'on' : 'off');
-    update_option(self::OPTION_LLMS_ENABLED, isset($_POST['mailpn_ai_llms_enabled']) ? 'on' : 'off');
+  /**
+   * Store the AI integration settings from a values map with the
+   * field names of the retired standalone page form.
+   *
+   * Single write path since 1.0.224, shared by the legacy
+   * admin-post handler (values from $_POST) and by the "AI
+   * Integrations" subsection of the MailPN settings page
+   * (mailpn_form_save action, values from the options form), so
+   * both write exactly the same options with the same validation
+   * the standalone page applied. The webhook secret is only
+   * replaced when a new one is typed and is stored encrypted
+   * through the option filters above.
+   *
+   * @param array $values Field name => unslashed string value.
+   * @return string '' on success, 'webhook_url' when the webhook
+   *                URL was rejected (and therefore not saved).
+   */
+  public static function store_settings_from_values(array $values) {
+    update_option(self::OPTION_ENABLED, !empty($values[self::OPTION_ENABLED]) ? 'on' : 'off');
+    update_option(self::OPTION_LLMS_ENABLED, !empty($values[self::OPTION_LLMS_ENABLED]) ? 'on' : 'off');
 
     $error = '';
-    $webhook_url = isset($_POST['mailpn_ai_webhook_url']) && is_string($_POST['mailpn_ai_webhook_url'])
-      ? esc_url_raw(wp_unslash($_POST['mailpn_ai_webhook_url']))
+    $webhook_url = isset($values[self::OPTION_WEBHOOK_URL]) && is_string($values[self::OPTION_WEBHOOK_URL])
+      ? esc_url_raw($values[self::OPTION_WEBHOOK_URL])
       : '';
     if ($webhook_url !== '') {
       $scheme = wp_parse_url($webhook_url, PHP_URL_SCHEME);
@@ -1341,12 +1367,12 @@ class MAILPN_AI {
     }
     update_option(self::OPTION_WEBHOOK_URL, $webhook_url);
 
-    if (isset($_POST['mailpn_ai_webhook_secret_clear'])) {
+    if (!empty($values['mailpn_ai_webhook_secret_clear'])) {
       delete_option(self::OPTION_WEBHOOK_SECRET);
-    } elseif (isset($_POST['mailpn_ai_webhook_secret']) && is_string($_POST['mailpn_ai_webhook_secret'])) {
+    } elseif (isset($values['mailpn_ai_webhook_secret']) && is_string($values['mailpn_ai_webhook_secret'])) {
       // Keep the secret verbatim (only trimmed): it is an HMAC key, and
       // text-field sanitization would silently alter some secrets.
-      $secret = trim(wp_unslash($_POST['mailpn_ai_webhook_secret'])); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- HMAC secret kept verbatim, encrypted at rest, never logged or returned.
+      $secret = trim($values['mailpn_ai_webhook_secret']); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- HMAC secret kept verbatim, encrypted at rest, never logged or returned.
       if ($secret !== '') {
         // Encrypted at rest by the pre_update_option filter above.
         update_option(self::OPTION_WEBHOOK_SECRET, $secret);
@@ -1355,9 +1381,50 @@ class MAILPN_AI {
 
     flush_rewrite_rules(false);
 
-    $redirect = admin_url('admin.php?page=mailpn_ai_integrations&updated=1');
+    return $error;
+  }
+
+  /**
+   * Save path of the settings page section: the generic options
+   * save delivers every submitted field of the options form in
+   * $key_value; only act when this section was part of it (its
+   * hidden marker is present).
+   */
+  public static function handle_options_form_save($element_id, $key_value, $form_type, $form_subtype = '', $post_type = '') {
+    if ($form_type !== 'option' || !is_array($key_value)) {
+      return;
+    }
+    if (!current_user_can('manage_options')) {
+      return;
+    }
+    if (!array_key_exists('mailpn_ai_section_present', $key_value)) {
+      return;
+    }
+    self::store_settings_from_values($key_value);
+  }
+
+  /**
+   * Legacy admin-post handler of the retired standalone page,
+   * kept so any stale form still saves through the same write
+   * path; it now lands on the settings section.
+   */
+  public static function save_settings() {
+    if (!current_user_can('manage_options')) {
+      wp_die(esc_html__('You do not have permission to access this page.', 'mailpn'));
+    }
+    check_admin_referer('mailpn_ai_settings');
+
+    $values = [];
+    foreach ($_POST as $field => $value) { // phpcs:ignore WordPress.Security.NonceVerification.Missing -- Verified by check_admin_referer() above.
+      if (is_string($value)) {
+        $values[$field] = wp_unslash($value); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Each value is sanitized inside store_settings_from_values().
+      }
+    }
+    $error = self::store_settings_from_values($values);
+
+    $redirect = self::settings_url();
     if ($error !== '') {
-      $redirect = add_query_arg('error', $error, $redirect);
+      $redirect = add_query_arg('mailpn_ai_error', $error, $redirect);
     }
     wp_safe_redirect($redirect);
     exit;

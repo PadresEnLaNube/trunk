@@ -1,486 +1,669 @@
 /**
- * MAILPN - Tutorial Onboarding
+ * PN suite onboarding engine (shared pattern, generated from the BasePN seed).
  *
- * @package MAILPN
- * @since 1.0.0
+ * Step navigation with per-admin progress saved on the server, resume
+ * where the admin stopped, skip/finish semantics, and one-click
+ * install/activate for the rest of the suite in the final step.
+ * Closing the popup only dismisses the view; progress is kept.
  */
-
-(function ($) {
+(function () {
   'use strict';
 
-  // ── DEBUG START ──────────────────────────────────────────────
-  var DEBUG = true;
-  function dbg(label, data) {
-    if (!DEBUG) return;
-    var prefix = '%c[MAILPN Tutorial Debug]';
-    var style = 'background:#86b3ac;color:#fff;padding:2px 6px;border-radius:3px;font-weight:bold';
-    if (data !== undefined) {
-      console.log(prefix + ' ' + label, style, data);
+  function ready(fn) {
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', fn);
     } else {
-      console.log(prefix + ' ' + label, style);
+      fn();
     }
   }
 
-  dbg('Script loaded. mailpnTutorial object:', typeof mailpnTutorial !== 'undefined' ? mailpnTutorial : '(not defined)');
-  if (typeof mailpnTutorial !== 'undefined' && mailpnTutorial.debug) {
-    dbg('PHP Options state:', mailpnTutorial.debug);
-  }
-  // ── DEBUG END ────────────────────────────────────────────────
-
-  var currentStep = 1;
-  var totalSteps = 5;
-  var $overlay = $('#mailpn-tutorial-overlay');
-  var $spotlight = $('.mailpn-tutorial-spotlight');
-  var $tutorialBox = $('.mailpn-tutorial-box');
-
-  dbg('DOM elements found:', {
-    overlay: $overlay.length,
-    spotlight: $spotlight.length,
-    tutorialBox: $tutorialBox.length,
-    overlayVisible: $overlay.is(':visible'),
-    overlayCSS: $overlay.length ? { display: $overlay.css('display'), opacity: $overlay.css('opacity'), zIndex: $overlay.css('z-index') } : 'N/A'
-  });
-
-  // Initialize tutorial
-  function initTutorial() {
-    if ($overlay.length === 0) {
-      dbg('initTutorial() — ABORTED: overlay not found in DOM');
+  ready(function () {
+    var cfgObj = window['mailpnTutorial'] || {};
+    var cfg = cfgObj.onboarding || cfgObj.tutorial || null;
+    var AJAXURL = cfgObj.ajaxUrl || (cfg && cfg.ajaxUrl) || '';
+    var NONCE = cfgObj.nonce || cfgObj.adminNonce || (cfg && cfg.nonce) || '';
+    var root = document.querySelector('[data-mailpn-onboarding]');
+    if (!root) {
       return;
     }
-    dbg('initTutorial() — Starting tutorial initialization');
+    var shell = 'popup' === 'shell';
+    var popups = window['MAILPN_Popups'] || null;
 
-    // Allow scrolling on body when tutorial is active
-    $('body').css('overflow', 'auto');
-
-    // Update spotlight position on scroll
-    $(window).on('scroll.tutorial', function() {
-      var $currentStep = $('.mailpn-tutorial-step:visible');
-      if ($currentStep.length > 0) {
-        // Debounce the positioning to avoid too many calls
-        clearTimeout(window.tutorialScrollTimeout);
-        window.tutorialScrollTimeout = setTimeout(function() {
-          positionTutorial($currentStep);
-        }, 50);
+    function openPopup() {
+      if (shell) {
+        root.hidden = false;
+        var ov = document.querySelector('[data-mailpn-ob-overlay]');
+        if (ov) { ov.hidden = false; }
+        return;
       }
-    });
-
-    // Show the tutorial overlay
-    dbg('Fading in overlay...');
-    $overlay.fadeIn(300, function () {
-      dbg('Overlay fade-in complete. Overlay visible:', $overlay.is(':visible'));
-      // Wait a bit more for everything to settle
-      setTimeout(function() {
-        dbg('Calling showStep(1)');
-        showStep(1);
-      }, 100);
-    });
-  }
-
-  // Show specific step
-  function showStep(step) {
-    dbg('showStep(' + step + ') called');
-    currentStep = step;
-
-    // Hide all steps
-    $('.mailpn-tutorial-step').hide();
-
-    // Show current step
-    var $currentStep = $('.mailpn-tutorial-step[data-step="' + step + '"]');
-    $currentStep.fadeIn(300, function() {
-      // After fadeIn completes, ensure positioning happens
-      setTimeout(function() {
-        processStepPositioning($currentStep);
-      }, 50);
-    });
-  }
-
-  // Process positioning for a step (separated for clarity)
-  function processStepPositioning($currentStep) {
-    // Collapse every section except the target (and its ancestors) and
-    // expand the target BEFORE measuring, so the spotlight always matches
-    // the section the step describes (previously the SMTP step highlighted
-    // the still-expanded previous sections / a pre-scroll position).
-    var target = $currentStep.data('target');
-    dbg('processStepPositioning for step ' + currentStep + ', target:', target);
-    $spotlight.hide();
-    if (!target || $(target).length === 0) {
-      positionTutorial($currentStep);
-      return;
+      if (popups && root.id) {
+        popups.open(root.id);
+      } else {
+        root.classList.remove('mailpn-display-none-soft');
+        root.classList.add('mailpn-popup-active');
+        root.style.display = '';
+        var overlay = document.querySelector('.mailpn-popup-overlay');
+        if (overlay) {
+          overlay.classList.remove('mailpn-display-none-soft');
+          overlay.classList.add('mailpn-popup-overlay-active');
+          overlay.style.display = '';
+        }
+      }
     }
-    var $target = $(target);
-    var toggled = false;
-    if ($target.hasClass('mailpn-section-wrapper')) {
-      $('.mailpn-section-wrapper').each(function () {
-        var $section = $(this);
-        if ($section.is($target) || $.contains($section[0], $target[0]) || $.contains($target[0], $section[0])) {
+
+    function closePopup() {
+      if (shell) {
+        root.hidden = true;
+        var ov = document.querySelector('[data-mailpn-ob-overlay]');
+        if (ov) { ov.hidden = true; }
+        return;
+      }
+      if (popups) {
+        popups.close();
+      } else {
+        root.classList.remove('mailpn-popup-active');
+        root.classList.add('mailpn-display-none-soft');
+        root.style.display = 'none';
+        var overlay = document.querySelector('.mailpn-popup-overlay');
+        if (overlay) {
+          overlay.classList.remove('mailpn-popup-overlay-active');
+          overlay.classList.add('mailpn-display-none-soft');
+          overlay.style.display = 'none';
+        }
+      }
+    }
+
+    function post(fields) {
+      if (!cfg || !AJAXURL) {
+        return Promise.resolve(null);
+      }
+      var data = new FormData();
+      if (cfg.mode === 'direct') {
+        data.append('action', fields.action);
+        data.append('_ajax_nonce', NONCE);
+      } else {
+        data.append('action', cfg.action);
+        data.append(cfg.typeKey, fields.type);
+        data.append(cfg.nonceKey, NONCE);
+      }
+      Object.keys(fields.data || {}).forEach(function (key) {
+        var value = fields.data[key];
+        if (value && typeof value === 'object') {
+          Object.keys(value).forEach(function (sub) {
+            data.append(key + '[' + sub + ']', value[sub]);
+          });
+        } else {
+          data.append(key, value);
+        }
+      });
+      return fetch(AJAXURL, { method: 'POST', body: data, credentials: 'same-origin' })
+        .then(function (r) { return r.json(); })
+        .catch(function () { return null; });
+    }
+
+    function saveState(status, step) {
+      if (!cfg) {
+        return;
+      }
+      // A replayed, already-decided tour does not overwrite its state
+      // just by being browsed; only explicit Skip/Finish change it.
+      if ((cfg.status === 'completed' || cfg.status === 'skipped') && status === 'in_progress') {
+        return;
+      }
+      cfg.status = status;
+      if (cfg.mode === 'direct') {
+        post({ action: cfg.actions.state, data: { status: status, step: step } });
+      } else {
+        post({ type: cfg.types.state, data: { status: status, step: step } });
+      }
+    }
+
+    var steps = root.querySelectorAll('[data-mailpn-ob-step]');
+    var prev = root.querySelector('[data-mailpn-ob-prev]');
+    var next = root.querySelector('[data-mailpn-ob-next]');
+    var done = root.querySelector('[data-mailpn-ob-done]');
+    var skip = root.querySelector('[data-mailpn-ob-skip]');
+    var current = 0;
+
+    function showStep(index) {
+      current = Math.max(0, Math.min(index, steps.length - 1));
+      steps.forEach(function (step, i) {
+        step.hidden = i !== current;
+      });
+      var progress = root.querySelector('[data-mailpn-ob-progress]');
+      var progressFill = root.querySelector('[data-mailpn-ob-progress-fill]');
+      if (progress && progressFill && steps.length) {
+        progress.setAttribute('aria-valuenow', String(current + 1));
+        progressFill.style.width = ((current + 1) / steps.length * 100) + '%';
+      }
+      if (prev) { prev.hidden = current === 0; }
+      if (next) { next.hidden = current === steps.length - 1; }
+      if (done) { done.hidden = current !== steps.length - 1; }
+      if (skip) { skip.hidden = current === steps.length - 1; }
+    }
+
+    function openAt(index) {
+      showStep(index);
+      openPopup();
+    }
+
+    document.querySelectorAll('[data-mailpn-open-onboarding], [data-mailpn-open-tutorial]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        openAt(cfg && cfg.status === 'in_progress' ? cfg.initialStep || 0 : 0);
+      });
+    });
+    // The standalone suite popup (seed pattern) reuses the same list.
+    document.querySelectorAll('[data-mailpn-open-suite]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var suite = document.querySelector('[data-mailpn-suite-popup]');
+        if (!suite) { return; }
+        if (popups && suite.id) {
+          popups.open(suite.id);
+        } else {
+          suite.classList.remove('mailpn-display-none-soft');
+          suite.classList.add('mailpn-popup-active');
+          suite.style.display = '';
+        }
+      });
+    });
+
+    var closeBtn = root.querySelector('[data-mailpn-ob-close]');
+    if (closeBtn) {
+      closeBtn.addEventListener('click', closePopup);
+    }
+    var overlayEl = document.querySelector('[data-mailpn-ob-overlay]');
+    if (overlayEl) {
+      overlayEl.addEventListener('click', closePopup);
+    }
+
+    /* ------------- Step configuration: save before moving on ------------- */
+
+    function stepValues(index) {
+      var box = root.querySelector('[data-mailpn-ob-fields="' + index + '"]');
+      if (!box) {
+        return null;
+      }
+      var values = {};
+      box.querySelectorAll('[data-mailpn-ob-field]').forEach(function (input) {
+        var key = input.getAttribute('data-mailpn-ob-field');
+        var type = input.getAttribute('data-mailpn-ob-field-type');
+        values[key] = type === 'toggle' ? (input.checked ? 'on' : '') : input.value;
+      });
+      return values;
+    }
+
+    function setConfigError(index, message) {
+      var box = root.querySelector('[data-mailpn-ob-fields="' + index + '"]');
+      var error = box ? box.querySelector('[data-mailpn-ob-config-error]') : null;
+      if (!error) {
+        return;
+      }
+      error.textContent = message || '';
+      error.hidden = !message;
+    }
+
+    function saveStepConfig(index) {
+      var values = stepValues(index);
+      if (!values || !cfg) {
+        return Promise.resolve(true);
+      }
+      setConfigError(index, '');
+      var request;
+      if (cfg.mode === 'direct') {
+        request = post({ action: cfg.actions.config, data: { step: index, values: values } });
+      } else {
+        request = post({ type: cfg.types.config, data: { step: index, values: values } });
+      }
+      return request.then(function (res) {
+        if (!res || res.error_key) {
+          setConfigError(index, (cfg.i18n && cfg.i18n.savingError) || 'Your changes could not be saved. Check your connection and try again.');
+          return false;
+        }
+        return true;
+      });
+    }
+
+    if (next) {
+      next.addEventListener('click', function () {
+        if (next.disabled) {
           return;
         }
-        var $content = $section.children('.mailpn-toggle-content').first();
-        if ($content.length && $content.is(':visible')) {
-          $section.children('.mailpn-toggle').first().click();
-          toggled = true;
+        next.disabled = true;
+        saveStepConfig(current).then(function (ok) {
+          next.disabled = false;
+          if (!ok) {
+            return;
+          }
+          showStep(current + 1);
+          saveState('in_progress', current);
+        });
+      });
+    }
+    if (prev) {
+      prev.addEventListener('click', function () {
+        showStep(current - 1);
+        saveState('in_progress', current);
+      });
+    }
+    if (skip) {
+      skip.addEventListener('click', function () {
+        saveState('skipped', current);
+        closePopup();
+      });
+    }
+    if (done) {
+      done.addEventListener('click', function () {
+        if (done.disabled) {
+          return;
+        }
+        done.disabled = true;
+        saveStepConfig(current).then(function (ok) {
+          done.disabled = false;
+          if (!ok) {
+            return;
+          }
+          saveState('completed', current);
+          closePopup();
+        });
+      });
+    }
+
+    /* ---------------- Suite step: install / activate ---------------- */
+
+    function rowFor(slug) {
+      return root.parentElement.querySelector('[data-mailpn-ob-row][data-slug="' + slug + '"]') ||
+        document.querySelector('[data-mailpn-ob-row][data-slug="' + slug + '"]');
+    }
+
+    function setRowError(row, message) {
+      var error = row.querySelector('[data-mailpn-ob-error]');
+      if (!error) { return; }
+      if (message) {
+        error.textContent = message;
+        error.hidden = false;
+      } else {
+        error.textContent = '';
+        error.hidden = true;
+      }
+    }
+
+    function setRowStatus(row, status) {
+      row.setAttribute('data-status', status);
+      var badge = row.querySelector('[data-mailpn-ob-badge]');
+      var action = row.querySelector('[data-mailpn-ob-action]');
+      var i18n = (cfg && cfg.i18n) || {};
+      if (badge) {
+        badge.textContent = status === 'active' ? (i18n.active || 'Active') : (i18n.installed || 'Installed');
+        badge.className = badge.className.replace(/mailpn-onboarding-badge-(active|installed|available)/, 'mailpn-onboarding-badge-' + status);
+      }
+      if (action && status === 'active') {
+        action.innerHTML = '<span class="mailpn-onboarding-done"><i class="material-icons-outlined">check_circle</i></span>';
+      }
+    }
+
+    function callSuite(kind, slug) {
+      if (!cfg) {
+        return Promise.resolve(null);
+      }
+      if (cfg.mode === 'direct') {
+        return post({ action: cfg.actions[kind], data: { slug: slug } });
+      }
+      return post({ type: cfg.types[kind], data: { slug: slug } });
+    }
+
+    function busy(btn, busyText) {
+      btn.disabled = true;
+      btn.setAttribute('data-ob-label', btn.textContent);
+      btn.innerHTML = '<span class="mailpn-onboarding-spinner"></span> ' + busyText;
+    }
+
+    function unbusy(btn) {
+      btn.disabled = false;
+      var label = btn.getAttribute('data-ob-label');
+      if (label) { btn.textContent = label; }
+    }
+
+    document.querySelectorAll('[data-mailpn-ob-install]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var slug = btn.getAttribute('data-mailpn-ob-install');
+        var row = btn.closest('[data-mailpn-ob-row]');
+        var i18n = (cfg && cfg.i18n) || {};
+        setRowError(row, '');
+        busy(btn, i18n.installing || 'Installing…');
+        callSuite('install', slug).then(function (res) {
+          if (!res || res.error_key) {
+            unbusy(btn);
+            setRowError(row, (res && res.error_content) || i18n.error || 'Something went wrong.');
+            return;
+          }
+          // Installed: chain activation so one click completes the job.
+          btn.textContent = i18n.activating || 'Activating…';
+          callSuite('activate', slug).then(function (res2) {
+            if (!res2 || res2.error_key) {
+              unbusy(btn);
+              setRowStatus(row, 'installed');
+              setRowError(row, (res2 && res2.error_content) || i18n.error || 'Something went wrong.');
+              var action = row.querySelector('[data-mailpn-ob-action]');
+              if (action) {
+                action.innerHTML = '';
+                var act = document.createElement('button');
+                act.type = 'button';
+                act.className = btn.className;
+                act.textContent = 'Activate';
+                act.setAttribute('data-mailpn-ob-activate', slug);
+                action.appendChild(act);
+                bindActivate(act);
+              }
+              return;
+            }
+            setRowStatus(row, 'active');
+          });
+        });
+      });
+    });
+
+    function bindActivate(btn) {
+      btn.addEventListener('click', function () {
+        var slug = btn.getAttribute('data-mailpn-ob-activate');
+        var row = btn.closest('[data-mailpn-ob-row]');
+        var i18n = (cfg && cfg.i18n) || {};
+        setRowError(row, '');
+        busy(btn, i18n.activating || 'Activating…');
+        callSuite('activate', slug).then(function (res) {
+          if (!res || res.error_key) {
+            unbusy(btn);
+            setRowError(row, (res && res.error_content) || i18n.error || 'Something went wrong.');
+            return;
+          }
+          setRowStatus(row, 'active');
+        });
+      });
+    }
+    document.querySelectorAll('[data-mailpn-ob-activate]').forEach(bindActivate);
+
+    /* ---------------- Auto-open & resume ---------------- */
+
+    showStep(cfg && cfg.status === 'in_progress' ? cfg.initialStep || 0 : 0);
+    if (cfg && cfg.autoOpen) {
+      openPopup();
+    }
+  });
+})();
+
+/* ---------- Setup hub: Quick Setup card wiring ---------- */
+(function () {
+  'use strict';
+
+  function ready(fn) {
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', fn);
+    } else {
+      fn();
+    }
+  }
+
+  ready(function () {
+    var card = document.querySelector('[data-mailpn-quick-setup]');
+    if (!card) {
+      return;
+    }
+    var cfgObj = window['mailpnTutorialHub'] || window['mailpnTutorial'] || {};
+    var hub = cfgObj.hub || null;
+    var AJAXURL = cfgObj.ajaxUrl || '';
+    var NONCE = cfgObj.nonce || cfgObj.adminNonce || '';
+    if (!hub || !AJAXURL) {
+      return;
+    }
+    var i18n = hub.i18n || {};
+
+    function post(kind, data) {
+      var fd = new FormData();
+      if (hub.mode === 'direct') {
+        fd.append('action', hub.actions[kind]);
+        fd.append('_ajax_nonce', NONCE);
+      } else {
+        fd.append('action', hub.action);
+        fd.append(hub.typeKey, hub.types[kind]);
+        fd.append(hub.nonceKey, NONCE);
+      }
+      Object.keys(data || {}).forEach(function (key) {
+        fd.append(key, data[key]);
+      });
+      return fetch(AJAXURL, { method: 'POST', body: fd, credentials: 'same-origin' })
+        .then(function (r) { return r.json(); })
+        .catch(function () { return null; });
+    }
+
+    function notice(message) {
+      var box = card.querySelector('[data-mailpn-qs-notice]');
+      if (!box) {
+        return;
+      }
+      box.textContent = message || '';
+      box.hidden = !message;
+    }
+
+    document.addEventListener('click', function (e) {
+      var header = e.target.closest ? e.target.closest('[data-pn-hub-toggle]') : null;
+      if (!header) { return; }
+      var block = header.parentElement;
+      var body = block ? block.querySelector('[class*="config-block-body"]') : null;
+      if (!body) { return; }
+      var open = window.getComputedStyle(body).display !== 'none';
+      body.style.display = open ? 'none' : '';
+      header.setAttribute('aria-expanded', open ? 'false' : 'true');
+    });
+
+    var applyBtn = card.querySelector('[data-mailpn-qs-apply]');
+    if (applyBtn) {
+      applyBtn.addEventListener('click', function () {
+        if (applyBtn.disabled) {
+          return;
+        }
+        applyBtn.disabled = true;
+        notice(i18n.working || 'Applying recommended settings…');
+        post('autoConfigure', {}).then(function (res) {
+          if (!res || res.error_key) {
+            applyBtn.disabled = false;
+            notice((res && res.error_content) || i18n.error || 'Auto-configure failed. No settings were changed; please try again.');
+            return;
+          }
+          notice(i18n.done || 'Quick Setup complete: recommended settings applied and saved.');
+          // The settings form on screen still holds pre-auto-configure
+          // values; reload so blocks, card and form all show reality.
+          setTimeout(function () { window.location.reload(); }, 1200);
+        });
+      });
+    }
+
+    var dismissBtn = card.querySelector('[data-mailpn-qs-dismiss]');
+    if (dismissBtn) {
+      dismissBtn.addEventListener('click', function () {
+        dismissBtn.disabled = true;
+        post('dismiss', {}).then(function (res) {
+          if (!res || res.error_key) {
+            dismissBtn.disabled = false;
+            return;
+          }
+          card.style.display = 'none';
+        });
+      });
+    }
+  });
+})();
+
+/* ---------- Rating block (settings screen, once per admin) ---------- */
+(function () {
+  'use strict';
+
+  function ready(fn) {
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', fn);
+    } else {
+      fn();
+    }
+  }
+
+  ready(function () {
+    var block = document.querySelector('[data-mailpn-rating]');
+    if (!block) {
+      return;
+    }
+    var cfgObj = window['mailpnTutorialHub'] || window['mailpnTutorial'] || {};
+    var hub = cfgObj.hub || null;
+    var AJAXURL = cfgObj.ajaxUrl || '';
+    var NONCE = cfgObj.nonce || cfgObj.adminNonce || '';
+    if (!hub || !AJAXURL) {
+      return;
+    }
+    var i18n = hub.i18n || {};
+
+    function post(kind, data) {
+      var fd = new FormData();
+      if (hub.mode === 'direct') {
+        fd.append('action', hub.actions[kind]);
+        fd.append('_ajax_nonce', NONCE);
+      } else {
+        fd.append('action', hub.action);
+        fd.append(hub.typeKey, hub.types[kind]);
+        fd.append(hub.nonceKey, NONCE);
+      }
+      Object.keys(data || {}).forEach(function (key) {
+        fd.append(key, data[key]);
+      });
+      return fetch(AJAXURL, { method: 'POST', body: fd, credentials: 'same-origin' })
+        .then(function (r) { return r.json(); })
+        .catch(function () { return null; });
+    }
+
+    var stars = Array.prototype.slice.call(block.querySelectorAll('.mailpn-rating-star'));
+    var feedback = block.querySelector('[data-mailpn-rating-feedback]');
+    var textarea = block.querySelector('.mailpn-rating-textarea');
+    var sendBtn = block.querySelector('[data-mailpn-rating-send]');
+    var notice = block.querySelector('[data-mailpn-rating-notice]');
+    var errorBox = block.querySelector('[data-mailpn-rating-error]');
+    var selected = 0;
+    var busy = false;
+
+    function paint() {
+      stars.forEach(function (btn, idx) {
+        var on = idx < selected;
+        btn.setAttribute('aria-checked', selected > 0 && idx === selected - 1 ? 'true' : 'false');
+        btn.classList.toggle('mailpn-rating-star-on', on);
+        var icon = btn.querySelector('.material-icons-outlined');
+        if (icon) {
+          icon.textContent = on ? 'star' : 'star_border';
         }
       });
-      var $targetContent = $target.children('.mailpn-toggle-content').first();
-      if ($targetContent.length && $targetContent.is(':hidden')) {
-        $target.children('.mailpn-toggle').first().click();
-        toggled = true;
+    }
+
+    function showError(message) {
+      if (!errorBox) {
+        return;
+      }
+      errorBox.textContent = message || '';
+      errorBox.hidden = !message;
+    }
+
+    function showNotice(message) {
+      if (!notice) {
+        return;
+      }
+      notice.textContent = message || '';
+      notice.hidden = !message;
+    }
+
+    function finish() {
+      showError('');
+      showNotice(i18n.ratingThanks || 'Thank you! Your rating has been recorded.');
+      setTimeout(function () {
+        block.style.display = 'none';
+      }, 1600);
+    }
+
+    function preview(value, focus) {
+      selected = value;
+      stars.forEach(function (btn, idx) {
+        btn.tabIndex = idx === value - 1 ? 0 : -1;
+      });
+      paint();
+      if (focus) {
+        stars[value - 1].focus();
       }
     }
-    // Wait for the fadeToggle animation (400ms) to finish, then scroll and
-    // only position the spotlight once scrolling has completed.
-    setTimeout(function () {
-      var targetOffset = Math.max(0, $target.offset().top - 100);
-      $('html, body').animate({ scrollTop: targetOffset }, 400, function () {
-        positionTutorial($currentStep);
-      });
-    }, toggled ? 500 : 50);
-  }
 
-  // Position tutorial elements around target
-  function positionTutorial($step) {
-    var windowWidth = $(window).width();
-    var target = $step.data('target');
-
-    console.log('Positioning tutorial for target:', target);
-
-    // On medium and small screens (< 1200px), always center the tutorial box
-    if (windowWidth < 1200) {
-      console.log('Small screen, centering');
-      $spotlight.hide();
-      $tutorialBox.css({
-        position: 'fixed',
-        top: '50%',
-        left: '50%',
-        transform: 'translate(-50%, -50%)',
-        maxWidth: '420px',
-        width: 'calc(100% - 40px)'
-      });
-      return;
-    }
-
-    if (!target) {
-      // No specific target, center the tutorial box
-      console.log('No target, centering');
-      $spotlight.hide();
-      $tutorialBox.css({
-        position: 'fixed',
-        top: '50%',
-        left: '50%',
-        transform: 'translate(-50%, -50%)',
-        maxWidth: '420px',
-        width: '90%'
-      });
-      return;
-    }
-
-    var $target = $(target);
-    console.log('Target element:', $target, 'Length:', $target.length, 'Visible:', $target.is(':visible'));
-
-    if ($target.length === 0) {
-      console.log('Target not found');
-      $spotlight.hide();
-      $tutorialBox.css({
-        position: 'fixed',
-        top: '50%',
-        left: '50%',
-        transform: 'translate(-50%, -50%)',
-        maxWidth: '420px',
-        width: '90%'
-      });
-      return;
-    }
-
-    // Wait a bit more to ensure section is fully expanded and visible
-    if (!$target.is(':visible')) {
-      console.log('Target not visible yet, waiting...');
-      setTimeout(function() {
-        positionTutorial($step);
-      }, 200);
-      return;
-    }
-
-    // Show and position spotlight (only on large screens)
-    // Use getBoundingClientRect for fixed positioning
-    var targetRect = $target[0].getBoundingClientRect();
-    var targetWidth = $target.outerWidth();
-    var targetHeight = $target.outerHeight();
-    var scrollTop = $(window).scrollTop();
-    var scrollLeft = $(window).scrollLeft();
-
-    console.log('Target dimensions:', {
-      rect: targetRect,
-      width: targetWidth,
-      height: targetHeight,
-      scrollTop: scrollTop,
-      scrollLeft: scrollLeft
-    });
-
-    // Ensure we have valid dimensions
-    if (!targetRect || targetWidth === 0 || targetHeight === 0) {
-      console.log('Invalid dimensions, retrying...');
-      setTimeout(function() {
-        positionTutorial($step);
-      }, 200);
-      return;
-    }
-
-    // Position spotlight using fixed positioning (relative to viewport)
-    console.log('Showing spotlight at:', targetRect.top - 10, targetRect.left - 10);
-    $spotlight.css({
-      display: 'block',
-      top: (targetRect.top - 10) + 'px',
-      left: (targetRect.left - 10) + 'px',
-      width: (targetWidth + 20) + 'px',
-      height: (targetHeight + 20) + 'px'
-    });
-
-    // Position tutorial box near the target (using fixed positioning to match spotlight)
-    var boxWidth = 400;
-    var boxLeft = targetRect.left + targetWidth + 30;
-    var boxTop = targetRect.top;
-
-    // If box would go off right side, position it to the left
-    if (boxLeft + boxWidth > windowWidth) {
-      boxLeft = targetRect.left - boxWidth - 30;
-    }
-
-    // If box would go off left side, position it centered
-    if (boxLeft < 0) {
-      boxLeft = (windowWidth - boxWidth) / 2;
-      boxTop = targetRect.top + targetHeight + 20;
-    }
-
-    // Ensure box stays on screen vertically
-    var boxHeight = $tutorialBox.outerHeight();
-    var windowHeight = $(window).height();
-    if (boxTop + boxHeight > windowHeight) {
-      boxTop = windowHeight - boxHeight - 20;
-    }
-    if (boxTop < 20) {
-      boxTop = 20;
-    }
-
-    $tutorialBox.css({
-      position: 'fixed',
-      top: boxTop + 'px',
-      left: boxLeft + 'px',
-      maxWidth: boxWidth + 'px',
-      width: boxWidth + 'px',
-      transform: 'none'
-    });
-
-    // Adjust on window resize
-    $(window).off('resize.tutorial').on('resize.tutorial', function () {
-      positionTutorial($step);
-    });
-  }
-
-  // Next step
-  $(document).on('click', '.mailpn-tutorial-next', function (e) {
-    e.preventDefault();
-    if (currentStep < totalSteps) {
-      showStep(currentStep + 1);
-    }
-  });
-
-  // Previous step
-  $(document).on('click', '.mailpn-tutorial-prev', function (e) {
-    e.preventDefault();
-    if (currentStep > 1) {
-      showStep(currentStep - 1);
-    }
-  });
-
-  // Skip tutorial
-  $(document).on('click', '.mailpn-tutorial-skip', function (e) {
-    e.preventDefault();
-    if (confirm('Are you sure you want to skip the tutorial? You can replay it anytime with the Replay tutorial button at the bottom of the settings page.')) {
-      closeTutorial(false);
-    }
-  });
-
-  // Finish tutorial
-  $(document).on('click', '.mailpn-tutorial-finish', function (e) {
-    e.preventDefault();
-    closeTutorial(true);
-  });
-
-  // Close tutorial with ESC key
-  $(document).on('keydown.tutorial', function (e) {
-    if (e.key === 'Escape' || e.keyCode === 27) {
-      if ($overlay.is(':visible')) {
-        e.preventDefault();
-        if (confirm('Are you sure you want to skip the tutorial? You can replay it anytime with the Replay tutorial button at the bottom of the settings page.')) {
-          closeTutorial(false);
+    function choose(value) {
+      if (busy) {
+        return;
+      }
+      preview(value, false);
+      showError('');
+      if (value === 5) {
+        busy = true;
+        post('rating', { rating_stars: '5' }).then(function (res) {
+          busy = false;
+          if (!res || res.error_key) {
+            showError((res && res.error_content) || i18n.ratingError || 'Something went wrong. Please try again.');
+            return;
+          }
+          if (res.reviews_url) {
+            window.open(res.reviews_url, '_blank', 'noopener');
+          }
+          finish();
+        });
+      } else if (feedback) {
+        feedback.hidden = false;
+        if (textarea) {
+          textarea.focus();
         }
       }
     }
-  });
 
-  // Close tutorial
-  function closeTutorial(completed) {
-    dbg('closeTutorial() called, completed:', completed);
-
-    // Log expanded sections before collapsing
-    var expandedSections = [];
-    $('.mailpn-section-wrapper').each(function() {
-      var $content = $(this).find('.mailpn-toggle-content').first();
-      // Use :visible instead of class check — fadeToggle() overrides
-      // the class via inline style="display:block" without removing it
-      if ($content.is(':visible')) {
-        expandedSections.push(this.id || $(this).attr('class'));
-      }
-    });
-    dbg('Sections currently expanded (will collapse):', expandedSections);
-
-    // Collapse all expanded sections before closing
-    $('.mailpn-section-wrapper').each(function() {
-      var $section = $(this);
-      var $content = $section.find('.mailpn-toggle-content').first();
-
-      // If section is expanded, collapse it
-      if ($content.is(':visible')) {
-        $section.find('.mailpn-toggle').first().click();
-      }
-    });
-
-    // Scroll to top of the page
-    $('html, body').animate({ scrollTop: 0 }, 400);
-
-    $overlay.fadeOut(300, function () {
-      $overlay.remove();
-    });
-
-    // Re-enable body scrolling
-    $('body').css('overflow', '');
-
-    // Save completion status
-    $.ajax({
-      url: mailpnTutorial.ajaxUrl,
-      type: 'POST',
-      data: {
-        action: 'mailpn_ajax',
-        mailpn_ajax_type: 'mailpn_complete_tutorial',
-        mailpn_ajax_nonce: mailpnTutorial.nonce,
-        completed: completed ? 1 : 0
-      }
-    });
-
-    // Uncheck the tutorial checkbox in System settings in real-time
-    var tutorialCheckbox = document.getElementById('mailpn_show_tutorial');
-    if (tutorialCheckbox) {
-      tutorialCheckbox.checked = false;
-      tutorialCheckbox.dispatchEvent(new Event('change', { bubbles: true }));
-    }
-
-    // Clean up event listeners
-    $(window).off('resize.tutorial');
-    $(window).off('scroll.tutorial');
-    $(document).off('keydown.tutorial');
-    $(document).off('mousedown.tutorialdrag');
-    $(document).off('mousemove.tutorialdrag');
-    $(document).off('mouseup.tutorialdrag');
-
-    // Clear any pending scroll timeout
-    if (window.tutorialScrollTimeout) {
-      clearTimeout(window.tutorialScrollTimeout);
-    }
-  }
-
-  // Make tutorial draggable by header
-  var isDragging = false;
-  var dragOffset = { x: 0, y: 0 };
-
-  $(document).on('mousedown.tutorialdrag', '.mailpn-tutorial-header', function (e) {
-    // Don't drag if clicking on skip button
-    if ($(e.target).closest('.mailpn-tutorial-skip').length > 0) {
-      return;
-    }
-
-    isDragging = true;
-
-    // Get current position
-    var tutorialPos = $tutorialBox.offset();
-
-    // Calculate offset from mouse to tutorial box top-left corner
-    dragOffset.x = e.pageX - tutorialPos.left;
-    dragOffset.y = e.pageY - tutorialPos.top;
-
-    // Change cursor
-    $tutorialBox.css('cursor', 'grabbing');
-    $('.mailpn-tutorial-header').css('cursor', 'grabbing');
-
-    // Prevent text selection while dragging
-    e.preventDefault();
-  });
-
-  $(document).on('mousemove.tutorialdrag', function (e) {
-    if (!isDragging) return;
-
-    // Calculate new position
-    var newLeft = e.pageX - dragOffset.x;
-    var newTop = e.pageY - dragOffset.y;
-
-    // Get window dimensions
-    var windowWidth = $(window).width();
-    var windowHeight = $(window).height();
-    var boxWidth = $tutorialBox.outerWidth();
-    var boxHeight = $tutorialBox.outerHeight();
-
-    // Keep within bounds
-    newLeft = Math.max(10, Math.min(newLeft, windowWidth - boxWidth - 10));
-    newTop = Math.max(10, Math.min(newTop, windowHeight - boxHeight - 10));
-
-    // Position the tutorial box
-    $tutorialBox.css({
-      position: 'fixed',
-      left: newLeft + 'px',
-      top: newTop + 'px',
-      transform: 'none'
-    });
-
-    // Hide spotlight while dragging for better UX
-    $spotlight.hide();
-  });
-
-  $(document).on('mouseup.tutorialdrag', function (e) {
-    if (isDragging) {
-      isDragging = false;
-
-      // Reset cursor
-      $tutorialBox.css('cursor', '');
-      $('.mailpn-tutorial-header').css('cursor', 'move');
-    }
-  });
-
-  // Initialize on document ready
-  $(document).ready(function () {
-    dbg('document.ready fired');
-    dbg('Sections state at page load:', (function() {
-      var sections = {};
-      $('.mailpn-section-wrapper').each(function() {
-        var id = this.id || 'no-id';
-        var $content = $(this).find('.mailpn-toggle-content');
-        sections[id] = {
-          expanded: !$content.hasClass('mailpn-display-none-soft'),
-          hasGrid: $content.css('display') === 'grid',
-          display: $content.css('display')
-        };
+    stars.forEach(function (btn, idx) {
+      btn.addEventListener('click', function () {
+        choose(idx + 1);
       });
-      return sections;
-    })());
+      btn.addEventListener('keydown', function (e) {
+        var value = null;
+        if (e.key === 'ArrowRight' || e.key === 'ArrowDown') {
+          value = selected >= 5 ? 1 : selected + 1;
+        } else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
+          value = selected <= 1 ? 5 : selected - 1;
+        } else if (e.key === 'Home') {
+          value = 1;
+        } else if (e.key === 'End') {
+          value = 5;
+        }
+        if (value !== null) {
+          e.preventDefault();
+          preview(value, true);
+        }
+      });
+    });
 
-    // Ensure page is fully rendered before initializing
-    setTimeout(function () {
-      dbg('600ms timeout fired, calling initTutorial()');
-      initTutorial();
-
-      // Set cursor on header to indicate it's draggable
-      setTimeout(function() {
-        $('.mailpn-tutorial-header').css('cursor', 'move');
-      }, 400);
-    }, 600);
+    if (sendBtn) {
+      sendBtn.addEventListener('click', function () {
+        if (busy || selected < 1 || selected > 4) {
+          return;
+        }
+        busy = true;
+        sendBtn.disabled = true;
+        showError('');
+        showNotice(i18n.ratingSending || 'Sending your feedback...');
+        post('rating', {
+          rating_stars: String(selected),
+          rating_comment: textarea ? textarea.value : ''
+        }).then(function (res) {
+          busy = false;
+          sendBtn.disabled = false;
+          if (!res || res.error_key) {
+            showNotice('');
+            showError((res && res.error_content) || i18n.ratingError || 'Something went wrong. Please try again.');
+            return;
+          }
+          finish();
+        });
+      });
+    }
   });
-
-})(jQuery);
+})();
